@@ -1,0 +1,130 @@
+{"id": "8s:7bbac26", "verdict": "ok", "en": ["Many people come here.", "Many come here.", "Many people travel here.", "Many people go here."]}
+{"id": "lb:b12019537-b1a6e8a40", "verdict": "ok", "en": ["Is Percy going to come here?", "Will Percy come here?", "Is Percy coming here?"]}
+{"id": "lb:b16975d91-b134481dc", "verdict": "ok", "en": ["May Ludde come here?", "Can Ludde come here?", "Is Ludde allowed to come here?"]}
+{"id": "8s:0a942b8", "verdict": "ok", "en": ["Are you going to stop?", "Are you going to quit?", "Will you stop?"]}
+{"id": "8s:72eff10", "verdict": "ok", "en": ["They must stop.", "They have to stop.", "They must quit.", "They have to quit."]}
+{"id": "8s:856e249", "verdict": "ok", "en": ["Now they are stopping.", "Now they stop.", "Now they are quitting.", "Now they quit."]}
+{"id": "8s:131fba0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7e50300", "verdict": "ok", "en": ["Many people need help.", "Many need help."]}
+{"id": "lb:109bbdcf-10e8912c", "verdict": "ok", "en": ["You do not need that.", "You do not need to."]}
+{"id": "lb:106a5506-10d5b312", "verdict": "ok", "en": ["Maja just continues.", "Maja just keeps going.", "Maja just carries on."]}
+{"id": "8s:7ef0664", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:85e1b8e", "verdict": "ok", "en": ["She is going to continue.", "She will continue."]}
+{"id": "8s:03832f3", "verdict": "ok", "en": ["He is now flying back.", "He now flies back.", "He is flying back now."]}
+{"id": "8s:ccf0be7", "verdict": "ok", "en": ["They do not want to fly."]}
+{"id": "8s:f98738e", "verdict": "ok", "en": ["Greta Thunberg does not want to fly."]}
+{"id": "lb:10b8f20a-1030e072", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10240165-1087856c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10304cff-1068eb25", "verdict": "ok", "en": ["What shall we take then?", "What should we take then?", "What are we going to take then?"]}
+{"id": "8s:f905349", "verdict": "ok", "en": ["There is no room.", "There is no space.", "There is not room."]}
+{"id": "lb:3251c7488-327b915d3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88a8cd1", "verdict": "ok", "en": ["Not everyone can fit.", "Everyone cannot fit.", "There is not room for everyone."]}
+{"id": "8s:7e6c7fe", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13d4ffa", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1c56602c-b159f3d2b", "verdict": "ok", "en": ["Shall we go to the cinema?", "Shall we go to the movies?", "Should we go to the cinema?", "Are we going to the cinema?"]}
+{"id": "8s:4c4f065", "verdict": "ok", "en": ["It will be difficult.", "It will be hard.", "It is going to be difficult.", "It gets difficult."]}
+{"id": "8s:7bfd5b8", "verdict": "ok", "en": ["It is difficult.", "It is hard.", "That is difficult."]}
+{"id": "8s:0689763", "verdict": "ok", "en": ["It can be difficult.", "It can be hard.", "It may be difficult."]}
+{"id": "8s:dbec7ec", "verdict": "ok", "en": ["I drive a car.", "I am driving a car.", "I drive."]}
+{"id": "8s:f9aeaab", "verdict": "ok", "en": ["Do you have a car?"]}
+{"id": "8s:96860da", "verdict": "ok", "en": ["They are not allowed to drive a car.", "They may not drive a car.", "They are not allowed to drive.", "They must not drive a car."]}
+{"id": "8s:f3cb6db", "verdict": "ok", "en": ["Now we go!", "Here we go!", "Let's go!", "Now we drive!"]}
+{"id": "lb:1008c2fe-1017bad0", "verdict": "ok", "en": ["Everyone sees it.", "Everybody sees it.", "Everyone sees that.", "Everyone can see it."]}
+{"id": "lb:103deec2-10e2ca82", "verdict": "ok", "en": ["There, you see!", "You see!", "There you see!"]}
+{"id": "8s:135d852", "verdict": "ok", "en": ["She sees poorly.", "She sees badly.", "She has poor eyesight."]}
+{"id": "lb:106244ad-1083883f", "verdict": "ok", "en": ["I say nothing.", "I am saying nothing.", "I am not saying anything.", "I do not say anything."]}
+{"id": "lb:10e08a8f-10dd1c36", "verdict": "ok", "en": ["She says nothing.", "She is saying nothing.", "She is not saying anything.", "She does not say anything."]}
+{"id": "lb:2a3d0c16-2a6c2ea0", "verdict": "ok", "en": ["What do you say?", "What are you saying?"]}
+{"id": "lb:10007c00-10c3fe25", "verdict": "ok", "en": ["Is it true?", "Is that true?"]}
+{"id": "lb:b1c9f4ac8-b116c3936", "verdict": "ok", "en": ["It is true.", "That is true."]}
+{"id": "lb:10768d98-1014fac6", "verdict": "ok", "en": ["It is not true!", "That is not true!"]}
+{"id": "8s:0a1252b", "verdict": "ok", "en": ["Ukraine wants help.", "Ukraine wants to have help."]}
+{"id": "lb:109cf28c-10cebe5b", "verdict": "ok", "en": ["I get help from Jenny.", "I am getting help from Jenny."]}
+{"id": "lb:8a9d9980f-8ad1dda34", "verdict": "ok", "en": ["He needs help from others.", "He needs help from other people."]}
+{"id": "lb:b129b212d-b135470ec", "verdict": "ok", "en": ["Nothing is left of it.", "There is nothing left of it.", "Nothing remains of it."]}
+{"id": "lb:103a4f7d-1053ecd1", "verdict": "ok", "en": ["We go in.", "We are going in."]}
+{"id": "lb:10857843-106d7012", "verdict": "ok", "en": ["Jenny is first in.", "Jenny is the first one in.", "Jenny is the first in."]}
+{"id": "8s:1691773", "verdict": "ok", "en": ["No one is allowed to come in.", "Nobody is allowed to come in.", "No one may come in.", "No one can come in."]}
+{"id": "lb:2a018c8a-2a17c398", "verdict": "ok", "en": ["First comes Jaff.", "Jaff comes first."]}
+{"id": "8s:f06c6f4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1042a690-10b6c056", "verdict": "ok", "en": ["Maria starts over.", "Maria starts again.", "Maria is starting over.", "Maria begins again."]}
+{"id": "lb:10a3830d-10d0aea5", "verdict": "ok", "en": ["She starts to walk.", "She starts walking.", "She begins to walk.", "She starts to go."]}
+{"id": "lb:2a5cb0db-2a6b5178", "verdict": "ok", "en": ["They start to walk.", "They start walking.", "They begin to walk.", "They start to go."]}
+{"id": "8s:033e6c5", "verdict": "ok", "en": ["He promises that.", "He promises it.", "That he promises."]}
+{"id": "8s:0ae0a28", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2ab25222-2a5b7f16", "verdict": "ok", "en": ["I promise that.", "I promise.", "I promise it."]}
+{"id": "8s:034dc05", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1675713", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32ff8baf7-32d20ae7a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a08602a-2a5b428e", "verdict": "ok", "en": ["How will it be?", "How is it going to be?", "How will it turn out?"]}
+{"id": "8s:16534c8", "verdict": "ok", "en": ["It is bad.", "That is bad."]}
+{"id": "8s:4c3d925", "verdict": "ok", "en": ["Everything is bad."]}
+{"id": "8s:96c6a0a", "verdict": "ok", "en": ["Some quit.", "Some people quit.", "Some stop.", "Some people stop."]}
+{"id": "lb:3278e69e4-32b99dd5d", "verdict": "ok", "en": ["Northern Ireland is a part of Great Britain.", "Northern Ireland is part of Great Britain.", "Northern Ireland is a part of the United Kingdom.", "Northern Ireland is part of the United Kingdom."]}
+{"id": "8s:06911e7", "verdict": "ok", "en": ["Some want to come to Sweden.", "Some people want to come to Sweden."]}
+{"id": "8s:0620d7d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7e2d48b", "verdict": "ok", "en": ["I still do that.", "I still do.", "I still do it."]}
+{"id": "lb:10f4e18b-105b0ba7", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a2f112b-2a6b6f3e", "verdict": "ok", "en": ["They go by bus.", "They take the bus.", "They ride the bus.", "They are going by bus."]}
+{"id": "8s:960738d", "verdict": "ok", "en": ["She goes by bus by herself.", "She takes the bus by herself.", "She takes the bus alone.", "She goes by bus alone."]}
+{"id": "lb:8a0f3af10-8a7375489", "verdict": "ok", "en": ["You can also take a bus here.", "You can also take the bus here.", "You can take a bus here too."]}
+{"id": "8s:3e4319d", "verdict": "ok", "en": ["He decides everything."]}
+{"id": "8s:9647c62", "verdict": "ok", "en": ["She decides herself.", "She decides for herself."]}
+{"id": "8s:0a8e426", "verdict": "ok", "en": ["Who decides?", "Who is in charge?"]}
+{"id": "lb:b1463c114-b17d58b4f", "verdict": "ok", "en": ["Stella is coming too.", "Stella is also coming.", "Stella comes too.", "Stella also comes."]}
+{"id": "8s:0602f2c", "verdict": "ok", "en": ["Assar does that too.", "Assar does too.", "So does Assar.", "Assar also does that."]}
+{"id": "lb:1027ced7-1019e592", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7b6bd12", "verdict": "ok", "en": ["They must wait.", "They have to wait."]}
+{"id": "lb:2a7c418d-2a6bea7e", "verdict": "ok", "en": ["Do you want some?", "Do you want any?", "Would you like some?"]}
+{"id": "lb:2abbe698-2a34a664", "verdict": "ok", "en": ["She wants to know."]}
+{"id": "8s:96c4d97", "verdict": "ok", "en": ["We will see!", "We shall see!"]}
+{"id": "lb:2ad56494-2a4c43ce", "verdict": "ok", "en": ["May I see?", "Can I see?"]}
+{"id": "8s:db0b5e0", "verdict": "ok", "en": ["He is going to continue.", "He will continue."]}
+{"id": "8s:dbcaee0", "verdict": "ok", "en": ["Everyone must sit.", "Everyone has to sit.", "Everybody must sit.", "Everyone must sit down."]}
+{"id": "lb:b12154e7c-b1677a25b", "verdict": "ok", "en": ["Shall we go?", "Should we go?", "Are we going to go?"]}
+{"id": "lb:b1479ebd2-b1bc62365", "verdict": "ok", "en": ["I want to know!"]}
+{"id": "8s:f9781a8", "verdict": "reject", "reason": "unclear or not to imitate"}
+{"id": "lb:b159f5821-b184b083d", "verdict": "ok", "en": ["Do you want some?", "Do you want any?", "Would you like some?"]}
+{"id": "8s:031360e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1cf22cc4-b1a64342d", "verdict": "ok", "en": ["We have to wait.", "We will have to wait.", "We must wait."]}
+{"id": "8s:0600b14", "verdict": "ok", "en": ["Now she is going to quit.", "Now she is going to stop.", "Now she will quit.", "Now she will stop."]}
+{"id": "lb:b1f7f986d-b11d98b4b", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:1023d7d8-106037ef", "verdict": "ok", "en": ["I want to know everything."]}
+{"id": "8s:065fb7c", "verdict": "ok", "en": ["Maybe he is allowed to stay.", "Maybe he gets to stay.", "Perhaps he may stay.", "Maybe he can stay."]}
+{"id": "8s:067f2b7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10371896-10b1a2e6", "verdict": "ok", "en": ["What shall we do?", "What are we going to do?", "What should we do?", "What will we do?"]}
+{"id": "lb:15936250-1540bc1f", "verdict": "ok", "en": ["Do you see anything?", "Do you see something?", "Can you see anything?"]}
+{"id": "8s:7e7a498", "verdict": "reject", "reason": "unclear or not to imitate"}
+{"id": "lb:2a566e2d-2abac271", "verdict": "ok", "en": ["You see for yourself!", "You can see for yourself!", "You see yourself!"]}
+{"id": "lb:2a76874f-2a75f0c7", "verdict": "ok", "en": ["She sees nothing.", "She does not see anything.", "She cannot see anything."]}
+{"id": "8s:85ca95d", "verdict": "ok", "en": ["We start now!", "We are starting now!", "We begin now!"]}
+{"id": "8s:88431da", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2ad0c697-2a2f20de", "verdict": "ok", "en": ["Do you not see?", "Can you not see?"]}
+{"id": "lb:2aebc56e-2ab12ae5", "verdict": "ok", "en": ["What do you see?", "What can you see?"]}
+{"id": "lb:2af844d0-2aa715fd", "verdict": "ok", "en": ["Do you see now?", "Can you see now?"]}
+{"id": "lb:2afc9ba5-2adc82b8", "verdict": "ok", "en": ["What do you say?", "What are you saying?"]}
+{"id": "8s:dbcc152", "verdict": "ok", "en": ["Now he is quitting.", "Now he quits.", "Now he is stopping.", "Now he stops."]}
+{"id": "lb:8a3d619bc-8a5128afc", "verdict": "ok", "en": ["Now she is quitting.", "Now she quits.", "Now she is stopping.", "Now she stops."]}
+{"id": "8s:f0a9806", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1723b2e1-b1a4fdeff", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:030be1d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:030d1c9", "verdict": "ok", "en": ["They quit.", "They stop.", "They are quitting.", "They are stopping."]}
+{"id": "lb:b1a4a800f-b12227ed0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1e2f26ba-b1deb19f8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1029960a-102a434d", "verdict": "ok", "en": ["Why do you say that?", "Why do you say so?", "Why are you saying that?"]}
+{"id": "8s:06a6c5a", "verdict": "ok", "en": ["They have a hard time.", "They are having a hard time.", "They have it hard."]}
+{"id": "lb:1038c255-10c59fc6", "verdict": "ok", "en": ["You can come out."]}
+{"id": "8s:06f1d69", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:103f6661-109c51d7", "verdict": "ok", "en": ["You will see.", "You shall see.", "You will get to see."]}
+{"id": "8s:06f8ee8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10433ed4-10af45f9", "verdict": "ok", "en": ["May I sit here?", "Can I sit here?"]}
+{"id": "8s:0a037eb", "verdict": "ok", "en": ["Maybe we will stay.", "Perhaps we will stay.", "Maybe we are staying.", "Maybe we will remain."]}
+{"id": "lb:104d802f-10bb430a", "verdict": "ok", "en": ["I must say something.", "I have to say something."]}
+{"id": "lb:104decad-10b98631", "verdict": "ok", "en": ["Do you want to come along?", "Do you want to come with us?", "Do you want to come with me?", "Do you want to come?"]}
+{"id": "8s:0a2068a", "verdict": "ok", "en": ["What can we do?"]}
+{"id": "lb:106e7a3f-10753f88", "verdict": "ok", "en": ["We start to walk back.", "We start walking back.", "We begin to walk back.", "We start to go back."]}
+{"id": "8s:0a5fd35", "verdict": "ok", "en": ["We want to do that.", "That is what we want to do.", "We want to do it."]}
+{"id": "8s:0a65df5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a6d506", "verdict": "ok", "en": ["They want to be first."]}
+{"id": "8s:0a6e8dd", "verdict": "ok", "en": ["What should Sweden do?", "What is Sweden going to do?", "What will Sweden do?", "What shall Sweden do?"]}
+{"id": "lb:10aca7ca-1011eb28", "verdict": "ok", "en": ["Lisa starts.", "Lisa begins.", "Lisa is starting.", "Lisa is beginning."]}

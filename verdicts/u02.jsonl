@@ -1,0 +1,130 @@
+{"id": "8s:167c670", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b831db", "verdict": "reject", "reason": "news event or place"}
+{"id": "8s:0610f60", "verdict": "reject", "reason": "news event or place"}
+{"id": "lb:b14a392f4-b16f400a7", "verdict": "reject", "reason": "doubtful Swedish: hög about a person"}
+{"id": "lb:b1fe00538-b1604f501", "verdict": "reject", "reason": "doubtful Swedish: hög about a person"}
+{"id": "lb:32b16d80b-329552d9d", "verdict": "ok", "en": ["She does not think that it is too high.", "She does not think it is too high."]}
+{"id": "8s:0a7358f", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:1078b206-10dd6b8b", "verdict": "ok", "en": ["I am staying here.", "I stay here.", "I will stay here."]}
+{"id": "lb:b11cceff9-b1a7a2026", "verdict": "ok", "en": ["Why are you stopping?", "Why do you stop?", "Why are you staying?", "Why do you stay?"]}
+{"id": "8s:06788c9", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:10d1d93e-108bf9fc", "verdict": "ok", "en": ["I do not want to!"]}
+{"id": "lb:10e27a40-1049947b", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:1087a85a-1084898c", "verdict": "ok", "en": ["Where are we going?"]}
+{"id": "8s:85e01c5", "verdict": "ok", "en": ["We know that.", "That we know."]}
+{"id": "lb:159478cb-15f823e6", "verdict": "ok", "en": ["Where are you going?"]}
+{"id": "lb:b13f8431f-b150c3df8", "verdict": "reject", "reason": "Swedish error: missing comma before name"}
+{"id": "lb:100a52eb-10beee3e", "verdict": "ok", "en": ["I cannot find Ronja.", "I do not find Ronja."]}
+{"id": "lb:15233ea1-15d0128a", "verdict": "ok", "en": ["I cannot find it!", "I do not find it!"]}
+{"id": "lb:10abcbd5-10c6a3f9", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15fe4f11-15608793", "verdict": "ok", "en": ["I am coming along.", "I am coming with you.", "I will come along."]}
+{"id": "8s:03edf5a", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:2ae9001a-2acd624c", "verdict": "ok", "en": ["Inez follows it.", "Inez is following it."]}
+{"id": "lb:b109f2b7c-b1dbbd361", "verdict": "ok", "en": ["Are you coming along?", "Are you coming with me?", "Are you coming with us?", "Are you coming?"]}
+{"id": "8s:7e808fb", "verdict": "ok", "en": ["We are a country.", "We are one country."]}
+{"id": "8s:7b71086", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2aa4d283-2abe4e52", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:f9bcf74", "verdict": "ok", "en": ["Nobody knows why.", "No one knows why."]}
+{"id": "lb:32ab5af34-3276764b6", "verdict": "ok", "en": ["Nobody knows that.", "No one knows that."]}
+{"id": "8s:7ba694e", "verdict": "ok", "en": ["Nobody knows.", "No one knows."]}
+{"id": "8s:7ec0d66", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96dbf5b", "verdict": "ok", "en": ["Only Banksy knows."]}
+{"id": "lb:157834b2-153291b8", "verdict": "ok", "en": ["Can he do that?"]}
+{"id": "lb:2a0eb991-2a0dbcc8", "verdict": "ok", "en": ["She cannot!"]}
+{"id": "lb:2a508005-2a75e621", "verdict": "ok", "en": ["Of course I can."]}
+{"id": "lb:102845c5-10f89210", "verdict": "ok", "en": ["It is done.", "It is ready.", "It is clear.", "It is finished."]}
+{"id": "lb:b10bcb09e-b1cb25f1f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a6f7037-2a61b593", "verdict": "ok", "en": ["When are you leaving?", "When do you leave?", "When are you going?", "When do you go?"]}
+{"id": "8s:13afb14", "verdict": "ok", "en": ["It is not clear when."]}
+{"id": "8s:0a76f65", "verdict": "ok", "en": ["It is not clear when it is coming.", "It is not clear when it will come.", "It is not clear when it comes."]}
+{"id": "8s:06205b2", "verdict": "ok", "en": ["They are going to the USA.", "They go to the USA.", "They are going to the US.", "They are travelling to the USA."]}
+{"id": "8s:c48fb0e", "verdict": "reject", "reason": "news event or place"}
+{"id": "8s:136488a", "verdict": "reject", "reason": "news event or place"}
+{"id": "lb:10ae5ff0-1021fd0c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a03b641-2a469cd0", "verdict": "ok", "en": ["Inez gets it.", "Inez is getting it."]}
+{"id": "8s:7bd1f79", "verdict": "ok", "en": ["Why is it like that?", "Why is that so?", "Why is it so?"]}
+{"id": "8s:16bc393", "verdict": "ok", "en": ["Nobody knows why it is like that.", "No one knows why it is like that.", "Nobody knows why it is so.", "Nobody knows why that is so."]}
+{"id": "lb:2abd5382-2aace8c4", "verdict": "ok", "en": ["Why is she doing this?", "Why does she do this?", "Why is she doing it like this?"]}
+{"id": "lb:1025223b-100a55ee", "verdict": "ok", "en": ["You know that!", "But you know that!", "You know that, after all!"]}
+{"id": "lb:10b3d48d-106b891f", "verdict": "ok", "en": ["That is not possible!", "That does not work!", "It does not work!", "But that is not possible!"]}
+{"id": "lb:2a2944d4-2aab17bf", "verdict": "ok", "en": ["He is standing right there!", "He is standing there!", "But he is standing there!"]}
+{"id": "8s:06c5f0f", "verdict": "reject", "reason": "news event or place"}
+{"id": "lb:8a13aae81-8adab94bc", "verdict": "ok", "en": ["It is next to the Baltic Sea.", "It lies next to the Baltic Sea.", "It is beside the Baltic Sea."]}
+{"id": "8s:0609d2b", "verdict": "ok", "en": ["He is on his way back.", "He is on the way back."]}
+{"id": "8s:3ec7f17", "verdict": "ok", "en": ["They are on their way to Germany.", "They are on the way to Germany."]}
+{"id": "8s:f9366ef", "verdict": "ok", "en": ["She is on her way to the USA.", "She is on the way to the USA.", "She is on her way to the US."]}
+{"id": "8s:96ba29d", "verdict": "reject", "reason": "news event or place"}
+{"id": "8s:857a31c", "verdict": "ok", "en": ["She likes Barbie."]}
+{"id": "8s:c4a01e6", "verdict": "ok", "en": ["Why do you think that?", "Why do you think so?"]}
+{"id": "lb:1059a61b-10914593", "verdict": "reject", "reason": "unnatural out of context"}
+{"id": "8s:0ade003", "verdict": "reject", "reason": "needs context; no natural literal translation"}
+{"id": "lb:2ac61eef-2a9e3d16", "verdict": "ok", "en": ["He is thinking about Alva.", "He thinks about Alva.", "He is thinking of Alva."]}
+{"id": "lb:101c6e79-1060da33", "verdict": "ok", "en": ["Who is he?"]}
+{"id": "lb:103777b6-10db5f5e", "verdict": "ok", "en": ["Who is it?", "Who is that?"]}
+{"id": "lb:10d9804d-108ec571", "verdict": "ok", "en": ["Who are you?"]}
+{"id": "8s:f3056b6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:132619e", "verdict": "ok", "en": ["I do not agree.", "I disagree."]}
+{"id": "lb:10e559ac-108e345c", "verdict": "ok", "en": ["Who is she?"]}
+{"id": "8s:033d829", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:2a03bc5b-2a8b4530", "verdict": "ok", "en": ["Do you want that?", "Do you want to?"]}
+{"id": "lb:2a25eade-2af23ad3", "verdict": "ok", "en": ["They want that.", "That is what they want."]}
+{"id": "lb:2a291659-2ac8e389", "verdict": "ok", "en": ["Inez does not want to."]}
+{"id": "8s:0a7111b", "verdict": "reject", "reason": "political news"}
+{"id": "lb:2a9cfc5d-2a1985f3", "verdict": "ok", "en": ["We are waiting here.", "We wait here.", "We will wait here."]}
+{"id": "8s:0ac98d6", "verdict": "ok", "en": ["They are going to Stockholm."]}
+{"id": "lb:2aa6480f-2a031ed5", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:135d9fb", "verdict": "ok", "en": ["I am not allowed to do that.", "I am not allowed to.", "I may not do that."]}
+{"id": "lb:2ac164b0-2a449bfc", "verdict": "reject", "reason": "ambiguous without context"}
+{"id": "8s:13d6f73", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ae48a20-2a942196", "verdict": "ok", "en": ["We are doing it!", "We do it!", "We will do it!", "Let us do it!"]}
+{"id": "8s:16ef27c", "verdict": "ok", "en": ["We do not agree.", "We disagree."]}
+{"id": "8s:7b40975", "verdict": "ok", "en": ["They want to go to Europe."]}
+{"id": "8s:7e36118", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b118c4861-b14dadbd7", "verdict": "ok", "en": ["We are back."]}
+{"id": "8s:850722b", "verdict": "ok", "en": ["We do not know why."]}
+{"id": "lb:b12ebba82-b1d257c4e", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:8538326", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:b15f91628-b17dcabc6", "verdict": "ok", "en": ["There is nothing here.", "Nothing is here."]}
+{"id": "lb:b1a312271-b17f928d8", "verdict": "ok", "en": ["Are you done?", "Are you finished?", "Are you ready?"]}
+{"id": "lb:b1c210dfa-b17af9ff0", "verdict": "ok", "en": ["How can he?"]}
+{"id": "lb:b1ceca44f-b1e0edac6", "verdict": "ok", "en": ["We can do that.", "We can."]}
+{"id": "lb:b1dee2591-b163c6e06", "verdict": "ok", "en": ["Can you not?"]}
+{"id": "8s:961e93e", "verdict": "ok", "en": ["We do not have that.", "We do not have it."]}
+{"id": "8s:96e8174", "verdict": "ok", "en": ["I do not want that.", "I do not want it."]}
+{"id": "8s:96ea03e", "verdict": "ok", "en": ["We do not want that.", "We do not want it."]}
+{"id": "lb:104e3934-108381c4", "verdict": "ok", "en": ["I just know it.", "I just know that."]}
+{"id": "8s:be3e9fb", "verdict": "ok", "en": ["He is staying.", "He stays.", "He is stopping.", "He stops."]}
+{"id": "lb:106073f0-10b093b2", "verdict": "ok", "en": ["They do not have that.", "They do not have it."]}
+{"id": "8s:bec0a71", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:106e4f48-10a93a40", "verdict": "ok", "en": ["We cannot do that.", "We cannot."]}
+{"id": "lb:10bb3345-10196ce0", "verdict": "ok", "en": ["There is no Elias here."]}
+{"id": "8s:0363c8a", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:10c3738b-109d3da6", "verdict": "ok", "en": ["I can!"]}
+{"id": "8s:03fa80f", "verdict": "ok", "en": ["I agree with that."]}
+{"id": "lb:10d34e91-109d86a9", "verdict": "ok", "en": ["It is only Manuel.", "It is just Manuel."]}
+{"id": "8s:0ad346b", "verdict": "ok", "en": ["Nobody knows how it will go.", "Nobody knows how it is going.", "No one knows how it will go.", "No one knows how it is going."]}
+{"id": "lb:2a01e41f-2a8c6030", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a88bd19-2a78e13e", "verdict": "ok", "en": ["They do not know why."]}
+{"id": "8s:3e0cce8", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:2a8d93db-2aaff28f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aaa90c1-2aafe136", "verdict": "ok", "en": ["Do you think so?"]}
+{"id": "8s:7b53126", "verdict": "ok", "en": ["I agree with that.", "I agree about that."]}
+{"id": "lb:2abc3307-2acf6b75", "verdict": "ok", "en": ["Do you like it?"]}
+{"id": "8s:7b71c43", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "8s:7b87c46", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2ad09c24-2ada2ab8", "verdict": "ok", "en": ["They are just there.", "They just exist there."]}
+{"id": "8s:7bc3bba", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "lb:2ad3e4dd-2a75ad3e", "verdict": "ok", "en": ["Does she want to?"]}
+{"id": "lb:2af9a421-2ac0ee26", "verdict": "ok", "en": ["They walk and walk.", "They are walking and walking."]}
+{"id": "8s:7beb820", "verdict": "ok", "en": ["Nobody knows who Banksy is.", "No one knows who Banksy is."]}
+{"id": "lb:32c17ceeb-329bc4d98", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e30312", "verdict": "reject", "reason": "news person or organisation"}
+{"id": "8s:7e5e04f", "verdict": "ok", "en": ["Nobody knows who Banksy is.", "No one knows who Banksy is."]}
+{"id": "lb:b10538588-b15ccefed", "verdict": "ok", "en": ["You are thinking about Pia.", "You think about Pia.", "You are thinking of Pia."]}
+{"id": "8s:7e61805", "verdict": "ok", "en": ["It is not clear why."]}
+{"id": "lb:b112f4231-b1476c71d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:853a771", "verdict": "ok", "en": ["Nobody knows if it is possible.", "Nobody knows if it works.", "Nobody knows whether it is possible.", "No one knows if it is possible.", "Nobody knows if it will work."]}
+{"id": "lb:b113489f7-b1f527e25", "verdict": "ok", "en": ["I am thinking about Pia.", "I think about Pia.", "I am thinking of Pia."]}
+{"id": "lb:b1373f0b3-b1143fcaa", "verdict": "ok", "en": ["Of course you may.", "Of course you are allowed to.", "Of course you can."]}
+{"id": "8s:85c17f3", "verdict": "ok", "en": ["Nobody knows who she is.", "No one knows who she is."]}
+{"id": "lb:b13ed9735-b10327da6", "verdict": "ok", "en": ["I cannot do that.", "I cannot."]}

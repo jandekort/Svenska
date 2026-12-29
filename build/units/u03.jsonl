@@ -1,0 +1,100 @@
+{"id": "lb:108762d0-10a39393", "unit": 3, "sv": "Hon kan allt.", "en": ["She knows everything.", "She can do everything."], "source": "LäSBarT", "targets": ["all/x"]}
+{"id": "lb:10b935e5-104668e8", "unit": 3, "sv": "Hon har allt.", "en": ["She has everything."], "source": "LäSBarT", "targets": ["all/x"]}
+{"id": "8s:13d0b5b", "unit": 3, "sv": "Alla vet det.", "en": ["Everyone knows that.", "Everybody knows that.", "Everyone knows it."], "source": "8 Sidor", "targets": ["all/x"]}
+{"id": "8s:03ba708", "unit": 3, "sv": "Här är några.", "en": ["Here are some.", "Here are a few."], "source": "8 Sidor", "targets": ["någon/x"]}
+{"id": "8s:1375835", "unit": 3, "sv": "Några kommer till Sverige.", "en": ["Some come to Sweden.", "Some are coming to Sweden."], "source": "8 Sidor", "targets": ["någon/x"]}
+{"id": "8s:727c1fd", "unit": 3, "sv": "De hjälper inte någon.", "en": ["They do not help anyone.", "They are not helping anyone.", "They do not help anybody."], "source": "8 Sidor", "targets": ["hjälpa/vb", "någon/x"]}
+{"id": "8s:06f0c70", "unit": 3, "sv": "De gör ingenting.", "en": ["They do nothing.", "They are doing nothing.", "They are not doing anything."], "source": "8 Sidor", "targets": ["ingenting/x"]}
+{"id": "8s:0a3c324", "unit": 3, "sv": "Vi har ingenting.", "en": ["We have nothing.", "We do not have anything."], "source": "8 Sidor", "targets": ["ingenting/x"]}
+{"id": "lb:1560173c-1526d7f3", "unit": 3, "sv": "Kan du ingenting?", "en": ["Do you know nothing?", "Don't you know anything?", "Can you do nothing?"], "source": "LäSBarT", "targets": ["ingenting/x"]}
+{"id": "lb:10c7f54b-10a660bc", "unit": 3, "sv": "Nu fattar jag.", "en": ["Now I understand.", "Now I get it."], "source": "LäSBarT", "targets": ["fatta/vb", "nu/x"]}
+{"id": "lb:10db21ed-10f631f6", "unit": 3, "sv": "Han fattar inget.", "en": ["He understands nothing.", "He does not understand anything.", "He does not get anything."], "source": "LäSBarT", "targets": ["fatta/vb"]}
+{"id": "lb:1008102f-10722aef", "unit": 3, "sv": "Hjälper ni till?", "en": ["Are you helping out?", "Do you help out?", "Are you helping?"], "source": "LäSBarT", "targets": ["hjälpa/vb", "ni/x"]}
+{"id": "lb:15f63844-1532cfb9", "unit": 3, "sv": "Vad gör ni?", "en": ["What are you doing?", "What do you do?"], "source": "LäSBarT", "targets": ["ni/x", "vad/x"]}
+{"id": "lb:2a8fd4d3-2abe755d", "unit": 3, "sv": "Vad tycker ni?", "en": ["What do you think?"], "source": "LäSBarT", "targets": ["ni/x", "vad/x"]}
+{"id": "lb:10dcbd5a-10463671", "unit": 3, "sv": "Var är du?", "en": ["Where are you?"], "source": "LäSBarT", "targets": ["var/x"]}
+{"id": "lb:15b3416f-15b57329", "unit": 3, "sv": "Var är Hugo?", "en": ["Where is Hugo?"], "source": "LäSBarT", "targets": ["var/x"]}
+{"id": "lb:8a087f040-8a2446659", "unit": 3, "sv": "Var är han?", "en": ["Where is he?"], "source": "LäSBarT", "targets": ["var/x"]}
+{"id": "8s:034ae1b", "unit": 3, "sv": "Vad är EU?", "en": ["What is the EU?", "What is EU?"], "source": "8 Sidor", "targets": ["vad/x"]}
+{"id": "lb:2a0e4246-2aebbec1", "unit": 3, "sv": "Vad är det då?", "en": ["What is it then?", "What is that then?"], "source": "LäSBarT", "targets": ["då/x", "vad/x"]}
+{"id": "lb:10553bfd-103d0578", "unit": 3, "sv": "Nu kommer det.", "en": ["Now it is coming.", "Now it comes.", "Here it comes."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "lb:10e38463-10c0df6f", "unit": 3, "sv": "Nu kommer han!", "en": ["Now he is coming!", "Here he comes!", "Now he comes!"], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "8s:0a094b9", "unit": 3, "sv": "De är på sjukhus.", "en": ["They are in hospital.", "They are in the hospital.", "They are at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "8s:7bdaaad", "unit": 3, "sv": "Han är på sjukhus.", "en": ["He is in hospital.", "He is in the hospital.", "He is at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "8s:7ef0adb", "unit": 3, "sv": "Hon är på sjukhus.", "en": ["She is in hospital.", "She is in the hospital.", "She is at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "lb:2ad22736-2ac1404c", "unit": 3, "sv": "De måste ut!", "en": ["They have to get out!", "They must get out!", "They have to go out!"], "source": "LäSBarT", "targets": ["måste/vb", "ut/x"]}
+{"id": "8s:7b0a8c9", "unit": 3, "sv": "Många gör det.", "en": ["Many do that.", "Many people do that.", "Many do it."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "8s:7b47fdf", "unit": 3, "sv": "Många är med.", "en": ["Many are taking part.", "Many people are taking part.", "Many are joining in."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "8s:85970d2", "unit": 3, "sv": "Det är många.", "en": ["There are many.", "They are many."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "lb:106629fb-1087e604", "unit": 3, "sv": "Jag heter Oliver.", "en": ["My name is Oliver.", "I am called Oliver."], "source": "LäSBarT", "targets": ["heta/vb"]}
+{"id": "lb:157d19a1-15ddfdf2", "unit": 3, "sv": "Är du inte klok?", "en": ["Are you out of your mind?", "Are you crazy?"], "source": "LäSBarT", "targets": ["klok/av"]}
+{"id": "lb:32d576d23-328bfa52b", "unit": 3, "sv": "Det är inte klokt.", "en": ["That is crazy.", "It is crazy.", "That is not wise.", "It is not wise."], "source": "LäSBarT", "targets": ["klok/av"]}
+{"id": "lb:2ad9243c-2ab117bd", "unit": 3, "sv": "Han vet inte riktigt.", "en": ["He does not really know.", "He does not quite know."], "source": "LäSBarT", "targets": ["riktig/av"]}
+{"id": "8s:f9b3274", "unit": 3, "sv": "Ingen vet riktigt varför.", "en": ["No one really knows why.", "Nobody really knows why.", "No one quite knows why."], "source": "8 Sidor", "targets": ["riktig/av"]}
+{"id": "lb:108ba7df-10a48bd4", "unit": 3, "sv": "Var är de andra?", "en": ["Where are the others?"], "source": "LäSBarT", "targets": ["annan/x", "var/x"]}
+{"id": "lb:2a287609-2acfe040", "unit": 3, "sv": "Det är andra där.", "en": ["There are others there.", "There are other people there."], "source": "LäSBarT", "targets": ["annan/x"]}
+{"id": "lb:b11552d68-b1f247d77", "unit": 3, "sv": "Jag kan ingenting själv.", "en": ["I cannot do anything myself.", "I can do nothing myself.", "I cannot do anything by myself."], "source": "LäSBarT", "targets": ["ingenting/x", "själv/x"]}
+{"id": "lb:b17b56632-b14f339db", "unit": 3, "sv": "Jag gör det själv.", "en": ["I do it myself.", "I am doing it myself.", "I will do it myself."], "source": "LäSBarT", "targets": ["själv/x"]}
+{"id": "lb:1590d5ff-1558156e", "unit": 3, "sv": "Den kanske hjälper.", "en": ["Maybe it helps.", "It might help.", "Perhaps it helps."], "source": "LäSBarT", "targets": ["hjälpa/vb", "kanske/x"]}
+{"id": "lb:2a3a3454-2aaa1bf7", "unit": 3, "sv": "Det kanske går?", "en": ["Maybe it works?", "Maybe it is possible?", "Perhaps it works?"], "source": "LäSBarT", "targets": ["kanske/x"]}
+{"id": "lb:b15777f66-b10328b0a", "unit": 3, "sv": "Kanske många vet.", "en": ["Maybe many know.", "Perhaps many know.", "Maybe many people know."], "source": "LäSBarT", "targets": ["kanske/x", "mången/x"]}
+{"id": "lb:10445c5e-10a33de5", "unit": 3, "sv": "Vem är det egentligen?", "en": ["Who is it really?", "Who is it actually?", "Who is that really?"], "source": "LäSBarT", "targets": ["egentligen/x"]}
+{"id": "lb:b14df665e-b1c138358", "unit": 3, "sv": "Jag heter egentligen Mirjam.", "en": ["My name is actually Mirjam.", "I am actually called Mirjam.", "My name is really Mirjam."], "source": "LäSBarT", "targets": ["egentligen/x", "heta/vb"]}
+{"id": "lb:b1cd47309-b13d123e9", "unit": 3, "sv": "Vad vill du egentligen?", "en": ["What do you actually want?", "What do you really want?"], "source": "LäSBarT", "targets": ["egentligen/x", "vad/x"]}
+{"id": "lb:1003a5f7-1019f1f3", "unit": 3, "sv": "Ingen är hemma.", "en": ["No one is home.", "Nobody is home.", "No one is at home."], "source": "LäSBarT", "targets": ["hemma/x"]}
+{"id": "lb:10cc5159-1056bbfd", "unit": 3, "sv": "Är du hemma?", "en": ["Are you home?", "Are you at home?"], "source": "LäSBarT", "targets": ["hemma/x"]}
+{"id": "lb:2ab44592-2a2239ef", "unit": 3, "sv": "Är Love hemma?", "en": ["Is Love home?", "Is Love at home?"], "source": "LäSBarT", "targets": ["hemma/x"]}
+{"id": "lb:155cb96c-15f7f72c", "unit": 3, "sv": "Ska du ut?", "en": ["Are you going out?"], "source": "LäSBarT", "targets": ["ut/x"]}
+{"id": "lb:15c4a821-15617cc1", "unit": 3, "sv": "Jag ska ut.", "en": ["I am going out."], "source": "LäSBarT", "targets": ["ut/x"]}
+{"id": "8s:7ea3ffe", "unit": 3, "sv": "De är kvar.", "en": ["They are still there.", "They are still here.", "They remain."], "source": "8 Sidor", "targets": ["kvar/x"]}
+{"id": "8s:cccfa72", "unit": 3, "sv": "De stannar kvar.", "en": ["They stay.", "They are staying.", "They stay behind."], "source": "8 Sidor", "targets": ["kvar/x"]}
+{"id": "lb:2a2cf0af-2ace39d4", "unit": 3, "sv": "Han är borta.", "en": ["He is gone.", "He is away."], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "lb:2aa116be-2a6bc095", "unit": 3, "sv": "Det är borta!", "en": ["It is gone!", "That is gone!"], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "lb:1062a335-109fea8a", "unit": 3, "sv": "Menar du det?", "en": ["Do you mean it?", "Do you mean that?"], "source": "LäSBarT", "targets": ["mena/vb"]}
+{"id": "lb:1090427d-1050d47d", "unit": 3, "sv": "Vad menar du?", "en": ["What do you mean?"], "source": "LäSBarT", "targets": ["mena/vb", "vad/x"]}
+{"id": "lb:b132eaa1e-b10f908cd", "unit": 3, "sv": "Vad menar han?", "en": ["What does he mean?"], "source": "LäSBarT", "targets": ["mena/vb", "vad/x"]}
+{"id": "lb:1074f5ee-108557ee", "unit": 3, "sv": "Sitter du här?", "en": ["Are you sitting here?", "Do you sit here?"], "source": "LäSBarT", "targets": ["sitta/vb"]}
+{"id": "lb:2a192225-2a7d1aae", "unit": 3, "sv": "Här sitter Alva.", "en": ["Alva is sitting here.", "Alva sits here.", "Here sits Alva."], "source": "LäSBarT", "targets": ["sitta/vb"]}
+{"id": "lb:2a64cb31-2aa8b203", "unit": 3, "sv": "Där sitter Stina.", "en": ["Stina is sitting there.", "Stina sits there.", "There sits Stina."], "source": "LäSBarT", "targets": ["sitta/vb"]}
+{"id": "lb:1033401a-10469b5b", "unit": 3, "sv": "Där under ligger det.", "en": ["It is under there.", "It is lying under there.", "It lies under there."], "source": "LäSBarT", "targets": ["under/x"]}
+{"id": "lb:1021e21e-10ec05fe", "unit": 3, "sv": "Vad står på?", "en": ["What is going on?", "What is happening?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:102ed7df-10099498", "unit": 3, "sv": "Vad gör hon?", "en": ["What is she doing?", "What does she do?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:1049601b-10deeccd", "unit": 3, "sv": "Vad är det?", "en": ["What is it?", "What is that?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:104bc15a-101770f9", "unit": 3, "sv": "Vad vill du?", "en": ["What do you want?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:10ad2a27-1041186d", "unit": 3, "sv": "Vad heter du?", "en": ["What is your name?", "What are you called?"], "source": "LäSBarT", "targets": ["heta/vb", "vad/x"]}
+{"id": "8s:0a6a76b", "unit": 3, "sv": "Vem gör vad?", "en": ["Who does what?", "Who is doing what?"], "source": "8 Sidor", "targets": ["vad/x"]}
+{"id": "lb:10e8acad-108ce3a5", "unit": 3, "sv": "Vad vill han?", "en": ["What does he want?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:10eb5aec-10f36482", "unit": 3, "sv": "Nu kommer Lisa.", "en": ["Now Lisa is coming.", "Here comes Lisa.", "Now Lisa comes."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "lb:153fbfe8-1571741f", "unit": 3, "sv": "Han heter Erik.", "en": ["His name is Erik.", "He is called Erik."], "source": "LäSBarT", "targets": ["heta/vb"]}
+{"id": "lb:154b777c-15e6225d", "unit": 3, "sv": "Vet du vad!", "en": ["You know what!", "Do you know what!"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:159e8ded-15d609f1", "unit": 3, "sv": "Fattar du inte?", "en": ["Don't you understand?", "Do you not understand?", "Don't you get it?"], "source": "LäSBarT", "targets": ["fatta/vb"]}
+{"id": "8s:7ed77bc", "unit": 3, "sv": "Jag gör allt.", "en": ["I do everything.", "I am doing everything."], "source": "8 Sidor", "targets": ["all/x"]}
+{"id": "lb:15e03525-15a3789e", "unit": 3, "sv": "Vad gör du?", "en": ["What are you doing?", "What do you do?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "8s:9641166", "unit": 3, "sv": "Nu vet vi.", "en": ["Now we know."], "source": "8 Sidor", "targets": ["nu/x"]}
+{"id": "lb:2a2c8bc1-2a33e535", "unit": 3, "sv": "Inez fattar ingenting.", "en": ["Inez understands nothing.", "Inez does not understand anything.", "Inez does not get anything."], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
+{"id": "lb:2a37a8ae-2acb65d1", "unit": 3, "sv": "Nu vet hon!", "en": ["Now she knows!"], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "8s:dbe2324", "unit": 3, "sv": "Vi håller ut.", "en": ["We are holding out.", "We hold out.", "We are holding on."], "source": "8 Sidor", "targets": ["ut/x"]}
+{"id": "lb:2a719dd3-2a00bc91", "unit": 3, "sv": "Det fattar jag.", "en": ["I understand that.", "I get that.", "That I understand."], "source": "LäSBarT", "targets": ["fatta/vb"]}
+{"id": "lb:2a8feb44-2a38c873", "unit": 3, "sv": "Jag fattar ingenting.", "en": ["I understand nothing.", "I do not understand anything.", "I do not get anything."], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
+{"id": "8s:f98cb9f", "unit": 3, "sv": "Hon heter Elsa.", "en": ["Her name is Elsa.", "She is called Elsa."], "source": "8 Sidor", "targets": ["heta/vb"]}
+{"id": "lb:2addb0fd-2a30b611", "unit": 3, "sv": "Love heter jag.", "en": ["My name is Love.", "Love is my name.", "I am called Love."], "source": "LäSBarT", "targets": ["heta/vb"]}
+{"id": "lb:2afc8fce-2abb1c65", "unit": 3, "sv": "Vart ska ni?", "en": ["Where are you going?"], "source": "LäSBarT", "targets": ["ni/x"]}
+{"id": "lb:326317a41-32a2f655a", "unit": 3, "sv": "Det vet alla.", "en": ["Everyone knows that.", "Everybody knows that.", "Everyone knows it."], "source": "LäSBarT", "targets": ["all/x"]}
+{"id": "lb:8a3a4b1ba-8a14ee6fc", "unit": 3, "sv": "Vad gör EU?", "en": ["What does the EU do?", "What is the EU doing?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:b10122095-b12e06544", "unit": 3, "sv": "Nu går vi.", "en": ["We are going now.", "Now we are going.", "We are leaving now."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "8s:0688e97", "unit": 3, "sv": "Nu är hon tillbaka.", "en": ["Now she is back.", "She is back now."], "source": "8 Sidor", "targets": ["nu/x"]}
+{"id": "lb:b127c7aa7-b1f5285e9", "unit": 3, "sv": "Vad tycker du?", "en": ["What do you think?"], "source": "LäSBarT", "targets": ["vad/x"]}
+{"id": "lb:b12b19506-b10f1fb0c", "unit": 3, "sv": "Var är ni?", "en": ["Where are you?"], "source": "LäSBarT", "targets": ["ni/x", "var/x"]}
+{"id": "8s:0a4cc96", "unit": 3, "sv": "Varför tycker ni det?", "en": ["Why do you think that?", "Why do you think so?"], "source": "8 Sidor", "targets": ["ni/x"]}
+{"id": "lb:b12c088b4-b1e2dc54f", "unit": 3, "sv": "Det hjälper inte.", "en": ["It does not help.", "That does not help.", "It is not helping."], "source": "LäSBarT", "targets": ["hjälpa/vb"]}
+{"id": "lb:b1327f8e1-b18e51021", "unit": 3, "sv": "Det är allt.", "en": ["That is all.", "That is everything.", "It is all."], "source": "LäSBarT", "targets": ["all/x"]}
+{"id": "lb:b13ebb610-b1284fdf4", "unit": 3, "sv": "Staffan är borta.", "en": ["Staffan is gone.", "Staffan is away."], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "lb:b1481d349-b1780735f", "unit": 3, "sv": "Hur menar du?", "en": ["What do you mean?", "How do you mean?"], "source": "LäSBarT", "targets": ["mena/vb"]}
+{"id": "8s:0af388a", "unit": 3, "sv": "Alla vet inte det.", "en": ["Not everyone knows that.", "Not everybody knows that.", "Everyone does not know that."], "source": "8 Sidor", "targets": ["all/x"]}
+{"id": "lb:b155cb3e5-b1d1de264", "unit": 3, "sv": "Jag är hemma!", "en": ["I am home!", "I am at home!"], "source": "LäSBarT", "targets": ["hemma/x"]}
+{"id": "8s:0af9bb8", "unit": 3, "sv": "Nu är de tillbaka.", "en": ["Now they are back.", "They are back now."], "source": "8 Sidor", "targets": ["nu/x"]}
+{"id": "lb:b157c5c27-b1ee9867f", "unit": 3, "sv": "Vad heter han?", "en": ["What is his name?", "What is he called?"], "source": "LäSBarT", "targets": ["heta/vb", "vad/x"]}
+{"id": "lb:b15c45a76-b1af658b7", "unit": 3, "sv": "Är du kvar?", "en": ["Are you still there?", "Are you still here?"], "source": "LäSBarT", "targets": ["kvar/x"]}
+{"id": "lb:b163a7239-b19ea9707", "unit": 3, "sv": "Var ligger det?", "en": ["Where is it?", "Where is it located?", "Where does it lie?"], "source": "LäSBarT", "targets": ["var/x"]}
+{"id": "lb:b1684cd05-b17be0b83", "unit": 3, "sv": "Nu vet jag.", "en": ["Now I know."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "lb:b172b52c2-b19f1e5d1", "unit": 3, "sv": "Var är hon?", "en": ["Where is she?"], "source": "LäSBarT", "targets": ["var/x"]}

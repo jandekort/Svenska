@@ -1,0 +1,130 @@
+{"id": "8s:131b183", "verdict": "reject", "reason": "specific organisation"}
+{"id": "lb:2ad0d680-2a05f96f", "verdict": "ok", "en": ["Do you think so?", "Do you believe that?", "Do you think that?"]}
+{"id": "8s:7e90aa1", "verdict": "ok", "en": ["Many people think so.", "Many think so.", "Many people believe that."]}
+{"id": "8s:cc7d9b4", "verdict": "ok", "en": ["I wonder why.", "I am wondering why."]}
+{"id": "8s:f3f6e2d", "verdict": "ok", "en": ["We also wonder why.", "We wonder why too.", "We are also wondering why."]}
+{"id": "lb:b1b961d53-b1623fcf2", "verdict": "ok", "en": ["Why do you wonder that?", "Why are you wondering that?", "Why do you wonder about that?"]}
+{"id": "lb:2a6a1cd7-2a2951e6", "verdict": "ok", "en": ["Is it big?", "Is it large?", "Is that big?"]}
+{"id": "8s:ccf9354", "verdict": "ok", "en": ["It is big.", "It is large.", "That is big."]}
+{"id": "lb:b1167d9e0-b1d5570f2", "verdict": "ok", "en": ["It is too big.", "It is too large.", "That is too big."]}
+{"id": "8s:4cb650a", "verdict": "ok", "en": ["It will be good.", "It will be fine.", "That will be good."]}
+{"id": "lb:2a4c69a8-2a3f5388", "verdict": "ok", "en": ["It is going well.", "It goes well.", "That is fine."]}
+{"id": "lb:32b24a7c1-3281f704c", "verdict": "ok", "en": ["It is good.", "That is good."]}
+{"id": "8s:f9149a2", "verdict": "ok", "en": ["Almost no one flies.", "Almost nobody flies.", "Almost no one is flying."]}
+{"id": "lb:2a2e0bd2-2a1daae9", "verdict": "ok", "en": ["She knows almost everything.", "She can do almost everything."]}
+{"id": "lb:32a202e83-3292099d6", "verdict": "ok", "en": ["He decides almost everything."]}
+{"id": "8s:72d9e57", "verdict": "ok", "en": ["Anything can happen.", "Everything can happen."]}
+{"id": "lb:2a75c318-2a99ffb1", "verdict": "ok", "en": ["What is happening here?", "What happens here?", "What is going on here?"]}
+{"id": "8s:7e81da3", "verdict": "ok", "en": ["Nothing happens.", "Nothing is happening."]}
+{"id": "8s:06e4dd6", "verdict": "reject", "reason": "ambiguous: sticka (knit or leave)"}
+{"id": "lb:2a1c0b39-2a13bbde", "verdict": "ok", "en": ["Love usually sits there.", "That is where Love usually sits."]}
+{"id": "8s:3e86db7", "verdict": "ok", "en": ["We usually say that.", "That is what we usually say."]}
+{"id": "8s:4cf7c88", "verdict": "ok", "en": ["That is wrong.", "It is wrong."]}
+{"id": "lb:2a4e0d5f-2a849e51", "verdict": "ok", "en": ["Everything is wrong."]}
+{"id": "8s:063cce4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b130ee4ea-b18002d55", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:a4913de", "verdict": "ok", "en": ["Nothing is finished yet.", "Nothing is settled yet.", "Nothing is done yet."]}
+{"id": "lb:b19ac7c6e-b1b1f5b0d", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:1025cea7-108b71fe", "verdict": "ok", "en": ["Lisa is right."]}
+{"id": "lb:2a29b539-2af79f83", "verdict": "ok", "en": ["She is right."]}
+{"id": "lb:2ac57383-2a1b79e3", "verdict": "ok", "en": ["Can Lina be right?", "Could Lina be right?"]}
+{"id": "lb:2a3b923e-2a03acdd", "verdict": "ok", "en": ["I am free."]}
+{"id": "8s:477391e", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:46fcddf", "verdict": "ok", "en": ["They are still free."]}
+{"id": "8s:16349bb", "verdict": "ok", "en": ["They have to stand up.", "They must stand up."]}
+{"id": "lb:2a7d3251-2a962d73", "verdict": "ok", "en": ["He picks it up.", "He is picking it up.", "He takes it up."]}
+{"id": "lb:2a706016-2adff08d", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:106cbc4b-10ca993a", "verdict": "ok", "en": ["It is not needed!", "That is not needed!", "That is not necessary!"]}
+{"id": "8s:161acdd", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b3e54a", "verdict": "ok", "en": ["They are needed now."]}
+{"id": "8s:7ba623a", "verdict": "ok", "en": ["It changes nothing.", "It does not change anything.", "That changes nothing."]}
+{"id": "8s:0a69241", "verdict": "ok", "en": ["We want to change that.", "We want to change it."]}
+{"id": "8s:1320aca", "verdict": "ok", "en": ["He wants to change a lot.", "He wants to change many things."]}
+{"id": "lb:15a5184f-15dd199e", "verdict": "ok", "en": ["We have to try!", "We must try!"]}
+{"id": "8s:7e24d0e", "verdict": "ok", "en": ["Elliott tries to help.", "Elliott is trying to help.", "Elliott tries to help out."]}
+{"id": "lb:b1548fa46-b1e5b2971", "verdict": "ok", "en": ["Mirran tries.", "Mirran is trying."]}
+{"id": "8s:061f067", "verdict": "ok", "en": ["That sounds like a lot.", "It sounds like a lot."]}
+{"id": "lb:b155b5eb6-b13620fe2", "verdict": "ok", "en": ["Can we not leave it alone?", "Can we not let it be?", "Can we not refrain from that?"]}
+{"id": "lb:2a8a5ed4-2adab655", "verdict": "ok", "en": ["He tries not to think about it.", "He is trying not to think about it."]}
+{"id": "lb:2a80bf45-2aee8482", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c0145f", "verdict": "ok", "en": ["He is not like that."]}
+{"id": "8s:4cea057", "verdict": "ok", "en": ["Such things continue to happen.", "Such things keep happening.", "Things like that keep happening."]}
+{"id": "8s:1346660", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:b1fac4f4e-b16d71f6e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10455373-1003237a", "verdict": "ok", "en": ["May I or may I not?", "Am I allowed or am I not?", "Can I or can I not?"]}
+{"id": "8s:066a710", "verdict": "ok", "en": ["Many people go by train.", "Many go by train.", "Many people take the train."]}
+{"id": "8s:cc1066c", "verdict": "ok", "en": ["We want more people to go by train.", "We want more people to take the train."]}
+{"id": "8s:dbae6fb", "verdict": "ok", "en": ["Many people do not want to go by bus or train.", "Many do not want to go by bus or train.", "Many people do not want to take the bus or the train."]}
+{"id": "8s:03821bc", "verdict": "ok", "en": ["He gets care.", "He is getting care.", "He receives care."]}
+{"id": "8s:13d38ba", "verdict": "ok", "en": ["They will get care.", "They are going to get care.", "They will receive care."]}
+{"id": "8s:f9f2c06", "verdict": "ok", "en": ["Other care has to wait.", "Other care will have to wait."]}
+{"id": "8s:0aac3d3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a83d9192-8a573f8ee", "verdict": "ok", "en": ["What does that mean?", "What does it mean?"]}
+{"id": "8s:7bdd43c", "verdict": "reject", "reason": "Swedish error"}
+{"id": "lb:b18c6d711-b1ba23cdb", "verdict": "ok", "en": ["It is Staffan, of course.", "That is Staffan, of course."]}
+{"id": "8s:be09f33", "verdict": "ok", "en": ["That is not possible, of course.", "Of course that is not possible.", "That does not work, of course."]}
+{"id": "lb:b1b0e925e-b15503f2c", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:103e2876-10c4f6f5", "verdict": "ok", "en": ["I have to go.", "I have to leave.", "I must go."]}
+{"id": "lb:b1f5bd857-b105b76db", "verdict": "ok", "en": ["Shall we go?", "Shall we leave?", "Should we go?"]}
+{"id": "lb:b1ea927f9-b1f82b898", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b14af95d2-b1d0fb33d", "verdict": "ok", "en": ["I am coming at once!", "I am coming right away!", "I will come at once!"]}
+{"id": "lb:10277505-10ab344a", "verdict": "ok", "en": ["Maybe another time, I think.", "Perhaps another time, I think."]}
+{"id": "8s:8567fc2", "verdict": "ok", "en": ["It lies between Kiruna and Gällivare.", "It is between Kiruna and Gällivare.", "It is located between Kiruna and Gällivare."]}
+{"id": "lb:32f5b884f-327d7ecee", "verdict": "ok", "en": ["She knows a lot.", "She can do a lot."]}
+{"id": "8s:857177c", "verdict": "ok", "en": ["That is not enough.", "It is not enough."]}
+{"id": "lb:b1ca99235-b125e9587", "verdict": "ok", "en": ["That is enough now.", "Now that is enough.", "It is enough now."]}
+{"id": "8s:06bbafb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:104a3f4c-10559308", "verdict": "ok", "en": ["I will have to check.", "I have to check."]}
+{"id": "8s:7ed7a75", "verdict": "ok", "en": ["I am checking.", "I will check.", "I check."]}
+{"id": "lb:b15211d45-b164df27f", "verdict": "reject", "reason": "colloquial ellipsis"}
+{"id": "lb:2acd6597-2a1cc5ae", "verdict": "ok", "en": ["Nothing is needed."]}
+{"id": "lb:329881f6f-328c3debd", "verdict": "ok", "en": ["It may be needed.", "It can be needed.", "That may be needed."]}
+{"id": "8s:96fa801", "verdict": "ok", "en": ["The EU decides a lot.", "EU decides a lot."]}
+{"id": "8s:be5f2cc", "verdict": "ok", "en": ["What happens now?", "What is happening now?"]}
+{"id": "8s:beef8ca", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:b113d68ac-b1d63bc4b", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b13914cb2-b121fbba1", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b1a46d6c5-b135606b7", "verdict": "ok", "en": ["I think so.", "I believe so.", "I believe that."]}
+{"id": "8s:db656fe", "verdict": "ok", "en": ["What is good?"]}
+{"id": "lb:b1c4b669c-b1025fdf7", "verdict": "ok", "en": ["What do you think?", "What do you believe?"]}
+{"id": "8s:0300c00", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:b1dd2b5fe-b1285deec", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:064e15e", "verdict": "ok", "en": ["I want to believe that.", "I want to think so."]}
+{"id": "lb:1030ecdb-10ba5632", "verdict": "ok", "en": ["We are leaving.", "We leave.", "We are off."]}
+{"id": "lb:108cd198-109009db", "verdict": "ok", "en": ["Do you think so?", "Do you think?"]}
+{"id": "lb:10fab811-10bb24f9", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:15864793-15ff6595", "verdict": "ok", "en": ["It looks good.", "That looks good."]}
+{"id": "lb:2a147265-2a68e4ab", "verdict": "reject", "reason": "Swedish error"}
+{"id": "lb:2a352a7f-2a18427a", "verdict": "ok", "en": ["I do not think so.", "I do not believe that."]}
+{"id": "lb:2ad951aa-2ab204b9", "verdict": "ok", "en": ["Alva thinks so too.", "Alva also thinks so.", "Alva believes that too."]}
+{"id": "8s:7208f7f", "verdict": "ok", "en": ["He usually does that.", "He usually does."]}
+{"id": "lb:3204cf9fa-3276a52c5", "verdict": "ok", "en": ["It will be very difficult.", "It will be very hard.", "It is going to be very difficult."]}
+{"id": "8s:7b054a5", "verdict": "ok", "en": ["A lot will happen.", "A lot is going to happen.", "Much will happen."]}
+{"id": "lb:322019bd6-32f135041", "verdict": "ok", "en": ["He will be needed.", "He is going to be needed."]}
+{"id": "lb:32acfaa8d-32267d0c9", "verdict": "ok", "en": ["It is very good.", "That is very good."]}
+{"id": "lb:32d3f6a7f-324277cdc", "verdict": "ok", "en": ["He is still free."]}
+{"id": "lb:32d57a416-32c5688ac", "verdict": "ok", "en": ["Everything looks good.", "Everything looks fine."]}
+{"id": "8s:7ec0e75", "verdict": "ok", "en": ["They are not free."]}
+{"id": "lb:8aa99004d-8afb2589d", "verdict": "ok", "en": ["It is not good.", "That is not good."]}
+{"id": "lb:b10563ff9-b10649c6d", "verdict": "ok", "en": ["That is enough.", "It is enough."]}
+{"id": "8s:852ab8f", "verdict": "ok", "en": ["Almost everyone thinks so.", "Almost everybody thinks so.", "Almost everyone believes that."]}
+{"id": "lb:b13f750e2-b11dd6e38", "verdict": "ok", "en": ["Something has to happen now.", "Something must happen now."]}
+{"id": "8s:85cde1f", "verdict": "ok", "en": ["Now he is free.", "He is free now."]}
+{"id": "lb:b145681d1-b156ab88a", "verdict": "ok", "en": ["They usually do that.", "They usually do."]}
+{"id": "8s:96871c6", "verdict": "reject", "reason": "ambiguous"}
+{"id": "lb:b159a255e-b1aead3d6", "verdict": "ok", "en": ["Good, then we know."]}
+{"id": "8s:96e6678", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:b1695b77a-b113349bc", "verdict": "ok", "en": ["It is almost not possible.", "It is almost impossible.", "It almost does not work."]}
+{"id": "lb:b18987c8e-b1e46a5fa", "verdict": "ok", "en": ["You are right, Tess."]}
+{"id": "8s:a45a63d", "verdict": "ok", "en": ["Now she is free.", "She is free now."]}
+{"id": "lb:b18dea09a-b12f54b18", "verdict": "ok", "en": ["What should she believe?", "What should she think?", "What is she supposed to believe?"]}
+{"id": "8s:a497386", "verdict": "ok", "en": ["That is not enough now.", "It is not enough now."]}
+{"id": "lb:b1962789f-b1cb36f4f", "verdict": "ok", "en": ["First we have to check.", "First we must check."]}
+{"id": "8s:c40eedb", "verdict": "ok", "en": ["Now they are free.", "They are free now."]}
+{"id": "lb:b19d77b91-b16dea316", "verdict": "ok", "en": ["I do not think so.", "I do not believe that."]}
+{"id": "lb:b1a472758-b14396341", "verdict": "ok", "en": ["Now I have to go.", "I have to go now.", "Now I have to leave."]}
+{"id": "8s:db9094f", "verdict": "reject", "reason": "unnatural out of context"}
+{"id": "lb:b1a477c56-b1e43a41d", "verdict": "ok", "en": ["Why do you think so?", "Why do you think that?", "Why do you believe that?"]}
+{"id": "8s:dbbbedd", "verdict": "ok", "en": ["Nobody knows that yet.", "No one knows that yet.", "No one knows yet."]}
+{"id": "lb:b1b35b1f1-b1dd96afe", "verdict": "ok", "en": ["Now it is good!", "Now it is fine!"]}
+{"id": "8s:f9958ef", "verdict": "reject", "reason": "needs context"}
