@@ -1,0 +1,150 @@
+{"id": "8s:47b3f5a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:47d8f72", "verdict": "ok", "en": ["The Social Democrats will soon choose a new party leader.", "The Social Democrats are soon going to choose a new party leader."]}
+{"id": "lb:329a01c09-3242920bc", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15f1f34e-15ae9e2a", "verdict": "ok", "en": ["No one had ever seen Hugo cry.", "Nobody had ever seen Hugo cry."]}
+{"id": "lb:2a1c9ba1-2a6091b6", "verdict": "ok", "en": ["Will that smell ever disappear?", "Is that smell ever going to disappear?", "Will that smell ever go away?"]}
+{"id": "lb:327ce76d7-32db6e65b", "verdict": "ok", "en": ["Susanna Kallur runs faster than ever.", "Susanna Kallur is running faster than ever."]}
+{"id": "lb:10e2b5f7-106fb95b", "verdict": "ok", "en": ["He jogged back to the car without looking back.", "He jogged back to the car without looking around."]}
+{"id": "8s:f3987fb", "verdict": "ok", "en": ["It is healthy to jog.", "It is good for you to jog."]}
+{"id": "8s:3efbf16", "verdict": "ok", "en": ["The winners get one million kronor each.", "The winners get a million kronor each.", "The winners receive one million kronor each."]}
+{"id": "lb:3234a5a74-32f2dfcfc", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32a2bba22-32e1dad3d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06ed55a", "verdict": "ok", "en": ["You do not need to pay back the grant.", "You do not have to pay back the grant.", "You do not need to pay the grant back."]}
+{"id": "lb:8a1357cfd-8ade92ef0", "verdict": "ok", "en": ["You apply for the grant at Försäkringskassan.", "You apply for the benefit at Försäkringskassan."]}
+{"id": "lb:8a8432ae5-8a8a14895", "verdict": "ok", "en": ["Both the grant and the loan decrease.", "Both the grant and the loan are decreasing."]}
+{"id": "8s:0abc6a0", "verdict": "reject", "reason": "Swedish not to imitate"}
+{"id": "8s:168cb2e", "verdict": "ok", "en": ["No one knows yet why the bridge collapsed.", "Nobody knows yet why the bridge collapsed."]}
+{"id": "8s:47db675", "verdict": "ok", "en": ["The rain had made the soil collapse.", "The rain had caused the soil to collapse."]}
+{"id": "8s:1616ba0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:3e0f35f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4cdcf68", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a9ec30", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32eabc6d6-321f59f3b", "verdict": "ok", "en": ["We women do not need protection."]}
+{"id": "8s:721e807", "verdict": "ok", "en": ["The boss now gets protection from the police.", "The boss is now getting protection from the police."]}
+{"id": "lb:b130422e1-b112208c9", "verdict": "ok", "en": ["His happiness knew no bounds.", "His happiness knew no limits."]}
+{"id": "8s:7b2e5df", "verdict": "ok", "en": ["They wish each other good luck.", "They are wishing each other good luck."]}
+{"id": "8s:85db12f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06f90a6", "verdict": "ok", "en": ["Everyone answered yes and applauded a lot."]}
+{"id": "lb:b125057e8-b1af93451", "verdict": "ok", "en": ["He even applauded afterwards."]}
+{"id": "8s:034457d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03d6783", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0a2c597", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13bbb59", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:03fda03", "verdict": "ok", "en": ["The new coach is called Tony Gustavsson.", "The new coach's name is Tony Gustavsson."]}
+{"id": "lb:105002b9-1092eaf3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1066bbbb-106a61ae", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0318fb6", "verdict": "ok", "en": ["The police officers found damage on a house.", "The police found damage on a house."]}
+{"id": "8s:06557ce", "verdict": "ok", "en": ["The damage to the house was very great.", "The damage to the house was very extensive."]}
+{"id": "lb:10f4d2ee-10b36a9f", "verdict": "ok", "en": ["I am almost never jealous.", "I am almost never envious."]}
+{"id": "lb:b1d90ee74-b1298a291", "verdict": "ok", "en": ["You are jealous, right?", "You are jealous, aren't you?"]}
+{"id": "8s:85e144b", "verdict": "reject", "reason": "target word misanalysed: avundsjuka is a noun here"}
+{"id": "lb:104e49b6-10bde274", "verdict": "ok", "en": ["He had his whole gang with him."]}
+{"id": "8s:160fe84", "verdict": "reject", "reason": "unsuitable: crude"}
+{"id": "8s:8523221", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06121ba", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:067946b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06ca208", "verdict": "ok", "en": ["The Taliban want strict religious laws.", "The Taliban want to have strict religious laws."]}
+{"id": "lb:b1a2399b2-b141df9f3", "verdict": "ok", "en": ["It is impossible to imagine."]}
+{"id": "lb:1048e93d-10c4144e", "verdict": "ok", "en": ["Nothing was impossible for Sara."]}
+{"id": "lb:b1835155e-b18c27c14", "verdict": "ok", "en": ["The thought is impossible to bear.", "The thought is impossible to stand."]}
+{"id": "lb:b113948ad-b1bb88f6b", "verdict": "ok", "en": ["It is a very pleasant thought.", "It is a very nice thought.", "That is a very pleasant thought."]}
+{"id": "lb:b123622c1-b1443624e", "verdict": "ok", "en": ["The next thought was not fun either."]}
+{"id": "lb:2aa36940-2a4260bd", "verdict": "reject", "reason": "Swedish not to imitate"}
+{"id": "8s:7b8bf81", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b136ea58d-b1e5aabec", "verdict": "ok", "en": ["He sighed and walked away.", "He sighed and left."]}
+{"id": "lb:10d12735-104fc00f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10eb8690-10624cae", "verdict": "ok", "en": ["Dad and Maria are standing behind her.", "Behind her stand Dad and Maria.", "Dad and Maria stand behind her."]}
+{"id": "lb:100a3c58-10570663", "verdict": "ok", "en": ["Emil is right behind me.", "Emil is just behind me."]}
+{"id": "lb:b1127b1e9-b14ecab8a", "verdict": "ok", "en": ["Staffan takes a few steps towards me.", "Staffan takes some steps towards me.", "Staffan is taking a few steps towards me."]}
+{"id": "8s:13c1913", "verdict": "ok", "en": ["Five thousand steps is enough.", "Five thousand steps are enough."]}
+{"id": "lb:1023558a-100866a7", "verdict": "ok", "en": ["Manuel came one step closer.", "Manuel came a step closer."]}
+{"id": "lb:2a4ba006-2a42e8da", "verdict": "ok", "en": ["It is hard to get undressed.", "It is difficult to get undressed.", "It is hard to undress."]}
+{"id": "lb:b1d83df3d-b127f85f7", "verdict": "ok", "en": ["Get dressed now, child."]}
+{"id": "8s:7e05125", "verdict": "ok", "en": ["Many people dress up as horrible things.", "Many dress up as horrible things."]}
+{"id": "lb:2a399cef-2a705b0c", "verdict": "ok", "en": ["The dogs have got used to the snow.", "The dogs have gotten used to the snow."]}
+{"id": "lb:b16042a91-b103dbdea", "verdict": "ok", "en": ["Majsan simply has to get used to it.", "Majsan will simply have to get used to it."]}
+{"id": "lb:8aaf5fb3b-8a03410f9", "verdict": "ok", "en": ["Get out of the habit of eating sugar.", "Break the habit of eating sugar."]}
+{"id": "lb:15e4f508-15ccf644", "verdict": "ok", "en": ["Shall we jump one more time?", "Should we jump one more time?", "Shall we jump once more?"]}
+{"id": "8s:0661a8d", "verdict": "ok", "en": ["Armand Duplantis wants to jump high tonight."]}
+{"id": "lb:324f8adf9-32fa2f25c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b18ec1f6b-b1dc2ba83", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1042b70e-101d065b", "verdict": "ok", "en": ["Milo sticks his hand in under the small rug.", "Milo sticks his hand in under the little rug."]}
+{"id": "lb:10722e35-10d7ee13", "verdict": "ok", "en": ["He feels with his hand under the small rug by the bed.", "He feels with his hand under the little rug by the bed."]}
+{"id": "8s:06ccd42", "verdict": "ok", "en": ["They want strict religious laws.", "They want to have strict religious laws."]}
+{"id": "8s:4c38891", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:107d9fbd-100a67db", "verdict": "ok", "en": ["She had actually already made friends."]}
+{"id": "lb:10a4f73a-10ff4301", "verdict": "reject", "reason": "Swedish not to imitate: spelling dej"}
+{"id": "lb:32d0d3ca8-32b7cbc2e", "verdict": "ok", "en": ["Both India and Pakistan have acquired nuclear weapons.", "Both India and Pakistan have obtained nuclear weapons."]}
+{"id": "8s:0373e39", "verdict": "ok", "en": ["Fredrik Nielsen is an expert on nuclear weapons."]}
+{"id": "lb:329232107-3290c9036", "verdict": "ok", "en": ["Many are worried about Pakistan's nuclear weapons.", "Many people are worried about Pakistan's nuclear weapons."]}
+{"id": "lb:324926dc7-32860c4ea", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:324c4cb38-326ca18cb", "verdict": "ok", "en": ["None of them had serious injuries."]}
+{"id": "8s:069db6d", "verdict": "ok", "en": ["There was great damage to the house.", "There was major damage to the house."]}
+{"id": "8s:06adc4e", "verdict": "ok", "en": ["Three people got very serious injuries.", "Three people received very serious injuries."]}
+{"id": "lb:327154c51-324e91f4f", "verdict": "ok", "en": ["None of them got serious injuries.", "None of them received serious injuries."]}
+{"id": "8s:06cc045", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:329199b65-3296f59ac", "verdict": "ok", "en": ["The audience danced and jumped to the music."]}
+{"id": "lb:3296efe41-3241ba94a", "verdict": "ok", "en": ["About thirty people got minor injuries.", "About thirty people received minor injuries."]}
+{"id": "8s:06ef951", "verdict": "ok", "en": ["The floods can still do great damage.", "The floods can still cause great damage."]}
+{"id": "lb:32aea7d84-329f4caf6", "verdict": "ok", "en": ["Only a few countries have nuclear weapons."]}
+{"id": "lb:32cd44349-3217ef68a", "verdict": "ok", "en": ["They have not received serious injuries.", "They have not got serious injuries."]}
+{"id": "8s:0a04dc2", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32d4a6229-32adbfbc6", "verdict": "ok", "en": ["Most had received minor injuries.", "Most of them had received minor injuries."]}
+{"id": "8s:0a07e2d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a17798", "verdict": "ok", "en": ["The series is supposed to be the most expensive ever.", "The series is said to be the most expensive ever."]}
+{"id": "8s:0a451a6", "verdict": "ok", "en": ["It will be her biggest concert ever.", "It is going to be her biggest concert ever."]}
+{"id": "lb:b1675889b-b1cf31b34", "verdict": "ok", "en": ["I cannot get my thoughts in order."]}
+{"id": "8s:0ae041e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b17d43715-b1e127c81", "verdict": "ok", "en": ["No one else has ever defended me.", "Nobody else has ever defended me."]}
+{"id": "8s:134ea03", "verdict": "ok", "en": ["It is Sweden's worst World Championship ever.", "It is Sweden's worst World Cup ever."]}
+{"id": "8s:13537aa", "verdict": "ok", "en": ["Five people also have minor injuries."]}
+{"id": "8s:136be5f", "verdict": "ok", "en": ["First, experts will examine the damage to the boat.", "First, experts are going to examine the damage to the boat.", "First, experts will examine the boat's damage."]}
+{"id": "lb:b1f149250-b17787092", "verdict": "ok", "en": ["I hardly dare to think that thought.", "I hardly dare think that thought.", "I barely dare to think that thought."]}
+{"id": "8s:13db1b6", "verdict": "ok", "en": ["Several of them had serious injuries."]}
+{"id": "8s:13e21c2", "verdict": "ok", "en": ["There was also damage to the house."]}
+{"id": "8s:13e8ca3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13ffd68", "verdict": "ok", "en": ["Five of them have serious injuries."]}
+{"id": "8s:16009dc", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:106dfefa-10587023", "verdict": "ok", "en": ["Jalle was a good coach."]}
+{"id": "lb:1097a6ce-10e3b073", "verdict": "ok", "en": ["Maybe she read my thoughts.", "Perhaps she read my thoughts.", "Maybe she read my mind."]}
+{"id": "8s:1692ee2", "verdict": "ok", "en": ["They are going to talk about North Korea's nuclear weapons.", "They will talk about North Korea's nuclear weapons."]}
+{"id": "lb:10b4bb74-10a3617f", "verdict": "ok", "en": ["Nick jumped down from the wall."]}
+{"id": "8s:16c58bd", "verdict": "ok", "en": ["Now she has jumped high again."]}
+{"id": "lb:10c3f071-1039a56e", "verdict": "ok", "en": ["We are cycling faster than ever.", "We cycle faster than ever."]}
+{"id": "8s:16d9621", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "lb:10c5d938-10ca9728", "verdict": "ok", "en": ["Kalle stood behind Bitte.", "Kalle positioned himself behind Bitte."]}
+{"id": "8s:3e35d99", "verdict": "ok", "en": ["She has had problems with injuries."]}
+{"id": "lb:156df2f4-15ac01e5", "verdict": "reject", "reason": "Swedish not to imitate: elliptical exclamation"}
+{"id": "8s:3e48564", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:15ecf1b1-15fddb6d", "verdict": "ok", "en": ["It was probably Moa's most fun evening ever!"]}
+{"id": "8s:3eee90a", "verdict": "ok", "en": ["North Korea is working on making nuclear weapons.", "North Korea is working on manufacturing nuclear weapons."]}
+{"id": "lb:2a364bc6-2a582e35", "verdict": "ok", "en": ["She does not have the strength to walk a single step.", "She cannot manage to walk a single step."]}
+{"id": "8s:3ef4409", "verdict": "ok", "en": ["The others jumped really well today."]}
+{"id": "lb:2a506764-2a32ac5b", "verdict": "ok", "en": ["She jumps down onto the floor.", "She is jumping down onto the floor.", "She jumps down on the floor."]}
+{"id": "8s:460e107", "verdict": "ok", "en": ["Christian Olsson has jumped far again."]}
+{"id": "lb:2a65a97e-2a6bb655", "verdict": "ok", "en": ["She feels like dancing and jumping."]}
+{"id": "8s:4661a00", "verdict": "ok", "en": ["Two have received very severe injuries.", "Two people have received very severe injuries."]}
+{"id": "lb:2a6ed20b-2ad9fe39", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:46713f7", "verdict": "ok", "en": ["His injury does not seem to be serious."]}
+{"id": "lb:2a881473-2a28c767", "verdict": "reject", "reason": "Swedish not to imitate: elliptical"}
+{"id": "8s:46773f3", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2ad600df-2abd48a8", "verdict": "ok", "en": ["They leave Alvesta behind them.", "They leave Alvesta behind."]}
+{"id": "8s:468ef7e", "verdict": "ok", "en": ["It is a really serious injury."]}
+{"id": "lb:2ae9f7be-2ac7f4ef", "verdict": "ok", "en": ["Behind the rock there is a small blue house.", "Behind the stone there is a small blue house.", "Behind the stone lies a small blue house."]}
+{"id": "8s:470ac1f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32136acd8-3299dfde8", "verdict": "ok", "en": ["No one knows yet how serious the injury is.", "Nobody knows yet how serious the injury is."]}
+{"id": "8s:4740281", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32186c2bf-323cb2048", "verdict": "ok", "en": ["No person got severe injuries.", "No person received severe injuries."]}
+{"id": "8s:475c1e8", "verdict": "ok", "en": ["No person got any serious injuries.", "No person received any serious injuries."]}
+{"id": "lb:325b992e5-320427a6f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:3262b0e82-328959e82", "verdict": "ok", "en": ["The storm caused great damage.", "The storm caused major damage."]}
+{"id": "8s:47c78b0", "verdict": "ok", "en": ["Two have received very serious injuries.", "Two people have received very serious injuries."]}
+{"id": "lb:329325ab4-32587afdf", "verdict": "ok", "en": ["No one knows yet how great the damage is.", "Nobody knows yet how great the damage is.", "No one knows yet how extensive the damage is."]}
+{"id": "lb:3299104fb-32bd01784", "verdict": "ok", "en": ["Zlatan still has problems with his injury."]}
+{"id": "8s:4c2c872", "verdict": "ok", "en": ["Several have received very severe injuries.", "Several people have received very severe injuries."]}
+{"id": "lb:32a61ca10-32ce2d150", "verdict": "ok", "en": ["No one has received serious injuries.", "Nobody has received serious injuries."]}
+{"id": "8s:4c39bc9", "verdict": "ok", "en": ["His new coach is called Loren Seagrave.", "His new coach's name is Loren Seagrave."]}
+{"id": "lb:32a8a6753-32484c2b8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c4f8da", "verdict": "ok", "en": ["One of them got severe injuries.", "One of them received severe injuries."]}
+{"id": "lb:32bac3692-323cc8116", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4c55670", "verdict": "ok", "en": ["The storm has caused great damage.", "The storm has caused major damage."]}
