@@ -169,15 +169,19 @@ gives lines to append to `verdicts/human.jsonl`.
 
 ## Sources and credit
 
+`CREDITS.md` has the full attribution for every source, with links and licences. The same
+credits are shown to learners: a footer on every page of the interface, a "Sources and
+licences" page, and the corpus and sentence id beside each sentence. If you add or change
+a source, update `CREDITS.md` and the credits section in `docs/index.html` together.
+
 | What | Source | Licence |
 |---|---|---|
 | Sentences | LäSBarT and 8 Sidor corpora, Språkbanken Text, University of Gothenburg | CC BY 4.0 |
 | Word levels, inflection classes | Sen*Lex (Lindström Tiedemann, Alfter, Volodina), Språkbanken Text | CC BY 4.0 |
-| Word levels, fallback | Swedish Kelly list (Volodina, Johansson Kokkinakis), Språkbanken Text | See `raw/README.md` |
+| Word levels, fallback | Swedish Kelly list (Volodina, Johansson Kokkinakis), Språkbanken Text | See `CREDITS.md` |
 | Chapter themes and order of grammar | Swedish Basic Course, Foreign Service Institute, U.S. Department of State, 1982 | Public domain |
 
-Each sentence in `build/units/` carries its source and its sentence id in that corpus.
-A published course must credit these sources. English translations are made in step 4.
+English translations are made in step 4 with an AI model and are not part of the corpora.
 
 ## Known limits
 

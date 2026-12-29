@@ -98,7 +98,7 @@ def run():
         course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"],
                            words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3])
                                   for w in u["words"]],
-                           sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], targets=x["targets"]) for x in final]))
+                           sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], source=x["source"], targets=x["targets"]) for x in final]))
         judged = [c for c in cands if c["id"] in verdicts]
         thin = [w["key"] for w in u["words"] if cover[w["key"]] < cfg["min_per_word"]] if final else []
         rows.append((n, u["title"], len(u["words"]), u["sentences"], len(cands), len(judged),

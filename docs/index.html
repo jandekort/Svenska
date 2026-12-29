@@ -83,6 +83,11 @@
   summary { cursor: pointer; color: var(--muted); }
   #flagbox { margin-top: 12px; display: flex; gap: 8px; }
   #flagbox input { flex: 1; }
+  footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
+  footer a, .credits a { color: var(--accent); }
+  .credits ul { padding-left: 20px; margin: 6px 0; }
+  .credits li { margin: 6px 0; }
+  .src { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -159,6 +164,45 @@
       <p class="muted" id="dlnote" hidden>Flagged sentences can be taken out of the course: append the downloaded lines to <code>verdicts/human.jsonl</code> and run <code>python3 -m svenska finalize</code>.</p>
     </div>
   </section>
+  <!-- 4. Sources and licences -->
+  <section id="credits" hidden>
+    <div class="top"><a class="back" id="backcredits" href="#">&larr; All units</a></div>
+    <div class="card credits">
+      <h1>Sources and licences</h1>
+      <h3>Sentences</h3>
+      <p>The Swedish sentences come from two corpora published by Språkbanken Text, University of Gothenburg,
+        both under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International licence (CC BY 4.0)</a>:</p>
+      <ul>
+        <li><a href="https://sprakbanken.se/en/resources/lasbart">LäSBarT</a>, easy-to-read Swedish and children's book text.
+          Språkbanken Text (2017). LäSBarT (updated: 2017-03-30). <a href="https://doi.org/10.23695/t30b-mt09">doi:10.23695/t30b-mt09</a></li>
+        <li><a href="https://sprakbanken.se/en/resources/attasidor">8 Sidor</a>, news articles written and published by the easy-read newspaper
+          <a href="https://8sidor.se">8 Sidor</a>. Språkbanken Text, corpus version of 2025-12-05.</li>
+      </ul>
+      <p>Changes: single sentences were selected and are shown out of their original context; their wording is unchanged.
+        The English translations are not part of the corpora. They were produced for this course with an AI model
+        and are not endorsed by the publishers or the original authors. Each sentence shows which corpus it comes from,
+        with its sentence id in that corpus.</p>
+      <h3>Word levels</h3>
+      <ul>
+        <li><a href="https://spraakbanken.gu.se/en/node/4746">Sen*Lex</a> by Therese Lindström Tiedemann, David Alfter and Elena Volodina
+          (Swedish L2 profiles, Språkbanken Text, 2023), CC BY 4.0. Used to decide when a word is taught.</li>
+        <li><a href="https://sprakbanken.se/en/resources/kelly">Swedish Kelly list</a> by Elena Volodina and Sofie Johansson Kokkinakis
+          (Språkbanken Text). Used as a fallback for the level of some words.</li>
+      </ul>
+      <h3>Outline</h3>
+      <p>The chapter themes and the order of grammar follow the <i>Swedish Basic Course</i> by Ingrid Beach, Anne-Marie Carnemark,
+        Margareta Feller and Margareta Weyl, edited by Allen I. Weinstein (Foreign Service Institute, U.S. Department of State, 1982),
+        a public-domain work of the United States government.</p>
+      <h3>Analysis</h3>
+      <p>The corpora were annotated by Språkbanken Text with the Sparv pipeline and the SALDO lexicon.</p>
+    </div>
+  </section>
+
+  <footer>
+    Swedish sentences from the LäSBarT and 8 Sidor corpora, Språkbanken Text, University of Gothenburg,
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. English translations added.
+    <a href="#credits" id="tocredits">Sources and licences</a>
+  </footer>
 </main>
 
 <script src="course.js"></script>
@@ -255,7 +299,7 @@ function showUnit(no) {
   $("usentbox").hidden = !n; $("usentbox").open = false;
   $("usentsum").textContent = `All ${n} sentences`;
   const t = $("usent"); t.innerHTML = "";
-  for (const s of u.sentences) { const tr = el("tr"); tr.appendChild(el("td", "", s.sv)); tr.appendChild(el("td", "", s.en[0])); t.appendChild(tr); }
+  for (const s of u.sentences) { const tr = el("tr"); tr.appendChild(el("td", "", s.sv)); tr.appendChild(el("td", "", s.en[0])); tr.appendChild(el("td", "src", s.source || "")); t.appendChild(tr); }
 }
 
 function kinds() { const k = ["k1", "k2", "k3"].filter(x => $(x).checked); return k.length ? k : ["k1", "k2", "k3"]; }
@@ -277,8 +321,9 @@ function startPractice(no) {
 function go(hash) { history.pushState(null, "", hash || location.pathname + location.search); route(); }
 function route() {
   const m = /^#(unit|practice)=(\d+)$/.exec(location.hash), u = m && unit(Number(m[2]));
-  const view = !u ? "outline" : m[1] === "practice" && u.sentences.length ? "practice" : "unitview";
-  for (const v of ["outline", "unitview", "practice"]) $(v).hidden = v !== view;
+  const view = location.hash === "#credits" ? "credits" : !u ? "outline" : m[1] === "practice" && u.sentences.length ? "practice" : "unitview";
+  for (const v of ["outline", "unitview", "practice", "credits"]) $(v).hidden = v !== view;
+  if (view === "credits") { window.scrollTo(0, 0); return; }
   if (view === "outline") { showOutline(); const c = $("u" + unitNo); if (c) c.scrollIntoView({ block: "center" }); else window.scrollTo(0, 0); }
   else { window.scrollTo(0, 0); if (view === "unitview") showUnit(u.unit); else startPractice(u.unit); }
 }
@@ -327,7 +372,7 @@ function show() {
     const base = tileWords(toSv ? r.sv : r.en[0], lang);
     for (const w of shuffle(base.concat(distractors(r, lang, Math.min(4, Math.max(2, base.length)))))) tile(w, $("bank"));
   } else { $("answer").focus(); }
-  $("meta").textContent = `${pos + 1} of ${queue.length} · ${r.id}` + (r.targets && r.targets.length ? ` · practises ${r.targets.join(", ")}` : "");
+  $("meta").textContent = `${pos + 1} of ${queue.length} · source: ${r.source || "corpus"}, sentence ${r.id}`;
 }
 function check() {
   const { r, kind } = current;
@@ -388,6 +433,8 @@ $("again").addEventListener("click", () => startPractice(unitNo));
 $("tounit").addEventListener("click", () => go("#unit=" + unitNo));
 $("backunit").addEventListener("click", e => { e.preventDefault(); go("#unit=" + unitNo); });
 document.querySelector("#unitview a.back").addEventListener("click", e => { e.preventDefault(); go(""); });
+$("backcredits").addEventListener("click", e => { e.preventDefault(); go(""); });
+$("tocredits").addEventListener("click", e => { e.preventDefault(); go("#credits"); });
 window.addEventListener("popstate", route);
 window.addEventListener("hashchange", route);
 route();
