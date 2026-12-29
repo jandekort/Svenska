@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svenska</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #ffffff; --ink: #1d2733; --muted: #66727f; --line: #d9d5cb;
+    --accent: #1f5f8b; --accent-ink: #ffffff; --good: #2f7d4f; --good-bg: #e4f2e8;
+    --bad: #a8402f; --bad-bg: #f8e6e2; --tile: #ffffff; --slot: #ece9e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181d; --card: #1d232a; --ink: #e8ecef; --muted: #98a4b0; --line: #313a44;
+      --accent: #6fb1dc; --accent-ink: #10202c; --good: #7fcf9d; --good-bg: #1c3226;
+      --bad: #f0907d; --bad-bg: #3a211d; --tile: #27303a; --slot: #181d23;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p { margin: 8px 0; }
+  .muted { color: var(--muted); font-size: 0.92rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--tile); color: var(--ink); padding: 9px 14px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; padding: 11px 20px; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .bar { height: 8px; background: var(--slot); border-radius: 99px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width 0.25s; }
+  .kind { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.75rem; color: var(--muted); margin-top: 14px; }
+  .prompt { font-size: 1.45rem; font-weight: 600; margin: 6px 0 16px; }
+  .slot { min-height: 58px; background: var(--slot); border-radius: 12px; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; min-height: 48px; }
+  .tile { box-shadow: 0 2px 0 var(--line); }
+  input[type=text] { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--tile); color: var(--ink); }
+  select { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--tile); color: var(--ink); }
+  .fb { border-radius: 12px; padding: 12px 14px; margin-top: 16px; }
+  .fb.good { background: var(--good-bg); color: var(--good); }
+  .fb.bad { background: var(--bad-bg); color: var(--bad); }
+  .fb b { display: block; }
+  .fb span { color: var(--ink); }
+  .meta { font-size: 0.8rem; color: var(--muted); margin-top: 12px; word-break: break-word; }
+  .foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin-top: 8px; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  [hidden] { display: none !important; }
+
+  main { max-width: 780px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 small { color: var(--muted); font-weight: 400; font-size: 0.95rem; margin-right: 8px; }
+  .chapter { margin-top: 28px; }
+  .chapter h2 { font-size: 1.05rem; margin: 0 0 2px; }
+  .chapter .num { color: var(--muted); font-weight: 400; margin-right: 6px; }
+  .unit { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; text-align: left;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 8px; }
+  .unit:hover { border-color: var(--accent); }
+  .unit.empty .name, .unit.empty .count { opacity: 0.6; }
+  .unit .name { font-weight: 600; }
+  .unit .name small { color: var(--muted); font-weight: 400; margin-right: 8px; }
+  .unit .side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+  .chip { display: inline-block; font-size: 0.75rem; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin: 6px 4px 0 0; color: var(--muted); }
+  .chip.g { border-color: var(--accent); color: var(--accent); }
+  .count { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
+  .best { color: var(--good); font-size: 0.8rem; white-space: nowrap; }
+  .meter { height: 6px; background: var(--slot); border-radius: 99px; overflow: hidden; margin-top: 12px; }
+  .meter > div { height: 100%; background: var(--accent); }
+  h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 22px 0 6px; }
+  .words { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .words span { white-space: nowrap; }
+  .words .t { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .words i { color: var(--muted); font-style: normal; font-size: 0.85rem; margin-left: 4px; }
+  .words sup { color: var(--muted); font-size: 0.65rem; margin-left: 2px; }
+  .legend { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
+  a.back { color: var(--accent); cursor: pointer; text-decoration: none; font-size: 0.92rem; }
+  details { margin-top: 18px; }
+  summary { cursor: pointer; color: var(--muted); }
+  #flagbox { margin-top: 12px; display: flex; gap: 8px; }
+  #flagbox input { flex: 1; }
+</style>
+</head>
+<body>
+<main>
+  <!-- 1. Course outline -->
+  <section id="outline">
+    <div class="top">
+      <h1>Svenska</h1>
+      <span class="muted" id="totals"></span>
+    </div>
+    <p class="muted" id="hint">Swedish for English speakers, in 16 chapters and 80 units. Open a unit to see its words and sentences and to practise.</p>
+    <div id="chapters"></div>
+  </section>
+
+  <!-- 2. One unit -->
+  <section id="unitview" hidden>
+    <div class="top"><a class="back" href="#">&larr; All units</a><span class="muted" id="uchapter"></span></div>
+    <div class="card">
+      <h1 id="utitle"></h1>
+      <div id="uchips"></div>
+      <div class="meter" id="umeter"><div></div></div>
+      <p class="muted" id="ustate"></p>
+      <div id="ustart">
+        <div class="row" style="margin-top:14px">
+          <label>Questions <select id="count"><option>10</option><option selected>15</option><option>25</option><option value="9999">All</option></select></label>
+          <label>Order <select id="order"><option value="easy">Shortest first</option><option value="random">Random</option></select></label>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <label><input type="checkbox" id="k1" checked> Build English</label>
+          <label><input type="checkbox" id="k2" checked> Build Swedish</label>
+          <label><input type="checkbox" id="k3" checked> Type English</label>
+        </div>
+        <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button></div>
+      </div>
+      <h3>New words</h3>
+      <div class="words" id="uwords"></div>
+      <p class="legend">Underlined: a word of the chapter's theme. A2 and B1 mark the word's level; unmarked words are A1.</p>
+      <details id="usentbox"><summary id="usentsum"></summary><table id="usent"></table></details>
+    </div>
+  </section>
+
+  <!-- 3. Practice -->
+  <section id="practice" hidden>
+    <div class="top"><a class="back" id="backunit" href="#">&larr; Unit</a><span class="muted" id="where"></span></div>
+    <div id="quiz" class="card" hidden>
+      <div class="bar" aria-hidden="true"><div id="prog"></div></div>
+      <div class="kind" id="kind"></div>
+      <div class="prompt" id="prompt" lang="sv"></div>
+      <div id="tiles">
+        <div class="slot" id="slot" aria-label="Your answer"></div>
+        <div class="bank" id="bank" aria-label="Word tiles"></div>
+      </div>
+      <div id="typing" hidden><input type="text" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your translation"></div>
+      <div id="fb" class="fb" role="status" hidden></div>
+      <div class="foot">
+        <button id="flag" title="Mark this sentence as a problem">Flag sentence</button>
+        <button class="primary" id="go">Check</button>
+      </div>
+      <div id="flagbox" hidden>
+        <input type="text" id="flagwhy" placeholder="What is wrong with it? (optional)" aria-label="Reason for flagging">
+        <button id="flagsave">Save flag</button>
+      </div>
+      <div class="meta" id="meta"></div>
+    </div>
+    <div id="done" class="card" hidden>
+      <h1 id="score"></h1>
+      <p id="summary" class="muted"></p>
+      <div id="missed"></div>
+      <div class="row" style="margin-top:16px">
+        <button class="primary" id="again">Practise again</button>
+        <button id="tounit">Back to the unit</button>
+        <button id="dl" hidden>Download flags</button>
+      </div>
+      <p class="muted" id="dlnote" hidden>Flagged sentences can be taken out of the course: append the downloaded lines to <code>verdicts/human.jsonl</code> and run <code>python3 -m svenska finalize</code>.</p>
+    </div>
+  </section>
+</main>
+
+<script src="../build/course.js"></script>
+<script>
+"use strict";
+// Course data (outline and finished units) comes from build/course.js, written by `python3 -m svenska finalize`.
+const GRAMMAR = {"inf": "infinitive", "def": "definite singular", "objpron": "object pronouns", "plur": "plural", "rel": "relative som", "adjdef": "definite adjectives", "demo": "demonstratives", "poss": "possessives", "gen": "genitive -s", "v1": "past tense, 1st conjugation", "defplur": "definite plural", "ord": "ordinal numbers", "v2": "past tense, 2nd conjugation", "v3": "past tense, 3rd conjugation", "cmp": "comparison", "refl": "reflexive sig", "cond": "skulle", "imp": "imperative", "v4": "past tense, strong verbs", "pcprf": "past participle", "pass": "passive", "pcprs": "present participle"};
+const CONTRACTIONS = {"i'm":"i am","you're":"you are","he's":"he is","she's":"she is","it's":"it is","we're":"we are",
+  "they're":"they are","that's":"that is","what's":"what is","who's":"who is","where's":"where is","there's":"there is",
+  "isn't":"is not","aren't":"are not","don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot",
+  "can not":"cannot","won't":"will not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not",
+  "i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will",
+  "let's":"let us","i'd":"i would"};
+const $ = id => document.getElementById(id);
+let sentences = [], queue = [], pos = 0, right = 0, missed = [], flags = [], current = null, checked = false;
+
+function words(s) {            // display tokens: words without surrounding punctuation
+  return s.normalize("NFC").replace(/[’‘]/g, "'").split(/\s+/)
+    .map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")).filter(Boolean);
+}
+function norm(s) {             // comparison form
+  let t = words(s).join(" ").toLowerCase();
+  for (const [a, b] of Object.entries(CONTRACTIONS)) t = t.split(a).join(b);
+  return t.replace(/\s+/g, " ").trim();
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+let unitNo = 0;
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function unit(no) { return window.COURSE && window.COURSE.units.find(u => u.unit === no); }
+
+// Results are remembered in this browser only.
+function results() { try { return JSON.parse(localStorage.getItem("svenska.results") || "{}"); } catch (e) { return {}; } }
+function remember(no, got, of) {
+  try {
+    const all = results(), old = all[no];
+    const pct = got / of;
+    all[no] = { runs: (old ? old.runs : 0) + 1, last: `${got}/${of}`, best: old && old.bestPct >= pct ? old.best : `${got}/${of}`, bestPct: old ? Math.max(old.bestPct, pct) : pct };
+    localStorage.setItem("svenska.results", JSON.stringify(all));
+  } catch (e) { /* storage unavailable: nothing is remembered */ }
+}
+
+function wordSpan(x) {
+  const lemma = x.key.split("/")[0].replace(/_/g, " ");
+  const s = el("span", x.theme ? "t" : "", lemma);
+  const other = x.forms.filter(f => f !== lemma);
+  if (other.length) s.appendChild(el("i", "", other.slice(0, 2).join(", ")));
+  if (x.level !== "A1") s.appendChild(el("sup", "", x.level));
+  return s;
+}
+
+function showOutline() {
+  const C = window.COURSE, res = results();
+  if (!C) { $("hint").textContent = "The course data was not found. Run  python3 -m svenska finalize  and open this page from the project's app folder."; return; }
+  const ready = C.units.filter(u => u.sentences.length).length;
+  $("totals").textContent = `${ready} of ${C.units.length} units ready · ${C.units.reduce((n, u) => n + u.sentences.length, 0)} sentences`;
+  const box = $("chapters"); box.innerHTML = "";
+  let chapter = null;
+  for (const u of C.units) {
+    if (!chapter || chapter.n !== u.chapter) {
+      const sec = el("div", "chapter");
+      const h = el("h2"); h.appendChild(el("span", "num", "Chapter " + u.chapter)); h.appendChild(document.createTextNode(u.title));
+      sec.appendChild(h); box.appendChild(sec); chapter = { n: u.chapter, sec };
+    }
+    const n = u.sentences.length;
+    const b = el("button", "unit" + (n ? "" : " empty")); b.id = "u" + u.unit; b.type = "button";
+    const left = el("div");
+    const name = el("div", "name"); name.appendChild(el("small", "", "Unit " + u.unit)); name.appendChild(document.createTextNode(u.focus));
+    left.appendChild(name);
+    for (const g of u.opens) left.appendChild(el("span", "chip g", GRAMMAR[g] || g));
+    const side = el("div", "side");
+    side.appendChild(el("span", "count", n ? `${n} sentences` : "planned"));
+    if (res[u.unit]) side.appendChild(el("span", "best", "best " + res[u.unit].best));
+    b.appendChild(left); b.appendChild(side);
+    b.addEventListener("click", () => go("#unit=" + u.unit));
+    chapter.sec.appendChild(b);
+  }
+}
+
+function showUnit(no) {
+  const u = unit(no), C = window.COURSE, r = results()[no];
+  unitNo = no;
+  const n = u.sentences.length;
+  $("uchapter").textContent = `Chapter ${u.chapter} · ${u.title}`;
+  const h = $("utitle"); h.innerHTML = ""; h.appendChild(el("small", "", "Unit " + u.unit)); h.appendChild(document.createTextNode(u.focus));
+  const chips = $("uchips"); chips.innerHTML = "";
+  for (const g of u.opens) chips.appendChild(el("span", "chip g", "new grammar: " + (GRAMMAR[g] || g)));
+  $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = Math.min(100, 100 * n / C.target) + "%";
+  $("ustate").textContent = n ? `${n} sentences` + (r ? ` · practised ${r.runs} time${r.runs === 1 ? "" : "s"}, last ${r.last}, best ${r.best}` : " · not practised yet")
+                              : "The sentences of this unit have not been selected yet. Its words are planned:";
+  $("ustart").hidden = !n;
+  const w = $("uwords"); w.innerHTML = ""; u.words.forEach(x => w.appendChild(wordSpan(x)));
+  $("usentbox").hidden = !n; $("usentbox").open = false;
+  $("usentsum").textContent = `All ${n} sentences`;
+  const t = $("usent"); t.innerHTML = "";
+  for (const s of u.sentences) { const tr = el("tr"); tr.appendChild(el("td", "", s.sv)); tr.appendChild(el("td", "", s.en[0])); t.appendChild(tr); }
+}
+
+function kinds() { const k = ["k1", "k2", "k3"].filter(x => $(x).checked); return k.length ? k : ["k1", "k2", "k3"]; }
+function startPractice(no) {
+  const u = unit(no), ks = kinds();
+  unitNo = no; sentences = u.sentences.map(s => Object.assign({ unit: no }, s));
+  let pool = sentences.slice();
+  if ($("order").value === "easy") pool.sort((a, b) => words(a.sv).length - words(b.sv).length || String(a.id).localeCompare(String(b.id)));
+  else shuffle(pool);
+  pool = pool.slice(0, Number($("count").value));
+  queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length] }));
+  pos = 0; right = 0; missed = []; flags = [];
+  $("where").textContent = `Unit ${no} · ${u.focus}`;
+  $("done").hidden = true; $("quiz").hidden = false;
+  show();
+}
+
+// Views: (no hash) outline, #unit=N a unit, #practice=N its exercises.
+function go(hash) { history.pushState(null, "", hash || location.pathname + location.search); route(); }
+function route() {
+  const m = /^#(unit|practice)=(\d+)$/.exec(location.hash), u = m && unit(Number(m[2]));
+  const view = !u ? "outline" : m[1] === "practice" && u.sentences.length ? "practice" : "unitview";
+  for (const v of ["outline", "unitview", "practice"]) $(v).hidden = v !== view;
+  if (view === "outline") { showOutline(); const c = $("u" + unitNo); if (c) c.scrollIntoView({ block: "center" }); else window.scrollTo(0, 0); }
+  else { window.scrollTo(0, 0); if (view === "unitview") showUnit(u.unit); else startPractice(u.unit); }
+}
+
+function names(lang) {        // words seen capitalised inside a sentence: treated as names
+  const set = new Set();
+  for (const o of sentences) words(lang === "sv" ? o.sv : o.en[0]).slice(1).forEach(w => { if (/^\p{Lu}/u.test(w)) set.add(w); });
+  return set;
+}
+function tileWords(text, lang) {   // keep capitals of names and of English "I"; lower-case a plain first word
+  const nm = names(lang);
+  return words(text).map((w, i) => {
+    if (lang === "en" && /^I('|$)/.test(w)) return w;
+    if (i === 0) return nm.has(w) ? w : w.toLowerCase();
+    return w;
+  });
+}
+function distractors(r, lang, n) {
+  const own = new Set(words(lang === "sv" ? r.sv : r.en[0]).map(w => w.toLowerCase()));
+  const pool = new Set();
+  for (const o of sentences) if (o !== r) for (const w of tileWords(lang === "sv" ? o.sv : o.en[0], lang)) {
+    if (/^\p{Lu}/u.test(w)) continue;       // never use a name as a distractor
+    if (!own.has(w.toLowerCase())) pool.add(w);
+  }
+  return shuffle([...pool]).slice(0, n);
+}
+function tile(text, from) {
+  const b = document.createElement("button");
+  b.className = "tile"; b.textContent = text; b.type = "button";
+  b.addEventListener("click", () => { if (checked) return; (b.parentElement.id === "bank" ? $("slot") : $("bank")).appendChild(b); });
+  from.appendChild(b);
+}
+function show() {
+  current = queue[pos]; checked = false;
+  const { r, kind } = current;
+  $("prog").style.width = (100 * pos / queue.length) + "%";
+  $("fb").hidden = true; $("go").textContent = "Check"; $("flag").disabled = false; $("flag").textContent = "Flag sentence"; $("flagbox").hidden = true; $("flagwhy").value = "";
+  $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false;
+  const toSv = kind === "k2";
+  $("kind").textContent = kind === "k1" ? "Build the English sentence" : toSv ? "Build the Swedish sentence" : "Type the English translation";
+  $("prompt").textContent = toSv ? r.en[0] : r.sv;
+  $("prompt").lang = toSv ? "en" : "sv";
+  $("tiles").hidden = kind === "k3"; $("typing").hidden = kind !== "k3";
+  if (kind !== "k3") {
+    const lang = toSv ? "sv" : "en";
+    const base = tileWords(toSv ? r.sv : r.en[0], lang);
+    for (const w of shuffle(base.concat(distractors(r, lang, Math.min(4, Math.max(2, base.length)))))) tile(w, $("bank"));
+  } else { $("answer").focus(); }
+  $("meta").textContent = `${pos + 1} of ${queue.length} · ${r.id}` + (r.targets && r.targets.length ? ` · practises ${r.targets.join(", ")}` : "");
+}
+function check() {
+  const { r, kind } = current;
+  const given = kind === "k3" ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ");
+  if (!given.trim()) return;
+  const accepted = kind === "k2" ? [r.sv] : r.en;
+  const ok = accepted.some(a => norm(a) === norm(given));
+  checked = true; $("answer").readOnly = true;
+  const fb = $("fb"); fb.hidden = false; fb.className = "fb " + (ok ? "good" : "bad"); fb.innerHTML = "";
+  const head = document.createElement("b"); head.textContent = ok ? "Correct" : "Not quite"; fb.appendChild(head);
+  const body = document.createElement("span");
+  body.textContent = (kind === "k2" ? r.sv : accepted.join("  /  ")) + (kind === "k2" ? "" : "   (" + r.sv + ")");
+  fb.appendChild(body);
+  if (ok) right++; else missed.push({ r, given });
+  $("go").textContent = pos + 1 < queue.length ? "Next" : "Finish";
+  if (kind !== "k3") $("go").focus();
+}
+$("go").addEventListener("click", () => {
+  if (!checked) return check();
+  pos++;
+  if (pos < queue.length) show(); else finish();
+});
+// Enter checks, a second Enter continues. Focus stays in the field: moving it to the button
+// mid-keypress made the browser "click" the button again and skip the feedback.
+$("answer").addEventListener("keydown", e => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  if (!e.repeat) $("go").click();
+});
+$("flag").addEventListener("click", () => { $("flagbox").hidden = false; $("flagwhy").focus(); });
+function saveFlag() {
+  flags.push({ id: current.r.id, verdict: "reject", reason: $("flagwhy").value.trim() || "flagged while practising", sv: current.r.sv });
+  $("flagbox").hidden = true; $("flag").disabled = true; $("flag").textContent = "Flagged";
+}
+$("flagsave").addEventListener("click", saveFlag);
+$("flagwhy").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); saveFlag(); } });
+function finish() {
+  remember(unitNo, right, queue.length);
+  $("quiz").hidden = true; $("done").hidden = false;
+  $("score").textContent = `${right} of ${queue.length} correct`;
+  $("summary").textContent = flags.length ? `${flags.length} sentence${flags.length === 1 ? "" : "s"} flagged.` : "";
+  const box = $("missed"); box.innerHTML = "";
+  if (missed.length) {
+    const t = el("table");
+    t.innerHTML = "<tr><th>Swedish</th><th>English</th><th>You wrote</th></tr>";
+    for (const m of missed) { const tr = el("tr"); for (const v of [m.r.sv, m.r.en[0], m.given]) tr.appendChild(el("td", "", v)); t.appendChild(tr); }
+    box.appendChild(t);
+  }
+  $("dl").hidden = $("dlnote").hidden = !flags.length;
+}
+$("dl").addEventListener("click", () => {
+  const blob = new Blob([flags.map(f => JSON.stringify(f)).join("\n") + "\n"], { type: "application/x-ndjson" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `flags-u${String(unitNo).padStart(2, "0")}.jsonl`; a.click();
+  URL.revokeObjectURL(a.href);
+});
+$("startbtn").addEventListener("click", () => go("#practice=" + unitNo));
+$("again").addEventListener("click", () => startPractice(unitNo));
+$("tounit").addEventListener("click", () => go("#unit=" + unitNo));
+$("backunit").addEventListener("click", e => { e.preventDefault(); go("#unit=" + unitNo); });
+document.querySelector("#unitview a.back").addEventListener("click", e => { e.preventDefault(); go(""); });
+window.addEventListener("popstate", route);
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>

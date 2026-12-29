@@ -1,0 +1,117 @@
+{"id": "lb:100ee287-10a7711a", "verdict": "ok", "en": ["It is Kalle!", "That is Kalle!"]}
+{"id": "8s:0670359", "verdict": "ok", "en": ["Abba is back.", "Abba are back."]}
+{"id": "lb:104b76b7-108c705c", "verdict": "ok", "en": ["Are you here?"]}
+{"id": "lb:1004e82c-102ef0d1", "verdict": "ok", "en": ["It does not work.", "That does not work.", "It is not possible."]}
+{"id": "8s:0adf64a", "verdict": "ok", "en": ["Is it Europe?", "Is that Europe?"]}
+{"id": "lb:10c350ec-101fb41f", "verdict": "ok", "en": ["There is Joel.", "Joel is there."]}
+{"id": "lb:10e29a2d-10d7b0e1", "verdict": "ok", "en": ["There she is!"]}
+{"id": "lb:2a36c059-2a4702f1", "verdict": "ok", "en": ["Love is standing there.", "There stands Love.", "Love stands there."]}
+{"id": "lb:10707a3a-104cccff", "verdict": "ok", "en": ["How is he?", "What is he like?"]}
+{"id": "lb:108ab020-10b9dc94", "verdict": "ok", "en": ["How is it?", "How are things?"]}
+{"id": "lb:15351a92-15a5f54d", "verdict": "ok", "en": ["How is it going?", "How are things going?"]}
+{"id": "8s:06425bd", "verdict": "reject", "reason": "needs context: unclear 'det', and an organisation (SVT) a learner cannot place"}
+{"id": "8s:9675590", "verdict": "reject", "reason": "specific news event/place a learner cannot place (Almedalen)"}
+{"id": "lb:b1f3106fd-b1366afea", "verdict": "reject", "reason": "needs context: unclear 'det'; idiomatic particle verb 'gå till' too early"}
+{"id": "8s:0a76c31", "verdict": "ok", "en": ["She is going to South Korea and Japan.", "She will go to South Korea and Japan."]}
+{"id": "lb:2aa60277-2aa52a6e", "verdict": "ok", "en": ["Here comes Alva.", "Alva is coming here."]}
+{"id": "lb:2a0e7d02-2a6bb28a", "verdict": "ok", "en": ["Are you coming?", "Do you come?"]}
+{"id": "lb:b1bb9c084-b11345464", "verdict": "ok", "en": ["He is coming!", "He comes!"]}
+{"id": "lb:10975b8b-109243e4", "verdict": "ok", "en": ["Is it him?", "Is that him?", "Is it he?"]}
+{"id": "lb:2a6c9981-2a87f81f", "verdict": "ok", "en": ["Inez is standing here.", "Here stands Inez.", "Inez stands here."]}
+{"id": "lb:2a8e6ecd-2a9a53a4", "verdict": "reject", "reason": "needs context: unclear 'det', ambiguous between 'it stands there' and 'it says so there'"}
+{"id": "lb:1043c911-10b1199f", "verdict": "ok", "en": ["I do not know."]}
+{"id": "lb:10f193e6-1094a192", "verdict": "reject", "reason": "not to imitate at this stage: emphatic fronted 'inte', idiomatic retort"}
+{"id": "lb:10578d7b-10c0c15b", "verdict": "ok", "en": ["I know that.", "That I know.", "I know it."]}
+{"id": "lb:1062a025-10b6cada", "verdict": "ok", "en": ["Here you are.", "Here you go."]}
+{"id": "lb:106c36dd-101d3f3b", "verdict": "ok", "en": ["I do not know why."]}
+{"id": "lb:109dc078-10c32a8b", "verdict": "ok", "en": ["Why are you lying here?", "Why do you lie here?"]}
+{"id": "lb:158cc0f4-15bdb1c6", "verdict": "ok", "en": ["Why are you here?"]}
+{"id": "lb:2ae5f22e-2a741777", "verdict": "reject", "reason": "needs context: 'Hoppsan' as a name is confusing (it is also the interjection 'oops')"}
+{"id": "8s:7297d5f", "verdict": "ok", "en": ["Guantanamo is in Cuba.", "Guantanamo is located in Cuba.", "Guantanamo is on Cuba."]}
+{"id": "8s:034ba16", "verdict": "reject", "reason": "needs context: unexplained abbreviation 'IF'"}
+{"id": "lb:2ac8acf0-2a312350", "verdict": "ok", "en": ["I have it!", "I have got it!"]}
+{"id": "lb:b123e0765-b136b44fe", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "8s:06ce9f2", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:105f7d48-1085f711", "verdict": "ok", "en": ["Milo is waiting.", "Milo waits."]}
+{"id": "lb:b1da1b07e-b1077f728", "verdict": "ok", "en": ["Ludde is standing there and waiting.", "Ludde is standing there waiting.", "There stands Ludde, waiting.", "Ludde stands there and waits."]}
+{"id": "lb:1521ca31-15110504", "verdict": "reject", "reason": "needs context: 'Mosquito' is a specific reference a learner cannot place"}
+{"id": "8s:7bae75e", "verdict": "ok", "en": ["It is on Youtube.", "It is available on Youtube.", "It exists on Youtube."]}
+{"id": "8s:1607a2e", "verdict": "ok", "en": ["Sweden meets South Korea.", "Sweden is meeting South Korea.", "Sweden faces South Korea.", "Sweden is playing South Korea."]}
+{"id": "8s:7287f23", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:2a9407c6-2ae4d536", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:47678ac", "verdict": "ok", "en": ["He is back."]}
+{"id": "lb:2a33637f-2a529af6", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "8s:7ef06ce", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:2aaaff69-2a2de030", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:2a75be2d-2ac017e8", "verdict": "reject", "reason": "fragment: subordinate clause alone, answer to an unseen question"}
+{"id": "lb:2a7e7994-2a1e421b", "verdict": "ok", "en": ["I know that you know.", "I know you know."]}
+{"id": "lb:b15f0ad22-b19c814ef", "verdict": "ok", "en": ["I know that it is him.", "I know it is him.", "I know that it is he."]}
+{"id": "8s:f97884c", "verdict": "reject", "reason": "organisation a learner cannot place (Bris)"}
+{"id": "8s:0382161", "verdict": "ok", "en": ["I exist."]}
+{"id": "lb:10a90655-1071df62", "verdict": "ok", "en": ["I am here."]}
+{"id": "lb:10daab8d-106cc9e8", "verdict": "ok", "en": ["She is here."]}
+{"id": "8s:4c245eb", "verdict": "reject", "reason": "specific film reference a learner cannot place"}
+{"id": "lb:1568ca71-15fd60ca", "verdict": "ok", "en": ["Is it you?", "Is that you?"]}
+{"id": "lb:2a2cbf91-2abe5d21", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:2a3e1e0a-2a3cc349", "verdict": "ok", "en": ["There it is!"]}
+{"id": "lb:2a484c02-2a021b5a", "verdict": "ok", "en": ["Here is Alva."]}
+{"id": "8s:883975e", "verdict": "reject", "reason": "needs context: unclear 'det', and an organisation (SJ) a learner cannot place"}
+{"id": "lb:2aa99c71-2ad5565e", "verdict": "ok", "en": ["She is standing there.", "There she stands.", "She stands there."]}
+{"id": "lb:2ab3d2e1-2a7b28dc", "verdict": "ok", "en": ["He is standing there.", "There he stands.", "He stands there."]}
+{"id": "lb:2ab4d9af-2afb82f4", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:2ac12160-2a933ccc", "verdict": "ok", "en": ["It is me.", "It is I.", "That is me."]}
+{"id": "lb:2ac5c0c4-2a5b139c", "verdict": "ok", "en": ["Here it is!"]}
+{"id": "8s:c417557", "verdict": "reject", "reason": "needs context: unclear 'det', answer to an unseen statement"}
+{"id": "lb:2ad12fb1-2a41eb6b", "verdict": "ok", "en": ["I am John."]}
+{"id": "lb:2ae2519c-2aadf527", "verdict": "ok", "en": ["It is her.", "It is she.", "That is her."]}
+{"id": "lb:b1121a310-b1bba262d", "verdict": "ok", "en": ["I know that.", "I know it."]}
+{"id": "lb:b154e7e9a-b1c76ffef", "verdict": "reject", "reason": "fragment: elliptical question that needs context"}
+{"id": "lb:b162001ad-b1fa85042", "verdict": "ok", "en": ["Jonathan is here."]}
+{"id": "lb:b1953d072-b130ef903", "verdict": "ok", "en": ["It is him!", "It is he!", "That is him!"]}
+{"id": "lb:b1bad8f41-b162ad6ab", "verdict": "ok", "en": ["Are you there?"]}
+{"id": "lb:b1cced40c-b14688d37", "verdict": "reject", "reason": "needs context: two unclear 'det'"}
+{"id": "lb:b1d3d1b81-b1d07d2b0", "verdict": "ok", "en": ["Do you have it?", "Do you have that?", "Have you got it?"]}
+{"id": "lb:b1e3fb8e4-b17c567d9", "verdict": "ok", "en": ["There he is!"]}
+{"id": "8s:064307b", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:b1ed0d820-b121b75ce", "verdict": "ok", "en": ["I have it!", "I have got it!"]}
+{"id": "8s:069f1ff", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "8s:0a0784f", "verdict": "reject", "reason": "specific person a learner cannot place; unclear 'det'"}
+{"id": "lb:10296db3-1071c13c", "verdict": "ok", "en": ["I know!"]}
+{"id": "8s:1344423", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "8s:1611b2d", "verdict": "ok", "en": ["I do not know that.", "That I do not know.", "I do not know."]}
+{"id": "lb:1067de59-1039e702", "verdict": "reject", "reason": "fragment: elliptical question that needs context"}
+{"id": "8s:471a6b2", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:1070fa00-10500042", "verdict": "ok", "en": ["How does he know that?", "How does he know it?"]}
+{"id": "lb:10d618a5-1044378f", "verdict": "ok", "en": ["Is he not there?"]}
+{"id": "lb:10e38fe0-107fa6ec", "verdict": "ok", "en": ["It works!", "It is possible!", "That works!"]}
+{"id": "lb:1551b71a-15a68874", "verdict": "ok", "en": ["How do you know that?", "How do you know it?"]}
+{"id": "8s:7b84aa5", "verdict": "ok", "en": ["He is not Kim."]}
+{"id": "lb:2a2f54ac-2a88dd3c", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:2a34b4fe-2a131beb", "verdict": "ok", "en": ["Do you not know that?", "Do you not know it?"]}
+{"id": "8s:7eaab34", "verdict": "reject", "reason": "needs context: unclear 'det' and a street a learner cannot place"}
+{"id": "lb:2a761b48-2adaffb4", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "lb:2aa30237-2aac3070", "verdict": "ok", "en": ["Do you not have it?", "Have you not got it?"]}
+{"id": "lb:2ac8027e-2a03f84c", "verdict": "reject", "reason": "fragment: elliptical question that needs context"}
+{"id": "8s:96e0e70", "verdict": "ok", "en": ["It is on Öland."]}
+{"id": "lb:3248c7778-3283e4d65", "verdict": "reject", "reason": "specific sports clubs a learner cannot place; needs context"}
+{"id": "lb:b14ecf844-b1157572f", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:b15373b6d-b157b3f19", "verdict": "ok", "en": ["How is he doing?", "How is he?"]}
+{"id": "lb:b164bc107-b191c8bb1", "verdict": "reject", "reason": "needs context: short answer to an unseen statement"}
+{"id": "lb:b17c85053-b10c65332", "verdict": "ok", "en": ["I know, I know."]}
+{"id": "lb:b17e3f429-b11b91d3a", "verdict": "ok", "en": ["It does not work, Tess.", "That does not work, Tess.", "It is not possible, Tess."]}
+{"id": "lb:b17fe27f3-b132b08b4", "verdict": "ok", "en": ["Why are you lying there?", "Why do you lie there?"]}
+{"id": "lb:b1a31bffa-b143cc4b2", "verdict": "reject", "reason": "fragment: elliptical question that needs context"}
+{"id": "lb:b1bd1637c-b16691560", "verdict": "ok", "en": ["I am coming.", "I come."]}
+{"id": "8s:067bdc6", "verdict": "reject", "reason": "specific person; short answer to an unseen statement"}
+{"id": "lb:b1d521241-b1dac23b4", "verdict": "ok", "en": ["How are you doing?", "How are you?"]}
+{"id": "lb:b1d59d312-b1b58c74f", "verdict": "reject", "reason": "needs context: two unclear 'det'"}
+{"id": "lb:b1e95832f-b13ae9291", "verdict": "ok", "en": ["Why does she do that?", "Why is she doing that?", "Why does she do it?", "Why is she doing it?"]}
+{"id": "lb:b1fc7e1e5-b1d81b54a", "verdict": "reject", "reason": "fragment: elliptical question that needs context"}
+{"id": "lb:105d7bf2-1078a09b", "verdict": "reject", "reason": "not to imitate at this stage: colloquial tag 'du' with no plain English equivalent"}
+{"id": "lb:2a9d0580-2a568b1c", "verdict": "ok", "en": ["Here are Alva and Love."]}
+{"id": "lb:b189b12e3-b1038edc3", "verdict": "ok", "en": ["How is it, Ulf Gottfrid?", "How are things, Ulf Gottfrid?", "How are you, Ulf Gottfrid?"]}
+{"id": "lb:2aa2b4f2-2ad10acd", "verdict": "ok", "en": ["You do not know how he is.", "You do not know what he is like."]}
+{"id": "lb:b1624d2cb-b140648d8", "verdict": "ok", "en": ["I know, I know, I know!"]}
+{"id": "lb:b175d8692-b1fec011d", "verdict": "reject", "reason": "needs context: specific person and place a learner cannot place"}
+{"id": "lb:2af9477c-2adb5820", "verdict": "ok", "en": ["Here is Alva and here is Love."]}
+{"id": "lb:b1ad1f40e-b19b50730", "verdict": "ok", "en": ["I have Majsan and I have Staffan."]}

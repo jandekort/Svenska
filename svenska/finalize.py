@@ -1,10 +1,13 @@
-"""Step 5: candidates + verdicts -> build/units/uNN.jsonl, and the checks.
+"""Step 5: candidates + verdicts -> build/units/uNN.jsonl, build/course.js, and the checks.
+
+build/course.js holds the outline and every finished unit in one file that app/index.html
+loads, so the course can be browsed and practised by opening that page in a browser.
 
 A verdict is one line in verdicts/uNN.jsonl, written once by the judge:
     {"id": "lb:...", "verdict": "ok", "en": ["English.", "Alternative."]}
     {"id": "8s:...", "verdict": "reject", "reason": "needs context"}
 Sentences never change, so a verdict is permanent. The human can overrule an "ok" by
-adding a line with the sentence id to verdicts/human.jsonl (the trial app exports these). The unit keeps the first accepted
+adding a line with the sentence id to verdicts/human.jsonl (the course interface exports these). The unit keeps the first accepted
 candidates, in candidate order, up to the target. Nothing is repaired: a rejected
 sentence is simply not used.
 
@@ -56,7 +59,8 @@ def run():
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("u*.jsonl"):
         old.unlink()
-    seen = {}
+    seen, course = {}, []
+    forms = json.load(open(common.FORMS, encoding="utf-8")) if common.FORMS.exists() else {}
     by_hand = {}                                               # the human's rejections overrule the judge
     hand = common.VERDICTS / "human.jsonl"
     if hand.exists():
@@ -91,6 +95,10 @@ def run():
             cover.update(c["targets"])
         if final:
             common.write_jsonl(out / f"u{n:02d}.jsonl", final)
+        course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"],
+                           words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3])
+                                  for w in u["words"]],
+                           sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], targets=x["targets"]) for x in final]))
         judged = [c for c in cands if c["id"] in verdicts]
         thin = [w["key"] for w in u["words"] if cover[w["key"]] < cfg["min_per_word"]] if final else []
         rows.append((n, u["title"], len(u["words"]), u["sentences"], len(cands), len(judged),
@@ -99,6 +107,8 @@ def run():
             warnings.append(f"u{n:02d}: only {len(cands)} candidates (the pool has {u['sentences']} sentences for this unit)")
         if judged and len(judged) == len(cands) and len(final) < cfg["sentences_per_unit"]:
             warnings.append(f"u{n:02d}: fully judged, {len(final)} sentences accepted, target {cfg['sentences_per_unit']}")
+    with open(common.BUILD / "course.js", "w", encoding="utf-8") as f:      # the outline and finished units, for app/index.html
+        f.write("window.COURSE = " + json.dumps(dict(target=cfg["sentences_per_unit"], units=course), ensure_ascii=False) + ";\n")
     common.REPORTS.mkdir(parents=True, exist_ok=True)
     with open(common.REPORTS / "status.md", "w", encoding="utf-8") as f:
         done = sum(1 for r in rows if r[7] >= cfg["sentences_per_unit"])

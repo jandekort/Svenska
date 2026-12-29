@@ -37,7 +37,7 @@ run unless you change `[sentences]` in the settings, `svenska/extract.py`, or th
 | `extract` | the two corpora, Sen*Lex | `build/cache/` (sentence pool), `reports/extract.md` | 4 min |
 | `plan` | pool, `config/` | `build/plan.json`, `build/vocabulary.tsv`, `reports/plan.md` | 4 s |
 | `choose` | pool, plan | `build/candidates/uNN.jsonl` | 1 s |
-| `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `reports/status.md`; exit 1 on errors | 1 s |
+| `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `build/course.js`, `reports/status.md`; exit 1 on errors | 1 s |
 
 `course` runs `plan choose finalize`. `all` runs everything.
 
@@ -137,8 +137,23 @@ raise `candidates_per_unit`, or accept the shorter unit.
 A verdict belongs to a sentence, and sentences never change, so a verdict never expires.
 To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/human.jsonl`.
 
-To try a unit as a learner, open `app/trial.html` in a browser and load
-`build/units/uNN.jsonl`. Its "Flag sentence" button exports lines for `human.jsonl`.
+## The course interface
+
+Open `app/index.html` in a browser (double-click; no server needed).
+
+- **Outline.** The 16 chapters and 80 units, each with its focus, the grammar it opens,
+  how many sentences it has, and your best result.
+- **Unit page.** The unit's new words with their common forms, all its sentences with
+  translations, and the practice settings. Units that are not judged yet show their planned words.
+- **Practice.** Three kinds of exercise: build the English sentence from tiles, build the
+  Swedish sentence, type the English. Results are remembered in the browser.
+
+The page reads `build/course.js`, which `finalize` rewrites every time, so it always shows
+the current course. Each view has its own address (`#unit=6`, `#practice=6`), and the
+browser's Back button works.
+
+"Flag sentence" during practice marks a sentence you want out; "Download flags" at the end
+gives lines to append to `verdicts/human.jsonl`.
 
 ## Reports
 
