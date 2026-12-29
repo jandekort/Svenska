@@ -3,6 +3,8 @@
 Builds the sentence material for a Swedish course for English speakers: 80 small units,
 each with about 28 new words and 100 example sentences written by Swedish authors.
 
+**Try the course: https://jandekort.github.io/Svenska/**
+
 It is deliberately small: five steps, plain Python with no dependencies, a full course
 build in about five seconds, and one agent role.
 
