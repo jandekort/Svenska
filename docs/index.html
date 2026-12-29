@@ -55,18 +55,22 @@
   main { max-width: 780px; }
   .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
   h1 small { color: var(--muted); font-weight: 400; font-size: 0.95rem; margin-right: 8px; }
-  .chapter { margin-top: 28px; }
-  .chapter h2 { font-size: 1.05rem; margin: 0 0 2px; }
-  .chapter .num { color: var(--muted); font-weight: 400; margin-right: 6px; }
+  .chapter { --ct: var(--c); margin-top: 26px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  @media (prefers-color-scheme: dark) { .chapter { --ct: color-mix(in srgb, var(--c) 50%, white); } }
+  .chapter h2 { font-size: 1.02rem; margin: 0; padding: 12px 16px; background: var(--c); color: #fff; }
+  .chapter .num { color: rgba(255, 255, 255, 0.8); font-weight: 400; margin-right: 10px; }
   .unit { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; text-align: left;
-    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 8px; }
-  .unit:hover { border-color: var(--accent); }
+    background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 12px 16px; margin: 0; }
+  .chapter h2 + .unit { border-top: 0; }
+  .unit:hover { background: color-mix(in srgb, var(--c) 9%, var(--card)); }
+  .unit:focus-visible { outline: 2px solid var(--ct); outline-offset: -2px; }
   .unit.empty .name, .unit.empty .count { opacity: 0.6; }
   .unit .name { font-weight: 600; }
-  .unit .name small { color: var(--muted); font-weight: 400; margin-right: 8px; }
+  .unit .name small { color: var(--ct); font-weight: 600; margin-right: 8px; }
   .unit .side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
   .chip { display: inline-block; font-size: 0.75rem; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin: 6px 4px 0 0; color: var(--muted); }
   .chip.g { border-color: var(--accent); color: var(--accent); }
+  .chapter .chip.g { border-color: var(--ct); color: var(--ct); }
   .count { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
   .best { color: var(--good); font-size: 0.8rem; white-space: nowrap; }
   .meter { height: 6px; background: var(--slot); border-radius: 99px; overflow: hidden; margin-top: 12px; }
@@ -272,6 +276,8 @@ function wordSpan(x) {
   return s;
 }
 
+// One colour per chapter, repeating after eight: blue, teal, green, olive, ochre, terracotta, plum, indigo.
+const CHAPTER_COLOURS = ["#2f5d8a", "#2a7a78", "#3f7d4f", "#7a6b1f", "#9a6614", "#a84a34", "#8a4a7a", "#4a4f9a"];
 function showOutline() {
   const C = window.COURSE, res = results();
   if (!C) { $("hint").textContent = "The course data was not found. Run  python3 -m svenska finalize  to create course.js next to this page."; return; }
@@ -281,6 +287,7 @@ function showOutline() {
   for (const u of C.units) {
     if (!chapter || chapter.n !== u.chapter) {
       const sec = el("div", "chapter");
+      sec.style.setProperty("--c", CHAPTER_COLOURS[(u.chapter - 1) % CHAPTER_COLOURS.length]);
       const h = el("h2"); h.appendChild(el("span", "num", "Chapter " + u.chapter)); h.appendChild(document.createTextNode(u.title));
       sec.appendChild(h); box.appendChild(sec); chapter = { n: u.chapter, sec };
     }
