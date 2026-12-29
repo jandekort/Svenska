@@ -1,0 +1,130 @@
+{"id": "8s:7efcc1e", "verdict": "ok", "en": ["The light can be green."]}
+{"id": "lb:b1352ff0b-b10ae0309", "verdict": "ok", "en": ["I saw a light there."]}
+{"id": "8s:131b8bf", "verdict": "ok", "en": ["Now the light is coming.", "Now the light comes."]}
+{"id": "lb:103e518c-101f4017", "verdict": "ok", "en": ["Nick hated losing.", "Nick hated to lose."]}
+{"id": "lb:15249729-155c42fc", "verdict": "ok", "en": ["She hated that place."]}
+{"id": "lb:b1c0418d8-b1cb638bc", "verdict": "ok", "en": ["Do you hate me now?"]}
+{"id": "lb:107e241d-10c67321", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b16157e48-b15438f75", "verdict": "ok", "en": ["No, she came yesterday."]}
+{"id": "lb:10159420-1085409e", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b15c5c580-b1e156f4a", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:06c765a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b16333772-b17d51c42", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:16379dd", "verdict": "ok", "en": ["The book is about the future."]}
+{"id": "8s:7bad7e1", "verdict": "ok", "en": ["They see no future.", "They do not see any future."]}
+{"id": "8s:9623978", "verdict": "ok", "en": ["The future looks dark."]}
+{"id": "lb:b1e8ea347-b10af027a", "verdict": "ok", "en": ["He is really ugly.", "He is truly ugly."]}
+{"id": "lb:2a6d903e-2a5fd6c8", "verdict": "ok", "en": ["They are ugly."]}
+{"id": "lb:2ae0837d-2aba4dac", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ebc40f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96663bb", "verdict": "ok", "en": ["There was an election recently.", "There was recently an election."]}
+{"id": "8s:03f76da", "verdict": "ok", "en": ["Recently there was an election there.", "There was an election there recently."]}
+{"id": "8s:7b2ba7f", "verdict": "ok", "en": ["Do you collect anything?", "Do you collect something?"]}
+{"id": "lb:b1476d862-b16c6afdb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0303d74", "verdict": "ok", "en": ["The program collects money for something important.", "The programme collects money for something important.", "The program raises money for something important."]}
+{"id": "lb:2afe9498-2a69cf88", "verdict": "ok", "en": ["Alva hesitates just one more moment.", "Alva hesitates only a moment longer.", "Alva hesitates just a moment more."]}
+{"id": "lb:b1c2e1969-b1f713cb6", "verdict": "ok", "en": ["For a moment I almost believe him."]}
+{"id": "lb:b1950713a-b18e6c064", "verdict": "ok", "en": ["She had waited for this moment all day.", "She had been waiting for this moment all day."]}
+{"id": "8s:7e173e2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7eb32df", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1040d180-10da54b2", "verdict": "ok", "en": ["You will regret this!", "You are going to regret this!"]}
+{"id": "lb:2a71316d-2a1a266d", "verdict": "ok", "en": ["Just then Alva regrets her idea.", "Right then Alva regrets her idea."]}
+{"id": "lb:b18af3541-b10e4d780", "verdict": "ok", "en": ["Joakim regretted that he had said anything.", "Joakim regretted that he had said something."]}
+{"id": "8s:967168a", "verdict": "reject", "reason": "Swedish error: EUs should be EU:s"}
+{"id": "lb:2aa89763-2a7f5de1", "verdict": "reject", "reason": "colloquial tag 'eller?', not to imitate"}
+{"id": "lb:2ad5acb4-2ac3a5ad", "verdict": "ok", "en": ["I am coming on your birthday.", "I will come on your birthday."]}
+{"id": "lb:2a0c100b-2a68c0db", "verdict": "ok", "en": ["Where is my number?"]}
+{"id": "lb:b10b24e17-b1b0f2b2b", "verdict": "ok", "en": ["Do you have his number?"]}
+{"id": "lb:8a316be26-8a8fecc42", "verdict": "reject", "reason": "ambiguous without context (issue or number)"}
+{"id": "8s:7bc20d8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85b0bfc", "verdict": "ok", "en": ["The fire became very big.", "The fire got very big.", "The fire became very large."]}
+{"id": "8s:96d0a59", "verdict": "ok", "en": ["There were big fires.", "There were large fires."]}
+{"id": "lb:328446fb8-3253e890d", "verdict": "ok", "en": ["They can fall down."]}
+{"id": "lb:b1b906235-b15499a2f", "verdict": "ok", "en": ["Have you fallen off?"]}
+{"id": "8s:033f568", "verdict": "ok", "en": ["She collapsed on the floor."]}
+{"id": "lb:10028158-104f322c", "verdict": "ok", "en": ["I hurry home.", "I am hurrying home."]}
+{"id": "lb:b184639b5-b19296edc", "verdict": "ok", "en": ["He hurried along the street.", "He hurried down the street."]}
+{"id": "lb:b19e80de1-b15235261", "verdict": "ok", "en": ["We must hurry!", "We have to hurry!"]}
+{"id": "8s:7b152db", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:856869e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8818141", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0aa25df", "verdict": "ok", "en": ["What is the difference now?"]}
+{"id": "8s:134342a", "verdict": "ok", "en": ["It can make a difference.", "That can make a difference."]}
+{"id": "8s:c4aee92", "verdict": "ok", "en": ["The difference is very big.", "The difference is very large."]}
+{"id": "lb:8a05903eb-8ae479404", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a8a3eb2a-8a7cc40ba", "verdict": "ok", "en": ["We take care of the municipality's machines and cars.", "We look after the municipality's machines and cars."]}
+{"id": "lb:8a6533336-8a3736ca1", "verdict": "ok", "en": ["The Riksdag checks that the government does its job.", "The parliament checks that the government does its job.", "The Riksdag checks that the government does its work."]}
+{"id": "8s:0a810ef", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:161c45b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:46bef1b", "verdict": "reject", "reason": "political or contested content"}
+{"id": "lb:2a2e987b-2a47a346", "verdict": "ok", "en": ["Flowers are growing everywhere.", "Flowers grow everywhere.", "There are flowers growing everywhere."]}
+{"id": "8s:7e021a3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1628ba6d-b17f9fa12", "verdict": "ok", "en": ["You have to wait until it grows out again.", "One has to wait until it grows out again."]}
+{"id": "8s:0365eed", "verdict": "ok", "en": ["The film is make-believe.", "The movie is make-believe.", "The film is pretend."]}
+{"id": "lb:b1b443c49-b11eb99a0", "verdict": "ok", "en": ["Mirran pretended not to see."]}
+{"id": "lb:2a429364-2a6a39b5", "verdict": "ok", "en": ["Alva pretends that she does not hear.", "Alva pretends not to hear.", "Alva is pretending not to hear."]}
+{"id": "lb:32085cce1-3276769af", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1cd429db-b16f8881e", "verdict": "ok", "en": ["You also want to be rid of me.", "You want to be rid of me too.", "You want to get rid of me too."]}
+{"id": "8s:139d757", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1042a10f-10d5657b", "verdict": "ok", "en": ["Bingo stands completely still.", "Bingo is standing completely still."]}
+{"id": "lb:10e9de32-10010944", "verdict": "ok", "en": ["She stands completely still.", "She is standing completely still.", "She stands perfectly still."]}
+{"id": "lb:b1369ea50-b11ea63f5", "verdict": "ok", "en": ["Time stands still.", "Time is standing still."]}
+{"id": "lb:10bec78a-10c831b0", "verdict": "ok", "en": ["The whole place is nice.", "The whole place is lovely."]}
+{"id": "lb:8a100690f-8ab08c9e3", "verdict": "ok", "en": ["Stockholm is in a good place.", "Stockholm is located in a good place."]}
+{"id": "8s:1381b75", "verdict": "ok", "en": ["They do not speak Swedish.", "They are not speaking Swedish."]}
+{"id": "8s:13e7c26", "verdict": "ok", "en": ["They did not speak Swedish."]}
+{"id": "8s:13ef4b2", "verdict": "ok", "en": ["They sing in Swedish.", "They are singing in Swedish."]}
+{"id": "lb:2aa1e60e-2ad69644", "verdict": "ok", "en": ["I saw a wolf!"]}
+{"id": "lb:2a842670-2a74084f", "verdict": "ok", "en": ["The wolf comes up towards the car.", "The wolf is coming toward the car.", "The wolf comes toward the car."]}
+{"id": "lb:2a8ead1c-2af18553", "verdict": "ok", "en": ["Are you afraid of wolves?", "Are you scared of wolves?"]}
+{"id": "lb:320783cb3-3281e308c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4ce97a2", "verdict": "ok", "en": ["He also showed good form.", "He showed good form too."]}
+{"id": "lb:3210788dc-3284e284b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4725ecf", "verdict": "ok", "en": ["They are available in Swedish.", "They exist in Swedish."]}
+{"id": "lb:32e57825f-320cfc9c6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7225695", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1cdd7480-b1e93b3a3", "verdict": "ok", "en": ["Malte belongs to someone else.", "Malte belongs to somebody else."]}
+{"id": "8s:889f781", "verdict": "ok", "en": ["She does not speak Swedish."]}
+{"id": "lb:10249076-10dff4a6", "verdict": "ok", "en": ["He hated Spain."]}
+{"id": "lb:1050ac87-1044759b", "verdict": "ok", "en": ["Mom hurries up to the door.", "Mum hurries up to the door.", "Mom hurries to the door."]}
+{"id": "lb:10b27b23-10deb06b", "verdict": "reject", "reason": "colloquial spelling 'dom', not to imitate"}
+{"id": "lb:10ee3854-109e2705", "verdict": "ok", "en": ["You must hurry now.", "You have to hurry now."]}
+{"id": "lb:1573df7b-15251a27", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be3ceff", "verdict": "reject", "reason": "political or contested content"}
+{"id": "lb:2a14aa86-2ab71352", "verdict": "ok", "en": ["She hates Marie-Louise."]}
+{"id": "8s:c45d981", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4ace21", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:f0ef6b1", "verdict": "ok", "en": ["The woman does not speak Swedish."]}
+{"id": "lb:2a940463-2abb86ca", "verdict": "ok", "en": ["Now we have to hurry.", "We have to hurry now."]}
+{"id": "8s:f0f443e", "verdict": "ok", "en": ["The woman did not speak Swedish."]}
+{"id": "lb:2aa5098c-2a722b71", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f3d9b0a", "verdict": "ok", "en": ["The government is trying to reduce the difference.", "The government tries to reduce the difference."]}
+{"id": "8s:f9368a8", "verdict": "ok", "en": ["There is a big difference.", "It is a big difference."]}
+{"id": "lb:2aad06a1-2a1906a1", "verdict": "ok", "en": ["Inez almost forgets the wolf.", "Inez almost forgets about the wolf."]}
+{"id": "8s:f995090", "verdict": "ok", "en": ["There are big fires.", "There are large fires."]}
+{"id": "lb:2af4cb4a-2a863b94", "verdict": "ok", "en": ["She was here yesterday, after all.", "She was here yesterday, you know.", "She was here yesterday."]}
+{"id": "8s:0622ef0", "verdict": "ok", "en": ["The rain will decrease on Friday.", "The rain will lessen on Friday.", "The rain is going to decrease on Friday."]}
+{"id": "8s:066094d", "verdict": "ok", "en": ["All kinds of crime have decreased.", "All sorts of crime have decreased.", "All kinds of crimes have decreased."]}
+{"id": "lb:32a26ab04-32c717594", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06e912c", "verdict": "ok", "en": ["The storm has decreased.", "The bad weather has decreased.", "The storm has eased."]}
+{"id": "8s:0a026ab", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:0a4b18f", "verdict": "ok", "en": ["It was her birthday.", "She had her birthday.", "She had a birthday."]}
+{"id": "8s:137051b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13954fb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1ec14432-b173e6566", "verdict": "ok", "en": ["Yesterday I got an idea.", "I got an idea yesterday.", "Yesterday I had an idea."]}
+{"id": "8s:139d421", "verdict": "ok", "en": ["The fire was serious."]}
+{"id": "lb:103e4c82-10af6fdb", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:13e17ba", "verdict": "ok", "en": ["The film has subtitles in Swedish.", "The movie has subtitles in Swedish.", "The film has text in Swedish."]}
+{"id": "lb:2a04472c-2a2dccf6", "verdict": "ok", "en": ["I am not afraid of wolves.", "I am not scared of wolves."]}
+{"id": "8s:1615092", "verdict": "ok", "en": ["There are very big differences.", "They are very big differences."]}
+{"id": "8s:163e9e0", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:1666838", "verdict": "reject", "reason": "news event, unsuitable; s-form 'saknas'"}
+{"id": "lb:2ac22502-2a7a349f", "verdict": "ok", "en": ["It is a book about wolves."]}
+{"id": "8s:3e0ccbc", "verdict": "ok", "en": ["Now the light and the spring are coming.", "Now the light and spring are coming.", "Now come the light and the spring."]}
+{"id": "8s:3efdeba", "verdict": "ok", "en": ["They cannot speak Swedish.", "They are not able to speak Swedish."]}
+{"id": "lb:320f1a071-32f40ad7f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4cf63f3", "verdict": "ok", "en": ["Everyone speaks Swedish.", "Everybody speaks Swedish.", "Everyone is speaking Swedish."]}
+{"id": "lb:324e5eccd-327bfe6a4", "verdict": "reject", "reason": "political or contested content"}
+{"id": "8s:72e5068", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7bea089", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e07e73", "verdict": "ok", "en": ["Light is important for people.", "Light is important to people.", "Light is important for humans."]}

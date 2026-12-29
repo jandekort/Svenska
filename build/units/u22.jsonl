@@ -1,0 +1,100 @@
+{"id": "lb:10a51d0b-100986bb", "unit": 22, "sv": "Vi hade fått Anitas rum.", "en": ["We had got Anita's room.", "We had been given Anita's room."], "source": "LäSBarT", "targets": ["rum/nn", "v1"]}
+{"id": "lb:10f1fe55-1020340d", "unit": 22, "sv": "Jag hittade henne utanför rummet.", "en": ["I found her outside the room."], "source": "LäSBarT", "targets": ["rum/nn", "v1"]}
+{"id": "lb:8af635f94-8a229eba2", "unit": 22, "sv": "Stefans lägenhet har tre rum.", "en": ["Stefan's apartment has three rooms.", "Stefan's flat has three rooms."], "source": "LäSBarT", "targets": ["lägenhet/nn", "rum/nn"]}
+{"id": "8s:0347c7b", "unit": 22, "sv": "De har fått brevet.", "en": ["They have received the letter.", "They have got the letter."], "source": "8 Sidor", "targets": ["brev/nn", "v1"]}
+{"id": "lb:2ad1bf78-2a06433c", "unit": 22, "sv": "Fick du mitt brev?", "en": ["Did you get my letter?", "Did you receive my letter?"], "source": "LäSBarT", "targets": ["brev/nn", "v1"]}
+{"id": "lb:2abb6267-2a88b345", "unit": 22, "sv": "Tog du med presenten?", "en": ["Did you bring the present?", "Did you bring the gift?"], "source": "LäSBarT", "targets": ["present/nn", "v1"]}
+{"id": "lb:102a6f40-100024ca", "unit": 22, "sv": "Är det där din present?", "en": ["Is that your present?", "Is that your gift?"], "source": "LäSBarT", "targets": ["present/nn"]}
+{"id": "8s:855b773", "unit": 22, "sv": "Barn brukar få presenter.", "en": ["Children usually get presents.", "Children usually get gifts."], "source": "8 Sidor", "targets": ["present/nn"]}
+{"id": "8s:7ecf341", "unit": 22, "sv": "Sverige vill vinna guld.", "en": ["Sweden wants to win gold."], "source": "8 Sidor", "targets": ["guld/nn"]}
+{"id": "8s:969ca92", "unit": 22, "sv": "Armand Duplantis fick guld.", "en": ["Armand Duplantis got gold.", "Armand Duplantis received gold."], "source": "8 Sidor", "targets": ["guld/nn", "v1"]}
+{"id": "lb:10e70b9f-10c864b4", "unit": 22, "sv": "Det finns nio andra lägenheter.", "en": ["There are nine other apartments.", "There are nine other flats."], "source": "LäSBarT", "targets": ["lägenhet/nn"]}
+{"id": "lb:b1d891cd8-b10a57711", "unit": 22, "sv": "Jag gick tillbaka till Frederic Blooms lägenhet.", "en": ["I went back to Frederic Bloom's apartment.", "I walked back to Frederic Bloom's apartment.", "I went back to Frederic Bloom's flat."], "source": "LäSBarT", "targets": ["lägenhet/nn", "v1"]}
+{"id": "8s:7b1291c", "unit": 22, "sv": "Där gör de papper.", "en": ["They make paper there.", "There they make paper."], "source": "8 Sidor", "targets": ["papper/nn"]}
+{"id": "lb:101570f5-10c0fecd", "unit": 22, "sv": "Pappret är tomt.", "en": ["The paper is blank.", "The paper is empty."], "source": "LäSBarT", "targets": ["papper/nn"]}
+{"id": "lb:2a3b6393-2ab63eb0", "unit": 22, "sv": "Pappa hämtade papper.", "en": ["Dad fetched paper.", "Dad got paper."], "source": "LäSBarT", "targets": ["papper/nn", "v1"]}
+{"id": "lb:10e25241-10b2d531", "unit": 22, "sv": "Du har ju telefon.", "en": ["You have a phone, after all.", "You do have a telephone, after all."], "source": "LäSBarT", "targets": ["telefon/nn"]}
+{"id": "8s:0ae6b16", "unit": 22, "sv": "Familjen hade en telefon.", "en": ["The family had a telephone.", "The family had a phone."], "source": "8 Sidor", "targets": ["telefon/nn", "v1"]}
+{"id": "8s:4cc2a3a", "unit": 22, "sv": "Många använder sin telefon.", "en": ["Many people use their phone.", "Many use their phone.", "Many people use their telephone."], "source": "8 Sidor", "targets": ["telefon/nn"]}
+{"id": "lb:2ad65ac6-2ac4ac79", "unit": 22, "sv": "Han har tusen knivar.", "en": ["He has a thousand knives.", "He has one thousand knives."], "source": "LäSBarT", "targets": ["kniv/nn"]}
+{"id": "lb:10ab14d3-10a7c1bb", "unit": 22, "sv": "Jag sätter mig på sängen.", "en": ["I sit down on the bed.", "I am sitting down on the bed."], "source": "LäSBarT", "targets": ["säng/nn"]}
+{"id": "lb:2ab00671-2a11fd6a", "unit": 22, "sv": "Filippa sitter på sin säng.", "en": ["Filippa is sitting on her bed.", "Filippa sits on her bed."], "source": "LäSBarT", "targets": ["säng/nn"]}
+{"id": "lb:1020edc9-108ed529", "unit": 22, "sv": "Jag vill hem till min säng.", "en": ["I want to go home to my bed."], "source": "LäSBarT", "targets": ["säng/nn"]}
+{"id": "lb:10a5b0ca-102575b4", "unit": 22, "sv": "Jag sitter kvar på golvet.", "en": ["I stay sitting on the floor.", "I remain sitting on the floor.", "I remain seated on the floor."], "source": "LäSBarT", "targets": ["golv/nn"]}
+{"id": "lb:b1837e8b1-b1c9808d0", "unit": 22, "sv": "Du är inte på golvet nu.", "en": ["You are not on the floor now."], "source": "LäSBarT", "targets": ["golv/nn"]}
+{"id": "lb:2a1495c2-2a3375e3", "unit": 22, "sv": "Hon går fram och tillbaka på golvet.", "en": ["She walks back and forth across the floor.", "She is walking back and forth across the floor.", "She walks back and forth on the floor."], "source": "LäSBarT", "targets": ["golv/nn"]}
+{"id": "lb:2a66dda2-2a120ac1", "unit": 22, "sv": "Simon gick från bordet utan att svara.", "en": ["Simon left the table without answering.", "Simon walked away from the table without answering.", "Simon went from the table without answering."], "source": "LäSBarT", "targets": ["bord/nn", "v1"]}
+{"id": "lb:2a74a3c4-2a31760a", "unit": 22, "sv": "Love följer med Alva fram till bordet.", "en": ["Love goes with Alva up to the table.", "Love follows Alva up to the table.", "Love comes along with Alva up to the table."], "source": "LäSBarT", "targets": ["bord/nn"]}
+{"id": "8s:4c492ba", "unit": 22, "sv": "Filmen är precis klar.", "en": ["The film is just finished.", "The movie is just finished.", "The film has just been finished."], "source": "8 Sidor", "targets": ["precis/x"]}
+{"id": "lb:10aef3a4-10d968e6", "unit": 22, "sv": "Milo lyssnade ändå inte.", "en": ["Milo still did not listen.", "Milo did not listen anyway."], "source": "LäSBarT", "targets": ["v1", "ändå/x"]}
+{"id": "8s:0af96a8", "unit": 22, "sv": "Regeringen sa ändå ja.", "en": ["The government said yes anyway.", "The government still said yes."], "source": "8 Sidor", "targets": ["regering/nn", "v1", "ändå/x"]}
+{"id": "8s:7b09d91", "unit": 22, "sv": "De får lön ändå.", "en": ["They get paid anyway.", "They get a salary anyway.", "They still get paid."], "source": "8 Sidor", "targets": ["ändå/x"]}
+{"id": "lb:2a97a70e-2a44d773", "unit": 22, "sv": "Hon ser allvarlig ut.", "en": ["She looks serious."], "source": "LäSBarT", "targets": ["allvarlig/av"]}
+{"id": "lb:32895fe78-32af6f8bd", "unit": 22, "sv": "Det är mycket allvarligt.", "en": ["It is very serious.", "That is very serious."], "source": "LäSBarT", "targets": ["allvarlig/av"]}
+{"id": "lb:106a598b-10a6e6b0", "unit": 22, "sv": "Jag stannar och suckar.", "en": ["I stop and sigh."], "source": "LäSBarT", "targets": ["sucka/vb"]}
+{"id": "lb:b1f13ea42-b17541f3a", "unit": 22, "sv": "Jag suckar tyst igen.", "en": ["I sigh quietly again.", "I am sighing quietly again."], "source": "LäSBarT", "targets": ["sucka/vb"]}
+{"id": "8s:032db1d", "unit": 22, "sv": "Planen är inte rättvis.", "en": ["The plan is not fair."], "source": "8 Sidor", "targets": ["plan/nn"]}
+{"id": "8s:06107f2", "unit": 22, "sv": "De har egna planer.", "en": ["They have their own plans.", "They have plans of their own."], "source": "8 Sidor", "targets": ["plan/nn"]}
+{"id": "8s:03fb327", "unit": 22, "sv": "De är Sveriges regering.", "en": ["They are Sweden's government.", "They are the government of Sweden."], "source": "8 Sidor", "targets": ["regering/nn"]}
+{"id": "8s:06276e9", "unit": 22, "sv": "Ebba Andersson blev tvåa.", "en": ["Ebba Andersson came second.", "Ebba Andersson finished second."], "source": "8 Sidor", "targets": ["tvåa/nn", "v1"]}
+{"id": "8s:064fc0f", "unit": 22, "sv": "Ebba Andersson var tvåa.", "en": ["Ebba Andersson was second."], "source": "8 Sidor", "targets": ["tvåa/nn", "v1"]}
+{"id": "8s:0681534", "unit": 22, "sv": "Laget Västervik kom tvåa.", "en": ["The team Västervik came second.", "The team Västervik came in second."], "source": "8 Sidor", "targets": ["tvåa/nn", "v1"]}
+{"id": "8s:03dc895", "unit": 22, "sv": "Riksdagens hus är gamla.", "en": ["The parliament's buildings are old.", "The Riksdag's buildings are old.", "The parliament's houses are old."], "source": "8 Sidor", "targets": ["riksdag/nn"]}
+{"id": "lb:8ad0a1ee8-8a58124c1", "unit": 22, "sv": "Riksdagen tycker som regeringen.", "en": ["The parliament thinks the same as the government.", "The Riksdag thinks the same as the government.", "The parliament thinks like the government."], "source": "LäSBarT", "targets": ["regering/nn", "riksdag/nn"]}
+{"id": "8s:03677df", "unit": 22, "sv": "Malmö FF blev trea.", "en": ["Malmö FF came third.", "Malmö FF finished third."], "source": "8 Sidor", "targets": ["trea/nn", "v1"]}
+{"id": "8s:4c02465", "unit": 22, "sv": "Emma Wikén var trea.", "en": ["Emma Wikén was third."], "source": "8 Sidor", "targets": ["trea/nn", "v1"]}
+{"id": "8s:7e26f64", "unit": 22, "sv": "Trea blev Timo Lahti.", "en": ["Timo Lahti came third.", "Third was Timo Lahti.", "Timo Lahti finished third."], "source": "8 Sidor", "targets": ["trea/nn", "v1"]}
+{"id": "8s:0368f5b", "unit": 22, "sv": "Sverige tävlar mot Finland.", "en": ["Sweden competes against Finland.", "Sweden is competing against Finland."], "source": "8 Sidor", "targets": ["tävla/vb"]}
+{"id": "8s:06716bc", "unit": 22, "sv": "Han tävlar för USA.", "en": ["He competes for the USA.", "He is competing for the USA.", "He competes for the United States."], "source": "8 Sidor", "targets": ["tävla/vb"]}
+{"id": "8s:1374f2a", "unit": 22, "sv": "Eric gillar att tävla.", "en": ["Eric likes to compete.", "Eric likes competing."], "source": "8 Sidor", "targets": ["tävla/vb"]}
+{"id": "8s:13b05a8", "unit": 22, "sv": "Kommunen ska ordna det.", "en": ["The municipality will arrange it.", "The municipality is going to arrange it.", "The municipality will arrange that."], "source": "8 Sidor", "targets": ["kommun/nn"]}
+{"id": "8s:4c2f0a6", "unit": 22, "sv": "Min kommun säger nej.", "en": ["My municipality says no.", "My municipality is saying no."], "source": "8 Sidor", "targets": ["kommun/nn"]}
+{"id": "8s:72840d0", "unit": 22, "sv": "Sveriges kommuner har problem.", "en": ["Sweden's municipalities have problems.", "The municipalities of Sweden have problems."], "source": "8 Sidor", "targets": ["kommun/nn"]}
+{"id": "8s:06acc84", "unit": 22, "sv": "Matchen var länge jämn.", "en": ["The match was even for a long time.", "The match was close for a long time.", "The game was even for a long time."], "source": "8 Sidor", "targets": ["jämn/av", "v1"]}
+{"id": "8s:0acf88f", "unit": 22, "sv": "Valet är mycket jämnt.", "en": ["The election is very close.", "The election is very even."], "source": "8 Sidor", "targets": ["jämn/av"]}
+{"id": "lb:325caf889-327e5e9b8", "unit": 22, "sv": "Matchen blev mycket jämn.", "en": ["The match became very even.", "The match became very close.", "The game became very even."], "source": "LäSBarT", "targets": ["jämn/av", "v1"]}
+{"id": "lb:b12855d4a-b14786fdf", "unit": 22, "sv": "Vi tittade inte ens in.", "en": ["We did not even look in.", "We did not even look inside."], "source": "LäSBarT", "targets": ["ens/x", "v1"]}
+{"id": "lb:10ab6b26-100491a9", "unit": 22, "sv": "De tittar inte ens på oss.", "en": ["They do not even look at us.", "They are not even looking at us."], "source": "LäSBarT", "targets": ["ens/x"]}
+{"id": "lb:10429399-1031d2a8", "unit": 22, "sv": "Letar du efter någon?", "en": ["Are you looking for someone?", "Are you looking for somebody?", "Are you looking for anyone?"], "source": "LäSBarT", "targets": ["leta/vb"]}
+{"id": "lb:10a854d8-10c01625", "unit": 22, "sv": "Hon letade och letade.", "en": ["She searched and searched.", "She looked and looked."], "source": "LäSBarT", "targets": ["leta/vb", "v1"]}
+{"id": "lb:152315e1-1588e776", "unit": 22, "sv": "Jag letar efter Hugo.", "en": ["I am looking for Hugo.", "I look for Hugo."], "source": "LäSBarT", "targets": ["leta/vb"]}
+{"id": "lb:10296da5-103b0eae", "unit": 22, "sv": "Erik var både ledsen och arg.", "en": ["Erik was both sad and angry."], "source": "LäSBarT", "targets": ["både_och/x", "v1"]}
+{"id": "8s:1391c3c", "unit": 22, "sv": "Han både jobbade och studerade.", "en": ["He both worked and studied."], "source": "8 Sidor", "targets": ["både_och/x", "v1"]}
+{"id": "lb:b1922bed9-b1467d778", "unit": 22, "sv": "Både mamma och pappa är med.", "en": ["Both Mom and Dad are there.", "Both Mom and Dad are taking part.", "Both Mum and Dad are there."], "source": "LäSBarT", "targets": ["både_och/x"]}
+{"id": "lb:1001e57d-10a91f94", "unit": 22, "sv": "Ibland skrattade de högt.", "en": ["Sometimes they laughed loudly.", "Sometimes they laughed out loud."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:100aae01-101c9db4", "unit": 22, "sv": "Klockan var bara åtta.", "en": ["It was only eight o'clock.", "It was only eight."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:100d3fba-107e9695", "unit": 22, "sv": "Vi har hittat Maja!", "en": ["We have found Maja!"], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:0329795", "unit": 22, "sv": "Hon hade problem hemma.", "en": ["She had problems at home."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:100dde18-10f1d4b4", "unit": 22, "sv": "Ingenting fick hända henne!", "en": ["Nothing was allowed to happen to her!", "Nothing must happen to her!"], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:1010687d-106fab54", "unit": 22, "sv": "Det var Majas mamma.", "en": ["It was Maja's mom.", "It was Maja's mother.", "That was Maja's mom."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:032ea83", "unit": 22, "sv": "Fyra svenskar var med.", "en": ["Four Swedes took part.", "Four Swedes were there.", "Four Swedes participated."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:1015aba5-10bd6685", "unit": 22, "sv": "Alltså var ingen hemma.", "en": ["So no one was home.", "So nobody was home.", "So no one was at home."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:0339f9c", "unit": 22, "sv": "Det tog två dagar.", "en": ["It took two days."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "8s:034176d", "unit": 22, "sv": "Det gick mycket fort.", "en": ["It went very fast.", "It went very quickly."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:10207bf9-101d0f90", "unit": 22, "sv": "Hon var tio år.", "en": ["She was ten years old.", "She was ten."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:03440ae", "unit": 22, "sv": "Hon sa inte hur.", "en": ["She did not say how."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:10216878-108698b0", "unit": 22, "sv": "Hon såg på Finn.", "en": ["She looked at Finn."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:102407f6-10e96f49", "unit": 22, "sv": "Den var alldeles ny.", "en": ["It was completely new.", "It was brand new."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:034cb0b", "unit": 22, "sv": "Tusen personer har svarat.", "en": ["A thousand people have answered.", "A thousand people have replied.", "One thousand people have answered."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:10300c37-10272f9e", "unit": 22, "sv": "Erik såg på Nick.", "en": ["Erik looked at Nick."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:1035b33d-107bd496", "unit": 22, "sv": "Det gick några veckor.", "en": ["A few weeks passed.", "Some weeks passed.", "A few weeks went by."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:103dd728-10d4dc47", "unit": 22, "sv": "Pappa såg honom också.", "en": ["Dad saw him too.", "Dad also saw him."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:103ec447-10efc6fd", "unit": 22, "sv": "Lisa väntade och väntade.", "en": ["Lisa waited and waited."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:10409f88-1065facd", "unit": 22, "sv": "När sa han det?", "en": ["When did he say that?", "When did he say it?"], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:03758e1", "unit": 22, "sv": "Den var helt ny.", "en": ["It was completely new.", "It was entirely new.", "It was brand new."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:10414519-10b55046", "unit": 22, "sv": "Lisa kramade henne också.", "en": ["Lisa hugged her too.", "Lisa also hugged her."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:037c1d4", "unit": 22, "sv": "Alla partier sa ja.", "en": ["All parties said yes.", "All the parties said yes."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:104c04cc-10127d36", "unit": 22, "sv": "Nick var inte där.", "en": ["Nick was not there."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:104e01fc-10b12b38", "unit": 22, "sv": "Det blev tyst igen.", "en": ["It became quiet again.", "It got quiet again.", "It went quiet again."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:0388b8f", "unit": 22, "sv": "Han hade problem då.", "en": ["He had problems then.", "He had problems at that time."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:106334f9-10a15acf", "unit": 22, "sv": "Hur såg det ut?", "en": ["What did it look like?", "How did it look?"], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:0390dec", "unit": 22, "sv": "Barnet var två år.", "en": ["The child was two years old.", "The child was two."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:1065eefd-101b00bf", "unit": 22, "sv": "Jag såg mot dörren.", "en": ["I looked toward the door.", "I looked towards the door."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:039a2ef", "unit": 22, "sv": "De andra var elever.", "en": ["The others were pupils.", "The others were students."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "8s:03b8a41", "unit": 22, "sv": "Människor har blivit arga.", "en": ["People have become angry.", "People have gotten angry.", "People have got angry."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:1076601c-10f5bc43", "unit": 22, "sv": "De pratade om Jake.", "en": ["They talked about Jake.", "They were talking about Jake."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:03b9265", "unit": 22, "sv": "Mannen jobbade på tåget.", "en": ["The man worked on the train.", "The man was working on the train."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:107708cb-10c0dd94", "unit": 22, "sv": "Han var ju svensk.", "en": ["He was Swedish, after all."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "8s:03d9830", "unit": 22, "sv": "Den kom från Nordamerika.", "en": ["It came from North America."], "source": "8 Sidor", "targets": ["v1"]}
+{"id": "lb:107ae1aa-1067df54", "unit": 22, "sv": "Det blev väldigt fint.", "en": ["It turned out very nice.", "It became very nice.", "It turned out very beautiful."], "source": "LäSBarT", "targets": ["v1"]}
+{"id": "lb:107e6bd9-10f18977", "unit": 22, "sv": "De andra sa inget.", "en": ["The others said nothing.", "The others did not say anything."], "source": "LäSBarT", "targets": ["v1"]}

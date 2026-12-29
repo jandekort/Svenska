@@ -1,0 +1,130 @@
+{"id": "8s:13fae5f", "verdict": "ok", "en": ["It was unusually early."]}
+{"id": "8s:16c472b", "verdict": "ok", "en": ["It starts so early.", "It begins so early.", "It is starting so early."]}
+{"id": "lb:1059d462-107e258f", "verdict": "ok", "en": ["Erik woke up early.", "Erik woke early."]}
+{"id": "lb:b1d67e748-b150d7caa", "verdict": "ok", "en": ["They seem to be happy together.", "They seem to get on well together.", "They seem to like being together."]}
+{"id": "8s:4cd5d66", "verdict": "ok", "en": ["She is happy there.", "She likes it there.", "She feels at home there."]}
+{"id": "lb:b132fd0eb-b1e84e409", "verdict": "ok", "en": ["She seems to be happy.", "She looks happy.", "She seems to like it."]}
+{"id": "8s:4cac54c", "verdict": "ok", "en": ["It just went black.", "It just turned black.", "Everything just went black."]}
+{"id": "lb:10b8cb0c-10a35f3a", "verdict": "ok", "en": ["It is black."]}
+{"id": "8s:7e48d47", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:0336b0b", "verdict": "ok", "en": ["The film is about love.", "The movie is about love."]}
+{"id": "8s:063c848", "verdict": "ok", "en": ["They are looking for love.", "They look for love.", "They are searching for love."]}
+{"id": "8s:0a3d50f", "verdict": "ok", "en": ["It is the day of love.", "It is love's day."]}
+{"id": "8s:03476db", "verdict": "ok", "en": ["Now I am on holiday.", "Now I am on vacation.", "Now I have a holiday."]}
+{"id": "lb:b11c9c153-b13b337dc", "verdict": "ok", "en": ["I am on holiday anyway.", "I am on vacation anyway.", "I have a holiday anyway."]}
+{"id": "8s:16ea76d", "verdict": "ok", "en": ["Now I am taking a holiday!", "Now I am taking a vacation!", "Now I am going on holiday!"]}
+{"id": "lb:32d844417-321b8165b", "verdict": "ok", "en": ["Anna was very happy."]}
+{"id": "lb:1540a10f-15908d7a", "verdict": "ok", "en": ["He was happy."]}
+{"id": "8s:be058b1", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:0a1251c", "verdict": "ok", "en": ["They exercise in their free time.", "They train in their free time.", "They work out in their spare time."]}
+{"id": "lb:1019ed33-10bf3e40", "verdict": "reject", "reason": "misanalysed word: fritids (after-school centre), not fritid"}
+{"id": "8s:13c1309", "verdict": "ok", "en": ["What do you do in your free time?", "What do you do in your spare time?"]}
+{"id": "lb:10a2e387-108b7670", "verdict": "ok", "en": ["Lisa is so proud."]}
+{"id": "8s:03ad309", "verdict": "ok", "en": ["I am very proud."]}
+{"id": "lb:b120e4968-b1af94f74", "verdict": "ok", "en": ["Mrs Berg was proud.", "Mrs. Berg was proud."]}
+{"id": "lb:b1b7afc28-b10d154fa", "verdict": "ok", "en": ["I have done that before.", "I have done it before."]}
+{"id": "lb:10b87db3-100b8e20", "verdict": "ok", "en": ["Ronja and Kalle used to be together.", "Before, Ronja and Kalle were together.", "Ronja and Kalle were together before."]}
+{"id": "lb:10d142c8-10a4bd8c", "verdict": "reject", "reason": "nonstandard spelling (dej/dom), not to imitate"}
+{"id": "8s:06feab3", "verdict": "ok", "en": ["What do you wish for?", "What would you like?"]}
+{"id": "lb:2a6d17e8-2a532de9", "verdict": "ok", "en": ["I wish for rain!", "I am wishing for rain!"]}
+{"id": "lb:2a798d18-2a4a63ba", "verdict": "reject", "reason": "nonstandard spelling (dej/dom), not to imitate"}
+{"id": "8s:03544ed", "verdict": "ok", "en": ["Now the summer holidays are over.", "Now the summer holiday is over.", "Now the summer break is over."]}
+{"id": "lb:1522044f-158d5c96", "verdict": "ok", "en": ["It is soon the summer holidays.", "The summer holidays are soon.", "It will soon be the summer holidays."]}
+{"id": "lb:15f8351f-1587ab50", "verdict": "ok", "en": ["Now the summer holidays were here!", "Now the summer holiday was here!", "Now the summer break was here!"]}
+{"id": "lb:b181ac9f0-b1c98e24e", "verdict": "ok", "en": ["It is starting to get light.", "It is beginning to get light.", "It starts to get light."]}
+{"id": "lb:102a5b7d-10c04602", "verdict": "reject", "reason": "colloquial and contradictory (aldrig ... snart), not to imitate"}
+{"id": "lb:15504386-152fbe60", "verdict": "ok", "en": ["Outside it was still light.", "It was still light outside."]}
+{"id": "8s:3e8e746", "verdict": "ok", "en": ["South Korea had the lead for a long time.", "South Korea was in the lead for a long time."]}
+{"id": "8s:8820a2a", "verdict": "ok", "en": ["Sweden took the lead early.", "Sweden took an early lead."]}
+{"id": "8s:be1ed3c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1692849", "verdict": "ok", "en": ["He firmly says no.", "He says no firmly.", "He is firmly saying no."]}
+{"id": "lb:b17656cce-b1d7e25d4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b10c2f7cc-b16a41d46", "verdict": "reject", "reason": "grammar: supine of bestämma (second conjugation)"}
+{"id": "lb:b1be7c134-b19caf09c", "verdict": "ok", "en": ["Despite that, I continue.", "In spite of that, I continue.", "Despite that, I carry on."]}
+{"id": "lb:b1573382b-b1bbe1cdc", "verdict": "ok", "en": ["I like it here, after all.", "I am happy here, after all.", "I like it here, in spite of everything."]}
+{"id": "8s:13cbbb3", "verdict": "ok", "en": ["Despite that, there were problems.", "In spite of that, there were problems.", "Despite that, there was a problem."]}
+{"id": "lb:10091e4b-106e37be", "verdict": "ok", "en": ["Now we are leaving.", "Now we are off.", "Now we have to go."]}
+{"id": "lb:151562d0-15eb1a3a", "verdict": "ok", "en": ["Doesn't it fly away?", "Does it not fly away?", "Isn't it flying away?"]}
+{"id": "lb:10bbd7f5-101ac53a", "verdict": "ok", "en": ["We ride off.", "We ride away.", "We are riding off."]}
+{"id": "8s:85a73a4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2af1f9df-2a7876c8", "verdict": "reject", "reason": "nonstandard spelling (dej/dom), not to imitate"}
+{"id": "lb:b155a64b6-b1ec39a8a", "verdict": "ok", "en": ["What kind is it?", "What sort is it?", "What kind is that?"]}
+{"id": "lb:109a771c-10a33361", "verdict": "ok", "en": ["He is nowhere to be seen.", "There is no sign of him."]}
+{"id": "lb:2a40c8d0-2a6193c3", "verdict": "reject", "reason": "nonstandard spelling (dej/dom), not to imitate"}
+{"id": "lb:2af9a32e-2a994821", "verdict": "ok", "en": ["The house is barely visible.", "The house can hardly be seen.", "You can barely see the house."]}
+{"id": "lb:10d3738f-1026837f", "verdict": "ok", "en": ["I have looked everywhere.", "I have searched everywhere."]}
+{"id": "lb:b115b5192-b1c12e99b", "verdict": "ok", "en": ["Their eyes are everywhere."]}
+{"id": "lb:b145a573b-b1e4021bf", "verdict": "reject", "reason": "nonstandard spelling (dej/dom), not to imitate"}
+{"id": "8s:3e971f8", "verdict": "ok", "en": ["They check their borders.", "They control their borders.", "They are checking their borders."]}
+{"id": "8s:bef74e0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c4ae919", "verdict": "ok", "en": ["Nobody is going to check that.", "No one is going to check that.", "Nobody will check it."]}
+{"id": "8s:3e5fbaa", "verdict": "ok", "en": ["They have low wages.", "They have low salaries.", "They have low pay."]}
+{"id": "8s:f0cb68f", "verdict": "ok", "en": ["Ryanair has low prices."]}
+{"id": "lb:32d169f35-32719159b", "verdict": "reject", "reason": "grammar: past of ligga (strong verb), misanalysed as adjective"}
+{"id": "8s:7b80cc2", "verdict": "ok", "en": ["About half are back.", "Approximately half are back.", "Roughly half are back."]}
+{"id": "8s:cce64f4", "verdict": "ok", "en": ["Many use only half.", "Many people use only half.", "Many only use half."]}
+{"id": "8s:dba8adc", "verdict": "ok", "en": ["Half want to do it.", "Half of them want to do it.", "Half want to do that."]}
+{"id": "lb:152a0e40-151a6def", "verdict": "ok", "en": ["I had no idea."]}
+{"id": "lb:b13ad3036-b1df8b25c", "verdict": "ok", "en": ["I have no idea."]}
+{"id": "lb:b1e2cfc30-b196b0991", "verdict": "ok", "en": ["Felix had no idea."]}
+{"id": "lb:108d3c7d-109a43d4", "verdict": "ok", "en": ["Is your dad dead?", "Is your father dead?"]}
+{"id": "8s:0347a13", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:066d44e", "verdict": "ok", "en": ["He was also dead.", "He was dead too."]}
+{"id": "lb:32cf2c4ea-32dc76dcf", "verdict": "ok", "en": ["Fifteen pupils watched.", "Fifteen students watched.", "Fifteen pupils were watching."]}
+{"id": "lb:b1c42c614-b19684851", "verdict": "reject", "reason": "colloquial tag \"va\" without comma, not to imitate"}
+{"id": "8s:96277dc", "verdict": "ok", "en": ["Fifteen countries competed."]}
+{"id": "lb:b14704134-b17b99671", "verdict": "ok", "en": ["Nobody makes a sound.", "No one makes a sound.", "Nobody says a word."]}
+{"id": "lb:2aadc5a1-2aac2a55", "verdict": "ok", "en": ["It is a pleasant sound.", "It is a nice sound."]}
+{"id": "8s:03ee1db", "verdict": "ok", "en": ["The sound is loud."]}
+{"id": "8s:065cf93", "verdict": "ok", "en": ["The prosecutor complained about the verdict.", "The prosecutor complained about the judgment."]}
+{"id": "lb:325df86f7-32c73951a", "verdict": "ok", "en": ["The prosecutor believes her."]}
+{"id": "8s:131c5e7", "verdict": "ok", "en": ["Rasmus Öman is a prosecutor."]}
+{"id": "lb:15c01996-15acb361", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "lb:10d5e829-10673d10", "verdict": "ok", "en": ["People look at me curiously.", "People are looking at me curiously."]}
+{"id": "lb:10dd40df-107c81ca", "verdict": "ok", "en": ["Everyone looked curiously at the ball.", "Everybody looked curiously at the ball."]}
+{"id": "lb:32f99c520-32a8c7a38", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:1339403", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:133fcb9", "verdict": "ok", "en": ["That man is dead."]}
+{"id": "lb:b16236ff2-b1dea076a", "verdict": "ok", "en": ["His mum was dead.", "His mother was dead.", "His mom was dead."]}
+{"id": "lb:b174232f1-b1f7dec01", "verdict": "ok", "en": ["He had looked everywhere.", "He had searched everywhere."]}
+{"id": "8s:3e245d8", "verdict": "ok", "en": ["Now he is dead.", "He is dead now."]}
+{"id": "8s:3eaaff8", "verdict": "ok", "en": ["Now she is dead.", "She is dead now."]}
+{"id": "lb:10262668-10002592", "verdict": "ok", "en": ["It is the summer holidays.", "It is the summer holiday.", "It is summer break."]}
+{"id": "8s:46d9fad", "verdict": "ok", "en": ["He should be proud.", "He ought to be proud."]}
+{"id": "8s:72e3169", "verdict": "ok", "en": ["The prosecutor does not agree.", "The prosecutor disagrees."]}
+{"id": "8s:7b4ba69", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b620ab", "verdict": "ok", "en": ["Now it is the summer holidays.", "Now it is the summer holiday.", "Now it is summer break."]}
+{"id": "lb:15245816-15354bd4", "verdict": "ok", "en": ["It was the summer holidays.", "It was the summer holiday.", "It was summer break."]}
+{"id": "8s:7be96e2", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:7e0ed55", "verdict": "ok", "en": ["That makes us proud!", "It makes us proud!"]}
+{"id": "lb:158c3da3-150e8ddf", "verdict": "reject", "reason": "grammar: past of sticka (strong verb); nonstandard spelling"}
+{"id": "lb:2a00cfd6-2a10c8f7", "verdict": "ok", "en": ["I looked everywhere.", "I searched everywhere."]}
+{"id": "lb:2a1d2d97-2aff99d2", "verdict": "reject", "reason": "grammar: past of sticka (strong verb); fragment"}
+{"id": "8s:7ee85d9", "verdict": "ok", "en": ["It is about love."]}
+{"id": "lb:2a2d6b71-2a62cd50", "verdict": "ok", "en": ["Felix gets curious.", "Felix becomes curious.", "Felix is getting curious."]}
+{"id": "lb:2a39cd94-2acf4ab0", "verdict": "ok", "en": ["Now the summer holidays begin!", "Now the summer holidays start!", "Now the summer holiday begins!"]}
+{"id": "lb:2a76e8e9-2a99c713", "verdict": "ok", "en": ["Now it is finally the summer holidays!", "Now it is finally the summer holiday!", "Now it is finally summer break!"]}
+{"id": "lb:2ab0ca8d-2af012bc", "verdict": "ok", "en": ["Is it love?", "Is that love?"]}
+{"id": "lb:2ab351fc-2a16d8d6", "verdict": "ok", "en": ["She is far too curious.", "She is much too curious.", "She is way too curious."]}
+{"id": "8s:8897e8d", "verdict": "ok", "en": ["Many die too early.", "Many people die too early.", "Many die too soon."]}
+{"id": "lb:325ada51e-320584166", "verdict": "ok", "en": ["We are happy and proud.", "We are glad and proud."]}
+{"id": "lb:326853bb0-32bbb80b5", "verdict": "reject", "reason": "ambiguous negation, needs context"}
+{"id": "lb:32c49ce32-3272591d2", "verdict": "ok", "en": ["We are proud of you."]}
+{"id": "lb:8a5a3cb10-8a5fa4ea8", "verdict": "ok", "en": ["Love is a lot, maybe everything.", "Love is a lot, perhaps everything."]}
+{"id": "lb:8a95d6cc2-8a7fba9de", "verdict": "ok", "en": ["Is this not love too?", "Isn't this also love?", "Is this not also love?"]}
+{"id": "lb:8ae21166e-8ab77e232", "verdict": "ok", "en": ["What does love mean to you?"]}
+{"id": "8s:be89437", "verdict": "ok", "en": ["Maybe he is dead.", "Perhaps he is dead."]}
+{"id": "lb:b112ac24a-b18c4d130", "verdict": "ok", "en": ["Everything was empty and dead."]}
+{"id": "8s:c486f28", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:b122b524b-b1c2cc65f", "verdict": "ok", "en": ["The dead man speaks!", "The dead man is speaking!"]}
+{"id": "lb:b12a96c82-b1263d376", "verdict": "ok", "en": ["It was a black Harley-Davidson."]}
+{"id": "lb:b135fad65-b15e36767", "verdict": "ok", "en": ["It was a happy moment."]}
+{"id": "lb:b1399b85f-b1e9aa83c", "verdict": "ok", "en": ["Mum went off to work.", "Mom went off to work.", "Mum left for work."]}
+{"id": "lb:b13d42e17-b1e6a3b5a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b143d59ff-b1fdf258a", "verdict": "ok", "en": ["He did not have a clue.", "He had no idea.", "He did not have any idea."]}
+{"id": "lb:b155fd37e-b16422b7a", "verdict": "ok", "en": ["I myself have no idea.", "I have no idea myself.", "Personally, I have no idea."]}
+{"id": "8s:f92516f", "verdict": "ok", "en": ["He is also dead.", "He is dead too."]}
+{"id": "lb:b15718d64-b1f701c0e", "verdict": "ok", "en": ["Everything was calm and bright.", "Everything was calm and light."]}
+{"id": "8s:032e244", "verdict": "ok", "en": ["It was dead."]}
+{"id": "lb:b15f3f3c3-b1c962813", "verdict": "ok", "en": ["I do not want to be dead!"]}
+{"id": "8s:0624d1d", "verdict": "reject", "reason": "specific news person"}

@@ -1,0 +1,130 @@
+{"id": "8s:131f393", "verdict": "ok", "en": ["Many come to the library.", "Many people come to the library."]}
+{"id": "lb:2a40704f-2ab55748", "verdict": "ok", "en": ["It is fun to be at the library.", "It is fun to be in the library."]}
+{"id": "lb:8a4278777-8a00126a0", "verdict": "ok", "en": ["It can be a school or a library.", "It could be a school or a library.", "It may be a school or a library."]}
+{"id": "8s:f9b6d46", "verdict": "ok", "en": ["Many sleep on the beach.", "Many people sleep on the beach.", "Many are sleeping on the beach."]}
+{"id": "lb:10928db7-102bf23d", "verdict": "ok", "en": ["First I am just going to look at the beach.", "First I will just look at the beach."]}
+{"id": "lb:1007d6b7-10df0b59", "verdict": "reject", "reason": "context: fragment without a verb in the main clause"}
+{"id": "8s:03211c4", "verdict": "ok", "en": ["They walk towards the forest.", "They are walking towards the forest.", "They go towards the forest."]}
+{"id": "lb:10beba93-10cdf129", "verdict": "ok", "en": ["Are we going to the forest again?", "Shall we go to the forest again?"]}
+{"id": "8s:f97f046", "verdict": "ok", "en": ["The forest makes us feel good.", "The forest makes us feel well."]}
+{"id": "8s:0322c9f", "verdict": "ok", "en": ["The bridge is always open."]}
+{"id": "8s:7be5190", "verdict": "ok", "en": ["There are already some bridges.", "There are already a few bridges."]}
+{"id": "8s:ccf4e3f", "verdict": "ok", "en": ["People are also allowed to walk across the bridge.", "People may also walk across the bridge.", "People are also allowed to walk over the bridge."]}
+{"id": "lb:2a28ed30-2a7c91b4", "verdict": "reject", "reason": "context: unclear without the surrounding text"}
+{"id": "lb:b1bf59022-b15f495d1", "verdict": "ok", "en": ["The sky is high."]}
+{"id": "8s:9643202", "verdict": "ok", "en": ["She wants to catch the subway.", "She wants to catch the metro.", "She wants to make it to the subway in time."]}
+{"id": "lb:2a820829-2a449666", "verdict": "ok", "en": ["Then they go home by bus and subway.", "Then they travel home by bus and subway.", "Then they go home by bus and metro."]}
+{"id": "8s:be89ca2", "verdict": "reject", "reason": "error: stray space before the comma"}
+{"id": "8s:0a7351d", "verdict": "ok", "en": ["He paints pictures.", "He paints paintings.", "He is painting pictures."]}
+{"id": "lb:2a18e54d-2a1cd9a5", "verdict": "ok", "en": ["Alva sees Love walk up to the board.", "Alva sees Love go up to the board.", "Alva sees Love walk up to the painting."]}
+{"id": "8s:03273ce", "verdict": "reject", "reason": "specific: person a learner cannot place"}
+{"id": "8s:85d0f18", "verdict": "ok", "en": ["The EU also has a song.", "The EU has a song too."]}
+{"id": "lb:8a2027266-8a93726f6", "verdict": "ok", "en": ["People also sing and listen to singing and music.", "You also sing and listen to singing and music.", "One also sings and listens to song and music."]}
+{"id": "8s:4c5c09b", "verdict": "ok", "en": ["There will be singing and music there.", "There, there will be singing and music."]}
+{"id": "lb:b17574d3a-b14e86da4", "verdict": "ok", "en": ["Are you coming along to fish soon?", "Will you come along and fish soon?", "Are you coming along fishing soon?"]}
+{"id": "lb:32a6f4375-3239b8e92", "verdict": "reject", "reason": "specific: news event"}
+{"id": "8s:4cc37f5", "verdict": "ok", "en": ["Lots of people like to fish.", "Lots of people like fishing.", "A lot of people like to fish."]}
+{"id": "lb:15c60bfa-15f7dec1", "verdict": "ok", "en": ["You know English, after all!", "But you know English!", "You do know English!"]}
+{"id": "8s:13327f3", "verdict": "ok", "en": ["Boys often get old English names.", "Boys are often given old English names."]}
+{"id": "8s:ccc3a73", "verdict": "ok", "en": ["There everyone speaks English with each other.", "Everyone speaks English with each other there.", "There everyone speaks English to each other."]}
+{"id": "8s:f9e5744", "verdict": "reject", "reason": "specific: place name a learner cannot place"}
+{"id": "8s:06e50af", "verdict": "reject", "reason": "specific: person a learner cannot place"}
+{"id": "8s:9621b3f", "verdict": "ok", "en": ["I cannot swim, after all.", "I cannot swim, you know."]}
+{"id": "lb:2a07e5b0-2a83fb86", "verdict": "reject", "reason": "context: odd without the surrounding story"}
+{"id": "8s:85d1776", "verdict": "ok", "en": ["She likes to paint and draw.", "She likes painting and drawing."]}
+{"id": "8s:dbca5b4", "verdict": "ok", "en": ["She draws and writes books for children.", "She illustrates and writes books for children."]}
+{"id": "8s:0a4e74b", "verdict": "reject", "reason": "context: unclear \"den\""}
+{"id": "lb:8aa2debfb-8a4b7d881", "verdict": "ok", "en": ["She does all this just by loving me.", "All this she does just by loving me.", "She does all of this only by loving me."]}
+{"id": "8s:f9bb679", "verdict": "reject", "reason": "specific: news event"}
+{"id": "8s:03602e4", "verdict": "ok", "en": ["Three researchers get the prize.", "Three researchers receive the prize.", "Three scientists get the prize."]}
+{"id": "8s:06067aa", "verdict": "ok", "en": ["He also gets the prize.", "He also receives the prize.", "He gets the prize too."]}
+{"id": "8s:0ae3df0", "verdict": "ok", "en": ["They hand out prizes.", "They give out prizes.", "They are handing out prizes."]}
+{"id": "lb:32c62ae47-32217150e", "verdict": "ok", "en": ["They get to share ten million kronor.", "They get to share ten million crowns."]}
+{"id": "lb:32d02c646-32034603a", "verdict": "ok", "en": ["They get to share nine million kronor.", "They get to share nine million crowns."]}
+{"id": "lb:1018cede-1072c397", "verdict": "ok", "en": ["I look around.", "I am looking around."]}
+{"id": "lb:2aa9103f-2a4a5384", "verdict": "ok", "en": ["Some children walk around and look at the school.", "Some children are walking around and looking at the school.", "A few children walk around and look at the school."]}
+{"id": "lb:3213ab969-32178527f", "verdict": "ok", "en": ["It will cost around eight million kronor.", "It is going to cost about eight million kronor.", "It will cost around eight million crowns."]}
+{"id": "lb:b1808220d-b1fba71d8", "verdict": "ok", "en": ["I see how he hesitates.", "I see him hesitate.", "I can see how he hesitates."]}
+{"id": "lb:107c91c0-103e62e0", "verdict": "ok", "en": ["I hesitate.", "I am hesitating."]}
+{"id": "lb:2a86b415-2aaf8f79", "verdict": "ok", "en": ["Alva hesitates.", "Alva is hesitating."]}
+{"id": "lb:1573a4d4-15dbaf16", "verdict": "ok", "en": ["Oh, so this is where you are sitting!", "Oh, so you are sitting here!", "Oh, so here you sit!"]}
+{"id": "lb:b118e93e9-b1905328d", "verdict": "ok", "en": ["Oh, is it open?", "Oh really, is it open?"]}
+{"id": "lb:2ad753e7-2af210d9", "verdict": "reject", "reason": "context: reply to an unseen remark"}
+{"id": "lb:100e8873-10fa87db", "verdict": "ok", "en": ["I cry inside.", "I am crying inside.", "I cry within myself."]}
+{"id": "lb:104835db-101203b5", "verdict": "ok", "en": ["I forget to cry."]}
+{"id": "lb:2a7820f5-2a52e2d1", "verdict": "ok", "en": ["She cries and cries.", "She is crying and crying."]}
+{"id": "8s:0318bc6", "verdict": "ok", "en": ["Now many are talking about the speech.", "Now many people are talking about the speech.", "Now many talk about the speech."]}
+{"id": "8s:06302d5", "verdict": "reject", "reason": "context: headline-like fragment"}
+{"id": "8s:064b2a4", "verdict": "reject", "reason": "context: refers to an unseen list, \"tal\" ambiguous"}
+{"id": "8s:163851b", "verdict": "reject", "reason": "context: unclear which question and who"}
+{"id": "lb:b151df465-b1296ea4c", "verdict": "reject", "reason": "misanalysed: fråga is the verb here, not the noun this unit teaches"}
+{"id": "lb:b1f8f59bf-b175b7689", "verdict": "ok", "en": ["The question is just how.", "The only question is how."]}
+{"id": "lb:10356c74-104a98a2", "verdict": "ok", "en": ["It is a secret!", "That is a secret!"]}
+{"id": "8s:7bce506", "verdict": "ok", "en": ["He also tells secrets.", "He tells secrets too."]}
+{"id": "lb:2a2d97bd-2a271eb6", "verdict": "ok", "en": ["It is supposed to be a secret.", "It should be a secret.", "It is going to be a secret."]}
+{"id": "lb:2a82752c-2a3873eb", "verdict": "ok", "en": ["Mom points at the food.", "Mom is pointing at the food.", "Mum points at the food.", "Mom points to the food."]}
+{"id": "lb:104777aa-10ecbccf", "verdict": "ok", "en": ["I look at Lisa and point.", "I am looking at Lisa and pointing."]}
+{"id": "lb:106419b1-10c66ca8", "verdict": "ok", "en": ["He points.", "He is pointing."]}
+{"id": "lb:321d7d779-32532ec2e", "verdict": "ok", "en": ["It costs nothing, after all.", "It does not cost anything, you know."]}
+{"id": "lb:328cb4fa2-329e72fbd", "verdict": "ok", "en": ["The war costs a lot of money.", "The war costs much money."]}
+{"id": "8s:03cabc8", "verdict": "ok", "en": ["He is eleven years old.", "He is eleven."]}
+{"id": "8s:0a5efd8", "verdict": "ok", "en": ["She is eleven years old.", "She is eleven."]}
+{"id": "lb:2ab4eb72-2a84b70c", "verdict": "ok", "en": ["He has eleven kronor.", "He has eleven crowns.", "Eleven kronor is what he has."]}
+{"id": "lb:b1405f971-b12d19197", "verdict": "ok", "en": ["Are you making fun of me?", "Are you kidding me?", "Are you joking with me?"]}
+{"id": "lb:b1422c3a3-b1dfd5315", "verdict": "reject", "reason": "context: unclear what is being pushed"}
+{"id": "lb:b1cd20d63-b19a876ba", "verdict": "ok", "en": ["Does she mean it or is she just making fun of me?", "Does she mean it or is she just kidding me?"]}
+{"id": "8s:1602429", "verdict": "ok", "en": ["Three authors get the prize.", "Three authors receive the prize.", "Three writers get the prize."]}
+{"id": "8s:162ae23", "verdict": "reject", "reason": "context: unclear without the news story"}
+{"id": "lb:8a81cd168-8a4e74af6", "verdict": "ok", "en": ["It costs a lot of money.", "That costs a lot of money.", "It costs much money."]}
+{"id": "8s:4cc47d9", "verdict": "reject", "reason": "specific: prize name a learner cannot place"}
+{"id": "8s:7ba3d7c", "verdict": "reject", "reason": "context: unclear \"det\", awkward standalone"}
+{"id": "lb:b12d49502-b1597811d", "verdict": "reject", "reason": "context: unclear \"hon\", odd without the story"}
+{"id": "8s:7ed73b3", "verdict": "ok", "en": ["There will be three prizes."]}
+{"id": "8s:8512647", "verdict": "ok", "en": ["Now they get a prize.", "Now they are getting a prize.", "Now they get prizes."]}
+{"id": "lb:b16d81625-b1c386911", "verdict": "ok", "en": ["You do not need to cry.", "You do not have to cry."]}
+{"id": "8s:9644e4e", "verdict": "ok", "en": ["It also costs money.", "That also costs money.", "It costs money too."]}
+{"id": "lb:10774f46-10c3cabc", "verdict": "ok", "en": ["What is it about?", "What is this about?"]}
+{"id": "8s:a488012", "verdict": "reject", "reason": "context: answer to an unseen statement"}
+{"id": "8s:be30471", "verdict": "ok", "en": ["It costs too much.", "That costs too much."]}
+{"id": "8s:be5989e", "verdict": "reject", "reason": "specific: sports team name, not the word krona"}
+{"id": "lb:2a48e6a7-2ae561db", "verdict": "ok", "en": ["Why are you crying?", "Why do you cry?"]}
+{"id": "lb:2a5702eb-2a3bd3ae", "verdict": "reject", "reason": "error: \"två hundra\" written as two words"}
+{"id": "lb:2a773d9a-2a2ff4ee", "verdict": "ok", "en": ["It is not a question.", "That is not a question."]}
+{"id": "lb:2a7bbe9f-2aa317b7", "verdict": "reject", "reason": "context: odd without the surrounding story"}
+{"id": "8s:f9922d9", "verdict": "reject", "reason": "specific: prize name a learner cannot place"}
+{"id": "lb:2ab96967-2a77c7db", "verdict": "reject", "reason": "context: line of dialogue that needs its scene"}
+{"id": "lb:323abe177-3243723a8", "verdict": "ok", "en": ["The question is whether it is enough.", "The question is if it is enough."]}
+{"id": "lb:32e8c78a2-32b363476", "verdict": "ok", "en": ["Such medicines cost a lot of money.", "Medicines like that cost a lot of money."]}
+{"id": "lb:8a813600a-8a67c0b36", "verdict": "ok", "en": ["Do you have questions?", "Do you have any questions?"]}
+{"id": "8s:0357900", "verdict": "ok", "en": ["There are five different prizes.", "There are five different prices."]}
+{"id": "lb:8a9721a19-8a456a1d8", "verdict": "ok", "en": ["Do you have questions about the EU?", "Do you have any questions about the EU?"]}
+{"id": "lb:8ab79f2da-8a93aa580", "verdict": "ok", "en": ["The price may not always be correct.", "The price is perhaps not always right.", "The price might not always be correct."]}
+{"id": "8s:0a18a20", "verdict": "ok", "en": ["It costs nothing to read.", "It does not cost anything to read."]}
+{"id": "8s:0a53fc6", "verdict": "ok", "en": ["There are eight different prizes.", "There are eight different prices."]}
+{"id": "lb:b1c09e115-b12375a5a", "verdict": "reject", "reason": "error: missing comma before the name addressed"}
+{"id": "lb:b1ce4fd3e-b13cae778", "verdict": "ok", "en": ["Only Dad cries.", "Only Dad is crying."]}
+{"id": "8s:0abc1db", "verdict": "ok", "en": ["It costs nothing.", "It does not cost anything."]}
+{"id": "8s:131957f", "verdict": "reject", "reason": "specific: title of a programme, unclear \"det\""}
+{"id": "8s:1631944", "verdict": "reject", "reason": "specific: news event"}
+{"id": "8s:3e6c498", "verdict": "ok", "en": ["It costs a lot.", "It costs much.", "That costs a lot."]}
+{"id": "lb:108f8336-1044230e", "verdict": "reject", "reason": "context: subjectless sentence, unclear \"hon\""}
+{"id": "8s:470558d", "verdict": "reject", "reason": "specific: prize name a learner cannot place"}
+{"id": "lb:2a0c7062-2a00cbdb", "verdict": "ok", "en": ["I do not want any questions.", "I do not want to have any questions."]}
+{"id": "8s:4c69830", "verdict": "ok", "en": ["It costs money.", "That costs money."]}
+{"id": "lb:2a2b6b4c-2a9e5ee6", "verdict": "ok", "en": ["It is a rather short speech.", "It is a quite short speech.", "It is a fairly short speech."]}
+{"id": "8s:4cd912e", "verdict": "ok", "en": ["Here you can see the speech.", "Here you can watch the speech."]}
+{"id": "8s:7b70371", "verdict": "ok", "en": ["Five million people live there.", "There live five million people."]}
+{"id": "lb:32c83cd03-32cdc5e72", "verdict": "ok", "en": ["The prize is five million kronor.", "The prize is worth five million kronor.", "The prize is five million crowns."]}
+{"id": "8s:7b9d4d5", "verdict": "reject", "reason": "specific: title, unclear \"den\""}
+{"id": "lb:32f445df4-326dd8ad1", "verdict": "reject", "reason": "specific: prize name a learner cannot place"}
+{"id": "lb:8a6f6d744-8a699bfdd", "verdict": "ok", "en": ["It will also cost money.", "It is also going to cost money."]}
+{"id": "8s:7e0f7c6", "verdict": "reject", "reason": "specific: news event"}
+{"id": "lb:b1057f17f-b1524f8a9", "verdict": "ok", "en": ["Really I want to cry and scream.", "Actually, I want to cry and scream."]}
+{"id": "8s:7e2779b", "verdict": "ok", "en": ["They tell some secrets.", "They tell a number of secrets."]}
+{"id": "lb:b142175aa-b159e3ffc", "verdict": "ok", "en": ["Are you crying?", "Do you cry?"]}
+{"id": "8s:85acf33", "verdict": "reject", "reason": "specific: news event"}
+{"id": "lb:b14e8aa9c-b1be20cfc", "verdict": "ok", "en": ["I hear that you are crying, after all.", "I can hear that you are crying, you know."]}
+{"id": "8s:85e0483", "verdict": "ok", "en": ["Two Swedes can get a prize.", "Two Swedes may get a prize.", "Two Swedes can get prizes."]}
+{"id": "lb:b1d8abe93-b14bd3866", "verdict": "ok", "en": ["Majsan cries.", "Majsan is crying."]}
+{"id": "lb:b1d9f29a3-b1f92c4a1", "verdict": "ok", "en": ["No one will get to see me cry.", "Nobody is going to see me cry.", "No one shall see me cry."]}
+{"id": "8s:96c42fe", "verdict": "ok", "en": ["He is happy about the prize.", "He is glad about the prize."]}

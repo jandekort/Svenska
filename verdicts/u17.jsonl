@@ -1,0 +1,130 @@
+{"id": "8s:db2c1b4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f9262c9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f9d9c15", "verdict": "ok", "en": ["Do you recognise that text?", "Do you recognize that text?"]}
+{"id": "8s:0a66eee", "verdict": "reject", "reason": "specific place name a learner cannot place"}
+{"id": "8s:13b6b2e", "verdict": "ok", "en": ["It is at the museum.", "It is in the museum."]}
+{"id": "8s:0672ce7", "verdict": "ok", "en": ["He is the head of the museum.", "He is the manager of the museum.", "He is a manager at the museum."]}
+{"id": "8s:0693c6c", "verdict": "ok", "en": ["People from all over the world are there.", "People from the whole world are there."]}
+{"id": "8s:16500bb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:963856f", "verdict": "ok", "en": ["It helps her to understand the world.", "It helps her understand the world.", "That helps her to understand the world."]}
+{"id": "8s:134a45d", "verdict": "ok", "en": ["No snow is coming.", "There will be no snow."]}
+{"id": "8s:7e5bd5b", "verdict": "ok", "en": ["They complain about the snow.", "They are complaining about the snow."]}
+{"id": "8s:068a4fc", "verdict": "ok", "en": ["Many want snow at Christmas.", "Many people want snow at Christmas.", "Many want to have snow at Christmas."]}
+{"id": "8s:16e645b", "verdict": "reject", "reason": "specific place name a learner cannot place"}
+{"id": "lb:8a9231c87-8a149d623", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "8s:06a2f14", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7badc6c", "verdict": "ok", "en": ["There will be six concerts."]}
+{"id": "8s:7e017d8", "verdict": "ok", "en": ["There will be two concerts."]}
+{"id": "8s:03b071b", "verdict": "ok", "en": ["The concert is on Friday evening.", "The concert is on Friday night."]}
+{"id": "lb:1074df3e-108b9e72", "verdict": "ok", "en": ["The whole street will wake up!", "The whole street is going to wake up!"]}
+{"id": "8s:f9792ce", "verdict": "ok", "en": ["They sell things on the street.", "They are selling things on the street.", "They sell things in the street."]}
+{"id": "lb:2a5b29a6-2a3e9f0c", "verdict": "ok", "en": ["Now a car stops outside on the street.", "Now a car is stopping outside on the street.", "Now a car stops outside in the street."]}
+{"id": "8s:06fc57d", "verdict": "ok", "en": ["Is the story true?"]}
+{"id": "lb:b124f40c2-b1a28c3e8", "verdict": "ok", "en": ["It is an old story.", "That is an old story."]}
+{"id": "8s:7b93991", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "8s:db79634", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "lb:8a3d72c8e-8a22acd0b", "verdict": "ok", "en": ["At the theatre this can happen.", "This can happen at the theatre.", "This can happen in the theatre."]}
+{"id": "8s:851f4e3", "verdict": "ok", "en": ["They organise groups for theatre.", "They organize groups for theatre.", "They arrange groups for theatre."]}
+{"id": "8s:0a32f41", "verdict": "ok", "en": ["The sun never really goes down.", "The sun never really sets."]}
+{"id": "lb:8a60b475e-8af81277c", "verdict": "reject", "reason": "grammar: reflexive (klara oss)"}
+{"id": "8s:db01b5a", "verdict": "ok", "en": ["First it can be sunny.", "At first it can be sunny.", "First there can be sun."]}
+{"id": "8s:85f5f99", "verdict": "ok", "en": ["Tesla is an American company."]}
+{"id": "lb:32f818a55-32d0cbeb9", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:bec7655", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f94474a", "verdict": "ok", "en": ["Amy loves to paint.", "Amy loves painting."]}
+{"id": "lb:2adf7036-2a5e504a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a3a8ebfd-8a69937fb", "verdict": "ok", "en": ["They do theatre, dance or paint.", "They act, dance or paint."]}
+{"id": "lb:10e92b24-10ae3b00", "verdict": "ok", "en": ["This is not true!"]}
+{"id": "lb:8a61834e5-8a34f95ef", "verdict": "ok", "en": ["These laws exist today.", "These laws are in place today."]}
+{"id": "lb:b1ac83c0e-b11db6431", "verdict": "reject", "reason": "idiom: sjutton as an expletive, not the number"}
+{"id": "lb:b136099a6-b1648ad6f", "verdict": "reject", "reason": "idiom: sjutton as an expletive, not the number"}
+{"id": "lb:2aa79175-2ac36026", "verdict": "reject", "reason": "idiom: sjutton as an expletive, not the number"}
+{"id": "lb:1524e640-15a42fa3", "verdict": "ok", "en": ["I will fix this.", "I will sort this out.", "I will take care of this."]}
+{"id": "8s:0a7fa81", "verdict": "reject", "reason": "colloquial, not something to imitate"}
+{"id": "lb:b1c1912c3-b1d7330f1", "verdict": "ok", "en": ["We can fix that.", "We can sort that out."]}
+{"id": "8s:03f1271", "verdict": "ok", "en": ["We are not finished.", "We are not done.", "We are not ready."]}
+{"id": "8s:be08507", "verdict": "ok", "en": ["Now the proposal is finished.", "Now the proposal is ready."]}
+{"id": "8s:1354325", "verdict": "ok", "en": ["Now there is a finished proposal."]}
+{"id": "lb:2a057a7e-2afb21e1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1035b6a1-10b915fa", "verdict": "ok", "en": ["Right after her comes Tim.", "Tim comes right after her.", "Just after her comes Tim."]}
+{"id": "lb:159fac95-15406d8e", "verdict": "ok", "en": ["The film starts soon!", "The movie starts soon!", "The film is about to start!"]}
+{"id": "lb:2a789a37-2a3e231f", "verdict": "reject", "reason": "error in the Swedish (two fragments run together)"}
+{"id": "lb:2a60c74a-2a0662de", "verdict": "ok", "en": ["Alva does not want to go out at break.", "Alva does not want to go out during the break.", "Alva does not want to go out at recess."]}
+{"id": "lb:2a6c090a-2a31a093", "verdict": "ok", "en": ["Now we will soon go out for break.", "Now we are soon going out for break.", "Now we will soon go out for recess."]}
+{"id": "8s:1386482", "verdict": "ok", "en": ["Åsa Landberg is a psychologist."]}
+{"id": "8s:dbba0bc", "verdict": "ok", "en": ["She is also a psychologist.", "She is a psychologist too."]}
+{"id": "8s:7e8a534", "verdict": "ok", "en": ["They get help from a psychologist.", "They are getting help from a psychologist."]}
+{"id": "lb:2a1a6c28-2a5c6c20", "verdict": "ok", "en": ["I am going to a disco.", "I am going to the disco."]}
+{"id": "lb:10744de3-104e7db7", "verdict": "ok", "en": ["The same evening we go to a disco.", "The same evening we go to the disco.", "That same evening we go to a disco."]}
+{"id": "lb:b1608b91e-b1772b661", "verdict": "reject", "reason": "colloquial, not something to imitate"}
+{"id": "8s:136d8dc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:be84741", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e13bbd", "verdict": "reject", "reason": "unsuitable content (deaths), needs context"}
+{"id": "8s:0a93585", "verdict": "ok", "en": ["We have no medicine.", "We do not have any medicine."]}
+{"id": "lb:8a3aae53e-8aa2cc40b", "verdict": "ok", "en": ["He takes a lot of medicines.", "He takes a lot of medicine.", "He takes a lot of medication."]}
+{"id": "8s:724019a", "verdict": "ok", "en": ["Ordinary medicines do not help.", "Normal medicines do not help.", "Regular medicines do not help."]}
+{"id": "lb:10c9fb78-10f7bd92", "verdict": "ok", "en": ["Lisa screams loudly.", "Lisa is screaming loudly.", "Lisa shouts loudly."]}
+{"id": "lb:2a8b6b4a-2a63e679", "verdict": "ok", "en": ["Martina almost screams.", "Martina nearly screams.", "Martina is almost screaming."]}
+{"id": "lb:2a20dbad-2ac4e369", "verdict": "ok", "en": ["Alva cannot help screaming.", "Alva cannot stop herself from screaming."]}
+{"id": "8s:cc9dea0", "verdict": "ok", "en": ["It is the normal time.", "That is the normal time."]}
+{"id": "lb:8a093e701-8a8d43923", "verdict": "ok", "en": ["Now we think that it is normal.", "Now we think it is normal."]}
+{"id": "lb:8a7764ace-8a1e0a691", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "8s:0ac0838", "verdict": "ok", "en": ["People also move within Sweden.", "People are also moving within Sweden."]}
+{"id": "lb:10ba1e19-108ae844", "verdict": "ok", "en": ["Inside me I see Tessa and Joel.", "Within me I see Tessa and Joel."]}
+{"id": "lb:32a63f36a-320cc0170", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "lb:107c2af3-10922efe", "verdict": "ok", "en": ["You have to move again.", "You must move again."]}
+{"id": "8s:0a11462", "verdict": "ok", "en": ["They are moving to Africa.", "They move to Africa."]}
+{"id": "8s:0a92d83", "verdict": "ok", "en": ["They do not want to allow that.", "They do not want to allow it."]}
+{"id": "8s:4c841f2", "verdict": "ok", "en": ["We cannot allow that.", "We cannot allow it."]}
+{"id": "8s:ccd6e32", "verdict": "ok", "en": ["We can never allow that.", "We can never allow it."]}
+{"id": "lb:b17162b47-b137d0c23", "verdict": "ok", "en": ["It is Malte, right?", "That is Malte, right?", "It is Malte, isn't it?"]}
+{"id": "lb:b18a5b756-b1d29edd7", "verdict": "ok", "en": ["You know that, right?", "You know that, don't you?"]}
+{"id": "lb:b1a1a74d3-b19994813", "verdict": "ok", "en": ["You are going to Staffan's, right?", "You are going to Staffan, right?", "You are going to Staffan's, aren't you?"]}
+{"id": "lb:108c6593-10580fb5", "verdict": "ok", "en": ["I will arrange this.", "I will sort this out.", "I will take care of this."]}
+{"id": "lb:1548882d-1531e12e", "verdict": "ok", "en": ["What is that?"]}
+{"id": "lb:15ab2fbf-1596a256", "verdict": "ok", "en": ["What is this one called?", "What is this called?"]}
+{"id": "8s:0ad681d", "verdict": "ok", "en": ["This sounds good."]}
+{"id": "lb:15b29b4e-158aa282", "verdict": "ok", "en": ["This one has two."]}
+{"id": "lb:2a882d15-2a7a2f75", "verdict": "ok", "en": ["Now they live here.", "They live here now."]}
+{"id": "lb:b13bddf10-b172bd26f", "verdict": "ok", "en": ["What is this?"]}
+{"id": "8s:4c7238e", "verdict": "ok", "en": ["We need these people."]}
+{"id": "8s:882cf17", "verdict": "ok", "en": ["This is big.", "This is huge."]}
+{"id": "lb:105fac0f-10421164", "verdict": "ok", "en": ["You should have this one!", "You shall have this one!", "This one is for you!"]}
+{"id": "lb:10aa66ec-1008690c", "verdict": "ok", "en": ["How is this going to go?", "How will this go?"]}
+{"id": "8s:be32d54", "verdict": "ok", "en": ["Now it is here.", "It is here now."]}
+{"id": "lb:2a782ba7-2ad9cca8", "verdict": "ok", "en": ["Isn't this fun?", "Is this not fun?"]}
+{"id": "lb:2aa8c8f7-2a1db27f", "verdict": "ok", "en": ["This cannot be understood.", "This is impossible to understand."]}
+{"id": "lb:2abfe7bb-2a89a08b", "verdict": "ok", "en": ["What is this?"]}
+{"id": "lb:3229522f9-327ead018", "verdict": "ok", "en": ["This is not good."]}
+{"id": "8s:0605cd1", "verdict": "ok", "en": ["This proposal is good."]}
+{"id": "lb:8abe9cbb7-8aa041cce", "verdict": "ok", "en": ["These people need a lot of help.", "These people need much help."]}
+{"id": "lb:8ae89a1ac-8ae628701", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:0a04aed", "verdict": "ok", "en": ["We have to solve this.", "We must solve this."]}
+{"id": "lb:b10ff4ac6-b1d7ad3de", "verdict": "ok", "en": ["This is no fun.", "This is not fun."]}
+{"id": "lb:b130ca520-b119952bd", "verdict": "ok", "en": ["We will sort that out, Dad.", "We will arrange that, Dad.", "We will take care of that, Dad."]}
+{"id": "lb:b14e6bea9-b1704f4cc", "verdict": "ok", "en": ["That is no problem!", "That is not a problem!"]}
+{"id": "lb:b166d285b-b1ded88d8", "verdict": "ok", "en": ["What is that going to be?", "What will that be?", "What is that supposed to be?"]}
+{"id": "lb:b19bac979-b1f553b3a", "verdict": "ok", "en": ["This is Ulric."]}
+{"id": "lb:10637c4f-10aa3a13", "verdict": "ok", "en": ["Elias does not know all that.", "Elias does not know all of that."]}
+{"id": "lb:2a166304-2ae7c22c", "verdict": "ok", "en": ["Do you know what this is?"]}
+{"id": "lb:2a222cd3-2abfd945", "verdict": "ok", "en": ["Do you recognise these, Inez?", "Do you recognize these, Inez?"]}
+{"id": "8s:962fa0d", "verdict": "ok", "en": ["It happens this week.", "It is happening this week.", "That is happening this week."]}
+{"id": "lb:2af1d64d-2a188b9b", "verdict": "ok", "en": ["What do you mean by this?"]}
+{"id": "lb:8a058f684-8ab0e1eb8", "verdict": "ok", "en": ["We can eat these without risk."]}
+{"id": "8s:c4a72d0", "verdict": "ok", "en": ["What do you think about this?", "What do you think of this?"]}
+{"id": "lb:b1382bd16-b12a1b39f", "verdict": "ok", "en": ["I am tired of this."]}
+{"id": "lb:b1a9d5603-b18384ea1", "verdict": "reject", "reason": "needs context (third-person address 'farbror')"}
+{"id": "8s:1685466", "verdict": "ok", "en": ["The bank is moving next autumn.", "The bank moves next autumn.", "The bank is moving next fall."]}
+{"id": "8s:3eb5f60", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:102b109a-10190c63", "verdict": "reject", "reason": "non-standard spelling (sej) and reflexive"}
+{"id": "8s:88627f3", "verdict": "ok", "en": ["They will get medicine.", "They are going to get medicine."]}
+{"id": "8s:c45cf1e", "verdict": "ok", "en": ["Now everyone has to move.", "Now everyone must move.", "Now everybody has to move."]}
+{"id": "lb:32723aeb4-32b4ed891", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03d5514", "verdict": "ok", "en": ["People can move home again.", "People can move back home again."]}
+{"id": "lb:3288ee30c-32a82b7b6", "verdict": "ok", "en": ["The hospital does not want to pay for the medicine."]}
+{"id": "8s:0a60bb6", "verdict": "ok", "en": ["The museum is also about music."]}
+{"id": "8s:0a9e7da", "verdict": "ok", "en": ["The Beatles have their own museum.", "Beatles have their own museum.", "The Beatles have a museum of their own."]}
+{"id": "8s:13bb8ec", "verdict": "ok", "en": ["The group Roxette is doing four concerts.", "The group Roxette does four concerts.", "The group Roxette is giving four concerts."]}
+{"id": "8s:7b5a9a9", "verdict": "ok", "en": ["They need medicine."]}
+{"id": "lb:b1f066a60-b179bf3e1", "verdict": "ok", "en": ["I am soon twelve years old.", "I will soon be twelve years old.", "I am almost twelve years old."]}
+{"id": "8s:85c79bd", "verdict": "ok", "en": ["The medicine can help."]}

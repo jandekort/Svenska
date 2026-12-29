@@ -1,0 +1,130 @@
+{"id": "8s:034c269", "verdict": "ok", "en": ["Lidköping is located by the lake Vänern.", "Lidköping lies by the lake Vänern.", "Lidköping is by Lake Vänern."]}
+{"id": "lb:b19cfd10e-b1e8427c2", "verdict": "ok", "en": ["It is a nice lake, isn't it?", "Surely it is a nice lake?"]}
+{"id": "8s:f9c112c", "verdict": "ok", "en": ["The town is located by the lake Glafsfjorden.", "The city is located by the lake Glafsfjorden.", "The town lies by the lake Glafsfjorden."]}
+{"id": "8s:85eb61e", "verdict": "ok", "en": ["People sing by the castle.", "People are singing by the castle."]}
+{"id": "lb:8af71ee3f-8ad1f0362", "verdict": "ok", "en": ["Now everyone can get to the castle.", "Now everybody can get to the castle.", "Now everyone can reach the castle."]}
+{"id": "8s:f9c975c", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:0379626", "verdict": "ok", "en": ["It is bad for nature.", "That is bad for nature."]}
+{"id": "8s:7bd94a0", "verdict": "ok", "en": ["They say that it is bad for nature.", "They say it is bad for nature."]}
+{"id": "8s:3ec426a", "verdict": "ok", "en": ["The band comes from Linköping.", "The band is from Linköping."]}
+{"id": "8s:162fc27", "verdict": "ok", "en": ["The band is called Kentz.", "The band's name is Kentz."]}
+{"id": "8s:cc603ea", "verdict": "ok", "en": ["The band is coming to Sweden too.", "The band is coming to Sweden as well.", "The band comes to Sweden too."]}
+{"id": "lb:323bded74-324c114d2", "verdict": "ok", "en": ["Chinese journalists are not allowed to write what they want.", "Chinese journalists may not write what they want."]}
+{"id": "8s:7211e49", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2af84554-2a948955", "verdict": "reject", "reason": "context: Berg is a surname here, not the taught word; trailing 'bara' needs context"}
+{"id": "lb:8af8fa8f7-8abb575d3", "verdict": "ok", "en": ["Are you young and do you play, sing or write poetry?"]}
+{"id": "8s:7bc6059", "verdict": "ok", "en": ["She writes poetry.", "She is writing poetry."]}
+{"id": "8s:96645da", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:c4c20c4", "verdict": "ok", "en": ["She studies at the university.", "She is studying at the university."]}
+{"id": "8s:16f3484", "verdict": "ok", "en": ["Now the university is open again.", "The university is open again now."]}
+{"id": "8s:7e1c9d3", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:0a2b63b", "verdict": "ok", "en": ["Neighbours can help each other.", "Neighbors can help each other.", "Neighbours can help one another."]}
+{"id": "8s:06ce7c7", "verdict": "ok", "en": ["Russia and Ukraine are neighbours.", "Russia and Ukraine are neighbors."]}
+{"id": "8s:be4726a", "verdict": "ok", "en": ["Turkey is a neighbour of Iraq.", "Turkey is a neighbor of Iraq.", "Turkey is next to Iraq."]}
+{"id": "8s:0380d23", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:4ce9d94", "verdict": "ok", "en": ["They need help with food, medicine and tents.", "They need help with food, medicines and tents."]}
+{"id": "8s:f9557bb", "verdict": "ok", "en": ["It is a large tent where people can get care.", "It is a big tent where people can get care."]}
+{"id": "8s:856682e", "verdict": "ok", "en": ["It is going to be a hotel.", "It will be a hotel.", "It is supposed to be a hotel."]}
+{"id": "8s:f9b20e1", "verdict": "ok", "en": ["Right now she is living at a hotel.", "Right now she lives at a hotel.", "Right now she is staying at a hotel."]}
+{"id": "8s:f9bba0b", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:2aa86672-2a5eca8f", "verdict": "ok", "en": ["Maybe she gets off at the wrong station.", "Perhaps she gets off at the wrong station.", "Maybe she is getting off at the wrong station."]}
+{"id": "8s:cc5f32b", "verdict": "ok", "en": ["There are a hundred stations on the subway.", "There are one hundred stations on the subway.", "There are a hundred stations on the underground."]}
+{"id": "lb:b1c914135-b1342f70f", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:b1d48d98d-b1630c0a2", "verdict": "ok", "en": ["It is so easy.", "That is so easy."]}
+{"id": "8s:1666484", "verdict": "ok", "en": ["It is not easy!", "That is not easy!"]}
+{"id": "8s:062f236", "verdict": "ok", "en": ["The result comes on Friday.", "On Friday the result comes.", "The result is coming on Friday."]}
+{"id": "8s:4631b83", "verdict": "ok", "en": ["The result is really bad.", "The result is very bad."]}
+{"id": "8s:7b546bf", "verdict": "ok", "en": ["Now the result is ready.", "The result is ready now.", "Now the result is in."]}
+{"id": "lb:329f91a7f-32e32c511", "verdict": "ok", "en": ["Spring comes first to southern Sweden.", "The spring comes first to southern Sweden."]}
+{"id": "8s:06951ec", "verdict": "ok", "en": ["Ottenby is located in southern Öland.", "Ottenby is in southern Öland.", "Ottenby is located on southern Öland."]}
+{"id": "8s:0a69d63", "verdict": "ok", "en": ["They are moving to southern Europe.", "They move to southern Europe."]}
+{"id": "8s:7b1d194", "verdict": "ok", "en": ["It is on the internet.", "It exists on the internet."]}
+{"id": "lb:8ad36ea00-8a7c2cf6c", "verdict": "ok", "en": ["Many people use the internet.", "Many use the internet."]}
+{"id": "8s:7b502c2", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:2ac770a9-2a8bab0e", "verdict": "ok", "en": ["Jonas catches sight of them.", "Jonas spots them."]}
+{"id": "lb:b158d6307-b166cb946", "verdict": "ok", "en": ["When I look up, I catch sight of Majsan.", "When I look up, I spot Majsan."]}
+{"id": "8s:13099e6", "verdict": "ok", "en": ["It can be bad for the eyesight.", "It can be bad for your eyesight.", "It can be bad for the vision."]}
+{"id": "lb:2a03c48a-2a0523cb", "verdict": "ok", "en": ["He is packing.", "He packs."]}
+{"id": "lb:10579d53-10027865", "verdict": "ok", "en": ["You may start packing at once.", "You may start packing right away.", "You have to start packing at once."]}
+{"id": "lb:b18dc1908-b17a976a9", "verdict": "ok", "en": ["Mom thinks it will be too much to pack.", "Mum thinks it will be too much to pack.", "Mom thinks there will be too much to pack."]}
+{"id": "8s:0acee7f", "verdict": "reject", "reason": "Swedish error: 'måsta' for 'måste'"}
+{"id": "lb:b15205487-b12ade84c", "verdict": "ok", "en": ["I am alive, after all.", "I am alive, you know."]}
+{"id": "lb:b1ba594cc-b1c0045c7", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:031bd16", "verdict": "reject", "reason": "not to imitate: 'gör brott' (standard: begår brott)"}
+{"id": "8s:13fdf77", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:8a8643d2a-8a331408c", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:138a948", "verdict": "ok", "en": ["Many people still buy it.", "Many still buy it."]}
+{"id": "8s:4c46f09", "verdict": "reject", "reason": "grammar: comparative (allt fler)"}
+{"id": "lb:b15c157ba-b160564a5", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:2abadd92-2a555539", "verdict": "ok", "en": ["Oh, how nice it will be to go swimming.", "Oh, how nice it is going to be to go swimming.", "Oh, how nice it will be to bathe."]}
+{"id": "lb:108f2461-10dbacc0", "verdict": "ok", "en": ["Oh, how nice when this day is over.", "Oh, how nice it will be when this day is over."]}
+{"id": "lb:109b5ddb-103cc666", "verdict": "ok", "en": ["Oh, I am so happy to see him.", "Oh, I am so glad to see him."]}
+{"id": "lb:2a8326af-2ab4e3cb", "verdict": "ok", "en": ["I have to ask first.", "I must ask first."]}
+{"id": "lb:8a074b1a0-8a3778aca", "verdict": "ok", "en": ["Who are you going to ask?", "Whom are you going to ask?", "Who will you ask?"]}
+{"id": "lb:b128f4b89-b100837fa", "verdict": "ok", "en": ["I have to ask him!", "I must ask him!"]}
+{"id": "lb:1022e197-10bec782", "verdict": "ok", "en": ["Maja does not say a word.", "Maja is not saying a word."]}
+{"id": "8s:16e0d23", "verdict": "ok", "en": ["I have no words!"]}
+{"id": "lb:2acad187-2aa9e925", "verdict": "ok", "en": ["She does not say a word.", "Not a word does she say.", "She is not saying a word."]}
+{"id": "lb:1047602e-10bcd8e6", "verdict": "ok", "en": ["I hope he believes me.", "Hope he believes me.", "I hope that he believes me."]}
+{"id": "lb:1573b5cb-15710242", "verdict": "ok", "en": ["I hope it is okay!", "Hope it is okay!", "I hope that it is okay!"]}
+{"id": "8s:1340843", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:0612931", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "8s:132139b", "verdict": "ok", "en": ["Do you use them yourself?", "Are you using them yourself?"]}
+{"id": "8s:85c043b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:ccaf087", "verdict": "ok", "en": ["It breaks the new law.", "It violates the new law.", "It is against the new law."]}
+{"id": "8s:0aa1a83", "verdict": "reject", "reason": "political news statement"}
+{"id": "lb:3210d74c4-32fb15fee", "verdict": "ok", "en": ["Nobody needs to book an appointment.", "No one needs to book an appointment.", "Nobody needs to make an appointment."]}
+{"id": "8s:13dbd5b", "verdict": "ok", "en": ["They have to book an appointment.", "They must book an appointment.", "They have to book a time."]}
+{"id": "8s:856639e", "verdict": "ok", "en": ["They cannot be booked.", "It is not possible to book them."]}
+{"id": "lb:2a029040-2a7e840b", "verdict": "ok", "en": ["She hopes that mom is sleeping.", "She hopes that mum is sleeping.", "She hopes mom is asleep."]}
+{"id": "lb:2acb9571-2a311054", "verdict": "ok", "en": ["It is not so easy.", "It is not that easy."]}
+{"id": "lb:2af33e10-2a75ef68", "verdict": "ok", "en": ["He does not say a word.", "He is not saying a word."]}
+{"id": "lb:8af7d9245-8acff16a4", "verdict": "ok", "en": ["Everyone should be able to use it.", "Everybody should be able to use it.", "Everyone will be able to use it."]}
+{"id": "lb:b1407af2a-b107c9a9a", "verdict": "ok", "en": ["I hope that it goes well.", "I hope it goes well.", "Hope it goes well."]}
+{"id": "lb:b14ea0acb-b1927f881", "verdict": "ok", "en": ["Why are you asking about that?", "Why are you asking about it?", "Why do you ask about that?"]}
+{"id": "8s:7be9b21", "verdict": "ok", "en": ["It is on the internet.", "That is on the internet."]}
+{"id": "8s:7e6e4e8", "verdict": "ok", "en": ["It feels so easy!"]}
+{"id": "8s:7e79f91", "verdict": "ok", "en": ["It is on the internet.", "It exists on the internet.", "That is on the internet."]}
+{"id": "8s:7e8a026", "verdict": "ok", "en": ["It is quite easy.", "It is pretty easy.", "It is fairly easy."]}
+{"id": "lb:b1cc9f249-b1116e164", "verdict": "ok", "en": ["We must be allowed to live together.", "We have to be allowed to live together."]}
+{"id": "8s:7e9aee2", "verdict": "ok", "en": ["The word is quite new.", "The word is fairly new.", "The word is pretty new."]}
+{"id": "lb:b1d7928ef-b199c4a3e", "verdict": "ok", "en": ["Why are you asking?", "Why do you ask?"]}
+{"id": "8s:853198e", "verdict": "ok", "en": ["Sweden uses Swedish kronor.", "Sweden uses Swedish crowns."]}
+{"id": "lb:101838ea-10734769", "verdict": "ok", "en": ["She asks if we are okay.", "She asks whether we are okay.", "She is asking if we are okay."]}
+{"id": "8s:85e0481", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:85e22dc", "verdict": "ok", "en": ["I hope so too.", "I hope so as well."]}
+{"id": "lb:32738fdbd-326354549", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:a4b7b11", "verdict": "ok", "en": ["Millions of people use the site.", "Millions of people use the page."]}
+{"id": "lb:329309344-32fc8ef3c", "verdict": "reject", "reason": "context: unclear reference or needs its original context"}
+{"id": "lb:8a573d051-8a1c18d2d", "verdict": "ok", "en": ["On the internet it is always open.", "It is always open on the internet."]}
+{"id": "8s:f344118", "verdict": "ok", "en": ["Crime is never okay.", "Crimes are never okay."]}
+{"id": "lb:8aba4a250-8acd02bf6", "verdict": "ok", "en": ["You can get that on the internet.", "You can get it on the internet."]}
+{"id": "8s:f90a864", "verdict": "ok", "en": ["It is on the internet."]}
+{"id": "lb:b111b7110-b16859ec6", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:f9a6a7e", "verdict": "ok", "en": ["We still use them.", "We are still using them."]}
+{"id": "lb:b1133b280-b152cc2c9", "verdict": "ok", "en": ["I cannot get a word out.", "I cannot get out a word."]}
+{"id": "lb:b12f8f3ed-b1d6ce3e7", "verdict": "ok", "en": ["I cannot get a word out.", "Not a word can I get out."]}
+{"id": "lb:b13b6b035-b185a0899", "verdict": "ok", "en": ["There is no real Swedish word.", "There is no proper Swedish word."]}
+{"id": "lb:b14ac7d3b-b10b14e10", "verdict": "ok", "en": ["Is Malte alive?", "Is Malte living?"]}
+{"id": "8s:039a6a7", "verdict": "ok", "en": ["Some of them are still alive.", "Some of them still live."]}
+{"id": "8s:03dba65", "verdict": "ok", "en": ["They like living.", "They like to live."]}
+{"id": "lb:b1add21ea-b117f9322", "verdict": "ok", "en": ["Nobody says a word to me.", "No one says a word to me."]}
+{"id": "lb:b1c53666c-b172eb106", "verdict": "ok", "en": ["Then she starts questioning me.", "Then she starts to question me.", "Then she begins to question me."]}
+{"id": "8s:06971c3", "verdict": "ok", "en": ["Many people buy things on the internet.", "Many buy things on the internet."]}
+{"id": "lb:b1f1ad205-b1451eb47", "verdict": "ok", "en": ["He is alive.", "He lives."]}
+{"id": "lb:102da4d0-1082082d", "verdict": "ok", "en": ["She asks if we want to join in.", "She asks if we want to come along.", "She asks whether we want to join in."]}
+{"id": "8s:0a4af32", "verdict": "ok", "en": ["Many people cannot use the internet.", "Many cannot use the internet."]}
+{"id": "8s:0a56f55", "verdict": "ok", "en": ["Pride is an English word."]}
+{"id": "lb:10d8dade-104db01e", "verdict": "ok", "en": ["Nobody can get a word out of her.", "No one can get a word out of her."]}
+{"id": "lb:2a2de95f-2a53c328", "verdict": "ok", "en": ["It looks easy and Oscar tries.", "It looks easy and Oscar is trying."]}
+{"id": "8s:0a879d2", "verdict": "ok", "en": ["It lives about a year.", "It lives for about a year.", "It lives approximately one year."]}
+{"id": "8s:0aa7225", "verdict": "ok", "en": ["What do they hope will happen?", "What do they hope is going to happen?"]}
+{"id": "lb:328901249-325af1a58", "verdict": "ok", "en": ["Now there is no food to buy.", "There is no food to buy now."]}
+{"id": "8s:0aa9081", "verdict": "ok", "en": ["They are easy to see."]}
+{"id": "lb:8a2f63e53-8a39afbed", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0ab3af4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:1342fa0", "verdict": "ok", "en": ["It is easy to read."]}
+{"id": "8s:134f294", "verdict": "ok", "en": ["Is any word missing?", "Is a word missing?", "Is some word missing?"]}
+{"id": "lb:b15a0f9f6-b199f691f", "verdict": "ok", "en": ["You must not give up so easily.", "You may not give up so easily.", "You must not give up that easily."]}
+{"id": "8s:13ac652", "verdict": "ok", "en": ["They find each other on the internet.", "They find one another on the internet."]}
+{"id": "8s:13b15dc", "verdict": "ok", "en": ["What are you buying?", "What do you buy?"]}

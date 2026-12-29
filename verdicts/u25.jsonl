@@ -1,0 +1,130 @@
+{"id": "lb:32e6ce7b1-3286c97df", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7baeef0", "verdict": "ok", "en": ["The nest was empty."]}
+{"id": "lb:b1f29d40c-b1fd9ed5d", "verdict": "ok", "en": ["He walked over to the desk.", "He went over to the desk."]}
+{"id": "8s:7ec7cb3", "verdict": "ok", "en": ["There are desks, lamps and other things there.", "There are desks, lamps and other things."]}
+{"id": "lb:15d622f5-158afaa8", "verdict": "ok", "en": ["The voice came from my parents' bedroom."]}
+{"id": "lb:b12b48fda-b1280fa8d", "verdict": "ok", "en": ["They do not seem particularly nice.", "They do not seem especially nice."]}
+{"id": "lb:b161603c6-b130c86ac", "verdict": "ok", "en": ["It was not particularly fun.", "It was not especially fun."]}
+{"id": "lb:104566a3-10337ab0", "verdict": "ok", "en": ["Mr Brown's office was not particularly big.", "Mr Brown's office was not especially large."]}
+{"id": "lb:109eb8e0-101e6f96", "verdict": "ok", "en": ["Both are well now.", "Both are feeling fine now.", "Both feel fine now."]}
+{"id": "lb:32538b537-3276589a2", "verdict": "reject", "reason": "ambiguous without context"}
+{"id": "8s:069299b", "verdict": "ok", "en": ["They have lost both."]}
+{"id": "lb:2a4b0ff5-2a3348a0", "verdict": "ok", "en": ["Danne notices it, of course.", "Of course Danne notices it."]}
+{"id": "lb:b1c106fcb-b1ce2e484", "verdict": "ok", "en": ["He does not notice me."]}
+{"id": "lb:b1ff2e700-b11c99ab8", "verdict": "ok", "en": ["Mom notices that, of course.", "Of course Mom notices that.", "Mum notices that, of course."]}
+{"id": "8s:03f5d35", "verdict": "ok", "en": ["The series has eight parts."]}
+{"id": "8s:06491d7", "verdict": "ok", "en": ["The series is called Squid Game."]}
+{"id": "8s:0a6aac1", "verdict": "ok", "en": ["The series is from South Korea."]}
+{"id": "lb:10844485-10d76167", "verdict": "ok", "en": ["She does that all the time.", "She always does that."]}
+{"id": "lb:156453c1-157895cc", "verdict": "ok", "en": ["It was always the same.", "It was the same all the time."]}
+{"id": "lb:b12a1f5c2-b1dbaf0ef", "verdict": "reject", "reason": "Swedish error or not to imitate: colloquial \"dom\", needs context"}
+{"id": "8s:031ac49", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:3221b2c57-32c548329", "verdict": "ok", "en": ["He scored a goal.", "He scored one goal."]}
+{"id": "lb:32ac14345-3271eb221", "verdict": "ok", "en": ["Ukraine scored three goals."]}
+{"id": "lb:b123e8f7d-b17213c05", "verdict": "ok", "en": ["Everything is fine.", "Everything is good."]}
+{"id": "lb:b1986c288-b167356d6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1fc9d1c0-b1e4671fb", "verdict": "ok", "en": ["You do everything right, you know.", "You do everything right."]}
+{"id": "8s:0627a65", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:325fa379c-32c84d260", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32bc04970-32181340b", "verdict": "ok", "en": ["Sweden came fifth.", "Sweden finished fifth."]}
+{"id": "8s:0a36eeb", "verdict": "ok", "en": ["They must have an education.", "They must have training.", "They have to have an education."]}
+{"id": "lb:8a35ecec5-8a59ab81b", "verdict": "ok", "en": ["Staff will get training.", "Staff are going to get training.", "Staff will get education."]}
+{"id": "8s:7269152", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "lb:10f870df-108b94f0", "verdict": "ok", "en": ["Now Milo is glad that he has two boxes.", "Now Milo is happy that he has two boxes."]}
+{"id": "lb:2a02dc2c-2af363d0", "verdict": "ok", "en": ["Then he realizes that he needs a box.", "Then he realises that he needs a box."]}
+{"id": "lb:10facd40-103f8f5b", "verdict": "ok", "en": ["I turn around.", "I am turning around."]}
+{"id": "lb:b19b4fd2b-b199839d3", "verdict": "ok", "en": ["Maybe we should turn back?", "Perhaps we should turn back?"]}
+{"id": "lb:101c12f6-108d271e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:323d6eb82-32869d50e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a8b58d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a861d3ff-8af2bd23f", "verdict": "ok", "en": ["He has no power."]}
+{"id": "lb:321862ae0-3207da57d", "verdict": "ok", "en": ["The country needs a president."]}
+{"id": "8s:066f2d5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:069eb3f", "verdict": "ok", "en": ["He is China's president.", "He is the president of China."]}
+{"id": "8s:0376d4d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:328b48311-3231c7bc0", "verdict": "reject", "reason": "Swedish error or not to imitate: \"De kampen\""}
+{"id": "lb:32e137579-3241a0e0d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c48ae14", "verdict": "ok", "en": ["Teodor lost that fight.", "Teodor lost that battle."]}
+{"id": "lb:b1943edcf-b124ec2bc", "verdict": "ok", "en": ["Nobody knows anything yet.", "No one knows anything yet."]}
+{"id": "lb:b1ffe9490-b14d0f03d", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a241230-2ab327b5", "verdict": "ok", "en": ["Ruben had not done anything.", "Ruben had done nothing."]}
+{"id": "lb:2a458c2c-2ad90a11", "verdict": "ok", "en": ["The schoolyard is almost empty."]}
+{"id": "lb:156f823e-150f8355", "verdict": "ok", "en": ["We got to start the day out in the schoolyard.", "We had to start the day out in the schoolyard."]}
+{"id": "lb:2aa3e8e8-2af99839", "verdict": "ok", "en": ["The next day he sees Stina in the schoolyard."]}
+{"id": "lb:8a1b1c8fd-8ad0e486c", "verdict": "ok", "en": ["The Church of Sweden organizes a lot for young people.", "The Church of Sweden arranges a lot for young people."]}
+{"id": "lb:32893ee8f-32dbc476f", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:32634f825-32d916d70", "verdict": "ok", "en": ["Only three out of ten young people have gone to the police.", "Only three of ten young people have gone to the police."]}
+{"id": "8s:0636e70", "verdict": "ok", "en": ["It was last week.", "That was last week."]}
+{"id": "8s:0a3036d", "verdict": "ok", "en": ["It came last summer."]}
+{"id": "8s:062f893", "verdict": "ok", "en": ["He has already voted."]}
+{"id": "8s:0a5cc5a", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:32fcd065c-32e8d6b99", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06b9d38", "verdict": "ok", "en": ["He was from the Centre Party.", "He was from the Center Party."]}
+{"id": "8s:4c035df", "verdict": "ok", "en": ["The Centre Party does not like that.", "The Center Party does not like that."]}
+{"id": "8s:c4a4e04", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:32521ca78-325f01a5f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32a3ea468-320fee205", "verdict": "ok", "en": ["Anna Carin came sixth.", "Anna Carin finished sixth.", "Anna Carin was sixth."]}
+{"id": "8s:1347b72", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a853839-2a48ebea", "verdict": "ok", "en": ["It was full of toys."]}
+{"id": "8s:ccc96a8", "verdict": "ok", "en": ["It was a toy."]}
+{"id": "8s:f971877", "verdict": "ok", "en": ["It was only a toy.", "It was just a toy."]}
+{"id": "lb:b1db48825-b1017bde9", "verdict": "ok", "en": ["Joakim came a little way behind them.", "Joakim came a bit behind them."]}
+{"id": "lb:b178878b8-b1c0010a5", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:157e827a-159b2ac2", "verdict": "reject", "reason": "ambiguous without context"}
+{"id": "8s:067bbd7", "verdict": "ok", "en": ["Many people usually miss that.", "Many usually miss that."]}
+{"id": "8s:0a964f7", "verdict": "ok", "en": ["Many have missed a lot.", "Many people have missed a lot."]}
+{"id": "lb:1081d3af-10886179", "verdict": "ok", "en": ["Milo missed again."]}
+{"id": "8s:06639e7", "verdict": "ok", "en": ["On Wednesday they lost.", "They lost on Wednesday."]}
+{"id": "lb:32a8b7939-32ee2410e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32b701655-3260c3cfe", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32d807e18-32a501bd1", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32dce655c-32776f475", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a4d29c", "verdict": "ok", "en": ["I had lost everything."]}
+{"id": "lb:32f6f0c65-32e77b96f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32faab9db-3201e4f2b", "verdict": "ok", "en": ["He scored two goals."]}
+{"id": "8s:0a6a262", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0aa8275", "verdict": "ok", "en": ["Only men were allowed to vote.", "Only men got to vote."]}
+{"id": "lb:b171a1653-b137b68c2", "verdict": "ok", "en": ["He did that all the time.", "He always did that."]}
+{"id": "8s:0ab1409", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0ad9add", "verdict": "ok", "en": ["Do you follow any series?", "Are you following any series?"]}
+{"id": "lb:b19c90bd4-b13719bb9", "verdict": "ok", "en": ["They almost always win.", "They win almost all the time."]}
+{"id": "8s:0af252a", "verdict": "ok", "en": ["She scored three goals."]}
+{"id": "8s:130e21f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10b8ff0e-1040fe4a", "verdict": "ok", "en": ["Both are afraid of balls.", "Both are scared of balls."]}
+{"id": "lb:10cd6b5a-1010efe7", "verdict": "ok", "en": ["They notice it.", "They notice that."]}
+{"id": "8s:1364167", "verdict": "ok", "en": ["The series is almost true."]}
+{"id": "lb:15ad0a6d-15dc2aac", "verdict": "ok", "en": ["Both looked almost ill.", "Both looked almost sick."]}
+{"id": "lb:2a241ab7-2a0b4a5d", "verdict": "ok", "en": ["Do you not notice anything?", "Do you notice nothing?"]}
+{"id": "8s:13c8bb9", "verdict": "ok", "en": ["What is your goal?"]}
+{"id": "8s:13edc06", "verdict": "ok", "en": ["He was the country's president.", "He was the president of the country."]}
+{"id": "lb:2aac9a92-2a9a5e15", "verdict": "ok", "en": ["He does not want to miss that.", "He does not want to miss it."]}
+{"id": "8s:16143a7", "verdict": "ok", "en": ["He scored right away.", "He scored immediately.", "He scored a goal right away."]}
+{"id": "lb:2aee50b1-2aa0f2ef", "verdict": "ok", "en": ["Alva does not seem to notice anything."]}
+{"id": "lb:2af42598-2a24a3e7", "verdict": "ok", "en": ["I scored.", "I scored a goal."]}
+{"id": "lb:3205fafa0-32b5113d8", "verdict": "ok", "en": ["The USA scored.", "The USA scored a goal.", "USA scored."]}
+{"id": "8s:167f0d8", "verdict": "ok", "en": ["He scored six goals."]}
+{"id": "lb:321297681-3265acdf4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:321935543-32d118c6d", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:169d07d", "verdict": "ok", "en": ["She scored five goals."]}
+{"id": "lb:3243832e8-329e35034", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:16ae389", "verdict": "ok", "en": ["Zlatan also scored.", "Zlatan scored too.", "Zlatan also scored a goal."]}
+{"id": "lb:325276a34-32dcb121e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:16b7f6c", "verdict": "ok", "en": ["The people will elect a president.", "The people are going to elect a president.", "The people will choose a president."]}
+{"id": "lb:325fac5e0-3220a4754", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:16e40cd", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:326088a4f-328f98ef0", "verdict": "ok", "en": ["They missed all their chances."]}
+{"id": "lb:32a2b817a-32a1f2cc0", "verdict": "ok", "en": ["Linnea scored as many as nine goals.", "Linnea scored a whole nine goals."]}
+{"id": "8s:3e3bfc7", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:32de09743-32e789fa9", "verdict": "ok", "en": ["Others voted no."]}
+{"id": "8s:3ec5ec0", "verdict": "reject", "reason": "ambiguous without context"}
+{"id": "8s:3ef636f", "verdict": "ok", "en": ["The series became very popular."]}
+{"id": "lb:8aaa616c5-8a223a379", "verdict": "ok", "en": ["You should not lose it.", "One should not lose it."]}
+{"id": "8s:3efcc5f", "verdict": "ok", "en": ["He scored three goals."]}
+{"id": "lb:b10e266f4-b1dde102b", "verdict": "ok", "en": ["They both looked kind.", "Both of them looked kind.", "They both looked nice."]}
+{"id": "8s:463ef4e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b12ad185f-b1c74724c", "verdict": "ok", "en": ["Majsan notices nothing.", "Majsan does not notice anything."]}
+{"id": "8s:47ebbc1", "verdict": "ok", "en": ["That is my goal.", "It is my goal."]}
+{"id": "lb:b15748e91-b119010f0", "verdict": "reject", "reason": "grammar: past participle"}
+{"id": "8s:4c0bd28", "verdict": "ok", "en": ["The USA has great power.", "The USA has a lot of power."]}
+{"id": "lb:b169d4a20-b1783a63c", "verdict": "ok", "en": ["Mom works all the time.", "Mum works all the time.", "Mom is always working."]}
+{"id": "8s:4c412d9", "verdict": "ok", "en": ["He scored four goals."]}

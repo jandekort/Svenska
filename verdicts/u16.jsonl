@@ -1,0 +1,130 @@
+{"id": "lb:8ad07d27b-8adf23713", "verdict": "ok", "en": ["What does Swedish law say?"]}
+{"id": "8s:1691488", "verdict": "ok", "en": ["Swedish healthcare is good.", "Swedish care is good."]}
+{"id": "8s:72e3bef", "verdict": "ok", "en": ["Swedish banks have problems."]}
+{"id": "lb:2a74c252-2a55e19d", "verdict": "ok", "en": ["Oscar reads and reads.", "Oscar is reading and reading."]}
+{"id": "8s:06d0f93", "verdict": "ok", "en": ["Do you want to read it?"]}
+{"id": "lb:b16b8a4aa-b11a0ea47", "verdict": "ok", "en": ["He reads so well."]}
+{"id": "8s:038b4c6", "verdict": "ok", "en": ["Many people talk about the book.", "Many people are talking about the book.", "Many talk about the book."]}
+{"id": "8s:066b4ff", "verdict": "reject", "reason": "specific title, headline-like"}
+{"id": "8s:0a61f14", "verdict": "ok", "en": ["A lot is about books.", "Much is about books."]}
+{"id": "8s:13aa48e", "verdict": "ok", "en": ["They sing and dance.", "They are singing and dancing."]}
+{"id": "8s:4cc0390", "verdict": "ok", "en": ["Emma Watson sings fantastically.", "Emma Watson sings wonderfully."]}
+{"id": "8s:7b2b440", "verdict": "ok", "en": ["We sing and dance.", "We are singing and dancing."]}
+{"id": "lb:32805e44c-3274f5ccf", "verdict": "ok", "en": ["What is special about the city?", "What is special about the town?"]}
+{"id": "lb:108bb6b9-102f3f81", "verdict": "ok", "en": ["We can see the town and the sea.", "We can see the city and the sea."]}
+{"id": "8s:0678749", "verdict": "reject", "reason": "specific news item: unplaceable name"}
+{"id": "8s:7217e7a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96b8d0a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:be3be8c", "verdict": "ok", "en": ["Swedes work too little."]}
+{"id": "8s:0311b3b", "verdict": "ok", "en": ["She loves to dance.", "She loves dancing."]}
+{"id": "lb:2ad1e512-2a0e88fb", "verdict": "ok", "en": ["He likes rain."]}
+{"id": "lb:2a4eece8-2a092d46", "verdict": "reject", "reason": "not something to imitate: odd literary phrasing"}
+{"id": "lb:2a69b1e6-2a28ee36", "verdict": "ok", "en": ["Now the rain must come soon!", "The rain must come soon now!", "Now the rain has to come soon!"]}
+{"id": "8s:0351b2e", "verdict": "ok", "en": ["They often play music.", "Often they play music."]}
+{"id": "8s:0369729", "verdict": "ok", "en": ["The music is also good.", "The music is good too."]}
+{"id": "8s:1620942", "verdict": "ok", "en": ["Madonna still makes music.", "Madonna is still making music."]}
+{"id": "8s:db67c06", "verdict": "ok", "en": ["They are going to set limits.", "They will set limits.", "They are going to set boundaries."]}
+{"id": "lb:8a465e549-8aa0630db", "verdict": "reject", "reason": "grammar: demonstrative"}
+{"id": "8s:7e13f92", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a150898a-8aa2a4df2", "verdict": "reject", "reason": "specific person, picture caption"}
+{"id": "lb:8a862e5f8-8a195fae8", "verdict": "ok", "en": ["There can also be pictures.", "There may also be pictures."]}
+{"id": "8s:0652279", "verdict": "ok", "en": ["Here you can see the picture."]}
+{"id": "8s:0a22a78", "verdict": "ok", "en": ["It is about trips.", "It is about travel.", "It is about journeys."]}
+{"id": "8s:857f2cc", "verdict": "reject", "reason": "unsuitable content: death"}
+{"id": "8s:7b3569f", "verdict": "ok", "en": ["The trip will take three weeks.", "The journey will take three weeks.", "The trip is going to take three weeks."]}
+{"id": "lb:2a4a845f-2a4c7c36", "verdict": "ok", "en": ["They find a lot of nice stones.", "They find lots of nice stones.", "They find a lot of fine stones."]}
+{"id": "lb:2a8d347b-2ab352ee", "verdict": "ok", "en": ["Love and Alva walk over to the big stone.", "Love and Alva go over to the big stone."]}
+{"id": "8s:4ced434", "verdict": "ok", "en": ["The stone is big.", "The stone is large."]}
+{"id": "lb:b19c28677-b1d7f1a33", "verdict": "ok", "en": ["Ulf is not fat."]}
+{"id": "lb:8af5c4f9c-8a787e345", "verdict": "ok", "en": ["Why do people actually get fat?", "Why do people actually become fat?"]}
+{"id": "lb:b19fe21b3-b1013c11e", "verdict": "ok", "en": ["She is afraid that I will get fat.", "She is afraid that I will become fat.", "She is afraid that I am going to get fat."]}
+{"id": "lb:2aad0418-2ae26e1f", "verdict": "ok", "en": ["Grandma loves flowers.", "Grandmother loves flowers."]}
+{"id": "lb:2a61d9d9-2acb937c", "verdict": "ok", "en": ["I have a flower with me.", "I am bringing a flower."]}
+{"id": "lb:2ad7fc12-2ae414a2", "verdict": "ok", "en": ["Not a flower is to be seen.", "There is not a flower to be seen."]}
+{"id": "8s:0aa29c1", "verdict": "ok", "en": ["Jakarta is by the sea.", "Jakarta lies by the sea."]}
+{"id": "8s:96082fc", "verdict": "ok", "en": ["The storm comes from the sea.", "The storm is coming from the sea.", "The bad weather comes from the sea."]}
+{"id": "8s:cc01be0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13bb932", "verdict": "ok", "en": ["At eight o'clock people start to leave.", "At eight o'clock people start leaving.", "At eight o'clock people begin to leave."]}
+{"id": "8s:85c3c9c", "verdict": "ok", "en": ["It is eight Swedish miles long.", "It is eighty kilometres long.", "It is eighty kilometers long."]}
+{"id": "lb:2a0201cf-2a1f51c7", "verdict": "ok", "en": ["Nobody listens to her.", "No one listens to her.", "Nobody is listening to her."]}
+{"id": "lb:2a7e2ef4-2a172d32", "verdict": "ok", "en": ["You are not listening!", "You do not listen!"]}
+{"id": "8s:7ba6463", "verdict": "ok", "en": ["They need help immediately.", "They need help right away."]}
+{"id": "8s:f36465c", "verdict": "ok", "en": ["Martin Andersson quits immediately.", "Martin Andersson is quitting immediately.", "Martin Andersson quits right away."]}
+{"id": "8s:46022cb", "verdict": "reject", "reason": "unsuitable content: death"}
+{"id": "8s:96d23f6", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:db81215", "verdict": "ok", "en": ["The storm continues on Thursday.", "The bad weather continues on Thursday."]}
+{"id": "lb:2ab67c0a-2a462f91", "verdict": "reject", "reason": "target word misanalysed: kort is the noun here; answer to unseen question"}
+{"id": "lb:3219a8757-32c5fb820", "verdict": "ok", "en": ["Some think that it is too short a time.", "Some people think that it is too short a time."]}
+{"id": "8s:96d5705", "verdict": "reject", "reason": "Swedish error: garbled sentence"}
+{"id": "lb:1051da36-10b6bde1", "verdict": "ok", "en": ["I sit up.", "I am sitting up."]}
+{"id": "lb:2a0f94fe-2a81fe0c", "verdict": "ok", "en": ["I have to put her down!", "I must put her down!"]}
+{"id": "lb:2a155783-2ab27a9c", "verdict": "ok", "en": ["Edvin writes a whole page.", "Edvin is writing a whole page."]}
+{"id": "lb:b1347696e-b188eafdb", "verdict": "ok", "en": ["It is important to choose the right side.", "You have to choose the right side."]}
+{"id": "8s:03d00bb", "verdict": "reject", "reason": "specific newspaper section"}
+{"id": "8s:03b0595", "verdict": "ok", "en": ["They have to save money.", "They must save money."]}
+{"id": "8s:03cbea6", "verdict": "ok", "en": ["The country has to save money.", "The country must save money."]}
+{"id": "8s:1643b44", "verdict": "ok", "en": ["The company has to save money.", "The company must save money."]}
+{"id": "8s:0a73e4d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96a3e09", "verdict": "ok", "en": ["She likes the capital Stockholm.", "She likes the capital city Stockholm."]}
+{"id": "8s:0613898", "verdict": "ok", "en": ["The capital is called Ouagadougou.", "The capital city is called Ouagadougou."]}
+{"id": "8s:a4d7fc6", "verdict": "ok", "en": ["The food travels a hundred Swedish miles.", "The food travels a thousand kilometres.", "The food travels a thousand kilometers."]}
+{"id": "8s:dbf7a28", "verdict": "ok", "en": ["It is nine Swedish miles.", "It is ninety kilometres.", "It is ninety kilometers."]}
+{"id": "8s:03d74f1", "verdict": "ok", "en": ["Sweden has fantastic players."]}
+{"id": "8s:7b2c760", "verdict": "ok", "en": ["No players are ill.", "No players are sick."]}
+{"id": "8s:db26fd6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a1c40c88-8aeb8855c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8ae557a3f-8ac65d290", "verdict": "ok", "en": ["They go with him to a restaurant.", "They come with him to a restaurant.", "They are going with him to a restaurant."]}
+{"id": "8s:4ca6017", "verdict": "ok", "en": ["The restaurant is not real.", "The restaurant is not for real."]}
+{"id": "lb:100941ac-10b86a94", "verdict": "ok", "en": ["They are so kind.", "They are so nice."]}
+{"id": "8s:030e585", "verdict": "ok", "en": ["It happens all the time.", "That happens all the time."]}
+{"id": "lb:1058454f-105c59d9", "verdict": "reject", "reason": "fragment with reporting clause"}
+{"id": "lb:107270a9-1007760d", "verdict": "ok", "en": ["We are not angry."]}
+{"id": "lb:10754a01-10acc376", "verdict": "ok", "en": ["We are so tired."]}
+{"id": "lb:10a3e1cd-10765bb7", "verdict": "ok", "en": ["Some are kind.", "Some are nice.", "Some people are kind."]}
+{"id": "lb:2a890401-2ae9334e", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "lb:2a916305-2ad0b23b", "verdict": "reject", "reason": "not something to imitate: colloquial spelling dom"}
+{"id": "lb:2a9f98ed-2a6dae8c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2acf1293-2ab6adc4", "verdict": "ok", "en": ["How nice they are!", "How pretty they are!", "How fine they are!"]}
+{"id": "lb:321902ec9-322f31351", "verdict": "ok", "en": ["Many are also afraid.", "Many people are also afraid.", "Many are afraid too."]}
+{"id": "lb:3239f8d50-32c41664e", "verdict": "ok", "en": ["They will be difficult matches.", "There will be difficult matches.", "They will be hard matches."]}
+{"id": "lb:32765e3ef-32cd1d875", "verdict": "ok", "en": ["Almost everyone is unemployed.", "Almost all are unemployed."]}
+{"id": "lb:8a08a411b-8adc716ef", "verdict": "ok", "en": ["All of them are wonderful people.", "They are all wonderful people.", "All are wonderful people."]}
+{"id": "8s:13cb649", "verdict": "reject", "reason": "specific name that a learner cannot place"}
+{"id": "8s:13f0008", "verdict": "reject", "reason": "misanalysed word: unge is a noun not taught here"}
+{"id": "lb:b109c979f-b15461ca8", "verdict": "ok", "en": ["Dad talks the whole way.", "Dad talks all the way."]}
+{"id": "lb:b14f49c6a-b13f32cc2", "verdict": "ok", "en": ["We are starting to get tired.", "We are beginning to get tired.", "We start to get tired."]}
+{"id": "lb:b17276301-b1423c5d7", "verdict": "reject", "reason": "not something to imitate: colloquial spelling dom"}
+{"id": "lb:b175a5d06-b1ab3539a", "verdict": "reject", "reason": "not something to imitate: colloquial spelling dom"}
+{"id": "lb:b1acbb674-b12361782", "verdict": "reject", "reason": "fragment with reporting clause"}
+{"id": "lb:b1e3bd8c9-b1a326912", "verdict": "ok", "en": ["We are old friends."]}
+{"id": "lb:b1f902b70-b10f2a298", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10e6d5e0-10051ffe", "verdict": "reject", "reason": "not something to imitate: colloquial spelling dom"}
+{"id": "lb:15599118-1521f114", "verdict": "ok", "en": ["We are almost the same size.", "We are almost equally big.", "We are almost as big."]}
+{"id": "lb:2a028dbe-2a6cce73", "verdict": "ok", "en": ["We are going to do fun things.", "We will do fun things."]}
+{"id": "lb:2a0d4f36-2ade097d", "verdict": "ok", "en": ["Felix and Lasse are alone.", "Felix and Lasse are lonely."]}
+{"id": "lb:2a30f497-2a2802bc", "verdict": "ok", "en": ["She is sad all day.", "All day she is sad.", "She is sad the whole day."]}
+{"id": "8s:7e5a5c4", "verdict": "reject", "reason": "specific title"}
+{"id": "lb:2aa56fb4-2aae88cc", "verdict": "ok", "en": ["The new girl is called Melissa.", "The new girl's name is Melissa."]}
+{"id": "8s:7ea5946", "verdict": "ok", "en": ["It continues all week.", "It continues the whole week."]}
+{"id": "lb:2aa5da85-2afc531f", "verdict": "ok", "en": ["Are you not afraid then?", "Are you not scared then?"]}
+{"id": "lb:2afccc23-2a6c9e35", "verdict": "ok", "en": ["Filippa talks almost all the time.", "Filippa talks nearly all the time."]}
+{"id": "lb:3208ca4af-32239ffc3", "verdict": "ok", "en": ["Many of them are young."]}
+{"id": "lb:32790c03d-32b64ba11", "verdict": "reject", "reason": "specific organisation that a learner cannot place"}
+{"id": "lb:8a64a5c05-8a3b922fa", "verdict": "ok", "en": ["Everyone needs to eat different amounts.", "Everybody needs to eat different amounts."]}
+{"id": "8s:1371166", "verdict": "reject", "reason": "specific title"}
+{"id": "8s:1385e9d", "verdict": "ok", "en": ["What are you listening to?", "What do you listen to?"]}
+{"id": "8s:13997a8", "verdict": "ok", "en": ["He does not usually dance.", "He usually does not dance."]}
+{"id": "8s:3e1017d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e3a1f6", "verdict": "ok", "en": ["It is a book.", "That is a book."]}
+{"id": "8s:3eb2c2f", "verdict": "ok", "en": ["Now the company has to save.", "Now the company must save."]}
+{"id": "8s:4621f20", "verdict": "ok", "en": ["Ericsson is going to save money.", "Ericsson will save money."]}
+{"id": "8s:4756318", "verdict": "ok", "en": ["Now the country has to save.", "Now the country must save."]}
+{"id": "8s:4ce1869", "verdict": "ok", "en": ["The EU has to save money.", "The EU must save money."]}
+{"id": "8s:725b84d", "verdict": "ok", "en": ["Now the company is going to save.", "Now the company will save."]}
+{"id": "lb:2a1dab2f-2a90e6d9", "verdict": "ok", "en": ["Inez stops singing."]}
+{"id": "8s:7b69a82", "verdict": "ok", "en": ["Many people listen to the music.", "Many people are listening to the music.", "Many listen to the music."]}
+{"id": "lb:2a1f15df-2a6b6bc8", "verdict": "ok", "en": ["I can read!"]}
+{"id": "8s:7bd4dc0", "verdict": "ok", "en": ["The music is often old."]}
+{"id": "lb:2a38a038-2a5a1cd1", "verdict": "ok", "en": ["What should I sing then?", "What shall I sing then?", "What am I going to sing then?"]}
+{"id": "8s:7e3c9d7", "verdict": "ok", "en": ["Cecilia loves to dance.", "Cecilia loves dancing."]}
+{"id": "lb:2a54828b-2a992c03", "verdict": "ok", "en": ["He sings well."]}

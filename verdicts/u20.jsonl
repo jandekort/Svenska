@@ -1,0 +1,130 @@
+{"id": "8s:9699d70", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b11ef81e4-b1f31b8a1", "verdict": "ok", "en": ["You take the north side and I the south?", "You take the northern side and I take the southern?"]}
+{"id": "8s:857b2f5", "verdict": "ok", "en": ["He reads the map.", "He is reading the map."]}
+{"id": "8s:f9eb11b", "verdict": "ok", "en": ["It is a map of Sweden.", "That is a map of Sweden."]}
+{"id": "8s:139b50f", "verdict": "ok", "en": ["The Church of Sweden has a map on the internet.", "The Swedish Church has a map on the internet."]}
+{"id": "8s:06132df", "verdict": "ok", "en": ["They make classical music.", "They are making classical music."]}
+{"id": "8s:7e871f2", "verdict": "ok", "en": ["He makes classical music.", "He is making classical music."]}
+{"id": "8s:13e0245", "verdict": "ok", "en": ["She works with classical music.", "She is working with classical music."]}
+{"id": "8s:f3c5c28", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:9619a36", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a621c0", "verdict": "ok", "en": ["You can hike there.", "There you can hike.", "You can go hiking there."]}
+{"id": "8s:cce1194", "verdict": "ok", "en": ["They walk through Guatemala and Mexico.", "They are walking through Guatemala and Mexico.", "They hike through Guatemala and Mexico."]}
+{"id": "8s:853f815", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c420d64", "verdict": "ok", "en": ["She is going to start playing for the French team PSG.", "She will start playing for the French team PSG.", "She is going to start to play for the French team PSG."]}
+{"id": "8s:7b1be91", "verdict": "ok", "en": ["He plays on a guitar.", "He is playing on a guitar."]}
+{"id": "8s:c46eee7", "verdict": "ok", "en": ["He sings and plays guitar.", "He sings and plays the guitar.", "He is singing and playing the guitar."]}
+{"id": "8s:0a3b751", "verdict": "ok", "en": ["Kim Carlsson plays guitar and sings.", "Kim Carlsson plays the guitar and sings."]}
+{"id": "8s:7bdf463", "verdict": "ok", "en": ["Oldrich Gonzalez plays piano.", "Oldrich Gonzalez plays the piano.", "Oldrich Gonzalez is playing the piano."]}
+{"id": "8s:85fe6a5", "verdict": "ok", "en": ["He plays piano and sings.", "He plays the piano and sings.", "He is playing the piano and singing."]}
+{"id": "8s:f964662", "verdict": "ok", "en": ["Beth loves to play piano.", "Beth loves to play the piano.", "Beth loves playing the piano."]}
+{"id": "8s:037ed64", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ef7641", "verdict": "ok", "en": ["This week the park opens again.", "This week the park is opening again.", "The park opens again this week."]}
+{"id": "8s:0384dfe", "verdict": "ok", "en": ["The performance is called Loop.", "The show is called Loop."]}
+{"id": "8s:7bc3949", "verdict": "ok", "en": ["The snow is too deep."]}
+{"id": "lb:8a4342ab6-8ac32b74b", "verdict": "ok", "en": ["It costs fifty kronor.", "It costs fifty crowns."]}
+{"id": "lb:3236f8ab8-323b4080b", "verdict": "reject", "reason": "unsuitable and needs context"}
+{"id": "lb:32b769ae2-32ae9af77", "verdict": "ok", "en": ["It is expensive, it costs fifty kronor.", "It is expensive, it costs fifty crowns."]}
+{"id": "lb:10115894-10a0d3df", "verdict": "reject", "reason": "Swedish not to imitate: colloquial word order"}
+{"id": "lb:8a264b64b-8a591f0ad", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a0b2e26-2ab46f98", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc42443", "verdict": "ok", "en": ["Here are some tips.", "Here are a few tips."]}
+{"id": "8s:ccd0638", "verdict": "ok", "en": ["He has some tips.", "He has a few tips."]}
+{"id": "8s:06a9744", "verdict": "ok", "en": ["She has tips."]}
+{"id": "lb:2a1c1c2f-2aade9c6", "verdict": "ok", "en": ["Filippa whispers something to her.", "Filippa is whispering something to her."]}
+{"id": "lb:b1594eab2-b1ef30dc5", "verdict": "ok", "en": ["Mirran whispers.", "Mirran is whispering."]}
+{"id": "lb:2a5efd6a-2aedead3", "verdict": "ok", "en": ["It is actually not good to whisper!", "It actually is not good to whisper!"]}
+{"id": "lb:8a40ceb89-8aedf279b", "verdict": "ok", "en": ["You must show identification.", "You have to show identification.", "You must show ID."]}
+{"id": "8s:0396a9e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3ebcb9b", "verdict": "ok", "en": ["Many of them lack identification.", "Many of them lack ID."]}
+{"id": "lb:b1e426568-b176d20a9", "verdict": "ok", "en": ["I usually dive here."]}
+{"id": "lb:2a2b6255-2af67a00", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:beb5142", "verdict": "ok", "en": ["It is against the law.", "That is against the law."]}
+{"id": "lb:3231da40a-32bc7e90f", "verdict": "reject", "reason": "political, needs context"}
+{"id": "8s:0adc1e6", "verdict": "ok", "en": ["I look forward to it.", "I am looking forward to it.", "I look forward to that."]}
+{"id": "8s:13fe836", "verdict": "ok", "en": ["Sometimes it goes fast.", "Sometimes it goes quickly."]}
+{"id": "8s:7b55ad3", "verdict": "ok", "en": ["It is too fast.", "That is too fast."]}
+{"id": "8s:465ca58", "verdict": "ok", "en": ["It goes fast.", "It goes quickly.", "It is going fast."]}
+{"id": "8s:16e093e", "verdict": "ok", "en": ["It is not fair.", "That is not fair."]}
+{"id": "8s:0344f25", "verdict": "ok", "en": ["It is so fair that we win.", "It is so fair that we are winning."]}
+{"id": "8s:7e5f916", "verdict": "ok", "en": ["The country has no free and fair elections.", "The country does not have any free and fair elections."]}
+{"id": "lb:2a7954f1-2a70dafc", "verdict": "ok", "en": ["We may put up notes.", "We are allowed to put up notes.", "We get to put up notes."]}
+{"id": "lb:2a263a0f-2ad51d8d", "verdict": "ok", "en": ["She writes a note to Grandpa.", "She is writing a note to Grandpa.", "She writes a note to grandfather."]}
+{"id": "lb:10ef2836-108f8997", "verdict": "ok", "en": ["It is too expensive.", "That is too expensive."]}
+{"id": "8s:067f5f1", "verdict": "ok", "en": ["It can get expensive.", "It can become expensive.", "It may get expensive."]}
+{"id": "lb:2a4c183c-2a0e06b9", "verdict": "ok", "en": ["The sun is shining.", "The sun shines."]}
+{"id": "lb:10875584-107e0382", "verdict": "ok", "en": ["He lights up when he sees Milo.", "He brightens up when he sees Milo."]}
+{"id": "8s:888ec63", "verdict": "ok", "en": ["When the sun shines, people come.", "When the sun is shining, people come."]}
+{"id": "lb:15db09c4-15e22e48", "verdict": "ok", "en": ["Do you perhaps want the recipe?", "Do you maybe want the recipe?", "Would you perhaps like the recipe?"]}
+{"id": "lb:8aee8c4be-8a79adf60", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4c8346d", "verdict": "ok", "en": ["Some buy food with ready-made recipes.", "Some people buy food with ready-made recipes."]}
+{"id": "8s:06d0b3d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b151d9b26-b18467972", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:478343c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b7fb64", "verdict": "ok", "en": ["Now they open again.", "Now they are opening again."]}
+{"id": "lb:107a16b4-10163695", "verdict": "ok", "en": ["You must open!", "You have to open!", "You must open up!"]}
+{"id": "lb:b15eae709-b1f6236a7", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:8afd4cceb-8a6c6aa6e", "verdict": "ok", "en": ["We say no because the law does not allow it.", "We say no since the law does not allow it.", "We are saying no because the law does not allow it."]}
+{"id": "lb:b16e79631-b11b6e0bc", "verdict": "ok", "en": ["It does not matter now.", "It makes no difference now."]}
+{"id": "lb:b1bc70f77-b1283207d", "verdict": "ok", "en": ["It becomes too expensive.", "It gets too expensive.", "It will be too expensive."]}
+{"id": "lb:108b7d3a-10541a6a", "verdict": "reject", "reason": "grammar: genitive"}
+{"id": "8s:7eec421", "verdict": "ok", "en": ["The food is still expensive.", "Food is still expensive."]}
+{"id": "lb:2acaa9bd-2a2468ac", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2acce06b-2ae49da4", "verdict": "ok", "en": ["She opens the backpack.", "She is opening the backpack."]}
+{"id": "8s:f0e62b5", "verdict": "ok", "en": ["It is expensive too.", "It is also expensive."]}
+{"id": "8s:0362a38", "verdict": "ok", "en": ["She borrows them at the library.", "She borrows them from the library."]}
+{"id": "lb:324592e27-328009065", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a28e3c6a-8aef9aaf2", "verdict": "ok", "en": ["How much may I borrow?", "How much can I borrow?", "How much am I allowed to borrow?"]}
+{"id": "lb:b11048aeb-b1ac83713", "verdict": "ok", "en": ["We are not opening!", "We do not open!"]}
+{"id": "8s:0627319", "verdict": "ok", "en": ["It opens again on Monday.", "It is opening again on Monday."]}
+{"id": "lb:b18c90f17-b128ca7a2", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:06b5548", "verdict": "ok", "en": ["Do you have a good tip?", "Have you got a good tip?"]}
+{"id": "8s:1652120", "verdict": "ok", "en": ["The tip comes from National Geographic."]}
+{"id": "lb:32164b1cc-326f996e6", "verdict": "ok", "en": ["The problem is that the medicine is very expensive."]}
+{"id": "lb:321f2c997-321cd1a70", "verdict": "ok", "en": ["Sometimes we borrow a film from friends.", "Sometimes we borrow a movie from friends."]}
+{"id": "8s:46637f2", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:479eb94", "verdict": "reject", "reason": "word not taught (minkpäls)"}
+{"id": "8s:47f1e59", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b138cf336-b1f6df1bc", "verdict": "ok", "en": ["You can borrow one from me.", "You may borrow one from me."]}
+{"id": "8s:47f6df7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:320884dee-3245bee37", "verdict": "ok", "en": ["Swedish schools shall be open to all pupils.", "Swedish schools should be open to all pupils.", "Swedish schools shall be open to all students.", "Swedish schools should be open for all students."]}
+{"id": "8s:7e9c0e8", "verdict": "ok", "en": ["Food and other things are expensive."]}
+{"id": "lb:b159b5f86-b1c11c043", "verdict": "ok", "en": ["You may borrow Ludde as much as you want.", "You can borrow Ludde as much as you want.", "You may borrow Ludde as much as you like."]}
+{"id": "lb:8a36c006e-8af29e39e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8aa939b94-8ac5aa16a", "verdict": "ok", "en": ["You can pick it up there when you show identification.", "There you can pick it up when you show identification.", "You can collect it there when you show ID."]}
+{"id": "8s:880d2cf", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:88dd742", "verdict": "reject", "reason": "Swedish not to imitate: statement with question mark"}
+{"id": "8s:965c644", "verdict": "ok", "en": ["Do you borrow books at the library?", "Do you borrow books from the library?"]}
+{"id": "8s:cc14476", "verdict": "ok", "en": ["Ann-Sophie Mutter plays classical music."]}
+{"id": "8s:cc4e806", "verdict": "ok", "en": ["It becomes expensive.", "It gets expensive.", "It will be expensive."]}
+{"id": "8s:db1b90b", "verdict": "ok", "en": ["Is the border going to open or not?", "Will the border open or not?", "Should the border open or not?"]}
+{"id": "8s:db1f98f", "verdict": "ok", "en": ["They are allowed to open.", "They may open.", "They get to open."]}
+{"id": "8s:db503cc", "verdict": "ok", "en": ["Now the country is starting to open again.", "Now the country starts to open again.", "Now the country is beginning to open again."]}
+{"id": "8s:dbbd1e4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f92d730", "verdict": "ok", "en": ["Now they open.", "Now they are opening."]}
+{"id": "8s:f9ffeb0", "verdict": "ok", "en": ["Now they are going to open again.", "Now they will open again."]}
+{"id": "8s:03759ff", "verdict": "ok", "en": ["This week the school opens again.", "This week the school is opening again.", "The school opens again this week."]}
+{"id": "8s:3ec11e7", "verdict": "ok", "en": ["Many of them have no identification.", "Many of them do not have any identification.", "Many of them have no ID."]}
+{"id": "8s:7b79e7d", "verdict": "ok", "en": ["Now Sweden is going to start opening again.", "Now Sweden will start to open again.", "Now Sweden is going to begin opening again."]}
+{"id": "8s:7bdcb47", "verdict": "ok", "en": ["They all open this week.", "They are all opening this week."]}
+{"id": "8s:883c692", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:886a068", "verdict": "ok", "en": ["Therese Alshammar continues to swim fast.", "Therese Alshammar keeps swimming fast."]}
+{"id": "8s:88fedf6", "verdict": "ok", "en": ["ABBA The Museum opens tomorrow, Tuesday.", "ABBA The Museum is opening tomorrow, Tuesday."]}
+{"id": "8s:db0eebe", "verdict": "ok", "en": ["Many think that it is expensive.", "Many people think that it is expensive.", "Many think it is expensive."]}
+{"id": "8s:db301d5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db52536", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:03d2cee", "verdict": "ok", "en": ["We look forward to playing the match.", "We are looking forward to playing the match.", "We look forward to playing the game."]}
+{"id": "8s:06510c8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06e61ac", "verdict": "ok", "en": ["They think that it is too expensive.", "They think it is too expensive."]}
+{"id": "8s:13869e8", "verdict": "ok", "en": ["We want it to go fast.", "We want it to go quickly."]}
+{"id": "8s:1388523", "verdict": "ok", "en": ["One problem is that the medicine is expensive.", "A problem is that the medicine is expensive."]}
+{"id": "8s:46522d0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7295d98", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7b59a06", "verdict": "ok", "en": ["They think that it is too expensive.", "They think it is too expensive."]}
+{"id": "8s:85ee2c1", "verdict": "ok", "en": ["No one knows when it will open again.", "Nobody knows when it will open again.", "No one knows when it is going to open again."]}
+{"id": "8s:85fc783", "verdict": "ok", "en": ["I do not think that it is fair.", "I do not think it is fair."]}
+{"id": "8s:9608503", "verdict": "ok", "en": ["Now parts of the road are going to open again.", "Now parts of the road will open again."]}
+{"id": "8s:a44d99d", "verdict": "ok", "en": ["They want it to be fair."]}
+{"id": "8s:db80530", "verdict": "ok", "en": ["They want free and fair elections.", "They want to have free and fair elections."]}
+{"id": "8s:db8f0ec", "verdict": "ok", "en": ["People want free and fair elections.", "People want to have free and fair elections."]}
+{"id": "8s:dba2de0", "verdict": "reject", "reason": "specific news event, person or organisation"}

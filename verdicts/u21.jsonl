@@ -1,0 +1,130 @@
+{"id": "lb:1050cddb-10cab5f0", "verdict": "ok", "en": ["I look toward the house.", "I am looking toward the house.", "I look towards the house."]}
+{"id": "8s:062ae4f", "verdict": "ok", "en": ["Now the house is finished.", "The house is finished now.", "Now the house is ready."]}
+{"id": "8s:13c16e1", "verdict": "ok", "en": ["Here is our house."]}
+{"id": "lb:2a5b83a5-2a3bb1e8", "verdict": "reject", "reason": "odd name and idiom (för fullt)"}
+{"id": "lb:b166b3917-b1ddee85a", "verdict": "reject", "reason": "unsuitable: full = drunk"}
+{"id": "lb:101559e7-10552943", "verdict": "ok", "en": ["It is full of children there.", "There are lots of children there."]}
+{"id": "lb:2ab5089a-2a586bc0", "verdict": "ok", "en": ["It is also empty.", "It is empty too."]}
+{"id": "lb:b14cfc888-b1d941617", "verdict": "ok", "en": ["Maybe it is empty!", "Perhaps it is empty!"]}
+{"id": "lb:10c56955-10d3540a", "verdict": "ok", "en": ["It is empty."]}
+{"id": "lb:2a20588d-2ab251e1", "verdict": "ok", "en": ["Everyone looks out through the window.", "Everyone is looking out through the window.", "Everybody looks out through the window."]}
+{"id": "lb:2ab0481f-2a7eb742", "verdict": "ok", "en": ["They walk up to the window.", "They go up to the window.", "They are walking up to the window."]}
+{"id": "lb:2acafdf3-2a924d2c", "verdict": "ok", "en": ["She opens the window.", "She is opening the window."]}
+{"id": "lb:10884060-10f12a24", "verdict": "ok", "en": ["Dad puts down the newspaper.", "Dad puts the newspaper down.", "Dad is putting down the newspaper."]}
+{"id": "8s:883efd9", "verdict": "ok", "en": ["The newspaper is going to save money.", "The newspaper will save money."]}
+{"id": "8s:c4faaa6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:96a7b05", "verdict": "ok", "en": ["Our team works hard.", "Our team is working hard."]}
+{"id": "lb:b13078cd5-b1f556c3b", "verdict": "ok", "en": ["It is hard work.", "It is a hard job."]}
+{"id": "8s:4cfe878", "verdict": "ok", "en": ["Sometimes you have to be hard.", "Sometimes one must be hard.", "Sometimes you have to be tough."]}
+{"id": "8s:7ee34f1", "verdict": "ok", "en": ["He works with computers.", "He is working with computers."]}
+{"id": "8s:03cd637", "verdict": "ok", "en": ["We use computers for a lot.", "We use computers for many things."]}
+{"id": "8s:4cb7fa2", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b10953b55-b118e065f", "verdict": "ok", "en": ["The door usually stands open.", "The door is usually open."]}
+{"id": "lb:b12d70a0f-b189c8ab0", "verdict": "ok", "en": ["There are three doors there."]}
+{"id": "lb:2a3de2fd-2a28ed8a", "verdict": "ok", "en": ["She opens the door.", "She is opening the door."]}
+{"id": "8s:0ab8494", "verdict": "ok", "en": ["The mother turns off the film.", "The mother turns off the movie.", "The mom turns the film off."]}
+{"id": "8s:85d5a7f", "verdict": "ok", "en": ["Some restaurants are going to close.", "Some restaurants will close."]}
+{"id": "8s:f0e3f90", "verdict": "ok", "en": ["The company is going to close.", "The company will close."]}
+{"id": "8s:0abeb37", "verdict": "reject", "reason": "idiom needing context (gå på tv)"}
+{"id": "8s:0a11902", "verdict": "ok", "en": ["They have a programme on TV.", "They have a program on TV.", "They have a show on TV."]}
+{"id": "8s:0a7d997", "verdict": "ok", "en": ["The work is about making TV.", "The job is about making TV.", "The work is about making television."]}
+{"id": "lb:108ca251-10641baa", "verdict": "ok", "en": ["It sounds like Cissi.", "That sounds like Cissi."]}
+{"id": "lb:15229557-15a0e31d", "verdict": "reject", "reason": "exclamative idiom, hard to translate plainly"}
+{"id": "lb:10032d94-10809a99", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/dej/såna)"}
+{"id": "8s:06875e7", "verdict": "ok", "en": ["The job is too heavy.", "The job is too hard."]}
+{"id": "8s:855a3e6", "verdict": "ok", "en": ["It gets too heavy.", "It becomes too heavy.", "It will be too heavy."]}
+{"id": "8s:7bbd62e", "verdict": "ok", "en": ["The work is heavy.", "The work is hard."]}
+{"id": "lb:1098eefd-1018afe1", "verdict": "ok", "en": ["Is it your ball?", "Is that your ball?"]}
+{"id": "lb:2a7b68f7-2a9e37d2", "verdict": "ok", "en": ["Jaff soon finds the ball.", "Jaff will soon find the ball."]}
+{"id": "lb:10be7237-106b5cc1", "verdict": "ok", "en": ["It is my ball, after all!", "That is my ball, you know!", "But that is my ball!"]}
+{"id": "8s:031c012", "verdict": "ok", "en": ["It is very important.", "That is very important."]}
+{"id": "8s:033bb44", "verdict": "ok", "en": ["Two important players are missing."]}
+{"id": "8s:0a0f67d", "verdict": "ok", "en": ["That is the important thing.", "It is the important thing."]}
+{"id": "lb:10287169-10d6a34b", "verdict": "ok", "en": ["It is completely certain.", "That is completely certain.", "It is completely safe."]}
+{"id": "lb:2a14e514-2ad6baec", "verdict": "ok", "en": ["Alva is not sure.", "Alva is not certain."]}
+{"id": "lb:2a6b9491-2a450809", "verdict": "ok", "en": ["She is not sure.", "She is not certain."]}
+{"id": "8s:1650ccc", "verdict": "ok", "en": ["Now the trial is finished.", "The trial is finished now.", "Now the trial is over."]}
+{"id": "8s:3e0b003", "verdict": "ok", "en": ["Now the trial is finished.", "The trial is finished now.", "Now the trial is over."]}
+{"id": "8s:471b36f", "verdict": "ok", "en": ["The trial starts next year.", "The trial begins next year."]}
+{"id": "lb:102c14ab-102981cd", "verdict": "ok", "en": ["Jenny is going to ride too!", "Jenny will ride too!", "Jenny is also going to ride!"]}
+{"id": "lb:10322d51-10f4e14e", "verdict": "ok", "en": ["We ride through the forest.", "We are riding through the forest.", "We ride through the woods."]}
+{"id": "lb:10526b7f-10a40bcd", "verdict": "ok", "en": ["I am going to start riding.", "I will start riding.", "I am going to begin to ride."]}
+{"id": "lb:2a106b9f-2a9c89aa", "verdict": "ok", "en": ["Alva probably likes that.", "Alva probably likes it."]}
+{"id": "lb:2aafc4f4-2ae8dcb0", "verdict": "ok", "en": ["That is probably not needed.", "It is probably not needed.", "That is probably not necessary."]}
+{"id": "lb:b133a777a-b12708682", "verdict": "ok", "en": ["You probably understand that?", "You probably understand that, right?"]}
+{"id": "lb:32a6cc689-324dd673f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7b26b42", "verdict": "ok", "en": ["Now he gets the chance.", "Now he is getting the chance."]}
+{"id": "8s:85d86bc", "verdict": "ok", "en": ["The team has great chances.", "The team has big chances.", "The team has good chances."]}
+{"id": "lb:2a852946-2a9785a9", "verdict": "reject", "reason": "odd name; needs context"}
+{"id": "lb:1090f941-10b3f11f", "verdict": "reject", "reason": "needs context; missing comma"}
+{"id": "lb:b10b7a2fb-b102e8a98", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:039e8b5", "verdict": "ok", "en": ["It is very special."]}
+{"id": "8s:06ad9ab", "verdict": "ok", "en": ["Martin feels very bad.", "Martin is feeling very bad.", "Martin feels very ill."]}
+{"id": "8s:139c4b3", "verdict": "ok", "en": ["It feels very good.", "That feels very good."]}
+{"id": "8s:0a6c56a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:163da52", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:16d6a63", "verdict": "ok", "en": ["There are eight parties."]}
+{"id": "8s:0abc412", "verdict": "ok", "en": ["Now their investigation continues.", "Their investigation continues now.", "Now their investigation is continuing."]}
+{"id": "8s:4c2b80f", "verdict": "ok", "en": ["Now the investigation is finished.", "The investigation is finished now.", "Now the examination is finished."]}
+{"id": "8s:4cfd034", "verdict": "ok", "en": ["That investigation takes time.", "That examination takes time."]}
+{"id": "lb:10dc6e4c-107e0cd6", "verdict": "ok", "en": ["He really plays well!", "He plays really well!"]}
+{"id": "lb:10e0df0e-10d14815", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/dej/såna)"}
+{"id": "lb:8ab166f2b-8a599f902", "verdict": "ok", "en": ["Do all medicines really help?"]}
+{"id": "8s:0afd399", "verdict": "ok", "en": ["It is because of the war.", "That is because of the war.", "It depends on the war."]}
+{"id": "lb:32ee88935-32f937ed5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:dbe6085", "verdict": "ok", "en": ["What does it depend on?", "What is the reason for that?", "What is that due to?"]}
+{"id": "lb:10628473-10c5ceea", "verdict": "ok", "en": ["Maybe it seems strange?", "Perhaps it seems strange?", "Maybe that seems odd?"]}
+{"id": "lb:10b39d9c-107ab74e", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/dej/såna)"}
+{"id": "lb:10c86e15-10dddbea", "verdict": "ok", "en": ["She seems to be well.", "She seems to feel good.", "She seems to be doing well."]}
+{"id": "lb:10a564f6-10439d8d", "verdict": "ok", "en": ["I feel strange.", "I am feeling strange.", "I feel weird."]}
+{"id": "lb:2a0f32bb-2ac3d90f", "verdict": "ok", "en": ["It is just strange.", "It is only strange.", "It is just weird."]}
+{"id": "8s:03341b4", "verdict": "ok", "en": ["Now it is quiet.", "It is quiet now.", "Now it is silent."]}
+{"id": "lb:1066c38a-10e76e63", "verdict": "ok", "en": ["Now I cry quietly.", "Now I am crying quietly.", "Now I cry silently."]}
+{"id": "lb:10671695-107bc05a", "verdict": "ok", "en": ["We are completely silent.", "We are completely quiet."]}
+{"id": "8s:0390fe5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:103f11a6-10623e9b", "verdict": "ok", "en": ["Now his friends are coming.", "Now his friends come.", "His friends are coming now."]}
+{"id": "8s:03dd183", "verdict": "ok", "en": ["Many people like her music.", "Many like her music."]}
+{"id": "8s:06195d6", "verdict": "ok", "en": ["They meet their families.", "They are meeting their families."]}
+{"id": "8s:064407e", "verdict": "ok", "en": ["Amin is his friend."]}
+{"id": "lb:1073f0b2-103dfa9f", "verdict": "ok", "en": ["My parents get angry.", "My parents become angry.", "My parents are getting angry."]}
+{"id": "lb:15f04103-155d9aa2", "verdict": "ok", "en": ["We need their help."]}
+{"id": "lb:2a1e4ff4-2a7e8823", "verdict": "ok", "en": ["He is my dad.", "He is my father."]}
+{"id": "lb:2a36a230-2ae71c08", "verdict": "ok", "en": ["Is that your mom?", "Is it your mom?", "Is that your mother?"]}
+{"id": "8s:3eebadd", "verdict": "ok", "en": ["Many people like his films.", "Many like his films.", "Many people like his movies."]}
+{"id": "lb:2a411fab-2a012afc", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/dej/såna)"}
+{"id": "8s:47ac493", "verdict": "ok", "en": ["It is our job.", "That is our job."]}
+{"id": "lb:2a8ed1d0-2a6b5e17", "verdict": "ok", "en": ["You can borrow mine.", "You may borrow mine."]}
+{"id": "lb:2a979492-2ac73b47", "verdict": "reject", "reason": "Swedish error: question without question mark"}
+{"id": "8s:4c19c40", "verdict": "reject", "reason": "title; needs context"}
+{"id": "lb:2ab53eea-2ad89c8b", "verdict": "ok", "en": ["Yes, it is mine.", "Yes, that is mine."]}
+{"id": "lb:2ae44cc4-2a787083", "verdict": "ok", "en": ["It is yours, after all.", "It is yours, you know."]}
+{"id": "8s:7b24a2a", "verdict": "ok", "en": ["His daughter lives there."]}
+{"id": "8s:7b637c3", "verdict": "ok", "en": ["Everyone must do their part.", "Everyone has to do their part.", "Everyone must do their bit."]}
+{"id": "8s:7e892d1", "verdict": "ok", "en": ["His dad gets angry.", "His father gets angry.", "His dad becomes angry."]}
+{"id": "lb:b134d83cb-b1e496f3f", "verdict": "ok", "en": ["Staffan is my friend.", "Staffan is my buddy."]}
+{"id": "8s:8513265", "verdict": "ok", "en": ["Many people love his music.", "Many love his music."]}
+{"id": "lb:b16d86dd9-b1760e09b", "verdict": "ok", "en": ["Staffan is my friend."]}
+{"id": "lb:b1711037a-b18fdf788", "verdict": "ok", "en": ["You are mine now."]}
+{"id": "8s:967459e", "verdict": "ok", "en": ["Her house is still there.", "Her house remains."]}
+{"id": "8s:968adad", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1c8c87fb-b1f5d37bd", "verdict": "ok", "en": ["Is my way not good enough?"]}
+{"id": "8s:96ed963", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:be014d7", "verdict": "reject", "reason": "misanalysed and ambiguous: vår is the noun spring here, not a possessive"}
+{"id": "lb:1023494e-1000125c", "verdict": "ok", "en": ["My name is Nick Carter."]}
+{"id": "lb:10411990-10b20f55", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db6751f", "verdict": "ok", "en": ["Her friends are gone.", "Her friends are away."]}
+{"id": "lb:109122e9-107e2389", "verdict": "ok", "en": ["I look at my watch.", "I am looking at my watch.", "I look at my clock."]}
+{"id": "lb:10e8d330-1085a8f5", "verdict": "ok", "en": ["Now it is my turn.", "It is my turn now."]}
+{"id": "lb:1010ba60-10c57863", "verdict": "ok", "en": ["This is Legolas."]}
+{"id": "8s:130f90e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10da29ca-1068d90e", "verdict": "reject", "reason": "misanalysed: dags is a fixed adverb, not a genitive of dag"}
+{"id": "lb:2a0998a5-2af5e8b7", "verdict": "ok", "en": ["Love's dad starts the car.", "Love's father starts the car.", "Love's dad is starting the car."]}
+{"id": "lb:2a14aacf-2a20b11b", "verdict": "ok", "en": ["Love's mom is kind.", "Love's mother is kind.", "Love's mom is nice."]}
+{"id": "8s:3ea9ee7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4799e6d", "verdict": "ok", "en": ["Baghdad is Iraq's capital.", "Baghdad is the capital of Iraq.", "Bagdad is Iraq's capital."]}
+{"id": "8s:4c19192", "verdict": "ok", "en": ["Bamse's friends are scared.", "Bamse's friends are afraid."]}
+{"id": "8s:725c788", "verdict": "ok", "en": ["The police's investigation is finished.", "The police investigation is finished.", "The police's investigation is complete."]}
+{"id": "8s:7b13756", "verdict": "reject", "reason": "title; needs context"}
+{"id": "8s:853009f", "verdict": "ok", "en": ["Sweden's economy is bad.", "The economy of Sweden is bad."]}
+{"id": "lb:b1ef4c256-b197d359e", "verdict": "ok", "en": ["I am Majsan's mom.", "I am Majsan's mother."]}
+{"id": "lb:b1f96244d-b1f64dfec", "verdict": "ok", "en": ["He lives with the Larssons.", "He lives at the Larssons'."]}

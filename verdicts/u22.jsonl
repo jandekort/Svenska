@@ -1,0 +1,130 @@
+{"id": "lb:10a51d0b-100986bb", "verdict": "ok", "en": ["We had got Anita's room.", "We had been given Anita's room."]}
+{"id": "lb:10f1fe55-1020340d", "verdict": "ok", "en": ["I found her outside the room."]}
+{"id": "lb:8af635f94-8a229eba2", "verdict": "ok", "en": ["Stefan's apartment has three rooms.", "Stefan's flat has three rooms."]}
+{"id": "8s:0347c7b", "verdict": "ok", "en": ["They have received the letter.", "They have got the letter."]}
+{"id": "8s:06b8860", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2ad1bf78-2a06433c", "verdict": "ok", "en": ["Did you get my letter?", "Did you receive my letter?"]}
+{"id": "lb:2abb6267-2a88b345", "verdict": "ok", "en": ["Did you bring the present?", "Did you bring the gift?"]}
+{"id": "lb:102a6f40-100024ca", "verdict": "ok", "en": ["Is that your present?", "Is that your gift?"]}
+{"id": "8s:855b773", "verdict": "ok", "en": ["Children usually get presents.", "Children usually get gifts."]}
+{"id": "8s:066c37d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ecf341", "verdict": "ok", "en": ["Sweden wants to win gold."]}
+{"id": "8s:969ca92", "verdict": "ok", "en": ["Armand Duplantis got gold.", "Armand Duplantis received gold."]}
+{"id": "lb:10e70b9f-10c864b4", "verdict": "ok", "en": ["There are nine other apartments.", "There are nine other flats."]}
+{"id": "lb:b1d891cd8-b10a57711", "verdict": "ok", "en": ["I went back to Frederic Bloom's apartment.", "I walked back to Frederic Bloom's apartment.", "I went back to Frederic Bloom's flat."]}
+{"id": "8s:7b1291c", "verdict": "ok", "en": ["They make paper there.", "There they make paper."]}
+{"id": "lb:101570f5-10c0fecd", "verdict": "ok", "en": ["The paper is blank.", "The paper is empty."]}
+{"id": "lb:2a3b6393-2ab63eb0", "verdict": "ok", "en": ["Dad fetched paper.", "Dad got paper."]}
+{"id": "lb:10e25241-10b2d531", "verdict": "ok", "en": ["You have a phone, after all.", "You do have a telephone, after all."]}
+{"id": "8s:0ae6b16", "verdict": "ok", "en": ["The family had a telephone.", "The family had a phone."]}
+{"id": "8s:4cc2a3a", "verdict": "ok", "en": ["Many people use their phone.", "Many use their phone.", "Many people use their telephone."]}
+{"id": "8s:06b4b08", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:2ad65ac6-2ac4ac79", "verdict": "ok", "en": ["He has a thousand knives.", "He has one thousand knives."]}
+{"id": "lb:101d0e01-1078b05b", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:10ab14d3-10a7c1bb", "verdict": "ok", "en": ["I sit down on the bed.", "I am sitting down on the bed."]}
+{"id": "lb:2ab00671-2a11fd6a", "verdict": "ok", "en": ["Filippa is sitting on her bed.", "Filippa sits on her bed."]}
+{"id": "lb:1020edc9-108ed529", "verdict": "ok", "en": ["I want to go home to my bed."]}
+{"id": "lb:10a5b0ca-102575b4", "verdict": "ok", "en": ["I stay sitting on the floor.", "I remain sitting on the floor.", "I remain seated on the floor."]}
+{"id": "lb:b1837e8b1-b1c9808d0", "verdict": "ok", "en": ["You are not on the floor now."]}
+{"id": "lb:2a1495c2-2a3375e3", "verdict": "ok", "en": ["She walks back and forth across the floor.", "She is walking back and forth across the floor.", "She walks back and forth on the floor."]}
+{"id": "8s:06c328b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32061b318-32e5b4c95", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b16494bf0-b11505588", "verdict": "reject", "reason": "Swedish not to imitate (sej)"}
+{"id": "lb:b14d59d18-b13b8cbc8", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a66dda2-2a120ac1", "verdict": "ok", "en": ["Simon left the table without answering.", "Simon walked away from the table without answering.", "Simon went from the table without answering."]}
+{"id": "lb:2a74a3c4-2a31760a", "verdict": "ok", "en": ["Love goes with Alva up to the table.", "Love follows Alva up to the table.", "Love comes along with Alva up to the table."]}
+{"id": "lb:b10454f0d-b18f04a65", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b134d90c7-b1b4d0dfc", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:4c492ba", "verdict": "ok", "en": ["The film is just finished.", "The movie is just finished.", "The film has just been finished."]}
+{"id": "8s:0611c49", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06d26f9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a2d374", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10aef3a4-10d968e6", "verdict": "ok", "en": ["Milo still did not listen.", "Milo did not listen anyway."]}
+{"id": "8s:0af96a8", "verdict": "ok", "en": ["The government said yes anyway.", "The government still said yes."]}
+{"id": "8s:7b09d91", "verdict": "ok", "en": ["They get paid anyway.", "They get a salary anyway.", "They still get paid."]}
+{"id": "lb:2a97a70e-2a44d773", "verdict": "ok", "en": ["She looks serious."]}
+{"id": "8s:13ecd67", "verdict": "reject", "reason": "Swedish not to imitate (göra brott)"}
+{"id": "lb:32895fe78-32af6f8bd", "verdict": "ok", "en": ["It is very serious.", "That is very serious."]}
+{"id": "lb:106a598b-10a6e6b0", "verdict": "ok", "en": ["I stop and sigh."]}
+{"id": "lb:b192c9e8a-b11b71ce4", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b1f13ea42-b17541f3a", "verdict": "ok", "en": ["I sigh quietly again.", "I am sighing quietly again."]}
+{"id": "8s:030108d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:032db1d", "verdict": "ok", "en": ["The plan is not fair."]}
+{"id": "8s:06107f2", "verdict": "ok", "en": ["They have their own plans.", "They have plans of their own."]}
+{"id": "8s:03fb327", "verdict": "ok", "en": ["They are Sweden's government.", "They are the government of Sweden."]}
+{"id": "8s:03fdbef", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06276e9", "verdict": "ok", "en": ["Ebba Andersson came second.", "Ebba Andersson finished second."]}
+{"id": "8s:064fc0f", "verdict": "ok", "en": ["Ebba Andersson was second."]}
+{"id": "8s:0681534", "verdict": "ok", "en": ["The team Västervik came second.", "The team Västervik came in second."]}
+{"id": "8s:03dc895", "verdict": "ok", "en": ["The parliament's buildings are old.", "The Riksdag's buildings are old.", "The parliament's houses are old."]}
+{"id": "lb:32c1581b6-324e663b1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8ad0a1ee8-8a58124c1", "verdict": "ok", "en": ["The parliament thinks the same as the government.", "The Riksdag thinks the same as the government.", "The parliament thinks like the government."]}
+{"id": "8s:03677df", "verdict": "ok", "en": ["Malmö FF came third.", "Malmö FF finished third."]}
+{"id": "8s:4c02465", "verdict": "ok", "en": ["Emma Wikén was third."]}
+{"id": "8s:7e26f64", "verdict": "ok", "en": ["Timo Lahti came third.", "Third was Timo Lahti.", "Timo Lahti finished third."]}
+{"id": "8s:0368f5b", "verdict": "ok", "en": ["Sweden competes against Finland.", "Sweden is competing against Finland."]}
+{"id": "8s:06716bc", "verdict": "ok", "en": ["He competes for the USA.", "He is competing for the USA.", "He competes for the United States."]}
+{"id": "8s:1374f2a", "verdict": "ok", "en": ["Eric likes to compete.", "Eric likes competing."]}
+{"id": "8s:13b05a8", "verdict": "ok", "en": ["The municipality will arrange it.", "The municipality is going to arrange it.", "The municipality will arrange that."]}
+{"id": "8s:4c2f0a6", "verdict": "ok", "en": ["My municipality says no.", "My municipality is saying no."]}
+{"id": "8s:72840d0", "verdict": "ok", "en": ["Sweden's municipalities have problems.", "The municipalities of Sweden have problems."]}
+{"id": "8s:06acc84", "verdict": "ok", "en": ["The match was even for a long time.", "The match was close for a long time.", "The game was even for a long time."]}
+{"id": "8s:0acf88f", "verdict": "ok", "en": ["The election is very close.", "The election is very even."]}
+{"id": "lb:325caf889-327e5e9b8", "verdict": "ok", "en": ["The match became very even.", "The match became very close.", "The game became very even."]}
+{"id": "lb:b12855d4a-b14786fdf", "verdict": "ok", "en": ["We did not even look in.", "We did not even look inside."]}
+{"id": "lb:10ab6b26-100491a9", "verdict": "ok", "en": ["They do not even look at us.", "They are not even looking at us."]}
+{"id": "lb:b10712881-b1853c241", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10429399-1031d2a8", "verdict": "ok", "en": ["Are you looking for someone?", "Are you looking for somebody?", "Are you looking for anyone?"]}
+{"id": "lb:10a854d8-10c01625", "verdict": "ok", "en": ["She searched and searched.", "She looked and looked."]}
+{"id": "lb:152315e1-1588e776", "verdict": "ok", "en": ["I am looking for Hugo.", "I look for Hugo."]}
+{"id": "lb:10296da5-103b0eae", "verdict": "ok", "en": ["Erik was both sad and angry."]}
+{"id": "8s:1391c3c", "verdict": "ok", "en": ["He both worked and studied."]}
+{"id": "lb:b1922bed9-b1467d778", "verdict": "ok", "en": ["Both Mom and Dad are there.", "Both Mom and Dad are taking part.", "Both Mum and Dad are there."]}
+{"id": "lb:1001e57d-10a91f94", "verdict": "ok", "en": ["Sometimes they laughed loudly.", "Sometimes they laughed out loud."]}
+{"id": "lb:1002f50e-10ac1657", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03162c9", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:100aae01-101c9db4", "verdict": "ok", "en": ["It was only eight o'clock.", "It was only eight."]}
+{"id": "8s:032027d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:100d3fba-107e9695", "verdict": "ok", "en": ["We have found Maja!"]}
+{"id": "8s:0329795", "verdict": "ok", "en": ["She had problems at home."]}
+{"id": "lb:100dde18-10f1d4b4", "verdict": "ok", "en": ["Nothing was allowed to happen to her!", "Nothing must happen to her!"]}
+{"id": "lb:1010687d-106fab54", "verdict": "ok", "en": ["It was Maja's mom.", "It was Maja's mother.", "That was Maja's mom."]}
+{"id": "8s:032ea83", "verdict": "ok", "en": ["Four Swedes took part.", "Four Swedes were there.", "Four Swedes participated."]}
+{"id": "lb:1015aba5-10bd6685", "verdict": "ok", "en": ["So no one was home.", "So nobody was home.", "So no one was at home."]}
+{"id": "8s:0339f9c", "verdict": "ok", "en": ["It took two days."]}
+{"id": "lb:1017a9f9-1017d71d", "verdict": "reject", "reason": "idiomatic past for a present event, not translatable literally"}
+{"id": "8s:034176d", "verdict": "ok", "en": ["It went very fast.", "It went very quickly."]}
+{"id": "lb:10207bf9-101d0f90", "verdict": "ok", "en": ["She was ten years old.", "She was ten."]}
+{"id": "8s:03440ae", "verdict": "ok", "en": ["She did not say how."]}
+{"id": "lb:10216878-108698b0", "verdict": "ok", "en": ["She looked at Finn."]}
+{"id": "lb:102407f6-10e96f49", "verdict": "ok", "en": ["It was completely new.", "It was brand new."]}
+{"id": "8s:034cb0b", "verdict": "ok", "en": ["A thousand people have answered.", "A thousand people have replied.", "One thousand people have answered."]}
+{"id": "lb:10300c37-10272f9e", "verdict": "ok", "en": ["Erik looked at Nick."]}
+{"id": "8s:034d2e5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1035b33d-107bd496", "verdict": "ok", "en": ["A few weeks passed.", "Some weeks passed.", "A few weeks went by."]}
+{"id": "8s:0354929", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:103dd728-10d4dc47", "verdict": "ok", "en": ["Dad saw him too.", "Dad also saw him."]}
+{"id": "lb:103ec447-10efc6fd", "verdict": "ok", "en": ["Lisa waited and waited."]}
+{"id": "lb:10409f88-1065facd", "verdict": "ok", "en": ["When did he say that?", "When did he say it?"]}
+{"id": "8s:03758e1", "verdict": "ok", "en": ["It was completely new.", "It was entirely new.", "It was brand new."]}
+{"id": "lb:10414519-10b55046", "verdict": "ok", "en": ["Lisa hugged her too.", "Lisa also hugged her."]}
+{"id": "8s:037902c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:037c1d4", "verdict": "ok", "en": ["All parties said yes.", "All the parties said yes."]}
+{"id": "lb:104c04cc-10127d36", "verdict": "ok", "en": ["Nick was not there."]}
+{"id": "8s:037ffee", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:104e01fc-10b12b38", "verdict": "ok", "en": ["It became quiet again.", "It got quiet again.", "It went quiet again."]}
+{"id": "8s:0388b8f", "verdict": "ok", "en": ["He had problems then.", "He had problems at that time."]}
+{"id": "lb:106334f9-10a15acf", "verdict": "ok", "en": ["What did it look like?", "How did it look?"]}
+{"id": "8s:0390dec", "verdict": "ok", "en": ["The child was two years old.", "The child was two."]}
+{"id": "lb:1065eefd-101b00bf", "verdict": "ok", "en": ["I looked toward the door.", "I looked towards the door."]}
+{"id": "8s:039a2ef", "verdict": "ok", "en": ["The others were pupils.", "The others were students."]}
+{"id": "8s:03b8a41", "verdict": "ok", "en": ["People have become angry.", "People have gotten angry.", "People have got angry."]}
+{"id": "lb:1076601c-10f5bc43", "verdict": "ok", "en": ["They talked about Jake.", "They were talking about Jake."]}
+{"id": "8s:03b9265", "verdict": "ok", "en": ["The man worked on the train.", "The man was working on the train."]}
+{"id": "lb:107708cb-10c0dd94", "verdict": "ok", "en": ["He was Swedish, after all."]}
+{"id": "8s:03d9830", "verdict": "ok", "en": ["It came from North America."]}
+{"id": "lb:107ae1aa-1067df54", "verdict": "ok", "en": ["It turned out very nice.", "It became very nice.", "It turned out very beautiful."]}
+{"id": "lb:107e6bd9-10f18977", "verdict": "ok", "en": ["The others said nothing.", "The others did not say anything."]}
+{"id": "8s:03faf3f", "verdict": "ok", "en": ["It was very old."]}
+{"id": "lb:1081bc5c-102e993e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:108b1e34-107ee243", "verdict": "reject", "reason": "fragment"}
