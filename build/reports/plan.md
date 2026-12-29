@@ -23,7 +23,7 @@ Pool sentences: 169294; made only of candidate words: 88685; usable in the cours
 | 13 | 3 Family and Occupation | placement of adverbs: inte, alltid |  | 28 | 12 | 516 |
 | 14 | 3 Family and Occupation | vocabulary |  | 28 | 10 | 298 |
 | 15 | 3 Family and Occupation | vocabulary |  | 28 | 3 | 467 |
-| 16 | 4 Seeing the Sights | adjectives in the definite form: den stora bilen | adjdef | 28 | 17 | 677 |
+| 16 | 4 Seeing the Sights | adjectives ending in -a, plural and definite: trötta, den stora bilen | adjdef | 28 | 17 | 677 |
 | 17 | 4 Seeing the Sights | demonstratives: den här, det där, denna | demo | 28 | 12 | 383 |
 | 18 | 4 Seeing the Sights | den, det, de as pronouns |  | 28 | 12 | 321 |
 | 19 | 4 Seeing the Sights | vocabulary |  | 28 | 12 | 351 |
@@ -138,7 +138,7 @@ sjuksköterska*, fabrik*, bank*, släkt*, kontor*, mor*, tandläkare*, son*, sta
 **Unit 15** (Family and Occupation: vocabulary)  
 frisör*, vid, extra, utanför, fru*, journalist, flera, mycken [mesta], äta, farbror*, skriva, berätta, olycka, lik, lösa, speciell, ryggsäck, ur, kort, ishockey, kännas, försvinna, vatten, dö, krig, rolig, kul, allt
 
-**Unit 16** (Seeing the Sights: adjectives in the definite form: den stora bilen)  
+**Unit 16** (Seeing the Sights: adjectives ending in -a, plural and definite: trötta, den stora bilen)  
 svensk*, läsa*, bok*, sjunga*, stad*, svensk*, dansa*, regn*, musik*, gräns*, bild*, resa*, sten*, fet, blomma*, hav*, åtta, lyssna, direkt, oväder, kort, sätta, sida, spara, huvudstad*, mil, spelare, restaurang*
 
 **Unit 17** (Seeing the Sights: demonstratives: den här, det där, denna)  

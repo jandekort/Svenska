@@ -45,7 +45,7 @@ units = [
 title = "Seeing the Sights"
 themes = ["places", "geography", "arts"]
 units = [
-  { focus = "adjectives in the definite form: den stora bilen", opens = ["adjdef"] },
+  { focus = "adjectives ending in -a, plural and definite: trötta, den stora bilen", opens = ["adjdef"] },
   { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
   { focus = "den, det, de as pronouns", opens = [] },
   { focus = "vocabulary", opens = [] },
