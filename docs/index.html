@@ -83,6 +83,10 @@
   summary { cursor: pointer; color: var(--muted); }
   #flagbox { margin-top: 12px; display: flex; gap: 8px; }
   #flagbox input { flex: 1; }
+  .hintline { color: var(--muted); margin: -8px 0 16px; }
+  .chars { display: flex; gap: 6px; margin-top: 8px; }
+  .chars button { min-width: 42px; }
+  .fb .yours { display: block; margin-top: 4px; color: var(--muted); font-size: 0.9rem; }
   footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
   footer a, .credits a { color: var(--accent); }
   .credits ul { padding-left: 20px; margin: 6px 0; }
@@ -116,9 +120,11 @@
           <label>Order <select id="order"><option value="easy">Shortest first</option><option value="random">Random</option></select></label>
         </div>
         <div class="row" style="margin-top:10px">
-          <label><input type="checkbox" id="k1" checked> Build English</label>
-          <label><input type="checkbox" id="k2" checked> Build Swedish</label>
-          <label><input type="checkbox" id="k3" checked> Type English</label>
+          <label><input type="checkbox" id="k5" checked> Type the Swedish</label>
+          <label><input type="checkbox" id="k4" checked> Fill the gap</label>
+          <label><input type="checkbox" id="k2" checked> Build the Swedish</label>
+          <label><input type="checkbox" id="k3" checked> Type the English</label>
+          <label><input type="checkbox" id="k1"> Build the English</label>
         </div>
         <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button></div>
       </div>
@@ -136,11 +142,15 @@
       <div class="bar" aria-hidden="true"><div id="prog"></div></div>
       <div class="kind" id="kind"></div>
       <div class="prompt" id="prompt" lang="sv"></div>
+      <div class="hintline" id="hintline" lang="en" hidden></div>
       <div id="tiles">
         <div class="slot" id="slot" aria-label="Your answer"></div>
         <div class="bank" id="bank" aria-label="Word tiles"></div>
       </div>
-      <div id="typing" hidden><input type="text" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your translation"></div>
+      <div id="typing" hidden>
+        <input type="text" id="answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Your answer">
+        <div class="chars" id="chars" aria-label="Swedish letters"><button type="button">å</button><button type="button">ä</button><button type="button">ö</button></div>
+      </div>
       <div id="fb" class="fb" role="status" hidden></div>
       <div class="foot">
         <button id="flag" title="Mark this sentence as a problem">Flag sentence</button>
@@ -230,7 +240,7 @@ function norm(s) {             // comparison form
 }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-let unitNo = 0;
+let unitNo = 0, asked = 0;
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function unit(no) { return window.COURSE && window.COURSE.units.find(u => u.unit === no); }
@@ -302,7 +312,10 @@ function showUnit(no) {
   for (const s of u.sentences) { const tr = el("tr"); tr.appendChild(el("td", "", s.sv)); tr.appendChild(el("td", "", s.en[0])); tr.appendChild(el("td", "src", s.source || "")); t.appendChild(tr); }
 }
 
-function kinds() { const k = ["k1", "k2", "k3"].filter(x => $(x).checked); return k.length ? k : ["k1", "k2", "k3"]; }
+const KINDS = { k5: "Type the Swedish sentence", k4: "Type the missing word", k2: "Build the Swedish sentence",
+                k3: "Type the English translation", k1: "Build the English sentence" };
+const TYPED = ["k3", "k4", "k5"];
+function kinds() { const k = Object.keys(KINDS).filter(x => $(x).checked); return k.length ? k : ["k5", "k4", "k2"]; }
 function startPractice(no) {
   const u = unit(no), ks = kinds();
   unitNo = no; sentences = u.sentences.map(s => Object.assign({ unit: no }, s));
@@ -310,8 +323,8 @@ function startPractice(no) {
   if ($("order").value === "easy") pool.sort((a, b) => words(a.sv).length - words(b.sv).length || String(a.id).localeCompare(String(b.id)));
   else shuffle(pool);
   pool = pool.slice(0, Number($("count").value));
-  queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length] }));
-  pos = 0; right = 0; missed = []; flags = [];
+  queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length], tries: 0 }));
+  asked = queue.length; pos = 0; right = 0; missed = []; flags = [];
   $("where").textContent = `Unit ${no} · ${u.focus}`;
   $("done").hidden = true; $("quiz").hidden = false;
   show();
@@ -341,14 +354,61 @@ function tileWords(text, lang) {   // keep capitals of names and of English "I";
     return w;
   });
 }
+// Other written forms of the same word (bil, bilen, bilar), from the course's word lists.
+let SIBLINGS = null;
+function siblings(form) {
+  if (!SIBLINGS) {
+    SIBLINGS = new Map();
+    for (const u of window.COURSE.units) for (const w of u.words) {
+      const all = new Set(w.forms.concat(w.key.split("/")[0]).filter(f => !f.includes("_")));
+      for (const f of all) { if (!SIBLINGS.has(f)) SIBLINGS.set(f, new Set()); all.forEach(g => { if (g !== f) SIBLINGS.get(f).add(g); }); }
+    }
+  }
+  return [...(SIBLINGS.get(form) || [])];
+}
+// Extra tiles: for Swedish, first near misses (another form of a word in the sentence), then words
+// from the unit's other sentences. Never a word of the sentence itself, never a name.
 function distractors(r, lang, n) {
   const own = new Set(words(lang === "sv" ? r.sv : r.en[0]).map(w => w.toLowerCase()));
+  const out = [];
+  if (lang === "sv") {
+    const near = new Set();
+    for (const w of own) for (const f of siblings(w)) if (!own.has(f)) near.add(f);
+    out.push(...shuffle([...near]).slice(0, Math.ceil(n / 2)));
+  }
   const pool = new Set();
   for (const o of sentences) if (o !== r) for (const w of tileWords(lang === "sv" ? o.sv : o.en[0], lang)) {
-    if (/^\p{Lu}/u.test(w)) continue;       // never use a name as a distractor
-    if (!own.has(w.toLowerCase())) pool.add(w);
+    if (/^\p{Lu}/u.test(w)) continue;
+    if (!own.has(w.toLowerCase()) && !out.includes(w)) pool.add(w);
   }
-  return shuffle([...pool]).slice(0, n);
+  return out.concat(shuffle([...pool]).slice(0, n - out.length));
+}
+// The word to leave out in "fill the gap": the unit's new word if it can be found in the sentence
+// (by a listed form, or by a shared beginning), otherwise the longest word that is not a name.
+function gapOf(r) {
+  const raw = r.sv.split(/\s+/), clean = raw.map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""));
+  const u = unit(unitNo), forms = new Map(u.words.map(w => [w.key, w.forms]));
+  let best = -1, score = 0;
+  clean.forEach((w, i) => {
+    if (!w || (i > 0 && /^\p{Lu}/u.test(w))) return;
+    const low = w.toLowerCase();
+    for (const t of r.targets || []) {
+      if (!t.includes("/")) continue;
+      const lemma = t.split("/")[0];
+      let k = 0; while (k < lemma.length && k < low.length && lemma[k] === low[k]) k++;
+      const sc = (forms.get(t) || []).includes(low) || low === lemma ? 100 : (k >= 3 && k >= 0.6 * lemma.length ? k : 0);
+      if (sc > score) { score = sc; best = i; }
+    }
+  });
+  if (best < 0) clean.forEach((w, i) => { if (w.length >= 2 && !(i > 0 && /^\p{Lu}/u.test(w)) && (best < 0 || w.length >= clean[best].length)) best = i; });
+  const word = clean[best];
+  const shown = raw.map((w, i) => i === best ? w.replace(word, "_____") : w).join(" ");
+  return { word, shown };
+}
+// Swedish sentences of the unit that share this English translation are all right answers.
+function swedishFor(r) {
+  const en = new Set(r.en.map(norm));
+  return sentences.filter(o => o.en.some(e => en.has(norm(e)))).map(o => o.sv);
 }
 function tile(text, from) {
   const b = document.createElement("button");
@@ -358,42 +418,55 @@ function tile(text, from) {
 }
 function show() {
   current = queue[pos]; checked = false;
-  const { r, kind } = current;
+  const { r, kind } = current, typed = TYPED.includes(kind);
   $("prog").style.width = (100 * pos / queue.length) + "%";
   $("fb").hidden = true; $("go").textContent = "Check"; $("flag").disabled = false; $("flag").textContent = "Flag sentence"; $("flagbox").hidden = true; $("flagwhy").value = "";
   $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false;
-  const toSv = kind === "k2";
-  $("kind").textContent = kind === "k1" ? "Build the English sentence" : toSv ? "Build the Swedish sentence" : "Type the English translation";
-  $("prompt").textContent = toSv ? r.en[0] : r.sv;
-  $("prompt").lang = toSv ? "en" : "sv";
-  $("tiles").hidden = kind === "k3"; $("typing").hidden = kind !== "k3";
-  if (kind !== "k3") {
-    const lang = toSv ? "sv" : "en";
-    const base = tileWords(toSv ? r.sv : r.en[0], lang);
-    for (const w of shuffle(base.concat(distractors(r, lang, Math.min(4, Math.max(2, base.length)))))) tile(w, $("bank"));
+  $("kind").textContent = KINDS[kind] + (current.tries ? " · once more" : "");
+  current.gap = kind === "k4" ? gapOf(r) : null;
+  const swedishPrompt = kind === "k1" || kind === "k3" || kind === "k4";
+  $("prompt").textContent = kind === "k4" ? current.gap.shown : swedishPrompt ? r.sv : r.en[0];
+  $("prompt").lang = swedishPrompt ? "sv" : "en";
+  $("hintline").hidden = kind !== "k4"; $("hintline").textContent = r.en[0];
+  $("tiles").hidden = typed; $("typing").hidden = !typed; $("chars").hidden = kind === "k3";
+  $("answer").lang = kind === "k3" ? "en" : "sv";
+  $("answer").placeholder = kind === "k4" ? "the missing word" : kind === "k5" ? "in Swedish" : "in English";
+  if (!typed) {
+    const lang = kind === "k2" ? "sv" : "en";
+    const base = tileWords(lang === "sv" ? r.sv : r.en[0], lang);
+    for (const w of shuffle(base.concat(distractors(r, lang, Math.min(8, Math.max(4, base.length + 1)))))) tile(w, $("bank"));
   } else { $("answer").focus(); }
   $("meta").textContent = `${pos + 1} of ${queue.length} · source: ${r.source || "corpus"}, sentence ${r.id}`;
 }
 function check() {
   const { r, kind } = current;
-  const given = kind === "k3" ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ");
+  const given = TYPED.includes(kind) ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ");
   if (!given.trim()) return;
-  const accepted = kind === "k2" ? [r.sv] : r.en;
+  const accepted = kind === "k4" ? [current.gap.word] : kind === "k2" || kind === "k5" ? swedishFor(r) : r.en;
   const ok = accepted.some(a => norm(a) === norm(given));
   checked = true; $("answer").readOnly = true;
   const fb = $("fb"); fb.hidden = false; fb.className = "fb " + (ok ? "good" : "bad"); fb.innerHTML = "";
-  const head = document.createElement("b"); head.textContent = ok ? "Correct" : "Not quite"; fb.appendChild(head);
-  const body = document.createElement("span");
-  body.textContent = (kind === "k2" ? r.sv : accepted.join("  /  ")) + (kind === "k2" ? "" : "   (" + r.sv + ")");
-  fb.appendChild(body);
-  if (ok) right++; else missed.push({ r, given });
+  fb.appendChild(el("b", "", ok ? "Correct" : "Not quite"));
+  const answer = kind === "k4" ? `${current.gap.word}  ·  ${r.sv}` : kind === "k2" || kind === "k5" ? r.sv : r.en.join("  /  ");
+  fb.appendChild(el("span", "", answer + (kind === "k2" || kind === "k5" ? "" : "   (" + (kind === "k4" ? r.en[0] : r.sv) + ")")));
+  if (!ok) fb.appendChild(el("span", "yours", "You wrote: " + given.trim()));
+  if (ok && !current.tries) right++;
+  if (!ok) {
+    if (!current.tries) missed.push({ r, given: given.trim() });
+    if (current.tries < 2) queue.push({ r, kind, tries: current.tries + 1 });   // it comes back at the end
+  }
   $("go").textContent = pos + 1 < queue.length ? "Next" : "Finish";
-  if (kind !== "k3") $("go").focus();
+  if (!TYPED.includes(kind)) $("go").focus();
 }
 $("go").addEventListener("click", () => {
   if (!checked) return check();
   pos++;
   if (pos < queue.length) show(); else finish();
+});
+for (const b of document.querySelectorAll("#chars button")) b.addEventListener("click", () => {
+  const a = $("answer"); if (a.readOnly) return;
+  const i = a.selectionStart ?? a.value.length, j = a.selectionEnd ?? i;
+  a.value = a.value.slice(0, i) + b.textContent + a.value.slice(j); a.focus(); a.setSelectionRange(i + 1, i + 1);
 });
 // Enter checks, a second Enter continues. Focus stays in the field: moving it to the button
 // mid-keypress made the browser "click" the button again and skip the feedback.
@@ -410,9 +483,9 @@ function saveFlag() {
 $("flagsave").addEventListener("click", saveFlag);
 $("flagwhy").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); saveFlag(); } });
 function finish() {
-  remember(unitNo, right, queue.length);
+  remember(unitNo, right, asked);
   $("quiz").hidden = true; $("done").hidden = false;
-  $("score").textContent = `${right} of ${queue.length} correct`;
+  $("score").textContent = `${right} of ${asked} right at the first attempt`;
   $("summary").textContent = flags.length ? `${flags.length} sentence${flags.length === 1 ? "" : "s"} flagged.` : "";
   const box = $("missed"); box.innerHTML = "";
   if (missed.length) {
@@ -435,6 +508,15 @@ $("backunit").addEventListener("click", e => { e.preventDefault(); go("#unit=" +
 document.querySelector("#unitview a.back").addEventListener("click", e => { e.preventDefault(); go(""); });
 $("backcredits").addEventListener("click", e => { e.preventDefault(); go(""); });
 $("tocredits").addEventListener("click", e => { e.preventDefault(); go("#credits"); });
+// The practice settings are remembered in this browser.
+const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "count", "order"];
+try {
+  const saved = JSON.parse(localStorage.getItem("svenska.settings") || "{}");
+  for (const id of SETTINGS) if (id in saved) { if ($(id).type === "checkbox") $(id).checked = saved[id]; else $(id).value = saved[id]; }
+} catch (e) { /* defaults */ }
+for (const id of SETTINGS) $(id).addEventListener("change", () => {
+  try { localStorage.setItem("svenska.settings", JSON.stringify(Object.fromEntries(SETTINGS.map(x => [x, $(x).type === "checkbox" ? $(x).checked : $(x).value])))); } catch (e) { /* not remembered */ }
+});
 window.addEventListener("popstate", route);
 window.addEventListener("hashchange", route);
 route();

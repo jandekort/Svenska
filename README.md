@@ -146,8 +146,14 @@ Open `docs/index.html` in a browser (double-click; no server needed).
   how many sentences it has, and your best result.
 - **Unit page.** The unit's new words with their common forms, all its sentences with
   translations, and the practice settings. Units that are not judged yet show their planned words.
-- **Practice.** Three kinds of exercise: build the English sentence from tiles, build the
-  Swedish sentence, type the English. Results are remembered in the browser.
+- **Practice.** Five kinds of exercise, chosen on the unit page:
+  type the Swedish sentence from its English; type the missing word (the unit's new word is
+  left out of the sentence); build the Swedish sentence from tiles, where the extra tiles are
+  near misses such as other forms of the same word; type the English; build the English
+  (off by default). Typed answers ignore capitals and punctuation, and any Swedish sentence
+  of the unit with the same English is accepted. A missed sentence comes back at the end of
+  the session, up to twice. The score counts first attempts. Results and the chosen
+  settings are remembered in the browser.
 
 The page reads `course.js` in the same folder, which `finalize` rewrites every time, so it
 always shows the current course. `docs/` is self-contained, so it can be served as a
