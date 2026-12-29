@@ -1,0 +1,130 @@
+{"id": "8s:13bd3a0", "verdict": "ok", "en": ["I miss him."]}
+{"id": "lb:15bc69be-15a848a6", "verdict": "ok", "en": ["Do you miss her?"]}
+{"id": "lb:2a479c3d-2a49ee31", "verdict": "ok", "en": ["She misses Filippa."]}
+{"id": "8s:0aa71db", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c99b11", "verdict": "ok", "en": ["Sometimes it goes wrong.", "Sometimes things go wrong."]}
+{"id": "8s:7bcaac1", "verdict": "ok", "en": ["It is okay sometimes.", "It is OK sometimes.", "That is okay sometimes."]}
+{"id": "8s:131ea69", "verdict": "reject", "reason": "grammar: indefinite plural"}
+{"id": "lb:10fa67a1-10dd958f", "verdict": "ok", "en": ["It is late."]}
+{"id": "lb:2a6ccda0-2a33021d", "verdict": "ok", "en": ["Now it is too late.", "It is too late now."]}
+{"id": "8s:036af3e", "verdict": "ok", "en": ["It is on Friday."]}
+{"id": "8s:3e7eb0c", "verdict": "ok", "en": ["It comes on Friday.", "It is coming on Friday."]}
+{"id": "8s:7e3b82c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:03af713", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7b59d28", "verdict": "ok", "en": ["It is on Saturday."]}
+{"id": "8s:a4669a8", "verdict": "reject", "reason": "idiom, no plain translation"}
+{"id": "8s:034f6e8", "verdict": "ok", "en": ["It continues next summer.", "It will continue next summer."]}
+{"id": "8s:0639847", "verdict": "ok", "en": ["It will be next summer.", "It is going to be next summer."]}
+{"id": "8s:7ea40e5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:cc05edd", "verdict": "ok", "en": ["She quits next year.", "She is quitting next year.", "She stops next year."]}
+{"id": "8s:726ec80", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0672afd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10037ec7-1039f7de", "verdict": "ok", "en": ["It is a guy!", "It is a boy!"]}
+{"id": "lb:2af37443-2ad0ac3b", "verdict": "ok", "en": ["The guy looks at her.", "The guy is looking at her.", "The boy looks at her.", "The boy is looking at her."]}
+{"id": "8s:06e67d2", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be43e97", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be5f863", "verdict": "ok", "en": ["It is on Monday."]}
+{"id": "lb:b1cb2cc16-b1b0cbdfa", "verdict": "ok", "en": ["I meet no one.", "I do not meet anyone.", "I meet nobody.", "I am not meeting anyone."]}
+{"id": "8s:7bb523a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:96e7c66", "verdict": "ok", "en": ["There she meets others.", "She meets others there."]}
+{"id": "lb:10eae1d3-10392758", "verdict": "ok", "en": ["Are you okay?", "Are you OK?"]}
+{"id": "8s:06901b3", "verdict": "ok", "en": ["Now it is okay.", "It is okay now.", "Now it is OK."]}
+{"id": "8s:06d73da", "verdict": "ok", "en": ["It is summer."]}
+{"id": "lb:10519421-109244a6", "verdict": "ok", "en": ["What does one do?", "What do you do?"]}
+{"id": "lb:105f527f-109e622e", "verdict": "reject", "reason": "idiom, no plain translation"}
+{"id": "8s:0374630", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "8s:138909a", "verdict": "ok", "en": ["She loves Sweden."]}
+{"id": "8s:855da1f", "verdict": "ok", "en": ["Lars loves France."]}
+{"id": "lb:2a1c51bb-2ae9d211", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "lb:15a588b0-15c8a357", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:15a8366b-154206d8", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:b1c56d566-b1a2f5193", "verdict": "ok", "en": ["Will you manage?", "Are you managing?", "Do you manage?", "Will you be okay?"]}
+{"id": "lb:b1407088c-b1354da94", "verdict": "ok", "en": ["Are you together now?", "Are you a couple now?"]}
+{"id": "lb:104d160b-1054550e", "verdict": "reject", "reason": "idiom, no plain translation"}
+{"id": "8s:85ddc94", "verdict": "ok", "en": ["Fredrik is together with Nina.", "Fredrik is going out with Nina."]}
+{"id": "lb:2a4df1f7-2a8f69d3", "verdict": "ok", "en": ["Danne is there, but not Love."]}
+{"id": "8s:4c5d9e8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b113b3f99-b15dca66d", "verdict": "reject", "reason": "Swedish not to imitate: question without question mark"}
+{"id": "lb:b15b2d518-b18385d9d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1821b8f7-b1b6d33c4", "verdict": "ok", "en": ["I actually do not know.", "I really do not know."]}
+{"id": "lb:b1ff036b8-b1103941c", "verdict": "ok", "en": ["It is actually true.", "That is actually true."]}
+{"id": "lb:102b572e-10ad8250", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:102d62ec-10263cc6", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:7b2e916", "verdict": "ok", "en": ["Many want to watch.", "Many people want to watch.", "Many want to look."]}
+{"id": "lb:2a4b8151-2a1d52f4", "verdict": "ok", "en": ["Love looks up.", "Love is looking up."]}
+{"id": "lb:104e6476-109f4f2d", "verdict": "ok", "en": ["She does not have a boyfriend either.", "She has no boyfriend either.", "She has no guy either."]}
+{"id": "8s:7e920a9", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "lb:b104a1dd3-b13782f84", "verdict": "ok", "en": ["Kajsa does not like me either."]}
+{"id": "lb:10be4392-102af783", "verdict": "ok", "en": ["Do you want to play?"]}
+{"id": "lb:10f7a759-1097c9d5", "verdict": "ok", "en": ["Now we play.", "Now we are playing.", "We are playing now."]}
+{"id": "8s:0623318", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b17a44e21-b1e4326e3", "verdict": "ok", "en": ["We must get away.", "We have to get away.", "We have to leave.", "We must leave."]}
+{"id": "8s:06e5108", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10686a4f-1044e59d", "verdict": "ok", "en": ["I have two myself.", "I myself have two."]}
+{"id": "lb:2a69ec84-2aa0e490", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32b9e3649-3264532bc", "verdict": "ok", "en": ["Soon only two are left.", "Soon there are only two left."]}
+{"id": "8s:4c5c211", "verdict": "ok", "en": ["Help arrives.", "Help is arriving.", "Help gets through."]}
+{"id": "lb:2ae4a785-2a6bfeca", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a5d7e34-2a34c880", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a9d8bcf-2ae8004b", "verdict": "ok", "en": ["It works just as well.", "It goes just as well.", "That works just as well."]}
+{"id": "lb:2aa93180-2aef6da6", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "8s:16d3daa", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b945e6", "verdict": "ok", "en": ["They need to travel far.", "They need to go far.", "They have to travel far."]}
+{"id": "lb:2a821ba2-2a75d5c2", "verdict": "ok", "en": ["It takes a long time.", "That takes a long time."]}
+{"id": "8s:03ba30b", "verdict": "ok", "en": ["It can fly very far."]}
+{"id": "8s:3e2a864", "verdict": "ok", "en": ["It applies to everyone.", "That applies to everyone.", "It applies to all."]}
+{"id": "8s:a4cc419", "verdict": "reject", "reason": "idiom, no plain translation"}
+{"id": "8s:03ee3b9", "verdict": "ok", "en": ["It helps us.", "That helps us."]}
+{"id": "lb:10b41ffc-108b3937", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:1511f6c0-152408c3", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:1532a804-15bf2b80", "verdict": "ok", "en": ["Do you know him?"]}
+{"id": "8s:72dea95", "verdict": "ok", "en": ["We understand them."]}
+{"id": "lb:2a0c2636-2aed61af", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a2318a0-2a7aadd1", "verdict": "ok", "en": ["Do you like her?"]}
+{"id": "8s:96be444", "verdict": "ok", "en": ["We need them."]}
+{"id": "lb:2a270af2-2aa87288", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a28f240-2aafbb10", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:cc9bc97", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f94d145", "verdict": "ok", "en": ["No one understands me!", "Nobody understands me!"]}
+{"id": "lb:2a4a73d1-2a6ec04d", "verdict": "ok", "en": ["She sees him."]}
+{"id": "8s:f9b210c", "verdict": "ok", "en": ["I understand them."]}
+{"id": "lb:2a54afc4-2ada9c5d", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a72a7cd-2acead39", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a872c6b-2a556c47", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a925cba-2ac851bc", "verdict": "ok", "en": ["You have me!"]}
+{"id": "8s:03b57f1", "verdict": "ok", "en": ["It makes us happy.", "That makes us happy."]}
+{"id": "8s:03db65d", "verdict": "ok", "en": ["Amigo can help them."]}
+{"id": "lb:b108fe0b6-b1602059a", "verdict": "ok", "en": ["I promise you."]}
+{"id": "lb:b14c5d883-b166eaf91", "verdict": "ok", "en": ["I understand you."]}
+{"id": "lb:b14f49310-b1bd9363b", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:06496f8", "verdict": "ok", "en": ["I do not mind.", "It does not matter to me.", "It does not bother me."]}
+{"id": "lb:b16eee96e-b19fd3f8a", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:b174bafa8-b10b99f2b", "verdict": "ok", "en": ["Do you love her?"]}
+{"id": "8s:06986d8", "verdict": "reject", "reason": "ambiguous: change oneself or change one's mind"}
+{"id": "lb:b1769e549-b18967dd2", "verdict": "ok", "en": ["He likes you."]}
+{"id": "lb:b1939d446-b1de39a04", "verdict": "ok", "en": ["Do you mean me?"]}
+{"id": "lb:b193c0d72-b105d7923", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:b19da23e9-b18341997", "verdict": "ok", "en": ["Do you know her?"]}
+{"id": "lb:b1a0a6e5b-b1949d1d8", "verdict": "ok", "en": ["Does he miss me?"]}
+{"id": "8s:13e3e79", "verdict": "ok", "en": ["She plays Doris.", "She is playing Doris."]}
+{"id": "8s:3ecb7d4", "verdict": "ok", "en": ["Summer is here.", "The summer is here."]}
+{"id": "8s:7ee28f4", "verdict": "ok", "en": ["Amanda plays Johanna.", "Amanda is playing Johanna."]}
+{"id": "8s:9690be2", "verdict": "ok", "en": ["Many want to play.", "Many people want to play."]}
+{"id": "8s:030aba0", "verdict": "ok", "en": ["They play against Slovenia.", "They are playing against Slovenia."]}
+{"id": "8s:03f07a0", "verdict": "ok", "en": ["England plays against Spain.", "England is playing against Spain.", "England play against Spain."]}
+{"id": "lb:b113d7441-b1878945a", "verdict": "ok", "en": ["We love each other.", "We love one another."]}
+{"id": "lb:b16fb1db4-b1fbb50f3", "verdict": "ok", "en": ["He loves it.", "He loves that."]}
+{"id": "8s:06b0181", "verdict": "ok", "en": ["How much do you play?"]}
+{"id": "8s:0a06f68", "verdict": "ok", "en": ["Now it is summer.", "It is summer now."]}
+{"id": "8s:0a19ed6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1a687ae2-b135ca88d", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:b1c40cc0e-b12226dc7", "verdict": "ok", "en": ["Do you have them?"]}
+{"id": "lb:b1c598488-b1bd8eade", "verdict": "ok", "en": ["Is it okay?", "Is that okay?", "Is it OK?"]}
+{"id": "lb:b1cb2da14-b1dc41722", "verdict": "ok", "en": ["I need you."]}
+{"id": "lb:b1e18beff-b15189dbb", "verdict": "ok", "en": ["Everyone loves each other!", "Everybody loves each other!", "All love each other!"]}
+{"id": "lb:b1f965da0-b124fb04c", "verdict": "ok", "en": ["You can do it.", "You will manage it.", "You can manage it."]}
+{"id": "8s:0ae6f9a", "verdict": "ok", "en": ["Summer is on its way.", "The summer is on its way.", "Summer is on the way."]}
+{"id": "lb:101fcbde-1068f257", "verdict": "ok", "en": ["He looks at me.", "He is looking at me."]}
+{"id": "lb:10210643-10782bf9", "verdict": "ok", "en": ["Lisa helps me up.", "Lisa is helping me up."]}
+{"id": "8s:13bf564", "verdict": "ok", "en": ["Many will watch.", "Many are going to watch.", "Many people will watch."]}
+{"id": "lb:1027a929-1007210a", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}

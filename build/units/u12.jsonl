@@ -1,0 +1,100 @@
+{"id": "lb:2a1f1c32-2a51dd98", "unit": 12, "sv": "Mamma låter trött.", "en": ["Mom sounds tired.", "Mum sounds tired.", "Mother sounds tired."], "source": "LäSBarT", "targets": ["trött/av"]}
+{"id": "8s:7b3fea4", "unit": 12, "sv": "De är trötta.", "en": ["They are tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "lb:2afcfa66-2a03d5ed", "unit": 12, "sv": "Är du trött?", "en": ["Are you tired?"], "source": "LäSBarT", "targets": ["trött/av"]}
+{"id": "8s:16e7e4e", "unit": 12, "sv": "Arbetet är svårt.", "en": ["The work is difficult.", "The work is hard."], "source": "8 Sidor", "targets": ["arbete/nn"]}
+{"id": "lb:b1993f264-b181d4367", "unit": 12, "sv": "Vad vill farfar nu?", "en": ["What does Grandpa want now?", "What does Grandfather want now?"], "source": "LäSBarT", "targets": ["farfar/nn"]}
+{"id": "lb:b1f8d1710-b12c80fb9", "unit": 12, "sv": "Vad ska farfar göra nu?", "en": ["What is Grandpa going to do now?", "What will Grandpa do now?", "What is Grandfather going to do now?"], "source": "LäSBarT", "targets": ["farfar/nn"]}
+{"id": "lb:b14b22959-b17566de8", "unit": 12, "sv": "Du vet ju hur farfar är.", "en": ["You know how Grandpa is.", "You know what Grandpa is like.", "You know how Grandfather is."], "source": "LäSBarT", "targets": ["farfar/nn"]}
+{"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "en": ["It cannot be sold.", "It is not possible to sell it."], "source": "8 Sidor", "targets": ["sälja/vb"]}
+{"id": "8s:f97df9d", "unit": 12, "sv": "Mannen känner flickan.", "en": ["The man knows the girl."], "source": "8 Sidor", "targets": ["flicka/nn"]}
+{"id": "8s:0af26bc", "unit": 12, "sv": "Flickan kommer från Ohio.", "en": ["The girl comes from Ohio.", "The girl is from Ohio."], "source": "8 Sidor", "targets": ["flicka/nn"]}
+{"id": "lb:b1b00a761-b15593721", "unit": 12, "sv": "Efter honom kommer en flicka.", "en": ["After him comes a girl.", "A girl comes after him."], "source": "LäSBarT", "targets": ["flicka/nn"]}
+{"id": "8s:96e9544", "unit": 12, "sv": "Hon hjälper pojken.", "en": ["She helps the boy.", "She is helping the boy."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:cca6f26", "unit": 12, "sv": "Pojken heter Dante.", "en": ["The boy is called Dante.", "The boy is named Dante.", "The boy's name is Dante."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:0a0a82b", "unit": 12, "sv": "Skolan är för pojkar.", "en": ["The school is for boys."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:0657391", "unit": 12, "sv": "Johan-Emil Bagar är läkare.", "en": ["Johan-Emil Bagar is a doctor."], "source": "8 Sidor", "targets": ["läkare/nn"]}
+{"id": "8s:cc15878", "unit": 12, "sv": "Läkaren är från Spanien.", "en": ["The doctor is from Spain."], "source": "8 Sidor", "targets": ["läkare/nn"]}
+{"id": "8s:dbf5028", "unit": 12, "sv": "Läkare har hög lön.", "en": ["Doctors have a high salary.", "Doctors have high salaries.", "Doctors have high pay."], "source": "8 Sidor", "targets": ["läkare/nn", "lön/nn"]}
+{"id": "8s:16794be", "unit": 12, "sv": "De arbetar utan lön.", "en": ["They work without pay.", "They are working without pay.", "They work without a salary."], "source": "8 Sidor", "targets": ["lön/nn", "utan/x"]}
+{"id": "lb:8a8dddc6f-8a9455447", "unit": 12, "sv": "Håkan Nesser är författare.", "en": ["Håkan Nesser is an author.", "Håkan Nesser is a writer."], "source": "LäSBarT", "targets": ["författare/nn"]}
+{"id": "lb:b1c2acba9-b1ed44d33", "unit": 12, "sv": "Du kanske ska bli författare.", "en": ["Maybe you should become an author.", "Perhaps you should become an author.", "Maybe you should become a writer."], "source": "LäSBarT", "targets": ["författare/nn"]}
+{"id": "8s:7b5df91", "unit": 12, "sv": "Nu är hon också författare.", "en": ["Now she is also an author.", "Now she is an author too.", "Now she is also a writer."], "source": "8 Sidor", "targets": ["författare/nn"]}
+{"id": "8s:8501357", "unit": 12, "sv": "Folk är lediga.", "en": ["People are off work.", "People have time off."], "source": "8 Sidor", "targets": ["ledig/av"]}
+{"id": "8s:7e6956e", "unit": 12, "sv": "Många ska vara lediga.", "en": ["Many will be off work.", "Many are going to be off work."], "source": "8 Sidor", "targets": ["ledig/av"]}
+{"id": "8s:f91ad81", "unit": 12, "sv": "Vad är ett hem?", "en": ["What is a home?"], "source": "8 Sidor", "targets": ["hem/nn"]}
+{"id": "lb:8a248e90a-8af8c3db5", "unit": 12, "sv": "Ska du studera?", "en": ["Are you going to study?", "Will you study?"], "source": "LäSBarT", "targets": ["studera/vb"]}
+{"id": "8s:db0c643", "unit": 12, "sv": "Hon vill studera.", "en": ["She wants to study."], "source": "8 Sidor", "targets": ["studera/vb"]}
+{"id": "8s:cc2e644", "unit": 12, "sv": "Axel Hallberg ska börja studera.", "en": ["Axel Hallberg is going to start studying.", "Axel Hallberg will start studying.", "Axel Hallberg is going to begin studying."], "source": "8 Sidor", "targets": ["studera/vb"]}
+{"id": "8s:dbda30a", "unit": 12, "sv": "Många är utan jobb.", "en": ["Many are without a job.", "Many are without jobs.", "Many people are without a job."], "source": "8 Sidor", "targets": ["utan/x"]}
+{"id": "lb:b1cd0f861-b1827e09a", "unit": 12, "sv": "Hur ska jag klara mig utan honom?", "en": ["How will I manage without him?", "How am I going to manage without him?"], "source": "LäSBarT", "targets": ["utan/x"]}
+{"id": "8s:85301f8", "unit": 12, "sv": "Han söker jobb.", "en": ["He is looking for a job.", "He looks for a job.", "He is looking for work."], "source": "8 Sidor", "targets": ["söka/vb"]}
+{"id": "8s:0370723", "unit": 12, "sv": "Det gäller även unga människor.", "en": ["It also applies to young people.", "That also applies to young people."], "source": "8 Sidor", "targets": ["ung/av", "även/x"]}
+{"id": "lb:10cf7b82-10acca7e", "unit": 12, "sv": "Vi har massor att prata om.", "en": ["We have lots to talk about.", "We have a lot to talk about."], "source": "LäSBarT", "targets": ["massa/nn"]}
+{"id": "lb:1008c7da-1098857e", "unit": 12, "sv": "Det finns massor av andra platser att sitta på.", "en": ["There are lots of other places to sit.", "There are a lot of other places to sit.", "There are plenty of other places to sit."], "source": "LäSBarT", "targets": ["massa/nn"]}
+{"id": "8s:1662946", "unit": 12, "sv": "Massor av människor behöver hjälp.", "en": ["Lots of people need help.", "A lot of people need help."], "source": "8 Sidor", "targets": ["massa/nn"]}
+{"id": "lb:10a1f178-10e9368e", "unit": 12, "sv": "Nu lägger han på.", "en": ["Now he hangs up.", "Now he is hanging up."], "source": "LäSBarT", "targets": ["lägga/vb"]}
+{"id": "lb:10378734-10aa10f7", "unit": 12, "sv": "Nu går vi och lägger oss.", "en": ["Now we are going to bed.", "Now we go to bed."], "source": "LäSBarT", "targets": ["lägga/vb"]}
+{"id": "lb:b1d40f8ac-b15985103", "unit": 12, "sv": "Hon är bara sex år.", "en": ["She is only six years old.", "She is only six."], "source": "LäSBarT", "targets": ["sex/nl"]}
+{"id": "lb:2a00799a-2a1471c6", "unit": 12, "sv": "Klockan sex kommer de och hämtar Love.", "en": ["At six o'clock they come and pick up Love.", "At six o'clock they come and fetch Love.", "At six they come and pick up Love."], "source": "LäSBarT", "targets": ["sex/nl"]}
+{"id": "8s:133db72", "unit": 12, "sv": "Det är om sex år.", "en": ["That is in six years.", "It is in six years."], "source": "8 Sidor", "targets": ["sex/nl"]}
+{"id": "8s:03876e1", "unit": 12, "sv": "Nästan två tusen lag är med.", "en": ["Almost two thousand teams are taking part.", "Nearly two thousand teams are taking part.", "Almost two thousand teams are participating."], "source": "8 Sidor", "targets": ["tusen/nl"]}
+{"id": "8s:0a03999", "unit": 12, "sv": "De är nästan tusen år gamla.", "en": ["They are almost a thousand years old.", "They are nearly a thousand years old."], "source": "8 Sidor", "targets": ["tusen/nl"]}
+{"id": "lb:b1a6cc1a9-b1a9552a9", "unit": 12, "sv": "Klockan är bara tio.", "en": ["It is only ten o'clock.", "It is only ten."], "source": "LäSBarT", "targets": ["tio/nl"]}
+{"id": "8s:133fa41", "unit": 12, "sv": "Ahmed är tio år.", "en": ["Ahmed is ten years old.", "Ahmed is ten."], "source": "8 Sidor", "targets": ["tio/nl"]}
+{"id": "8s:7ba89c9", "unit": 12, "sv": "Det blir tio personer.", "en": ["There will be ten people.", "That makes ten people."], "source": "8 Sidor", "targets": ["tio/nl"]}
+{"id": "8s:4753459", "unit": 12, "sv": "Stockholm ligger fyra på listan.", "en": ["Stockholm is number four on the list.", "Stockholm is fourth on the list."], "source": "8 Sidor", "targets": ["lista/nn"]}
+{"id": "8s:06b7381", "unit": 12, "sv": "Många är unga.", "en": ["Many are young."], "source": "8 Sidor", "targets": ["ung/av"]}
+{"id": "8s:036b659", "unit": 12, "sv": "Han är också ung.", "en": ["He is also young.", "He is young too."], "source": "8 Sidor", "targets": ["ung/av"]}
+{"id": "lb:10a0ddcd-107c3eda", "unit": 12, "sv": "Vi kan ta en paus.", "en": ["We can take a break."], "source": "LäSBarT", "targets": ["paus/nn"]}
+{"id": "8s:85c652e", "unit": 12, "sv": "Det blir en paus.", "en": ["There will be a break.", "There is going to be a break."], "source": "8 Sidor", "targets": ["paus/nn"]}
+{"id": "8s:0313bde", "unit": 12, "sv": "Många är glada över pausen.", "en": ["Many are happy about the break.", "Many are glad about the break.", "Many people are happy about the break."], "source": "8 Sidor", "targets": ["paus/nn"]}
+{"id": "8s:0a3fe54", "unit": 12, "sv": "Hon håller allt öppet.", "en": ["She keeps everything open.", "She is keeping everything open."], "source": "8 Sidor", "targets": ["öppen/av"]}
+{"id": "8s:7ee405e", "unit": 12, "sv": "Nu är vägen öppen.", "en": ["Now the road is open.", "The road is open now."], "source": "8 Sidor", "targets": ["öppen/av"]}
+{"id": "8s:9626e82", "unit": 12, "sv": "Det är kris.", "en": ["There is a crisis.", "It is a crisis."], "source": "8 Sidor", "targets": ["kris/nn"]}
+{"id": "lb:8afd8fa65-8a9f96d6c", "unit": 12, "sv": "Vad är en kris?", "en": ["What is a crisis?"], "source": "LäSBarT", "targets": ["kris/nn"]}
+{"id": "8s:06dc90a", "unit": 12, "sv": "Det är en kris.", "en": ["It is a crisis.", "That is a crisis."], "source": "8 Sidor", "targets": ["kris/nn"]}
+{"id": "lb:10c15d17-10e8b06e", "unit": 12, "sv": "Vem bor var?", "en": ["Who lives where?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:2a3266d0-2a82e23b", "unit": 12, "sv": "Var bor du?", "en": ["Where do you live?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:107e8d9a-10389785", "unit": 12, "sv": "Var bor han egentligen?", "en": ["Where does he actually live?", "Where does he really live?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:85118f0", "unit": 12, "sv": "Folk är trötta.", "en": ["People are tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "lb:10b20086-103358a5", "unit": 12, "sv": "Var bor Milo egentligen?", "en": ["Where does Milo actually live?", "Where does Milo really live?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:b128c9445-b19e1fb34", "unit": 12, "sv": "Bor det någon här?", "en": ["Does anyone live here?", "Does anybody live here?", "Does someone live here?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:0aa0502", "unit": 12, "sv": "De kan bo där.", "en": ["They can live there.", "They can stay there."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "lb:b1af4a9f0-b1c7592fb", "unit": 12, "sv": "Den kanske bor här.", "en": ["Maybe it lives here.", "Perhaps it lives here."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:0aa2355", "unit": 12, "sv": "Pojken är två år.", "en": ["The boy is two years old.", "The boy is two."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "lb:1098756d-10424e26", "unit": 12, "sv": "Du kan bo hos oss.", "en": ["You can live with us.", "You can stay with us."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:0ab2f53", "unit": 12, "sv": "Pojken är tre år.", "en": ["The boy is three years old.", "The boy is three."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "lb:2a1ef6e0-2acc1944", "unit": 12, "sv": "Vi kan inte bo här!", "en": ["We cannot live here!", "We cannot stay here!"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:0afbcaf", "unit": 12, "sv": "Det är fortfarande kris.", "en": ["There is still a crisis.", "It is still a crisis."], "source": "8 Sidor", "targets": ["kris/nn"]}
+{"id": "lb:2a5ae513-2aeb8270", "unit": 12, "sv": "Där kan man inte bo!", "en": ["You cannot live there!", "One cannot live there!"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:2a94ca35-2a026c06", "unit": 12, "sv": "Jag bor alldeles här borta.", "en": ["I live right over here.", "I live just over here."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:1655c27", "unit": 12, "sv": "Jag blir så trött.", "en": ["I get so tired.", "I am getting so tired.", "I become so tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "lb:2ac30f29-2aef0018", "unit": 12, "sv": "Hon kan inte bo här!", "en": ["She cannot live here!", "She cannot stay here!"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:2ac3c758-2a3240c2", "unit": 12, "sv": "Jag vill inte bo här!", "en": ["I do not want to live here!"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:47003b8", "unit": 12, "sv": "Krisen är inte slut.", "en": ["The crisis is not over.", "The crisis has not ended."], "source": "8 Sidor", "targets": ["kris/nn"]}
+{"id": "8s:4cbb7ad", "unit": 12, "sv": "Ingen vill bo där.", "en": ["No one wants to live there.", "Nobody wants to live there."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "8s:7b508a7", "unit": 12, "sv": "Här bor Larry också.", "en": ["Larry lives here too.", "Larry also lives here."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "8s:7bb31f3", "unit": 12, "sv": "Ingen får bo där.", "en": ["No one is allowed to live there.", "Nobody is allowed to live there.", "No one may live there."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "lb:b1db59483-b1b248e2a", "unit": 12, "sv": "Det är där vi bor.", "en": ["That is where we live.", "It is there that we live."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:7be3a37", "unit": 12, "sv": "De är också pojkar.", "en": ["They are also boys.", "They are boys too."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:7e1e561", "unit": 12, "sv": "Där bor Ann-Marie Piejko.", "en": ["Ann-Marie Piejko lives there."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "8s:7e261a2", "unit": 12, "sv": "De ser trötta ut.", "en": ["They look tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "lb:10e7bb0f-104cb402", "unit": 12, "sv": "Det är här vi ska bo.", "en": ["This is where we are going to live.", "This is where we will live."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:7eb8ee0", "unit": 12, "sv": "De bor på landet.", "en": ["They live in the countryside.", "They live in the country."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "8s:7eceee3", "unit": 12, "sv": "Det är tio grupper.", "en": ["There are ten groups.", "It is ten groups."], "source": "8 Sidor", "targets": ["tio/nl"]}
+{"id": "lb:2ac81a0d-2a66858e", "unit": 12, "sv": "Mamma och Martin vill bo ihop.", "en": ["Mom and Martin want to live together.", "Mum and Martin want to live together."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "lb:2aef386d-2a8db7ad", "unit": 12, "sv": "Hur ska de kunna bo här?", "en": ["How will they be able to live here?", "How are they going to be able to live here?"], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:8534d09", "unit": 12, "sv": "Flickan är lika gammal.", "en": ["The girl is just as old.", "The girl is the same age."], "source": "8 Sidor", "targets": ["flicka/nn"]}
+{"id": "lb:32255ed98-32c517f98", "unit": 12, "sv": "Flickan är bara fyra år gammal.", "en": ["The girl is only four years old."], "source": "LäSBarT", "targets": ["flicka/nn"]}
+{"id": "lb:323ad283d-3277b68fc", "unit": 12, "sv": "Skolan ska vara öppen för alla.", "en": ["The school should be open to everyone.", "The school should be open for everyone.", "The school should be open to all."], "source": "LäSBarT", "targets": ["öppen/av"]}
+{"id": "8s:96700be", "unit": 12, "sv": "Pojken är på sjukhus.", "en": ["The boy is in hospital.", "The boy is in the hospital."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:968488e", "unit": 12, "sv": "Hon bor på Gotland.", "en": ["She lives on Gotland."], "source": "8 Sidor", "targets": ["bo/vb"]}
+{"id": "lb:8a62f8b31-8ab75208b", "unit": 12, "sv": "Ingrid ska också bo på skolan.", "en": ["Ingrid is also going to live at the school.", "Ingrid will also live at the school.", "Ingrid is going to live at the school too."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:db23106", "unit": 12, "sv": "Många är lediga då.", "en": ["Many are off work then.", "Many people are off work then."], "source": "8 Sidor", "targets": ["ledig/av"]}
+{"id": "8s:db87291", "unit": 12, "sv": "Krisen är inte över.", "en": ["The crisis is not over."], "source": "8 Sidor", "targets": ["kris/nn"]}
+{"id": "lb:b1df4c888-b195a76e3", "unit": 12, "sv": "Det kan ju bo folk där.", "en": ["There may be people living there.", "People might live there.", "There could be people living there."], "source": "LäSBarT", "targets": ["bo/vb"]}
+{"id": "8s:f98d45f", "unit": 12, "sv": "Jag har samma problem.", "en": ["I have the same problem."], "source": "8 Sidor", "targets": ["samma/x"]}
+{"id": "lb:32c1609eb-32f475c00", "unit": 12, "sv": "Sverige har sju matcher kvar att spela.", "en": ["Sweden has seven matches left to play.", "Sweden has seven games left to play."], "source": "LäSBarT", "targets": ["sju/nl"]}
+{"id": "lb:b1ab6fc53-b1647b161", "unit": 12, "sv": "Nu sticker vi och hälsar på farfar.", "en": ["Now we are heading off to visit Grandpa.", "Now we are going off to visit Grandpa.", "Now we are heading off to visit Grandfather."], "source": "LäSBarT", "targets": ["farfar/nn"]}
+{"id": "8s:0320d96", "unit": 12, "sv": "Den handlar om pojken Clint.", "en": ["It is about the boy Clint."], "source": "8 Sidor", "targets": ["pojke/nn"]}
+{"id": "8s:035665d", "unit": 12, "sv": "Jag är ledig från jobbet.", "en": ["I am off work.", "I have time off from work.", "I am free from work."], "source": "8 Sidor", "targets": ["ledig/av"]}

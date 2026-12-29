@@ -1,0 +1,100 @@
+{"id": "lb:1068913a-10d87af6", "unit": 11, "sv": "Det är mamma.", "en": ["It is Mom.", "It is Mum.", "That is Mom."], "source": "LäSBarT", "targets": ["mamma/nn"]}
+{"id": "lb:2ac565df-2aa81e6a", "unit": 11, "sv": "Mamma bara skrattar.", "en": ["Mom just laughs.", "Mom is just laughing.", "Mum just laughs."], "source": "LäSBarT", "targets": ["mamma/nn"]}
+{"id": "lb:2aa69693-2a46cce0", "unit": 11, "sv": "Mamma brukar säga så.", "en": ["Mom usually says so.", "Mom usually says that.", "Mum usually says so."], "source": "LäSBarT", "targets": ["mamma/nn"]}
+{"id": "8s:96aaf90", "unit": 11, "sv": "Det finns jobb.", "en": ["There are jobs."], "source": "8 Sidor", "targets": ["jobb/nn", "plur"]}
+{"id": "8s:0615895", "unit": 11, "sv": "Fler ska få jobb.", "en": ["More people will get jobs.", "More people are going to get jobs.", "More will get jobs."], "source": "8 Sidor", "targets": ["jobb/nn"]}
+{"id": "lb:32b9784ac-3245f8b57", "unit": 11, "sv": "Hon vill inte ha jobbet.", "en": ["She does not want the job.", "She does not want to have the job."], "source": "LäSBarT", "targets": ["jobb/nn"]}
+{"id": "lb:10dfb1cd-10580df0", "unit": 11, "sv": "Skolan börjar idag.", "en": ["School starts today.", "The school starts today.", "School begins today."], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "lb:2a36071d-2ac5ac12", "unit": 11, "sv": "Skolan är stor.", "en": ["The school is big.", "The school is large."], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "8s:06b6177", "unit": 11, "sv": "Jag jobbar ju.", "en": ["I do work, you know.", "I am working, after all.", "I work, after all."], "source": "8 Sidor", "targets": ["jobba/vb"]}
+{"id": "8s:7eb4e31", "unit": 11, "sv": "Alla ska jobba.", "en": ["Everyone will work.", "Everyone is going to work.", "Everybody will work."], "source": "8 Sidor", "targets": ["jobba/vb"]}
+{"id": "8s:7ef1db2", "unit": 11, "sv": "Folk jobbar där.", "en": ["People work there.", "People are working there."], "source": "8 Sidor", "targets": ["jobba/vb", "plur"]}
+{"id": "8s:035d6a2", "unit": 11, "sv": "Gruppen vill ha pengar.", "en": ["The group wants money.", "The group wants to have money."], "source": "8 Sidor", "targets": ["peng/nn", "plur"]}
+{"id": "8s:0376aae", "unit": 11, "sv": "Människor kan ge pengar.", "en": ["People can give money."], "source": "8 Sidor", "targets": ["peng/nn", "plur"]}
+{"id": "lb:109fc9fc-10f71247", "unit": 11, "sv": "Mannen säger något.", "en": ["The man says something.", "The man is saying something."], "source": "LäSBarT", "targets": ["man/nn"]}
+{"id": "lb:b18bfcc07-b1bef08ee", "unit": 11, "sv": "Mannen skrattar igen.", "en": ["The man laughs again.", "The man is laughing again."], "source": "LäSBarT", "targets": ["man/nn"]}
+{"id": "lb:10a71759-106fe0b4", "unit": 11, "sv": "Det är en man.", "en": ["It is a man.", "That is a man."], "source": "LäSBarT", "targets": ["man/nn", "plur"]}
+{"id": "lb:b12dea391-b12abd879", "unit": 11, "sv": "Pappa ropar.", "en": ["Dad shouts.", "Dad is shouting.", "Dad calls."], "source": "LäSBarT", "targets": ["pappa/nn"]}
+{"id": "8s:168fb03", "unit": 11, "sv": "Många är barn.", "en": ["Many are children.", "Many of them are children."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
+{"id": "8s:dbaf74f", "unit": 11, "sv": "Barn älskar det.", "en": ["Children love it.", "Children love that.", "Kids love it."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
+{"id": "8s:06d393e", "unit": 11, "sv": "Jag har barn nu.", "en": ["I have children now.", "I have kids now."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
+{"id": "8s:85481fb", "unit": 11, "sv": "Företaget gör bilar.", "en": ["The company makes cars."], "source": "8 Sidor", "targets": ["företag/nn", "plur"]}
+{"id": "8s:db6a19d", "unit": 11, "sv": "Företag går dåligt.", "en": ["Companies are doing badly.", "Companies do badly."], "source": "8 Sidor", "targets": ["företag/nn", "plur"]}
+{"id": "lb:b12970d22-b1fd96932", "unit": 11, "sv": "Han är polis.", "en": ["He is a police officer.", "He is a policeman."], "source": "LäSBarT", "targets": ["polis/nn"]}
+{"id": "lb:1529f0a8-15d96fe9", "unit": 11, "sv": "Polisen är där ute.", "en": ["The police are out there.", "The police officer is out there."], "source": "LäSBarT", "targets": ["polis/nn"]}
+{"id": "lb:b13fac38a-b10e35222", "unit": 11, "sv": "Tror du polisen kommer?", "en": ["Do you think the police are coming?", "Do you think the police will come?"], "source": "LäSBarT", "targets": ["polis/nn"]}
+{"id": "8s:038ad27", "unit": 11, "sv": "Många arbetar där.", "en": ["Many people work there.", "Many work there."], "source": "8 Sidor", "targets": ["arbeta/vb"]}
+{"id": "lb:b143cf069-b1dfb0846", "unit": 11, "sv": "Jag måste arbeta!", "en": ["I have to work!", "I must work!"], "source": "LäSBarT", "targets": ["arbeta/vb"]}
+{"id": "8s:0a24283", "unit": 11, "sv": "Där måste de arbeta.", "en": ["They have to work there.", "They must work there."], "source": "8 Sidor", "targets": ["arbeta/vb"]}
+{"id": "lb:b1a340c33-b16445be8", "unit": 11, "sv": "Vad menar mormor?", "en": ["What does Grandma mean?", "What does Grandmother mean?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "lb:b1ae4f0f1-b11bd6928", "unit": 11, "sv": "Vad säger mormor?", "en": ["What does Grandma say?", "What is Grandma saying?", "What does Grandmother say?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:889b442", "unit": 11, "sv": "Alla ska betala.", "en": ["Everyone will pay.", "Everyone is going to pay.", "Everybody will pay."], "source": "8 Sidor", "targets": ["betala/vb"]}
+{"id": "8s:03ec87e", "unit": 11, "sv": "Betalar du?", "en": ["Are you paying?", "Do you pay?"], "source": "8 Sidor", "targets": ["betala/vb"]}
+{"id": "8s:3ef3be6", "unit": 11, "sv": "Andra måste betala pengar.", "en": ["Others have to pay money.", "Others must pay money."], "source": "8 Sidor", "targets": ["betala/vb", "peng/nn", "plur"]}
+{"id": "lb:2a53ed2c-2a378283", "unit": 11, "sv": "Det är mycket pengar.", "en": ["That is a lot of money.", "It is a lot of money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
+{"id": "lb:10dff614-10e89f77", "unit": 11, "sv": "Nu får du inga pengar.", "en": ["Now you get no money.", "Now you do not get any money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
+{"id": "8s:032f587", "unit": 11, "sv": "Alla är kvinnor.", "en": ["All of them are women.", "All are women.", "They are all women."], "source": "8 Sidor", "targets": ["kvinna/nn", "plur"]}
+{"id": "8s:4cd84d0", "unit": 11, "sv": "Hon är kvinna.", "en": ["She is a woman."], "source": "8 Sidor", "targets": ["kvinna/nn"]}
+{"id": "lb:32c6e3b71-3271f4d13", "unit": 11, "sv": "Kvinnan är från Stockholm.", "en": ["The woman is from Stockholm."], "source": "LäSBarT", "targets": ["kvinna/nn"]}
+{"id": "8s:1649310", "unit": 11, "sv": "Finns det andra problem?", "en": ["Are there other problems?"], "source": "8 Sidor", "targets": ["andra/av", "plur"]}
+{"id": "8s:4cfdb22", "unit": 11, "sv": "Det gör andra företag.", "en": ["Other companies do that."], "source": "8 Sidor", "targets": ["andra/av", "företag/nn", "plur"]}
+{"id": "8s:068c4d3", "unit": 11, "sv": "Det blir också andra problem.", "en": ["There will also be other problems.", "There are also going to be other problems."], "source": "8 Sidor", "targets": ["andra/av", "plur"]}
+{"id": "lb:2a27baf9-2a6031ac", "unit": 11, "sv": "Klockan är fyra.", "en": ["It is four o'clock.", "The time is four."], "source": "LäSBarT", "targets": ["fyra/nl"]}
+{"id": "8s:7224980", "unit": 11, "sv": "Fyra är kvar.", "en": ["Four are left.", "Four remain."], "source": "8 Sidor", "targets": ["fyra/nl"]}
+{"id": "lb:2a3f8d7b-2afe7863", "unit": 11, "sv": "Efter ett tag kommer Turbin.", "en": ["After a while Turbin comes.", "After a while Turbin arrives."], "source": "LäSBarT", "targets": ["plur", "tag/nn"]}
+{"id": "lb:2a9e7bb9-2a5f65fd", "unit": 11, "sv": "Efter ett tag stannar Berra.", "en": ["After a while Berra stops.", "After a while Berra stays."], "source": "LäSBarT", "targets": ["plur", "tag/nn"]}
+{"id": "lb:3246413b6-3217d8d39", "unit": 11, "sv": "FN behöver en ny chef.", "en": ["The UN needs a new head.", "The UN needs a new boss.", "The UN needs a new chief."], "source": "LäSBarT", "targets": ["chef/nn"]}
+{"id": "lb:321fb6dfb-32900a4b3", "unit": 11, "sv": "De vill ha ett eget land.", "en": ["They want a country of their own.", "They want their own country.", "They want to have their own country."], "source": "LäSBarT", "targets": ["egen/av", "plur"]}
+{"id": "8s:0a0d7c7", "unit": 11, "sv": "Det är för lite.", "en": ["It is too little.", "That is too little."], "source": "8 Sidor", "targets": ["lite/x"]}
+{"id": "8s:85d4316", "unit": 11, "sv": "De vill tjäna pengar.", "en": ["They want to earn money.", "They want to make money."], "source": "8 Sidor", "targets": ["peng/nn", "plur", "tjäna/vb"]}
+{"id": "8s:cce2e41", "unit": 11, "sv": "Ericsson tjänar pengar igen.", "en": ["Ericsson is making money again.", "Ericsson makes money again.", "Ericsson is earning money again."], "source": "8 Sidor", "targets": ["peng/nn", "plur", "tjäna/vb"]}
+{"id": "lb:b1cc5e9ac-b1a579334", "unit": 11, "sv": "På ett sätt är det skönt.", "en": ["In a way it is nice.", "In a way, it feels good."], "source": "LäSBarT", "targets": ["plur", "sätt/nn"]}
+{"id": "lb:1056b082-10db2ab5", "unit": 11, "sv": "Jag är vän med Elise på ett sätt.", "en": ["I am friends with Elise in a way.", "In a way, I am friends with Elise."], "source": "LäSBarT", "targets": ["plur", "sätt/nn"]}
+{"id": "8s:f9b46f2", "unit": 11, "sv": "Folk pratar olika.", "en": ["People talk differently.", "People speak differently."], "source": "8 Sidor", "targets": ["olik/av", "plur"]}
+{"id": "8s:0695701", "unit": 11, "sv": "De tycker fortfarande olika.", "en": ["They still think differently.", "They still disagree."], "source": "8 Sidor", "targets": ["olik/av"]}
+{"id": "8s:1641521", "unit": 11, "sv": "De tycker helt olika.", "en": ["They think completely differently.", "They disagree completely."], "source": "8 Sidor", "targets": ["olik/av"]}
+{"id": "8s:0a4f2a1", "unit": 11, "sv": "USA är bland dem.", "en": ["The USA is among them.", "The US is among them."], "source": "8 Sidor", "targets": ["bland/x"]}
+{"id": "lb:32fca9730-32e262e63", "unit": 11, "sv": "Bland annat Volvo får problem.", "en": ["Volvo, among others, gets problems.", "Volvo, among others, is getting problems."], "source": "LäSBarT", "targets": ["bland/x", "plur"]}
+{"id": "8s:0a87af3", "unit": 11, "sv": "Bland annat träffar hon Lennart.", "en": ["Among other things, she meets Lennart.", "Among other things, she is meeting Lennart."], "source": "8 Sidor", "targets": ["bland/x"]}
+{"id": "8s:0a28b8f", "unit": 11, "sv": "Det är fem program.", "en": ["It is five programs.", "There are five programs.", "It is five programmes."], "source": "8 Sidor", "targets": ["fem/nl", "plur"]}
+{"id": "lb:32b1b2315-32547abdb", "unit": 11, "sv": "Fem matcher är kvar att spela.", "en": ["Five matches are left to play.", "Five games are left to play."], "source": "LäSBarT", "targets": ["fem/nl", "plur"]}
+{"id": "8s:96c6b4a", "unit": 11, "sv": "Han är fem år.", "en": ["He is five years old.", "He is five."], "source": "8 Sidor", "targets": ["fem/nl", "plur"]}
+{"id": "lb:2a26e907-2ac1821c", "unit": 11, "sv": "Vi kommer tillbaka, lovar morfar.", "en": ["We are coming back, Grandpa promises.", "We will come back, Grandpa promises.", "We are coming back, Grandfather promises."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "lb:2aa1abf9-2a87e47b", "unit": 11, "sv": "Det tror inte morfar heller.", "en": ["Grandpa does not think so either.", "Grandpa does not believe that either.", "Grandfather does not think so either."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "lb:2a278695-2add448a", "unit": 11, "sv": "Allan behöver vänner.", "en": ["Allan needs friends."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "lb:2a68d80a-2a3d2438", "unit": 11, "sv": "De älskar människor.", "en": ["They love people."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:163bc8f", "unit": 11, "sv": "Mexiko har problem.", "en": ["Mexico has problems."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b15813b43-b1cf5f634", "unit": 11, "sv": "Vi är vänner.", "en": ["We are friends."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "lb:10646f1f-102aa1e1", "unit": 11, "sv": "Nu har jag problem.", "en": ["Now I have problems.", "Now I have got problems."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:7b5630a", "unit": 11, "sv": "De blir vänner.", "en": ["They become friends.", "They are becoming friends."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:10ef1595-105538bf", "unit": 11, "sv": "Går han på skolan?", "en": ["Does he go to the school?", "Does he attend the school?"], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "8s:7e722dc", "unit": 11, "sv": "Fler klarar skolan.", "en": ["More people get through school.", "More people manage school."], "source": "8 Sidor", "targets": ["skola/nn"]}
+{"id": "lb:2a270a7f-2a679aeb", "unit": 11, "sv": "Han ropar två gånger.", "en": ["He shouts twice.", "He calls twice.", "He shouts two times."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "lb:2a326e04-2a07aa9a", "unit": 11, "sv": "Det finns andra tjejer.", "en": ["There are other girls."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "lb:2a4e26c6-2a881f3f", "unit": 11, "sv": "Efter skolan kommer Alva.", "en": ["After school, Alva comes.", "Alva comes after school."], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "8s:85035f3", "unit": 11, "sv": "Folk blir sjuka.", "en": ["People get sick.", "People are getting sick.", "People become ill."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:2a6098b3-2a447361", "unit": 11, "sv": "Jag måste ju jobba.", "en": ["I have to work, you know.", "I have to work, after all.", "I must work, after all."], "source": "LäSBarT", "targets": ["jobba/vb"]}
+{"id": "lb:2a6e27d6-2a81b3fc", "unit": 11, "sv": "Det är mormor Karolina.", "en": ["It is Grandma Karolina.", "That is Grandma Karolina."], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:88010d9", "unit": 11, "sv": "Människor blir sjuka.", "en": ["People get sick.", "People are getting sick.", "People become ill."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:2a703102-2a4a3de5", "unit": 11, "sv": "Nästa dag börjar skolan.", "en": ["The next day school starts.", "School starts the next day."], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "lb:2a8ef348-2a8cd3e5", "unit": 11, "sv": "Några killar börjar skratta.", "en": ["Some guys start laughing.", "Some guys start to laugh.", "Some boys start laughing."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:96d24cb", "unit": 11, "sv": "Folk säger det.", "en": ["People say that.", "People say it.", "People say so."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "8s:cce440d", "unit": 11, "sv": "Människor är ledsna.", "en": ["People are sad."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:323ab5f45-3266cdea2", "unit": 11, "sv": "Det kan bli problem.", "en": ["There can be problems.", "There may be problems.", "It can become a problem."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "lb:32dc4eccb-32120d11c", "unit": 11, "sv": "Mannen får inte stanna.", "en": ["The man is not allowed to stay.", "The man may not stay."], "source": "LäSBarT", "targets": ["man/nn"]}
+{"id": "lb:b10432f9e-b1b1f1465", "unit": 11, "sv": "Är det så, mormor?", "en": ["Is that so, Grandma?", "Is it so, Grandma?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:f936d17", "unit": 11, "sv": "Han har problem.", "en": ["He has problems.", "He has got problems."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b10af7765-b147ea10d", "unit": 11, "sv": "De är ju kompisar.", "en": ["They are friends, after all.", "They are friends, you know."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:f9914df", "unit": 11, "sv": "De blir kompisar.", "en": ["They become friends.", "They are becoming friends."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b114d914b-b12853f57", "unit": 11, "sv": "Mormor väntar.", "en": ["Grandma is waiting.", "Grandma waits.", "Grandmother is waiting."], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:f992564", "unit": 11, "sv": "Människor stannar hemma.", "en": ["People stay home.", "People stay at home.", "People are staying home."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b124d40bd-b1d67a24b", "unit": 11, "sv": "De är redan kompisar.", "en": ["They are already friends."], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:f9c4c71", "unit": 11, "sv": "Folk är arga.", "en": ["People are angry."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b15336674-b17b9ceb8", "unit": 11, "sv": "Mannen skrattar.", "en": ["The man laughs.", "The man is laughing."], "source": "LäSBarT", "targets": ["man/nn"]}
+{"id": "lb:b15529724-b176bcd5f", "unit": 11, "sv": "Anton tittar på mormor.", "en": ["Anton looks at Grandma.", "Anton is looking at Grandma."], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:0346875", "unit": 11, "sv": "Människor måste få hjälp.", "en": ["People must get help.", "People have to get help."], "source": "8 Sidor", "targets": ["plur"]}
+{"id": "lb:b17614920-b1576b8aa", "unit": 11, "sv": "Hon ser på mormor.", "en": ["She looks at Grandma.", "She is looking at Grandma."], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "8s:0355081", "unit": 11, "sv": "Per Engström är polis.", "en": ["Per Engström is a police officer.", "Per Engström is a policeman."], "source": "8 Sidor", "targets": ["polis/nn"]}
+{"id": "lb:b1bf6d60a-b145ca4c7", "unit": 11, "sv": "Vet mamma om det?", "en": ["Does Mom know about it?", "Does Mum know about it?", "Does Mom know about that?"], "source": "LäSBarT", "targets": ["mamma/nn"]}
+{"id": "lb:b1de5403b-b169b21cb", "unit": 11, "sv": "Är vi kompisar igen?", "en": ["Are we friends again?"], "source": "LäSBarT", "targets": ["plur"]}
+{"id": "8s:037dbc9", "unit": 11, "sv": "Det finns inga bilar.", "en": ["There are no cars.", "There are not any cars."], "source": "8 Sidor", "targets": ["plur"]}

@@ -1,0 +1,130 @@
+{"id": "8s:8593ea0", "verdict": "ok", "en": ["She is a nurse."]}
+{"id": "8s:7ba4a40", "verdict": "ok", "en": ["Many want to become a nurse.", "Many people want to become a nurse.", "Many want to become nurses."]}
+{"id": "lb:8a92d3cff-8af7db33e", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:15edb759-1554c6f6", "verdict": "ok", "en": ["We are going to an old factory."]}
+{"id": "8s:db606fc", "verdict": "ok", "en": ["The factory will start next autumn.", "The factory is going to start next autumn.", "The factory will start next fall."]}
+{"id": "8s:dbfe266", "verdict": "reject", "reason": "needs context: news fragment, odd use of 'ordna'"}
+{"id": "8s:03a993d", "verdict": "reject", "reason": "needs context: news fragment"}
+{"id": "8s:cce3cc8", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0a27ba7", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8ae340695-8a44f8ce9", "verdict": "ok", "en": ["They may have relatives here.", "Maybe they have relatives here.", "Perhaps they have relatives here."]}
+{"id": "8s:7e518b1", "verdict": "ok", "en": ["Relatives and friends meet.", "Relatives and friends are meeting."]}
+{"id": "8s:7efc521", "verdict": "ok", "en": ["Many meet relatives and family.", "Many people meet relatives and family."]}
+{"id": "lb:8a2516740-8a1af9704", "verdict": "ok", "en": ["Eva is a manager at an office.", "Eva is a boss at an office."]}
+{"id": "8s:0a68d56", "verdict": "ok", "en": ["Now they must go back to the office.", "Now they have to go back to the office."]}
+{"id": "lb:152625f3-153049a5", "verdict": "reject", "reason": "needs context: unclear \"där\""}
+{"id": "8s:7b2e756", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "lb:b19388ac0-b178fbf08", "verdict": "ok", "en": ["You must keep in mind that Dad is a dentist.", "You have to remember that Dad is a dentist.", "You must remember that Dad is a dentist."]}
+{"id": "8s:06f82ed", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:7ba3639", "verdict": "ok", "en": ["It is a dad and two sons.", "It is a father and two sons."]}
+{"id": "8s:db4886f", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:03ab7cd", "verdict": "reject", "reason": "needs context: headline-like fragment"}
+{"id": "lb:32392fb04-326afcb88", "verdict": "ok", "en": ["He does not think that the company will start again.", "He does not believe that the company will start again."]}
+{"id": "lb:8aa75cb95-8addf0410", "verdict": "ok", "en": ["All people need culture.", "All humans need culture."]}
+{"id": "lb:8aee90ef7-8a1a081c4", "verdict": "ok", "en": ["There is also a lot of culture.", "There is also much culture."]}
+{"id": "lb:32c8e7c2d-3259b8d7a", "verdict": "ok", "en": ["What does culture mean for a country?", "What does culture mean to a country?"]}
+{"id": "8s:f348b66", "verdict": "ok", "en": ["They need to meet the same staff.", "They need to see the same staff."]}
+{"id": "8s:0603cdc", "verdict": "ok", "en": ["They want to be able to give the staff time off."]}
+{"id": "8s:7b7cd91", "verdict": "ok", "en": ["There they get help from staff.", "They get help from staff there."]}
+{"id": "lb:1003febd-10a2e3a2", "verdict": "ok", "en": ["We hear it.", "We hear that."]}
+{"id": "lb:2a31a4fa-2aa01eb5", "verdict": "ok", "en": ["She hears nothing.", "She does not hear anything."]}
+{"id": "lb:b19f035e8-b15b9832a", "verdict": "reject", "reason": "not something to imitate: question word order with exclamation mark, reads as imperative"}
+{"id": "8s:7e92988", "verdict": "ok", "en": ["The law is simple."]}
+{"id": "8s:0631bc5", "verdict": "reject", "reason": "needs context: odd without its setting"}
+{"id": "lb:b1d360005-b1b0f2a96", "verdict": "ok", "en": ["He is simply wonderful!"]}
+{"id": "lb:2aa7a4de-2a39048d", "verdict": "ok", "en": ["Johan gets scared.", "Johan becomes afraid.", "Johan gets frightened."]}
+{"id": "lb:2ac2770c-2ad8ab58", "verdict": "ok", "en": ["Felix is afraid.", "Felix is scared."]}
+{"id": "8s:7eb4fcb", "verdict": "ok", "en": ["I get scared.", "I become afraid.", "I am getting scared."]}
+{"id": "lb:10457053-108e77e2", "verdict": "ok", "en": ["We may find some tracks.", "Maybe we will find some tracks.", "Maybe we will find some traces."]}
+{"id": "8s:13d834c", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:1071237f-109355e6", "verdict": "ok", "en": ["You are on the right track."]}
+{"id": "lb:2a2ee376-2a19de5d", "verdict": "ok", "en": ["She is only nine years old, after all.", "She is only nine years old."]}
+{"id": "8s:db45d71", "verdict": "ok", "en": ["There are nine groups."]}
+{"id": "8s:f95d547", "verdict": "ok", "en": ["Nine people are still missing."]}
+{"id": "8s:162dc69", "verdict": "ok", "en": ["Many are also missing.", "Many people are also missing."]}
+{"id": "8s:47a3820", "verdict": "ok", "en": ["Two people are missing."]}
+{"id": "lb:b1def210c-b1a0eeacc", "verdict": "reject", "reason": "not something to imitate: colloquial elliptical idiom"}
+{"id": "8s:032b906", "verdict": "ok", "en": ["About a hundred people are still missing.", "Approximately a hundred people are still missing."]}
+{"id": "8s:1385439", "verdict": "ok", "en": ["The man is about a hundred years old.", "The man is approximately a hundred years old."]}
+{"id": "8s:cce7ef6", "verdict": "ok", "en": ["About ten people are missing.", "Approximately ten people are missing."]}
+{"id": "lb:b12f4c4b5-b1a9f8acf", "verdict": "ok", "en": ["Do you smoke yourself?"]}
+{"id": "lb:b1a1cf597-b16db72ac", "verdict": "reject", "reason": "unsuitable: cigarette brand"}
+{"id": "8s:06ff254", "verdict": "ok", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"]}
+{"id": "lb:8ad114cb6-8a37d21ba", "verdict": "ok", "en": ["What is student aid?", "What is student finance?"]}
+{"id": "lb:8a6228588-8a50b154b", "verdict": "ok", "en": ["Who can get student aid?", "Who can get student finance?"]}
+{"id": "lb:8a20d7ac3-8a189c3eb", "verdict": "ok", "en": ["How much can I study with student aid?", "How much can I study with student finance?"]}
+{"id": "8s:0316ad3", "verdict": "ok", "en": ["The film is long.", "The movie is long."]}
+{"id": "8s:3e48a36", "verdict": "ok", "en": ["The film is exciting.", "The movie is exciting."]}
+{"id": "8s:3e5de5a", "verdict": "ok", "en": ["The film is true.", "The movie is true."]}
+{"id": "8s:166474d", "verdict": "ok", "en": ["It is boring.", "That is boring.", "It is sad."]}
+{"id": "lb:10c49aae-109a35c2", "verdict": "ok", "en": ["It is not boring.", "That is not boring."]}
+{"id": "lb:15177cc9-15192759", "verdict": "ok", "en": ["How boring can one really be?", "How boring can you really be?", "How boring can a person be, really?"]}
+{"id": "8s:0a744df", "verdict": "reject", "reason": "not something to imitate: unclear preposition 'på filmen'"}
+{"id": "8s:880d59a", "verdict": "ok", "en": ["They have two small daughters.", "They have two little daughters."]}
+{"id": "8s:0ad5c21", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:10b8e199-102f32c5", "verdict": "reject", "reason": "grammar: demonstrative 'det felet'"}
+{"id": "lb:2a517019-2ab862f9", "verdict": "ok", "en": ["What is wrong?", "What is the matter?", "What is the problem?"]}
+{"id": "lb:2a7362f5-2a7c6a5f", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "lb:2a745880-2a82bc6a", "verdict": "reject", "reason": "grammar: demonstrative 'det hållet'"}
+{"id": "lb:2a7d4761-2a879628", "verdict": "reject", "reason": "grammar: demonstrative 'det hållet'"}
+{"id": "lb:b1ea122eb-b18b2ee62", "verdict": "ok", "en": ["From a long way off I see Malte.", "I see Malte from a long way off.", "From far away I see Malte."]}
+{"id": "8s:06451d7", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:3e4a1af", "verdict": "ok", "en": ["They start by trying to arrange jobs for cooks.", "They begin by trying to arrange jobs for chefs.", "They start by trying to arrange jobs for chefs."]}
+{"id": "lb:b1afe78c3-b1e62000b", "verdict": "ok", "en": ["Maybe I am disturbing.", "Perhaps I am disturbing.", "Maybe I am disturbing you."]}
+{"id": "lb:b1c2d83df-b1b3e6edd", "verdict": "ok", "en": ["He disturbs me.", "He is disturbing me.", "He bothers me."]}
+{"id": "lb:b11965446-b12bdb44f", "verdict": "ok", "en": ["Am I disturbing?", "Am I disturbing you?"]}
+{"id": "8s:7e3a2c5", "verdict": "ok", "en": ["Many are still missing.", "Many people are still missing."]}
+{"id": "8s:7ec4367", "verdict": "ok", "en": ["Places are lacking.", "There are not enough places."]}
+{"id": "lb:105175f4-10cab0dd", "verdict": "ok", "en": ["I am not afraid.", "I am not scared."]}
+{"id": "8s:8585918", "verdict": "ok", "en": ["The film is called Barbie.", "The movie is called Barbie."]}
+{"id": "lb:109892aa-106bb63b", "verdict": "ok", "en": ["He looks scared.", "He looks afraid."]}
+{"id": "8s:a442989", "verdict": "ok", "en": ["Five people are missing."]}
+{"id": "8s:ccc6f61", "verdict": "ok", "en": ["One person is missing.", "A person is missing."]}
+{"id": "lb:2a64549e-2ac6ef8d", "verdict": "ok", "en": ["At first Inez gets scared.", "First Inez gets scared.", "At first Inez becomes afraid."]}
+{"id": "lb:2a69f614-2a0bc3a8", "verdict": "ok", "en": ["She looks scared.", "She looks afraid."]}
+{"id": "lb:2ae1910f-2ad629b1", "verdict": "reject", "reason": "needs context: confusing name"}
+{"id": "8s:03b5e74", "verdict": "ok", "en": ["The film is on Youtube.", "The movie is on Youtube.", "The film is available on Youtube."]}
+{"id": "8s:03c3c34", "verdict": "reject", "reason": "needs context: \"också\" refers to earlier news text"}
+{"id": "lb:b1a2f868b-b1a7a17d7", "verdict": "reject", "reason": "needs context: unclear \"en\""}
+{"id": "8s:066873b", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "lb:2a674df5-2aa71ef8", "verdict": "ok", "en": ["Now you will get to hear.", "Now you are going to hear."]}
+{"id": "lb:2a69c4a8-2a657563", "verdict": "ok", "en": ["Now you will get to hear.", "Now you are going to hear."]}
+{"id": "8s:134e937", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:136675d", "verdict": "ok", "en": ["Ten people are also missing."]}
+{"id": "lb:2acbfbe6-2af76dba", "verdict": "ok", "en": ["She forgets to be afraid.", "She forgets to be scared."]}
+{"id": "8s:136923a", "verdict": "reject", "reason": "specific place a learner cannot place"}
+{"id": "lb:2af42372-2a898f60", "verdict": "ok", "en": ["Alva hears when the car comes.", "Alva hears when the car is coming."]}
+{"id": "8s:465ec69", "verdict": "ok", "en": ["People are still missing.", "There are still people missing."]}
+{"id": "8s:4c44b6c", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "8s:7b2ffb5", "verdict": "ok", "en": ["There are two films.", "There are two movies."]}
+{"id": "lb:1006b386-10dd8013", "verdict": "ok", "en": ["Milo hears, but he does not answer.", "Milo hears, but he does not reply."]}
+{"id": "lb:10106efb-102d6b10", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "lb:10e0a1cd-100236cc", "verdict": "reject", "reason": "not standalone: reporting clause with quoted speech"}
+{"id": "8s:88395dc", "verdict": "ok", "en": ["Four people are still missing."]}
+{"id": "8s:88d111c", "verdict": "ok", "en": ["Seven people are still missing."]}
+{"id": "8s:96c5d6f", "verdict": "reject", "reason": "needs context: odd without its setting"}
+{"id": "lb:2ac53c6d-2adbf6ea", "verdict": "ok", "en": ["Love thinks that the film is boring.", "Love thinks the movie is boring."]}
+{"id": "lb:323ec2e4e-32b44bf64", "verdict": "reject", "reason": "needs context: crime news"}
+{"id": "8s:cc8caf2", "verdict": "ok", "en": ["It is not simple.", "It is not easy."]}
+{"id": "lb:326af752d-32346ce25", "verdict": "reject", "reason": "needs context: unclear \"honom\", crime news"}
+{"id": "8s:f97487f", "verdict": "ok", "en": ["It is quite simple.", "It is quite easy.", "It is fairly simple."]}
+{"id": "lb:b15a6210f-b19bf1eba", "verdict": "reject", "reason": "not something to imitate: non-standard spelling \"mej\""}
+{"id": "8s:03bb490", "verdict": "ok", "en": ["It is of course boring.", "Of course it is boring.", "Of course it is sad."]}
+{"id": "lb:100251c8-10a4ceb0", "verdict": "ok", "en": ["We can watch a film or something.", "We can see a film or something.", "We can watch a movie or something."]}
+{"id": "8s:0a9b9ec", "verdict": "ok", "en": ["Only nine people work there."]}
+{"id": "lb:10853f65-10c176ff", "verdict": "ok", "en": ["We try to hear what they are talking about.", "We are trying to hear what they are talking about."]}
+{"id": "8s:1373688", "verdict": "ok", "en": ["There is a new film.", "There is a new movie."]}
+{"id": "lb:10a58996-10d0eabc", "verdict": "ok", "en": ["Now I can hear what they are saying.", "Now I can hear what they say."]}
+{"id": "8s:1378fc9", "verdict": "ok", "en": ["Now a new film is coming.", "Now a new movie is coming."]}
+{"id": "lb:2a01f0d0-2a948e49", "verdict": "ok", "en": ["Maybe Grandpa does not hear what she is saying.", "Perhaps Grandpa does not hear what she says.", "Maybe Grandfather does not hear what she is saying."]}
+{"id": "lb:2a3fd77b-2a38662f", "verdict": "ok", "en": ["Victoria, do you not hear that I am calling?", "Victoria, can you not hear that I am calling?"]}
+{"id": "8s:1399e55", "verdict": "ok", "en": ["Everyone is sad and scared.", "Everyone is sad and afraid.", "Everybody is sad and scared."]}
+{"id": "lb:2a447479-2a613ede", "verdict": "ok", "en": ["Love does not want to hear what they are saying.", "Love does not want to hear what they say."]}
+{"id": "8s:13ad842", "verdict": "ok", "en": ["They do not need to be afraid.", "They do not need to be scared.", "They do not have to be afraid."]}
+{"id": "8s:13c4135", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:2aedf08c-2a3fbde5", "verdict": "ok", "en": ["There is nothing to be afraid of.", "There is nothing to be scared of."]}
+{"id": "8s:4c51281", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:32a479f3c-3235ab9aa", "verdict": "ok", "en": ["They are allowed to smoke outside but not inside.", "They may smoke outside but not inside."]}
+{"id": "8s:4ce1f3c", "verdict": "ok", "en": ["Over a hundred people are still missing.", "More than a hundred people are still missing."]}
+{"id": "lb:8aaa14a13-8a00c2fdf", "verdict": "ok", "en": ["You can get help to stop smoking.", "You can get help to quit smoking."]}
+{"id": "8s:7b6543b", "verdict": "reject", "reason": "specific news person or organisation"}

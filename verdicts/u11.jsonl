@@ -1,0 +1,130 @@
+{"id": "lb:1068913a-10d87af6", "verdict": "ok", "en": ["It is Mom.", "It is Mum.", "That is Mom."]}
+{"id": "lb:2ac565df-2aa81e6a", "verdict": "ok", "en": ["Mom just laughs.", "Mom is just laughing.", "Mum just laughs."]}
+{"id": "lb:2aa69693-2a46cce0", "verdict": "ok", "en": ["Mom usually says so.", "Mom usually says that.", "Mum usually says so."]}
+{"id": "8s:96aaf90", "verdict": "ok", "en": ["There are jobs."]}
+{"id": "8s:0615895", "verdict": "ok", "en": ["More people will get jobs.", "More people are going to get jobs.", "More will get jobs."]}
+{"id": "lb:32b9784ac-3245f8b57", "verdict": "ok", "en": ["She does not want the job.", "She does not want to have the job."]}
+{"id": "lb:10dfb1cd-10580df0", "verdict": "ok", "en": ["School starts today.", "The school starts today.", "School begins today."]}
+{"id": "lb:2a36071d-2ac5ac12", "verdict": "ok", "en": ["The school is big.", "The school is large."]}
+{"id": "8s:13e3cca", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "8s:06b6177", "verdict": "ok", "en": ["I do work, you know.", "I am working, after all.", "I work, after all."]}
+{"id": "8s:7eb4e31", "verdict": "ok", "en": ["Everyone will work.", "Everyone is going to work.", "Everybody will work."]}
+{"id": "8s:7ef1db2", "verdict": "ok", "en": ["People work there.", "People are working there."]}
+{"id": "8s:db08ef9", "verdict": "reject", "reason": "grammar: passive (behövs)"}
+{"id": "8s:035d6a2", "verdict": "ok", "en": ["The group wants money.", "The group wants to have money."]}
+{"id": "8s:0376aae", "verdict": "ok", "en": ["People can give money."]}
+{"id": "lb:109fc9fc-10f71247", "verdict": "ok", "en": ["The man says something.", "The man is saying something."]}
+{"id": "lb:b18bfcc07-b1bef08ee", "verdict": "ok", "en": ["The man laughs again.", "The man is laughing again."]}
+{"id": "lb:10a71759-106fe0b4", "verdict": "ok", "en": ["It is a man.", "That is a man."]}
+{"id": "lb:2a34245e-2a17eca3", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:854687f", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "lb:b12dea391-b12abd879", "verdict": "ok", "en": ["Dad shouts.", "Dad is shouting.", "Dad calls."]}
+{"id": "8s:168fb03", "verdict": "ok", "en": ["Many are children.", "Many of them are children."]}
+{"id": "8s:dbaf74f", "verdict": "ok", "en": ["Children love it.", "Children love that.", "Kids love it."]}
+{"id": "8s:06d393e", "verdict": "ok", "en": ["I have children now.", "I have kids now."]}
+{"id": "8s:0309fdc", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "8s:85481fb", "verdict": "ok", "en": ["The company makes cars."]}
+{"id": "8s:db6a19d", "verdict": "ok", "en": ["Companies are doing badly.", "Companies do badly."]}
+{"id": "lb:b12970d22-b1fd96932", "verdict": "ok", "en": ["He is a police officer.", "He is a policeman."]}
+{"id": "lb:1529f0a8-15d96fe9", "verdict": "ok", "en": ["The police are out there.", "The police officer is out there."]}
+{"id": "lb:b13fac38a-b10e35222", "verdict": "ok", "en": ["Do you think the police are coming?", "Do you think the police will come?"]}
+{"id": "8s:038ad27", "verdict": "ok", "en": ["Many people work there.", "Many work there."]}
+{"id": "lb:b143cf069-b1dfb0846", "verdict": "ok", "en": ["I have to work!", "I must work!"]}
+{"id": "8s:0a24283", "verdict": "ok", "en": ["They have to work there.", "They must work there."]}
+{"id": "lb:b1a340c33-b16445be8", "verdict": "ok", "en": ["What does Grandma mean?", "What does Grandmother mean?"]}
+{"id": "lb:b1ae4f0f1-b11bd6928", "verdict": "ok", "en": ["What does Grandma say?", "What is Grandma saying?", "What does Grandmother say?"]}
+{"id": "lb:b1cdbec59-b1ab9ba10", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:889b442", "verdict": "ok", "en": ["Everyone will pay.", "Everyone is going to pay.", "Everybody will pay."]}
+{"id": "8s:03ec87e", "verdict": "ok", "en": ["Are you paying?", "Do you pay?"]}
+{"id": "8s:3ef3be6", "verdict": "ok", "en": ["Others have to pay money.", "Others must pay money."]}
+{"id": "lb:2a53ed2c-2a378283", "verdict": "ok", "en": ["That is a lot of money.", "It is a lot of money."]}
+{"id": "lb:10dff614-10e89f77", "verdict": "ok", "en": ["Now you get no money.", "Now you do not get any money."]}
+{"id": "lb:3206f261e-321240d23", "verdict": "reject", "reason": "political news"}
+{"id": "8s:032f587", "verdict": "ok", "en": ["All of them are women.", "All are women.", "They are all women."]}
+{"id": "8s:4cd84d0", "verdict": "ok", "en": ["She is a woman."]}
+{"id": "lb:32c6e3b71-3271f4d13", "verdict": "ok", "en": ["The woman is from Stockholm."]}
+{"id": "8s:1649310", "verdict": "ok", "en": ["Are there other problems?"]}
+{"id": "8s:4cfdb22", "verdict": "ok", "en": ["Other companies do that."]}
+{"id": "8s:068c4d3", "verdict": "ok", "en": ["There will also be other problems.", "There are also going to be other problems."]}
+{"id": "lb:2a27baf9-2a6031ac", "verdict": "ok", "en": ["It is four o'clock.", "The time is four."]}
+{"id": "8s:3ed71a9", "verdict": "reject", "reason": "needs context: sports ranking"}
+{"id": "8s:7224980", "verdict": "ok", "en": ["Four are left.", "Four remain."]}
+{"id": "lb:2a3f8d7b-2afe7863", "verdict": "ok", "en": ["After a while Turbin comes.", "After a while Turbin arrives."]}
+{"id": "lb:2a9e7bb9-2a5f65fd", "verdict": "ok", "en": ["After a while Berra stops.", "After a while Berra stays."]}
+{"id": "lb:3278c0309-3228a9814", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3246413b6-3217d8d39", "verdict": "ok", "en": ["The UN needs a new head.", "The UN needs a new boss.", "The UN needs a new chief."]}
+{"id": "lb:8a5b76d8f-8a349adc4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c0d43d", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "lb:321fb6dfb-32900a4b3", "verdict": "ok", "en": ["They want a country of their own.", "They want their own country.", "They want to have their own country."]}
+{"id": "lb:32738ec7a-32ed6af69", "verdict": "reject", "reason": "political news"}
+{"id": "lb:32aeb18c7-32f492356", "verdict": "reject", "reason": "political news"}
+{"id": "8s:06ba33c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ec8ea8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a0d7c7", "verdict": "ok", "en": ["It is too little.", "That is too little."]}
+{"id": "8s:13468e5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85d4316", "verdict": "ok", "en": ["They want to earn money.", "They want to make money."]}
+{"id": "8s:cce2e41", "verdict": "ok", "en": ["Ericsson is making money again.", "Ericsson makes money again.", "Ericsson is earning money again."]}
+{"id": "lb:b1cc5e9ac-b1a579334", "verdict": "ok", "en": ["In a way it is nice.", "In a way, it feels good."]}
+{"id": "lb:1056b082-10db2ab5", "verdict": "ok", "en": ["I am friends with Elise in a way.", "In a way, I am friends with Elise."]}
+{"id": "lb:3292bfba1-32410f430", "verdict": "reject", "reason": "grammar: demonstrative (det sättet)"}
+{"id": "8s:f9b46f2", "verdict": "ok", "en": ["People talk differently.", "People speak differently."]}
+{"id": "8s:0695701", "verdict": "ok", "en": ["They still think differently.", "They still disagree."]}
+{"id": "8s:1641521", "verdict": "ok", "en": ["They think completely differently.", "They disagree completely."]}
+{"id": "8s:0a4f2a1", "verdict": "ok", "en": ["The USA is among them.", "The US is among them."]}
+{"id": "lb:32fca9730-32e262e63", "verdict": "ok", "en": ["Volvo, among others, gets problems.", "Volvo, among others, is getting problems."]}
+{"id": "8s:0a87af3", "verdict": "ok", "en": ["Among other things, she meets Lennart.", "Among other things, she is meeting Lennart."]}
+{"id": "8s:064e543", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "lb:8a3cf0bab-8aa994ab9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b8c663", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "8s:0a28b8f", "verdict": "ok", "en": ["It is five programs.", "There are five programs.", "It is five programmes."]}
+{"id": "lb:32b1b2315-32547abdb", "verdict": "ok", "en": ["Five matches are left to play.", "Five games are left to play."]}
+{"id": "8s:96c6b4a", "verdict": "ok", "en": ["He is five years old.", "He is five."]}
+{"id": "lb:2a26e907-2ac1821c", "verdict": "ok", "en": ["We are coming back, Grandpa promises.", "We will come back, Grandpa promises.", "We are coming back, Grandfather promises."]}
+{"id": "lb:2a892cc5-2ad371a5", "verdict": "reject", "reason": "Swedish not to imitate: unpunctuated exclamation"}
+{"id": "lb:2aa1abf9-2a87e47b", "verdict": "ok", "en": ["Grandpa does not think so either.", "Grandpa does not believe that either.", "Grandfather does not think so either."]}
+{"id": "lb:2a278695-2add448a", "verdict": "ok", "en": ["Allan needs friends."]}
+{"id": "lb:2a68d80a-2a3d2438", "verdict": "ok", "en": ["They love people."]}
+{"id": "lb:2abfe25f-2ab76a9a", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:163bc8f", "verdict": "ok", "en": ["Mexico has problems."]}
+{"id": "lb:b15813b43-b1cf5f634", "verdict": "ok", "en": ["We are friends."]}
+{"id": "8s:7b3c542", "verdict": "reject", "reason": "needs context: sports ranking"}
+{"id": "lb:10646f1f-102aa1e1", "verdict": "ok", "en": ["Now I have problems.", "Now I have got problems."]}
+{"id": "8s:7b5630a", "verdict": "ok", "en": ["They become friends.", "They are becoming friends."]}
+{"id": "lb:10ef1595-105538bf", "verdict": "ok", "en": ["Does he go to the school?", "Does he attend the school?"]}
+{"id": "8s:7e722dc", "verdict": "ok", "en": ["More people get through school.", "More people manage school."]}
+{"id": "lb:2a270a7f-2a679aeb", "verdict": "ok", "en": ["He shouts twice.", "He calls twice.", "He shouts two times."]}
+{"id": "lb:2a326e04-2a07aa9a", "verdict": "ok", "en": ["There are other girls."]}
+{"id": "lb:2a4e26c6-2a881f3f", "verdict": "ok", "en": ["After school, Alva comes.", "Alva comes after school."]}
+{"id": "8s:85035f3", "verdict": "ok", "en": ["People get sick.", "People are getting sick.", "People become ill."]}
+{"id": "lb:2a6098b3-2a447361", "verdict": "ok", "en": ["I have to work, you know.", "I have to work, after all.", "I must work, after all."]}
+{"id": "lb:2a6e27d6-2a81b3fc", "verdict": "ok", "en": ["It is Grandma Karolina.", "That is Grandma Karolina."]}
+{"id": "8s:88010d9", "verdict": "ok", "en": ["People get sick.", "People are getting sick.", "People become ill."]}
+{"id": "lb:2a703102-2a4a3de5", "verdict": "ok", "en": ["The next day school starts.", "School starts the next day."]}
+{"id": "lb:2a8ef348-2a8cd3e5", "verdict": "ok", "en": ["Some guys start laughing.", "Some guys start to laugh.", "Some boys start laughing."]}
+{"id": "8s:96d24cb", "verdict": "ok", "en": ["People say that.", "People say it.", "People say so."]}
+{"id": "lb:2ad3b133-2abf3d7a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cce440d", "verdict": "ok", "en": ["People are sad."]}
+{"id": "lb:323ab5f45-3266cdea2", "verdict": "ok", "en": ["There can be problems.", "There may be problems.", "It can become a problem."]}
+{"id": "lb:32bd1ee1a-32c306984", "verdict": "reject", "reason": "specific name a learner cannot place"}
+{"id": "lb:32dc4eccb-32120d11c", "verdict": "ok", "en": ["The man is not allowed to stay.", "The man may not stay."]}
+{"id": "8s:f3e0735", "verdict": "reject", "reason": "needs context: sports ranking"}
+{"id": "lb:b10432f9e-b1b1f1465", "verdict": "ok", "en": ["Is that so, Grandma?", "Is it so, Grandma?"]}
+{"id": "8s:f936d17", "verdict": "ok", "en": ["He has problems.", "He has got problems."]}
+{"id": "lb:b10af7765-b147ea10d", "verdict": "ok", "en": ["They are friends, after all.", "They are friends, you know."]}
+{"id": "8s:f9914df", "verdict": "ok", "en": ["They become friends.", "They are becoming friends."]}
+{"id": "lb:b114d914b-b12853f57", "verdict": "ok", "en": ["Grandma is waiting.", "Grandma waits.", "Grandmother is waiting."]}
+{"id": "8s:f992564", "verdict": "ok", "en": ["People stay home.", "People stay at home.", "People are staying home."]}
+{"id": "lb:b124d40bd-b1d67a24b", "verdict": "ok", "en": ["They are already friends."]}
+{"id": "8s:f9c4c71", "verdict": "ok", "en": ["People are angry."]}
+{"id": "lb:b15336674-b17b9ceb8", "verdict": "ok", "en": ["The man laughs.", "The man is laughing."]}
+{"id": "lb:b15529724-b176bcd5f", "verdict": "ok", "en": ["Anton looks at Grandma.", "Anton is looking at Grandma."]}
+{"id": "8s:0346875", "verdict": "ok", "en": ["People must get help.", "People have to get help."]}
+{"id": "lb:b17614920-b1576b8aa", "verdict": "ok", "en": ["She looks at Grandma.", "She is looking at Grandma."]}
+{"id": "8s:0355081", "verdict": "ok", "en": ["Per Engström is a police officer.", "Per Engström is a policeman."]}
+{"id": "lb:b1bf6d60a-b145ca4c7", "verdict": "ok", "en": ["Does Mom know about it?", "Does Mum know about it?", "Does Mom know about that?"]}
+{"id": "lb:b1de5403b-b169b21cb", "verdict": "ok", "en": ["Are we friends again?"]}
+{"id": "8s:037dbc9", "verdict": "ok", "en": ["There are no cars.", "There are not any cars."]}
+{"id": "lb:b1e810e9c-b11450a60", "verdict": "ok", "en": ["People talk so much.", "People are talking so much."]}
+{"id": "8s:0381c54", "verdict": "ok", "en": ["They work for him.", "They are working for him."]}
+{"id": "lb:b1ea943fb-b1cdca26b", "verdict": "ok", "en": ["Grandma knows him, you know.", "Grandma knows him, after all."]}
+{"id": "8s:03c558b", "verdict": "reject", "reason": "needs context"}

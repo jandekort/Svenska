@@ -1,0 +1,130 @@
+{"id": "lb:1026c662-109e4517", "verdict": "ok", "en": ["Oliver keeps talking.", "Oliver goes on talking.", "Oliver keeps on talking."]}
+{"id": "lb:109e71c4-10f0829b", "verdict": "ok", "en": ["Do you never talk?", "Do you never speak?"]}
+{"id": "lb:b10c42890-b16c4abf4", "verdict": "ok", "en": ["We must talk.", "We have to talk.", "We need to talk."]}
+{"id": "8s:063fb6f", "verdict": "ok", "en": ["I understand why."]}
+{"id": "lb:106d56b3-10c1f62b", "verdict": "ok", "en": ["Milo does not understand."]}
+{"id": "lb:106f8413-107a4eb7", "verdict": "ok", "en": ["Only Maria understands."]}
+{"id": "8s:030da2c", "verdict": "ok", "en": ["He comes from France.", "He is from France."]}
+{"id": "8s:032ed04", "verdict": "ok", "en": ["They come from China.", "They are from China."]}
+{"id": "8s:0683aac", "verdict": "ok", "en": ["He is from Iceland."]}
+{"id": "lb:2a51454a-2a00409d", "verdict": "ok", "en": ["They say yes!", "They are saying yes!"]}
+{"id": "8s:4cfe972", "verdict": "ok", "en": ["Yes, we can."]}
+{"id": "8s:7b94719", "verdict": "ok", "en": ["Sam says yes.", "Sam is saying yes."]}
+{"id": "8s:0ae5d44", "verdict": "ok", "en": ["Turkey says no.", "Turkey is saying no."]}
+{"id": "8s:7b4ee7e", "verdict": "ok", "en": ["Many get a no.", "Many people get a no.", "Many are told no."]}
+{"id": "8s:7b5f86c", "verdict": "ok", "en": ["They get a no.", "They are told no."]}
+{"id": "8s:0310f05", "verdict": "ok", "en": ["He is feeling well again.", "He feels well again.", "He is well again."]}
+{"id": "lb:10c8aa9f-10bbae19", "verdict": "ok", "en": ["It is me again.", "It is I again."]}
+{"id": "8s:0af81fd", "verdict": "ok", "en": ["They will talk again.", "They are going to talk again."]}
+{"id": "8s:0609a88", "verdict": "ok", "en": ["I become happy.", "I get happy.", "I am getting happy."]}
+{"id": "lb:2a2ffb97-2ae72fbe", "verdict": "ok", "en": ["He is happy.", "He is glad."]}
+{"id": "8s:4c1012b", "verdict": "ok", "en": ["I am happy.", "I am glad."]}
+{"id": "8s:06ea66f", "verdict": "ok", "en": ["She is sad."]}
+{"id": "lb:10b12213-10ba579a", "verdict": "ok", "en": ["Maria sounds sad."]}
+{"id": "lb:10b9e12b-10bc863a", "verdict": "ok", "en": ["He sounds sad."]}
+{"id": "8s:0627ace", "verdict": "ok", "en": ["It never gets finished.", "It will never be finished.", "It is never finished."]}
+{"id": "lb:2a48c59c-2a685c5e", "verdict": "ok", "en": ["You never need to come!", "You never have to come!"]}
+{"id": "8s:7e57a0f", "verdict": "ok", "en": ["Time does not stop.", "The time does not stop."]}
+{"id": "8s:7e9591b", "verdict": "ok", "en": ["It takes time."]}
+{"id": "lb:2a720e95-2a68e3a2", "verdict": "ok", "en": ["Meanwhile, time passes.", "In the meantime, time passes.", "Meanwhile, time goes by."]}
+{"id": "8s:03f6fac", "verdict": "ok", "en": ["I like that.", "I like it."]}
+{"id": "8s:0603539", "verdict": "ok", "en": ["Many like it.", "Many people like it.", "Many people like that."]}
+{"id": "8s:1326924", "verdict": "ok", "en": ["Many like that.", "Many people like that.", "Many people like it."]}
+{"id": "lb:10518f12-105afe23", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a471dd4-2a5db73b", "verdict": "ok", "en": ["Love follows.", "Love follows behind.", "Love is following."]}
+{"id": "lb:2ac669be-2a1a1502", "verdict": "ok", "en": ["Love thinks it over.", "Love thinks about it.", "Love reflects."]}
+{"id": "lb:2a3f8c24-2a80fee0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0af08a0", "verdict": "reject", "reason": "ambiguous: handlar (shop or act), needs context"}
+{"id": "lb:2ab2b57f-2a48ef08", "verdict": "ok", "en": ["You will get it later.", "You get it later."]}
+{"id": "lb:15136646-1541caba", "verdict": "ok", "en": ["Are you well?", "Are you feeling well?", "Are you all right?"]}
+{"id": "8s:162c26b", "verdict": "ok", "en": ["Everyone is well.", "Everyone is feeling well.", "Everybody is well."]}
+{"id": "lb:102e46b4-106504c9", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:10d1b391-108d3841", "verdict": "ok", "en": ["They know Elias."]}
+{"id": "lb:2ad79da7-2a11a85f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2af2deae-2aeccdf2", "verdict": "ok", "en": ["I am coming soon.", "I will come soon.", "I will be there soon."]}
+{"id": "lb:10d53fee-103d3184", "verdict": "ok", "en": ["I am coming out soon.", "I will come out soon."]}
+{"id": "lb:b14147b1a-b15d203ed", "verdict": "ok", "en": ["He is here soon!", "He will be here soon!"]}
+{"id": "lb:10523470-109ed78b", "verdict": "ok", "en": ["It is nice.", "It is beautiful.", "It is fine."]}
+{"id": "lb:2a59aa30-2ae2343c", "verdict": "ok", "en": ["Jonas is nice.", "Jonas is fine."]}
+{"id": "lb:2a8a3282-2ae13b2d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15fc3bab-15370d22", "verdict": "ok", "en": ["I am alone.", "I am lonely."]}
+{"id": "lb:2a1342e3-2a131639", "verdict": "ok", "en": ["He is alone.", "He is lonely."]}
+{"id": "lb:155edb00-1539c9a9", "verdict": "ok", "en": ["I am home alone.", "I am alone at home."]}
+{"id": "8s:7bbe09a", "verdict": "ok", "en": ["She is well.", "She is feeling well.", "She feels well."]}
+{"id": "8s:0ab7ed9", "verdict": "ok", "en": ["We need each other.", "We need one another."]}
+{"id": "lb:1006b8c2-10c7b836", "verdict": "ok", "en": ["We look at each other.", "We are looking at each other."]}
+{"id": "lb:10098e1a-10aaefa2", "verdict": "ok", "en": ["Nadina and Tessa know each other, after all.", "Nadina and Tessa do know each other.", "Nadina and Tessa know each other, you know."]}
+{"id": "8s:855004a", "verdict": "ok", "en": ["The group is called Akira.", "The group is named Akira."]}
+{"id": "8s:039a720", "verdict": "ok", "en": ["Now the group is ready.", "Now the group is finished.", "The group is ready now."]}
+{"id": "8s:13432ad", "verdict": "reject", "reason": "news: armed group"}
+{"id": "lb:b16abaddd-b1529e325", "verdict": "ok", "en": ["I must speak.", "I have to speak.", "I must talk."]}
+{"id": "lb:b1b1187af-b1c22c969", "verdict": "ok", "en": ["I want to speak.", "I want to talk."]}
+{"id": "lb:b1dae1a39-b1cc7448e", "verdict": "ok", "en": ["I will speak with Eva.", "I am going to talk to Eva.", "I will talk to Eva."]}
+{"id": "lb:b109c4e77-b127582c2", "verdict": "ok", "en": ["Majsan is kind.", "Majsan is nice."]}
+{"id": "lb:b19c1696c-b1dd62e56", "verdict": "ok", "en": ["He is kind.", "He is nice."]}
+{"id": "lb:2a77eb1d-2a3d7ea1", "verdict": "ok", "en": ["How kind you are!", "How nice you are!"]}
+{"id": "8s:06ab2c6", "verdict": "ok", "en": ["Greece always goes first."]}
+{"id": "lb:2a06d8bf-2a0c8767", "verdict": "ok", "en": ["Uffe always gets that.", "Uffe always gets it."]}
+{"id": "lb:2aec9d62-2a8cd75b", "verdict": "ok", "en": ["He always does that.", "He always does it."]}
+{"id": "8s:13f4dab", "verdict": "ok", "en": ["Is it time now?"]}
+{"id": "lb:b154aab67-b1d9b65f0", "verdict": "ok", "en": ["One day it happens.", "One day it will happen."]}
+{"id": "8s:1331b69", "verdict": "ok", "en": ["It is time to stop.", "It is time to quit."]}
+{"id": "8s:0672cf1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:153c815e-156daeee", "verdict": "ok", "en": ["What shall we do today?", "What are we going to do today?", "What will we do today?"]}
+{"id": "lb:2a3523d4-2ad95939", "verdict": "ok", "en": ["Today she will talk to Love.", "Today she is going to talk to Love.", "Today she will talk with Love."]}
+{"id": "lb:2af50468-2a264771", "verdict": "ok", "en": ["Is she already home?", "Is she already at home?", "Is she home already?"]}
+{"id": "lb:b1254e10c-b1c8ee52d", "verdict": "ok", "en": ["Are you already here?", "Are you here already?"]}
+{"id": "8s:7e4e90f", "verdict": "ok", "en": ["Many already do that.", "Many people already do that.", "Many already do it."]}
+{"id": "8s:03a8797", "verdict": "ok", "en": ["It is about Zara."]}
+{"id": "8s:85b4ce6", "verdict": "ok", "en": ["It is about Russia."]}
+{"id": "8s:46592ea", "verdict": "ok", "en": ["The country is Bosnia."]}
+{"id": "lb:8a797af09-8a0b2e20a", "verdict": "ok", "en": ["The place is called Clab.", "The place is named Clab."]}
+{"id": "8s:85ff742", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:966a0f2", "verdict": "reject", "reason": "news: political, armed group"}
+{"id": "8s:c43ef8b", "verdict": "ok", "en": ["The help is too poor.", "The help is too bad."]}
+{"id": "8s:c4b822e", "verdict": "reject", "reason": "news: armed group"}
+{"id": "lb:8a13dff86-8a908884a", "verdict": "ok", "en": ["Where shall I go?", "Where am I supposed to go?", "Where should I go?"]}
+{"id": "lb:b1071d0b5-b1cba59ce", "verdict": "reject", "reason": "grammar: demonstrative (den tiden)"}
+{"id": "lb:b1defdc70-b177c33d7", "verdict": "ok", "en": ["Where shall we go?", "Where are we supposed to go?", "Where should we go?"]}
+{"id": "8s:0adf31c", "verdict": "ok", "en": ["It can be in the countryside.", "It may be in the countryside.", "It can be in the country."]}
+{"id": "8s:133dc1c", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:135baed", "verdict": "ok", "en": ["The group Queen comes from Great Britain.", "The band Queen comes from Great Britain.", "The group Queen is from Great Britain."]}
+{"id": "8s:13b7914", "verdict": "ok", "en": ["She is from the country Czechia.", "She is from the country of the Czech Republic.", "She is from the country the Czech Republic."]}
+{"id": "lb:32ab22ddd-326c2a7f6", "verdict": "ok", "en": ["The road goes between Borås and Varberg.", "The road runs between Borås and Varberg."]}
+{"id": "8s:16ee0a4", "verdict": "reject", "reason": "news: specific person, violent event"}
+{"id": "lb:8a39dca7c-8a7f96590", "verdict": "ok", "en": ["You must be able to drive the car yourself.", "You have to be able to drive the car yourself."]}
+{"id": "8s:720a2ab", "verdict": "ok", "en": ["Now the help is on the way.", "Now help is on the way.", "Help is on the way now."]}
+{"id": "8s:7bb19e5", "verdict": "ok", "en": ["Everyone gets care at the hospital.", "Everyone gets care in the hospital.", "Everybody gets care at the hospital."]}
+{"id": "8s:7be7e2b", "verdict": "ok", "en": ["It comes from the country South Korea.", "It comes from the country of South Korea."]}
+{"id": "8s:8518b39", "verdict": "ok", "en": ["They come from the country Honduras.", "They come from the country of Honduras."]}
+{"id": "lb:2a4323af-2a18dab2", "verdict": "reject", "reason": "idiom (inte klokt vad), no plain translation"}
+{"id": "8s:858e5a0", "verdict": "ok", "en": ["He comes from the country Iraq.", "He comes from the country of Iraq."]}
+{"id": "8s:88cbca3", "verdict": "ok", "en": ["The group comes from the country Somalia.", "The group comes from the country of Somalia."]}
+{"id": "8s:96caee4", "verdict": "ok", "en": ["They are still at the hospital.", "They are still in the hospital.", "They remain in the hospital."]}
+{"id": "lb:8a94a8d4c-8a540d8b5", "verdict": "ok", "en": ["You do not need to be able to drive the car yourself.", "You do not have to be able to drive the car yourself."]}
+{"id": "8s:ccbee2d", "verdict": "ok", "en": ["The group is from the country Somalia.", "The group is from the country of Somalia."]}
+{"id": "lb:2a3659de-2ad5a4fb", "verdict": "ok", "en": ["Where does time actually go when it passes?", "Where does the time really go when it passes?", "Where does time really go when it passes?"]}
+{"id": "8s:dbceb5f", "verdict": "ok", "en": ["She comes from the country Belarus.", "She comes from the country of Belarus."]}
+{"id": "lb:b17c47508-b12206097", "verdict": "ok", "en": ["You are never at home these days, after all.", "You are never home these days, you know.", "You are never at home nowadays, after all."]}
+{"id": "lb:2a0d0405-2a62b539", "verdict": "ok", "en": ["Why are you never with Filippa these days?", "Why are you never with Filippa nowadays?"]}
+{"id": "lb:2ac3428a-2a0f84db", "verdict": "ok", "en": ["You usually like being in the countryside, after all.", "You usually like to be in the countryside, you know.", "You usually like being in the country, after all."]}
+{"id": "lb:328fde648-32fc8e3f3", "verdict": "ok", "en": ["They are still at the hospital to get care.", "They are still in the hospital to get care.", "They remain in the hospital to receive care."]}
+{"id": "lb:32918f60a-3252d9dde", "verdict": "reject", "reason": "news: political, armed group"}
+{"id": "8s:0adaf9d", "verdict": "ok", "en": ["Now the country cannot do that.", "Now the country cannot do it.", "The country cannot do that now."]}
+{"id": "8s:7e22149", "verdict": "ok", "en": ["The country Malawi is having a very hard time.", "The country of Malawi is having a very hard time.", "The country Malawi has it very hard."]}
+{"id": "8s:13801ca", "verdict": "ok", "en": ["He is sad."]}
+{"id": "8s:163b421", "verdict": "ok", "en": ["I understand that.", "I understand it."]}
+{"id": "8s:16be2a6", "verdict": "ok", "en": ["Many feel bad.", "Many people feel bad.", "Many people are unwell."]}
+{"id": "8s:3e0ab83", "verdict": "ok", "en": ["Others are sad."]}
+{"id": "8s:3e1dd47", "verdict": "ok", "en": ["Many are sad.", "Many people are sad."]}
+{"id": "lb:2a358d9b-2ac3f4bf", "verdict": "ok", "en": ["Are you sad?"]}
+{"id": "8s:4c4cd70", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:4c8eb7f", "verdict": "ok", "en": ["He likes it."]}
+{"id": "8s:4cb8eba", "verdict": "ok", "en": ["I like that one.", "I like it."]}
+{"id": "lb:2a760094-2acbd0a1", "verdict": "ok", "en": ["Allan understands nothing.", "Allan does not understand anything."]}
+{"id": "lb:2a7ec3c6-2a01ffa3", "verdict": "ok", "en": ["I am well.", "I am feeling well.", "I feel well."]}
+{"id": "lb:2a8bb304-2a669feb", "verdict": "ok", "en": ["She sounds happy.", "She sounds glad."]}
+{"id": "lb:2a959ee2-2a54d844", "verdict": "ok", "en": ["How is Hoppsan?", "How is Hoppsan feeling?", "How is Hoppsan doing?"]}
+{"id": "8s:7e85312", "verdict": "ok", "en": ["They are sad."]}
+{"id": "lb:2ac68947-2a5ee846", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:857a4ca", "verdict": "reject", "reason": "brand name a learner cannot place"}

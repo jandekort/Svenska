@@ -1,0 +1,130 @@
+{"id": "lb:2a1f1c32-2a51dd98", "verdict": "ok", "en": ["Mom sounds tired.", "Mum sounds tired.", "Mother sounds tired."]}
+{"id": "8s:7b3fea4", "verdict": "ok", "en": ["They are tired."]}
+{"id": "lb:2afcfa66-2a03d5ed", "verdict": "ok", "en": ["Are you tired?"]}
+{"id": "8s:16e7e4e", "verdict": "ok", "en": ["The work is difficult.", "The work is hard."]}
+{"id": "lb:8af2013e9-8a81ea71f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:3297e7275-32b873925", "verdict": "reject", "reason": "grammar: demonstrative 'det arbetet'; needs context"}
+{"id": "lb:b1993f264-b181d4367", "verdict": "ok", "en": ["What does Grandpa want now?", "What does Grandfather want now?"]}
+{"id": "lb:b1f8d1710-b12c80fb9", "verdict": "ok", "en": ["What is Grandpa going to do now?", "What will Grandpa do now?", "What is Grandfather going to do now?"]}
+{"id": "lb:b14b22959-b17566de8", "verdict": "ok", "en": ["You know how Grandpa is.", "You know what Grandpa is like.", "You know how Grandfather is."]}
+{"id": "8s:729fd1f", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:0a5b1b7", "verdict": "ok", "en": ["It cannot be sold.", "It is not possible to sell it."]}
+{"id": "8s:3ec351b", "verdict": "reject", "reason": "specific organisation; unclear 'dem'"}
+{"id": "8s:f97df9d", "verdict": "ok", "en": ["The man knows the girl."]}
+{"id": "8s:0af26bc", "verdict": "ok", "en": ["The girl comes from Ohio.", "The girl is from Ohio."]}
+{"id": "lb:b1b00a761-b15593721", "verdict": "ok", "en": ["After him comes a girl.", "A girl comes after him."]}
+{"id": "8s:96e9544", "verdict": "ok", "en": ["She helps the boy.", "She is helping the boy."]}
+{"id": "8s:cca6f26", "verdict": "ok", "en": ["The boy is called Dante.", "The boy is named Dante.", "The boy's name is Dante."]}
+{"id": "8s:0a0a82b", "verdict": "ok", "en": ["The school is for boys."]}
+{"id": "8s:0657391", "verdict": "ok", "en": ["Johan-Emil Bagar is a doctor."]}
+{"id": "8s:cc15878", "verdict": "ok", "en": ["The doctor is from Spain."]}
+{"id": "8s:dbf5028", "verdict": "ok", "en": ["Doctors have a high salary.", "Doctors have high salaries.", "Doctors have high pay."]}
+{"id": "8s:16794be", "verdict": "ok", "en": ["They work without pay.", "They are working without pay.", "They work without a salary."]}
+{"id": "8s:0a0c8d4", "verdict": "reject", "reason": "political opinion from news"}
+{"id": "lb:8a8dddc6f-8a9455447", "verdict": "ok", "en": ["Håkan Nesser is an author.", "Håkan Nesser is a writer."]}
+{"id": "lb:b1c2acba9-b1ed44d33", "verdict": "ok", "en": ["Maybe you should become an author.", "Perhaps you should become an author.", "Maybe you should become a writer."]}
+{"id": "8s:7b5df91", "verdict": "ok", "en": ["Now she is also an author.", "Now she is an author too.", "Now she is also a writer."]}
+{"id": "8s:8501357", "verdict": "ok", "en": ["People are off work.", "People have time off."]}
+{"id": "lb:b100b5593-b1f0dd1dd", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:7e6956e", "verdict": "ok", "en": ["Many will be off work.", "Many are going to be off work."]}
+{"id": "8s:7e08d14", "verdict": "reject", "reason": "specific institution a learner cannot place"}
+{"id": "8s:f91ad81", "verdict": "ok", "en": ["What is a home?"]}
+{"id": "lb:2aabcd04-2a82526b", "verdict": "reject", "reason": "elliptical colloquial construction, not to imitate"}
+{"id": "lb:8a248e90a-8af8c3db5", "verdict": "ok", "en": ["Are you going to study?", "Will you study?"]}
+{"id": "8s:db0c643", "verdict": "ok", "en": ["She wants to study."]}
+{"id": "8s:cc2e644", "verdict": "ok", "en": ["Axel Hallberg is going to start studying.", "Axel Hallberg will start studying.", "Axel Hallberg is going to begin studying."]}
+{"id": "8s:0678b18", "verdict": "reject", "reason": "Swedish not to imitate ('tycker inte samma')"}
+{"id": "lb:10127bd3-10b7d2a2", "verdict": "reject", "reason": "answer to an unseen question; nonstandard spelling 'mej'"}
+{"id": "lb:8a14da229-8a266c47c", "verdict": "reject", "reason": "misanalysed name ('Samme'); specific person"}
+{"id": "8s:dbda30a", "verdict": "ok", "en": ["Many are without a job.", "Many are without jobs.", "Many people are without a job."]}
+{"id": "lb:b1cd0f861-b1827e09a", "verdict": "ok", "en": ["How will I manage without him?", "How am I going to manage without him?"]}
+{"id": "lb:8aa4c5ea7-8a884ea7f", "verdict": "reject", "reason": "needs context: headline-like, 'söker' ambiguous"}
+{"id": "8s:85301f8", "verdict": "ok", "en": ["He is looking for a job.", "He looks for a job.", "He is looking for work."]}
+{"id": "lb:b1ab7b2a1-b11f8940f", "verdict": "reject", "reason": "untaught word 'hundpatruller'"}
+{"id": "lb:3232971d1-32d76cbae", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:b11861f79-b1e35f227", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:0370723", "verdict": "ok", "en": ["It also applies to young people.", "That also applies to young people."]}
+{"id": "lb:10cf7b82-10acca7e", "verdict": "ok", "en": ["We have lots to talk about.", "We have a lot to talk about."]}
+{"id": "lb:1008c7da-1098857e", "verdict": "ok", "en": ["There are lots of other places to sit.", "There are a lot of other places to sit.", "There are plenty of other places to sit."]}
+{"id": "8s:1662946", "verdict": "ok", "en": ["Lots of people need help.", "A lot of people need help."]}
+{"id": "lb:10a1f178-10e9368e", "verdict": "ok", "en": ["Now he hangs up.", "Now he is hanging up."]}
+{"id": "lb:10378734-10aa10f7", "verdict": "ok", "en": ["Now we are going to bed.", "Now we go to bed."]}
+{"id": "lb:10f26324-1081e9e6", "verdict": "reject", "reason": "nonstandard spelling 'mej'"}
+{"id": "lb:b1d40f8ac-b15985103", "verdict": "ok", "en": ["She is only six years old.", "She is only six."]}
+{"id": "lb:2a00799a-2a1471c6", "verdict": "ok", "en": ["At six o'clock they come and pick up Love.", "At six o'clock they come and fetch Love.", "At six they come and pick up Love."]}
+{"id": "8s:133db72", "verdict": "ok", "en": ["That is in six years.", "It is in six years."]}
+{"id": "lb:b10b6a44b-b127b9cb2", "verdict": "reject", "reason": "needs context: 'de fyra tusen'"}
+{"id": "8s:03876e1", "verdict": "ok", "en": ["Almost two thousand teams are taking part.", "Nearly two thousand teams are taking part.", "Almost two thousand teams are participating."]}
+{"id": "8s:0a03999", "verdict": "ok", "en": ["They are almost a thousand years old.", "They are nearly a thousand years old."]}
+{"id": "lb:b1a6cc1a9-b1a9552a9", "verdict": "ok", "en": ["It is only ten o'clock.", "It is only ten."]}
+{"id": "8s:133fa41", "verdict": "ok", "en": ["Ahmed is ten years old.", "Ahmed is ten."]}
+{"id": "8s:7ba89c9", "verdict": "ok", "en": ["There will be ten people.", "That makes ten people."]}
+{"id": "lb:328fe3d8d-32389115f", "verdict": "reject", "reason": "Swedish error: verb missing after 'brukar'"}
+{"id": "8s:13ddb1b", "verdict": "reject", "reason": "needs context: unclear 'En'"}
+{"id": "8s:4753459", "verdict": "ok", "en": ["Stockholm is number four on the list.", "Stockholm is fourth on the list."]}
+{"id": "8s:06b7381", "verdict": "ok", "en": ["Many are young."]}
+{"id": "8s:036b659", "verdict": "ok", "en": ["He is also young.", "He is young too."]}
+{"id": "lb:8af41813b-8a99deb65", "verdict": "reject", "reason": "grammar: demonstrative 'den tiden'; needs context"}
+{"id": "lb:327594214-324ed3380", "verdict": "reject", "reason": "grammar: definite plural 'lagen'"}
+{"id": "lb:325258bfa-32f03594e", "verdict": "reject", "reason": "grammar: definite plural 'lagen'"}
+{"id": "lb:10a0ddcd-107c3eda", "verdict": "ok", "en": ["We can take a break."]}
+{"id": "8s:85c652e", "verdict": "ok", "en": ["There will be a break.", "There is going to be a break."]}
+{"id": "8s:0313bde", "verdict": "ok", "en": ["Many are happy about the break.", "Many are glad about the break.", "Many people are happy about the break."]}
+{"id": "lb:8a9681bc6-8a31141db", "verdict": "reject", "reason": "unknown abbreviation 'DVT'"}
+{"id": "8s:0a3fe54", "verdict": "ok", "en": ["She keeps everything open.", "She is keeping everything open."]}
+{"id": "8s:7ee405e", "verdict": "ok", "en": ["Now the road is open.", "The road is open now."]}
+{"id": "8s:9626e82", "verdict": "ok", "en": ["There is a crisis.", "It is a crisis."]}
+{"id": "lb:8afd8fa65-8a9f96d6c", "verdict": "ok", "en": ["What is a crisis?"]}
+{"id": "8s:06dc90a", "verdict": "ok", "en": ["It is a crisis.", "That is a crisis."]}
+{"id": "lb:10c15d17-10e8b06e", "verdict": "ok", "en": ["Who lives where?"]}
+{"id": "lb:2a3266d0-2a82e23b", "verdict": "ok", "en": ["Where do you live?"]}
+{"id": "lb:107e8d9a-10389785", "verdict": "ok", "en": ["Where does he actually live?", "Where does he really live?"]}
+{"id": "8s:85118f0", "verdict": "ok", "en": ["People are tired."]}
+{"id": "lb:1033bd7e-100344fb", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "lb:10b20086-103358a5", "verdict": "ok", "en": ["Where does Milo actually live?", "Where does Milo really live?"]}
+{"id": "lb:b128c9445-b19e1fb34", "verdict": "ok", "en": ["Does anyone live here?", "Does anybody live here?", "Does someone live here?"]}
+{"id": "8s:0aa0502", "verdict": "ok", "en": ["They can live there.", "They can stay there."]}
+{"id": "lb:b1af4a9f0-b1c7592fb", "verdict": "ok", "en": ["Maybe it lives here.", "Perhaps it lives here."]}
+{"id": "8s:0aa2355", "verdict": "ok", "en": ["The boy is two years old.", "The boy is two."]}
+{"id": "lb:1098756d-10424e26", "verdict": "ok", "en": ["You can live with us.", "You can stay with us."]}
+{"id": "8s:0ab2f53", "verdict": "ok", "en": ["The boy is three years old.", "The boy is three."]}
+{"id": "lb:2a1ef6e0-2acc1944", "verdict": "ok", "en": ["We cannot live here!", "We cannot stay here!"]}
+{"id": "8s:0afbcaf", "verdict": "ok", "en": ["There is still a crisis.", "It is still a crisis."]}
+{"id": "lb:2a5ae513-2aeb8270", "verdict": "ok", "en": ["You cannot live there!", "One cannot live there!"]}
+{"id": "lb:2a94ca35-2a026c06", "verdict": "ok", "en": ["I live right over here.", "I live just over here."]}
+{"id": "8s:1655c27", "verdict": "ok", "en": ["I get so tired.", "I am getting so tired.", "I become so tired."]}
+{"id": "lb:2ac30f29-2aef0018", "verdict": "ok", "en": ["She cannot live here!", "She cannot stay here!"]}
+{"id": "lb:2ac3c758-2a3240c2", "verdict": "ok", "en": ["I do not want to live here!"]}
+{"id": "8s:47003b8", "verdict": "ok", "en": ["The crisis is not over.", "The crisis has not ended."]}
+{"id": "8s:4cbb7ad", "verdict": "ok", "en": ["No one wants to live there.", "Nobody wants to live there."]}
+{"id": "8s:7b508a7", "verdict": "ok", "en": ["Larry lives here too.", "Larry also lives here."]}
+{"id": "8s:7bb31f3", "verdict": "ok", "en": ["No one is allowed to live there.", "Nobody is allowed to live there.", "No one may live there."]}
+{"id": "lb:b1db59483-b1b248e2a", "verdict": "ok", "en": ["That is where we live.", "It is there that we live."]}
+{"id": "8s:7be3a37", "verdict": "ok", "en": ["They are also boys.", "They are boys too."]}
+{"id": "8s:7bebbb4", "verdict": "reject", "reason": "needs context: unclear 'dem', 'söka' ambiguous"}
+{"id": "8s:7e1e561", "verdict": "ok", "en": ["Ann-Marie Piejko lives there."]}
+{"id": "8s:7e261a2", "verdict": "ok", "en": ["They look tired."]}
+{"id": "lb:10e7bb0f-104cb402", "verdict": "ok", "en": ["This is where we are going to live.", "This is where we will live."]}
+{"id": "8s:7eb8ee0", "verdict": "ok", "en": ["They live in the countryside.", "They live in the country."]}
+{"id": "8s:7eceee3", "verdict": "ok", "en": ["There are ten groups.", "It is ten groups."]}
+{"id": "lb:2ac81a0d-2a66858e", "verdict": "ok", "en": ["Mom and Martin want to live together.", "Mum and Martin want to live together."]}
+{"id": "lb:2aef386d-2a8db7ad", "verdict": "ok", "en": ["How will they be able to live here?", "How are they going to be able to live here?"]}
+{"id": "8s:8534d09", "verdict": "ok", "en": ["The girl is just as old.", "The girl is the same age."]}
+{"id": "lb:32255ed98-32c517f98", "verdict": "ok", "en": ["The girl is only four years old."]}
+{"id": "lb:323ad283d-3277b68fc", "verdict": "ok", "en": ["The school should be open to everyone.", "The school should be open for everyone.", "The school should be open to all."]}
+{"id": "8s:96700be", "verdict": "ok", "en": ["The boy is in hospital.", "The boy is in the hospital."]}
+{"id": "8s:968488e", "verdict": "ok", "en": ["She lives on Gotland."]}
+{"id": "lb:8a62f8b31-8ab75208b", "verdict": "ok", "en": ["Ingrid is also going to live at the school.", "Ingrid will also live at the school.", "Ingrid is going to live at the school too."]}
+{"id": "8s:cc7958d", "verdict": "reject", "reason": "Swedish error: article missing"}
+{"id": "lb:b14154c03-b1d719e9e", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:db23106", "verdict": "ok", "en": ["Many are off work then.", "Many people are off work then."]}
+{"id": "8s:db87291", "verdict": "ok", "en": ["The crisis is not over."]}
+{"id": "lb:b162170d3-b17c85b6e", "verdict": "reject", "reason": "needs context: idiom with unclear 'det'"}
+{"id": "lb:b1df4c888-b195a76e3", "verdict": "ok", "en": ["There may be people living there.", "People might live there.", "There could be people living there."]}
+{"id": "8s:f0fc1a9", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f98d45f", "verdict": "ok", "en": ["I have the same problem."]}
+{"id": "lb:32c1609eb-32f475c00", "verdict": "ok", "en": ["Sweden has seven matches left to play.", "Sweden has seven games left to play."]}
+{"id": "lb:b1ab6fc53-b1647b161", "verdict": "ok", "en": ["Now we are heading off to visit Grandpa.", "Now we are going off to visit Grandpa.", "Now we are heading off to visit Grandfather."]}
+{"id": "8s:0320d96", "verdict": "ok", "en": ["It is about the boy Clint."]}
+{"id": "8s:035665d", "verdict": "ok", "en": ["I am off work.", "I have time off from work.", "I am free from work."]}
+{"id": "lb:104f37f6-109d5203", "verdict": "ok", "en": ["At four o'clock I have to go to bed.", "At four o'clock I must go to bed.", "At four I have to go to bed."]}

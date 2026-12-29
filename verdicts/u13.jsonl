@@ -1,0 +1,130 @@
+{"id": "lb:2abc501d-2a801bce", "verdict": "ok", "en": ["There are no shops here!", "There are no stores here!"]}
+{"id": "8s:dba4100", "verdict": "ok", "en": ["I am going to the shop.", "I go to the shop.", "I am going to the store."]}
+{"id": "8s:8565f18", "verdict": "ok", "en": ["There are lots of shops there.", "There are lots of stores there."]}
+{"id": "lb:10306545-10614dab", "verdict": "ok", "en": ["You know how parents are."]}
+{"id": "lb:8ae7394f4-8adfdafdc", "verdict": "ok", "en": ["Children and parents have the right to meet each other.", "Children and parents have a right to see each other."]}
+{"id": "lb:8ad02fccd-8a6a297e3", "verdict": "reject", "reason": "not something to imitate: awkward construction"}
+{"id": "8s:f388389", "verdict": "ok", "en": ["He is a teacher."]}
+{"id": "8s:7b1584f", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:a45cb4d", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0a59a9b", "verdict": "ok", "en": ["He is a pupil at the school.", "He is a student at the school."]}
+{"id": "8s:7eec857", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:f39d3ea", "verdict": "ok", "en": ["No pupils shall be left without a teacher.", "No students will be left without a teacher."]}
+{"id": "8s:06ed81c", "verdict": "ok", "en": ["Tove is an actor."]}
+{"id": "8s:7b78689", "verdict": "ok", "en": ["She is an actor.", "She is an actress."]}
+{"id": "8s:030e2c7", "verdict": "ok", "en": ["Now he is an actor.", "He is an actor now."]}
+{"id": "8s:850d32d", "verdict": "ok", "en": ["The sister is called Kate.", "The sister's name is Kate."]}
+{"id": "8s:8578a28", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:0a664ac", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:3e8e9d0", "verdict": "ok", "en": ["The man is a lawyer."]}
+{"id": "8s:7b911cd", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:bed3ed1", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:064f776", "verdict": "ok", "en": ["They are unemployed."]}
+{"id": "8s:4787424", "verdict": "ok", "en": ["She becomes unemployed.", "She is becoming unemployed."]}
+{"id": "8s:f9cfaca", "verdict": "ok", "en": ["Many are unemployed.", "Many people are unemployed."]}
+{"id": "lb:32ad66a2e-32cbd0d4a", "verdict": "ok", "en": ["Markus meets customers.", "Markus is meeting customers."]}
+{"id": "lb:8a95b941e-8a4e8e51e", "verdict": "reject", "reason": "needs context: unclear without the business setting"}
+{"id": "8s:1396bb7", "verdict": "reject", "reason": "not something to imitate: \"den\" for a person, confusing for a learner"}
+{"id": "lb:10feeb87-10db599b", "verdict": "ok", "en": ["I cannot stop hugging her."]}
+{"id": "lb:b1da1b247-b13f25ecf", "verdict": "ok", "en": ["First I hug Malte and then Majsan."]}
+{"id": "lb:b1088bd66-b189b1a11", "verdict": "ok", "en": ["We must tell Grandma.", "We have to tell Grandma.", "We must tell Grandmother."]}
+{"id": "lb:8a60493ad-8ae8b978c", "verdict": "ok", "en": ["Sometimes Grandpa and Grandma are there too.", "Sometimes Grandfather and Grandmother come along too."]}
+{"id": "8s:7e45c02", "verdict": "ok", "en": ["They are graduating from upper secondary school.", "They graduate from upper secondary school.", "They are graduating from high school."]}
+{"id": "8s:960038f", "verdict": "ok", "en": ["She is going to graduate from upper secondary school.", "She will graduate from upper secondary school.", "She is going to graduate from high school."]}
+{"id": "8s:0644a0f", "verdict": "ok", "en": ["Next year they graduate from upper secondary school.", "Next year they will graduate from upper secondary school.", "Next year they graduate from high school."]}
+{"id": "8s:be966da", "verdict": "ok", "en": ["Are the people right?"]}
+{"id": "8s:f91dc4a", "verdict": "ok", "en": ["He is right."]}
+{"id": "lb:2ab87980-2a7e4730", "verdict": "ok", "en": ["Danne may be right.", "Maybe Danne is right.", "Perhaps Danne is right."]}
+{"id": "8s:13c9da5", "verdict": "ok", "en": ["The group does different things.", "The group is doing different things."]}
+{"id": "8s:13d5c14", "verdict": "ok", "en": ["Many do good things.", "Many people do good things."]}
+{"id": "8s:7b14f71", "verdict": "ok", "en": ["The same thing applies to authors.", "The same applies to authors.", "The same thing applies to writers."]}
+{"id": "8s:135f527", "verdict": "reject", "reason": "needs context: news fragment"}
+{"id": "lb:106ee6fa-10464e82", "verdict": "ok", "en": ["There are some things we must arrange.", "There are a few things we have to sort out."]}
+{"id": "lb:10e47120-107a782f", "verdict": "ok", "en": ["If you can arrange it, I will be very happy.", "If you can arrange that, I will be very glad."]}
+{"id": "lb:b13969226-b192f220b", "verdict": "ok", "en": ["Everyone laughs at Staffan.", "Everyone is laughing at Staffan.", "Everybody laughs at Staffan."]}
+{"id": "lb:1599ba29-153d79b4", "verdict": "ok", "en": ["We must do something about it.", "We have to do something about it."]}
+{"id": "lb:b19f6075c-b112a00db", "verdict": "ok", "en": ["Do you have no food for him?", "Do you not have any food for him?"]}
+{"id": "lb:101578d8-102627c9", "verdict": "ok", "en": ["Milo does not answer.", "Milo is not answering.", "Milo does not reply."]}
+{"id": "lb:2a775d5c-2af9b046", "verdict": "ok", "en": ["He does not answer.", "He is not answering.", "He does not reply."]}
+{"id": "lb:b189d4c25-b1c540523", "verdict": "ok", "en": ["I do not answer.", "I am not answering.", "I do not reply."]}
+{"id": "8s:0acda5e", "verdict": "ok", "en": ["We must win.", "We have to win."]}
+{"id": "8s:471b321", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:cc4d830", "verdict": "ok", "en": ["We want to win."]}
+{"id": "lb:2a9da64c-2a86a436", "verdict": "ok", "en": ["Inez lets her out.", "Inez is letting her out."]}
+{"id": "8s:031306c", "verdict": "ok", "en": ["They do not let anyone in.", "They are not letting anyone in."]}
+{"id": "lb:15e707b9-15dad7ca", "verdict": "reject", "reason": "not something to imitate: non-standard spelling \"dej\""}
+{"id": "8s:0609952", "verdict": "ok", "en": ["Researchers work there."]}
+{"id": "8s:03932ba", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:063d91f", "verdict": "reject", "reason": "specific place a learner cannot place"}
+{"id": "8s:06c7507", "verdict": "ok", "en": ["Many lack food.", "Many people lack food."]}
+{"id": "lb:154c2f16-151d8127", "verdict": "reject", "reason": "needs context: ambiguous"}
+{"id": "8s:be2eeb9", "verdict": "ok", "en": ["There will be an election.", "There is going to be an election."]}
+{"id": "8s:c4a5c41", "verdict": "ok", "en": ["The election is finished.", "The election is done."]}
+{"id": "8s:cce3558", "verdict": "ok", "en": ["The election is over."]}
+{"id": "lb:2aca863a-2ab7a7f5", "verdict": "ok", "en": ["Is it possible?", "Is that possible?"]}
+{"id": "lb:b109fb5f0-b105037a0", "verdict": "ok", "en": ["It is possible.", "That is possible."]}
+{"id": "8s:85c93c9", "verdict": "ok", "en": ["Everything is possible!", "Anything is possible!"]}
+{"id": "lb:102604a9-10af3fe3", "verdict": "ok", "en": ["It is wonderful.", "That is wonderful."]}
+{"id": "lb:328aeb294-32828fa89", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b17734a44-b195320b3", "verdict": "ok", "en": ["Is it not wonderful?", "Is that not wonderful?"]}
+{"id": "lb:10372c63-10663932", "verdict": "ok", "en": ["Maybe she is sleeping.", "Perhaps she is sleeping.", "Maybe she is asleep."]}
+{"id": "lb:15b797fd-15dcbadb", "verdict": "ok", "en": ["Shall we sleep?", "Are we going to sleep?"]}
+{"id": "8s:7ebb091", "verdict": "ok", "en": ["How do you sleep?", "How are you sleeping?"]}
+{"id": "8s:db99129", "verdict": "ok", "en": ["The economy is bad."]}
+{"id": "8s:3ea3d88", "verdict": "ok", "en": ["The economy looks good."]}
+{"id": "8s:4c32192", "verdict": "ok", "en": ["The economy is very good."]}
+{"id": "lb:2a6d2012-2a0a18e6", "verdict": "reject", "reason": "needs context: unclear \"där\""}
+{"id": "lb:b127086ad-b19ff3e36", "verdict": "ok", "en": ["Grandma may wake up.", "Grandma can wake up.", "Grandmother may wake up."]}
+{"id": "lb:2a3a765c-2acc0b56", "verdict": "ok", "en": ["She wakes up.", "She is waking up."]}
+{"id": "lb:10fdde90-10362159", "verdict": "ok", "en": ["They will have to do."]}
+{"id": "lb:2acb5104-2a8fbb1e", "verdict": "ok", "en": ["Will it do?", "Can it do?", "Will that do?"]}
+{"id": "lb:108993c4-1099eabe", "verdict": "ok", "en": ["Yes, it will have to do.", "Yes, that will have to do."]}
+{"id": "8s:0a82775", "verdict": "ok", "en": ["The food is ready!"]}
+{"id": "8s:134dda2", "verdict": "ok", "en": ["The food has run out.", "The food is gone.", "There is no food left."]}
+{"id": "lb:b18970517-b1c1015ea", "verdict": "ok", "en": ["Now we sleep.", "Now we are sleeping."]}
+{"id": "lb:b1fbc89c9-b11a1d115", "verdict": "ok", "en": ["I am going to sleep.", "I will sleep."]}
+{"id": "lb:108fd0f4-10f231f9", "verdict": "ok", "en": ["I cannot sleep."]}
+{"id": "lb:10a6cdad-10d2dbd0", "verdict": "ok", "en": ["She is sleeping.", "She sleeps.", "She is asleep."]}
+{"id": "lb:10da73f7-10ff9257", "verdict": "reject", "reason": "needs context: unclear \"där\""}
+{"id": "lb:10e7be67-10eb8e06", "verdict": "ok", "en": ["We are going to sleep there.", "We will sleep there.", "That is where we are going to sleep."]}
+{"id": "lb:10ef4949-10de1637", "verdict": "ok", "en": ["None of us answers.", "None of us answer.", "None of us is answering."]}
+{"id": "8s:0380604", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:2a205064-2a38fffe", "verdict": "ok", "en": ["Jaff wins.", "Jaff is winning."]}
+{"id": "lb:2a2768c0-2a01b9e8", "verdict": "ok", "en": ["Mom and Dad are sleeping.", "Mum and Dad are sleeping.", "Mom and Dad sleep."]}
+{"id": "8s:06017bc", "verdict": "reject", "reason": "needs context: unclear \"en\""}
+{"id": "8s:061e405", "verdict": "ok", "en": ["People cannot sleep."]}
+{"id": "lb:2a431c30-2a001980", "verdict": "ok", "en": ["Nobody answers.", "No one answers.", "Nobody is answering."]}
+{"id": "lb:2a46a620-2a628740", "verdict": "ok", "en": ["I must have food.", "I have to have food.", "I need food."]}
+{"id": "lb:2a4b48d4-2afea98e", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a6c8fa0-2a0417ab", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:1389a4d", "verdict": "ok", "en": ["People get no food.", "People do not get any food."]}
+{"id": "lb:2aa1681d-2a960685", "verdict": "ok", "en": ["Alva cannot answer.", "Alva cannot reply."]}
+{"id": "lb:2aa1c775-2acc3d93", "verdict": "ok", "en": ["Are you sleeping?", "Are you asleep?", "Do you sleep?"]}
+{"id": "8s:1681b4b", "verdict": "ok", "en": ["The election is on Sunday."]}
+{"id": "lb:2aefa9cf-2a0a97b7", "verdict": "ok", "en": ["Dad answers.", "Dad is answering.", "Dad replies."]}
+{"id": "8s:3e6a23e", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "lb:b12f775af-b176bbcce", "verdict": "ok", "en": ["Sepp is just sleeping.", "Sepp is only sleeping."]}
+{"id": "8s:4692ee6", "verdict": "ok", "en": ["There is no food."]}
+{"id": "lb:b132db2b2-b12cb36fc", "verdict": "reject", "reason": "needs context: unclear \"då\""}
+{"id": "8s:4cc181c", "verdict": "ok", "en": ["She wants to win again."]}
+{"id": "lb:b15c36638-b1d3f2644", "verdict": "ok", "en": ["Can you sleep over?", "Can you stay the night?"]}
+{"id": "8s:4cd5392", "verdict": "ok", "en": ["Sweden has a good economy."]}
+{"id": "8s:7b00aa6", "verdict": "ok", "en": ["Many are without food.", "Many people are without food."]}
+{"id": "lb:b187b40b1-b1dcab00a", "verdict": "ok", "en": ["Amanda is not sleeping, Jonathan!", "Amanda is not asleep, Jonathan!"]}
+{"id": "lb:b196a110e-b165020a4", "verdict": "ok", "en": ["When will the food be ready?", "When is the food going to be ready?"]}
+{"id": "lb:b1de84502-b1acb4df8", "verdict": "ok", "en": ["Nothing I do is good enough."]}
+{"id": "8s:7b2506d", "verdict": "ok", "en": ["They can win a lot.", "They can win much."]}
+{"id": "lb:b1e22d7f1-b1e00753b", "verdict": "ok", "en": ["It is not possible.", "That is not possible."]}
+{"id": "lb:b1e893c0e-b1c64e0cf", "verdict": "ok", "en": ["You do not need to answer.", "You do not have to answer.", "You need not reply."]}
+{"id": "8s:7e26df1", "verdict": "ok", "en": ["They usually win the World Cup.", "They usually win the World Championship."]}
+{"id": "lb:b1ff5d242-b13edaabe", "verdict": "ok", "en": ["Why do you not answer?", "Why are you not answering?"]}
+{"id": "8s:7e5b2f5", "verdict": "reject", "reason": "needs context: news follow-up"}
+{"id": "8s:7e99aae", "verdict": "ok", "en": ["The election is almost finished.", "The election is nearly done."]}
+{"id": "lb:108d3004-10fea4bd", "verdict": "ok", "en": ["We are going to sleep at Lisa's.", "We will sleep at Lisa's place."]}
+{"id": "8s:85162b5", "verdict": "ok", "en": ["The election is on Saturday."]}
+{"id": "lb:15bc304f-15354c83", "verdict": "ok", "en": ["What kind of food will it be?", "What food will there be?", "What are we having to eat?"]}
+{"id": "8s:8523fff", "verdict": "ok", "en": ["They show the same thing.", "They are showing the same thing."]}
+{"id": "lb:2a1633b4-2a9a03e4", "verdict": "ok", "en": ["It is always the same thing."]}
+{"id": "8s:8553765", "verdict": "ok", "en": ["Hani has two sisters."]}
+{"id": "lb:2a2f275e-2abfd6d6", "verdict": "ok", "en": ["Love does not answer that.", "Love is not answering that.", "Love does not reply to that."]}
+{"id": "8s:85618e8", "verdict": "ok", "en": ["The same thing applies to people.", "The same applies to people.", "The same thing applies to humans."]}

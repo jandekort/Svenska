@@ -1,0 +1,130 @@
+{"id": "8s:f39b277", "verdict": "reject", "reason": "grammar: definite plural (lagen = the teams)"}
+{"id": "lb:32323ac9f-328ad4a1c", "verdict": "ok", "en": ["On Tuesday Sweden meets Croatia.", "On Tuesday Sweden plays Croatia.", "Sweden meets Croatia on Tuesday."]}
+{"id": "lb:329c95af4-32ba7010a", "verdict": "reject", "reason": "Swedish error"}
+{"id": "8s:96602a5", "verdict": "ok", "en": ["It starts on Wednesday.", "It begins on Wednesday."]}
+{"id": "lb:32e8a9139-32f07026b", "verdict": "ok", "en": ["The team meets France on Wednesday.", "The team plays France on Wednesday."]}
+{"id": "lb:32e828fc2-3246b1026", "verdict": "ok", "en": ["On Wednesday Sweden plays against Iceland.", "On Wednesday Sweden plays Iceland.", "Sweden plays against Iceland on Wednesday."]}
+{"id": "8s:032d47b", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:0a3c208", "verdict": "ok", "en": ["The Olympics end on Sunday.", "The Olympic Games end on Sunday."]}
+{"id": "8s:be56baa", "verdict": "ok", "en": ["On Sunday the World Cup starts.", "The World Cup starts on Sunday.", "On Sunday the World Championship begins."]}
+{"id": "8s:0af7781", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:32eda0bb7-324e3494f", "verdict": "ok", "en": ["Sweden plays against Macedonia next week.", "Sweden is playing against Macedonia next week.", "Sweden plays Macedonia next week."]}
+{"id": "8s:168cb71", "verdict": "reject", "reason": "grammar: definite plural (lagen = the teams)"}
+{"id": "8s:853e399", "verdict": "ok", "en": ["They are in love."]}
+{"id": "lb:b106ba8bd-b11f7d7ab", "verdict": "ok", "en": ["Are you in love?"]}
+{"id": "lb:b1ed9b853-b156bcd66", "verdict": "ok", "en": ["Felix is in love!"]}
+{"id": "8s:03c637d", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:0ab02d0", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:0adb45c", "verdict": "ok", "en": ["It starts on Thursday.", "It begins on Thursday."]}
+{"id": "8s:068dfcc", "verdict": "ok", "en": ["The summer is over.", "Summer is over."]}
+{"id": "lb:2a2f3d7a-2ac48ae5", "verdict": "ok", "en": ["It is over.", "It is finished."]}
+{"id": "lb:1055551e-105ef5f6", "verdict": "ok", "en": ["I am completely exhausted.", "I am completely worn out."]}
+{"id": "lb:2a2dd912-2a41ddc8", "verdict": "ok", "en": ["It is late.", "It is getting late."]}
+{"id": "lb:2aeca5fd-2a3100ed", "verdict": "ok", "en": ["What time is it?", "What is the time?"]}
+{"id": "lb:b1c7caf31-b15160814", "verdict": "ok", "en": ["I look at the clock.", "I am looking at the clock.", "I look at the watch."]}
+{"id": "lb:100cf7c6-10ae4295", "verdict": "ok", "en": ["Hi, who are you?", "Hello, who are you?"]}
+{"id": "8s:7e1a290", "verdict": "ok", "en": ["They say goodbye.", "They are saying goodbye.", "They say bye."]}
+{"id": "lb:b18623c1e-b1335f655", "verdict": "ok", "en": ["Hi, it is me.", "Hello, it is me."]}
+{"id": "lb:2a6a28d7-2a568f47", "verdict": "ok", "en": ["Martina is not just a friend.", "Martina is not only a friend."]}
+{"id": "lb:b10eb6458-b173fa6b6", "verdict": "ok", "en": ["You are friends with Kajsa, after all.", "You are friends with Kajsa, you know."]}
+{"id": "lb:b19080696-b1aaa11ba", "verdict": "ok", "en": ["Everyone wants to be friends with her.", "Everybody wants to be friends with her."]}
+{"id": "8s:858f7ac", "verdict": "ok", "en": ["They do not have time.", "They do not make it in time."]}
+{"id": "lb:b15b385e6-b16a31984", "verdict": "ok", "en": ["I do not have time to think."]}
+{"id": "lb:b1ef63412-b108abdae", "verdict": "ok", "en": ["I do not have time today."]}
+{"id": "8s:06750ce", "verdict": "ok", "en": ["How long do you play?", "How long are you playing?"]}
+{"id": "8s:46559a1", "verdict": "ok", "en": ["Nobody knows how long.", "No one knows how long."]}
+{"id": "8s:c4801d4", "verdict": "ok", "en": ["Many have to wait a long time.", "Many people have to wait a long time.", "Many have to wait long."]}
+{"id": "lb:102dfbd9-107a20f3", "verdict": "ok", "en": ["I give up.", "I am giving up."]}
+{"id": "8s:4c1dce9", "verdict": "reject", "reason": "grammar: indefinite plural (problem)"}
+{"id": "8s:4cdb4c8", "verdict": "ok", "en": ["He does not give up.", "He is not giving up."]}
+{"id": "lb:b120deaa4-b14b47837", "verdict": "ok", "en": ["She is completely gone."]}
+{"id": "lb:8a58fd0b5-8a732d268", "verdict": "reject", "reason": "unnatural Swedish, not to imitate"}
+{"id": "lb:15d3bcca-15248d11", "verdict": "ok", "en": ["I never forget."]}
+{"id": "8s:46ba30c", "verdict": "ok", "en": ["We never forget that.", "We will never forget that."]}
+{"id": "8s:7b2acfc", "verdict": "ok", "en": ["We must never forget.", "We may never forget."]}
+{"id": "8s:9685a3b", "verdict": "ok", "en": ["There is a proposal.", "There is a suggestion."]}
+{"id": "8s:db2fe7f", "verdict": "ok", "en": ["She has a proposal.", "She has a suggestion."]}
+{"id": "8s:06a2177", "verdict": "ok", "en": ["There is no other proposal.", "There is no other suggestion."]}
+{"id": "8s:0a6f3c9", "verdict": "ok", "en": ["It is old.", "That is old."]}
+{"id": "8s:0a98a78", "verdict": "ok", "en": ["Everyone is old.", "All are old.", "Everybody is old."]}
+{"id": "8s:7b6dc05", "verdict": "ok", "en": ["Many are old.", "Many people are old."]}
+{"id": "8s:06e2b4e", "verdict": "ok", "en": ["It is a problem.", "That is a problem."]}
+{"id": "8s:7eac430", "verdict": "ok", "en": ["The problem continues.", "The problem is continuing."]}
+{"id": "lb:b14402167-b1b25af0d", "verdict": "reject", "reason": "exclamation with question word order, needs context"}
+{"id": "lb:2a0031fd-2af8dde8", "verdict": "reject", "reason": "typography: word in capitals"}
+{"id": "lb:2a508287-2ad9b7cc", "verdict": "ok", "en": ["Finally she is done.", "Finally she is ready.", "At last she is finished."]}
+{"id": "8s:16a809a", "verdict": "ok", "en": ["It is completely clear.", "That is completely clear."]}
+{"id": "8s:7b941c7", "verdict": "ok", "en": ["We are completely exhausted.", "We are completely worn out."]}
+{"id": "8s:9606316", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:06a1070", "verdict": "ok", "en": ["They fall asleep late."]}
+{"id": "lb:2ae3245a-2a335dfc", "verdict": "ok", "en": ["Then they fall asleep."]}
+{"id": "lb:2a9abecd-2a1e2931", "verdict": "ok", "en": ["Inez falls asleep.", "Inez is falling asleep."]}
+{"id": "lb:100b26ea-10171df5", "verdict": "ok", "en": ["It does not matter.", "That does not matter."]}
+{"id": "8s:037bd68", "verdict": "ok", "en": ["It also matters.", "That matters too.", "It matters too."]}
+{"id": "lb:b1b3aefa7-b1af4091f", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "lb:10a32988-105a7e49", "verdict": "ok", "en": ["They laugh loudly.", "They are laughing loudly.", "They laugh out loud."]}
+{"id": "lb:2a08363b-2acc0161", "verdict": "ok", "en": ["She laughs loudly.", "She is laughing loudly.", "She laughs out loud."]}
+{"id": "lb:2a1e3dfd-2a3a34b9", "verdict": "ok", "en": ["Love laughs too.", "Love is laughing too.", "Love also laughs."]}
+{"id": "lb:2ac36564-2a35f8d9", "verdict": "ok", "en": ["Yes, I know!"]}
+{"id": "lb:b129a1784-b1a10dda0", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "8s:db9dfd1", "verdict": "ok", "en": ["Yes, she knits.", "Yes, she is knitting."]}
+{"id": "lb:2a757439-2a6da971", "verdict": "ok", "en": ["Felix is small.", "Felix is little."]}
+{"id": "lb:2aa7f5b0-2aee7ca6", "verdict": "ok", "en": ["You are still too small.", "You are still too little."]}
+{"id": "8s:13dd4d5", "verdict": "ok", "en": ["He plays a small role.", "He plays a small part."]}
+{"id": "lb:b145e0944-b18caaed9", "verdict": "ok", "en": ["It is right.", "That is right.", "It is correct."]}
+{"id": "lb:2a8cd333-2a5f76df", "verdict": "ok", "en": ["I am almost always right."]}
+{"id": "lb:b18f34beb-b10f55d95", "verdict": "ok", "en": ["There is no right or wrong."]}
+{"id": "8s:167caab", "verdict": "ok", "en": ["The team meets South Korea.", "The team plays South Korea.", "The team is playing South Korea."]}
+{"id": "8s:4678cb9", "verdict": "ok", "en": ["Such is the law.", "That is the law."]}
+{"id": "lb:b12b0f34a-b114d1d8e", "verdict": "ok", "en": ["Then she laughs."]}
+{"id": "lb:b130050e0-b101a438d", "verdict": "ok", "en": ["I laugh loudly.", "I am laughing loudly.", "I laugh out loud."]}
+{"id": "lb:b13dc29d8-b1dcd1f09", "verdict": "ok", "en": ["Majsan gives a laugh.", "Majsan lets out a laugh."]}
+{"id": "lb:b150d1374-b1e8c470c", "verdict": "ok", "en": ["Mirran has to laugh.", "Mirran must laugh."]}
+{"id": "lb:1012171d-10b95916", "verdict": "ok", "en": ["Yes, it is true.", "Yes, that is true."]}
+{"id": "8s:03aa492", "verdict": "ok", "en": ["Anette laughs.", "Anette is laughing."]}
+{"id": "lb:10582a46-10968370", "verdict": "ok", "en": ["They laugh and laugh."]}
+{"id": "lb:10928a7d-10d1150b", "verdict": "ok", "en": ["Soon we laugh loudly.", "Soon we are laughing loudly.", "Soon we laugh out loud."]}
+{"id": "lb:10c08a43-10c1092e", "verdict": "ok", "en": ["Yes, we know that.", "Yes, we know."]}
+{"id": "lb:10c84f44-10d0b19f", "verdict": "ok", "en": ["How old are you?"]}
+{"id": "lb:10e51e1e-100dc4d9", "verdict": "ok", "en": ["We laugh.", "We are laughing."]}
+{"id": "8s:13f3e94", "verdict": "ok", "en": ["Now the World Cup is over.", "The World Cup is over now.", "Now the World Championship is over."]}
+{"id": "lb:2a15065b-2a614a0d", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:16f2e21", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:3e79d7e", "verdict": "ok", "en": ["He wants to change the law."]}
+{"id": "lb:2ac8b475-2a76bbc1", "verdict": "ok", "en": ["She falls asleep.", "She is falling asleep."]}
+{"id": "lb:2acd4158-2acc9811", "verdict": "ok", "en": ["They talk and laugh.", "They are talking and laughing."]}
+{"id": "8s:7b83e17", "verdict": "ok", "en": ["I laugh!", "I am laughing!"]}
+{"id": "lb:322948f6d-32c1b8487", "verdict": "ok", "en": ["The law is not ready.", "The law is not finished."]}
+{"id": "lb:32ae5b6ac-32b899772", "verdict": "ok", "en": ["Now they give up.", "Now they are giving up."]}
+{"id": "8s:7ba2c0f", "verdict": "ok", "en": ["Now summer is finally coming.", "Now the summer is finally coming.", "Now summer finally comes."]}
+{"id": "lb:8a8b3f96d-8aa4dcfcb", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:b100b7af9-b1403fe02", "verdict": "reject", "reason": "reporting clause"}
+{"id": "8s:7e4ac15", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:b11514a59-b1e84ceec", "verdict": "ok", "en": ["It never ends."]}
+{"id": "8s:854a1d2", "verdict": "ok", "en": ["She can laugh sometimes.", "Sometimes she can laugh."]}
+{"id": "8s:85adb11", "verdict": "ok", "en": ["On Thursday the European Championship continues.", "The European Championship continues on Thursday."]}
+{"id": "lb:b15b8ae10-b1f8e42da", "verdict": "ok", "en": ["He laughs.", "He is laughing."]}
+{"id": "8s:9608c62", "verdict": "ok", "en": ["The team comes from Gävle.", "The team is from Gävle."]}
+{"id": "lb:b1c9432a9-b111dbf5b", "verdict": "ok", "en": ["She laughs!", "She is laughing!"]}
+{"id": "8s:a408b49", "verdict": "reject", "reason": "specific news organisation"}
+{"id": "8s:a474463", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:b1e09956c-b1d86886b", "verdict": "reject", "reason": "colloquial doubling, not to imitate"}
+{"id": "8s:a4bd899", "verdict": "reject", "reason": "specific news organisation"}
+{"id": "8s:bebc492", "verdict": "ok", "en": ["It is completely true.", "That is completely true."]}
+{"id": "lb:b1f279c3a-b11d12f9d", "verdict": "ok", "en": ["Hi, my name is Sigrid.", "Hello, my name is Sigrid.", "Hi, I am called Sigrid."]}
+{"id": "8s:bef0f2d", "verdict": "ok", "en": ["The law will remain.", "The law is going to remain.", "The law shall remain."]}
+{"id": "lb:b1f991a21-b195cab4d", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:befff01", "verdict": "ok", "en": ["Now it is over.", "It is over now."]}
+{"id": "lb:b1fee4efc-b1ec51d1b", "verdict": "ok", "en": ["Hi, it is Johnny.", "Hello, it is Johnny.", "Hi, this is Johnny."]}
+{"id": "lb:103447a1-104184ca", "verdict": "reject", "reason": "Swedish error: missing punctuation"}
+{"id": "8s:c49d849", "verdict": "ok", "en": ["It is completely wrong.", "That is completely wrong."]}
+{"id": "lb:10706de6-10024a9b", "verdict": "ok", "en": ["We talk loudly and laugh.", "We are talking loudly and laughing."]}
+{"id": "lb:2a11a220-2a6e11bc", "verdict": "ok", "en": ["Do you know what time it is?"]}
+{"id": "8s:db539b2", "verdict": "ok", "en": ["He is starting to get old.", "He is beginning to get old.", "He starts to get old."]}
+{"id": "lb:2a32f1c9-2ab5c053", "verdict": "ok", "en": ["You are in love, aren't you, Alva?", "Surely you are in love, Alva?"]}
+{"id": "8s:db98934", "verdict": "ok", "en": ["It is too old."]}
+{"id": "lb:2a3302bf-2a142f98", "verdict": "ok", "en": ["Some even laugh.", "Some are even laughing.", "A few even laugh."]}
+{"id": "8s:dbe9864", "verdict": "ok", "en": ["Many want to change the law.", "Many people want to change the law."]}
+{"id": "lb:2a5b6147-2a8a956b", "verdict": "ok", "en": ["Inez cannot fall asleep again.", "Inez cannot go back to sleep."]}
+{"id": "8s:f94cbbb", "verdict": "ok", "en": ["It is completely okay.", "That is completely okay.", "It is totally fine."]}
+{"id": "lb:2a937030-2ae7acc4", "verdict": "ok", "en": ["How old are you now?"]}

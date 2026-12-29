@@ -1,0 +1,130 @@
+{"id": "8s:06d4ba2", "verdict": "ok", "en": ["It is evening."]}
+{"id": "8s:ccf040f", "verdict": "ok", "en": ["They wait until the evening.", "They are waiting until the evening.", "They wait until evening."]}
+{"id": "lb:b17485c92-b1a204990", "verdict": "ok", "en": ["In the evening I cannot fall asleep.", "I cannot fall asleep in the evening."]}
+{"id": "8s:0a9367e", "verdict": "reject", "reason": "needs context: unclear 'personen'"}
+{"id": "8s:3e181f1", "verdict": "reject", "reason": "needs context: unclear 'där', 'personen'"}
+{"id": "lb:8aae9bbc3-8aab4b819", "verdict": "reject", "reason": "grammar: demonstrative (den personen)"}
+{"id": "lb:b17cf7648-b1ee0a442", "verdict": "ok", "en": ["We will have to talk tomorrow.", "We can talk tomorrow."]}
+{"id": "lb:108b9094-104df562", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aea42f5-2a9d3995", "verdict": "ok", "en": ["I am coming tomorrow, I think.", "I will come tomorrow, I think."]}
+{"id": "lb:15b0e0a5-15e1b700", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:8aad41261-8a952bd1b", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:3e36207", "verdict": "ok", "en": ["It can take a whole year before she gets well.", "It may take a whole year before she gets well."]}
+{"id": "lb:10b881b2-10f3d345", "verdict": "ok", "en": ["We are lucky.", "We are in luck."]}
+{"id": "8s:1361605", "verdict": "ok", "en": ["I am lucky.", "I am in luck."]}
+{"id": "lb:b125a90aa-b14af043c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:858a734", "verdict": "ok", "en": ["Christmas is over."]}
+{"id": "8s:7b8e7c7", "verdict": "ok", "en": ["Now it is Christmas.", "It is Christmas now."]}
+{"id": "8s:8597554", "verdict": "reject", "reason": "grammar: passive (behövs)"}
+{"id": "lb:b18a93de0-b15e6e9c8", "verdict": "ok", "en": ["Now we can be together.", "We can be together now."]}
+{"id": "8s:13c68a2", "verdict": "ok", "en": ["Together we can help each other."]}
+{"id": "8s:db7efea", "verdict": "ok", "en": ["They go to the USA together.", "They are going to the USA together.", "They travel to the USA together."]}
+{"id": "lb:8a797f113-8a85d11c7", "verdict": "ok", "en": ["Do you need help at night?", "Do you need help during the night?"]}
+{"id": "lb:8ab87af42-8ae759e51", "verdict": "reject", "reason": "awkward Swedish, not to imitate"}
+{"id": "8s:9682d73", "verdict": "ok", "en": ["The day and the night are equally long.", "Day and night are equally long."]}
+{"id": "8s:0a08fe7", "verdict": "ok", "en": ["The people shall decide.", "The people will decide.", "The people are going to decide."]}
+{"id": "8s:7e6df07", "verdict": "ok", "en": ["We are one people.", "We are a people."]}
+{"id": "8s:f9084fd", "verdict": "reject", "reason": "needs context: which people"}
+{"id": "8s:13b2955", "verdict": "ok", "en": ["It is good!", "It is tasty!"]}
+{"id": "lb:1046a83e-104a3410", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:0a10d21", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15c29e48-1570063b", "verdict": "ok", "en": ["The girl is right."]}
+{"id": "lb:1086c28c-106a4e24", "verdict": "ok", "en": ["Maybe he does not want a girl.", "Maybe he does not want a girlfriend.", "Perhaps he does not want a girl."]}
+{"id": "lb:2a73dbb8-2acd28a0", "verdict": "ok", "en": ["What do you actually give to a girl?", "What does one actually give to a girl?", "What do you really give a girl?"]}
+{"id": "8s:4c1d87f", "verdict": "ok", "en": ["Spring is here.", "The spring is here."]}
+{"id": "8s:7eacd6c", "verdict": "ok", "en": ["Now spring is here.", "Spring is here now.", "Now the spring is here."]}
+{"id": "8s:7ec626d", "verdict": "ok", "en": ["Spring is coming.", "The spring is coming."]}
+{"id": "lb:1058e274-10436077", "verdict": "reject", "reason": "non-standard spelling (dej)"}
+{"id": "lb:2aa4aa95-2ad12f25", "verdict": "ok", "en": ["Love is at Nathalie's.", "Love is at Nathalie's place."]}
+{"id": "lb:2ad20213-2a5a191a", "verdict": "reject", "reason": "near-duplicate; particle 'ju' needs context"}
+{"id": "8s:3e02877", "verdict": "reject", "reason": "news: specific event, unclear 'han'"}
+{"id": "lb:325e2a746-32f4ab9f7", "verdict": "reject", "reason": "news: specific person, crime"}
+{"id": "lb:32b7b4293-3264fdf42", "verdict": "ok", "en": ["We are going to complain about the verdict.", "We will complain about the verdict.", "We are going to appeal the verdict."]}
+{"id": "8s:dbeb98a", "verdict": "ok", "en": ["Now the verdict is coming.", "Now the verdict comes."]}
+{"id": "lb:109c023e-10eac362", "verdict": "ok", "en": ["She is sitting down.", "She sits down."]}
+{"id": "lb:2a26f7de-2a1bbd25", "verdict": "ok", "en": ["She goes down to him.", "She is going down to him."]}
+{"id": "lb:2a335a02-2a334a5f", "verdict": "ok", "en": ["Shall we go down again?", "Should we go down again?"]}
+{"id": "8s:7ef0846", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f971bcb", "verdict": "ok", "en": ["Many are staying at home right now.", "Many people are staying at home right now.", "Many stay at home right now."]}
+{"id": "8s:060d41e", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:2a17b518-2aca956a", "verdict": "ok", "en": ["I have to go home!", "I must go home!"]}
+{"id": "lb:2a9a5a7b-2af65317", "verdict": "ok", "en": ["We are going home.", "We go home."]}
+{"id": "8s:7b9a465", "verdict": "ok", "en": ["He is going home.", "He goes home.", "He travels home."]}
+{"id": "8s:851e90e", "verdict": "ok", "en": ["It is nice.", "It feels good.", "That is nice."]}
+{"id": "8s:0ab6a84", "verdict": "reject", "reason": "needs context: 'också' refers back"}
+{"id": "lb:b12993f00-b1bd870f5", "verdict": "ok", "en": ["It is nice to be alone."]}
+{"id": "lb:1023f2be-1075f0a7", "verdict": "ok", "en": ["By the way, is your name Kajsa?", "By the way, are you called Kajsa?"]}
+{"id": "lb:b103186ba-b105b63a0", "verdict": "ok", "en": ["What is your name, by the way?", "By the way, what is your name?"]}
+{"id": "lb:10c7b459-10bb6c75", "verdict": "ok", "en": ["By the way, my own name is Kajsa.", "By the way, I myself am called Kajsa."]}
+{"id": "8s:7b23252", "verdict": "ok", "en": ["SVT is showing the World Championship.", "SVT shows the World Championship.", "SVT is showing the World Cup."]}
+{"id": "8s:db6acd9", "verdict": "ok", "en": ["SVT is showing the match.", "SVT shows the match.", "SVT is showing the game."]}
+{"id": "lb:3212faba3-32a572d7f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1787e389-b18c7cc9d", "verdict": "ok", "en": ["When are they picking him up?", "When do they pick him up?", "When are they fetching him?"]}
+{"id": "lb:1554ffeb-1530962e", "verdict": "ok", "en": ["I will pick up Pia and Maria!", "I am picking up Pia and Maria!", "I will fetch Pia and Maria!"]}
+{"id": "lb:b1bf4a26b-b15430905", "verdict": "ok", "en": ["Majsan goes and gets Ludde.", "Majsan goes and fetches Ludde.", "Majsan goes and picks up Ludde."]}
+{"id": "8s:13badb7", "verdict": "ok", "en": ["That may be right.", "That could be right.", "That may be correct."]}
+{"id": "lb:b14bb3954-b164c2936", "verdict": "ok", "en": ["That is not right.", "That is not correct.", "It is not correct."]}
+{"id": "8s:7e55834", "verdict": "ok", "en": ["That is right sometimes.", "That is sometimes correct.", "It is sometimes true."]}
+{"id": "lb:b1278f580-b1cf68cf9", "verdict": "ok", "en": ["Actually, she is absolutely right.", "Actually, she is quite right."]}
+{"id": "8s:a4ab396", "verdict": "ok", "en": ["That is far too many.", "There are far too many.", "It is far too many."]}
+{"id": "lb:2af64360-2a5cc7ea", "verdict": "ok", "en": ["What can you come up with when you are all alone?", "What can one come up with when one is completely alone?", "What can you do when you are all alone?"]}
+{"id": "8s:3e4ce6f", "verdict": "ok", "en": ["That is why she is quitting.", "That is why she quits.", "That is why she is stopping."]}
+{"id": "lb:10b70ef6-10e5ac55", "verdict": "ok", "en": ["Maybe that is why Maja is at home.", "Perhaps that is why Maja is at home.", "That is maybe why Maja is at home."]}
+{"id": "8s:f9f24c6", "verdict": "reject", "reason": "needs context: missing object"}
+{"id": "lb:2a64ce60-2afa6297", "verdict": "ok", "en": ["Do you remember nothing?", "Do you not remember anything?"]}
+{"id": "lb:b1ba35c2e-b18a3d10a", "verdict": "ok", "en": ["Do you remember that?", "Do you remember it?"]}
+{"id": "lb:b1f1fcd91-b1c62c2b8", "verdict": "ok", "en": ["I do not remember."]}
+{"id": "lb:b1c31e67d-b198f0442", "verdict": "ok", "en": ["He is in here."]}
+{"id": "lb:100660d1-1051a9d5", "verdict": "ok", "en": ["Maja is not alone in here."]}
+{"id": "8s:066d86f", "verdict": "ok", "en": ["Everyone else must be inside.", "Everyone else is to be inside.", "All the others must be inside."]}
+{"id": "lb:b18a20c84-b1223f0b9", "verdict": "ok", "en": ["Are you playing a match?", "Are you playing a game?"]}
+{"id": "8s:850207d", "verdict": "ok", "en": ["The match is taking place.", "The match will take place.", "The match is going ahead."]}
+{"id": "8s:7b45f7a", "verdict": "ok", "en": ["He is lucky.", "He is in luck."]}
+{"id": "lb:b19758c70-b1cf679a1", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "8s:960e919", "verdict": "ok", "en": ["Maybe that is right.", "Perhaps that is correct.", "Maybe it is true."]}
+{"id": "8s:036b1df", "verdict": "ok", "en": ["The match will be against France.", "The game will be against France."]}
+{"id": "lb:2adc4b91-2a42eb33", "verdict": "ok", "en": ["Then Love goes home."]}
+{"id": "8s:03b4f86", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:2aebbffb-2a4bada8", "verdict": "ok", "en": ["Do you not remember that?", "Do you not remember it?"]}
+{"id": "8s:061a89b", "verdict": "ok", "en": ["I remember them all.", "I remember all of them."]}
+{"id": "8s:06730aa", "verdict": "ok", "en": ["Sometimes they are lucky.", "They are lucky sometimes."]}
+{"id": "lb:b1741e4db-b175394c5", "verdict": "ok", "en": ["We are heading home now.", "We are going home now.", "We are off home now."]}
+{"id": "8s:067515e", "verdict": "ok", "en": ["The match is next week.", "The game is next week."]}
+{"id": "8s:068a20c", "verdict": "ok", "en": ["The match is on the Friday.", "The match is on Friday."]}
+{"id": "8s:0a809cc", "verdict": "ok", "en": ["The match is on Tuesday.", "The game is on Tuesday."]}
+{"id": "lb:b1d7e6ee6-b1c21bb0a", "verdict": "ok", "en": ["When are you coming home?", "When do you come home?", "When will you come home?"]}
+{"id": "8s:13f95f6", "verdict": "ok", "en": ["Many are talking about the match.", "Many people are talking about the match.", "Many talk about the match."]}
+{"id": "8s:3e8f7a2", "verdict": "ok", "en": ["Many want to see the match.", "Many people want to watch the match."]}
+{"id": "lb:2a07f89d-2a347f1e", "verdict": "ok", "en": ["She cannot go home."]}
+{"id": "8s:7b1a687", "verdict": "ok", "en": ["The match is against France.", "The game is against France."]}
+{"id": "8s:7b1e51a", "verdict": "ok", "en": ["Sometimes we are lucky.", "We are lucky sometimes."]}
+{"id": "8s:7b6b33c", "verdict": "ok", "en": ["The match is on Wednesday.", "The game is on Wednesday."]}
+{"id": "lb:2a629a42-2aa81821", "verdict": "ok", "en": ["Now she can go home.", "She can go home now."]}
+{"id": "8s:7b6e29c", "verdict": "ok", "en": ["That is right.", "That is correct.", "That is true."]}
+{"id": "lb:2a887ebb-2a2cc49c", "verdict": "reject", "reason": "marked word order, needs context"}
+{"id": "lb:322ae9b7f-32204ff15", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "8s:8539c73", "verdict": "ok", "en": ["Who do you want to remember?", "Whom do you want to remember?"]}
+{"id": "lb:32de63022-32d4636f7", "verdict": "ok", "en": ["It will be a difficult match.", "It is going to be a hard match.", "It will be a hard game."]}
+{"id": "8s:964258f", "verdict": "ok", "en": ["I cannot complain."]}
+{"id": "8s:a46a4e8", "verdict": "ok", "en": ["She has to go home.", "She must go home.", "She has to travel home."]}
+{"id": "lb:8afea2b36-8ac0e9c8f", "verdict": "reject", "reason": "organisation a learner cannot place (JO)"}
+{"id": "8s:cc33e46", "verdict": "ok", "en": ["The match will be very difficult.", "The match is going to be very hard."]}
+{"id": "lb:b1281e3d4-b133a5fab", "verdict": "ok", "en": ["I think we should head home.", "I think we should go home."]}
+{"id": "lb:b1336e82f-b1d6d1e75", "verdict": "ok", "en": ["I have to go home now.", "I must go home now."]}
+{"id": "8s:ccf4abf", "verdict": "ok", "en": ["SVT Play is showing the match.", "SVT Play shows the match.", "SVT Play is showing the game."]}
+{"id": "lb:b15105244-b16dbc9ec", "verdict": "ok", "en": ["We are going home already today.", "We are going home today already."]}
+{"id": "8s:db25087", "verdict": "ok", "en": ["The match is in Iceland.", "The game is in Iceland."]}
+{"id": "8s:db28780", "verdict": "ok", "en": ["Spring is on its way.", "Spring is on the way."]}
+{"id": "lb:b19471e9a-b162c4b34", "verdict": "ok", "en": ["I am coming down to you!", "I will come down to you!"]}
+{"id": "8s:f0e8e5c", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:f9e81f1", "verdict": "ok", "en": ["The match is on Thursday.", "The game is on Thursday."]}
+{"id": "lb:10d9fe6a-109b2d38", "verdict": "ok", "en": ["Now we will soon drive home again.", "Now we are soon driving home again.", "We will soon drive home again."]}
+{"id": "8s:069dd79", "verdict": "ok", "en": ["The next match is against Greece.", "The next game is against Greece."]}
+{"id": "lb:2a27f3fa-2a801161", "verdict": "ok", "en": ["Love goes in and gets Hoppsan.", "Love goes in and fetches Hoppsan."]}
+{"id": "8s:0a5295b", "verdict": "reject", "reason": "grammar: demonstrative (den matchen)"}
+{"id": "lb:2aa514fb-2ac1ff79", "verdict": "ok", "en": ["Then we fly home on Saturday.", "Then we are flying home on Saturday."]}
+{"id": "8s:0a57a08", "verdict": "ok", "en": ["Now spring and summer are coming.", "Now the spring and the summer are coming."]}
+{"id": "lb:2aaa6a4f-2abf03e8", "verdict": "ok", "en": ["I will never get home, Edvin thinks.", "I am never coming home, thinks Edvin.", "I will never come home, Edvin thinks."]}
+{"id": "8s:0a7b83f", "verdict": "ok", "en": ["He is going to complain about the verdict.", "He will complain about the verdict.", "He is going to appeal the verdict."]}
+{"id": "lb:3254717b5-323da8d8d", "verdict": "ok", "en": ["It will be a very difficult match.", "It is going to be a very hard match.", "It will be a very hard game."]}
+{"id": "8s:0a8179e", "verdict": "reject", "reason": "needs context: unclear 'där'"}

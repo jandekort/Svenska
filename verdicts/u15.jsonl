@@ -1,0 +1,130 @@
+{"id": "8s:f9c0e41", "verdict": "ok", "en": ["Fanny Ponce is a hairdresser."]}
+{"id": "8s:7b5c4ef", "verdict": "ok", "en": ["Hairdressers are allowed to be open again.", "Hairdressers may be open again."]}
+{"id": "8s:7b8e0ec", "verdict": "ok", "en": ["They can also go to the hairdresser.", "They can go to the hairdresser too."]}
+{"id": "8s:4ca6b59", "verdict": "ok", "en": ["Greece is on the Mediterranean.", "Greece lies on the Mediterranean.", "Greece is by the Mediterranean."]}
+{"id": "8s:06f3253", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:0a1e9f6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f97032a", "verdict": "ok", "en": ["They work extra hard.", "They are working extra hard."]}
+{"id": "lb:8aedcaa95-8a5b4ca77", "verdict": "ok", "en": ["She is extra happy about Snurre.", "She is especially happy about Snurre."]}
+{"id": "8s:960d164", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a6ae5d5-2a77ad3f", "verdict": "ok", "en": ["Love stays outside.", "Love remains outside.", "Love is still standing outside."]}
+{"id": "lb:32525b367-321ed4d5d", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:7b364c5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96484a0", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:0327bb5", "verdict": "ok", "en": ["He has a wife and three children.", "He has a wife and three kids."]}
+{"id": "8s:1329af1", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:136e51c", "verdict": "ok", "en": ["He is a journalist."]}
+{"id": "8s:7bdf755", "verdict": "ok", "en": ["She is a journalist."]}
+{"id": "8s:c409e8d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3ee0d2b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bf3e4c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:859b8d6", "verdict": "ok", "en": ["Several of them feel bad.", "Several of them are feeling bad.", "Several of them are unwell."]}
+{"id": "8s:06b701b", "verdict": "ok", "en": ["It is a lot.", "That is a lot."]}
+{"id": "8s:03fd398", "verdict": "ok", "en": ["It is not much.", "That is not much.", "It is not a lot."]}
+{"id": "8s:0a62078", "verdict": "ok", "en": ["Everything together becomes a lot.", "All together it becomes a lot."]}
+{"id": "lb:10db0cfe-108540d1", "verdict": "ok", "en": ["They are eating now.", "They eat now."]}
+{"id": "8s:7b708c5", "verdict": "ok", "en": ["He does not eat.", "He is not eating."]}
+{"id": "8s:7e8c7e6", "verdict": "ok", "en": ["Then they eat."]}
+{"id": "8s:96b9ab1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ac776bb-2a8bad60", "verdict": "ok", "en": ["What should I write?", "What shall I write?", "What am I going to write?"]}
+{"id": "lb:8aa98fd27-8a1ad6132", "verdict": "ok", "en": ["You can also write.", "You can write too."]}
+{"id": "lb:2ab75dbb-2ae3cf98", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "lb:b174e0800-b105636e4", "verdict": "ok", "en": ["Are you telling Bitte?", "Will you tell Bitte?", "Do you tell Bitte?"]}
+{"id": "lb:1003a308-10bc5efc", "verdict": "ok", "en": ["You must tell Anita.", "You have to tell Anita."]}
+{"id": "8s:7bf1c37", "verdict": "ok", "en": ["Accidents are common."]}
+{"id": "8s:7e124aa", "verdict": "ok", "en": ["Sometimes accidents happen.", "Accidents sometimes happen."]}
+{"id": "8s:0a863d5", "verdict": "ok", "en": ["Accidents can happen."]}
+{"id": "lb:2a1663f0-2a7f6b24", "verdict": "ok", "en": ["You are like her.", "You look like her.", "You resemble her."]}
+{"id": "lb:b1fffd76d-b144e51b7", "verdict": "ok", "en": ["It is like Malte.", "It looks like Malte."]}
+{"id": "lb:b1dabeae3-b170aab35", "verdict": "ok", "en": ["She is quite like you.", "She looks quite like you.", "She is rather like you."]}
+{"id": "8s:0324a7f", "verdict": "ok", "en": ["He wants to solve it."]}
+{"id": "8s:03f6558", "verdict": "ok", "en": ["I want to solve it."]}
+{"id": "lb:8a457a545-8a7ec6d70", "verdict": "reject", "reason": "grammar: demonstrative (det problemet)"}
+{"id": "lb:2ae1100f-2ac5dc33", "verdict": "ok", "en": ["I am special."]}
+{"id": "lb:b1d77ec7e-b12deeaed", "verdict": "ok", "en": ["Is something special going on?", "Is there anything special going on?"]}
+{"id": "lb:2a7e9865-2af8c33a", "verdict": "ok", "en": ["Now she knows that he is special."]}
+{"id": "lb:2abf6ef3-2a1f8571", "verdict": "ok", "en": ["Everyone has backpacks.", "Everybody has backpacks."]}
+{"id": "lb:2aca524d-2a473bdb", "verdict": "ok", "en": ["I will show you the backpack.", "I am going to show you the backpack."]}
+{"id": "lb:2a8e3b2e-2a889b2d", "verdict": "ok", "en": ["I have a good backpack, thinks Edvin.", "I have a good backpack, Edvin thinks."]}
+{"id": "lb:3240ed79d-326736d31", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:16bde32", "verdict": "ok", "en": ["Sweden is out of the football World Cup.", "Sweden is out of the soccer World Cup."]}
+{"id": "lb:326142b01-323303982", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "lb:106d74e7-1034ac0c", "verdict": "ok", "en": ["Milo takes out the card.", "Milo gets out the card."]}
+{"id": "8s:7b931e3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10cc8e3c-10750936", "verdict": "ok", "en": ["That is when she sees the card.", "It is then that she sees the card."]}
+{"id": "lb:32961e0f5-32ab16861", "verdict": "ok", "en": ["He will be able to play ice hockey again.", "He will be able to play hockey again."]}
+{"id": "8s:47206a7", "verdict": "ok", "en": ["I am going to stop playing ice hockey.", "I am quitting ice hockey.", "I am stopping playing ice hockey."]}
+{"id": "8s:859d0ff", "verdict": "ok", "en": ["It is time for ice hockey.", "It is time for hockey."]}
+{"id": "lb:10e33c33-10175eba", "verdict": "ok", "en": ["It feels good."]}
+{"id": "lb:2ab5416d-2a5c66b9", "verdict": "ok", "en": ["It feels good."]}
+{"id": "lb:2ab93fb9-2aa0f254", "verdict": "ok", "en": ["It feels fun."]}
+{"id": "8s:13adf9e", "verdict": "ok", "en": ["Now it will disappear.", "Now it is going to disappear."]}
+{"id": "lb:8a09b6633-8afb6ac03", "verdict": "reject", "reason": "Swedish not to imitate (bare 'samma')"}
+{"id": "8s:88829be", "verdict": "ok", "en": ["Maybe they will disappear next time.", "Perhaps they will disappear next time."]}
+{"id": "8s:0a033a6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:9645671", "verdict": "ok", "en": ["The water is good."]}
+{"id": "8s:03be36d", "verdict": "ok", "en": ["Some die.", "Some are dying."]}
+{"id": "8s:7b4a805", "verdict": "ok", "en": ["They can die.", "They may die."]}
+{"id": "8s:0ab2cb5", "verdict": "ok", "en": ["There is a war.", "It is war."]}
+{"id": "8s:96145f9", "verdict": "ok", "en": ["The war just continues.", "The war just goes on."]}
+{"id": "8s:96485ae", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "lb:b1a43338a-b1bd5c59a", "verdict": "ok", "en": ["Nothing is fun."]}
+{"id": "8s:859f3e8", "verdict": "ok", "en": ["It is fun.", "That is fun.", "It is funny."]}
+{"id": "8s:88bbfb7", "verdict": "ok", "en": ["It feels fun."]}
+{"id": "lb:10f07020-10465252", "verdict": "ok", "en": ["That sounds fun.", "It sounds fun."]}
+{"id": "8s:0ad7c4a", "verdict": "ok", "en": ["It is fun.", "That is fun."]}
+{"id": "8s:7b04ca6", "verdict": "ok", "en": ["More and more people lack jobs.", "More and more people are without a job."]}
+{"id": "8s:7b7ab25", "verdict": "ok", "en": ["More and more people say yes.", "More and more people are saying yes."]}
+{"id": "8s:7b313bb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ae565ca-2a9d0058", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:321545e31-32472a585", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "lb:32b24624c-322620ad7", "verdict": "ok", "en": ["It feels nice.", "It feels good."]}
+{"id": "lb:32da7b38f-32de8cd68", "verdict": "ok", "en": ["It feels wonderful."]}
+{"id": "lb:b152843f6-b1d38f4d8", "verdict": "ok", "en": ["How does it feel?"]}
+{"id": "lb:1006932f-10e2d76f", "verdict": "ok", "en": ["It does not feel good."]}
+{"id": "lb:107a344f-107e34b5", "verdict": "ok", "en": ["It feels so hard.", "It feels so difficult."]}
+{"id": "lb:10bd6afb-105abcc0", "verdict": "ok", "en": ["It looks fun."]}
+{"id": "8s:88f6756", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10e24022-1081e810", "verdict": "ok", "en": ["It still sounds fun.", "That still sounds fun."]}
+{"id": "lb:156c0676-152834c4", "verdict": "ok", "en": ["I do not want to die!"]}
+{"id": "lb:2a5b1509-2afc1b3a", "verdict": "ok", "en": ["It is not fun!", "That is not fun!"]}
+{"id": "lb:2a5eb0f9-2ae2de69", "verdict": "ok", "en": ["Shall we eat now?", "Should we eat now?", "Are we going to eat now?"]}
+{"id": "8s:c440bef", "verdict": "ok", "en": ["Everything feels boring."]}
+{"id": "lb:2aae5d30-2a596e89", "verdict": "ok", "en": ["How fun is that?", "How fun is it?"]}
+{"id": "8s:f951853", "verdict": "ok", "en": ["It is fun.", "It is funny."]}
+{"id": "8s:0392b94", "verdict": "ok", "en": ["Elaf Ali is a journalist."]}
+{"id": "8s:039d915", "verdict": "ok", "en": ["Everyone has fun together.", "Everyone is having fun together.", "Everybody has fun together."]}
+{"id": "lb:325681829-32d1c51d2", "verdict": "ok", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."]}
+{"id": "lb:32e3bfa58-3271f35d3", "verdict": "ok", "en": ["The war continues.", "The war goes on.", "The war is continuing."]}
+{"id": "8s:0a378dd", "verdict": "ok", "en": ["People die.", "People are dying."]}
+{"id": "lb:32e73d0e8-3202e9df1", "verdict": "ok", "en": ["Many die.", "Many people die.", "Many are dying."]}
+{"id": "lb:8a4397cee-8a4ec11e3", "verdict": "ok", "en": ["Water is very good."]}
+{"id": "8s:1354ac2", "verdict": "ok", "en": ["I have no water.", "I do not have any water."]}
+{"id": "lb:b10239199-b1f6547c1", "verdict": "ok", "en": ["Is it starting to feel lonely?", "Is it beginning to feel lonely?"]}
+{"id": "lb:b110d315e-b12b7759f", "verdict": "ok", "en": ["Who are you writing to?", "Whom are you writing to?"]}
+{"id": "lb:b14b30481-b190f5f5d", "verdict": "ok", "en": ["How does it feel now?"]}
+{"id": "8s:13d8667", "verdict": "ok", "en": ["The journalist is called Jeffrey Goldberg.", "The journalist's name is Jeffrey Goldberg."]}
+{"id": "lb:b14ba6aaa-b1d6f9c57", "verdict": "ok", "en": ["I am dying!"]}
+{"id": "8s:1663412", "verdict": "ok", "en": ["Now the war is over.", "The war is over now."]}
+{"id": "lb:b14c13909-b170813ad", "verdict": "ok", "en": ["Will he die?", "Is he going to die?"]}
+{"id": "lb:b15de3249-b1727795a", "verdict": "ok", "en": ["Now we are going to eat.", "Now we will eat."]}
+{"id": "8s:3e526b6", "verdict": "ok", "en": ["It looks fun.", "It looks funny."]}
+{"id": "lb:b160de18a-b1f430b04", "verdict": "ok", "en": ["Everyone writes.", "Everyone is writing.", "Everybody writes."]}
+{"id": "8s:464381b", "verdict": "ok", "en": ["We are going to die.", "We will die."]}
+{"id": "lb:10381ec7-10ff12b6", "verdict": "ok", "en": ["I tell about all the fun things.", "I talk about all the fun things.", "I tell about everything fun."]}
+{"id": "lb:10422222-10d6801d", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7b38dbc", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10484041-109ee136", "verdict": "ok", "en": ["It is going to be so fun.", "It will be so much fun."]}
+{"id": "8s:7b66d0d", "verdict": "ok", "en": ["People eat good food.", "People are eating good food."]}
+{"id": "lb:10e218be-10910cf0", "verdict": "ok", "en": ["Yes, it is usually fun.", "Yes, that is usually fun."]}
+{"id": "lb:2a38eab1-2a674424", "verdict": "ok", "en": ["He writes it to Alva.", "He is writing it to Alva."]}
+{"id": "lb:2a682e37-2aa65418", "verdict": "ok", "en": ["You can write that down."]}
+{"id": "lb:2a7baf2c-2acd5d24", "verdict": "ok", "en": ["They talk and have fun.", "They are talking and having fun."]}
+{"id": "8s:852fb76", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85e507f", "verdict": "ok", "en": ["They talk about war.", "They are talking about war."]}
+{"id": "lb:8a516b95e-8a293aa90", "verdict": "ok", "en": ["Water means everything to me."]}
+{"id": "8s:8865edc", "verdict": "ok", "en": ["Accidents often happen.", "Accidents happen often."]}
+{"id": "lb:8afc02aab-8a1ec9226", "verdict": "ok", "en": ["You can die without water."]}
+{"id": "8s:96be00c", "verdict": "ok", "en": ["There may be a war.", "There could be a war.", "There can be war."]}
+{"id": "lb:b10255016-b18fdc098", "verdict": "ok", "en": ["I must write to Annika.", "I have to write to Annika."]}
+{"id": "lb:b10a01c11-b188c7a30", "verdict": "ok", "en": ["Do you have any water left?", "Have you got any water left?"]}

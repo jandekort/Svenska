@@ -1,0 +1,130 @@
+{"id": "lb:b1012180b-b1a2d7532", "verdict": "ok", "en": ["When shall we meet?", "When are we going to meet?", "When will we meet?"]}
+{"id": "8s:0a74e25", "verdict": "ok", "en": ["They are going to meet on Wednesday.", "They will meet on Wednesday."]}
+{"id": "lb:b19afe820-b11b91b1c", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b1538ba80-b18233170", "verdict": "ok", "en": ["Do you not want to say hello to Ludde?", "Do you not want to visit Ludde?", "Do you not want to greet Ludde?"]}
+{"id": "lb:b1f1ea27f-b19f4e557", "verdict": "ok", "en": ["Maybe she can come and visit.", "Perhaps she can come and visit."]}
+{"id": "lb:b150f9109-b1e89ab1d", "verdict": "ok", "en": ["By the way, maybe I can come and visit you.", "By the way, perhaps I can come and visit you."]}
+{"id": "lb:10e4828b-10c44bbb", "verdict": "ok", "en": ["It is morning."]}
+{"id": "lb:b16f66e1c-b17352819", "verdict": "ok", "en": ["Soon it is morning.", "It will soon be morning.", "Soon it will be morning."]}
+{"id": "8s:88f88a8", "verdict": "ok", "en": ["He is coming to Stockholm on Friday morning.", "He comes to Stockholm on Friday morning."]}
+{"id": "lb:2a41501f-2a542289", "verdict": "ok", "en": ["Alva is so nice.", "Alva is so pleasant."]}
+{"id": "lb:2a20a9ee-2aa2e923", "verdict": "ok", "en": ["It is going to be nice.", "It will be nice."]}
+{"id": "lb:10ef6247-10a01cce", "verdict": "ok", "en": ["I am going to think about something nice.", "I will think about something nice.", "I am going to think of something nice."]}
+{"id": "lb:b1e014bf2-b124e5a90", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:162c758", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:dbbd1be", "verdict": "ok", "en": ["He is just an ordinary person, after all.", "He is only an ordinary person, after all.", "He is just an ordinary human being, after all."]}
+{"id": "lb:1033afb1-103df12b", "verdict": "ok", "en": ["He looks at us while he talks.", "He is looking at us while he talks.", "He looks at us while he is talking."]}
+{"id": "lb:2af72b3e-2ab95d69", "verdict": "ok", "en": ["While they talk, he looks at Alva.", "While they are talking, he looks at Alva.", "While they are talking, he is looking at Alva."]}
+{"id": "lb:b14e17909-b1cb3107a", "verdict": "reject", "reason": "not to imitate: literary, unusual word order"}
+{"id": "lb:b19b90935-b1b7f3514", "verdict": "reject", "reason": "needs context: specific person, inverted fragment-like sentence"}
+{"id": "lb:2a1b3143-2ad8cc5a", "verdict": "ok", "en": ["She does not recognize the name.", "She does not recognise the name."]}
+{"id": "8s:856f86b", "verdict": "reject", "reason": "news-specific: unknown organisation"}
+{"id": "8s:0ad28f9", "verdict": "ok", "en": ["Now autumn is coming.", "Now fall is coming.", "Autumn is coming now."]}
+{"id": "lb:2a49726d-2a92dff1", "verdict": "ok", "en": ["It is autumn now.", "It is fall now."]}
+{"id": "8s:961c3bb", "verdict": "ok", "en": ["Now it is autumn.", "Now it is fall."]}
+{"id": "8s:a4b06a5", "verdict": "ok", "en": ["Now winter is coming.", "Winter is coming now."]}
+{"id": "8s:16c3463", "verdict": "ok", "en": ["Winter is on its way.", "Winter is on the way."]}
+{"id": "8s:7ef1f44", "verdict": "reject", "reason": "news-specific: unspecified championship"}
+{"id": "lb:10682d3e-107e1011", "verdict": "ok", "en": ["She is a friend when you are alone.", "She is a friend when one is alone."]}
+{"id": "8s:13dfb42", "verdict": "reject", "reason": "news-specific: political"}
+{"id": "lb:2ab606cd-2ac70b25", "verdict": "reject", "reason": "needs context: unclear 'det', addressed to a character"}
+{"id": "8s:061a414", "verdict": "ok", "en": ["What do they do then?", "What do they do afterwards?", "What are they doing then?"]}
+{"id": "lb:2abdaf05-2a0c6374", "verdict": "ok", "en": ["We will have to take that later.", "We will have to take it later.", "We will have to deal with that later."]}
+{"id": "8s:851ef86", "verdict": "reject", "reason": "needs context: news-specific and unclear"}
+{"id": "8s:16ba91f", "verdict": "ok", "en": ["Often we need them.", "We often need them."]}
+{"id": "8s:f9964d3", "verdict": "ok", "en": ["It happens quite often.", "That happens quite often.", "It happens fairly often."]}
+{"id": "8s:4620aa2", "verdict": "ok", "en": ["We do not meet so often.", "We do not meet that often.", "We do not see each other so often."]}
+{"id": "8s:06dbb6c", "verdict": "ok", "en": ["Now there are three.", "There are three now."]}
+{"id": "lb:1029d87a-10cd2b39", "verdict": "ok", "en": ["Finally we are going to do something, all three of us.", "At last we are going to do something, all three of us."]}
+{"id": "8s:1389ab8", "verdict": "ok", "en": ["All three come from Stockholm.", "All three are from Stockholm."]}
+{"id": "8s:7bfef11", "verdict": "ok", "en": ["It is new.", "That is new."]}
+{"id": "8s:063846e", "verdict": "reject", "reason": "needs context: 'en ny' has no referent"}
+{"id": "8s:13b2d18", "verdict": "reject", "reason": "needs context: 'ett nytt' has no referent"}
+{"id": "8s:06cddc9", "verdict": "ok", "en": ["The program is called Klimatkampen.", "The programme is called Klimatkampen."]}
+{"id": "8s:7ba215e", "verdict": "ok", "en": ["The program is called Hjälp!", "The programme is called Hjälp!"]}
+{"id": "8s:db608a2", "verdict": "ok", "en": ["The program is called Sommar.", "The programme is called Sommar."]}
+{"id": "lb:10cc73e0-10055d8a", "verdict": "ok", "en": ["It is going quite well.", "It goes quite well.", "It is going pretty well."]}
+{"id": "lb:2a8116b4-2aac5529", "verdict": "ok", "en": ["She says it quite loudly.", "She says it fairly loudly.", "She says it quite loud."]}
+{"id": "8s:0a07148", "verdict": "ok", "en": ["Many want to be outside.", "Many people want to be outside.", "Many want to be outdoors."]}
+{"id": "lb:b1d0d2bfb-b1f176faa", "verdict": "ok", "en": ["It is starting to get nice outside.", "It is beginning to get nice outside.", "It is starting to be nice outside."]}
+{"id": "8s:7e9d50f", "verdict": "reject", "reason": "news-specific: sports result"}
+{"id": "lb:102b7859-108eb907", "verdict": "ok", "en": ["It is fantastic!", "That is fantastic!"]}
+{"id": "lb:2ad11592-2aa18bbb", "verdict": "ok", "en": ["It really is fantastic!", "That really is fantastic!", "That is fantastic, of course!"]}
+{"id": "8s:3e69f1e", "verdict": "ok", "en": ["It is fantastically good.", "It is incredibly good.", "That is fantastically good."]}
+{"id": "lb:15a1e61b-1510280b", "verdict": "ok", "en": ["It sounds exciting.", "That sounds exciting."]}
+{"id": "lb:b112183d8-b1bc20d26", "verdict": "ok", "en": ["Is it exciting?", "Is that exciting?"]}
+{"id": "8s:968efeb", "verdict": "ok", "en": ["It is exciting."]}
+{"id": "8s:7be3485", "verdict": "ok", "en": ["They shout loudly.", "They are shouting loudly.", "They call out loudly."]}
+{"id": "lb:1007f538-1008ec45", "verdict": "ok", "en": ["Someone is calling for him.", "Someone calls for him.", "Somebody is calling for him."]}
+{"id": "lb:2a599307-2a110d0b", "verdict": "ok", "en": ["Martina is calling for her.", "Martina calls for her."]}
+{"id": "8s:16de0a2", "verdict": "ok", "en": ["He is angry."]}
+{"id": "lb:2a96f029-2a6142c9", "verdict": "reject", "reason": "needs context: fronted fragment-like sentence, unclear 'det'"}
+{"id": "8s:4c342e4", "verdict": "ok", "en": ["She is angry."]}
+{"id": "lb:b1052b071-b1d1c8e01", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "lb:b17552986-b1fe77af1", "verdict": "ok", "en": ["Do you feel like coming?", "Would you like to come?", "Do you want to come?"]}
+{"id": "lb:b18e108e9-b1705cbb3", "verdict": "ok", "en": ["I myself do not feel like it.", "Personally, I do not feel like it.", "I myself have no desire."]}
+{"id": "8s:96fea66", "verdict": "ok", "en": ["We must choose.", "We have to choose."]}
+{"id": "8s:0a43840", "verdict": "ok", "en": ["He must be able to choose.", "He has to be able to choose."]}
+{"id": "lb:b1fec7237-b194fa903", "verdict": "ok", "en": ["You just have to choose.", "All you have to do is choose.", "It is just a matter of choosing."]}
+{"id": "lb:2ac4db97-2ad7ccbf", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'"}
+{"id": "lb:b1797a4e7-b19c8aef5", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "lb:328b01fd5-3263c6f65", "verdict": "ok", "en": ["So now he chooses to quit.", "So now he is choosing to quit.", "So now he chooses to stop."]}
+{"id": "8s:0ab1d35", "verdict": "ok", "en": ["Many want to swim.", "Many people want to swim.", "Many want to go swimming."]}
+{"id": "8s:3e1caa1", "verdict": "ok", "en": ["No one is allowed to swim.", "Nobody is allowed to swim.", "No one may swim."]}
+{"id": "lb:2a25345b-2af7b63d", "verdict": "ok", "en": ["She is sick.", "She is ill."]}
+{"id": "lb:2a7624e9-2a21bef0", "verdict": "ok", "en": ["Is he sick?", "Is he ill?"]}
+{"id": "lb:2a89ca2d-2a9f19fb", "verdict": "ok", "en": ["I am sick.", "I am ill."]}
+{"id": "8s:06669b2", "verdict": "ok", "en": ["The risk is very small."]}
+{"id": "lb:328e76832-323e65804", "verdict": "ok", "en": ["They are taking a big risk.", "They take a big risk.", "They are taking a great risk."]}
+{"id": "lb:8a686f2dc-8a8b1cf14", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:8a556d0d2-8a1b1ef66", "verdict": "ok", "en": ["How common is it?", "How common is that?"]}
+{"id": "8s:47ef804", "verdict": "ok", "en": ["It is very common.", "That is very common."]}
+{"id": "8s:46f7b49", "verdict": "ok", "en": ["They are sick.", "They are ill."]}
+{"id": "lb:2a98bd6f-2a778000", "verdict": "reject", "reason": "needs context: confusing name"}
+{"id": "lb:2aa49ca6-2a52ec74", "verdict": "reject", "reason": "needs context: confusing name"}
+{"id": "lb:324efd5f0-327bfbfb5", "verdict": "ok", "en": ["I am angry."]}
+{"id": "lb:b110aa2cb-b1c6147fb", "verdict": "ok", "en": ["Are you sick?", "Are you ill?"]}
+{"id": "8s:7bb7341", "verdict": "ok", "en": ["Many are sick.", "Many people are sick.", "Many are ill."]}
+{"id": "lb:b17c814b6-b1b55c6c9", "verdict": "ok", "en": ["Are you angry?"]}
+{"id": "lb:101fbb1c-106d9101", "verdict": "ok", "en": ["When shall we swim?", "When are we going to swim?", "When are we going swimming?"]}
+{"id": "lb:2a207bce-2a9d3508", "verdict": "ok", "en": ["Why is she angry?"]}
+{"id": "8s:ccc1708", "verdict": "ok", "en": ["Many are angry.", "Many people are angry."]}
+{"id": "lb:2a47c0e1-2a1df47c", "verdict": "ok", "en": ["Alva sounds angry now."]}
+{"id": "8s:db83ef3", "verdict": "reject", "reason": "grammar: comparative 'fler'"}
+{"id": "lb:2a58f733-2a880885", "verdict": "ok", "en": ["He is not angry."]}
+{"id": "8s:dbf7269", "verdict": "ok", "en": ["Many get sick.", "Many people get sick.", "Many are getting sick."]}
+{"id": "lb:2a7d2934-2ae9748c", "verdict": "ok", "en": ["She looks angry."]}
+{"id": "8s:03c6b13", "verdict": "ok", "en": ["It is going to be exciting.", "It will be exciting."]}
+{"id": "8s:0663c2b", "verdict": "ok", "en": ["No one needs to get angry.", "Nobody needs to get angry.", "No one has to get angry."]}
+{"id": "lb:b12a6d150-b1e338f0b", "verdict": "ok", "en": ["Shall we swim now?", "Are we going to swim now?", "Shall we go swimming now?"]}
+{"id": "8s:06d8593", "verdict": "reject", "reason": "not to imitate: 'kommer bli' without 'att'"}
+{"id": "lb:b13385e6d-b1ae755de", "verdict": "ok", "en": ["Ludde loves to swim.", "Ludde loves swimming.", "Ludde loves to bathe."]}
+{"id": "lb:b1567f3b7-b10e5f4db", "verdict": "ok", "en": ["It makes me angry.", "That makes me angry."]}
+{"id": "lb:b175a3f2a-b18ebfd6e", "verdict": "ok", "en": ["Sally is not sick.", "Sally is not ill."]}
+{"id": "8s:0a65374", "verdict": "ok", "en": ["Someone is swimming.", "Someone swims.", "Somebody is swimming."]}
+{"id": "lb:b1985130c-b1f04db8d", "verdict": "ok", "en": ["Maybe she is sick.", "Perhaps she is sick.", "She may be sick."]}
+{"id": "8s:134806e", "verdict": "reject", "reason": "news-specific: real person"}
+{"id": "8s:13e6900", "verdict": "reject", "reason": "needs context: 'nya' has no referent"}
+{"id": "lb:b1f331224-b17fb5e4b", "verdict": "ok", "en": ["It is brand new.", "It is completely new."]}
+{"id": "lb:2a1badb3-2aa9bcb5", "verdict": "reject", "reason": "needs context: elliptical wish clause"}
+{"id": "8s:47a899a", "verdict": "ok", "en": ["He is very angry."]}
+{"id": "lb:2ae7c824-2a30db0c", "verdict": "ok", "en": ["Now I want to be sick!", "Now I want to be ill!"]}
+{"id": "8s:4c39498", "verdict": "reject", "reason": "news-specific: real person"}
+{"id": "lb:32ad81947-3293768bb", "verdict": "ok", "en": ["Markus is angry and sad.", "Markus is angry and upset."]}
+{"id": "8s:4cf0a02", "verdict": "reject", "reason": "news-specific: sports team"}
+{"id": "8s:7b3168a", "verdict": "reject", "reason": "news-specific: crime story; demonstrative 'det programmet'"}
+{"id": "lb:b12209754-b14599b5d", "verdict": "ok", "en": ["Are you sick too, or what?", "Are you also sick, or what?", "Are you ill too, or what?"]}
+{"id": "8s:7b7f286", "verdict": "ok", "en": ["I feel angry.", "I am feeling angry."]}
+{"id": "lb:b15071cb6-b1f29fa04", "verdict": "ok", "en": ["It just makes me angry.", "That just makes me angry.", "It only makes me angry."]}
+{"id": "8s:7bdd1c2", "verdict": "ok", "en": ["They are feeling quite well.", "They feel quite well.", "They are doing quite well."]}
+{"id": "8s:7e32ea5", "verdict": "ok", "en": ["A new year begins.", "A new year is beginning.", "A new year starts."]}
+{"id": "lb:1022a9e1-1094fd07", "verdict": "reject", "reason": "not to imitate: subject left out"}
+{"id": "lb:109ad689-10b7e670", "verdict": "ok", "en": ["We shout again and again.", "We shout over and over again.", "We are shouting again and again."]}
+{"id": "8s:7ee505a", "verdict": "ok", "en": ["Do I look sick?", "Do I look ill?"]}
+{"id": "lb:10fb58bf-10985a8a", "verdict": "ok", "en": ["Is there anything new about Maja?", "Is there any news about Maja?"]}
+{"id": "lb:2a65de56-2a859bd9", "verdict": "ok", "en": ["Is she getting sick?", "Is she about to get sick?", "Is she getting ill?"]}
+{"id": "8s:96b4db7", "verdict": "ok", "en": ["Such things are quite common.", "That kind of thing is quite common.", "That sort of thing is fairly common."]}
+{"id": "8s:96f3e01", "verdict": "reject", "reason": "news-specific: unknown programme, inverted"}
+{"id": "lb:b1f97b1dc-b17abe03c", "verdict": "ok", "en": ["Are you not angry with me?", "Are you not angry at me?", "Are you not mad at me?"]}
+{"id": "8s:c4d83fb", "verdict": "ok", "en": ["Some are angry too.", "Some are also angry.", "Some people are angry too."]}
+{"id": "8s:cc0ccf7", "verdict": "ok", "en": ["It can be exciting.", "It could get exciting.", "It may be exciting."]}
