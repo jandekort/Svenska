@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svenska trial player</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #ffffff; --ink: #1d2733; --muted: #66727f; --line: #d9d5cb;
+    --accent: #1f5f8b; --accent-ink: #ffffff; --good: #2f7d4f; --good-bg: #e4f2e8;
+    --bad: #a8402f; --bad-bg: #f8e6e2; --tile: #ffffff; --slot: #ece9e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181d; --card: #1d232a; --ink: #e8ecef; --muted: #98a4b0; --line: #313a44;
+      --accent: #6fb1dc; --accent-ink: #10202c; --good: #7fcf9d; --good-bg: #1c3226;
+      --bad: #f0907d; --bad-bg: #3a211d; --tile: #27303a; --slot: #181d23;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p { margin: 8px 0; }
+  .muted { color: var(--muted); font-size: 0.92rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--tile); color: var(--ink); padding: 9px 14px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; padding: 11px 20px; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .bar { height: 8px; background: var(--slot); border-radius: 99px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width 0.25s; }
+  .kind { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.75rem; color: var(--muted); margin-top: 14px; }
+  .prompt { font-size: 1.45rem; font-weight: 600; margin: 6px 0 16px; }
+  .slot { min-height: 58px; background: var(--slot); border-radius: 12px; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; min-height: 48px; }
+  .tile { box-shadow: 0 2px 0 var(--line); }
+  input[type=text] { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--tile); color: var(--ink); }
+  select { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--tile); color: var(--ink); }
+  .fb { border-radius: 12px; padding: 12px 14px; margin-top: 16px; }
+  .fb.good { background: var(--good-bg); color: var(--good); }
+  .fb.bad { background: var(--bad-bg); color: var(--bad); }
+  .fb b { display: block; }
+  .fb span { color: var(--ink); }
+  .meta { font-size: 0.8rem; color: var(--muted); margin-top: 12px; word-break: break-word; }
+  .foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin-top: 8px; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Svenska trial player</h1>
+  <p class="muted">A test harness for unit files, not the final app. Everything stays in this browser tab.</p>
+
+  <section id="setup" class="card">
+    <p><b>1. Load unit files</b> from <code>build/units/</code> (for example <code>u01.jsonl</code>). Several at once is fine.</p>
+    <input id="file" type="file" accept=".jsonl,.json,.txt" multiple aria-label="Unit files">
+    <p id="loaded" class="muted">No file loaded. You can also try the six built-in demo sentences.</p>
+    <p><b>2. Session</b></p>
+    <div class="row">
+      <label>Questions <select id="count"><option>10</option><option selected>15</option><option>25</option><option value="9999">All</option></select></label>
+      <label>Order <select id="order"><option value="easy">Shortest first</option><option value="random">Random</option></select></label>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <label><input type="checkbox" id="k1" checked> Build English (tiles)</label>
+      <label><input type="checkbox" id="k2" checked> Build Swedish (tiles)</label>
+      <label><input type="checkbox" id="k3" checked> Type English</label>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <button class="primary" id="start">Start</button>
+      <button id="demo">Use demo sentences</button>
+    </div>
+  </section>
+
+  <section id="quiz" class="card" hidden>
+    <div class="bar" aria-hidden="true"><div id="prog"></div></div>
+    <div class="kind" id="kind"></div>
+    <div class="prompt" id="prompt" lang="sv"></div>
+    <div id="tiles">
+      <div class="slot" id="slot" aria-label="Your answer"></div>
+      <div class="bank" id="bank" aria-label="Word tiles"></div>
+    </div>
+    <div id="typing" hidden><input type="text" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your translation"></div>
+    <div id="fb" class="fb" role="status" hidden></div>
+    <div class="foot">
+      <button id="flag" title="Mark this sentence as a problem for review">Flag sentence</button>
+      <button class="primary" id="go">Check</button>
+    </div>
+    <div class="meta" id="meta"></div>
+  </section>
+
+  <section id="done" class="card" hidden>
+    <h1 id="score"></h1>
+    <p id="summary" class="muted"></p>
+    <div id="missed"></div>
+    <div class="row" style="margin-top:16px">
+      <button class="primary" id="again">New session</button>
+      <button id="dl" hidden>Download flags as review findings</button>
+    </div>
+    <p class="muted" id="dlnote" hidden>Save the file in the repository's <code>reviews/</code> folder; the fixer agent reads it.</p>
+  </section>
+</main>
+
+<script>
+"use strict";
+const DEMO = [
+  {id:"demo:1", unit:1, sv:"Hon dricker.", en:["She drinks.","She is drinking."], targets:["dricka/vb"]},
+  {id:"demo:2", unit:1, sv:"Jag dricker vatten.", en:["I drink water.","I am drinking water."], targets:["vatten/nn"]},
+  {id:"demo:3", unit:1, sv:"Han äter ett äpple.", en:["He eats an apple.","He is eating an apple."], targets:["äpple/nn"]},
+  {id:"demo:4", unit:1, sv:"Hon är en kvinna.", en:["She is a woman."], targets:["kvinna/nn"]},
+  {id:"demo:5", unit:1, sv:"Jag är inte en pojke.", en:["I am not a boy."], targets:["pojke/nn","inte/x"]},
+  {id:"demo:6", unit:1, sv:"Han har vatten.", en:["He has water."], targets:["ha/vb"]}
+];
+const CONTRACTIONS = {"i'm":"i am","you're":"you are","he's":"he is","she's":"she is","it's":"it is","we're":"we are",
+  "they're":"they are","that's":"that is","what's":"what is","who's":"who is","where's":"where is","there's":"there is",
+  "isn't":"is not","aren't":"are not","don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot",
+  "can not":"cannot","won't":"will not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not",
+  "i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will",
+  "let's":"let us","i'd":"i would"};
+const $ = id => document.getElementById(id);
+let sentences = [], queue = [], pos = 0, right = 0, missed = [], flags = [], current = null, checked = false;
+
+function words(s) {            // display tokens: words without surrounding punctuation
+  return s.normalize("NFC").replace(/[’‘]/g, "'").split(/\s+/)
+    .map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")).filter(Boolean);
+}
+function norm(s) {             // comparison form
+  let t = words(s).join(" ").toLowerCase();
+  for (const [a, b] of Object.entries(CONTRACTIONS)) t = t.split(a).join(b);
+  return t.replace(/\s+/g, " ").trim();
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function parse(text) {
+  const out = [];
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    try {
+      const r = JSON.parse(line);
+      if (typeof r.sv === "string" && Array.isArray(r.en) && r.en.length) out.push(r);
+    } catch (e) { /* skip malformed line */ }
+  }
+  return out;
+}
+$("file").addEventListener("change", async e => {
+  sentences = [];
+  for (const f of e.target.files) sentences.push(...parse(await f.text()));
+  const units = [...new Set(sentences.map(r => r.unit))].sort((a, b) => a - b);
+  $("loaded").textContent = sentences.length
+    ? `${sentences.length} sentences loaded from unit ${units.join(", ")}.`
+    : "No usable sentences found in that file. Expected one JSON object per line with sv and en.";
+});
+$("demo").addEventListener("click", () => { sentences = DEMO.slice(); $("loaded").textContent = "Six demo sentences loaded."; });
+
+function kinds() { return ["k1", "k2", "k3"].filter(k => $(k).checked); }
+$("start").addEventListener("click", () => {
+  if (!sentences.length) { $("loaded").textContent = "Load a unit file first, or use the demo sentences."; return; }
+  const ks = kinds();
+  if (!ks.length) { $("loaded").textContent = "Tick at least one exercise type."; return; }
+  let pool = sentences.slice();
+  if ($("order").value === "easy") pool.sort((a, b) => words(a.sv).length - words(b.sv).length || String(a.id).localeCompare(String(b.id)));
+  else shuffle(pool);
+  pool = pool.slice(0, Number($("count").value));
+  queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length] }));
+  pos = 0; right = 0; missed = []; flags = [];
+  $("setup").hidden = true; $("done").hidden = true; $("quiz").hidden = false;
+  show();
+});
+
+function names(lang) {        // words seen capitalised inside a sentence: treated as names
+  const set = new Set();
+  for (const o of sentences) words(lang === "sv" ? o.sv : o.en[0]).slice(1).forEach(w => { if (/^\p{Lu}/u.test(w)) set.add(w); });
+  return set;
+}
+function tileWords(text, lang) {   // keep capitals of names and of English "I"; lower-case a plain first word
+  const nm = names(lang);
+  return words(text).map((w, i) => {
+    if (lang === "en" && /^I('|$)/.test(w)) return w;
+    if (i === 0) return nm.has(w) ? w : w.toLowerCase();
+    return w;
+  });
+}
+function distractors(r, lang, n) {
+  const own = new Set(words(lang === "sv" ? r.sv : r.en[0]).map(w => w.toLowerCase()));
+  const pool = new Set();
+  for (const o of sentences) if (o !== r) for (const w of tileWords(lang === "sv" ? o.sv : o.en[0], lang)) {
+    if (/^\p{Lu}/u.test(w)) continue;       // never use a name as a distractor
+    if (!own.has(w.toLowerCase())) pool.add(w);
+  }
+  return shuffle([...pool]).slice(0, n);
+}
+function tile(text, from) {
+  const b = document.createElement("button");
+  b.className = "tile"; b.textContent = text; b.type = "button";
+  b.addEventListener("click", () => { if (checked) return; (b.parentElement.id === "bank" ? $("slot") : $("bank")).appendChild(b); });
+  from.appendChild(b);
+}
+function show() {
+  current = queue[pos]; checked = false;
+  const { r, kind } = current;
+  $("prog").style.width = (100 * pos / queue.length) + "%";
+  $("fb").hidden = true; $("go").textContent = "Check"; $("flag").disabled = false; $("flag").textContent = "Flag sentence";
+  $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false;
+  const toSv = kind === "k2";
+  $("kind").textContent = kind === "k1" ? "Build the English sentence" : toSv ? "Build the Swedish sentence" : "Type the English translation";
+  $("prompt").textContent = toSv ? r.en[0] : r.sv;
+  $("prompt").lang = toSv ? "en" : "sv";
+  $("tiles").hidden = kind === "k3"; $("typing").hidden = kind !== "k3";
+  if (kind !== "k3") {
+    const lang = toSv ? "sv" : "en";
+    const base = tileWords(toSv ? r.sv : r.en[0], lang);
+    for (const w of shuffle(base.concat(distractors(r, lang, Math.min(4, Math.max(2, base.length)))))) tile(w, $("bank"));
+  } else { $("answer").focus(); }
+  $("meta").textContent = `${pos + 1} of ${queue.length} · ${r.id}` + (r.targets && r.targets.length ? ` · practises ${r.targets.join(", ")}` : "");
+}
+function check() {
+  const { r, kind } = current;
+  const given = kind === "k3" ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ");
+  if (!given.trim()) return;
+  const accepted = kind === "k2" ? [r.sv] : r.en;
+  const ok = accepted.some(a => norm(a) === norm(given));
+  checked = true; $("answer").readOnly = true;
+  const fb = $("fb"); fb.hidden = false; fb.className = "fb " + (ok ? "good" : "bad"); fb.innerHTML = "";
+  const head = document.createElement("b"); head.textContent = ok ? "Correct" : "Not quite"; fb.appendChild(head);
+  const body = document.createElement("span");
+  body.textContent = (kind === "k2" ? r.sv : accepted.join("  /  ")) + (kind === "k2" ? "" : "   (" + r.sv + ")");
+  fb.appendChild(body);
+  if (ok) right++; else missed.push({ r, given });
+  $("go").textContent = pos + 1 < queue.length ? "Next" : "Finish";
+  if (kind !== "k3") $("go").focus();
+}
+$("go").addEventListener("click", () => {
+  if (!checked) return check();
+  pos++;
+  if (pos < queue.length) show(); else finish();
+});
+// Enter checks, a second Enter continues. Focus stays in the field: moving it to the button
+// mid-keypress made the browser "click" the button again and skip the feedback.
+$("answer").addEventListener("keydown", e => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  if (!e.repeat) $("go").click();
+});
+$("flag").addEventListener("click", () => {
+  const why = prompt("What is wrong with this sentence? (unnatural Swedish, wrong English, too hard, ...)");
+  if (why === null) return;
+  flags.push({ id: current.r.id, severity: "warn", problem: why.trim() || "flagged in trial player",
+    proposal: "review", sv: current.r.sv, en: current.r.en });
+  $("flag").disabled = true; $("flag").textContent = "Flagged";
+});
+function finish() {
+  $("quiz").hidden = true; $("done").hidden = false;
+  $("score").textContent = `${right} of ${queue.length} correct`;
+  $("summary").textContent = flags.length ? `${flags.length} sentence(s) flagged for review.` : "No sentences flagged.";
+  const box = $("missed"); box.innerHTML = "";
+  if (missed.length) {
+    const t = document.createElement("table");
+    t.innerHTML = "<tr><th>Swedish</th><th>English</th><th>You wrote</th></tr>";
+    for (const m of missed) {
+      const tr = document.createElement("tr");
+      for (const v of [m.r.sv, m.r.en[0], m.given]) { const td = document.createElement("td"); td.textContent = v; tr.appendChild(td); }
+      t.appendChild(tr);
+    }
+    box.appendChild(t);
+  }
+  $("dl").hidden = $("dlnote").hidden = !flags.length;
+}
+$("dl").addEventListener("click", () => {
+  const unit = String(flags.length ? (sentences.find(s => s.id === flags[0].id) || {}).unit || 0 : 0).padStart(2, "0");
+  const blob = new Blob([flags.map(f => JSON.stringify(f)).join("\n") + "\n"], { type: "application/x-ndjson" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `u${unit}.human.jsonl`; a.click();
+  URL.revokeObjectURL(a.href);
+});
+$("again").addEventListener("click", () => { $("done").hidden = true; $("setup").hidden = false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+# Theme word lists: plain Swedish lemmas grouped by topic.
+# A preference, not a syllabus: the planner favours a listed word in a chapter that has the theme,
+# but only plans it if the word has the right level and enough sentences.
+# DRAFT (machine-assisted). Edit freely, then run: python -m svenska plan choose
+
+greetings = [
+  "hej", "hejdå", "tack", "ja", "nej", "förlåt", "ursäkta", "varsågod", "välkommen", "adjö",
+  "god", "morgon", "kväll", "natt", "heta", "må", "bra", "hur", "tala", "prata",
+  "förstå", "dag", "vad", "namn", "svenska", "engelska", "komma", "från", "nu", "också",
+  "mycket", "hallå", "grattis", "trevlig", "träffa", "träffas", "vän", "fru", "herr", "språk",
+  "franska", "tyska", "okej", "ledsen", "glad", "snäll", "vänlig", "artig", "hälsa", "säga",
+  "kalla", "känna", "ursäkt", "eftermiddag", "idag", "igen", "snart", "gärna", "lycka", "tur",
+  "väl", "fin", "vänligen",
+]
+
+food = [
+  "mat", "äta", "dricka", "vatten", "kaffe", "te", "mjölk", "bröd", "smör", "ost",
+  "kött", "fisk", "ägg", "frukt", "äpple", "grönsak", "potatis", "ris", "soppa", "sallad",
+  "frukost", "lunch", "middag", "restaurang", "meny", "nota", "beställa", "servitör", "hungrig", "törstig",
+  "god", "smaka", "glas", "kopp", "tallrik", "kniv", "gaffel", "sked", "vin", "öl",
+  "efterrätt", "kaka", "socker", "salt", "apelsin", "banan", "pizza", "glass", "choklad", "laga",
+  "köpa", "gilla", "koka", "kyckling", "smörgås", "tårta", "yoghurt", "godis", "vegetarian", "flaska",
+  "baka", "måltid", "pasta", "tomat", "ananas", "popcorn", "drink", "föredra", "hata", "färsk",
+  "söt", "bitter", "varm", "kall", "mätt", "allergisk", "vegan", "rödvin", "vitlök", "korv",
+  "paj", "macka", "nötkött", "morot", "majs", "vete", "spenat", "jordgubbe", "körsbär", "päron",
+  "mandel", "jordnöt", "nöt", "muffins", "pannkaka", "chokladkaka", "spagetti", "couscous", "vårrulle", "skräpmat",
+  "kvällsmat", "kvitto", "servera", "grilla", "salta", "skala", "hälla", "blanda", "duka", "diska",
+  "kock", "ugn", "ätpinne", "rå", "rutten", "hälsosam", "nyttig", "smak", "lukta", "lukt",
+  "törst", "äggula",
+]
+
+work = [
+  "jobb", "arbete", "arbeta", "jobba", "lärare", "läkare", "polis", "sjuksköterska", "advokat", "chef",
+  "kontor", "skola", "sjukhus", "student", "företag", "bank", "affär", "möte", "tjäna", "peng",
+  "lön", "upptagen", "trött", "ledig", "bli", "präst", "soldat", "doktor", "tandläkare", "kock",
+  "sångare", "musiker", "skådespelare", "författare", "politiker", "bonde", "domare", "brandman", "frisör", "rörmokare",
+  "taxichaufför", "kapten", "president", "yrke", "karriär", "anställa", "studera", "undervisa", "sälja", "betala",
+  "kund", "fabrik", "butik", "pension", "arbetslös", "elev", "professor", "arbetsintervju", "anställd", "erfaren",
+  "uppgift", "projekt", "kontrakt", "avskeda", "avgå", "pensionera", "affärsman", "chaufför", "expert", "artist",
+  "skådespelerska", "ordförande", "borgmästare", "vakt", "förare", "bilförare",
+]
+
+home = [
+  "hus", "hem", "lägenhet", "rum", "kök", "badrum", "sovrum", "vardagsrum", "dörr", "fönster",
+  "bord", "stol", "säng", "soffa", "lampa", "hyra", "bo", "flytta", "granne", "trappa",
+  "hiss", "balkong", "trädgård", "möbel", "nyckel", "tv", "bil", "bok", "dator", "telefon",
+  "klocka", "tak", "golv", "vägg", "toalett", "garage", "källare", "hylla", "kylskåp", "matta",
+  "spegel", "sak", "låda", "väska", "penna", "papper", "tidning", "radio", "kamera", "äga",
+  "städa", "tvätta", "öppna", "stänga", "garderob", "våning", "övervåning", "ugn", "kudde", "filt",
+  "handduk", "tvål", "dusch",
+]
+
+hobbies = [
+  "spela", "läsa", "sjunga", "dansa", "simma", "tennis", "fotboll", "musik", "film", "piano",
+  "gitarr", "schack", "golf", "spel", "hobby", "bok", "sång", "låt", "måla", "rita",
+  "fiska", "jogga", "springa", "titta", "lyssna", "resa", "cykla", "cykel", "promenad", "promenera",
+  "konsert", "bio", "teater", "baseball", "volleyboll", "sport", "match", "träna", "yoga", "fiol",
+  "tv-spel", "roman", "dikt", "samla", "foto", "fotografi", "kamera", "leka", "lek", "docka",
+  "leksak", "fritid", "rolig", "kul", "intresserad", "dagbok", "simning", "skida", "klättra", "segla",
+]
+
+animals = [
+  "djur", "hund", "katt", "häst", "fågel", "fisk", "ko", "gris", "get", "apa",
+  "lejon", "tiger", "elefant", "giraff", "björn", "orm", "spindel", "räv", "mus", "råtta",
+  "kanin", "sköldpadda", "papegoja", "haj", "fjäril", "insekt", "fluga", "myra", "ekorre", "anka",
+  "höna", "duva", "dinosaurie", "fladdermus", "hamster", "kattunge", "ponny", "djurpark", "zoo", "bur",
+  "svans", "ving", "vild", "farlig", "snabb", "långsam", "söt", "mata", "jaga", "bita",
+  "skälla", "flyga", "hoppa", "klättra", "jama", "mjölka", "tjock", "bonde", "bondgård", "gräs",
+  "mjölk", "ägg", "kött", "fiska", "natur", "skog", "regnskog", "djungel", "bete", "kull",
+]
+
+travel = [
+  "resa", "åka", "tåg", "buss", "bil", "flygplan", "flygplats", "station", "biljett", "hotell",
+  "pass", "karta", "väska", "resväska", "taxi", "båt", "skepp", "semester", "turist", "land",
+  "stad", "utomlands", "besöka", "flyga", "köra", "komma", "anlända", "lämna", "stanna", "vänta",
+  "strand", "hav", "ö", "museum", "ambassad", "språk", "bagage", "passagerare", "tunnelbana", "busshållplats",
+  "hållplats", "avgång", "flyg", "kust", "hamn", "gräns", "utlänning", "vykort", "körkort", "parkera",
+  "cykel", "vart", "när", "varför", "hur", "vilken", "hit", "dit", "härifrån", "väg",
+  "gata", "höger", "vänster", "rak", "nära", "långt", "bredvid", "framför", "bakom", "mellan",
+  "där", "hörn", "bro", "park", "bank", "butik", "affär", "kyrka", "bibliotek", "restaurang",
+  "sjukhus", "skola", "torn", "byggnad", "by",
+]
+
+directions = [
+  "väg", "gata", "höger", "vänster", "rak", "nära", "långt", "bredvid", "framför", "bakom",
+  "mellan", "där", "dit", "hit", "hörn", "bro", "park", "bank", "butik", "affär",
+  "kyrka", "bibliotek", "restaurang", "sjukhus", "skola", "station", "hotell", "torn", "byggnad", "stad",
+  "by", "plats", "ställe", "gå", "köra", "svänga", "korsa", "följa", "hitta", "leta",
+  "ligga", "stå", "vilse", "norra", "söder", "karta", "kilometer", "meter", "mil", "sida",
+  "närhet", "framåt", "tillbaka", "runt", "förbi", "genom", "över", "under", "vid", "till",
+]
+
+clothing = [
+  "kläder", "skjorta", "byxa", "kjol", "klänning", "jacka", "rock", "tröja", "sko", "strumpa",
+  "hatt", "mössa", "handske", "halsduk", "kostym", "storlek", "prova", "passa", "köpa", "sälja",
+  "affär", "pris", "billig", "dyr", "betala", "kassa", "kvitto", "slips", "kappa", "sjal",
+  "t-shirt", "glasöga", "solglasögon", "väska", "handväska", "örhänge", "ring", "klocka", "armbandsur", "ärm",
+  "ficka", "knapp", "ull", "skinn", "bära", "klä", "klädd", "tvätta", "stryka", "sy",
+  "byta", "naken", "snygg", "stilig", "ful", "vacker", "ny", "ren", "smutsig", "färg",
+  "tvätt", "smink", "nagellack", "tatuering", "paraply",
+]
+
+colors = [
+  "röd", "blå", "grön", "gul", "svart", "vit", "brun", "grå", "rosa", "lila",
+  "orange", "färg", "ljus", "mörk", "favoritfärg", "blek", "blond", "måla", "färga", "himmel",
+  "gräs", "sol", "blomma", "ros", "löv", "snö", "blod", "guld", "silver", "hår",
+  "öga", "klänning", "vacker", "ful", "se", "titta", "bild", "tavla", "penna", "papper",
+  "konst", "flagga", "apelsin", "banan", "tomat", "natt", "moln", "hav", "eld", "kol",
+]
+
+time = [
+  "måndag", "tisdag", "onsdag", "torsdag", "fredag", "lördag", "söndag", "januari", "februari", "mars",
+  "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december", "vecka",
+  "månad", "år", "timme", "minut", "sekund", "klocka", "idag", "imorgon", "igår", "nu",
+  "sedan", "tidig", "sen", "ofta", "alltid", "aldrig", "ibland", "dag", "natt", "morgon",
+  "kväll", "helg", "vår", "sommar", "höst", "vinter", "tid", "eftermiddag", "snart", "länge",
+  "jul", "födelsedag", "stund", "ögonblick", "halvtimme", "kvart", "dygn", "förra", "nästa", "första",
+  "sista", "redan", "ännu", "nyss", "nyligen", "ikväll", "övermorgon", "morse", "framtid", "början",
+  "slut", "vänta", "nyårsafton", "juldag", "schema", "väckarklocka", "försenad", "punktlig", "bråttom", "hinna",
+  "tidigare", "senare", "förut", "förr", "före", "efter", "innan", "tills", "medan", "kl.",
+  "halv", "åratal", "sommarlov", "semester", "ålder", "född",
+]
+
+family = [
+  "mamma", "pappa", "mor", "far", "bror", "syster", "son", "dotter", "barn", "familj",
+  "förälder", "man", "fru", "make", "maka", "farmor", "farfar", "mormor", "morfar", "kusin",
+  "moster", "faster", "morbror", "farbror", "barnbarn", "släkting", "syskon", "gift", "skild", "tvilling",
+  "bebis", "pojke", "flicka", "kvinna", "vuxen", "syskonbarn", "flickvän", "pojkvän", "baby", "bäbis",
+  "spädbarn", "tvillingbror", "storebror", "broder", "moder", "fader", "släkt", "änka", "förlovad", "bröllop",
+  "skilja", "gifte", "föda", "född", "tonåring", "barndom", "adoptera", "gravid", "begravning", "hem",
+  "unge", "kärlek", "älskling", "krama", "kyssa", "ålder", "efternamn",
+]
+
+objects = [
+  "sak", "låda", "väska", "penna", "papper", "bok", "nyckel", "klocka", "telefon", "dator",
+  "kamera", "glas", "kopp", "flaska", "kniv", "gaffel", "sked", "tallrik", "lampa", "spegel",
+  "paraply", "plånbok", "kuvert", "brev", "frimärke", "karta", "ordbok", "tidning", "leksak", "boll",
+  "docka", "sax", "rep", "hink", "korg", "burk", "påse", "paket", "kam", "tändare",
+  "nål", "spik", "stege", "verktyg", "maskin", "linjal", "blyertspenna", "kulspetspenna", "anteckningsbok", "tangentbord",
+  "skärm", "mobiltelefon", "mobil", "radio", "tv", "teve", "present", "gåva", "tung", "lätt",
+  "hård", "mjuk", "trasig", "vass", "rund", "tom", "full", "hjul", "motor", "ratt",
+  "cykel", "väckarklocka", "mikrofon", "kassaskåp", "symaskin", "gräsklippare", "kudde", "filt", "handduk", "tvål",
+  "schampo", "vas", "tavla", "bild", "foto", "möbel", "hylla", "skrivbord", "bänk", "ask",
+  "metall", "trä", "guld", "silver", "sten", "tegelsten",
+]
+
+places = [
+  "stad", "huvudstad", "by", "gata", "park", "bibliotek", "museum", "kyrka", "bank", "butik",
+  "affär", "restaurang", "hotell", "station", "flygplats", "sjukhus", "skola", "universitet", "postkontor", "fabrik",
+  "fängelse", "slott", "torn", "bro", "byggnad", "skyskrapa", "hamn", "marknad", "kontor", "bio",
+  "teater", "zoo", "djurpark", "moské", "tempel", "klinik", "gymm", "pool", "bar", "ambassad",
+  "plats", "ställe", "område", "befolkning", "borgmästare", "ligga", "finnas", "besöka", "granne", "parkering",
+  "tunnelbana", "busshållplats", "berg", "sjö", "flod", "skog", "hav", "strand", "ö", "himmel",
+  "sol", "måne", "stjärna", "träd", "blomma", "gräs", "sten", "jord", "grotta", "djungel",
+  "regnskog", "fält", "mark", "kust", "stig", "natur", "luft", "eld", "vind", "snö",
+  "regn", "is", "moln", "växt", "löv", "gren", "rot", "äppelträd", "körsbärsträd", "ek",
+  "gran", "land", "värld", "planet", "tält", "vandra", "klättra", "simma", "fiska", "bondgård",
+  "damm", "vild", "djup", "hög", "ros", "frö",
+]
+
+people = [
+  "människa", "person", "folk", "vän", "kompis", "flickvän", "pojkvän", "kille", "tjej", "grabb",
+  "gubbe", "dam", "herre", "granne", "fiende", "främling", "gäst", "kärlek", "kär", "förälskad",
+  "gift", "singel", "träffa", "träffas", "känna", "gilla", "hata", "lita", "kyssa", "krama",
+  "dejta", "sakna", "ensam", "tillsammans", "varandra", "par", "bröllop", "sällskap", "väninna", "klasskamrat",
+  "medlem", "grupp", "ledare", "hjälte", "idiot", "lögnare", "vänlig", "snäll", "elak", "ärlig",
+  "blyg",
+]
+
+education = [
+  "skola", "lärare", "elev", "student", "klass", "klassrum", "lektion", "läxa", "prov", "examen",
+  "universitet", "professor", "bok", "ordbok", "penna", "papper", "studera", "lära", "läsa", "skriva",
+  "plugga", "undervisa", "räkna", "stava", "matematik", "matte", "kemi", "historia", "språk", "engelska",
+  "franska", "ord", "mening", "fråga", "svar", "uppgift", "uppsats", "anteckning", "föreläsning", "ämne",
+  "huvudämne", "favoritämne", "kunskap", "nybörjare", "bibliotek", "kateder", "skrivbord", "sommarlov", "förklara", "svara",
+  "öva", "översätta", "översättning", "ordförråd", "verb", "latin", "filosofi", "astronomi", "klasskamrat",
+]
+
+geography = [
+  "land", "huvudstad", "stad", "värld", "ö", "hav", "berg", "flod", "sjö", "kust",
+  "gräns", "karta", "norra", "söder", "amerikan", "kanadensare", "europé", "ryss", "utlänning", "svensk",
+  "japansk", "grekisk", "fransk", "italiensk", "kinesisk", "tysk", "amerikansk", "engelsk", "rysk", "koreansk",
+  "polsk", "irisk", "norsk", "finsk", "turkisk", "spansk", "nederländsk", "japanska", "tyska", "spanska",
+  "finska", "kinesiska", "ryska", "arabiska", "ungerska", "danska", "norska", "befolkning", "nation", "stat",
+  "koloni", "klimat", "område", "resa", "ligga",
+]
+
+feelings = [
+  "glad", "ledsen", "arg", "rädd", "trött", "lycklig", "olycklig", "orolig", "nervös", "stolt",
+  "besviken", "upprörd", "förvånad", "kär", "ensam", "nöjd", "lugn", "avundsjuk", "generad", "förvirrad",
+  "deprimerad", "uttråkad", "tacksam", "lättad", "stressad", "skamsen", "irriterad", "frustrerad", "känna", "kännas",
+  "känsla", "gråta", "skratta", "le", "hata", "sakna", "oroa", "hoppas", "önska", "rädsla",
+  "lycka", "kärlek", "humör", "tår", "skratt", "leende", "hopp", "oro", "panik", "lättnad",
+  "besvikelse", "förvåning", "hemlängtan", "skämmas", "trivas", "njuta", "längta", "ångra", "må",
+]
+
+nature = [
+  "väder", "regn", "snö", "sol", "vind", "storm", "moln", "himmel", "is", "temperatur",
+  "grad", "värme", "kyla", "vinter", "sommar", "vår", "höst", "regna", "snöa", "blåsa",
+  "frysa", "smälta", "varm", "kall", "het", "fuktig", "torr", "blöt", "mulen", "regnig",
+  "paraply", "luft", "tyfon", "jordbävning", "klimat", "solljus", "mörker", "ljus", "skugga", "natur",
+  "mörk", "hal", "berg", "sjö", "flod", "skog", "hav", "strand", "ö", "måne",
+  "stjärna", "träd", "blomma", "gräs", "sten", "jord", "grotta", "djungel", "regnskog", "fält",
+  "mark", "kust", "stig", "eld", "växt", "löv", "gren", "rot", "äppelträd", "körsbärsträd",
+  "ek", "gran", "land", "värld", "planet", "tält", "vandra", "klättra", "simma", "fiska",
+  "bondgård", "damm", "vild", "djup", "hög", "ros", "frö",
+]
+
+sports = [
+  "sport", "fotboll", "tennis", "golf", "baseball", "baseboll", "volleyboll", "simning", "simma", "simmare",
+  "springa", "jogga", "spela", "match", "lag", "boll", "mål", "poäng", "vinna", "förlora",
+  "tävling", "rekord", "motståndare", "domare", "klubb", "träna", "gymm", "yoga", "skida", "cykla",
+  "cykel", "segla", "klättra", "hoppa", "sparka", "kasta", "fånga", "slå", "snabb", "stark",
+  "atletisk", "schack", "spel", "oavgjord", "armhävning", "bana", "pool", "publik", "heja",
+]
+
+health = [
+  "läkare", "doktor", "sjukhus", "sjuk", "frisk", "hälsa", "sjukdom", "medicin", "feber", "förkylning",
+  "förkyld", "huvudvärk", "smärta", "ond", "värka", "hosta", "sår", "blod", "skada", "operation",
+  "patient", "tandläkare", "tand", "ambulans", "klinik", "sjuksköterska", "cancer", "malaria", "allergisk", "illamående",
+  "yr", "svimma", "blöda", "andas", "smitta", "operera", "undersöka", "behandla", "vila", "sova",
+  "trött", "gravid", "död", "dö", "leva", "överleva", "kropp", "huvud", "hand", "arm",
+  "ben", "fot", "rygg", "mage", "hals", "öga", "öra", "näsa", "mun", "hjärta",
+]
+
+arts = [
+  "konst", "musik", "film", "bok", "roman", "dikt", "poesi", "sång", "låt", "bild",
+  "tavla", "måla", "rita", "sjunga", "spela", "dansa", "piano", "gitarr", "fiol", "konsert",
+  "teater", "scen", "skådespelare", "skådespelerska", "sångare", "musiker", "författare", "artist", "publik", "föreställning",
+  "utställning", "museum", "berättelse", "saga", "historia", "kapitel", "text", "manuskript", "foto", "fotografi",
+  "kamera", "dokumentär", "skräckfilm", "video", "klassisk", "konstnärlig", "kreativ", "begåvad", "talang", "arkitektur",
+  "band", "rock", "skriva", "läsa", "applådera",
+]
+
+politics = [
+  "politik", "politiker", "president", "regering", "kung", "drottning", "konung", "prinsessa", "borgmästare", "lag",
+  "val", "rösta", "kandidat", "ledare", "land", "stat", "nation", "folk", "medborgare", "demokrati",
+  "frihet", "rättighet", "rättvisa", "skatt", "samhälle", "minoritet", "befolkning", "revolution", "ordförande", "kommitté",
+  "konferens", "förhandling", "förhandla", "beslut", "regel", "officiell", "ekonomisk", "fattigdom", "fattig", "rik",
+  "flykting", "utlänning", "ambassad", "krig", "fred", "fiende", "soldat", "armé", "vapen", "pistol",
+  "gevär", "svärd", "strid", "världskrig", "slåss", "kämpa", "attackera", "döda", "skjuta", "mörda",
+  "mord", "mördare", "brott", "brottsling", "tjuv", "stjäla", "råna", "polis", "fängelse", "arrestera",
+  "domare", "döma", "straff", "straffa", "vittne", "bevis", "misstänka", "misstänkt", "skyldig", "oskyldig",
+  "offer", "gisslan", "kidnappa", "spion", "hot", "hota", "våld", "fly", "explosion", "bråk",
+  "bråka", "gräla", "beväpnad", "överste", "kapten",
+]
+
+communication = [
+  "nyhet", "tidning", "tv", "teve", "radio", "internet", "telefon", "mobil", "mobiltelefon", "brev",
+  "mejl", "meddelande", "samtal", "ringa", "skriva", "skicka", "svara", "prata", "tala", "säga",
+  "berätta", "lyssna", "höra", "läsa", "språk", "ord", "tidskrift", "blogg", "video", "rapport",
+  "information", "kommentar", "diskussion", "diskutera", "rykte", "snack", "kontakt", "kontakta", "mejla", "e-postadress",
+  "adress", "telefonnummer", "lösenord", "online", "post", "postkontor", "vykort", "kuvert", "frimärke", "teckenspråk",
+  "accent", "uttala", "uttrycka", "informera",
+]
+
+science = [
+  "dator", "internet", "telefon", "mobil", "mobiltelefon", "maskin", "robot", "motor", "teknik", "tangentbord",
+  "skärm", "kamera", "radio", "tv", "video", "lösenord", "online", "elektrisk", "installera", "ladda",
+  "klicka", "koppla", "fungera", "funka", "uppfinna", "tillverka", "producera", "reparera", "testa", "använda",
+  "bil", "flygplan", "verktyg", "energi", "olja", "metall", "nät", "blogg", "mejl", "e-postadress",
+  "mikrofon", "modern", "användbar", "teori", "experiment", "studie", "kemi", "astronomi", "matematik", "universum",
+  "galax", "planet", "stjärna", "måne", "sol", "jord", "atmosfär", "kraft", "temperatur", "grad",
+  "vikt", "längd", "höjd", "volym", "yta", "meter", "kilometer", "kilo", "procent", "miljon",
+  "miljard", "siffra", "antal", "bevis", "bevisa", "upptäcka", "undersöka", "analysera", "mäta", "väga",
+  "räkna", "utforska", "professor", "expert", "geni", "hjärna", "kunskap", "faktum",
+]
+
+belief = [
+  "gud", "kyrka", "präst", "bibel", "religion", "tro", "själ", "ängel", "djävul", "helvete",
+  "himmel", "synd", "be", "tempel", "moské", "islam", "muslim", "kristen", "katolsk", "jude",
+  "spöke", "vampyr", "troll", "enhörning", "öde", "död", "dö", "liv", "evig", "anda",
+  "begrava", "begravning", "döpa", "hemsöka", "jultomte", "mysterium", "dröm", "drömma", "mardröm", "hopp",
+]
+
+business = [
+  "företag", "affär", "affärsman", "bank", "peng", "dollar", "euro", "yen", "krona", "kontanter",
+  "kontant", "kreditkort", "pris", "kostnad", "kosta", "köpa", "sälja", "betala", "tjäna", "spara",
+  "låna", "lån", "hyra", "skatt", "lön", "räkning", "kvitto", "rabatt", "rea", "kund",
+  "marknad", "produkt", "kontrakt", "erbjudande", "förhandling", "chef", "anställd", "butik", "fabrik", "importera",
+  "leverera", "tillverka", "producera", "ekonomisk", "finansiell", "rik", "fattig", "pank", "billig", "dyr",
+  "gratis", "värde", "värd", "skuld", "köp", "mynt", "plånbok", "minimilön", "verksamhet",
+]
+
+celebration = [
+  "fest", "jul", "födelsedag", "bröllop", "present", "gåva", "julklapp", "julgran", "jultomte", "juldag",
+  "nyårsafton", "tårta", "bröllopstårta", "fira", "bjuda", "inbjudan", "inbjuden", "gäst", "grattis", "dansa",
+  "sjunga", "sång", "musik", "vin", "öl", "drink", "ljus", "glad", "rolig", "kul",
+  "överraskning", "överraska", "semester", "helg", "påskägg", "önska", "lycka", "kram", "krama", "kyssa",
+  "tacka", "tack", "välkommen",
+]
+

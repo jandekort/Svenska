@@ -1,0 +1,130 @@
+{"id": "8s:167c670", "unit": 2, "sv": "De bara är.", "source": "8 Sidor", "nw": 3, "targets": ["bara/x", "de/x"], "keys": ["bara/x", "de/x", "vara/vb"], "grammar": []}
+{"id": "8s:7b831db", "unit": 2, "sv": "De möter Danmark.", "source": "8 Sidor", "nw": 3, "targets": ["de/x"], "keys": ["de/x", "möta/vb"], "grammar": []}
+{"id": "8s:0610f60", "unit": 2, "sv": "Där möter de Kanada.", "source": "8 Sidor", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "där/x", "möta/vb"], "grammar": []}
+{"id": "lb:b14a392f4-b16f400a7", "unit": 2, "sv": "Malte är inte hög.", "source": "LäSBarT", "nw": 4, "targets": ["hög/av"], "keys": ["hög/av", "inte/x", "vara/vb"], "grammar": []}
+{"id": "lb:b1fe00538-b1604f501", "unit": 2, "sv": "Hur hög är hon?", "source": "LäSBarT", "nw": 4, "targets": ["hög/av"], "keys": ["hon/x", "hur/x", "hög/av", "vara/vb"], "grammar": []}
+{"id": "lb:32b16d80b-329552d9d", "unit": 2, "sv": "Hon tycker inte att den är för hög.", "source": "LäSBarT", "nw": 8, "targets": ["för/x", "hög/av", "tycka/vb"], "keys": ["att/x", "den/x", "för/x", "hon/x", "hög/av", "inte/x", "tycka/vb", "vara/vb"], "grammar": []}
+{"id": "8s:0a7358f", "unit": 2, "sv": "Alexei Venediktov stannar.", "source": "8 Sidor", "nw": 3, "targets": ["stanna/vb"], "keys": ["stanna/vb"], "grammar": []}
+{"id": "lb:1078b206-10dd6b8b", "unit": 2, "sv": "Jag stannar här.", "source": "LäSBarT", "nw": 3, "targets": ["stanna/vb"], "keys": ["här/x", "jag/x", "stanna/vb"], "grammar": []}
+{"id": "lb:b11cceff9-b1a7a2026", "unit": 2, "sv": "Varför stannar du?", "source": "LäSBarT", "nw": 3, "targets": ["stanna/vb"], "keys": ["du/x", "stanna/vb", "varför/x"], "grammar": []}
+{"id": "8s:06788c9", "unit": 2, "sv": "Det vill WHO.", "source": "8 Sidor", "nw": 3, "targets": ["vilja/vb"], "keys": ["den/x", "vilja/vb"], "grammar": []}
+{"id": "lb:10d1d93e-108bf9fc", "unit": 2, "sv": "Jag vill inte!", "source": "LäSBarT", "nw": 3, "targets": ["vilja/vb"], "keys": ["inte/x", "jag/x", "vilja/vb"], "grammar": []}
+{"id": "lb:10e27a40-1049947b", "unit": 2, "sv": "Om vi vill!", "source": "LäSBarT", "nw": 3, "targets": ["om/x", "vi/x", "vilja/vb"], "keys": ["om/x", "vi/x", "vilja/vb"], "grammar": []}
+{"id": "lb:1087a85a-1084898c", "unit": 2, "sv": "Vart ska vi?", "source": "LäSBarT", "nw": 3, "targets": ["vart/x", "vi/x"], "keys": ["skola/vb", "vart/x", "vi/x"], "grammar": []}
+{"id": "8s:85e01c5", "unit": 2, "sv": "Det vet vi.", "source": "8 Sidor", "nw": 3, "targets": ["vi/x"], "keys": ["den/x", "veta/vb", "vi/x"], "grammar": []}
+{"id": "lb:159478cb-15f823e6", "unit": 2, "sv": "Vart ska du?", "source": "LäSBarT", "nw": 3, "targets": ["vart/x"], "keys": ["du/x", "skola/vb", "vart/x"], "grammar": []}
+{"id": "lb:b13f8431f-b150c3df8", "unit": 2, "sv": "Vart ska du Tess?", "source": "LäSBarT", "nw": 4, "targets": ["vart/x"], "keys": ["du/x", "skola/vb", "vart/x"], "grammar": []}
+{"id": "lb:100a52eb-10beee3e", "unit": 2, "sv": "Jag hittar inte Ronja.", "source": "LäSBarT", "nw": 4, "targets": ["hitta/vb"], "keys": ["hitta/vb", "inte/x", "jag/x"], "grammar": []}
+{"id": "lb:15233ea1-15d0128a", "unit": 2, "sv": "Jag hittar den inte!", "source": "LäSBarT", "nw": 4, "targets": ["hitta/vb"], "keys": ["den/x", "hitta/vb", "inte/x", "jag/x"], "grammar": []}
+{"id": "lb:10abcbd5-10c6a3f9", "unit": 2, "sv": "Maja är med.", "source": "LäSBarT", "nw": 3, "targets": ["med/x"], "keys": ["med/x", "vara/vb"], "grammar": []}
+{"id": "lb:15fe4f11-15608793", "unit": 2, "sv": "Jag följer med.", "source": "LäSBarT", "nw": 3, "targets": ["följa/vb", "med/x"], "keys": ["följa/vb", "jag/x", "med/x"], "grammar": []}
+{"id": "8s:03edf5a", "unit": 2, "sv": "Natalie Cannrox håller med.", "source": "8 Sidor", "nw": 4, "targets": ["hålla/vb", "med/x"], "keys": ["hålla/vb", "med/x"], "grammar": []}
+{"id": "lb:2ae9001a-2acd624c", "unit": 2, "sv": "Inez följer den.", "source": "LäSBarT", "nw": 3, "targets": ["följa/vb"], "keys": ["den/x", "följa/vb"], "grammar": []}
+{"id": "lb:b109f2b7c-b1dbbd361", "unit": 2, "sv": "Följer du med?", "source": "LäSBarT", "nw": 3, "targets": ["följa/vb", "med/x"], "keys": ["du/x", "följa/vb", "med/x"], "grammar": []}
+{"id": "8s:7e808fb", "unit": 2, "sv": "Vi är ett land.", "source": "8 Sidor", "nw": 4, "targets": ["land/nn", "vi/x"], "keys": ["en/x", "land/nn", "vara/vb", "vi/x"], "grammar": []}
+{"id": "8s:7b71086", "unit": 2, "sv": "Om det går.", "source": "8 Sidor", "nw": 3, "targets": ["om/x"], "keys": ["den/x", "gå/vb", "om/x"], "grammar": []}
+{"id": "lb:2aa4d283-2abe4e52", "unit": 2, "sv": "Om du vill?", "source": "LäSBarT", "nw": 3, "targets": ["om/x", "vilja/vb"], "keys": ["du/x", "om/x", "vilja/vb"], "grammar": []}
+{"id": "8s:f9bcf74", "unit": 2, "sv": "Ingen vet varför.", "source": "8 Sidor", "nw": 3, "targets": ["ingen/x"], "keys": ["ingen/x", "varför/x", "veta/vb"], "grammar": []}
+{"id": "lb:32ab5af34-3276764b6", "unit": 2, "sv": "Det vet ingen.", "source": "LäSBarT", "nw": 3, "targets": ["ingen/x"], "keys": ["den/x", "ingen/x", "veta/vb"], "grammar": []}
+{"id": "8s:7ba694e", "unit": 2, "sv": "Ingen vet.", "source": "8 Sidor", "nw": 2, "targets": ["ingen/x"], "keys": ["ingen/x", "veta/vb"], "grammar": []}
+{"id": "8s:7ec0d66", "unit": 2, "sv": "Den bara går.", "source": "8 Sidor", "nw": 3, "targets": ["bara/x"], "keys": ["bara/x", "den/x", "gå/vb"], "grammar": []}
+{"id": "8s:96dbf5b", "unit": 2, "sv": "Bara Banksy vet.", "source": "8 Sidor", "nw": 3, "targets": ["bara/x"], "keys": ["bara/x", "veta/vb"], "grammar": []}
+{"id": "lb:157834b2-153291b8", "unit": 2, "sv": "Kan han det?", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb"], "keys": ["den/x", "han/x", "kunna/vb"], "grammar": []}
+{"id": "lb:2a0eb991-2a0dbcc8", "unit": 2, "sv": "Hon kan inte!", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb"], "keys": ["hon/x", "inte/x", "kunna/vb"], "grammar": []}
+{"id": "lb:2a508005-2a75e621", "unit": 2, "sv": "Klart jag kan.", "source": "LäSBarT", "nw": 3, "targets": ["klar/av", "kunna/vb"], "keys": ["jag/x", "klar/av", "kunna/vb"], "grammar": []}
+{"id": "lb:102845c5-10f89210", "unit": 2, "sv": "Det är klart.", "source": "LäSBarT", "nw": 3, "targets": ["klar/av"], "keys": ["den/x", "klar/av", "vara/vb"], "grammar": []}
+{"id": "lb:b10bcb09e-b1cb25f1f", "unit": 2, "sv": "Klart jag gör.", "source": "LäSBarT", "nw": 3, "targets": ["klar/av"], "keys": ["göra/vb", "jag/x", "klar/av"], "grammar": []}
+{"id": "lb:2a6f7037-2a61b593", "unit": 2, "sv": "När åker du?", "source": "LäSBarT", "nw": 3, "targets": ["när/x", "åka/vb"], "keys": ["du/x", "när/x", "åka/vb"], "grammar": []}
+{"id": "8s:13afb14", "unit": 2, "sv": "Det är inte klart när.", "source": "8 Sidor", "nw": 5, "targets": ["klar/av", "när/x"], "keys": ["den/x", "inte/x", "klar/av", "när/x", "vara/vb"], "grammar": []}
+{"id": "8s:0a76f65", "unit": 2, "sv": "Det är inte klart när det kommer.", "source": "8 Sidor", "nw": 7, "targets": ["klar/av", "när/x"], "keys": ["den/x", "inte/x", "klar/av", "komma/vb", "när/x", "vara/vb"], "grammar": []}
+{"id": "8s:06205b2", "unit": 2, "sv": "De åker till USA.", "source": "8 Sidor", "nw": 4, "targets": ["de/x", "åka/vb"], "keys": ["de/x", "till/x", "åka/vb"], "grammar": []}
+{"id": "8s:c48fb0e", "unit": 2, "sv": "Hon åker inte till Sotji.", "source": "8 Sidor", "nw": 5, "targets": ["åka/vb"], "keys": ["hon/x", "inte/x", "till/x", "åka/vb"], "grammar": []}
+{"id": "8s:136488a", "unit": 2, "sv": "Hon får Diamantbollen.", "source": "8 Sidor", "nw": 3, "targets": ["få/vb"], "keys": ["få/vb", "hon/x"], "grammar": []}
+{"id": "lb:10ae5ff0-1021fd0c", "unit": 2, "sv": "Maja får Bingo.", "source": "LäSBarT", "nw": 3, "targets": ["få/vb"], "keys": ["få/vb"], "grammar": []}
+{"id": "lb:2a03b641-2a469cd0", "unit": 2, "sv": "Inez får den.", "source": "LäSBarT", "nw": 3, "targets": ["få/vb"], "keys": ["den/x", "få/vb"], "grammar": []}
+{"id": "8s:7bd1f79", "unit": 2, "sv": "Varför är det så?", "source": "8 Sidor", "nw": 4, "targets": ["så/x"], "keys": ["den/x", "så/x", "vara/vb", "varför/x"], "grammar": []}
+{"id": "8s:16bc393", "unit": 2, "sv": "Varför det är så vet ingen.", "source": "8 Sidor", "nw": 6, "targets": ["ingen/x", "så/x"], "keys": ["den/x", "ingen/x", "så/x", "vara/vb", "varför/x", "veta/vb"], "grammar": []}
+{"id": "lb:2abd5382-2aace8c4", "unit": 2, "sv": "Varför gör hon så här?", "source": "LäSBarT", "nw": 5, "targets": ["så/x"], "keys": ["göra/vb", "hon/x", "här/x", "så/x", "varför/x"], "grammar": []}
+{"id": "lb:1025223b-100a55ee", "unit": 2, "sv": "Det vet du ju!", "source": "LäSBarT", "nw": 4, "targets": ["ju/x"], "keys": ["den/x", "du/x", "ju/x", "veta/vb"], "grammar": []}
+{"id": "lb:10b3d48d-106b891f", "unit": 2, "sv": "Det går ju inte!", "source": "LäSBarT", "nw": 4, "targets": ["ju/x"], "keys": ["den/x", "gå/vb", "inte/x", "ju/x"], "grammar": []}
+{"id": "lb:2a2944d4-2aab17bf", "unit": 2, "sv": "Han står ju där!", "source": "LäSBarT", "nw": 4, "targets": ["ju/x"], "keys": ["där/x", "han/x", "ju/x", "stå/vb"], "grammar": []}
+{"id": "8s:06c5f0f", "unit": 2, "sv": "Amhara ligger bredvid Tigray.", "source": "8 Sidor", "nw": 4, "targets": ["bredvid/x"], "keys": ["bredvid/x", "ligga/vb"], "grammar": []}
+{"id": "lb:8a13aae81-8adab94bc", "unit": 2, "sv": "Det ligger bredvid Östersjön.", "source": "LäSBarT", "nw": 4, "targets": ["bredvid/x"], "keys": ["bredvid/x", "den/x", "ligga/vb"], "grammar": []}
+{"id": "8s:0609d2b", "unit": 2, "sv": "Han är på väg tillbaka.", "source": "8 Sidor", "nw": 5, "targets": ["väg/nn"], "keys": ["han/x", "på/x", "tillbaka/x", "vara/vb", "väg/nn"], "grammar": []}
+{"id": "8s:3ec7f17", "unit": 2, "sv": "De är på väg till Tyskland.", "source": "8 Sidor", "nw": 6, "targets": ["de/x", "väg/nn"], "keys": ["de/x", "på/x", "till/x", "vara/vb", "väg/nn"], "grammar": []}
+{"id": "8s:f9366ef", "unit": 2, "sv": "Hon är på väg till USA.", "source": "8 Sidor", "nw": 6, "targets": ["väg/nn"], "keys": ["hon/x", "på/x", "till/x", "vara/vb", "väg/nn"], "grammar": []}
+{"id": "8s:96ba29d", "unit": 2, "sv": "De är klara för EM.", "source": "8 Sidor", "nw": 5, "targets": ["de/x", "för/x", "klar/av"], "keys": ["de/x", "för/x", "klar/av", "vara/vb"], "grammar": []}
+{"id": "8s:857a31c", "unit": 2, "sv": "Hon tycker om Barbie.", "source": "8 Sidor", "nw": 4, "targets": ["om/x", "tycka/vb"], "keys": ["hon/x", "om/x", "tycka/vb"], "grammar": []}
+{"id": "8s:c4a01e6", "unit": 2, "sv": "Varför tycker du det?", "source": "8 Sidor", "nw": 4, "targets": ["tycka/vb"], "keys": ["den/x", "du/x", "tycka/vb", "varför/x"], "grammar": []}
+{"id": "lb:1059a61b-10914593", "unit": 2, "sv": "Jag tänker det bara.", "source": "LäSBarT", "nw": 4, "targets": ["bara/x", "tänka/vb"], "keys": ["bara/x", "den/x", "jag/x", "tänka/vb"], "grammar": []}
+{"id": "8s:0ade003", "unit": 2, "sv": "Hur tänker du om det?", "source": "8 Sidor", "nw": 5, "targets": ["om/x", "tänka/vb"], "keys": ["den/x", "du/x", "hur/x", "om/x", "tänka/vb"], "grammar": []}
+{"id": "lb:2ac61eef-2a9e3d16", "unit": 2, "sv": "Han tänker på Alva.", "source": "LäSBarT", "nw": 4, "targets": ["tänka/vb"], "keys": ["han/x", "på/x", "tänka/vb"], "grammar": []}
+{"id": "lb:101c6e79-1060da33", "unit": 2, "sv": "Vem är han?", "source": "LäSBarT", "nw": 3, "targets": ["vem/x"], "keys": ["han/x", "vara/vb", "vem/x"], "grammar": []}
+{"id": "lb:103777b6-10db5f5e", "unit": 2, "sv": "Vem är det?", "source": "LäSBarT", "nw": 3, "targets": ["vem/x"], "keys": ["den/x", "vara/vb", "vem/x"], "grammar": []}
+{"id": "lb:10d9804d-108ec571", "unit": 2, "sv": "Vem är du?", "source": "LäSBarT", "nw": 3, "targets": ["vem/x"], "keys": ["du/x", "vara/vb", "vem/x"], "grammar": []}
+{"id": "8s:f3056b6", "unit": 2, "sv": "Den håller inte.", "source": "8 Sidor", "nw": 3, "targets": ["hålla/vb"], "keys": ["den/x", "hålla/vb", "inte/x"], "grammar": []}
+{"id": "8s:132619e", "unit": 2, "sv": "Jag håller inte med.", "source": "8 Sidor", "nw": 4, "targets": ["hålla/vb", "med/x"], "keys": ["hålla/vb", "inte/x", "jag/x", "med/x"], "grammar": []}
+{"id": "lb:10e559ac-108e345c", "unit": 2, "sv": "Vem är hon?", "source": "LäSBarT", "nw": 3, "targets": ["vem/x"], "keys": ["hon/x", "vara/vb", "vem/x"], "grammar": []}
+{"id": "8s:033d829", "unit": 2, "sv": "Det vill Mikael Genberg.", "source": "8 Sidor", "nw": 4, "targets": ["vilja/vb"], "keys": ["den/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2a03bc5b-2a8b4530", "unit": 2, "sv": "Vill du det?", "source": "LäSBarT", "nw": 3, "targets": ["vilja/vb"], "keys": ["den/x", "du/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2a25eade-2af23ad3", "unit": 2, "sv": "Det vill de.", "source": "LäSBarT", "nw": 3, "targets": ["de/x", "vilja/vb"], "keys": ["de/x", "den/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2a291659-2ac8e389", "unit": 2, "sv": "Inez vill inte.", "source": "LäSBarT", "nw": 3, "targets": ["vilja/vb"], "keys": ["inte/x", "vilja/vb"], "grammar": []}
+{"id": "8s:0a7111b", "unit": 2, "sv": "Det vill inte Ryssland.", "source": "8 Sidor", "nw": 4, "targets": ["vilja/vb"], "keys": ["den/x", "inte/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2a9cfc5d-2a1985f3", "unit": 2, "sv": "Vi väntar här.", "source": "LäSBarT", "nw": 3, "targets": ["vi/x"], "keys": ["här/x", "vi/x", "vänta/vb"], "grammar": []}
+{"id": "8s:0ac98d6", "unit": 2, "sv": "De ska till Stockholm.", "source": "8 Sidor", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "skola/vb", "till/x"], "grammar": []}
+{"id": "lb:2aa6480f-2a031ed5", "unit": 2, "sv": "Om Inez vill!", "source": "LäSBarT", "nw": 3, "targets": ["om/x", "vilja/vb"], "keys": ["om/x", "vilja/vb"], "grammar": []}
+{"id": "8s:135d9fb", "unit": 2, "sv": "Det får jag inte.", "source": "8 Sidor", "nw": 4, "targets": ["få/vb"], "keys": ["den/x", "få/vb", "inte/x", "jag/x"], "grammar": []}
+{"id": "lb:2ac164b0-2a449bfc", "unit": 2, "sv": "Det får han.", "source": "LäSBarT", "nw": 3, "targets": ["få/vb"], "keys": ["den/x", "få/vb", "han/x"], "grammar": []}
+{"id": "8s:13d6f73", "unit": 2, "sv": "Hon är inte med.", "source": "8 Sidor", "nw": 4, "targets": ["med/x"], "keys": ["hon/x", "inte/x", "med/x", "vara/vb"], "grammar": []}
+{"id": "lb:2ae48a20-2a942196", "unit": 2, "sv": "Vi gör det!", "source": "LäSBarT", "nw": 3, "targets": ["vi/x"], "keys": ["den/x", "göra/vb", "vi/x"], "grammar": []}
+{"id": "8s:16ef27c", "unit": 2, "sv": "Vi håller inte med.", "source": "8 Sidor", "nw": 4, "targets": ["hålla/vb", "med/x", "vi/x"], "keys": ["hålla/vb", "inte/x", "med/x", "vi/x"], "grammar": []}
+{"id": "8s:7b40975", "unit": 2, "sv": "De vill till Europa.", "source": "8 Sidor", "nw": 4, "targets": ["de/x", "vilja/vb"], "keys": ["de/x", "till/x", "vilja/vb"], "grammar": []}
+{"id": "8s:7e36118", "unit": 2, "sv": "Det är jag med.", "source": "8 Sidor", "nw": 4, "targets": ["med/x"], "keys": ["den/x", "jag/x", "med/x", "vara/vb"], "grammar": []}
+{"id": "lb:b118c4861-b14dadbd7", "unit": 2, "sv": "Vi är tillbaka.", "source": "LäSBarT", "nw": 3, "targets": ["vi/x"], "keys": ["tillbaka/x", "vara/vb", "vi/x"], "grammar": []}
+{"id": "8s:850722b", "unit": 2, "sv": "Vi vet inte varför.", "source": "8 Sidor", "nw": 4, "targets": ["vi/x"], "keys": ["inte/x", "varför/x", "veta/vb", "vi/x"], "grammar": []}
+{"id": "lb:b12ebba82-b1d257c4e", "unit": 2, "sv": "Kan vi inte...?", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb", "vi/x"], "keys": ["inte/x", "kunna/vb", "vi/x"], "grammar": []}
+{"id": "8s:8538326", "unit": 2, "sv": "Mikael Persbrandt är med.", "source": "8 Sidor", "nw": 4, "targets": ["med/x"], "keys": ["med/x", "vara/vb"], "grammar": []}
+{"id": "lb:b15f91628-b17dcabc6", "unit": 2, "sv": "Här finns inget.", "source": "LäSBarT", "nw": 3, "targets": ["ingen/x"], "keys": ["finnas/vb", "här/x", "ingen/x"], "grammar": []}
+{"id": "lb:b1a312271-b17f928d8", "unit": 2, "sv": "Är du klar?", "source": "LäSBarT", "nw": 3, "targets": ["klar/av"], "keys": ["du/x", "klar/av", "vara/vb"], "grammar": []}
+{"id": "lb:b1c210dfa-b17af9ff0", "unit": 2, "sv": "Hur kan han?", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb"], "keys": ["han/x", "hur/x", "kunna/vb"], "grammar": []}
+{"id": "lb:b1ceca44f-b1e0edac6", "unit": 2, "sv": "Det kan vi.", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb", "vi/x"], "keys": ["den/x", "kunna/vb", "vi/x"], "grammar": []}
+{"id": "lb:b1dee2591-b163c6e06", "unit": 2, "sv": "Kan du inte?", "source": "LäSBarT", "nw": 3, "targets": ["kunna/vb"], "keys": ["du/x", "inte/x", "kunna/vb"], "grammar": []}
+{"id": "8s:961e93e", "unit": 2, "sv": "Det har inte vi.", "source": "8 Sidor", "nw": 4, "targets": ["vi/x"], "keys": ["den/x", "ha/vb", "inte/x", "vi/x"], "grammar": []}
+{"id": "8s:96e8174", "unit": 2, "sv": "Jag vill inte det.", "source": "8 Sidor", "nw": 4, "targets": ["vilja/vb"], "keys": ["den/x", "inte/x", "jag/x", "vilja/vb"], "grammar": []}
+{"id": "8s:96ea03e", "unit": 2, "sv": "Det vill inte vi.", "source": "8 Sidor", "nw": 4, "targets": ["vi/x", "vilja/vb"], "keys": ["den/x", "inte/x", "vi/x", "vilja/vb"], "grammar": []}
+{"id": "lb:104e3934-108381c4", "unit": 2, "sv": "Jag bara vet det.", "source": "LäSBarT", "nw": 4, "targets": ["bara/x"], "keys": ["bara/x", "den/x", "jag/x", "veta/vb"], "grammar": []}
+{"id": "8s:be3e9fb", "unit": 2, "sv": "Han stannar.", "source": "8 Sidor", "nw": 2, "targets": ["stanna/vb"], "keys": ["han/x", "stanna/vb"], "grammar": []}
+{"id": "lb:106073f0-10b093b2", "unit": 2, "sv": "Det har de inte.", "source": "LäSBarT", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "den/x", "ha/vb", "inte/x"], "grammar": []}
+{"id": "8s:bec0a71", "unit": 2, "sv": "Ladbrokes håller inte med.", "source": "8 Sidor", "nw": 4, "targets": ["hålla/vb", "med/x"], "keys": ["hålla/vb", "inte/x", "med/x"], "grammar": []}
+{"id": "lb:106e4f48-10a93a40", "unit": 2, "sv": "Det kan vi inte.", "source": "LäSBarT", "nw": 4, "targets": ["kunna/vb", "vi/x"], "keys": ["den/x", "inte/x", "kunna/vb", "vi/x"], "grammar": []}
+{"id": "lb:10bb3345-10196ce0", "unit": 2, "sv": "Här finns ingen Elias.", "source": "LäSBarT", "nw": 4, "targets": ["ingen/x"], "keys": ["finnas/vb", "här/x", "ingen/x"], "grammar": []}
+{"id": "8s:0363c8a", "unit": 2, "sv": "Pelle Larsson håller inte med.", "source": "8 Sidor", "nw": 5, "targets": ["hålla/vb", "med/x"], "keys": ["hålla/vb", "inte/x", "med/x"], "grammar": []}
+{"id": "lb:10c3738b-109d3da6", "unit": 2, "sv": "Jag kan!", "source": "LäSBarT", "nw": 2, "targets": ["kunna/vb"], "keys": ["jag/x", "kunna/vb"], "grammar": []}
+{"id": "8s:03fa80f", "unit": 2, "sv": "Det håller jag med om.", "source": "8 Sidor", "nw": 5, "targets": ["hålla/vb", "med/x", "om/x"], "keys": ["den/x", "hålla/vb", "jag/x", "med/x", "om/x"], "grammar": []}
+{"id": "lb:10d34e91-109d86a9", "unit": 2, "sv": "Det är bara Manuel.", "source": "LäSBarT", "nw": 4, "targets": ["bara/x"], "keys": ["bara/x", "den/x", "vara/vb"], "grammar": []}
+{"id": "8s:0ad346b", "unit": 2, "sv": "Ingen vet hur det går.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x"], "keys": ["den/x", "gå/vb", "hur/x", "ingen/x", "veta/vb"], "grammar": []}
+{"id": "lb:2a01e41f-2a8c6030", "unit": 2, "sv": "Om du är med.", "source": "LäSBarT", "nw": 4, "targets": ["med/x", "om/x"], "keys": ["du/x", "med/x", "om/x", "vara/vb"], "grammar": []}
+{"id": "lb:2a88bd19-2a78e13e", "unit": 2, "sv": "De vet inte varför.", "source": "LäSBarT", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "inte/x", "varför/x", "veta/vb"], "grammar": []}
+{"id": "8s:3e0cce8", "unit": 2, "sv": "Det vill inte Birgitta Ohlsson.", "source": "8 Sidor", "nw": 5, "targets": ["vilja/vb"], "keys": ["den/x", "inte/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2a8d93db-2aaff28f", "unit": 2, "sv": "Det är vi inte.", "source": "LäSBarT", "nw": 4, "targets": ["vi/x"], "keys": ["den/x", "inte/x", "vara/vb", "vi/x"], "grammar": []}
+{"id": "lb:2aaa90c1-2aafe136", "unit": 2, "sv": "Tycker du?", "source": "LäSBarT", "nw": 2, "targets": ["tycka/vb"], "keys": ["du/x", "tycka/vb"], "grammar": []}
+{"id": "8s:7b53126", "unit": 2, "sv": "Jag håller med om det.", "source": "8 Sidor", "nw": 5, "targets": ["hålla/vb", "med/x", "om/x"], "keys": ["den/x", "hålla/vb", "jag/x", "med/x", "om/x"], "grammar": []}
+{"id": "lb:2abc3307-2acf6b75", "unit": 2, "sv": "Tycker du om den?", "source": "LäSBarT", "nw": 4, "targets": ["om/x", "tycka/vb"], "keys": ["den/x", "du/x", "om/x", "tycka/vb"], "grammar": []}
+{"id": "8s:7b71c43", "unit": 2, "sv": "Sergio Busquets är inte med.", "source": "8 Sidor", "nw": 5, "targets": ["med/x"], "keys": ["inte/x", "med/x", "vara/vb"], "grammar": []}
+{"id": "8s:7b87c46", "unit": 2, "sv": "På varför vi har den.", "source": "8 Sidor", "nw": 5, "targets": ["vi/x"], "keys": ["den/x", "ha/vb", "på/x", "varför/x", "vi/x"], "grammar": []}
+{"id": "lb:2ad09c24-2ada2ab8", "unit": 2, "sv": "De bara finns där.", "source": "LäSBarT", "nw": 4, "targets": ["bara/x", "de/x"], "keys": ["bara/x", "de/x", "där/x", "finnas/vb"], "grammar": []}
+{"id": "8s:7bc3bba", "unit": 2, "sv": "Hon håller med Hanna Söderlund.", "source": "8 Sidor", "nw": 5, "targets": ["hålla/vb", "med/x"], "keys": ["hon/x", "hålla/vb", "med/x"], "grammar": []}
+{"id": "lb:2ad3e4dd-2a75ad3e", "unit": 2, "sv": "Vill hon?", "source": "LäSBarT", "nw": 2, "targets": ["vilja/vb"], "keys": ["hon/x", "vilja/vb"], "grammar": []}
+{"id": "lb:2af9a421-2ac0ee26", "unit": 2, "sv": "De går och går.", "source": "LäSBarT", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "gå/vb", "och/x"], "grammar": []}
+{"id": "8s:7beb820", "unit": 2, "sv": "Ingen vet vem Banksy är.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "vem/x"], "keys": ["ingen/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:32c17ceeb-329bc4d98", "unit": 2, "sv": "Det är de inte.", "source": "LäSBarT", "nw": 4, "targets": ["de/x"], "keys": ["de/x", "den/x", "inte/x", "vara/vb"], "grammar": []}
+{"id": "8s:7e30312", "unit": 2, "sv": "Han håller med Zara Larsson.", "source": "8 Sidor", "nw": 5, "targets": ["hålla/vb", "med/x"], "keys": ["han/x", "hålla/vb", "med/x"], "grammar": []}
+{"id": "8s:7e5e04f", "unit": 2, "sv": "Vem Banksy är vet ingen.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "vem/x"], "keys": ["ingen/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:b10538588-b15ccefed", "unit": 2, "sv": "Du tänker på Pia.", "source": "LäSBarT", "nw": 4, "targets": ["tänka/vb"], "keys": ["du/x", "på/x", "tänka/vb"], "grammar": []}
+{"id": "8s:7e61805", "unit": 2, "sv": "Det är inte klart varför.", "source": "8 Sidor", "nw": 5, "targets": ["klar/av"], "keys": ["den/x", "inte/x", "klar/av", "vara/vb", "varför/x"], "grammar": []}
+{"id": "lb:b112f4231-b1476c71d", "unit": 2, "sv": "Klart det inte är.", "source": "LäSBarT", "nw": 4, "targets": ["klar/av"], "keys": ["den/x", "inte/x", "klar/av", "vara/vb"], "grammar": []}
+{"id": "8s:853a771", "unit": 2, "sv": "Ingen vet om det går.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "om/x"], "keys": ["den/x", "gå/vb", "ingen/x", "om/x", "veta/vb"], "grammar": []}
+{"id": "lb:b113489f7-b1f527e25", "unit": 2, "sv": "Jag tänker på Pia.", "source": "LäSBarT", "nw": 4, "targets": ["tänka/vb"], "keys": ["jag/x", "på/x", "tänka/vb"], "grammar": []}
+{"id": "lb:b1373f0b3-b1143fcaa", "unit": 2, "sv": "Klart att du får.", "source": "LäSBarT", "nw": 4, "targets": ["få/vb", "klar/av"], "keys": ["att/x", "du/x", "få/vb", "klar/av"], "grammar": []}
+{"id": "8s:85c17f3", "unit": 2, "sv": "Ingen vet vem hon är.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "vem/x"], "keys": ["hon/x", "ingen/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:b13ed9735-b10327da6", "unit": 2, "sv": "Det kan jag inte.", "source": "LäSBarT", "nw": 4, "targets": ["kunna/vb"], "keys": ["den/x", "inte/x", "jag/x", "kunna/vb"], "grammar": []}

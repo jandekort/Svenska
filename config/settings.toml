@@ -1,0 +1,55 @@
+# Every tunable rule of the pipeline. Change here, never in code.
+
+[sentences]
+min_words = 2
+max_words = 10
+max_names = 2              # sentences with more name tokens are dropped
+# A sentence starting with one of these depends on what came before it.
+continuation_starts = ["Men", "Och", "Därför", "Dessutom", "Sedan", "Istället", "Annars", "Också", "Samtidigt", "Dock", "Ändå", "Då", "Så", "Eller", "För", "Utan"]
+reporting_verbs = ["säger", "sa", "sade", "berättar", "berättade", "frågar", "frågade", "svarar", "svarade", "skriver", "skrev", "tycker", "tyckte", "undrar", "undrade", "viskar", "viskade", "ropar", "ropade", "skriker", "skrek", "menar", "menade", "uppger", "rapporterar", "meddelar", "förklarar", "förklarade"]
+
+[levels]
+min_count = 1              # a word has a level once coursebooks use it this often at that level
+# The level of a word is the first CEFR level at which Swedish coursebooks use it (Sen*Lex).
+opens = { A1 = 1, A2 = 21, B1 = 46 }       # first unit in which words of a level may be planned
+weight = { A1 = 4.0, A2 = 2.0, B1 = 1.0 }  # preference once open: earlier levels first
+
+[plan]
+words_per_unit = 28
+theme_bonus = 6.0          # weight of a word on one of the chapter's theme lists
+max_theme_words = 12       # theme words per unit that get the bonus, so a theme spreads over its chapter
+later_theme_weight = 0.2   # weight of a word that is only on a LATER chapter's theme list: it waits
+frequency_weight = 0.002   # credit per pool sentence containing the word; decides when nothing is unlocked yet
+min_support = 5            # a word needs this many pool sentences to be considered at all
+# One LäSBarT sentence counts as four 8 Sidor sentences when scoring words: 8 Sidor is four
+# times larger, and without this the newspaper's vocabulary would decide the course.
+source_weight = { lb = 4.0, "8s" = 1.0 }
+
+[choose]
+candidates_per_unit = 130  # proposed to the judge
+sentences_per_unit = 100   # kept after judging
+min_per_word = 3           # candidates covering each new word, where the pool allows
+min_per_grammar = 40       # candidates showing a grammar feature in the unit that opens it
+max_same_opening = 8       # candidates per unit that start with the same two words
+
+# Common words that neither word list has under the form the corpora use.
+[extra_levels]
+"mer/x" = "A1"
+"pengar/nn" = "A1"
+"tv/nn" = "A1"
+"i_går/x" = "A1"
+"både_och/x" = "A2"
+
+# Irregular verbs so common that their past forms are taught with the first conjugation
+# instead of waiting for the chapter on irregular verbs.
+[verb_class_override]
+"vara" = 1
+"ha" = 1
+"komma" = 1
+"gå" = 1
+"få" = 1
+"göra" = 1
+"säga" = 1
+"se" = 1
+"bli" = 1
+"ta" = 1

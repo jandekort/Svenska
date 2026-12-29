@@ -1,0 +1,130 @@
+{"id": "8s:f9c0e41", "unit": 15, "sv": "Fanny Ponce är frisör.", "source": "8 Sidor", "nw": 4, "targets": ["frisör/nn"], "keys": ["frisör/nn", "vara/vb"], "grammar": []}
+{"id": "8s:7b5c4ef", "unit": 15, "sv": "Frisörer får ha öppet igen.", "source": "8 Sidor", "nw": 5, "targets": ["frisör/nn"], "keys": ["frisör/nn", "få/vb", "ha/vb", "igen/x", "öppen/av"], "grammar": ["inf", "plur"]}
+{"id": "8s:7b8e0ec", "unit": 15, "sv": "De kan också gå till frisören.", "source": "8 Sidor", "nw": 6, "targets": ["frisör/nn"], "keys": ["de/x", "frisör/nn", "gå/vb", "kunna/vb", "också/x", "till/x"], "grammar": ["def", "inf"]}
+{"id": "8s:4ca6b59", "unit": 15, "sv": "Grekland ligger vid Medelhavet.", "source": "8 Sidor", "nw": 4, "targets": ["vid/x"], "keys": ["ligga/vb", "vid/x"], "grammar": []}
+{"id": "8s:06f3253", "unit": 15, "sv": "Han är chef vid Ottenby.", "source": "8 Sidor", "nw": 5, "targets": ["vid/x"], "keys": ["chef/nn", "han/x", "vara/vb", "vid/x"], "grammar": []}
+{"id": "8s:0a1e9f6", "unit": 15, "sv": "En del är vid vägar.", "source": "8 Sidor", "nw": 5, "targets": ["vid/x"], "keys": ["del/nn", "en/x", "vara/vb", "vid/x", "väg/nn"], "grammar": ["plur"]}
+{"id": "8s:f97032a", "unit": 15, "sv": "De jobbar extra mycket.", "source": "8 Sidor", "nw": 4, "targets": ["extra/x"], "keys": ["de/x", "extra/x", "jobba/vb", "mycket/x"], "grammar": []}
+{"id": "lb:8aedcaa95-8a5b4ca77", "unit": 15, "sv": "Hon är extra glad över Snurre.", "source": "LäSBarT", "nw": 6, "targets": ["extra/x"], "keys": ["extra/x", "glad/av", "hon/x", "vara/vb", "över/x"], "grammar": []}
+{"id": "8s:960d164", "unit": 15, "sv": "Afrika får det extra svårt.", "source": "8 Sidor", "nw": 5, "targets": ["extra/x"], "keys": ["den/x", "extra/x", "få/vb", "svår/av"], "grammar": []}
+{"id": "lb:2a6ae5d5-2a77ad3f", "unit": 15, "sv": "Love står kvar utanför.", "source": "LäSBarT", "nw": 4, "targets": ["utanför/x"], "keys": ["kvar/x", "stå/vb", "utanför/x"], "grammar": []}
+{"id": "lb:32525b367-321ed4d5d", "unit": 15, "sv": "Ringhals ligger utanför Varberg.", "source": "LäSBarT", "nw": 4, "targets": ["utanför/x"], "keys": ["ligga/vb", "utanför/x"], "grammar": []}
+{"id": "8s:7b364c5", "unit": 15, "sv": "Det ligger utanför Afrika.", "source": "8 Sidor", "nw": 4, "targets": ["utanför/x"], "keys": ["den/x", "ligga/vb", "utanför/x"], "grammar": []}
+{"id": "8s:96484a0", "unit": 15, "sv": "Frun heter Gisèle Pélicot.", "source": "8 Sidor", "nw": 4, "targets": ["fru/nn"], "keys": ["fru/nn", "heta/vb"], "grammar": ["def"]}
+{"id": "8s:0327bb5", "unit": 15, "sv": "Han har fru och tre barn.", "source": "8 Sidor", "nw": 6, "targets": ["fru/nn"], "keys": ["barn/nn", "fru/nn", "ha/vb", "han/x", "och/x", "tre/nl"], "grammar": ["plur"]}
+{"id": "8s:1329af1", "unit": 15, "sv": "Quincy Jones har sju barn med olika fruar.", "source": "8 Sidor", "nw": 8, "targets": ["fru/nn"], "keys": ["barn/nn", "fru/nn", "ha/vb", "med/x", "olik/av", "sju/nl"], "grammar": ["plur"]}
+{"id": "8s:136e51c", "unit": 15, "sv": "Han är journalist.", "source": "8 Sidor", "nw": 3, "targets": ["journalist/nn"], "keys": ["han/x", "journalist/nn", "vara/vb"], "grammar": []}
+{"id": "8s:7bdf755", "unit": 15, "sv": "Hon är journalist.", "source": "8 Sidor", "nw": 3, "targets": ["journalist/nn"], "keys": ["hon/x", "journalist/nn", "vara/vb"], "grammar": []}
+{"id": "8s:c409e8d", "unit": 15, "sv": "Journalister måste sluta.", "source": "8 Sidor", "nw": 3, "targets": ["journalist/nn"], "keys": ["journalist/nn", "måste/vb", "sluta/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:3ee0d2b", "unit": 15, "sv": "Flera kan dö.", "source": "8 Sidor", "nw": 3, "targets": ["dö/vb", "flera/x"], "keys": ["dö/vb", "flera/x", "kunna/vb"], "grammar": ["inf"]}
+{"id": "8s:7bf3e4c", "unit": 15, "sv": "Flera är barn.", "source": "8 Sidor", "nw": 3, "targets": ["flera/x"], "keys": ["barn/nn", "flera/x", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:859b8d6", "unit": 15, "sv": "Flera av dem mår dåligt.", "source": "8 Sidor", "nw": 5, "targets": ["flera/x"], "keys": ["av/x", "de/x", "dålig/av", "flera/x", "må/vb"], "grammar": ["objpron"]}
+{"id": "8s:06b701b", "unit": 15, "sv": "Det är mycket.", "source": "8 Sidor", "nw": 3, "targets": ["mycken/x"], "keys": ["den/x", "mycken/x", "vara/vb"], "grammar": []}
+{"id": "8s:03fd398", "unit": 15, "sv": "Det är inte mycket.", "source": "8 Sidor", "nw": 4, "targets": ["mycken/x"], "keys": ["den/x", "inte/x", "mycken/x", "vara/vb"], "grammar": []}
+{"id": "8s:0a62078", "unit": 15, "sv": "Allt tillsammans blir mycket.", "source": "8 Sidor", "nw": 4, "targets": ["mycken/x"], "keys": ["all/x", "bli/vb", "mycken/x", "tillsammans/x"], "grammar": []}
+{"id": "lb:10db0cfe-108540d1", "unit": 15, "sv": "De äter nu.", "source": "LäSBarT", "nw": 3, "targets": ["äta/vb"], "keys": ["de/x", "nu/x", "äta/vb"], "grammar": []}
+{"id": "8s:7b708c5", "unit": 15, "sv": "Han äter inte.", "source": "8 Sidor", "nw": 3, "targets": ["äta/vb"], "keys": ["han/x", "inte/x", "äta/vb"], "grammar": []}
+{"id": "8s:7e8c7e6", "unit": 15, "sv": "Sen äter de.", "source": "8 Sidor", "nw": 3, "targets": ["äta/vb"], "keys": ["de/x", "sen/x", "äta/vb"], "grammar": []}
+{"id": "8s:96b9ab1", "unit": 15, "sv": "Folk skriver det.", "source": "8 Sidor", "nw": 3, "targets": ["skriva/vb"], "keys": ["den/x", "folk/nn", "skriva/vb"], "grammar": ["plur"]}
+{"id": "lb:2ac776bb-2a8bad60", "unit": 15, "sv": "Vad ska jag skriva?", "source": "LäSBarT", "nw": 4, "targets": ["skriva/vb"], "keys": ["jag/x", "skola/vb", "skriva/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "lb:8aa98fd27-8a1ad6132", "unit": 15, "sv": "Du kan också skriva.", "source": "LäSBarT", "nw": 4, "targets": ["skriva/vb"], "keys": ["du/x", "kunna/vb", "också/x", "skriva/vb"], "grammar": ["inf"]}
+{"id": "lb:2ab75dbb-2ae3cf98", "unit": 15, "sv": "Love berättar.", "source": "LäSBarT", "nw": 2, "targets": ["berätta/vb"], "keys": ["berätta/vb"], "grammar": []}
+{"id": "lb:b174e0800-b105636e4", "unit": 15, "sv": "Berättar du för Bitte?", "source": "LäSBarT", "nw": 4, "targets": ["berätta/vb"], "keys": ["berätta/vb", "du/x", "för/x"], "grammar": []}
+{"id": "lb:1003a308-10bc5efc", "unit": 15, "sv": "Du måste berätta för Anita.", "source": "LäSBarT", "nw": 5, "targets": ["berätta/vb"], "keys": ["berätta/vb", "du/x", "för/x", "måste/vb"], "grammar": ["inf"]}
+{"id": "8s:7bf1c37", "unit": 15, "sv": "Olyckor är vanliga.", "source": "8 Sidor", "nw": 3, "targets": ["olycka/nn"], "keys": ["olycka/nn", "vanlig/av", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:7e124aa", "unit": 15, "sv": "Ibland händer olyckor.", "source": "8 Sidor", "nw": 3, "targets": ["olycka/nn"], "keys": ["hända/vb", "ibland/x", "olycka/nn"], "grammar": ["plur"]}
+{"id": "8s:0a863d5", "unit": 15, "sv": "Det kan hända olyckor.", "source": "8 Sidor", "nw": 4, "targets": ["olycka/nn"], "keys": ["den/x", "hända/vb", "kunna/vb", "olycka/nn"], "grammar": ["inf", "plur"]}
+{"id": "lb:2a1663f0-2a7f6b24", "unit": 15, "sv": "Du är lik henne.", "source": "LäSBarT", "nw": 4, "targets": ["lik/av"], "keys": ["du/x", "hon/x", "lik/av", "vara/vb"], "grammar": ["objpron"]}
+{"id": "lb:b1fffd76d-b144e51b7", "unit": 15, "sv": "Den är lik Malte.", "source": "LäSBarT", "nw": 4, "targets": ["lik/av"], "keys": ["den/x", "lik/av", "vara/vb"], "grammar": []}
+{"id": "lb:b1dabeae3-b170aab35", "unit": 15, "sv": "Hon är rätt lik dig.", "source": "LäSBarT", "nw": 5, "targets": ["lik/av"], "keys": ["du/x", "hon/x", "lik/av", "rätt/av", "vara/vb"], "grammar": ["objpron"]}
+{"id": "8s:0324a7f", "unit": 15, "sv": "Han vill lösa det.", "source": "8 Sidor", "nw": 4, "targets": ["lösa/vb"], "keys": ["den/x", "han/x", "lösa/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:03f6558", "unit": 15, "sv": "Jag vill lösa det.", "source": "8 Sidor", "nw": 4, "targets": ["lösa/vb"], "keys": ["den/x", "jag/x", "lösa/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:8a457a545-8a7ec6d70", "unit": 15, "sv": "Hur ska man lösa det problemet?", "source": "LäSBarT", "nw": 6, "targets": ["lösa/vb"], "keys": ["en/x", "hur/x", "lösa/vb", "man/x", "problem/nn", "skola/vb"], "grammar": ["def", "inf"]}
+{"id": "lb:2ae1100f-2ac5dc33", "unit": 15, "sv": "Jag är speciell.", "source": "LäSBarT", "nw": 3, "targets": ["speciell/av"], "keys": ["jag/x", "speciell/av", "vara/vb"], "grammar": []}
+{"id": "lb:b1d77ec7e-b12deeaed", "unit": 15, "sv": "Är det nåt speciellt på gång?", "source": "LäSBarT", "nw": 6, "targets": ["speciell/av"], "keys": ["den/x", "gång/nn", "någon/x", "på/x", "speciell/av", "vara/vb"], "grammar": []}
+{"id": "lb:2a7e9865-2af8c33a", "unit": 15, "sv": "Nu vet hon att han är speciell.", "source": "LäSBarT", "nw": 7, "targets": ["speciell/av"], "keys": ["att/x", "han/x", "hon/x", "nu/x", "speciell/av", "vara/vb", "veta/vb"], "grammar": []}
+{"id": "lb:2abf6ef3-2a1f8571", "unit": 15, "sv": "Alla har ryggsäckar.", "source": "LäSBarT", "nw": 3, "targets": ["ryggsäck/nn"], "keys": ["all/x", "ha/vb", "ryggsäck/nn"], "grammar": ["plur"]}
+{"id": "lb:2aca524d-2a473bdb", "unit": 15, "sv": "Jag ska visa dig ryggsäcken.", "source": "LäSBarT", "nw": 5, "targets": ["ryggsäck/nn"], "keys": ["du/x", "jag/x", "ryggsäck/nn", "skola/vb", "visa/vb"], "grammar": ["def", "inf", "objpron"]}
+{"id": "lb:2a8e3b2e-2a889b2d", "unit": 15, "sv": "Jag har en bra ryggsäck, tänker Edvin.", "source": "LäSBarT", "nw": 7, "targets": ["ryggsäck/nn"], "keys": ["bra/av", "en/x", "ha/vb", "jag/x", "ryggsäck/nn", "tänka/vb"], "grammar": []}
+{"id": "lb:3240ed79d-326736d31", "unit": 15, "sv": "Brommapojkarna åker ur allsvenskan.", "source": "LäSBarT", "nw": 4, "targets": ["ur/x"], "keys": ["ur/x", "åka/vb"], "grammar": []}
+{"id": "8s:16bde32", "unit": 15, "sv": "Sverige är borta ur fotbolls-VM.", "source": "8 Sidor", "nw": 5, "targets": ["ur/x"], "keys": ["borta/x", "ur/x", "vara/vb"], "grammar": []}
+{"id": "lb:326142b01-323303982", "unit": 15, "sv": "Brommapojkarna åker ur allsvenskan efter ett år.", "source": "LäSBarT", "nw": 7, "targets": ["ur/x"], "keys": ["efter/x", "en/x", "ur/x", "åka/vb", "år/nn"], "grammar": ["plur"]}
+{"id": "lb:106d74e7-1034ac0c", "unit": 15, "sv": "Milo tar fram kortet.", "source": "LäSBarT", "nw": 4, "targets": ["kort/nn"], "keys": ["fram/x", "kort/nn", "ta/vb"], "grammar": ["def"]}
+{"id": "8s:7b931e3", "unit": 15, "sv": "Hon måste sakna kortet.", "source": "8 Sidor", "nw": 4, "targets": ["kort/nn"], "keys": ["hon/x", "kort/nn", "måste/vb", "sakna/vb"], "grammar": ["def", "inf"]}
+{"id": "lb:10cc8e3c-10750936", "unit": 15, "sv": "Det är då hon ser kortet.", "source": "LäSBarT", "nw": 6, "targets": ["kort/nn"], "keys": ["den/x", "då/x", "hon/x", "kort/nn", "se/vb", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:32961e0f5-32ab16861", "unit": 15, "sv": "Han ska kunna spela ishockey igen.", "source": "LäSBarT", "nw": 6, "targets": ["ishockey/nn"], "keys": ["han/x", "igen/x", "ishockey/nn", "kunna/vb", "skola/vb", "spela/vb"], "grammar": ["inf"]}
+{"id": "8s:47206a7", "unit": 15, "sv": "Jag slutar att spela ishockey.", "source": "8 Sidor", "nw": 5, "targets": ["ishockey/nn"], "keys": ["att/x", "ishockey/nn", "jag/x", "sluta/vb", "spela/vb"], "grammar": ["inf"]}
+{"id": "8s:859d0ff", "unit": 15, "sv": "Det är dags för ishockey.", "source": "8 Sidor", "nw": 5, "targets": ["ishockey/nn"], "keys": ["dag/nn", "den/x", "för/x", "ishockey/nn", "vara/vb"], "grammar": []}
+{"id": "lb:10e33c33-10175eba", "unit": 15, "sv": "Det känns bra.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["bra/av", "den/x", "kännas/vb"], "grammar": []}
+{"id": "lb:2ab5416d-2a5c66b9", "unit": 15, "sv": "Den känns bra.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["bra/av", "den/x", "kännas/vb"], "grammar": []}
+{"id": "lb:2ab93fb9-2aa0f254", "unit": 15, "sv": "Det känns kul.", "source": "LäSBarT", "nw": 3, "targets": ["kul/av", "kännas/vb"], "keys": ["den/x", "kul/av", "kännas/vb"], "grammar": []}
+{"id": "8s:13adf9e", "unit": 15, "sv": "Nu ska det försvinna.", "source": "8 Sidor", "nw": 4, "targets": ["försvinna/vb"], "keys": ["den/x", "försvinna/vb", "nu/x", "skola/vb"], "grammar": ["inf"]}
+{"id": "lb:8a09b6633-8afb6ac03", "unit": 15, "sv": "Allt annat försvinner men vattnet är alltid samma.", "source": "LäSBarT", "nw": 8, "targets": ["försvinna/vb", "vatten/nn"], "keys": ["all/x", "alltid/x", "annan/x", "försvinna/vb", "men/x", "samma/x", "vara/vb", "vatten/nn"], "grammar": ["def"]}
+{"id": "8s:88829be", "unit": 15, "sv": "Kanske försvinner de nästa gång.", "source": "8 Sidor", "nw": 5, "targets": ["försvinna/vb"], "keys": ["en/x", "försvinna/vb", "gång/nn", "kanske/x", "nästa/av"], "grammar": []}
+{"id": "8s:0a033a6", "unit": 15, "sv": "Den heter Vatten.", "source": "8 Sidor", "nw": 3, "targets": ["vatten/nn"], "keys": ["den/x", "heta/vb", "vatten/nn"], "grammar": []}
+{"id": "8s:9645671", "unit": 15, "sv": "Vattnet är bra.", "source": "8 Sidor", "nw": 3, "targets": ["vatten/nn"], "keys": ["bra/av", "vara/vb", "vatten/nn"], "grammar": ["def"]}
+{"id": "8s:03be36d", "unit": 15, "sv": "En del dör.", "source": "8 Sidor", "nw": 3, "targets": ["dö/vb"], "keys": ["del/nn", "dö/vb", "en/x"], "grammar": []}
+{"id": "8s:7b4a805", "unit": 15, "sv": "De kan dö.", "source": "8 Sidor", "nw": 3, "targets": ["dö/vb"], "keys": ["de/x", "dö/vb", "kunna/vb"], "grammar": ["inf"]}
+{"id": "8s:0ab2cb5", "unit": 15, "sv": "Det är krig.", "source": "8 Sidor", "nw": 3, "targets": ["krig/nn"], "keys": ["den/x", "krig/nn", "vara/vb"], "grammar": []}
+{"id": "8s:96145f9", "unit": 15, "sv": "Kriget bara fortsätter.", "source": "8 Sidor", "nw": 3, "targets": ["krig/nn"], "keys": ["bara/x", "fortsätta/vb", "krig/nn"], "grammar": ["def"]}
+{"id": "8s:96485ae", "unit": 15, "sv": "Ryssland fortsätter kriget.", "source": "8 Sidor", "nw": 3, "targets": ["krig/nn"], "keys": ["fortsätta/vb", "krig/nn"], "grammar": ["def"]}
+{"id": "lb:b1a43338a-b1bd5c59a", "unit": 15, "sv": "Ingenting är roligt.", "source": "LäSBarT", "nw": 3, "targets": ["rolig/av"], "keys": ["ingenting/x", "rolig/av", "vara/vb"], "grammar": []}
+{"id": "8s:859f3e8", "unit": 15, "sv": "Det är roligt.", "source": "8 Sidor", "nw": 3, "targets": ["rolig/av"], "keys": ["den/x", "rolig/av", "vara/vb"], "grammar": []}
+{"id": "8s:88bbfb7", "unit": 15, "sv": "Det känns roligt.", "source": "8 Sidor", "nw": 3, "targets": ["kännas/vb", "rolig/av"], "keys": ["den/x", "kännas/vb", "rolig/av"], "grammar": []}
+{"id": "lb:10f07020-10465252", "unit": 15, "sv": "Det låter kul.", "source": "LäSBarT", "nw": 3, "targets": ["kul/av"], "keys": ["den/x", "kul/av", "låta/vb"], "grammar": []}
+{"id": "8s:0ad7c4a", "unit": 15, "sv": "Det är kul.", "source": "8 Sidor", "nw": 3, "targets": ["kul/av"], "keys": ["den/x", "kul/av", "vara/vb"], "grammar": []}
+{"id": "8s:7b04ca6", "unit": 15, "sv": "Allt fler saknar jobb.", "source": "8 Sidor", "nw": 4, "targets": ["allt/x"], "keys": ["allt/x", "jobb/nn", "mången/x", "sakna/vb"], "grammar": []}
+{"id": "8s:7b7ab25", "unit": 15, "sv": "Allt fler säger ja.", "source": "8 Sidor", "nw": 4, "targets": ["allt/x"], "keys": ["allt/x", "ja/x", "mången/x", "säga/vb"], "grammar": []}
+{"id": "8s:7b313bb", "unit": 15, "sv": "Allt fler kommer att dö.", "source": "8 Sidor", "nw": 5, "targets": ["allt/x", "dö/vb"], "keys": ["allt/x", "att/x", "dö/vb", "komma/vb", "mången/x"], "grammar": ["inf"]}
+{"id": "lb:2ae565ca-2a9d0058", "unit": 15, "sv": "Här känns det.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["den/x", "här/x", "kännas/vb"], "grammar": []}
+{"id": "lb:321545e31-32472a585", "unit": 15, "sv": "Miklos Fehér dör.", "source": "LäSBarT", "nw": 3, "targets": ["dö/vb"], "keys": ["dö/vb"], "grammar": []}
+{"id": "lb:32b24624c-322620ad7", "unit": 15, "sv": "Det känns skönt.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["den/x", "kännas/vb", "skön/av"], "grammar": []}
+{"id": "lb:32da7b38f-32de8cd68", "unit": 15, "sv": "Det känns underbart.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["den/x", "kännas/vb", "underbar/av"], "grammar": []}
+{"id": "lb:b152843f6-b1d38f4d8", "unit": 15, "sv": "Hur känns det?", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["den/x", "hur/x", "kännas/vb"], "grammar": []}
+{"id": "lb:1006932f-10e2d76f", "unit": 15, "sv": "Det känns inte bra.", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb"], "keys": ["bra/av", "den/x", "inte/x", "kännas/vb"], "grammar": []}
+{"id": "lb:107a344f-107e34b5", "unit": 15, "sv": "Det känns så svårt.", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb"], "keys": ["den/x", "kännas/vb", "svår/av", "så/x"], "grammar": []}
+{"id": "lb:10bd6afb-105abcc0", "unit": 15, "sv": "Det ser kul ut.", "source": "LäSBarT", "nw": 4, "targets": ["kul/av"], "keys": ["den/x", "kul/av", "se/vb", "ut/x"], "grammar": []}
+{"id": "8s:88f6756", "unit": 15, "sv": "Fler kan dö.", "source": "8 Sidor", "nw": 3, "targets": ["dö/vb"], "keys": ["dö/vb", "kunna/vb", "mången/x"], "grammar": ["inf"]}
+{"id": "lb:10e24022-1081e810", "unit": 15, "sv": "Det låter fortfarande kul.", "source": "LäSBarT", "nw": 4, "targets": ["kul/av"], "keys": ["den/x", "fortfarande/x", "kul/av", "låta/vb"], "grammar": []}
+{"id": "lb:156c0676-152834c4", "unit": 15, "sv": "Jag vill inte dö!", "source": "LäSBarT", "nw": 4, "targets": ["dö/vb"], "keys": ["dö/vb", "inte/x", "jag/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:2a5b1509-2afc1b3a", "unit": 15, "sv": "Det är inte kul!", "source": "LäSBarT", "nw": 4, "targets": ["kul/av"], "keys": ["den/x", "inte/x", "kul/av", "vara/vb"], "grammar": []}
+{"id": "lb:2a5eb0f9-2ae2de69", "unit": 15, "sv": "Ska vi äta nu?", "source": "LäSBarT", "nw": 4, "targets": ["äta/vb"], "keys": ["nu/x", "skola/vb", "vi/x", "äta/vb"], "grammar": ["inf"]}
+{"id": "8s:c440bef", "unit": 15, "sv": "Allt känns tråkigt.", "source": "8 Sidor", "nw": 3, "targets": ["kännas/vb"], "keys": ["all/x", "kännas/vb", "tråkig/av"], "grammar": []}
+{"id": "lb:2aae5d30-2a596e89", "unit": 15, "sv": "Hur kul är det?", "source": "LäSBarT", "nw": 4, "targets": ["kul/av"], "keys": ["den/x", "hur/x", "kul/av", "vara/vb"], "grammar": []}
+{"id": "8s:f951853", "unit": 15, "sv": "Den är rolig.", "source": "8 Sidor", "nw": 3, "targets": ["rolig/av"], "keys": ["den/x", "rolig/av", "vara/vb"], "grammar": []}
+{"id": "8s:0392b94", "unit": 15, "sv": "Elaf Ali är journalist.", "source": "8 Sidor", "nw": 4, "targets": ["journalist/nn"], "keys": ["journalist/nn", "vara/vb"], "grammar": []}
+{"id": "8s:039d915", "unit": 15, "sv": "Alla har roligt tillsammans.", "source": "8 Sidor", "nw": 4, "targets": ["rolig/av"], "keys": ["all/x", "ha/vb", "rolig/av", "tillsammans/x"], "grammar": []}
+{"id": "lb:325681829-32d1c51d2", "unit": 15, "sv": "Det känns helt fantastiskt.", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb"], "keys": ["den/x", "fantastisk/av", "helt/x", "kännas/vb"], "grammar": []}
+{"id": "lb:32e3bfa58-3271f35d3", "unit": 15, "sv": "Kriget fortsätter.", "source": "LäSBarT", "nw": 2, "targets": ["krig/nn"], "keys": ["fortsätta/vb", "krig/nn"], "grammar": ["def"]}
+{"id": "8s:0a378dd", "unit": 15, "sv": "Människor dör.", "source": "8 Sidor", "nw": 2, "targets": ["dö/vb"], "keys": ["dö/vb", "människa/nn"], "grammar": ["plur"]}
+{"id": "lb:32e73d0e8-3202e9df1", "unit": 15, "sv": "Många dör.", "source": "LäSBarT", "nw": 2, "targets": ["dö/vb"], "keys": ["dö/vb", "mången/x"], "grammar": []}
+{"id": "lb:8a4397cee-8a4ec11e3", "unit": 15, "sv": "Vatten är mycket bra.", "source": "LäSBarT", "nw": 4, "targets": ["vatten/nn"], "keys": ["bra/av", "mycket/x", "vara/vb", "vatten/nn"], "grammar": ["plur"]}
+{"id": "8s:1354ac2", "unit": 15, "sv": "Jag har inget vatten.", "source": "8 Sidor", "nw": 4, "targets": ["vatten/nn"], "keys": ["ha/vb", "ingen/x", "jag/x", "vatten/nn"], "grammar": []}
+{"id": "lb:b10239199-b1f6547c1", "unit": 15, "sv": "Börjar det kännas ensamt?", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb"], "keys": ["börja/vb", "den/x", "ensam/av", "kännas/vb"], "grammar": ["inf"]}
+{"id": "lb:b110d315e-b12b7759f", "unit": 15, "sv": "Vem skriver du till?", "source": "LäSBarT", "nw": 4, "targets": ["skriva/vb"], "keys": ["du/x", "skriva/vb", "till/x", "vem/x"], "grammar": []}
+{"id": "lb:b14b30481-b190f5f5d", "unit": 15, "sv": "Hur känns det nu?", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb"], "keys": ["den/x", "hur/x", "kännas/vb", "nu/x"], "grammar": []}
+{"id": "8s:13d8667", "unit": 15, "sv": "Journalisten heter Jeffrey Goldberg.", "source": "8 Sidor", "nw": 4, "targets": ["journalist/nn"], "keys": ["heta/vb", "journalist/nn"], "grammar": ["def"]}
+{"id": "lb:b14ba6aaa-b1d6f9c57", "unit": 15, "sv": "Jag dör!", "source": "LäSBarT", "nw": 2, "targets": ["dö/vb"], "keys": ["dö/vb", "jag/x"], "grammar": []}
+{"id": "8s:1663412", "unit": 15, "sv": "Nu är kriget slut.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["krig/nn", "nu/x", "slut/av", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b14c13909-b170813ad", "unit": 15, "sv": "Kommer han att dö?", "source": "LäSBarT", "nw": 4, "targets": ["dö/vb"], "keys": ["att/x", "dö/vb", "han/x", "komma/vb"], "grammar": ["inf"]}
+{"id": "lb:b15de3249-b1727795a", "unit": 15, "sv": "Nu ska vi äta.", "source": "LäSBarT", "nw": 4, "targets": ["äta/vb"], "keys": ["nu/x", "skola/vb", "vi/x", "äta/vb"], "grammar": ["inf"]}
+{"id": "8s:3e526b6", "unit": 15, "sv": "Det ser roligt ut.", "source": "8 Sidor", "nw": 4, "targets": ["rolig/av"], "keys": ["den/x", "rolig/av", "se/vb", "ut/x"], "grammar": []}
+{"id": "lb:b160de18a-b1f430b04", "unit": 15, "sv": "Alla skriver.", "source": "LäSBarT", "nw": 2, "targets": ["skriva/vb"], "keys": ["all/x", "skriva/vb"], "grammar": []}
+{"id": "8s:464381b", "unit": 15, "sv": "Vi kommer att dö.", "source": "8 Sidor", "nw": 4, "targets": ["dö/vb"], "keys": ["att/x", "dö/vb", "komma/vb", "vi/x"], "grammar": ["inf"]}
+{"id": "lb:10381ec7-10ff12b6", "unit": 15, "sv": "Jag berättar om allt roligt.", "source": "LäSBarT", "nw": 5, "targets": ["berätta/vb", "rolig/av"], "keys": ["all/x", "berätta/vb", "jag/x", "om/x", "rolig/av"], "grammar": []}
+{"id": "lb:10422222-10d6801d", "unit": 15, "sv": "Att jag kan för mycket.", "source": "LäSBarT", "nw": 5, "targets": ["mycken/x"], "keys": ["att/x", "för/x", "jag/x", "kunna/vb", "mycken/x"], "grammar": []}
+{"id": "8s:7b38dbc", "unit": 15, "sv": "Nu måste Uje berätta.", "source": "8 Sidor", "nw": 4, "targets": ["berätta/vb"], "keys": ["berätta/vb", "måste/vb", "nu/x"], "grammar": ["inf"]}
+{"id": "lb:10484041-109ee136", "unit": 15, "sv": "Det ska bli så kul.", "source": "LäSBarT", "nw": 5, "targets": ["kul/av"], "keys": ["bli/vb", "den/x", "kul/av", "skola/vb", "så/x"], "grammar": ["inf"]}
+{"id": "8s:7b66d0d", "unit": 15, "sv": "Människor äter god mat.", "source": "8 Sidor", "nw": 4, "targets": ["äta/vb"], "keys": ["god/av", "mat/nn", "människa/nn", "äta/vb"], "grammar": ["plur"]}
+{"id": "lb:10e218be-10910cf0", "unit": 15, "sv": "Ja, det brukar vara kul.", "source": "LäSBarT", "nw": 5, "targets": ["kul/av"], "keys": ["bruka/vb", "den/x", "ja/x", "kul/av", "vara/vb"], "grammar": ["inf"]}
+{"id": "lb:2a38eab1-2a674424", "unit": 15, "sv": "Han skriver det till Alva.", "source": "LäSBarT", "nw": 5, "targets": ["skriva/vb"], "keys": ["den/x", "han/x", "skriva/vb", "till/x"], "grammar": []}
+{"id": "lb:2a682e37-2aa65418", "unit": 15, "sv": "Det kan du skriva upp.", "source": "LäSBarT", "nw": 5, "targets": ["skriva/vb"], "keys": ["den/x", "du/x", "kunna/vb", "skriva/vb", "upp/x"], "grammar": ["inf"]}
+{"id": "lb:2a7baf2c-2acd5d24", "unit": 15, "sv": "De pratar och har kul.", "source": "LäSBarT", "nw": 5, "targets": ["kul/av"], "keys": ["de/x", "ha/vb", "kul/av", "och/x", "prata/vb"], "grammar": []}
+{"id": "8s:852fb76", "unit": 15, "sv": "Där kan jag berätta.", "source": "8 Sidor", "nw": 4, "targets": ["berätta/vb"], "keys": ["berätta/vb", "där/x", "jag/x", "kunna/vb"], "grammar": ["inf"]}
+{"id": "8s:85e507f", "unit": 15, "sv": "De pratar om krig.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["de/x", "krig/nn", "om/x", "prata/vb"], "grammar": []}
+{"id": "lb:8a516b95e-8a293aa90", "unit": 15, "sv": "Vatten betyder allt för mig.", "source": "LäSBarT", "nw": 5, "targets": ["vatten/nn"], "keys": ["all/x", "betyda/vb", "för/x", "jag/x", "vatten/nn"], "grammar": ["objpron", "plur"]}
+{"id": "8s:8865edc", "unit": 15, "sv": "Det händer ofta olyckor.", "source": "8 Sidor", "nw": 4, "targets": ["olycka/nn"], "keys": ["den/x", "hända/vb", "ofta/x", "olycka/nn"], "grammar": ["plur"]}
+{"id": "lb:8afc02aab-8a1ec9226", "unit": 15, "sv": "Du kan dö utan vatten.", "source": "LäSBarT", "nw": 5, "targets": ["dö/vb", "vatten/nn"], "keys": ["du/x", "dö/vb", "kunna/vb", "utan/x", "vatten/nn"], "grammar": ["inf", "plur"]}
+{"id": "8s:96be00c", "unit": 15, "sv": "Det kan bli krig.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["bli/vb", "den/x", "krig/nn", "kunna/vb"], "grammar": ["inf"]}
+{"id": "lb:b10255016-b18fdc098", "unit": 15, "sv": "Jag måste skriva till Annika.", "source": "LäSBarT", "nw": 5, "targets": ["skriva/vb"], "keys": ["jag/x", "måste/vb", "skriva/vb", "till/x"], "grammar": ["inf"]}
+{"id": "lb:b10a01c11-b188c7a30", "unit": 15, "sv": "Har du nåt vatten kvar?", "source": "LäSBarT", "nw": 5, "targets": ["vatten/nn"], "keys": ["du/x", "ha/vb", "kvar/x", "någon/x", "vatten/nn"], "grammar": ["plur"]}

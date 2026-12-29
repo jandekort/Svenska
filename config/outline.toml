@@ -1,0 +1,185 @@
+# Course outline: 16 chapters of 5 units each = 80 units.
+#
+# The chapter themes and the ORDER in which grammar is introduced follow the
+# "Swedish Basic Course" of the Foreign Service Institute (U.S. Department of State, 1982),
+# a public-domain work. The split into five small units per chapter is ours.
+#
+# For each unit:  focus = what the unit is about (for people; not used by the code)
+#                 opens = grammar features allowed from this unit on (see README, "Grammar features")
+# A feature that no unit opens is never restricted.
+
+[[chapter]]
+title = "Getting Around"
+themes = ["directions", "travel", "places"]
+units = [
+  { focus = "en and ett; present tense", opens = [] },
+  { focus = "questions and word order", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "auxiliaries with an infinitive: kan, vill, ska, måste", opens = ["inf"] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Meeting People"
+themes = ["greetings", "people", "time"]
+units = [
+  { focus = "definite singular: bilen, huset", opens = ["def"] },
+  { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
+  { focus = "telling time", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Family and Occupation"
+themes = ["family", "work"]
+units = [
+  { focus = "indefinite plural: bilar, hus", opens = ["plur"] },
+  { focus = "the relative pronoun som", opens = ["rel"] },
+  { focus = "placement of adverbs: inte, alltid", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Seeing the Sights"
+themes = ["places", "geography", "arts"]
+units = [
+  { focus = "adjectives in the definite form: den stora bilen", opens = ["adjdef"] },
+  { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
+  { focus = "den, det, de as pronouns", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "A Place to Live"
+themes = ["home", "objects"]
+units = [
+  { focus = "possessives and the genitive: min, din, Annas", opens = ["poss", "gen"] },
+  { focus = "first conjugation, past and supine: talade, talat", opens = ["v1"] },
+  { focus = "word order after adverbs and in subordinate clauses", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Everyday Life"
+themes = ["time", "colors", "feelings", "hobbies"]
+units = [
+  { focus = "consolidation", opens = [] },
+  { focus = "consolidation", opens = [] },
+  { focus = "consolidation", opens = [] },
+  { focus = "consolidation", opens = [] },
+  { focus = "consolidation", opens = [] },
+]
+
+[[chapter]]
+title = "At the Office"
+themes = ["work", "business", "communication", "education"]
+units = [
+  { focus = "definite plural: bilarna, husen", opens = ["defplur"] },
+  { focus = "definite noun with adjective", opens = [] },
+  { focus = "ligga and lägga, sitta and sätta", opens = [] },
+  { focus = "ordinal numbers: första, andra", opens = ["ord"] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Shopping for Clothes"
+themes = ["clothing", "colors", "objects"]
+units = [
+  { focus = "vilken, vilket, vilka", opens = [] },
+  { focus = "någon, ingen, all", opens = [] },
+  { focus = "second conjugation, past and supine: köpte, köpt", opens = ["v2"] },
+  { focus = "third conjugation, past and supine: bodde, bott", opens = ["v3"] },
+  { focus = "adverbs of place: här and hit, där and dit", opens = [] },
+]
+
+[[chapter]]
+title = "Eating in a Restaurant"
+themes = ["food"]
+units = [
+  { focus = "comparison of adjectives: större, störst", opens = ["cmp"] },
+  { focus = "comparison of adverbs", opens = [] },
+  { focus = "adjectives before nouns", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "An Evening Out"
+themes = ["hobbies", "arts", "feelings"]
+units = [
+  { focus = "reflexive verbs: sätta sig", opens = ["refl"] },
+  { focus = "more auxiliaries: skulle, borde", opens = ["cond"] },
+  { focus = "the imperative: kom, vänta", opens = ["imp"] },
+  { focus = "då and sedan", opens = [] },
+  { focus = "före and innan", opens = [] },
+]
+
+[[chapter]]
+title = "Nations, Languages and Nationalities"
+themes = ["geography", "travel", "people"]
+units = [
+  { focus = "the pronoun man", opens = [] },
+  { focus = "time adverbials", opens = [] },
+  { focus = "nations, nationalities, languages", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Social Gatherings"
+themes = ["people", "feelings", "celebration", "communication"]
+units = [
+  { focus = "prepositions of place", opens = [] },
+  { focus = "placement of adverbs, continued", opens = [] },
+  { focus = "idiomatic expressions", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "On the Way to the Country"
+themes = ["nature", "animals", "travel"]
+units = [
+  { focus = "fourth conjugation and irregular verbs, past and supine: skrev, skrivit", opens = ["v4"] },
+  { focus = "tycka, tänka, tro", opens = [] },
+  { focus = "där and dit as relative adverbs", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "On the Island"
+themes = ["nature", "animals", "sports", "health"]
+units = [
+  { focus = "past participles: stängd, skriven", opens = ["pcprf"] },
+  { focus = "the passive: stängs, blev stängd", opens = ["pass"] },
+  { focus = "present participles: leende, gående", opens = ["pcprs"] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Holidays and Traditions"
+themes = ["celebration", "belief", "food"]
+units = [
+  { focus = "compound nouns", opens = [] },
+  { focus = "compound verbs", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+]
+
+[[chapter]]
+title = "Glimpses of Sweden Today"
+themes = ["politics", "science", "business", "education"]
+units = [
+  { focus = "reading: economy", opens = [] },
+  { focus = "reading: government", opens = [] },
+  { focus = "reading: society", opens = [] },
+  { focus = "reading: school", opens = [] },
+  { focus = "reading", opens = [] },
+]

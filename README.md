@@ -1,0 +1,176 @@
+# svenska
+
+Builds the sentence material for a Swedish course for English speakers: 80 small units,
+each with about 28 new words and 100 example sentences written by Swedish authors.
+
+It is deliberately small: five steps, plain Python with no dependencies, a full course
+build in about five seconds, and one agent role.
+
+## The rule
+
+    raw/       source data, downloaded, never edited, checked by checksum
+    config/    the decisions: outline, themes, settings
+    verdicts/  the judge's verdict on each candidate sentence, written once
+    build/     generated; delete it and rebuild at any time
+
+Change the course by changing `config/`. Nobody edits `build/`. Nothing is ever repaired:
+a doubtful sentence is dropped and the next one is used.
+
+## Setup
+
+Python 3.11 or newer. Nothing to install.
+
+1. Put the four raw files in `raw/` (names and links in `raw/README.md`).
+2. `python -m svenska verify` confirms they are the files this was built against.
+3. `python -m unittest` runs the tests.
+
+The archive ships with `build/` already made, so `extract` (the one slow step) need not be
+run unless you change `[sentences]` in the settings, `svenska/extract.py`, or the raw files.
+
+## Commands
+
+    python -m svenska <step> [<step> ...]
+
+| Step | Reads | Writes | Time |
+|---|---|---|---|
+| `verify` | `raw/SHA256SUMS` | nothing; fails if a raw file is missing or changed | 5 s |
+| `extract` | the two corpora, Sen*Lex | `build/cache/` (sentence pool), `reports/extract.md` | 4 min |
+| `plan` | pool, `config/` | `build/plan.json`, `build/vocabulary.tsv`, `reports/plan.md` | 4 s |
+| `choose` | pool, plan | `build/candidates/uNN.jsonl` | 1 s |
+| `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `reports/status.md`; exit 1 on errors | 1 s |
+
+`course` runs `plan choose finalize`. `all` runs everything.
+
+## How it works
+
+**1. Extract.** The corpora come from Språkbanken with every word already analysed: part
+of speech, inflection, dictionary form. This step reads those annotations; no tagger runs
+here. It keeps sentences of 2 to 10 words that can stand alone (a finite verb, a capital
+letter and final punctuation, no quotation, no reporting clause such as "..., säger Anna",
+not a continuation starting with "Men" or "Därför", few names, no digits) and whose words
+are all in the SALDO dictionary. `reports/extract.md` counts what was dropped and why.
+
+**2. Plan.** Decides which words each unit teaches. A word is a candidate if it has a
+level A1, A2 or B1 and the pool has sentences for it. The level is the first CEFR level at
+which Swedish coursebooks use the word (Sen*Lex); for about 450 common words that Sen*Lex
+does not list separately (*en, börja, köpa, efter*), the Kelly list's level is used.
+Units are filled one word at a time, always taking the word with the best score:
+how many sentences it makes usable right now, weighted up if it is on a theme list of
+the unit's chapter, weighted by level (A1 before A2 before B1), and held back if it
+belongs to a later chapter's theme. A2 words start at unit 21, B1 at unit 46.
+Words are tracked as `lemma/class` (`hund/nn`, `äta/vb`; all function words are `/x`),
+so *hundarna* counts as `hund/nn` and the noun *skola* is not the verb *skola* (*ska*).
+Names are free.
+
+**3. Choose.** A sentence belongs to the first unit where all its words are known and all
+its grammar is open. Each unit proposes 130 candidates in a fixed order: sentences covering
+each new word, then sentences showing newly opened grammar, then the rest, alternating
+between the two corpora.
+
+**4. Judge** (the only step that is not a script). One agent pass per unit accepts or
+rejects each candidate and translates the accepted ones. See "Judging" below.
+
+**5. Finalize.** The first 100 accepted candidates become the unit. The same step checks
+everything and writes `reports/status.md`.
+
+## The curriculum is in three files
+
+`config/outline.toml`: 16 chapters of 5 units. For each unit a `focus` (for people) and
+`opens`: the grammar features allowed from that unit on. Moving a feature to another unit
+changes when that grammar may appear.
+
+`config/themes.toml`: word lists per theme. A preference: a listed word is favoured in
+chapters with that theme, but only planned if its level and sentence support allow. The
+lists are a draft; edit them freely.
+
+`config/settings.toml`: every number. Sentence length, level windows, words per unit,
+theme weight, candidates per unit.
+
+`config/exclude.txt`: words never taught (classroom terms such as *verb*, *vokal*).
+
+After any edit: `python -m svenska course`, then read `build/reports/plan.md`.
+A change that moves words between units changes the candidates; verdicts already given
+stay valid for the sentences they were given to, wherever those sentences end up.
+
+## Grammar features
+
+Detected from the corpus annotation in `svenska/extract.py`. A feature restricts placement
+only if some unit in the outline opens it.
+
+| Feature | Meaning | Opens at unit |
+|---|---|---|
+| `inf` | infinitive | 4 |
+| `def` | definite singular noun | 6 |
+| `objpron` | object pronoun: mig, dig, honom | 7 |
+| `plur` | indefinite plural noun | 11 |
+| `rel` | relative *som* | 12 |
+| `adjdef` | adjective in the definite form | 16 |
+| `demo` | den här, det där, denna | 17 |
+| `poss`, `gen` | possessive pronoun; genitive -s | 21 |
+| `v1` | past and supine, first conjugation | 22 |
+| `defplur` | definite plural noun | 31 |
+| `ord` | ordinal number | 34 |
+| `v2`, `v3` | past and supine, second and third conjugation | 38, 39 |
+| `cmp` | comparative and superlative | 41 |
+| `refl` | reflexive *sig* | 46 |
+| `cond` | *skulle*, *vore* | 47 |
+| `imp` | imperative | 48 |
+| `v4` | past and supine, strong and irregular verbs | 61 |
+| `pcprf`, `pass`, `pcprs` | past participle, passive, present participle | 66, 67, 68 |
+
+A verb's conjugation comes from Sen*Lex. Ten very common irregular verbs (*vara, ha, komma,
+gå, få, göra, säga, se, bli, ta*) are treated as first conjugation, so *var* and *hade* arrive
+at unit 22 and not at unit 61; see `[verb_class_override]` in the settings.
+Verbs that only exist with -s (*finnas, hoppas, trivas*) are ordinary verbs, not passives.
+
+## Judging
+
+With Claude Code, per unit:
+
+    Use the judge agent on unit 1.
+
+The agent reads `build/candidates/u01.jsonl`, writes one line per candidate to
+`verdicts/u01.jsonl`, runs `finalize`, and reports. One pass; no rounds. Thirty spare
+candidates absorb the rejections. If a unit still ends below 100, it is reported and left:
+raise `candidates_per_unit`, or accept the shorter unit.
+
+A verdict belongs to a sentence, and sentences never change, so a verdict never expires.
+To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/human.jsonl`.
+
+To try a unit as a learner, open `app/trial.html` in a browser and load
+`build/units/uNN.jsonl`. Its "Flag sentence" button exports lines for `human.jsonl`.
+
+## Reports
+
+| File | Answers |
+|---|---|
+| `build/reports/plan.md` | Which words does each unit teach, and how many sentences does it have? |
+| `build/vocabulary.tsv` | The same as a table, with level, theme mark and usual written forms |
+| `build/reports/extract.md` | What is in the pool, and what was dropped? |
+| `build/reports/status.md` | How far is each unit: candidates, judged, rejected, final; errors and warnings |
+
+## Sources and credit
+
+| What | Source | Licence |
+|---|---|---|
+| Sentences | LäSBarT and 8 Sidor corpora, Språkbanken Text, University of Gothenburg | CC BY 4.0 |
+| Word levels, inflection classes | Sen*Lex (Lindström Tiedemann, Alfter, Volodina), Språkbanken Text | CC BY 4.0 |
+| Word levels, fallback | Swedish Kelly list (Volodina, Johansson Kokkinakis), Språkbanken Text | See `raw/README.md` |
+| Chapter themes and order of grammar | Swedish Basic Course, Foreign Service Institute, U.S. Department of State, 1982 | Public domain |
+
+Each sentence in `build/units/` carries its source and its sentence id in that corpus.
+A published course must credit these sources. English translations are made in step 4.
+
+## Known limits
+
+- The corpus annotation is automatic. A small share of words is misanalysed, so a sentence
+  can slip into a unit before its grammar is taught. The judge is told to reject these.
+- 8 Sidor is a newspaper: even filtered, many sentences are about events and people. Expect
+  the judge to reject a fair share of them, more in later units.
+- The planner optimises for usable sentences, so within a chapter the themed words tend to
+  come in the first units and general words after them.
+- Words above B1 are never taught, so about half of the pool is unused.
+- A theme word waits for its chapter. *Kaffe* and *hund* therefore come late (units 41 and 37),
+  although they are beginner words. Lower `later_theme_weight` towards 1.0 to loosen this.
+- Only the judge checks naturalness and translation. Before relying on the course, have a
+  Swedish speaker read a sample.

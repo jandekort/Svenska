@@ -1,0 +1,6 @@
+# The raw files are large and downloaded separately (raw/README.md).
+raw/*.bz2
+raw/*.csv
+raw/*.xml
+__pycache__/
+.DS_Store

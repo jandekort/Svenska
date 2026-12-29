@@ -1,0 +1,130 @@
+{"id": "lb:10a51d0b-100986bb", "unit": 22, "sv": "Vi hade fått Anitas rum.", "source": "LäSBarT", "nw": 5, "targets": ["rum/nn", "v1"], "keys": ["få/vb", "ha/vb", "rum/nn", "vi/x"], "grammar": ["gen", "plur", "v1"]}
+{"id": "lb:10f1fe55-1020340d", "unit": 22, "sv": "Jag hittade henne utanför rummet.", "source": "LäSBarT", "nw": 5, "targets": ["rum/nn", "v1"], "keys": ["hitta/vb", "hon/x", "jag/x", "rum/nn", "utanför/x"], "grammar": ["def", "objpron", "v1"]}
+{"id": "lb:8af635f94-8a229eba2", "unit": 22, "sv": "Stefans lägenhet har tre rum.", "source": "LäSBarT", "nw": 5, "targets": ["lägenhet/nn", "rum/nn"], "keys": ["ha/vb", "lägenhet/nn", "rum/nn", "tre/nl"], "grammar": ["gen", "plur"]}
+{"id": "8s:0347c7b", "unit": 22, "sv": "De har fått brevet.", "source": "8 Sidor", "nw": 4, "targets": ["brev/nn", "v1"], "keys": ["brev/nn", "de/x", "få/vb", "ha/vb"], "grammar": ["def", "v1"]}
+{"id": "8s:06b8860", "unit": 22, "sv": "Ryssland har fått brevet.", "source": "8 Sidor", "nw": 4, "targets": ["brev/nn", "v1"], "keys": ["brev/nn", "få/vb", "ha/vb"], "grammar": ["def", "v1"]}
+{"id": "lb:2ad1bf78-2a06433c", "unit": 22, "sv": "Fick du mitt brev?", "source": "LäSBarT", "nw": 4, "targets": ["brev/nn", "v1"], "keys": ["brev/nn", "du/x", "få/vb", "jag/x"], "grammar": ["plur", "poss", "v1"]}
+{"id": "lb:2abb6267-2a88b345", "unit": 22, "sv": "Tog du med presenten?", "source": "LäSBarT", "nw": 4, "targets": ["present/nn", "v1"], "keys": ["du/x", "med/x", "present/nn", "ta/vb"], "grammar": ["def", "v1"]}
+{"id": "lb:102a6f40-100024ca", "unit": 22, "sv": "Är det där din present?", "source": "LäSBarT", "nw": 5, "targets": ["present/nn"], "keys": ["den/x", "du/x", "där/x", "present/nn", "vara/vb"], "grammar": ["demo", "poss"]}
+{"id": "8s:855b773", "unit": 22, "sv": "Barn brukar få presenter.", "source": "8 Sidor", "nw": 4, "targets": ["present/nn"], "keys": ["barn/nn", "bruka/vb", "få/vb", "present/nn"], "grammar": ["inf", "plur"]}
+{"id": "8s:066c37d", "unit": 22, "sv": "Det blev ett guld.", "source": "8 Sidor", "nw": 4, "targets": ["guld/nn", "v1"], "keys": ["bli/vb", "den/x", "en/x", "guld/nn"], "grammar": ["v1"]}
+{"id": "8s:7ecf341", "unit": 22, "sv": "Sverige vill vinna guld.", "source": "8 Sidor", "nw": 4, "targets": ["guld/nn"], "keys": ["guld/nn", "vilja/vb", "vinna/vb"], "grammar": ["inf"]}
+{"id": "8s:969ca92", "unit": 22, "sv": "Armand Duplantis fick guld.", "source": "8 Sidor", "nw": 4, "targets": ["guld/nn", "v1"], "keys": ["få/vb", "guld/nn"], "grammar": ["v1"]}
+{"id": "lb:10e70b9f-10c864b4", "unit": 22, "sv": "Det finns nio andra lägenheter.", "source": "LäSBarT", "nw": 5, "targets": ["lägenhet/nn"], "keys": ["annan/x", "den/x", "finnas/vb", "lägenhet/nn", "nio/nl"], "grammar": ["plur"]}
+{"id": "lb:b1d891cd8-b10a57711", "unit": 22, "sv": "Jag gick tillbaka till Frederic Blooms lägenhet.", "source": "LäSBarT", "nw": 7, "targets": ["lägenhet/nn", "v1"], "keys": ["gå/vb", "jag/x", "lägenhet/nn", "till/x", "tillbaka/x"], "grammar": ["gen", "v1"]}
+{"id": "8s:7b1291c", "unit": 22, "sv": "Där gör de papper.", "source": "8 Sidor", "nw": 4, "targets": ["papper/nn"], "keys": ["där/x", "en/x", "göra/vb", "papper/nn"], "grammar": ["plur"]}
+{"id": "lb:101570f5-10c0fecd", "unit": 22, "sv": "Pappret är tomt.", "source": "LäSBarT", "nw": 3, "targets": ["papper/nn"], "keys": ["papper/nn", "tom/av", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:2a3b6393-2ab63eb0", "unit": 22, "sv": "Pappa hämtade papper.", "source": "LäSBarT", "nw": 3, "targets": ["papper/nn", "v1"], "keys": ["hämta/vb", "pappa/nn", "papper/nn"], "grammar": ["plur", "v1"]}
+{"id": "lb:10e25241-10b2d531", "unit": 22, "sv": "Du har ju telefon.", "source": "LäSBarT", "nw": 4, "targets": ["telefon/nn"], "keys": ["du/x", "ha/vb", "ju/x", "telefon/nn"], "grammar": []}
+{"id": "8s:0ae6b16", "unit": 22, "sv": "Familjen hade en telefon.", "source": "8 Sidor", "nw": 4, "targets": ["telefon/nn", "v1"], "keys": ["en/x", "familj/nn", "ha/vb", "telefon/nn"], "grammar": ["def", "v1"]}
+{"id": "8s:4cc2a3a", "unit": 22, "sv": "Många använder sin telefon.", "source": "8 Sidor", "nw": 4, "targets": ["telefon/nn"], "keys": ["använda/vb", "mången/x", "sig/x", "telefon/nn"], "grammar": ["poss"]}
+{"id": "8s:06b4b08", "unit": 22, "sv": "Eleven hade en kniv.", "source": "8 Sidor", "nw": 4, "targets": ["kniv/nn", "v1"], "keys": ["elev/nn", "en/x", "ha/vb", "kniv/nn"], "grammar": ["def", "v1"]}
+{"id": "lb:2ad65ac6-2ac4ac79", "unit": 22, "sv": "Han har tusen knivar.", "source": "LäSBarT", "nw": 4, "targets": ["kniv/nn"], "keys": ["ha/vb", "han/x", "kniv/nn", "tusen/nl"], "grammar": ["plur"]}
+{"id": "lb:101d0e01-1078b05b", "unit": 22, "sv": "Han hade kniv.", "source": "LäSBarT", "nw": 3, "targets": ["kniv/nn", "v1"], "keys": ["ha/vb", "han/x", "kniv/nn"], "grammar": ["v1"]}
+{"id": "lb:10ab14d3-10a7c1bb", "unit": 22, "sv": "Jag sätter mig på sängen.", "source": "LäSBarT", "nw": 5, "targets": ["säng/nn"], "keys": ["jag/x", "på/x", "säng/nn", "sätta/vb"], "grammar": ["def", "objpron"]}
+{"id": "lb:2ab00671-2a11fd6a", "unit": 22, "sv": "Filippa sitter på sin säng.", "source": "LäSBarT", "nw": 5, "targets": ["säng/nn"], "keys": ["på/x", "sig/x", "sitta/vb", "säng/nn"], "grammar": ["poss"]}
+{"id": "lb:1020edc9-108ed529", "unit": 22, "sv": "Jag vill hem till min säng.", "source": "LäSBarT", "nw": 6, "targets": ["säng/nn"], "keys": ["hem/x", "jag/x", "säng/nn", "till/x", "vilja/vb"], "grammar": ["poss"]}
+{"id": "lb:10a5b0ca-102575b4", "unit": 22, "sv": "Jag sitter kvar på golvet.", "source": "LäSBarT", "nw": 5, "targets": ["golv/nn"], "keys": ["golv/nn", "jag/x", "kvar/x", "på/x", "sitta/vb"], "grammar": ["def"]}
+{"id": "lb:b1837e8b1-b1c9808d0", "unit": 22, "sv": "Du är inte på golvet nu.", "source": "LäSBarT", "nw": 6, "targets": ["golv/nn"], "keys": ["du/x", "golv/nn", "inte/x", "nu/x", "på/x", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:2a1495c2-2a3375e3", "unit": 22, "sv": "Hon går fram och tillbaka på golvet.", "source": "LäSBarT", "nw": 7, "targets": ["golv/nn"], "keys": ["fram/x", "golv/nn", "gå/vb", "hon/x", "och/x", "på/x", "tillbaka/x"], "grammar": ["def"]}
+{"id": "8s:06c328b", "unit": 22, "sv": "Företaget Humana äger hemmet.", "source": "8 Sidor", "nw": 4, "targets": ["äga/vb"], "keys": ["företag/nn", "hem/nn", "äga/vb"], "grammar": ["def"]}
+{"id": "lb:32061b318-32e5b4c95", "unit": 22, "sv": "Ford äger också Volvo.", "source": "LäSBarT", "nw": 4, "targets": ["äga/vb"], "keys": ["också/x", "äga/vb"], "grammar": []}
+{"id": "lb:b16494bf0-b11505588", "unit": 22, "sv": "Det äger sej självt.", "source": "LäSBarT", "nw": 4, "targets": ["äga/vb"], "keys": ["den/x", "sig/x", "själv/x", "äga/vb"], "grammar": []}
+{"id": "lb:b14d59d18-b13b8cbc8", "unit": 22, "sv": "Lägger det på bordet.", "source": "LäSBarT", "nw": 4, "targets": ["bord/nn"], "keys": ["bord/nn", "den/x", "lägga/vb", "på/x"], "grammar": ["def"]}
+{"id": "lb:2a66dda2-2a120ac1", "unit": 22, "sv": "Simon gick från bordet utan att svara.", "source": "LäSBarT", "nw": 7, "targets": ["bord/nn", "v1"], "keys": ["att/x", "bord/nn", "från/x", "gå/vb", "svara/vb", "utan/x"], "grammar": ["def", "inf", "v1"]}
+{"id": "lb:2a74a3c4-2a31760a", "unit": 22, "sv": "Love följer med Alva fram till bordet.", "source": "LäSBarT", "nw": 7, "targets": ["bord/nn"], "keys": ["bord/nn", "fram/x", "följa/vb", "med/x", "till/x"], "grammar": ["def"]}
+{"id": "lb:b10454f0d-b18f04a65", "unit": 22, "sv": "Precis som det var.", "source": "LäSBarT", "nw": 4, "targets": ["precis/x", "v1"], "keys": ["den/x", "precis/x", "som/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:b134d90c7-b1b4d0dfc", "unit": 22, "sv": "Precis där vi sitter.", "source": "LäSBarT", "nw": 4, "targets": ["precis/x"], "keys": ["där/x", "precis/x", "sitta/vb", "vi/x"], "grammar": []}
+{"id": "8s:4c492ba", "unit": 22, "sv": "Filmen är precis klar.", "source": "8 Sidor", "nw": 4, "targets": ["precis/x"], "keys": ["film/nn", "klar/av", "precis/x", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:0611c49", "unit": 22, "sv": "Det vill Ryssland stoppa.", "source": "8 Sidor", "nw": 4, "targets": ["stoppa/vb"], "keys": ["den/x", "stoppa/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:06d26f9", "unit": 22, "sv": "Ryssland vill stoppa det.", "source": "8 Sidor", "nw": 4, "targets": ["stoppa/vb"], "keys": ["den/x", "stoppa/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:0a2d374", "unit": 22, "sv": "Flera vill stoppa honom.", "source": "8 Sidor", "nw": 4, "targets": ["stoppa/vb"], "keys": ["flera/x", "han/x", "stoppa/vb", "vilja/vb"], "grammar": ["inf", "objpron"]}
+{"id": "lb:10aef3a4-10d968e6", "unit": 22, "sv": "Milo lyssnade ändå inte.", "source": "LäSBarT", "nw": 4, "targets": ["v1", "ändå/x"], "keys": ["inte/x", "lyssna/vb", "ändå/x"], "grammar": ["v1"]}
+{"id": "8s:0af96a8", "unit": 22, "sv": "Regeringen sa ändå ja.", "source": "8 Sidor", "nw": 4, "targets": ["regering/nn", "v1", "ändå/x"], "keys": ["ja/x", "regering/nn", "säga/vb", "ändå/x"], "grammar": ["def", "v1"]}
+{"id": "8s:7b09d91", "unit": 22, "sv": "De får lön ändå.", "source": "8 Sidor", "nw": 4, "targets": ["ändå/x"], "keys": ["de/x", "få/vb", "lön/nn", "ändå/x"], "grammar": []}
+{"id": "lb:2a97a70e-2a44d773", "unit": 22, "sv": "Hon ser allvarlig ut.", "source": "LäSBarT", "nw": 4, "targets": ["allvarlig/av"], "keys": ["allvarlig/av", "hon/x", "se/vb", "ut/x"], "grammar": []}
+{"id": "8s:13ecd67", "unit": 22, "sv": "De gör allvarliga brott.", "source": "8 Sidor", "nw": 4, "targets": ["allvarlig/av"], "keys": ["allvarlig/av", "brott/nn", "de/x", "göra/vb"], "grammar": ["plur"]}
+{"id": "lb:32895fe78-32af6f8bd", "unit": 22, "sv": "Det är mycket allvarligt.", "source": "LäSBarT", "nw": 4, "targets": ["allvarlig/av"], "keys": ["allvarlig/av", "den/x", "mycket/x", "vara/vb"], "grammar": []}
+{"id": "lb:106a598b-10a6e6b0", "unit": 22, "sv": "Jag stannar och suckar.", "source": "LäSBarT", "nw": 4, "targets": ["sucka/vb"], "keys": ["jag/x", "och/x", "stanna/vb", "sucka/vb"], "grammar": []}
+{"id": "lb:b192c9e8a-b11b71ce4", "unit": 22, "sv": "Vet inte, suckade Felix.", "source": "LäSBarT", "nw": 4, "targets": ["sucka/vb", "v1"], "keys": ["inte/x", "sucka/vb", "veta/vb"], "grammar": ["v1"]}
+{"id": "lb:b1f13ea42-b17541f3a", "unit": 22, "sv": "Jag suckar tyst igen.", "source": "LäSBarT", "nw": 4, "targets": ["sucka/vb"], "keys": ["igen/x", "jag/x", "sucka/vb", "tyst/av"], "grammar": []}
+{"id": "8s:030108d", "unit": 22, "sv": "USA har ordnat planen.", "source": "8 Sidor", "nw": 4, "targets": ["plan/nn", "v1"], "keys": ["ha/vb", "ordna/vb", "plan/nn"], "grammar": ["def", "v1"]}
+{"id": "8s:032db1d", "unit": 22, "sv": "Planen är inte rättvis.", "source": "8 Sidor", "nw": 4, "targets": ["plan/nn"], "keys": ["inte/x", "plan/nn", "rättvis/av", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:06107f2", "unit": 22, "sv": "De har egna planer.", "source": "8 Sidor", "nw": 4, "targets": ["plan/nn"], "keys": ["de/x", "egen/av", "ha/vb", "plan/nn"], "grammar": ["plur"]}
+{"id": "8s:03fb327", "unit": 22, "sv": "De är Sveriges regering.", "source": "8 Sidor", "nw": 4, "targets": ["regering/nn"], "keys": ["de/x", "regering/nn", "vara/vb"], "grammar": ["gen"]}
+{"id": "8s:03fdbef", "unit": 22, "sv": "Regeringen har fått undersökningen.", "source": "8 Sidor", "nw": 4, "targets": ["regering/nn", "v1"], "keys": ["få/vb", "ha/vb", "regering/nn", "undersökning/nn"], "grammar": ["def", "v1"]}
+{"id": "8s:06276e9", "unit": 22, "sv": "Ebba Andersson blev tvåa.", "source": "8 Sidor", "nw": 4, "targets": ["tvåa/nn", "v1"], "keys": ["bli/vb", "tvåa/nn"], "grammar": ["v1"]}
+{"id": "8s:064fc0f", "unit": 22, "sv": "Ebba Andersson var tvåa.", "source": "8 Sidor", "nw": 4, "targets": ["tvåa/nn", "v1"], "keys": ["tvåa/nn", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:0681534", "unit": 22, "sv": "Laget Västervik kom tvåa.", "source": "8 Sidor", "nw": 4, "targets": ["tvåa/nn", "v1"], "keys": ["komma/vb", "lag/nn", "tvåa/nn"], "grammar": ["def", "v1"]}
+{"id": "8s:03dc895", "unit": 22, "sv": "Riksdagens hus är gamla.", "source": "8 Sidor", "nw": 4, "targets": ["riksdag/nn"], "keys": ["gammal/av", "hus/nn", "riksdag/nn", "vara/vb"], "grammar": ["def", "gen"]}
+{"id": "lb:32c1581b6-324e663b1", "unit": 22, "sv": "Det visade riksdagens undersökning.", "source": "LäSBarT", "nw": 4, "targets": ["riksdag/nn", "v1"], "keys": ["den/x", "riksdag/nn", "undersökning/nn", "visa/vb"], "grammar": ["def", "gen", "v1"]}
+{"id": "lb:8ad0a1ee8-8a58124c1", "unit": 22, "sv": "Riksdagen tycker som regeringen.", "source": "LäSBarT", "nw": 4, "targets": ["regering/nn", "riksdag/nn"], "keys": ["regering/nn", "riksdag/nn", "som/x", "tycka/vb"], "grammar": ["def"]}
+{"id": "8s:03677df", "unit": 22, "sv": "Malmö FF blev trea.", "source": "8 Sidor", "nw": 4, "targets": ["trea/nn", "v1"], "keys": ["bli/vb", "trea/nn"], "grammar": ["v1"]}
+{"id": "8s:4c02465", "unit": 22, "sv": "Emma Wikén var trea.", "source": "8 Sidor", "nw": 4, "targets": ["trea/nn", "v1"], "keys": ["trea/nn", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:7e26f64", "unit": 22, "sv": "Trea blev Timo Lahti.", "source": "8 Sidor", "nw": 4, "targets": ["trea/nn", "v1"], "keys": ["bli/vb", "trea/nn"], "grammar": ["v1"]}
+{"id": "8s:0368f5b", "unit": 22, "sv": "Sverige tävlar mot Finland.", "source": "8 Sidor", "nw": 4, "targets": ["tävla/vb"], "keys": ["mot/x", "tävla/vb"], "grammar": []}
+{"id": "8s:06716bc", "unit": 22, "sv": "Han tävlar för USA.", "source": "8 Sidor", "nw": 4, "targets": ["tävla/vb"], "keys": ["för/x", "han/x", "tävla/vb"], "grammar": []}
+{"id": "8s:1374f2a", "unit": 22, "sv": "Eric gillar att tävla.", "source": "8 Sidor", "nw": 4, "targets": ["tävla/vb"], "keys": ["att/x", "gilla/vb", "tävla/vb"], "grammar": ["inf"]}
+{"id": "8s:13b05a8", "unit": 22, "sv": "Kommunen ska ordna det.", "source": "8 Sidor", "nw": 4, "targets": ["kommun/nn"], "keys": ["den/x", "kommun/nn", "ordna/vb", "skola/vb"], "grammar": ["def", "inf"]}
+{"id": "8s:4c2f0a6", "unit": 22, "sv": "Min kommun säger nej.", "source": "8 Sidor", "nw": 4, "targets": ["kommun/nn"], "keys": ["jag/x", "kommun/nn", "nej/x", "säga/vb"], "grammar": ["poss"]}
+{"id": "8s:72840d0", "unit": 22, "sv": "Sveriges kommuner har problem.", "source": "8 Sidor", "nw": 4, "targets": ["kommun/nn"], "keys": ["ha/vb", "kommun/nn", "problem/nn"], "grammar": ["gen", "plur"]}
+{"id": "8s:06acc84", "unit": 22, "sv": "Matchen var länge jämn.", "source": "8 Sidor", "nw": 4, "targets": ["jämn/av", "v1"], "keys": ["jämn/av", "länge/x", "match/nn", "vara/vb"], "grammar": ["def", "v1"]}
+{"id": "8s:0acf88f", "unit": 22, "sv": "Valet är mycket jämnt.", "source": "8 Sidor", "nw": 4, "targets": ["jämn/av"], "keys": ["jämn/av", "mycket/x", "val/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:325caf889-327e5e9b8", "unit": 22, "sv": "Matchen blev mycket jämn.", "source": "LäSBarT", "nw": 4, "targets": ["jämn/av", "v1"], "keys": ["bli/vb", "jämn/av", "match/nn", "mycket/x"], "grammar": ["def", "v1"]}
+{"id": "lb:b12855d4a-b14786fdf", "unit": 22, "sv": "Vi tittade inte ens in.", "source": "LäSBarT", "nw": 5, "targets": ["ens/x", "v1"], "keys": ["ens/x", "in/x", "inte/x", "titta/vb", "vi/x"], "grammar": ["v1"]}
+{"id": "lb:10ab6b26-100491a9", "unit": 22, "sv": "De tittar inte ens på oss.", "source": "LäSBarT", "nw": 6, "targets": ["ens/x"], "keys": ["de/x", "ens/x", "inte/x", "på/x", "titta/vb", "vi/x"], "grammar": ["objpron"]}
+{"id": "lb:b10712881-b1853c241", "unit": 22, "sv": "Det brukar inte ens Majsan klara.", "source": "LäSBarT", "nw": 6, "targets": ["ens/x"], "keys": ["bruka/vb", "den/x", "ens/x", "inte/x", "klara/vb"], "grammar": ["inf"]}
+{"id": "lb:10429399-1031d2a8", "unit": 22, "sv": "Letar du efter någon?", "source": "LäSBarT", "nw": 4, "targets": ["leta/vb"], "keys": ["du/x", "efter/x", "leta/vb", "någon/x"], "grammar": []}
+{"id": "lb:10a854d8-10c01625", "unit": 22, "sv": "Hon letade och letade.", "source": "LäSBarT", "nw": 4, "targets": ["leta/vb", "v1"], "keys": ["hon/x", "leta/vb", "och/x"], "grammar": ["v1"]}
+{"id": "lb:152315e1-1588e776", "unit": 22, "sv": "Jag letar efter Hugo.", "source": "LäSBarT", "nw": 4, "targets": ["leta/vb"], "keys": ["efter/x", "jag/x", "leta/vb"], "grammar": []}
+{"id": "lb:10296da5-103b0eae", "unit": 22, "sv": "Erik var både ledsen och arg.", "source": "LäSBarT", "nw": 6, "targets": ["både_och/x", "v1"], "keys": ["arg/av", "både_och/x", "ledsen/av", "och/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:1391c3c", "unit": 22, "sv": "Han både jobbade och studerade.", "source": "8 Sidor", "nw": 5, "targets": ["både_och/x", "v1"], "keys": ["både_och/x", "han/x", "jobba/vb", "och/x", "studera/vb"], "grammar": ["v1"]}
+{"id": "lb:b1922bed9-b1467d778", "unit": 22, "sv": "Både mamma och pappa är med.", "source": "LäSBarT", "nw": 6, "targets": ["både_och/x"], "keys": ["både_och/x", "mamma/nn", "med/x", "och/x", "pappa/nn", "vara/vb"], "grammar": []}
+{"id": "lb:1001e57d-10a91f94", "unit": 22, "sv": "Ibland skrattade de högt.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["de/x", "hög/av", "ibland/x", "skratta/vb"], "grammar": ["v1"]}
+{"id": "lb:1002f50e-10ac1657", "unit": 22, "sv": "Den hade ju somnat.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "ha/vb", "ju/x", "somna/vb"], "grammar": ["v1"]}
+{"id": "8s:03162c9", "unit": 22, "sv": "Den slutade på söndagen.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "på/x", "sluta/vb", "söndag/nn"], "grammar": ["def", "v1"]}
+{"id": "lb:100aae01-101c9db4", "unit": 22, "sv": "Klockan var bara åtta.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["bara/x", "klocka/nn", "vara/vb", "åtta/nl"], "grammar": ["def", "v1"]}
+{"id": "8s:032027d", "unit": 22, "sv": "Det var Tobias Montler.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:100d3fba-107e9695", "unit": 22, "sv": "Vi har hittat Maja!", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["ha/vb", "hitta/vb", "vi/x"], "grammar": ["v1"]}
+{"id": "8s:0329795", "unit": 22, "sv": "Hon hade problem hemma.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["ha/vb", "hemma/x", "hon/x", "problem/nn"], "grammar": ["plur", "v1"]}
+{"id": "lb:100dde18-10f1d4b4", "unit": 22, "sv": "Ingenting fick hända henne!", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["få/vb", "hon/x", "hända/vb", "ingenting/x"], "grammar": ["inf", "objpron", "v1"]}
+{"id": "lb:1010687d-106fab54", "unit": 22, "sv": "Det var Majas mamma.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "mamma/nn", "vara/vb"], "grammar": ["gen", "v1"]}
+{"id": "8s:032ea83", "unit": 22, "sv": "Fyra svenskar var med.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["fyra/nl", "med/x", "svensk/nn", "vara/vb"], "grammar": ["plur", "v1"]}
+{"id": "lb:1015aba5-10bd6685", "unit": 22, "sv": "Alltså var ingen hemma.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["alltså/x", "hemma/x", "ingen/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:0339f9c", "unit": 22, "sv": "Det tog två dagar.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["dag/nn", "den/x", "ta/vb", "två/nl"], "grammar": ["plur", "v1"]}
+{"id": "lb:1017a9f9-1017d71d", "unit": 22, "sv": "Mamma, nu kom han!", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["han/x", "komma/vb", "mamma/nn", "nu/x"], "grammar": ["v1"]}
+{"id": "8s:034176d", "unit": 22, "sv": "Det gick mycket fort.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "fort/x", "gå/vb", "mycket/x"], "grammar": ["v1"]}
+{"id": "lb:10207bf9-101d0f90", "unit": 22, "sv": "Hon var tio år.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["hon/x", "tio/nl", "vara/vb", "år/nn"], "grammar": ["plur", "v1"]}
+{"id": "8s:03440ae", "unit": 22, "sv": "Hon sa inte hur.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["hon/x", "hur/x", "inte/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "lb:10216878-108698b0", "unit": 22, "sv": "Hon såg på Finn.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["hon/x", "på/x", "se/vb"], "grammar": ["v1"]}
+{"id": "lb:102407f6-10e96f49", "unit": 22, "sv": "Den var alldeles ny.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["alldeles/x", "den/x", "ny/av", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:034cb0b", "unit": 22, "sv": "Tusen personer har svarat.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["ha/vb", "person/nn", "svara/vb", "tusen/nl"], "grammar": ["plur", "v1"]}
+{"id": "lb:10300c37-10272f9e", "unit": 22, "sv": "Erik såg på Nick.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["på/x", "se/vb"], "grammar": ["v1"]}
+{"id": "8s:034d2e5", "unit": 22, "sv": "Epstein själv sa ingenting.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["ingenting/x", "själv/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "lb:1035b33d-107bd496", "unit": 22, "sv": "Det gick några veckor.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "gå/vb", "någon/x", "vecka/nn"], "grammar": ["plur", "v1"]}
+{"id": "8s:0354929", "unit": 22, "sv": "Det nya blev bra!", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["bli/vb", "bra/av", "den/x", "ny/av"], "grammar": ["adjdef", "v1"]}
+{"id": "lb:103dd728-10d4dc47", "unit": 22, "sv": "Pappa såg honom också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["han/x", "också/x", "pappa/nn", "se/vb"], "grammar": ["objpron", "v1"]}
+{"id": "lb:103ec447-10efc6fd", "unit": 22, "sv": "Lisa väntade och väntade.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["och/x", "vänta/vb"], "grammar": ["v1"]}
+{"id": "lb:10409f88-1065facd", "unit": 22, "sv": "När sa han det?", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "han/x", "när/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "8s:03758e1", "unit": 22, "sv": "Den var helt ny.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "hel/av", "ny/av", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:10414519-10b55046", "unit": 22, "sv": "Lisa kramade henne också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["hon/x", "krama/vb", "också/x"], "grammar": ["objpron", "v1"]}
+{"id": "8s:037902c", "unit": 22, "sv": "Portugal gjorde också det.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "göra/vb", "också/x"], "grammar": ["v1"]}
+{"id": "8s:037c1d4", "unit": 22, "sv": "Alla partier sa ja.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["all/x", "ja/x", "parti/nn", "säga/vb"], "grammar": ["plur", "v1"]}
+{"id": "lb:104c04cc-10127d36", "unit": 22, "sv": "Nick var inte där.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["där/x", "inte/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:037ffee", "unit": 22, "sv": "De tog över städer.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["de/x", "stad/nn", "ta/vb", "över/x"], "grammar": ["plur", "v1"]}
+{"id": "lb:104e01fc-10b12b38", "unit": 22, "sv": "Det blev tyst igen.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["bli/vb", "den/x", "igen/x", "tyst/av"], "grammar": ["v1"]}
+{"id": "8s:0388b8f", "unit": 22, "sv": "Han hade problem då.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["då/x", "ha/vb", "han/x", "problem/nn"], "grammar": ["plur", "v1"]}
+{"id": "lb:106334f9-10a15acf", "unit": 22, "sv": "Hur såg det ut?", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "hur/x", "se/vb", "ut/x"], "grammar": ["v1"]}
+{"id": "8s:0390dec", "unit": 22, "sv": "Barnet var två år.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["barn/nn", "två/nl", "vara/vb", "år/nn"], "grammar": ["def", "plur", "v1"]}
+{"id": "lb:1065eefd-101b00bf", "unit": 22, "sv": "Jag såg mot dörren.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["dörr/nn", "jag/x", "mot/x", "se/vb"], "grammar": ["def", "v1"]}
+{"id": "8s:039a2ef", "unit": 22, "sv": "De andra var elever.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["annan/x", "elev/nn", "en/x", "vara/vb"], "grammar": ["plur", "v1"]}
+{"id": "8s:03b8a41", "unit": 22, "sv": "Människor har blivit arga.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["arg/av", "bli/vb", "ha/vb", "människa/nn"], "grammar": ["plur", "v1"]}
+{"id": "lb:1076601c-10f5bc43", "unit": 22, "sv": "De pratade om Jake.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["de/x", "om/x", "prata/vb"], "grammar": ["v1"]}
+{"id": "8s:03b9265", "unit": 22, "sv": "Mannen jobbade på tåget.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["jobba/vb", "man/nn", "på/x", "tåg/nn"], "grammar": ["def", "v1"]}
+{"id": "lb:107708cb-10c0dd94", "unit": 22, "sv": "Han var ju svensk.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["han/x", "ju/x", "svensk/av", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:03d9830", "unit": 22, "sv": "Den kom från Nordamerika.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "från/x", "komma/vb"], "grammar": ["v1"]}
+{"id": "lb:107ae1aa-1067df54", "unit": 22, "sv": "Det blev väldigt fint.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["bli/vb", "den/x", "fin/av", "väldig/av"], "grammar": ["v1"]}
+{"id": "lb:107e6bd9-10f18977", "unit": 22, "sv": "De andra sa inget.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["annan/x", "en/x", "ingen/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "8s:03faf3f", "unit": 22, "sv": "Den var mycket gammal.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "gammal/av", "mycket/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:1081bc5c-102e993e", "unit": 22, "sv": "Det gjorde Nick också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "göra/vb", "också/x"], "grammar": ["v1"]}
+{"id": "lb:108b1e34-107ee243", "unit": 22, "sv": "De andra fick också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["annan/x", "en/x", "få/vb", "också/x"], "grammar": ["v1"]}

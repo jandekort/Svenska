@@ -1,0 +1,122 @@
+"""Tests of the pure logic. Need no data:  python -m unittest -v"""
+import re, unittest
+from svenska import common, extract, choose, finalize
+
+CFG = dict(min_words=2, max_words=10, max_names=2, continuation_starts=["Men", "Och"], reporting_verbs=["säger"])
+REP = re.compile(r"(,\s*(?:säger)\b)|(\b(?:säger)\s+(?:[A-ZÅÄÖ][\w-]*\s*)+[.!?]$)|(^Det (?:säger|visar)\b)")
+
+
+def toks(*words):
+    """(text, pos, msd, lemma) tuples; a final full stop is added."""
+    return list(words) + [(".", "MAD", "MAD", "")]
+
+
+class Keys(unittest.TestCase):
+    def test_open_classes_keep_their_class(self):
+        self.assertEqual(common.key("hund..nn.1"), "hund/nn")
+        self.assertEqual(common.key("skola..vb.1"), "skola/vb")
+        self.assertNotEqual(common.key("skola..nn.1"), common.key("skola..vb.1"))
+
+    def test_function_words_share_one_class(self):
+        self.assertEqual(common.key("på..pp.1"), common.key("på..ab.1"))
+
+    def test_gate_is_the_latest_feature(self):
+        self.assertEqual(common.gate_of(["def", "v1"], {"def": 6, "v1": 22}), 22)
+        self.assertEqual(common.gate_of(["question"], {"def": 6}), 1)
+
+
+class Features(unittest.TestCase):
+    V = {"tala": 1, "köpa": 2, "bo": 3, "skriva": 4}
+
+    def f(self, *words):
+        return extract.features(list(words), self.V)
+
+    def test_noun_forms(self):
+        self.assertEqual(self.f(("bilen", "NN", "NN.UTR.SIN.DEF.NOM", "bil")), ["def"])
+        self.assertEqual(self.f(("bilar", "NN", "NN.UTR.PLU.IND.NOM", "bil")), ["plur"])
+        self.assertEqual(self.f(("bilarna", "NN", "NN.UTR.PLU.DEF.NOM", "bil")), ["defplur"])
+        self.assertIn("gen", self.f(("Annas", "PM", "PM.GEN", "")))
+
+    def test_past_and_supine_follow_the_conjugation(self):
+        self.assertEqual(self.f(("talade", "VB", "VB.PRT.AKT", "tala")), ["v1"])
+        self.assertEqual(self.f(("köpt", "VB", "VB.SUP.AKT", "köpa")), ["v2"])
+        self.assertEqual(self.f(("skrev", "VB", "VB.PRT.AKT", "skriva")), ["v4"])
+        self.assertEqual(self.f(("sprang", "VB", "VB.PRT.AKT", "springa")), ["v4"])     # unknown verb: latest class
+        self.assertEqual(self.f(("talades", "VB", "VB.PRT.SFO", "talas")), ["v1"])       # s-verb follows its base
+
+    def test_present_tense_is_free(self):
+        self.assertEqual(self.f(("talar", "VB", "VB.PRS.AKT", "tala")), [])
+
+    def test_deponent_is_not_passive(self):
+        self.assertEqual(self.f(("finns", "VB", "VB.PRS.SFO", "finnas")), [])
+        self.assertEqual(self.f(("stängs", "VB", "VB.PRS.SFO", "stänga")), ["pass"])
+
+    def test_other_features(self):
+        self.assertEqual(self.f(("mig", "PN", "PN.UTR.SIN.DEF.OBJ", "jag")), ["objpron"])
+        self.assertEqual(self.f(("sig", "PN", "PN.UTR+NEU.SIN+PLU.DEF.OBJ", "sig")), ["refl"])
+        self.assertEqual(self.f(("min", "PS", "PS.UTR.SIN.DEF", "min")), ["poss"])
+        self.assertEqual(self.f(("större", "JJ", "JJ.KOM.UTR+NEU.SIN+PLU.IND+DEF.NOM", "stor")), ["cmp"])
+        self.assertEqual(self.f(("vänta", "VB", "VB.IMP.AKT", "vänta")), ["imp"])
+        self.assertEqual(self.f(("den", "DT", "DT.UTR.SIN.DEF", "den"), ("här", "AB", "AB", "här")), ["demo"])
+
+
+class StandAlone(unittest.TestCase):
+    VERB = ("är", "VB", "VB.PRS.AKT", "vara")
+
+    def why(self, text, tokens):
+        return extract.reject_reason(text, tokens, CFG, REP)
+
+    def test_good_sentence_passes(self):
+        self.assertIsNone(self.why("Hon är här.", toks(("Hon", "PN", "", ""), self.VERB, ("här", "AB", "", ""))))
+
+    def test_fragment_without_verb(self):
+        self.assertEqual(self.why("Till exempel en park.", toks(("Till", "PP", "", ""), ("exempel", "NN", "", ""), ("park", "NN", "", ""))),
+                         "no finite verb")
+
+    def test_continuation(self):
+        self.assertEqual(self.why("Men hon är här.", toks(("Men", "KN", "", ""), ("hon", "PN", "", ""), self.VERB)),
+                         "continues a previous sentence")
+
+    def test_reporting_clause(self):
+        self.assertEqual(self.why("Det är bra, säger Anna.", toks(("Det", "PN", "", ""), self.VERB, ("bra", "JJ", "", ""),
+                         (",", "MID", "MID", ""), ("säger", "VB", "VB.PRS.AKT", ""), ("Anna", "PM", "PM.NOM", ""))), "reporting clause")
+
+    def test_too_long_and_lowercase(self):
+        self.assertEqual(self.why("är här.", toks(self.VERB, ("här", "AB", "", ""))), "does not start with a capital letter")
+        self.assertEqual(self.why("Hon.", toks(("Hon", "PN", "", ""))), "length")
+
+
+class Choosing(unittest.TestCase):
+    CFG = dict(candidates_per_unit=3, min_per_word=1, min_per_grammar=1, max_same_opening=4)
+
+    def s(self, i, src, keys, feats=(), pat=None):
+        return dict(id=f"{src}:{i}", src=src, sv=f"S{i}", nw=3, keys=list(keys), feats=list(feats),
+                    pat=pat or f"p{i}", targets=list(keys) + list(feats))
+
+    def test_new_words_are_covered_first_and_duplicates_skipped(self):
+        unit = dict(unit=1, words=[dict(key="hund/nn")], opens=[])
+        pool = [self.s(1, "lb", ["vara/vb"]), self.s(2, "lb", ["vara/vb"], pat="p1"), self.s(3, "8s", ["hund/nn"]),
+                self.s(4, "8s", ["katt/nn"])]
+        got = [c["id"] for c in choose.pick(unit, pool, self.CFG)]
+        self.assertEqual(got[0], "8s:3")
+        self.assertNotIn("lb:2", got)
+        self.assertEqual(len(got), 3)
+
+    def test_order_is_deterministic(self):
+        pool = [self.s(i, "lb" if i % 2 else "8s", ["x/nn"]) for i in range(9)]
+        unit = dict(unit=1, words=[], opens=[])
+        self.assertEqual(choose.pick(unit, pool, self.CFG), choose.pick(unit, list(reversed(pool)), self.CFG))
+
+
+class Outline(unittest.TestCase):
+    def test_eighty_units_and_unique_gates(self):
+        units, gates = common.outline()
+        self.assertEqual(len(units), 80)
+        self.assertEqual([u["unit"] for u in units], list(range(1, 81)))
+        self.assertTrue(all(1 <= g <= 80 for g in gates.values()))
+        self.assertLess(gates["def"], gates["defplur"])
+        self.assertLess(gates["v1"], gates["v4"])
+
+
+if __name__ == "__main__":
+    unittest.main()

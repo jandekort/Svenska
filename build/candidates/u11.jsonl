@@ -1,0 +1,130 @@
+{"id": "lb:1068913a-10d87af6", "unit": 11, "sv": "Det är mamma.", "source": "LäSBarT", "nw": 3, "targets": ["mamma/nn"], "keys": ["den/x", "mamma/nn", "vara/vb"], "grammar": []}
+{"id": "lb:2ac565df-2aa81e6a", "unit": 11, "sv": "Mamma bara skrattar.", "source": "LäSBarT", "nw": 3, "targets": ["mamma/nn"], "keys": ["bara/x", "mamma/nn", "skratta/vb"], "grammar": []}
+{"id": "lb:2aa69693-2a46cce0", "unit": 11, "sv": "Mamma brukar säga så.", "source": "LäSBarT", "nw": 4, "targets": ["mamma/nn"], "keys": ["bruka/vb", "mamma/nn", "säga/vb", "så/x"], "grammar": ["inf"]}
+{"id": "8s:96aaf90", "unit": 11, "sv": "Det finns jobb.", "source": "8 Sidor", "nw": 3, "targets": ["jobb/nn", "plur"], "keys": ["den/x", "finnas/vb", "jobb/nn"], "grammar": ["plur"]}
+{"id": "8s:0615895", "unit": 11, "sv": "Fler ska få jobb.", "source": "8 Sidor", "nw": 4, "targets": ["jobb/nn"], "keys": ["få/vb", "jobb/nn", "mången/x", "skola/vb"], "grammar": ["inf"]}
+{"id": "lb:32b9784ac-3245f8b57", "unit": 11, "sv": "Hon vill inte ha jobbet.", "source": "LäSBarT", "nw": 5, "targets": ["jobb/nn"], "keys": ["ha/vb", "hon/x", "inte/x", "jobb/nn", "vilja/vb"], "grammar": ["def", "inf"]}
+{"id": "lb:10dfb1cd-10580df0", "unit": 11, "sv": "Skolan börjar idag.", "source": "LäSBarT", "nw": 3, "targets": ["skola/nn"], "keys": ["börja/vb", "idag/x", "skola/nn"], "grammar": ["def"]}
+{"id": "lb:2a36071d-2ac5ac12", "unit": 11, "sv": "Skolan är stor.", "source": "LäSBarT", "nw": 3, "targets": ["skola/nn"], "keys": ["skola/nn", "stor/av", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:13e3cca", "unit": 11, "sv": "Skolan heter Vähäjärvi.", "source": "8 Sidor", "nw": 3, "targets": ["skola/nn"], "keys": ["heta/vb", "skola/nn"], "grammar": ["def"]}
+{"id": "8s:06b6177", "unit": 11, "sv": "Jag jobbar ju.", "source": "8 Sidor", "nw": 3, "targets": ["jobba/vb"], "keys": ["jag/x", "jobba/vb", "ju/x"], "grammar": []}
+{"id": "8s:7eb4e31", "unit": 11, "sv": "Alla ska jobba.", "source": "8 Sidor", "nw": 3, "targets": ["jobba/vb"], "keys": ["all/x", "jobba/vb", "skola/vb"], "grammar": ["inf"]}
+{"id": "8s:7ef1db2", "unit": 11, "sv": "Folk jobbar där.", "source": "8 Sidor", "nw": 3, "targets": ["jobba/vb", "plur"], "keys": ["där/x", "folk/nn", "jobba/vb"], "grammar": ["plur"]}
+{"id": "8s:db08ef9", "unit": 11, "sv": "Det behövs pengar.", "source": "8 Sidor", "nw": 3, "targets": ["peng/nn", "plur"], "keys": ["behövas/vb", "den/x", "peng/nn"], "grammar": ["plur"]}
+{"id": "8s:035d6a2", "unit": 11, "sv": "Gruppen vill ha pengar.", "source": "8 Sidor", "nw": 4, "targets": ["peng/nn", "plur"], "keys": ["grupp/nn", "ha/vb", "peng/nn", "vilja/vb"], "grammar": ["def", "inf", "plur"]}
+{"id": "8s:0376aae", "unit": 11, "sv": "Människor kan ge pengar.", "source": "8 Sidor", "nw": 4, "targets": ["peng/nn", "plur"], "keys": ["ge/vb", "kunna/vb", "människa/nn", "peng/nn"], "grammar": ["inf", "plur"]}
+{"id": "lb:109fc9fc-10f71247", "unit": 11, "sv": "Mannen säger något.", "source": "LäSBarT", "nw": 3, "targets": ["man/nn"], "keys": ["man/nn", "någon/x", "säga/vb"], "grammar": ["def"]}
+{"id": "lb:b18bfcc07-b1bef08ee", "unit": 11, "sv": "Mannen skrattar igen.", "source": "LäSBarT", "nw": 3, "targets": ["man/nn"], "keys": ["igen/x", "man/nn", "skratta/vb"], "grammar": ["def"]}
+{"id": "lb:10a71759-106fe0b4", "unit": 11, "sv": "Det är en man.", "source": "LäSBarT", "nw": 4, "targets": ["man/nn", "plur"], "keys": ["den/x", "en/x", "man/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:2a34245e-2a17eca3", "unit": 11, "sv": "Pappa, tänker han.", "source": "LäSBarT", "nw": 3, "targets": ["pappa/nn"], "keys": ["han/x", "pappa/nn", "tänka/vb"], "grammar": []}
+{"id": "8s:854687f", "unit": 11, "sv": "Pappan heter Harapan.", "source": "8 Sidor", "nw": 3, "targets": ["pappa/nn"], "keys": ["heta/vb", "pappa/nn"], "grammar": ["def"]}
+{"id": "lb:b12dea391-b12abd879", "unit": 11, "sv": "Pappa ropar.", "source": "LäSBarT", "nw": 2, "targets": ["pappa/nn"], "keys": ["pappa/nn", "ropa/vb"], "grammar": []}
+{"id": "8s:168fb03", "unit": 11, "sv": "Många är barn.", "source": "8 Sidor", "nw": 3, "targets": ["barn/nn", "plur"], "keys": ["barn/nn", "mången/x", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:dbaf74f", "unit": 11, "sv": "Barn älskar det.", "source": "8 Sidor", "nw": 3, "targets": ["barn/nn", "plur"], "keys": ["barn/nn", "den/x", "älska/vb"], "grammar": ["plur"]}
+{"id": "8s:06d393e", "unit": 11, "sv": "Jag har barn nu.", "source": "8 Sidor", "nw": 4, "targets": ["barn/nn", "plur"], "keys": ["barn/nn", "ha/vb", "jag/x", "nu/x"], "grammar": ["plur"]}
+{"id": "8s:0309fdc", "unit": 11, "sv": "Företaget heter Miljödata.", "source": "8 Sidor", "nw": 3, "targets": ["företag/nn"], "keys": ["företag/nn", "heta/vb"], "grammar": ["def"]}
+{"id": "8s:85481fb", "unit": 11, "sv": "Företaget gör bilar.", "source": "8 Sidor", "nw": 3, "targets": ["företag/nn", "plur"], "keys": ["bil/nn", "företag/nn", "göra/vb"], "grammar": ["def", "plur"]}
+{"id": "8s:db6a19d", "unit": 11, "sv": "Företag går dåligt.", "source": "8 Sidor", "nw": 3, "targets": ["företag/nn", "plur"], "keys": ["dålig/av", "företag/nn", "gå/vb"], "grammar": ["plur"]}
+{"id": "lb:b12970d22-b1fd96932", "unit": 11, "sv": "Han är polis.", "source": "LäSBarT", "nw": 3, "targets": ["polis/nn"], "keys": ["han/x", "polis/nn", "vara/vb"], "grammar": []}
+{"id": "lb:1529f0a8-15d96fe9", "unit": 11, "sv": "Polisen är där ute.", "source": "LäSBarT", "nw": 4, "targets": ["polis/nn"], "keys": ["där/x", "polis/nn", "ute/x", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b13fac38a-b10e35222", "unit": 11, "sv": "Tror du polisen kommer?", "source": "LäSBarT", "nw": 4, "targets": ["polis/nn"], "keys": ["du/x", "komma/vb", "polis/nn", "tro/vb"], "grammar": ["def"]}
+{"id": "8s:038ad27", "unit": 11, "sv": "Många arbetar där.", "source": "8 Sidor", "nw": 3, "targets": ["arbeta/vb"], "keys": ["arbeta/vb", "där/x", "mången/x"], "grammar": []}
+{"id": "lb:b143cf069-b1dfb0846", "unit": 11, "sv": "Jag måste arbeta!", "source": "LäSBarT", "nw": 3, "targets": ["arbeta/vb"], "keys": ["arbeta/vb", "jag/x", "måste/vb"], "grammar": ["inf"]}
+{"id": "8s:0a24283", "unit": 11, "sv": "Där måste de arbeta.", "source": "8 Sidor", "nw": 4, "targets": ["arbeta/vb"], "keys": ["arbeta/vb", "de/x", "där/x", "måste/vb"], "grammar": ["inf"]}
+{"id": "lb:b1a340c33-b16445be8", "unit": 11, "sv": "Vad menar mormor?", "source": "LäSBarT", "nw": 3, "targets": ["mormor/nn"], "keys": ["mena/vb", "mormor/nn", "vad/x"], "grammar": []}
+{"id": "lb:b1ae4f0f1-b11bd6928", "unit": 11, "sv": "Vad säger mormor?", "source": "LäSBarT", "nw": 3, "targets": ["mormor/nn"], "keys": ["mormor/nn", "säga/vb", "vad/x"], "grammar": []}
+{"id": "lb:b1cdbec59-b1ab9ba10", "unit": 11, "sv": "Mormor, du vet.", "source": "LäSBarT", "nw": 3, "targets": ["mormor/nn"], "keys": ["du/x", "mormor/nn", "veta/vb"], "grammar": []}
+{"id": "8s:889b442", "unit": 11, "sv": "Alla ska betala.", "source": "8 Sidor", "nw": 3, "targets": ["betala/vb"], "keys": ["all/x", "betala/vb", "skola/vb"], "grammar": ["inf"]}
+{"id": "8s:03ec87e", "unit": 11, "sv": "Betalar du?", "source": "8 Sidor", "nw": 2, "targets": ["betala/vb"], "keys": ["betala/vb", "du/x"], "grammar": []}
+{"id": "8s:3ef3be6", "unit": 11, "sv": "Andra måste betala pengar.", "source": "8 Sidor", "nw": 4, "targets": ["betala/vb", "peng/nn", "plur"], "keys": ["annan/x", "betala/vb", "måste/vb", "peng/nn"], "grammar": ["inf", "plur"]}
+{"id": "lb:2a53ed2c-2a378283", "unit": 11, "sv": "Det är mycket pengar.", "source": "LäSBarT", "nw": 4, "targets": ["pengar/nn", "plur"], "keys": ["den/x", "mycket/x", "pengar/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:10dff614-10e89f77", "unit": 11, "sv": "Nu får du inga pengar.", "source": "LäSBarT", "nw": 5, "targets": ["pengar/nn", "plur"], "keys": ["du/x", "få/vb", "ingen/x", "nu/x", "pengar/nn"], "grammar": ["plur"]}
+{"id": "lb:3206f261e-321240d23", "unit": 11, "sv": "Hizbollah får pengar från Iran.", "source": "LäSBarT", "nw": 5, "targets": ["pengar/nn", "plur"], "keys": ["från/x", "få/vb", "pengar/nn"], "grammar": ["plur"]}
+{"id": "8s:032f587", "unit": 11, "sv": "Alla är kvinnor.", "source": "8 Sidor", "nw": 3, "targets": ["kvinna/nn", "plur"], "keys": ["all/x", "kvinna/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:4cd84d0", "unit": 11, "sv": "Hon är kvinna.", "source": "8 Sidor", "nw": 3, "targets": ["kvinna/nn"], "keys": ["hon/x", "kvinna/nn", "vara/vb"], "grammar": []}
+{"id": "lb:32c6e3b71-3271f4d13", "unit": 11, "sv": "Kvinnan är från Stockholm.", "source": "LäSBarT", "nw": 4, "targets": ["kvinna/nn"], "keys": ["från/x", "kvinna/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:1649310", "unit": 11, "sv": "Finns det andra problem?", "source": "8 Sidor", "nw": 4, "targets": ["andra/av", "plur"], "keys": ["andra/av", "den/x", "finnas/vb", "problem/nn"], "grammar": ["plur"]}
+{"id": "8s:4cfdb22", "unit": 11, "sv": "Det gör andra företag.", "source": "8 Sidor", "nw": 4, "targets": ["andra/av", "företag/nn", "plur"], "keys": ["andra/av", "den/x", "företag/nn", "göra/vb"], "grammar": ["plur"]}
+{"id": "8s:068c4d3", "unit": 11, "sv": "Det blir också andra problem.", "source": "8 Sidor", "nw": 5, "targets": ["andra/av", "plur"], "keys": ["andra/av", "bli/vb", "den/x", "också/x", "problem/nn"], "grammar": ["plur"]}
+{"id": "lb:2a27baf9-2a6031ac", "unit": 11, "sv": "Klockan är fyra.", "source": "LäSBarT", "nw": 3, "targets": ["fyra/nl"], "keys": ["fyra/nl", "klocka/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:3ed71a9", "unit": 11, "sv": "Tyskland är fyra.", "source": "8 Sidor", "nw": 3, "targets": ["fyra/nl"], "keys": ["fyra/nl", "vara/vb"], "grammar": []}
+{"id": "8s:7224980", "unit": 11, "sv": "Fyra är kvar.", "source": "8 Sidor", "nw": 3, "targets": ["fyra/nl"], "keys": ["fyra/nl", "kvar/x", "vara/vb"], "grammar": []}
+{"id": "lb:2a3f8d7b-2afe7863", "unit": 11, "sv": "Efter ett tag kommer Turbin.", "source": "LäSBarT", "nw": 5, "targets": ["plur", "tag/nn"], "keys": ["efter/x", "en/x", "komma/vb", "tag/nn"], "grammar": ["plur"]}
+{"id": "lb:2a9e7bb9-2a5f65fd", "unit": 11, "sv": "Efter ett tag stannar Berra.", "source": "LäSBarT", "nw": 5, "targets": ["plur", "tag/nn"], "keys": ["efter/x", "en/x", "stanna/vb", "tag/nn"], "grammar": ["plur"]}
+{"id": "lb:3278c0309-3228a9814", "unit": 11, "sv": "EU väntar först ett tag.", "source": "LäSBarT", "nw": 5, "targets": ["plur", "tag/nn"], "keys": ["en/x", "först/x", "tag/nn", "vänta/vb"], "grammar": ["plur"]}
+{"id": "lb:3246413b6-3217d8d39", "unit": 11, "sv": "FN behöver en ny chef.", "source": "LäSBarT", "nw": 5, "targets": ["chef/nn"], "keys": ["behöva/vb", "chef/nn", "en/x", "ny/av"], "grammar": []}
+{"id": "lb:8a5b76d8f-8a349adc4", "unit": 11, "sv": "Där är Anna Elander chef.", "source": "LäSBarT", "nw": 5, "targets": ["chef/nn"], "keys": ["chef/nn", "där/x", "vara/vb"], "grammar": []}
+{"id": "8s:4c0d43d", "unit": 11, "sv": "Börje Ekholm blir chef.", "source": "8 Sidor", "nw": 4, "targets": ["chef/nn"], "keys": ["bli/vb", "chef/nn"], "grammar": []}
+{"id": "lb:321fb6dfb-32900a4b3", "unit": 11, "sv": "De vill ha ett eget land.", "source": "LäSBarT", "nw": 6, "targets": ["egen/av", "plur"], "keys": ["de/x", "egen/av", "en/x", "ha/vb", "land/nn", "vilja/vb"], "grammar": ["inf", "plur"]}
+{"id": "lb:32738ec7a-32ed6af69", "unit": 11, "sv": "Många vill ha ett eget land, Kurdistan.", "source": "LäSBarT", "nw": 7, "targets": ["egen/av", "plur"], "keys": ["egen/av", "en/x", "ha/vb", "land/nn", "mången/x", "vilja/vb"], "grammar": ["inf", "plur"]}
+{"id": "lb:32aeb18c7-32f492356", "unit": 11, "sv": "Nu kan Kosovo få bli ett eget land.", "source": "LäSBarT", "nw": 8, "targets": ["egen/av", "plur"], "keys": ["bli/vb", "egen/av", "en/x", "få/vb", "kunna/vb", "land/nn", "nu/x"], "grammar": ["inf", "plur"]}
+{"id": "8s:06ba33c", "unit": 11, "sv": "Det låter lite.", "source": "8 Sidor", "nw": 3, "targets": ["lite/x"], "keys": ["den/x", "lite/x", "låta/vb"], "grammar": []}
+{"id": "8s:7ec8ea8", "unit": 11, "sv": "Det är lite.", "source": "8 Sidor", "nw": 3, "targets": ["lite/x"], "keys": ["den/x", "lite/x", "vara/vb"], "grammar": []}
+{"id": "8s:0a0d7c7", "unit": 11, "sv": "Det är för lite.", "source": "8 Sidor", "nw": 4, "targets": ["lite/x"], "keys": ["den/x", "för/x", "lite/x", "vara/vb"], "grammar": []}
+{"id": "8s:13468e5", "unit": 11, "sv": "Det tjänar företag på.", "source": "8 Sidor", "nw": 4, "targets": ["företag/nn", "plur", "tjäna/vb"], "keys": ["den/x", "företag/nn", "på/x", "tjäna/vb"], "grammar": ["plur"]}
+{"id": "8s:85d4316", "unit": 11, "sv": "De vill tjäna pengar.", "source": "8 Sidor", "nw": 4, "targets": ["peng/nn", "plur", "tjäna/vb"], "keys": ["de/x", "peng/nn", "tjäna/vb", "vilja/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:cce2e41", "unit": 11, "sv": "Ericsson tjänar pengar igen.", "source": "8 Sidor", "nw": 4, "targets": ["peng/nn", "plur", "tjäna/vb"], "keys": ["igen/x", "peng/nn", "tjäna/vb"], "grammar": ["plur"]}
+{"id": "lb:b1cc5e9ac-b1a579334", "unit": 11, "sv": "På ett sätt är det skönt.", "source": "LäSBarT", "nw": 6, "targets": ["plur", "sätt/nn"], "keys": ["den/x", "en/x", "på/x", "skön/av", "sätt/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:1056b082-10db2ab5", "unit": 11, "sv": "Jag är vän med Elise på ett sätt.", "source": "LäSBarT", "nw": 8, "targets": ["plur", "sätt/nn"], "keys": ["en/x", "jag/x", "med/x", "på/x", "sätt/nn", "vara/vb", "vän/nn"], "grammar": ["plur"]}
+{"id": "lb:3292bfba1-32410f430", "unit": 11, "sv": "Alla vill inte ha det på det sättet.", "source": "LäSBarT", "nw": 8, "targets": ["sätt/nn"], "keys": ["all/x", "den/x", "en/x", "ha/vb", "inte/x", "på/x", "sätt/nn", "vilja/vb"], "grammar": ["def", "inf"]}
+{"id": "8s:f9b46f2", "unit": 11, "sv": "Folk pratar olika.", "source": "8 Sidor", "nw": 3, "targets": ["olik/av", "plur"], "keys": ["folk/nn", "olik/av", "prata/vb"], "grammar": ["plur"]}
+{"id": "8s:0695701", "unit": 11, "sv": "De tycker fortfarande olika.", "source": "8 Sidor", "nw": 4, "targets": ["olik/av"], "keys": ["de/x", "fortfarande/x", "olik/av", "tycka/vb"], "grammar": []}
+{"id": "8s:1641521", "unit": 11, "sv": "De tycker helt olika.", "source": "8 Sidor", "nw": 4, "targets": ["olik/av"], "keys": ["de/x", "hel/av", "olik/av", "tycka/vb"], "grammar": []}
+{"id": "8s:0a4f2a1", "unit": 11, "sv": "USA är bland dem.", "source": "8 Sidor", "nw": 4, "targets": ["bland/x"], "keys": ["bland/x", "de/x", "vara/vb"], "grammar": ["objpron"]}
+{"id": "lb:32fca9730-32e262e63", "unit": 11, "sv": "Bland annat Volvo får problem.", "source": "LäSBarT", "nw": 5, "targets": ["bland/x", "plur"], "keys": ["annan/x", "bland/x", "få/vb", "problem/nn"], "grammar": ["plur"]}
+{"id": "8s:0a87af3", "unit": 11, "sv": "Bland annat träffar hon Lennart.", "source": "8 Sidor", "nw": 5, "targets": ["bland/x"], "keys": ["annan/x", "bland/x", "hon/x", "träffa/vb"], "grammar": []}
+{"id": "8s:064e543", "unit": 11, "sv": "Familjen heter Knyckertz.", "source": "8 Sidor", "nw": 3, "targets": ["familj/nn"], "keys": ["familj/nn", "heta/vb"], "grammar": ["def"]}
+{"id": "lb:8a3cf0bab-8aa994ab9", "unit": 11, "sv": "Familjen Gunnarsson är en sådan familj.", "source": "LäSBarT", "nw": 6, "targets": ["familj/nn"], "keys": ["en/x", "familj/nn", "sån/x", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:7b8c663", "unit": 11, "sv": "Det är Familjen Knyckertz.", "source": "8 Sidor", "nw": 4, "targets": ["familj/nn"], "keys": ["den/x", "familj/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:0a28b8f", "unit": 11, "sv": "Det är fem program.", "source": "8 Sidor", "nw": 4, "targets": ["fem/nl", "plur"], "keys": ["den/x", "fem/nl", "program/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:32b1b2315-32547abdb", "unit": 11, "sv": "Fem matcher är kvar att spela.", "source": "LäSBarT", "nw": 6, "targets": ["fem/nl", "plur"], "keys": ["att/x", "fem/nl", "kvar/x", "match/nn", "spela/vb", "vara/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:96c6b4a", "unit": 11, "sv": "Han är fem år.", "source": "8 Sidor", "nw": 4, "targets": ["fem/nl", "plur"], "keys": ["fem/nl", "han/x", "vara/vb", "år/nn"], "grammar": ["plur"]}
+{"id": "lb:2a26e907-2ac1821c", "unit": 11, "sv": "Vi kommer tillbaka, lovar morfar.", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["komma/vb", "lova/vb", "morfar/nn", "tillbaka/x", "vi/x"], "grammar": []}
+{"id": "lb:2a892cc5-2ad371a5", "unit": 11, "sv": "Morfar vad han måste undra!", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["han/x", "morfar/nn", "måste/vb", "undra/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "lb:2aa1abf9-2a87e47b", "unit": 11, "sv": "Det tror inte morfar heller.", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["den/x", "heller/x", "inte/x", "morfar/nn", "tro/vb"], "grammar": []}
+{"id": "lb:2a278695-2add448a", "unit": 11, "sv": "Allan behöver vänner.", "source": "LäSBarT", "nw": 3, "targets": ["plur"], "keys": ["behöva/vb", "vän/nn"], "grammar": ["plur"]}
+{"id": "lb:2a68d80a-2a3d2438", "unit": 11, "sv": "De älskar människor.", "source": "LäSBarT", "nw": 3, "targets": ["plur"], "keys": ["de/x", "människa/nn", "älska/vb"], "grammar": ["plur"]}
+{"id": "lb:2abfe25f-2ab76a9a", "unit": 11, "sv": "Tjejer, tänker Love.", "source": "LäSBarT", "nw": 3, "targets": ["plur"], "keys": ["tjej/nn", "tänka/vb"], "grammar": ["plur"]}
+{"id": "8s:163bc8f", "unit": 11, "sv": "Mexiko har problem.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["ha/vb", "problem/nn"], "grammar": ["plur"]}
+{"id": "lb:b15813b43-b1cf5f634", "unit": 11, "sv": "Vi är vänner.", "source": "LäSBarT", "nw": 3, "targets": ["plur"], "keys": ["vara/vb", "vi/x", "vän/nn"], "grammar": ["plur"]}
+{"id": "8s:7b3c542", "unit": 11, "sv": "Hon ligger fyra.", "source": "8 Sidor", "nw": 3, "targets": ["fyra/nl"], "keys": ["fyra/nl", "hon/x", "ligga/vb"], "grammar": []}
+{"id": "lb:10646f1f-102aa1e1", "unit": 11, "sv": "Nu har jag problem.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["ha/vb", "jag/x", "nu/x", "problem/nn"], "grammar": ["plur"]}
+{"id": "8s:7b5630a", "unit": 11, "sv": "De blir vänner.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["bli/vb", "de/x", "vän/nn"], "grammar": ["plur"]}
+{"id": "lb:10ef1595-105538bf", "unit": 11, "sv": "Går han på skolan?", "source": "LäSBarT", "nw": 4, "targets": ["skola/nn"], "keys": ["gå/vb", "han/x", "på/x", "skola/nn"], "grammar": ["def"]}
+{"id": "8s:7e722dc", "unit": 11, "sv": "Fler klarar skolan.", "source": "8 Sidor", "nw": 3, "targets": ["skola/nn"], "keys": ["klara/vb", "mången/x", "skola/nn"], "grammar": ["def"]}
+{"id": "lb:2a270a7f-2a679aeb", "unit": 11, "sv": "Han ropar två gånger.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["gång/nn", "han/x", "ropa/vb", "två/nl"], "grammar": ["plur"]}
+{"id": "lb:2a326e04-2a07aa9a", "unit": 11, "sv": "Det finns andra tjejer.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["annan/x", "den/x", "finnas/vb", "tjej/nn"], "grammar": ["plur"]}
+{"id": "lb:2a4e26c6-2a881f3f", "unit": 11, "sv": "Efter skolan kommer Alva.", "source": "LäSBarT", "nw": 4, "targets": ["skola/nn"], "keys": ["efter/x", "komma/vb", "skola/nn"], "grammar": ["def"]}
+{"id": "8s:85035f3", "unit": 11, "sv": "Folk blir sjuka.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["bli/vb", "folk/nn", "sjuk/av"], "grammar": ["plur"]}
+{"id": "lb:2a6098b3-2a447361", "unit": 11, "sv": "Jag måste ju jobba.", "source": "LäSBarT", "nw": 4, "targets": ["jobba/vb"], "keys": ["jag/x", "jobba/vb", "ju/x", "måste/vb"], "grammar": ["inf"]}
+{"id": "lb:2a6e27d6-2a81b3fc", "unit": 11, "sv": "Det är mormor Karolina.", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["den/x", "mormor/nn", "vara/vb"], "grammar": []}
+{"id": "8s:88010d9", "unit": 11, "sv": "Människor blir sjuka.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["bli/vb", "människa/nn", "sjuk/av"], "grammar": ["plur"]}
+{"id": "lb:2a703102-2a4a3de5", "unit": 11, "sv": "Nästa dag börjar skolan.", "source": "LäSBarT", "nw": 4, "targets": ["skola/nn"], "keys": ["börja/vb", "dag/nn", "nästa/av", "skola/nn"], "grammar": ["def"]}
+{"id": "lb:2a8ef348-2a8cd3e5", "unit": 11, "sv": "Några killar börjar skratta.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["börja/vb", "kille/nn", "någon/x", "skratta/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:96d24cb", "unit": 11, "sv": "Folk säger det.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["den/x", "folk/nn", "säga/vb"], "grammar": ["plur"]}
+{"id": "lb:2ad3b133-2abf3d7a", "unit": 11, "sv": "Martin och mamma vill.", "source": "LäSBarT", "nw": 4, "targets": ["mamma/nn"], "keys": ["mamma/nn", "och/x", "vilja/vb"], "grammar": []}
+{"id": "8s:cce440d", "unit": 11, "sv": "Människor är ledsna.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["ledsen/av", "människa/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:323ab5f45-3266cdea2", "unit": 11, "sv": "Det kan bli problem.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["bli/vb", "den/x", "kunna/vb", "problem/nn"], "grammar": ["inf", "plur"]}
+{"id": "lb:32bd1ee1a-32c306984", "unit": 11, "sv": "Mannen heter Gene Robinson.", "source": "LäSBarT", "nw": 4, "targets": ["man/nn"], "keys": ["heta/vb", "man/nn"], "grammar": ["def"]}
+{"id": "lb:32dc4eccb-32120d11c", "unit": 11, "sv": "Mannen får inte stanna.", "source": "LäSBarT", "nw": 4, "targets": ["man/nn"], "keys": ["få/vb", "inte/x", "man/nn", "stanna/vb"], "grammar": ["def", "inf"]}
+{"id": "8s:f3e0735", "unit": 11, "sv": "Han ligger fyra.", "source": "8 Sidor", "nw": 3, "targets": ["fyra/nl"], "keys": ["fyra/nl", "han/x", "ligga/vb"], "grammar": []}
+{"id": "lb:b10432f9e-b1b1f1465", "unit": 11, "sv": "Är det så, mormor?", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["den/x", "mormor/nn", "så/x", "vara/vb"], "grammar": []}
+{"id": "8s:f936d17", "unit": 11, "sv": "Han har problem.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["ha/vb", "han/x", "problem/nn"], "grammar": ["plur"]}
+{"id": "lb:b10af7765-b147ea10d", "unit": 11, "sv": "De är ju kompisar.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["de/x", "ju/x", "kompis/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:f9914df", "unit": 11, "sv": "De blir kompisar.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["bli/vb", "de/x", "kompis/nn"], "grammar": ["plur"]}
+{"id": "lb:b114d914b-b12853f57", "unit": 11, "sv": "Mormor väntar.", "source": "LäSBarT", "nw": 2, "targets": ["mormor/nn"], "keys": ["mormor/nn", "vänta/vb"], "grammar": []}
+{"id": "8s:f992564", "unit": 11, "sv": "Människor stannar hemma.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["hemma/x", "människa/nn", "stanna/vb"], "grammar": ["plur"]}
+{"id": "lb:b124d40bd-b1d67a24b", "unit": 11, "sv": "De är redan kompisar.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["de/x", "kompis/nn", "redan/x", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:f9c4c71", "unit": 11, "sv": "Folk är arga.", "source": "8 Sidor", "nw": 3, "targets": ["plur"], "keys": ["arg/av", "folk/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:b15336674-b17b9ceb8", "unit": 11, "sv": "Mannen skrattar.", "source": "LäSBarT", "nw": 2, "targets": ["man/nn"], "keys": ["man/nn", "skratta/vb"], "grammar": ["def"]}
+{"id": "lb:b15529724-b176bcd5f", "unit": 11, "sv": "Anton tittar på mormor.", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["mormor/nn", "på/x", "titta/vb"], "grammar": []}
+{"id": "8s:0346875", "unit": 11, "sv": "Människor måste få hjälp.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["få/vb", "hjälp/nn", "människa/nn", "måste/vb"], "grammar": ["inf", "plur"]}
+{"id": "lb:b17614920-b1576b8aa", "unit": 11, "sv": "Hon ser på mormor.", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["hon/x", "mormor/nn", "på/x", "se/vb"], "grammar": []}
+{"id": "8s:0355081", "unit": 11, "sv": "Per Engström är polis.", "source": "8 Sidor", "nw": 4, "targets": ["polis/nn"], "keys": ["polis/nn", "vara/vb"], "grammar": []}
+{"id": "lb:b1bf6d60a-b145ca4c7", "unit": 11, "sv": "Vet mamma om det?", "source": "LäSBarT", "nw": 4, "targets": ["mamma/nn"], "keys": ["den/x", "mamma/nn", "om/x", "veta/vb"], "grammar": []}
+{"id": "lb:b1de5403b-b169b21cb", "unit": 11, "sv": "Är vi kompisar igen?", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["igen/x", "kompis/nn", "vara/vb", "vi/x"], "grammar": ["plur"]}
+{"id": "8s:037dbc9", "unit": 11, "sv": "Det finns inga bilar.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["bil/nn", "den/x", "finnas/vb", "ingen/x"], "grammar": ["plur"]}
+{"id": "lb:b1e810e9c-b11450a60", "unit": 11, "sv": "Folk pratar så mycket.", "source": "LäSBarT", "nw": 4, "targets": ["plur"], "keys": ["folk/nn", "mycket/x", "prata/vb", "så/x"], "grammar": ["plur"]}
+{"id": "8s:0381c54", "unit": 11, "sv": "De jobbar för honom.", "source": "8 Sidor", "nw": 4, "targets": ["jobba/vb"], "keys": ["de/x", "för/x", "han/x", "jobba/vb"], "grammar": ["objpron"]}
+{"id": "lb:b1ea943fb-b1cdca26b", "unit": 11, "sv": "Honom känner ju mormor.", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["han/x", "ju/x", "känna/vb", "mormor/nn"], "grammar": ["objpron"]}
+{"id": "8s:03c558b", "unit": 11, "sv": "ICE jobbar med det.", "source": "8 Sidor", "nw": 4, "targets": ["jobba/vb"], "keys": ["den/x", "jobba/vb", "med/x"], "grammar": []}
