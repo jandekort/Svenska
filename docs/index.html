@@ -87,6 +87,10 @@
   .chars { display: flex; gap: 6px; margin-top: 8px; }
   .chars button { min-width: 42px; }
   .fb .yours { display: block; margin-top: 4px; color: var(--muted); font-size: 0.9rem; }
+  :root { --near: #7a5600; --near-bg: #fff1c2; }
+  @media (prefers-color-scheme: dark) { :root { --near: #f1cf73; --near-bg: #3b3216; } }
+  .fb.near { background: var(--near-bg); color: var(--near); }
+  .fb mark { background: none; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
   footer a, .credits a { color: var(--accent); }
   .credits ul { padding-left: 20px; margin: 6px 0; }
@@ -125,6 +129,9 @@
           <label><input type="checkbox" id="k2" checked> Build the Swedish</label>
           <label><input type="checkbox" id="k3" checked> Type the English</label>
           <label><input type="checkbox" id="k1"> Build the English</label>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <label title="When off, a Swedish answer that is right except for å, ä, ö counts as correct and the right spelling is shown."><input type="checkbox" id="strict"> Strict about å, ä, ö</label>
         </div>
         <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button></div>
       </div>
@@ -240,7 +247,7 @@ function norm(s) {             // comparison form
 }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-let unitNo = 0, asked = 0;
+let unitNo = 0, asked = 0, slips = 0;
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function unit(no) { return window.COURSE && window.COURSE.units.find(u => u.unit === no); }
@@ -268,8 +275,7 @@ function wordSpan(x) {
 function showOutline() {
   const C = window.COURSE, res = results();
   if (!C) { $("hint").textContent = "The course data was not found. Run  python3 -m svenska finalize  to create course.js next to this page."; return; }
-  const ready = C.units.filter(u => u.sentences.length).length;
-  $("totals").textContent = `${ready} of ${C.units.length} units ready · ${C.units.reduce((n, u) => n + u.sentences.length, 0)} sentences`;
+  $("totals").textContent = `${C.units.length} units · ${C.units.reduce((n, u) => n + u.sentences.length, 0)} sentences`;
   const box = $("chapters"); box.innerHTML = "";
   let chapter = null;
   for (const u of C.units) {
@@ -324,7 +330,7 @@ function startPractice(no) {
   else shuffle(pool);
   pool = pool.slice(0, Number($("count").value));
   queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length], tries: 0 }));
-  asked = queue.length; pos = 0; right = 0; missed = []; flags = [];
+  asked = queue.length; pos = 0; right = 0; slips = 0; missed = []; flags = [];
   $("where").textContent = `Unit ${no} · ${u.focus}`;
   $("done").hidden = true; $("quiz").hidden = false;
   show();
@@ -438,21 +444,49 @@ function show() {
   } else { $("answer").focus(); }
   $("meta").textContent = `${pos + 1} of ${queue.length} · source: ${r.source || "corpus"}, sentence ${r.id}`;
 }
+// A Swedish answer that differs only in å, ä, ö (or é) is a letter slip: unless "strict" is on
+// it counts as correct, and the words concerned are shown with the right letters.
+function fold(s) { return norm(s).normalize("NFD").replace(/\p{M}/gu, ""); }
+function marked(text, given) {            // text as a span, with the words that were mis-lettered in <mark>
+  const span = el("span"), raw = text.split(/\s+/), ref = words(text), got = words(given);
+  const same = raw.length === ref.length && ref.length === got.length;
+  raw.forEach((w, i) => {
+    if (i) span.appendChild(document.createTextNode(" "));
+    const slip = same && norm(ref[i]) !== norm(got[i]) && fold(ref[i]) === fold(got[i]);
+    if (!slip) { span.appendChild(document.createTextNode(w)); return; }
+    const m = /^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}]*)$/u.exec(w);      // keep punctuation outside the highlight
+    span.appendChild(document.createTextNode(m[1])); span.appendChild(el("mark", "", m[2])); span.appendChild(document.createTextNode(m[3]));
+  });
+  return span;
+}
 function check() {
   const { r, kind } = current;
-  const given = TYPED.includes(kind) ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ");
-  if (!given.trim()) return;
+  const given = (TYPED.includes(kind) ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ")).trim();
+  if (!given) return;
+  const swedish = kind === "k4" || kind === "k5";
   const accepted = kind === "k4" ? [current.gap.word] : kind === "k2" || kind === "k5" ? swedishFor(r) : r.en;
-  const ok = accepted.some(a => norm(a) === norm(given));
+  const exact = accepted.find(a => norm(a) === norm(given));
+  const close = !exact && swedish ? accepted.find(a => fold(a) === fold(given)) : undefined;
+  const state = exact !== undefined ? "good" : close !== undefined && !$("strict").checked ? "near" : "bad";
+  const ok = state !== "bad";
   checked = true; $("answer").readOnly = true;
-  const fb = $("fb"); fb.hidden = false; fb.className = "fb " + (ok ? "good" : "bad"); fb.innerHTML = "";
-  fb.appendChild(el("b", "", ok ? "Correct" : "Not quite"));
-  const answer = kind === "k4" ? `${current.gap.word}  ·  ${r.sv}` : kind === "k2" || kind === "k5" ? r.sv : r.en.join("  /  ");
-  fb.appendChild(el("span", "", answer + (kind === "k2" || kind === "k5" ? "" : "   (" + (kind === "k4" ? r.en[0] : r.sv) + ")")));
-  if (!ok) fb.appendChild(el("span", "yours", "You wrote: " + given.trim()));
+  const fb = $("fb"); fb.hidden = false; fb.className = "fb " + state; fb.innerHTML = "";
+  fb.appendChild(el("b", "", state === "good" ? "Correct" : state === "near" ? "Correct, but check the letters" : "Not quite"));
+  const line = el("span");
+  if (kind === "k4") {
+    line.appendChild(close !== undefined ? el("mark", "", current.gap.word) : document.createTextNode(current.gap.word));
+    line.appendChild(document.createTextNode(`  ·  ${r.sv}   (${r.en[0]})`));
+  } else if (kind === "k2" || kind === "k5") {
+    line.appendChild(marked(close !== undefined ? close : exact !== undefined ? exact : r.sv, given));
+  } else {
+    line.textContent = r.en.join("  /  ") + "   (" + r.sv + ")";
+  }
+  fb.appendChild(line);
+  if (state !== "good") fb.appendChild(el("span", "yours", "You wrote: " + given));
+  if (state === "near") slips++;
   if (ok && !current.tries) right++;
   if (!ok) {
-    if (!current.tries) missed.push({ r, given: given.trim() });
+    if (!current.tries) missed.push({ r, given });
     if (current.tries < 2) queue.push({ r, kind, tries: current.tries + 1 });   // it comes back at the end
   }
   $("go").textContent = pos + 1 < queue.length ? "Next" : "Finish";
@@ -486,7 +520,8 @@ function finish() {
   remember(unitNo, right, asked);
   $("quiz").hidden = true; $("done").hidden = false;
   $("score").textContent = `${right} of ${asked} right at the first attempt`;
-  $("summary").textContent = flags.length ? `${flags.length} sentence${flags.length === 1 ? "" : "s"} flagged.` : "";
+  $("summary").textContent = [slips ? `${slips} answer${slips === 1 ? "" : "s"} had letter slips (å, ä, ö).` : "",
+                              flags.length ? `${flags.length} sentence${flags.length === 1 ? "" : "s"} flagged.` : ""].filter(Boolean).join(" ");
   const box = $("missed"); box.innerHTML = "";
   if (missed.length) {
     const t = el("table");
@@ -509,7 +544,7 @@ document.querySelector("#unitview a.back").addEventListener("click", e => { e.pr
 $("backcredits").addEventListener("click", e => { e.preventDefault(); go(""); });
 $("tocredits").addEventListener("click", e => { e.preventDefault(); go("#credits"); });
 // The practice settings are remembered in this browser.
-const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "count", "order"];
+const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "strict", "count", "order"];
 try {
   const saved = JSON.parse(localStorage.getItem("svenska.settings") || "{}");
   for (const id of SETTINGS) if (id in saved) { if ($(id).type === "checkbox") $(id).checked = saved[id]; else $(id).value = saved[id]; }

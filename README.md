@@ -153,7 +153,9 @@ Open `docs/index.html` in a browser (double-click; no server needed).
   left out of the sentence); build the Swedish sentence from tiles, where the extra tiles are
   near misses such as other forms of the same word; type the English; build the English
   (off by default). Typed answers ignore capitals and punctuation, and any Swedish sentence
-  of the unit with the same English is accepted. A missed sentence comes back at the end of
+  of the unit with the same English is accepted. A Swedish answer that is right except for
+  å, ä, ö counts as correct but is shown in yellow, with the misspelled words highlighted
+  in their correct spelling; the switch "Strict about å, ä, ö" turns that leniency off. A missed sentence comes back at the end of
   the session, up to twice. The score counts first attempts. Results and the chosen
   settings are remembered in the browser.
 
