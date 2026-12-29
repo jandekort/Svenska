@@ -26,7 +26,7 @@ min_support = 5            # a word needs this many pool sentences to be conside
 source_weight = { lb = 4.0, "8s" = 1.0 }
 
 [choose]
-candidates_per_unit = 130  # proposed to the judge
+candidates_per_unit = 150  # proposed to the judge
 sentences_per_unit = 100   # kept after judging
 min_per_word = 3           # candidates covering each new word, where the pool allows
 min_per_grammar = 40       # candidates showing a grammar feature in the unit that opens it

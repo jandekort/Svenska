@@ -128,3 +128,23 @@
 {"id": "lb:b1373f0b3-b1143fcaa", "unit": 2, "sv": "Klart att du får.", "source": "LäSBarT", "nw": 4, "targets": ["få/vb", "klar/av"], "keys": ["att/x", "du/x", "få/vb", "klar/av"], "grammar": []}
 {"id": "8s:85c17f3", "unit": 2, "sv": "Ingen vet vem hon är.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "vem/x"], "keys": ["hon/x", "ingen/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
 {"id": "lb:b13ed9735-b10327da6", "unit": 2, "sv": "Det kan jag inte.", "source": "LäSBarT", "nw": 4, "targets": ["kunna/vb"], "keys": ["den/x", "inte/x", "jag/x", "kunna/vb"], "grammar": []}
+{"id": "lb:b1467b8ef-b1ed961ca", "unit": 2, "sv": "Jag vet inget, Felix.", "source": "LäSBarT", "nw": 4, "targets": ["ingen/x"], "keys": ["ingen/x", "jag/x", "veta/vb"], "grammar": []}
+{"id": "8s:cc8d600", "unit": 2, "sv": "Donald Trump tycker inte det.", "source": "8 Sidor", "nw": 5, "targets": ["tycka/vb"], "keys": ["den/x", "inte/x", "tycka/vb"], "grammar": []}
+{"id": "lb:b151b191a-b1acfc3a8", "unit": 2, "sv": "Klart att de ska.", "source": "LäSBarT", "nw": 4, "targets": ["de/x", "klar/av"], "keys": ["att/x", "de/x", "klar/av", "skola/vb"], "grammar": []}
+{"id": "8s:db3f1f2", "unit": 2, "sv": "Vem det är vet ingen.", "source": "8 Sidor", "nw": 5, "targets": ["ingen/x", "vem/x"], "keys": ["den/x", "ingen/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:b15388b6b-b1336e1d0", "unit": 2, "sv": "Vill inte!", "source": "LäSBarT", "nw": 2, "targets": ["vilja/vb"], "keys": ["inte/x", "vilja/vb"], "grammar": []}
+{"id": "8s:dbf2128", "unit": 2, "sv": "Frankrike och Tyskland vill det.", "source": "8 Sidor", "nw": 5, "targets": ["vilja/vb"], "keys": ["den/x", "och/x", "vilja/vb"], "grammar": []}
+{"id": "lb:b15518cdb-b112cb522", "unit": 2, "sv": "Det får du inte!", "source": "LäSBarT", "nw": 4, "targets": ["få/vb"], "keys": ["den/x", "du/x", "få/vb", "inte/x"], "grammar": []}
+{"id": "8s:f927cd3", "unit": 2, "sv": "De är med på Almedalsveckan.", "source": "8 Sidor", "nw": 5, "targets": ["de/x", "med/x"], "keys": ["de/x", "med/x", "på/x", "vara/vb"], "grammar": []}
+{"id": "lb:b1625b9d6-b188200e1", "unit": 2, "sv": "Vem vet?", "source": "LäSBarT", "nw": 2, "targets": ["vem/x"], "keys": ["vem/x", "veta/vb"], "grammar": []}
+{"id": "8s:0a8cf63", "unit": 2, "sv": "Jag vet inte vem jag är.", "source": "8 Sidor", "nw": 6, "targets": ["vem/x"], "keys": ["inte/x", "jag/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:b1662aebd-b168c94ba", "unit": 2, "sv": "Jag är ju här!", "source": "LäSBarT", "nw": 4, "targets": ["ju/x"], "keys": ["här/x", "jag/x", "ju/x", "vara/vb"], "grammar": []}
+{"id": "lb:b181e5d33-b1de51d8e", "unit": 2, "sv": "Vi väntar.", "source": "LäSBarT", "nw": 2, "targets": ["vi/x"], "keys": ["vi/x", "vänta/vb"], "grammar": []}
+{"id": "lb:b182b90b9-b1c73a24b", "unit": 2, "sv": "Det går bara inte.", "source": "LäSBarT", "nw": 4, "targets": ["bara/x"], "keys": ["bara/x", "den/x", "gå/vb", "inte/x"], "grammar": []}
+{"id": "8s:7ba5e25", "unit": 2, "sv": "De vet inte vem det är.", "source": "8 Sidor", "nw": 6, "targets": ["de/x", "vem/x"], "keys": ["de/x", "den/x", "inte/x", "vara/vb", "vem/x", "veta/vb"], "grammar": []}
+{"id": "lb:b186481bc-b152e24f4", "unit": 2, "sv": "Klart att jag vill.", "source": "LäSBarT", "nw": 4, "targets": ["klar/av", "vilja/vb"], "keys": ["att/x", "jag/x", "klar/av", "vilja/vb"], "grammar": []}
+{"id": "8s:88ac985", "unit": 2, "sv": "Det håller inte Greenpeace med om.", "source": "8 Sidor", "nw": 6, "targets": ["hålla/vb", "med/x", "om/x"], "keys": ["den/x", "hålla/vb", "inte/x", "med/x", "om/x"], "grammar": []}
+{"id": "lb:b1bbd8af6-b17ab4232", "unit": 2, "sv": "Följer du med Klasse?", "source": "LäSBarT", "nw": 4, "targets": ["följa/vb", "med/x"], "keys": ["du/x", "följa/vb", "med/x"], "grammar": []}
+{"id": "8s:c42af12", "unit": 2, "sv": "Sverige och Finland är inte med.", "source": "8 Sidor", "nw": 6, "targets": ["med/x"], "keys": ["inte/x", "med/x", "och/x", "vara/vb"], "grammar": []}
+{"id": "lb:b1bd94eb3-b10b7bffe", "unit": 2, "sv": "Klart att jag gör.", "source": "LäSBarT", "nw": 4, "targets": ["klar/av"], "keys": ["att/x", "göra/vb", "jag/x", "klar/av"], "grammar": []}
+{"id": "lb:b1c03d4c0-b157c4459", "unit": 2, "sv": "Klart att jag tycker.", "source": "LäSBarT", "nw": 4, "targets": ["klar/av", "tycka/vb"], "keys": ["att/x", "jag/x", "klar/av", "tycka/vb"], "grammar": []}

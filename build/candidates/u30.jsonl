@@ -128,3 +128,23 @@
 {"id": "lb:32e2e60be-3272f44bb", "unit": 30, "sv": "Mötet är viktigt.", "source": "LäSBarT", "nw": 3, "targets": ["möte/nn"], "keys": ["möte/nn", "vara/vb", "viktig/av"], "grammar": ["def"]}
 {"id": "8s:06fc25d", "unit": 30, "sv": "Hans häst heter King Edward.", "source": "8 Sidor", "nw": 5, "targets": ["häst/nn"], "keys": ["han/x", "heta/vb", "häst/nn"], "grammar": ["poss"]}
 {"id": "lb:8ad78ca0b-8a228679d", "unit": 30, "sv": "Ibland behöver man hjälp efteråt.", "source": "LäSBarT", "nw": 5, "targets": ["efteråt/x"], "keys": ["behöva/vb", "efteråt/x", "hjälp/nn", "ibland/x", "man/x"], "grammar": []}
+{"id": "8s:0a76310", "unit": 30, "sv": "Det var ju så varmt!", "source": "8 Sidor", "nw": 5, "targets": ["varm/av"], "keys": ["den/x", "ju/x", "så/x", "vara/vb", "varm/av"], "grammar": ["v1"]}
+{"id": "lb:b10dd4c1b-b180d3e3b", "unit": 30, "sv": "Vi måste dit!", "source": "LäSBarT", "nw": 3, "targets": ["dit/x"], "keys": ["dit/x", "måste/vb", "vi/x"], "grammar": []}
+{"id": "8s:0acb722", "unit": 30, "sv": "Under valet blev det våldsamt.", "source": "8 Sidor", "nw": 5, "targets": ["våldsam/av"], "keys": ["bli/vb", "den/x", "under/x", "val/nn", "våldsam/av"], "grammar": ["def", "v1"]}
+{"id": "8s:13db2e7", "unit": 30, "sv": "Mötet ska vara på torsdagen.", "source": "8 Sidor", "nw": 5, "targets": ["möte/nn"], "keys": ["möte/nn", "på/x", "skola/vb", "torsdag/nn", "vara/vb"], "grammar": ["def", "inf"]}
+{"id": "lb:b127aefd6-b16efbb9d", "unit": 30, "sv": "Vi sticker dit.", "source": "LäSBarT", "nw": 3, "targets": ["dit/x"], "keys": ["dit/x", "sticka/vb", "vi/x"], "grammar": []}
+{"id": "8s:168cc56", "unit": 30, "sv": "Mötet blir historiskt.", "source": "8 Sidor", "nw": 3, "targets": ["möte/nn"], "keys": ["bli/vb", "historisk/av", "möte/nn"], "grammar": ["def"]}
+{"id": "lb:b12e50aa5-b1b4a522e", "unit": 30, "sv": "Majsan ler blekt.", "source": "LäSBarT", "nw": 3, "targets": ["blek/av"], "keys": ["blek/av", "le/vb"], "grammar": []}
+{"id": "8s:16ecadb", "unit": 30, "sv": "Det blev våldsamt.", "source": "8 Sidor", "nw": 3, "targets": ["våldsam/av"], "keys": ["bli/vb", "den/x", "våldsam/av"], "grammar": ["v1"]}
+{"id": "8s:3e0d585", "unit": 30, "sv": "Efter mötet var de glada.", "source": "8 Sidor", "nw": 5, "targets": ["möte/nn"], "keys": ["efter/x", "en/x", "glad/av", "möte/nn", "vara/vb"], "grammar": ["def", "v1"]}
+{"id": "lb:b159b6050-b16932137", "unit": 30, "sv": "Vi springer dit!", "source": "LäSBarT", "nw": 3, "targets": ["dit/x"], "keys": ["dit/x", "springa/vb", "vi/x"], "grammar": []}
+{"id": "8s:3ec30ba", "unit": 30, "sv": "Magdalena Andersson var arg efteråt.", "source": "8 Sidor", "nw": 5, "targets": ["efteråt/x"], "keys": ["arg/av", "efteråt/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:b166d0527-b1bd0fea5", "unit": 30, "sv": "Hittar du dit?", "source": "LäSBarT", "nw": 3, "targets": ["dit/x"], "keys": ["dit/x", "du/x", "hitta/vb"], "grammar": []}
+{"id": "lb:b167ca70f-b11ac623b", "unit": 30, "sv": "Min nya skola är hemsk.", "source": "LäSBarT", "nw": 5, "targets": ["hemsk/av"], "keys": ["hemsk/av", "jag/x", "ny/av", "skola/nn", "vara/vb"], "grammar": ["adjdef", "poss"]}
+{"id": "8s:4cc53aa", "unit": 30, "sv": "Mötet håller på hela helgen.", "source": "8 Sidor", "nw": 5, "targets": ["möte/nn"], "keys": ["hel/av", "helg/nn", "hålla/vb", "möte/nn", "på/x"], "grammar": ["adjdef", "def"]}
+{"id": "lb:b170cfc1c-b104f48f5", "unit": 30, "sv": "Jag blev blek.", "source": "LäSBarT", "nw": 3, "targets": ["blek/av"], "keys": ["blek/av", "bli/vb", "jag/x"], "grammar": ["v1"]}
+{"id": "lb:b1783a448-b128650e7", "unit": 30, "sv": "Jag gick fram till hästen.", "source": "LäSBarT", "nw": 5, "targets": ["häst/nn"], "keys": ["fram/x", "gå/vb", "häst/nn", "jag/x", "till/x"], "grammar": ["def", "v1"]}
+{"id": "8s:72f28a4", "unit": 30, "sv": "Oron är stor.", "source": "8 Sidor", "nw": 3, "targets": ["oro/nn"], "keys": ["oro/nn", "stor/av", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b1846928a-b1f06b533", "unit": 30, "sv": "Dagen var varm.", "source": "LäSBarT", "nw": 3, "targets": ["varm/av"], "keys": ["dag/nn", "vara/vb", "varm/av"], "grammar": ["def", "v1"]}
+{"id": "8s:7b119df", "unit": 30, "sv": "Mötet kanske kan ändra det.", "source": "8 Sidor", "nw": 5, "targets": ["möte/nn"], "keys": ["den/x", "kanske/x", "kunna/vb", "möte/nn", "ändra/vb"], "grammar": ["def", "inf"]}
+{"id": "lb:b1aa87faa-b1e27abbb", "unit": 30, "sv": "Jag är en hemsk människa.", "source": "LäSBarT", "nw": 5, "targets": ["hemsk/av"], "keys": ["en/x", "hemsk/av", "jag/x", "människa/nn", "vara/vb"], "grammar": []}

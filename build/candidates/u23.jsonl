@@ -128,3 +128,23 @@
 {"id": "lb:10e34865-105254de", "unit": 23, "sv": "Plötsligt är de bara där.", "source": "LäSBarT", "nw": 5, "targets": ["plötslig/av"], "keys": ["bara/x", "de/x", "där/x", "plötslig/av", "vara/vb"], "grammar": []}
 {"id": "8s:4cac5f0", "unit": 23, "sv": "Paul Kagame är populär.", "source": "8 Sidor", "nw": 4, "targets": ["populär/av"], "keys": ["populär/av", "vara/vb"], "grammar": []}
 {"id": "lb:10e43a63-1037a71e", "unit": 23, "sv": "Manuel hade inte orkat själv.", "source": "LäSBarT", "nw": 5, "targets": ["orka/vb"], "keys": ["ha/vb", "inte/x", "orka/vb", "själv/x"], "grammar": ["v1"]}
+{"id": "lb:10faaeb0-106169bc", "unit": 23, "sv": "Plötsligt känns Tessa så stor.", "source": "LäSBarT", "nw": 5, "targets": ["plötslig/av"], "keys": ["kännas/vb", "plötslig/av", "stor/av", "så/x"], "grammar": []}
+{"id": "8s:4cbf887", "unit": 23, "sv": "Det är inte ovanligt.", "source": "8 Sidor", "nw": 4, "targets": ["ovanlig/av"], "keys": ["den/x", "inte/x", "ovanlig/av", "vara/vb"], "grammar": []}
+{"id": "lb:153aefaa-15b10624", "unit": 23, "sv": "Plötsligt blev hon så trött.", "source": "LäSBarT", "nw": 5, "targets": ["plötslig/av"], "keys": ["bli/vb", "hon/x", "plötslig/av", "så/x", "trött/av"], "grammar": ["v1"]}
+{"id": "8s:7202a97", "unit": 23, "sv": "Rysslands ledare var arga.", "source": "8 Sidor", "nw": 4, "targets": ["ledare/nn"], "keys": ["arg/av", "ledare/nn", "vara/vb"], "grammar": ["gen", "v1"]}
+{"id": "8s:7244609", "unit": 23, "sv": "SJ har det jobbigt.", "source": "8 Sidor", "nw": 4, "targets": ["jobbig/av"], "keys": ["den/x", "ha/vb", "jobbig/av"], "grammar": []}
+{"id": "lb:2a27dfe4-2a944b40", "unit": 23, "sv": "Fröken är tyst.", "source": "LäSBarT", "nw": 3, "targets": ["fröken/nn"], "keys": ["fröken/nn", "tyst/av", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:724dee4", "unit": 23, "sv": "Många stirrar på dem.", "source": "8 Sidor", "nw": 4, "targets": ["stirra/vb"], "keys": ["de/x", "mången/x", "på/x", "stirra/vb"], "grammar": ["objpron"]}
+{"id": "8s:7b12dea", "unit": 23, "sv": "Brynäs fick först kritik.", "source": "8 Sidor", "nw": 4, "targets": ["kritik/nn"], "keys": ["få/vb", "först/x", "kritik/nn"], "grammar": ["v1"]}
+{"id": "lb:2a597f1c-2ab8071a", "unit": 23, "sv": "Filippa bara stirrar på Alva.", "source": "LäSBarT", "nw": 5, "targets": ["stirra/vb"], "keys": ["bara/x", "på/x", "stirra/vb"], "grammar": []}
+{"id": "8s:7b177c1", "unit": 23, "sv": "Vänsterpartiet tycker också det.", "source": "8 Sidor", "nw": 4, "targets": ["vänsterparti/nn"], "keys": ["den/x", "också/x", "tycka/vb", "vänsterparti/nn"], "grammar": ["def"]}
+{"id": "lb:2a9c1c4a-2ace8bf8", "unit": 23, "sv": "Hon tänker plötsligt på pappa.", "source": "LäSBarT", "nw": 5, "targets": ["plötslig/av"], "keys": ["hon/x", "pappa/nn", "plötslig/av", "på/x", "tänka/vb"], "grammar": []}
+{"id": "8s:7b54a64", "unit": 23, "sv": "Det kan vara jobbigt.", "source": "8 Sidor", "nw": 4, "targets": ["jobbig/av"], "keys": ["den/x", "jobbig/av", "kunna/vb", "vara/vb"], "grammar": ["inf"]}
+{"id": "lb:2a9fa5a3-2a56a63e", "unit": 23, "sv": "Fröken går först.", "source": "LäSBarT", "nw": 3, "targets": ["fröken/nn"], "keys": ["fröken/nn", "först/x", "gå/vb"], "grammar": ["def"]}
+{"id": "lb:2aa31b9c-2adc1289", "unit": 23, "sv": "Fröken slutade läsa.", "source": "LäSBarT", "nw": 3, "targets": ["fröken/nn"], "keys": ["fröken/nn", "läsa/vb", "sluta/vb"], "grammar": ["def", "inf", "v1"]}
+{"id": "lb:2aca59fa-2a3a0a91", "unit": 23, "sv": "Orkar du prata med henne?", "source": "LäSBarT", "nw": 5, "targets": ["orka/vb"], "keys": ["du/x", "hon/x", "med/x", "orka/vb", "prata/vb"], "grammar": ["inf", "objpron"]}
+{"id": "lb:2acb4cc8-2a8ce88d", "unit": 23, "sv": "Det var ovanligt!", "source": "LäSBarT", "nw": 3, "targets": ["ovanlig/av"], "keys": ["den/x", "ovanlig/av", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:7e1bda6", "unit": 23, "sv": "Det har blivit populärt.", "source": "8 Sidor", "nw": 4, "targets": ["populär/av"], "keys": ["bli/vb", "den/x", "ha/vb", "populär/av"], "grammar": ["v1"]}
+{"id": "lb:2af7b4e7-2ae29e0d", "unit": 23, "sv": "Alla sjunger med, fröken också.", "source": "LäSBarT", "nw": 5, "targets": ["fröken/nn"], "keys": ["all/x", "fröken/nn", "med/x", "också/x", "sjunga/vb"], "grammar": ["def"]}
+{"id": "8s:7e22358", "unit": 23, "sv": "Hon är mycket populär.", "source": "8 Sidor", "nw": 4, "targets": ["populär/av"], "keys": ["hon/x", "mycket/x", "populär/av", "vara/vb"], "grammar": []}
+{"id": "lb:2af7ff83-2a274b83", "unit": 23, "sv": "Fröken hjälper till.", "source": "LäSBarT", "nw": 3, "targets": ["fröken/nn"], "keys": ["fröken/nn", "hjälpa/vb", "till/x"], "grammar": ["def"]}

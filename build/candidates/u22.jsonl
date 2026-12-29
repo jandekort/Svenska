@@ -128,3 +128,23 @@
 {"id": "8s:03faf3f", "unit": 22, "sv": "Den var mycket gammal.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "gammal/av", "mycket/x", "vara/vb"], "grammar": ["v1"]}
 {"id": "lb:1081bc5c-102e993e", "unit": 22, "sv": "Det gjorde Nick också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "göra/vb", "också/x"], "grammar": ["v1"]}
 {"id": "lb:108b1e34-107ee243", "unit": 22, "sv": "De andra fick också.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["annan/x", "en/x", "få/vb", "också/x"], "grammar": ["v1"]}
+{"id": "8s:03fd620", "unit": 22, "sv": "Hon blev mycket trött.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["bli/vb", "hon/x", "mycket/x", "trött/av"], "grammar": ["v1"]}
+{"id": "lb:108ff2e5-104b3724", "unit": 22, "sv": "Killen var mycket stor.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["kille/nn", "mycket/x", "stor/av", "vara/vb"], "grammar": ["def", "v1"]}
+{"id": "lb:109107fc-10b1a352", "unit": 22, "sv": "Pappa såg på klockan.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["klocka/nn", "pappa/nn", "på/x", "se/vb"], "grammar": ["def", "v1"]}
+{"id": "8s:0605d08", "unit": 22, "sv": "Nu var de borta.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["borta/x", "de/x", "nu/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:1096a178-10611b50", "unit": 22, "sv": "Det gjorde den alltid.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["alltid/x", "den/x", "göra/vb"], "grammar": ["v1"]}
+{"id": "lb:1096f9b4-10fb036e", "unit": 22, "sv": "Nej, det gick inte.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "gå/vb", "inte/x", "nej/x"], "grammar": ["v1"]}
+{"id": "lb:10a3ebfb-10ee5d92", "unit": 22, "sv": "Det var det nog.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "nog/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:0614f28", "unit": 22, "sv": "Några har tagit tre.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["ha/vb", "någon/x", "ta/vb", "tre/nl"], "grammar": ["v1"]}
+{"id": "lb:10a41557-10eef4c1", "unit": 22, "sv": "Det var så fint.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "fin/av", "så/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:10a85a85-10fb3cc2", "unit": 22, "sv": "Han såg på Sara.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["han/x", "på/x", "se/vb"], "grammar": ["v1"]}
+{"id": "8s:062e733", "unit": 22, "sv": "Han har gjort sånger.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["göra/vb", "ha/vb", "han/x", "sång/nn"], "grammar": ["plur", "v1"]}
+{"id": "lb:10aedbf7-1057122e", "unit": 22, "sv": "Allt var bra igen.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["all/x", "bra/av", "igen/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:063005d", "unit": 22, "sv": "Först sa alla nej.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["all/x", "först/x", "nej/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "8s:0632f25", "unit": 22, "sv": "Det fick de inte.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["de/x", "den/x", "få/vb", "inte/x"], "grammar": ["v1"]}
+{"id": "lb:10b658de-101cd72b", "unit": 22, "sv": "Anita såg på mig.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["jag/x", "på/x", "se/vb"], "grammar": ["objpron", "v1"]}
+{"id": "8s:0633f6e", "unit": 22, "sv": "Det var en kvinna.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "en/x", "kvinna/nn", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:10ba758a-10879cdf", "unit": 22, "sv": "Det har Jenny berättat.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["berätta/vb", "den/x", "ha/vb"], "grammar": ["v1"]}
+{"id": "lb:10c1168e-1028f498", "unit": 22, "sv": "Det gillade inte Lisa.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["den/x", "gilla/vb", "inte/x"], "grammar": ["v1"]}
+{"id": "8s:0647042", "unit": 22, "sv": "Det var något nytt.", "source": "8 Sidor", "nw": 4, "targets": ["v1"], "keys": ["den/x", "ny/av", "någon/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "lb:10c53078-10ffce4b", "unit": 22, "sv": "Han sa två saker.", "source": "LäSBarT", "nw": 4, "targets": ["v1"], "keys": ["han/x", "sak/nn", "säga/vb", "två/nl"], "grammar": ["plur", "v1"]}

@@ -128,3 +128,23 @@
 {"id": "lb:2a38a038-2a5a1cd1", "unit": 16, "sv": "Vad ska jag sjunga då?", "source": "LäSBarT", "nw": 5, "targets": ["sjunga/vb"], "keys": ["då/x", "jag/x", "sjunga/vb", "skola/vb", "vad/x"], "grammar": ["inf"]}
 {"id": "8s:7e3c9d7", "unit": 16, "sv": "Cecilia älskar att dansa.", "source": "8 Sidor", "nw": 4, "targets": ["dansa/vb"], "keys": ["att/x", "dansa/vb", "älska/vb"], "grammar": ["inf"]}
 {"id": "lb:2a54828b-2a992c03", "unit": 16, "sv": "Han sjunger bra.", "source": "LäSBarT", "nw": 3, "targets": ["sjunga/vb"], "keys": ["bra/av", "han/x", "sjunga/vb"], "grammar": []}
+{"id": "8s:7e789a5", "unit": 16, "sv": "Jag älskar att dansa.", "source": "8 Sidor", "nw": 4, "targets": ["dansa/vb"], "keys": ["att/x", "dansa/vb", "jag/x", "älska/vb"], "grammar": ["inf"]}
+{"id": "8s:7e7d99e", "unit": 16, "sv": "Det gäller musiken också.", "source": "8 Sidor", "nw": 4, "targets": ["musik/nn"], "keys": ["den/x", "gälla/vb", "musik/nn", "också/x"], "grammar": ["def"]}
+{"id": "lb:2a7177a3-2a10514e", "unit": 16, "sv": "Marie-Louise lyssnar inte på Love.", "source": "LäSBarT", "nw": 5, "targets": ["lyssna/vb"], "keys": ["inte/x", "lyssna/vb", "på/x"], "grammar": []}
+{"id": "8s:7e8cd1e", "unit": 16, "sv": "De vill göra musik.", "source": "8 Sidor", "nw": 4, "targets": ["musik/nn"], "keys": ["de/x", "göra/vb", "musik/nn", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:2a8c38d5-2a04a5af", "unit": 16, "sv": "Vad läser du?", "source": "LäSBarT", "nw": 3, "targets": ["läsa/vb"], "keys": ["du/x", "läsa/vb", "vad/x"], "grammar": []}
+{"id": "8s:7e9d72b", "unit": 16, "sv": "Det kommer spara pengar.", "source": "8 Sidor", "nw": 4, "targets": ["spara/vb"], "keys": ["den/x", "komma/vb", "peng/nn", "spara/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:7ee4c5c", "unit": 16, "sv": "Han gillar att läsa.", "source": "8 Sidor", "nw": 4, "targets": ["läsa/vb"], "keys": ["att/x", "gilla/vb", "han/x", "läsa/vb"], "grammar": ["inf"]}
+{"id": "lb:2aa8f40d-2a6b8ac4", "unit": 16, "sv": "Ibland sjunger dom.", "source": "LäSBarT", "nw": 3, "targets": ["sjunga/vb"], "keys": ["de/x", "ibland/x", "sjunga/vb"], "grammar": ["objpron"]}
+{"id": "8s:854128a", "unit": 16, "sv": "Många behöver spara pengar.", "source": "8 Sidor", "nw": 4, "targets": ["spara/vb"], "keys": ["behöva/vb", "mången/x", "peng/nn", "spara/vb"], "grammar": ["inf", "plur"]}
+{"id": "8s:8578a8e", "unit": 16, "sv": "Det tror svenska poliser.", "source": "8 Sidor", "nw": 4, "targets": ["svensk/av"], "keys": ["den/x", "polis/nn", "svensk/av", "tro/vb"], "grammar": ["plur"]}
+{"id": "lb:2adfaa76-2a8b30d1", "unit": 16, "sv": "Ska vi dansa?", "source": "LäSBarT", "nw": 3, "targets": ["dansa/vb"], "keys": ["dansa/vb", "skola/vb", "vi/x"], "grammar": ["inf"]}
+{"id": "lb:2af2900a-2a51443b", "unit": 16, "sv": "Nu kommer kanske äntligen regnet!", "source": "LäSBarT", "nw": 5, "targets": ["regn/nn"], "keys": ["kanske/x", "komma/vb", "nu/x", "regn/nn", "äntligen/x"], "grammar": ["def"]}
+{"id": "8s:859c8b4", "unit": 16, "sv": "Boken heter Elon Musk.", "source": "8 Sidor", "nw": 4, "targets": ["bok/nn"], "keys": ["bok/nn", "heta/vb"], "grammar": ["def"]}
+{"id": "lb:2af504f6-2af4df38", "unit": 16, "sv": "Inez lyssnar och försöker minnas.", "source": "LäSBarT", "nw": 5, "targets": ["lyssna/vb"], "keys": ["försöka/vb", "lyssna/vb", "minnas/vb", "och/x"], "grammar": ["inf"]}
+{"id": "8s:85aa9cb", "unit": 16, "sv": "Hon tycker om musik.", "source": "8 Sidor", "nw": 4, "targets": ["musik/nn"], "keys": ["hon/x", "musik/nn", "om/x", "tycka/vb"], "grammar": []}
+{"id": "lb:2afc8c50-2a5b840e", "unit": 16, "sv": "Regnet kommer snart, lovar Inez.", "source": "LäSBarT", "nw": 5, "targets": ["regn/nn"], "keys": ["komma/vb", "lova/vb", "regn/nn", "snart/x"], "grammar": ["def"]}
+{"id": "8s:85ab215", "unit": 16, "sv": "Många läser för lite.", "source": "8 Sidor", "nw": 4, "targets": ["läsa/vb"], "keys": ["för/x", "lite/x", "läsa/vb", "mången/x"], "grammar": []}
+{"id": "8s:85d6d62", "unit": 16, "sv": "Vi lyssnar på dem.", "source": "8 Sidor", "nw": 4, "targets": ["lyssna/vb"], "keys": ["de/x", "lyssna/vb", "på/x", "vi/x"], "grammar": ["objpron"]}
+{"id": "8s:9685c78", "unit": 16, "sv": "Ibland spelar de musik.", "source": "8 Sidor", "nw": 4, "targets": ["musik/nn"], "keys": ["de/x", "ibland/x", "musik/nn", "spela/vb"], "grammar": []}
+{"id": "lb:32d522825-32086c6ac", "unit": 16, "sv": "Nu måste företaget spara pengar.", "source": "LäSBarT", "nw": 5, "targets": ["spara/vb"], "keys": ["företag/nn", "måste/vb", "nu/x", "pengar/nn", "spara/vb"], "grammar": ["def", "inf", "plur"]}

@@ -128,3 +128,23 @@
 {"id": "8s:4c0bd28", "unit": 25, "sv": "USA har stor makt.", "source": "8 Sidor", "nw": 4, "targets": ["makt/nn"], "keys": ["ha/vb", "makt/nn", "stor/av"], "grammar": []}
 {"id": "lb:b169d4a20-b1783a63c", "unit": 25, "sv": "Mamma jobbar jämt.", "source": "LäSBarT", "nw": 3, "targets": ["jämt/x"], "keys": ["jobba/vb", "jämt/x", "mamma/nn"], "grammar": []}
 {"id": "8s:4c412d9", "unit": 25, "sv": "Han gjorde fyra mål.", "source": "8 Sidor", "nw": 4, "targets": ["mål/nn"], "keys": ["fyra/nl", "göra/vb", "han/x", "mål/nn"], "grammar": ["plur", "v1"]}
+{"id": "8s:4c58a7f", "unit": 25, "sv": "De får också rösta.", "source": "8 Sidor", "nw": 4, "targets": ["rösta/vb"], "keys": ["de/x", "få/vb", "också/x", "rösta/vb"], "grammar": ["inf"]}
+{"id": "8s:4c7685f", "unit": 25, "sv": "Hon gjorde nio mål.", "source": "8 Sidor", "nw": 4, "targets": ["mål/nn"], "keys": ["göra/vb", "hon/x", "mål/nn", "nio/nl"], "grammar": ["plur", "v1"]}
+{"id": "lb:b19a37492-b10d57d61", "unit": 25, "sv": "Ingen sa nånting.", "source": "LäSBarT", "nw": 3, "targets": ["nånting/x"], "keys": ["ingen/x", "nånting/x", "säga/vb"], "grammar": ["v1"]}
+{"id": "8s:4cc818e", "unit": 25, "sv": "Där kom Sverige sexa.", "source": "8 Sidor", "nw": 4, "targets": ["sexa/nn"], "keys": ["där/x", "komma/vb", "sexa/nn"], "grammar": ["v1"]}
+{"id": "lb:b1d05f4ce-b12f1016d", "unit": 25, "sv": "Nu är han glad jämt.", "source": "LäSBarT", "nw": 5, "targets": ["jämt/x"], "keys": ["glad/av", "han/x", "jämt/x", "nu/x", "vara/vb"], "grammar": []}
+{"id": "8s:4cdc1bb", "unit": 25, "sv": "Riksdagen röstade om saken.", "source": "8 Sidor", "nw": 4, "targets": ["rösta/vb"], "keys": ["om/x", "riksdag/nn", "rösta/vb", "sak/nn"], "grammar": ["def", "v1"]}
+{"id": "lb:b1d18fe4c-b12d43b02", "unit": 25, "sv": "Är det nånting?", "source": "LäSBarT", "nw": 3, "targets": ["nånting/x"], "keys": ["den/x", "nånting/x", "vara/vb"], "grammar": []}
+{"id": "8s:4cdc1d9", "unit": 25, "sv": "Valet är ovanligt jämt.", "source": "8 Sidor", "nw": 4, "targets": ["jämt/x"], "keys": ["jämt/x", "ovanlig/av", "val/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b1deef2ca-b1fef51bd", "unit": 25, "sv": "Blev du rädd för nånting?", "source": "LäSBarT", "nw": 5, "targets": ["nånting/x"], "keys": ["bli/vb", "du/x", "för/x", "nånting/x", "rädd/av"], "grammar": ["v1"]}
+{"id": "8s:4cfa596", "unit": 25, "sv": "Båda kommer från Ryssland.", "source": "8 Sidor", "nw": 4, "targets": ["båda/x"], "keys": ["båda/x", "från/x", "komma/vb"], "grammar": []}
+{"id": "8s:72d2f63", "unit": 25, "sv": "Mugabe är fortfarande president.", "source": "8 Sidor", "nw": 4, "targets": ["president/nn"], "keys": ["fortfarande/x", "president/nn", "vara/vb"], "grammar": []}
+{"id": "lb:10703cca-109c623f", "unit": 25, "sv": "Det hjälper inte att vända tillbaka.", "source": "LäSBarT", "nw": 6, "targets": ["vända/vb"], "keys": ["att/x", "den/x", "hjälpa/vb", "inte/x", "tillbaka/x", "vända/vb"], "grammar": ["inf"]}
+{"id": "8s:7b072aa", "unit": 25, "sv": "Det gillar inte presidenten.", "source": "8 Sidor", "nw": 4, "targets": ["president/nn"], "keys": ["den/x", "gilla/vb", "inte/x", "president/nn"], "grammar": ["def"]}
+{"id": "lb:108cd817-10fbdf44", "unit": 25, "sv": "Milo missade.", "source": "LäSBarT", "nw": 2, "targets": ["missa/vb"], "keys": ["missa/vb"], "grammar": ["v1"]}
+{"id": "lb:2a10b3f3-2ac72420", "unit": 25, "sv": "Jag måste hitta på nånting själv.", "source": "LäSBarT", "nw": 6, "targets": ["nånting/x"], "keys": ["hitta/vb", "jag/x", "måste/vb", "nånting/x", "på/x", "själv/x"], "grammar": ["inf"]}
+{"id": "8s:7b4f761", "unit": 25, "sv": "Fyra partier röstade nej.", "source": "8 Sidor", "nw": 4, "targets": ["rösta/vb"], "keys": ["fyra/nl", "nej/x", "parti/nn", "rösta/vb"], "grammar": ["plur", "v1"]}
+{"id": "lb:2a3d32e5-2a5dea76", "unit": 25, "sv": "Den vill han jämt lyssna på.", "source": "LäSBarT", "nw": 6, "targets": ["jämt/x"], "keys": ["den/x", "han/x", "jämt/x", "lyssna/vb", "på/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:2ac2aa30-2a1f8943", "unit": 25, "sv": "Varför är du med Alva jämt?", "source": "LäSBarT", "nw": 6, "targets": ["jämt/x"], "keys": ["du/x", "jämt/x", "med/x", "vara/vb", "varför/x"], "grammar": []}
+{"id": "8s:7b9966d", "unit": 25, "sv": "Polisen förlorade sitt jobb.", "source": "8 Sidor", "nw": 4, "targets": ["förlora/vb"], "keys": ["förlora/vb", "jobb/nn", "polis/nn", "sig/x"], "grammar": ["def", "poss", "v1"]}
+{"id": "lb:2af3777f-2ad28069", "unit": 25, "sv": "Hon blir jämt arg för ingenting.", "source": "LäSBarT", "nw": 6, "targets": ["jämt/x"], "keys": ["arg/av", "bli/vb", "för/x", "hon/x", "ingenting/x", "jämt/x"], "grammar": []}

@@ -128,3 +128,23 @@
 {"id": "8s:8553765", "unit": 13, "sv": "Hani har två systrar.", "source": "8 Sidor", "nw": 4, "targets": ["syster/nn"], "keys": ["ha/vb", "syster/nn", "två/nl"], "grammar": ["plur"]}
 {"id": "lb:2a2f275e-2abfd6d6", "unit": 13, "sv": "Love svarar inte på det.", "source": "LäSBarT", "nw": 5, "targets": ["svara/vb"], "keys": ["den/x", "inte/x", "på/x", "svara/vb"], "grammar": []}
 {"id": "8s:85618e8", "unit": 13, "sv": "Samma sak gäller människor.", "source": "8 Sidor", "nw": 4, "targets": ["sak/nn"], "keys": ["gälla/vb", "människa/nn", "sak/nn", "samma/x"], "grammar": ["plur"]}
+{"id": "lb:2a39bff2-2a90376a", "unit": 13, "sv": "Jag tänker på allt möjligt.", "source": "LäSBarT", "nw": 5, "targets": ["möjlig/av"], "keys": ["all/x", "jag/x", "möjlig/av", "på/x", "tänka/vb"], "grammar": []}
+{"id": "8s:856273e", "unit": 13, "sv": "De har fria val.", "source": "8 Sidor", "nw": 4, "targets": ["val/nn"], "keys": ["de/x", "fri/av", "ha/vb", "val/nn"], "grammar": ["plur"]}
+{"id": "lb:2a3ce18e-2a73d193", "unit": 13, "sv": "Nu när de är systrar.", "source": "LäSBarT", "nw": 5, "targets": ["syster/nn"], "keys": ["de/x", "nu/x", "när/x", "syster/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:856671f", "unit": 13, "sv": "De kan vinna igen.", "source": "8 Sidor", "nw": 4, "targets": ["vinna/vb"], "keys": ["de/x", "igen/x", "kunna/vb", "vinna/vb"], "grammar": ["inf"]}
+{"id": "lb:2a667b39-2a46ad81", "unit": 13, "sv": "Vad finns det för mat?", "source": "LäSBarT", "nw": 5, "targets": ["mat/nn"], "keys": ["den/x", "finnas/vb", "för/x", "mat/nn", "vad/x"], "grammar": []}
+{"id": "8s:9619cdd", "unit": 13, "sv": "De kan inte sova.", "source": "8 Sidor", "nw": 4, "targets": ["sova/vb"], "keys": ["de/x", "inte/x", "kunna/vb", "sova/vb"], "grammar": ["inf"]}
+{"id": "lb:2ace4f77-2abcd00a", "unit": 13, "sv": "Sofia och Petra är systrar.", "source": "LäSBarT", "nw": 5, "targets": ["syster/nn"], "keys": ["och/x", "syster/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:963034c", "unit": 13, "sv": "Nu vet forskare varför.", "source": "8 Sidor", "nw": 4, "targets": ["forskare/nn"], "keys": ["forskare/nn", "nu/x", "varför/x", "veta/vb"], "grammar": ["plur"]}
+{"id": "lb:2ade279c-2adcc63c", "unit": 13, "sv": "Finns det nån mat kvar?", "source": "LäSBarT", "nw": 5, "targets": ["mat/nn"], "keys": ["den/x", "finnas/vb", "kvar/x", "mat/nn", "någon/x"], "grammar": []}
+{"id": "8s:967ae15", "unit": 13, "sv": "Nu får skolan rätt.", "source": "8 Sidor", "nw": 4, "targets": ["rätt/nn"], "keys": ["få/vb", "nu/x", "rätt/nn", "skola/nn"], "grammar": ["def"]}
+{"id": "lb:32c52acd0-329d5191e", "unit": 13, "sv": "Valet är om två veckor.", "source": "LäSBarT", "nw": 5, "targets": ["val/nn"], "keys": ["om/x", "två/nl", "val/nn", "vara/vb", "vecka/nn"], "grammar": ["def", "plur"]}
+{"id": "8s:9687058", "unit": 13, "sv": "De tänker sova där.", "source": "8 Sidor", "nw": 4, "targets": ["sova/vb"], "keys": ["de/x", "där/x", "sova/vb", "tänka/vb"], "grammar": ["inf"]}
+{"id": "8s:a4512d9", "unit": 13, "sv": "Krisen handlar om ekonomin.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["ekonomi/nn", "handla/vb", "kris/nn", "om/x"], "grammar": ["def"]}
+{"id": "lb:b1377b6b5-b1dd414e0", "unit": 13, "sv": "På det svarar jag ingenting.", "source": "LäSBarT", "nw": 5, "targets": ["svara/vb"], "keys": ["den/x", "ingenting/x", "jag/x", "på/x", "svara/vb"], "grammar": []}
+{"id": "8s:a4ae8db", "unit": 13, "sv": "De har ingen mat.", "source": "8 Sidor", "nw": 4, "targets": ["mat/nn"], "keys": ["de/x", "ha/vb", "ingen/x", "mat/nn"], "grammar": []}
+{"id": "lb:b14be9f65-b1575e638", "unit": 13, "sv": "Kan du inte sova, Tess?", "source": "LäSBarT", "nw": 5, "targets": ["sova/vb"], "keys": ["du/x", "inte/x", "kunna/vb", "sova/vb"], "grammar": ["inf"]}
+{"id": "8s:be09a43", "unit": 13, "sv": "Nu vinner de fotbolls-EM.", "source": "8 Sidor", "nw": 4, "targets": ["vinna/vb"], "keys": ["de/x", "nu/x", "vinna/vb"], "grammar": []}
+{"id": "lb:b19636a3c-b1d8f8f7c", "unit": 13, "sv": "Vad svarar man på det?", "source": "LäSBarT", "nw": 5, "targets": ["svara/vb"], "keys": ["den/x", "man/x", "på/x", "svara/vb", "vad/x"], "grammar": []}
+{"id": "8s:be8da70", "unit": 13, "sv": "Nu är ekonomin fri.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["ekonomi/nn", "fri/av", "nu/x", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b1999a285-b17f10662", "unit": 13, "sv": "Det måste vara helt underbart!", "source": "LäSBarT", "nw": 5, "targets": ["underbar/av"], "keys": ["den/x", "helt/x", "måste/vb", "underbar/av", "vara/vb"], "grammar": ["inf"]}

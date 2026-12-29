@@ -128,3 +128,23 @@
 {"id": "8s:032e244", "unit": 27, "sv": "Den var död.", "source": "8 Sidor", "nw": 3, "targets": ["död/av"], "keys": ["den/x", "död/av", "vara/vb"], "grammar": ["v1"]}
 {"id": "lb:b15f3f3c3-b1c962813", "unit": 27, "sv": "Jag vill inte vara död!", "source": "LäSBarT", "nw": 5, "targets": ["död/av"], "keys": ["död/av", "inte/x", "jag/x", "vara/vb", "vilja/vb"], "grammar": ["inf"]}
 {"id": "8s:0624d1d", "unit": 27, "sv": "Författaren Ulf Nilsson är död.", "source": "8 Sidor", "nw": 5, "targets": ["död/av"], "keys": ["död/av", "författare/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b16e2e043-b1d84d702", "unit": 27, "sv": "Jag ler stolt.", "source": "LäSBarT", "nw": 3, "targets": ["stolt/av"], "keys": ["jag/x", "le/vb", "stolt/av"], "grammar": []}
+{"id": "8s:0653442", "unit": 27, "sv": "Kärleken är spännande.", "source": "8 Sidor", "nw": 3, "targets": ["kärlek/nn"], "keys": ["kärlek/nn", "spännande/av", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:b16e338a7-b16d64062", "unit": 27, "sv": "Allt var svart.", "source": "LäSBarT", "nw": 3, "targets": ["svart/av"], "keys": ["all/x", "svart/av", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:0660f77", "unit": 27, "sv": "Båda är döda.", "source": "8 Sidor", "nw": 3, "targets": ["död/av"], "keys": ["båda/x", "död/av", "vara/vb"], "grammar": []}
+{"id": "lb:b1725ccd2-b1e66077f", "unit": 27, "sv": "Nyfiket vänder jag mig om.", "source": "LäSBarT", "nw": 5, "targets": ["nyfiken/av"], "keys": ["jag/x", "nyfiken/av", "om/x", "vända/vb"], "grammar": ["objpron"]}
+{"id": "8s:0666f39", "unit": 27, "sv": "Vi önskar saker till jul.", "source": "8 Sidor", "nw": 5, "targets": ["önska/vb"], "keys": ["jul/nn", "sak/nn", "till/x", "vi/x", "önska/vb"], "grammar": ["plur"]}
+{"id": "lb:b18ee91d4-b16ceb60a", "unit": 27, "sv": "Han och Ludde trivs tillsammans.", "source": "LäSBarT", "nw": 5, "targets": ["trivas/vb"], "keys": ["han/x", "och/x", "tillsammans/x", "trivas/vb"], "grammar": []}
+{"id": "8s:067f216", "unit": 27, "sv": "Vad betyder den nya sorten?", "source": "8 Sidor", "nw": 5, "targets": ["sort/nn"], "keys": ["betyda/vb", "den/x", "ny/av", "sort/nn", "vad/x"], "grammar": ["adjdef", "def"]}
+{"id": "lb:b1a5ff4d3-b1c4b6430", "unit": 27, "sv": "Han är kärleken!", "source": "LäSBarT", "nw": 3, "targets": ["kärlek/nn"], "keys": ["han/x", "kärlek/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:06d0757", "unit": 27, "sv": "Restauranger har fått stänga tidigt.", "source": "8 Sidor", "nw": 5, "targets": ["tidig/av"], "keys": ["få/vb", "ha/vb", "restaurang/nn", "stänga/vb", "tidig/av"], "grammar": ["inf", "plur", "v1"]}
+{"id": "lb:b1bfa93c7-b1ca93b42", "unit": 27, "sv": "Ditte såg nyfiket på honom.", "source": "LäSBarT", "nw": 5, "targets": ["nyfiken/av"], "keys": ["han/x", "nyfiken/av", "på/x", "se/vb"], "grammar": ["objpron", "v1"]}
+{"id": "8s:0a9c3d6", "unit": 27, "sv": "De två andra är döda.", "source": "8 Sidor", "nw": 5, "targets": ["död/av"], "keys": ["annan/x", "död/av", "en/x", "två/nl", "vara/vb"], "grammar": []}
+{"id": "lb:b1c69e78b-b16ba4a26", "unit": 27, "sv": "Trivs du bra hos mormor?", "source": "LäSBarT", "nw": 5, "targets": ["trivas/vb"], "keys": ["bra/av", "du/x", "hos/x", "mormor/nn", "trivas/vb"], "grammar": []}
+{"id": "8s:132ee00", "unit": 27, "sv": "Jag är stolt över oss.", "source": "8 Sidor", "nw": 5, "targets": ["stolt/av"], "keys": ["jag/x", "stolt/av", "vara/vb", "vi/x", "över/x"], "grammar": ["objpron"]}
+{"id": "lb:b1ca1b462-b1ddf66d3", "unit": 27, "sv": "Han sätter iväg.", "source": "LäSBarT", "nw": 3, "targets": ["iväg/x"], "keys": ["han/x", "iväg/x", "sätta/vb"], "grammar": []}
+{"id": "8s:1353bc0", "unit": 27, "sv": "Sommaren har kommit tidigt där.", "source": "8 Sidor", "nw": 5, "targets": ["tidig/av"], "keys": ["där/x", "ha/vb", "komma/vb", "sommar/nn", "tidig/av"], "grammar": ["def", "v1"]}
+{"id": "lb:b1f146261-b1e5af0e5", "unit": 27, "sv": "Inte en människa syns till.", "source": "LäSBarT", "nw": 5, "targets": ["synas/vb"], "keys": ["en/x", "inte/x", "människa/nn", "synas/vb", "till/x"], "grammar": []}
+{"id": "8s:1368241", "unit": 27, "sv": "Det vill åklagare.", "source": "8 Sidor", "nw": 3, "targets": ["åklagare/nn"], "keys": ["den/x", "vilja/vb", "åklagare/nn"], "grammar": ["plur"]}
+{"id": "lb:b1f286b27-b16a4b2d8", "unit": 27, "sv": "Ingen syns till.", "source": "LäSBarT", "nw": 3, "targets": ["synas/vb"], "keys": ["ingen/x", "synas/vb", "till/x"], "grammar": []}
+{"id": "8s:137aaac", "unit": 27, "sv": "Det är trasiga fönster överallt.", "source": "8 Sidor", "nw": 5, "targets": ["överallt/x"], "keys": ["den/x", "fönster/nn", "trasig/av", "vara/vb", "överallt/x"], "grammar": ["plur"]}

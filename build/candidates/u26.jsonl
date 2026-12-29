@@ -128,3 +128,23 @@
 {"id": "lb:1051e4be-10bb1e9e", "unit": 26, "sv": "Ännu var det bara morgon.", "source": "LäSBarT", "nw": 5, "targets": ["ännu/x"], "keys": ["bara/x", "den/x", "morgon/nn", "vara/vb", "ännu/x"], "grammar": ["v1"]}
 {"id": "8s:1310f35", "unit": 26, "sv": "Nu känns det bara mörkt.", "source": "8 Sidor", "nw": 5, "targets": ["mörk/av"], "keys": ["bara/x", "den/x", "kännas/vb", "mörk/av", "nu/x"], "grammar": []}
 {"id": "lb:106f292a-1054a392", "unit": 26, "sv": "Fotboll var allt för Jalle.", "source": "LäSBarT", "nw": 5, "targets": ["fotboll/nn"], "keys": ["all/x", "fotboll/nn", "för/x", "vara/vb"], "grammar": ["v1"]}
+{"id": "8s:131e6d0", "unit": 26, "sv": "Alla kan träna på det.", "source": "8 Sidor", "nw": 5, "targets": ["träna/vb"], "keys": ["all/x", "den/x", "kunna/vb", "på/x", "träna/vb"], "grammar": ["inf"]}
+{"id": "lb:1081d681-10f68601", "unit": 26, "sv": "Jag ler mot Majas föräldrar.", "source": "LäSBarT", "nw": 5, "targets": ["le/vb"], "keys": ["förälder/nn", "jag/x", "le/vb", "mot/x"], "grammar": ["gen", "plur"]}
+{"id": "lb:1084b9b1-106fa364", "unit": 26, "sv": "Halva stan letar efter dej.", "source": "LäSBarT", "nw": 5, "targets": ["halv/av"], "keys": ["du/x", "efter/x", "halv/av", "leta/vb", "stad/nn"], "grammar": ["adjdef", "def", "objpron"]}
+{"id": "8s:13695e6", "unit": 26, "sv": "De tränar mycket.", "source": "8 Sidor", "nw": 3, "targets": ["träna/vb"], "keys": ["de/x", "mycket/x", "träna/vb"], "grammar": []}
+{"id": "8s:13995c3", "unit": 26, "sv": "Vill du leka?", "source": "8 Sidor", "nw": 3, "targets": ["leka/vb"], "keys": ["du/x", "leka/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:13c30f0", "unit": 26, "sv": "Nu är han tio månader.", "source": "8 Sidor", "nw": 5, "targets": ["månad/nn"], "keys": ["han/x", "månad/nn", "nu/x", "tio/nl", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:10b12cb6-107fde6e", "unit": 26, "sv": "Hon låter orolig.", "source": "LäSBarT", "nw": 3, "targets": ["orolig/av"], "keys": ["hon/x", "låta/vb", "orolig/av"], "grammar": []}
+{"id": "8s:1617fa3", "unit": 26, "sv": "Människor blir rädda och oroliga.", "source": "8 Sidor", "nw": 5, "targets": ["orolig/av"], "keys": ["bli/vb", "människa/nn", "och/x", "orolig/av", "rädd/av"], "grammar": ["plur"]}
+{"id": "lb:10c54247-10505d6c", "unit": 26, "sv": "Alla tre ser oroliga ut.", "source": "LäSBarT", "nw": 5, "targets": ["orolig/av"], "keys": ["all/x", "orolig/av", "se/vb", "tre/nl", "ut/x"], "grammar": ["adjdef"]}
+{"id": "8s:165ef4b", "unit": 26, "sv": "Många är oroliga för det.", "source": "8 Sidor", "nw": 5, "targets": ["orolig/av"], "keys": ["den/x", "för/x", "mången/x", "orolig/av", "vara/vb"], "grammar": []}
+{"id": "8s:167892d", "unit": 26, "sv": "Sverige är mörkt.", "source": "8 Sidor", "nw": 3, "targets": ["mörk/av"], "keys": ["mörk/av", "vara/vb"], "grammar": []}
+{"id": "lb:150edeb2-1566bd9c", "unit": 26, "sv": "Stefan tvekade inte en sekund.", "source": "LäSBarT", "nw": 5, "targets": ["sekund/nn"], "keys": ["en/x", "inte/x", "sekund/nn", "tveka/vb"], "grammar": ["v1"]}
+{"id": "8s:169723d", "unit": 26, "sv": "Människor är oroliga.", "source": "8 Sidor", "nw": 3, "targets": ["orolig/av"], "keys": ["människa/nn", "orolig/av", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:1515d12d-15f288a0", "unit": 26, "sv": "Marko slutade le.", "source": "LäSBarT", "nw": 3, "targets": ["le/vb"], "keys": ["le/vb", "sluta/vb"], "grammar": ["inf", "v1"]}
+{"id": "8s:16bc649", "unit": 26, "sv": "Vad är de oroliga för?", "source": "8 Sidor", "nw": 5, "targets": ["orolig/av"], "keys": ["en/x", "för/x", "orolig/av", "vad/x", "vara/vb"], "grammar": []}
+{"id": "lb:1549fa6c-1563efcf", "unit": 26, "sv": "De pratade en lång stund.", "source": "LäSBarT", "nw": 5, "targets": ["stund/nn"], "keys": ["de/x", "en/x", "lång/av", "prata/vb", "stund/nn"], "grammar": ["v1"]}
+{"id": "lb:15b4bf0f-15f253b2", "unit": 26, "sv": "Det blev tyst en stund.", "source": "LäSBarT", "nw": 5, "targets": ["stund/nn"], "keys": ["bli/vb", "den/x", "en/x", "stund/nn", "tyst/av"], "grammar": ["v1"]}
+{"id": "8s:3e2f298", "unit": 26, "sv": "Frankrikes lag tränar för EM.", "source": "8 Sidor", "nw": 5, "targets": ["träna/vb"], "keys": ["för/x", "lag/nn", "träna/vb"], "grammar": ["gen"]}
+{"id": "8s:3ed607f", "unit": 26, "sv": "Människor är oroliga och rädda.", "source": "8 Sidor", "nw": 5, "targets": ["orolig/av"], "keys": ["människa/nn", "och/x", "orolig/av", "rädd/av", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:47cd4ef", "unit": 26, "sv": "Zlatan Ibrahimovic tränar fotboll igen.", "source": "8 Sidor", "nw": 5, "targets": ["fotboll/nn", "träna/vb"], "keys": ["fotboll/nn", "igen/x", "träna/vb"], "grammar": []}

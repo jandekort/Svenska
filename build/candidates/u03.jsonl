@@ -128,3 +128,23 @@
 {"id": "lb:b172b52c2-b19f1e5d1", "unit": 3, "sv": "Var är hon?", "source": "LäSBarT", "nw": 3, "targets": ["var/x"], "keys": ["hon/x", "var/x", "vara/vb"], "grammar": []}
 {"id": "lb:b1a09aaf4-b1770c315", "unit": 3, "sv": "Är Malte kvar?", "source": "LäSBarT", "nw": 3, "targets": ["kvar/x"], "keys": ["kvar/x", "vara/vb"], "grammar": []}
 {"id": "lb:b1aaf8127-b157b712a", "unit": 3, "sv": "Han fattar ingenting.", "source": "LäSBarT", "nw": 3, "targets": ["fatta/vb", "ingenting/x"], "keys": ["fatta/vb", "han/x", "ingenting/x"], "grammar": []}
+{"id": "lb:b1b2b23fc-b157897f5", "unit": 3, "sv": "Fattar du ingenting?", "source": "LäSBarT", "nw": 3, "targets": ["fatta/vb", "ingenting/x"], "keys": ["du/x", "fatta/vb", "ingenting/x"], "grammar": []}
+{"id": "lb:b1b7c45c2-b1edf0c12", "unit": 3, "sv": "Fattar du det?", "source": "LäSBarT", "nw": 3, "targets": ["fatta/vb"], "keys": ["den/x", "du/x", "fatta/vb"], "grammar": []}
+{"id": "lb:b1c4e92fc-b15dbedd9", "unit": 3, "sv": "Hon måste ut.", "source": "LäSBarT", "nw": 3, "targets": ["måste/vb", "ut/x"], "keys": ["hon/x", "måste/vb", "ut/x"], "grammar": []}
+{"id": "lb:b1dfc360e-b1b8f1977", "unit": 3, "sv": "Vad heter den?", "source": "LäSBarT", "nw": 3, "targets": ["heta/vb", "vad/x"], "keys": ["den/x", "heta/vb", "vad/x"], "grammar": []}
+{"id": "8s:3e18889", "unit": 3, "sv": "Det är ju ingenting.", "source": "8 Sidor", "nw": 4, "targets": ["ingenting/x"], "keys": ["den/x", "ingenting/x", "ju/x", "vara/vb"], "grammar": []}
+{"id": "lb:b1eda97c7-b105ad27b", "unit": 3, "sv": "Du vet ingenting.", "source": "LäSBarT", "nw": 3, "targets": ["ingenting/x"], "keys": ["du/x", "ingenting/x", "veta/vb"], "grammar": []}
+{"id": "lb:b1f8eeeca-b16f6bbea", "unit": 3, "sv": "Vi måste tillbaka!", "source": "LäSBarT", "nw": 3, "targets": ["måste/vb"], "keys": ["måste/vb", "tillbaka/x", "vi/x"], "grammar": []}
+{"id": "8s:3ebdb15", "unit": 3, "sv": "Nu är det klart.", "source": "8 Sidor", "nw": 4, "targets": ["nu/x"], "keys": ["den/x", "klar/av", "nu/x", "vara/vb"], "grammar": []}
+{"id": "lb:b1f948666-b1a55e437", "unit": 3, "sv": "Alice heter hon.", "source": "LäSBarT", "nw": 3, "targets": ["heta/vb"], "keys": ["heta/vb", "hon/x"], "grammar": []}
+{"id": "lb:100a624c-104aaeb7", "unit": 3, "sv": "Är ni?", "source": "LäSBarT", "nw": 2, "targets": ["ni/x"], "keys": ["ni/x", "vara/vb"], "grammar": []}
+{"id": "8s:47f974e", "unit": 3, "sv": "Bo Metz heter han.", "source": "8 Sidor", "nw": 4, "targets": ["heta/vb"], "keys": ["han/x", "heta/vb"], "grammar": []}
+{"id": "lb:1015ebae-10aed84b", "unit": 3, "sv": "Vad tänker du på?", "source": "LäSBarT", "nw": 4, "targets": ["vad/x"], "keys": ["du/x", "på/x", "tänka/vb", "vad/x"], "grammar": []}
+{"id": "8s:4c1032f", "unit": 3, "sv": "Jag heter Theresa Fidalgo.", "source": "8 Sidor", "nw": 4, "targets": ["heta/vb"], "keys": ["heta/vb", "jag/x"], "grammar": []}
+{"id": "lb:101ed414-105d06ee", "unit": 3, "sv": "Vad gör du här?", "source": "LäSBarT", "nw": 4, "targets": ["vad/x"], "keys": ["du/x", "göra/vb", "här/x", "vad/x"], "grammar": []}
+{"id": "8s:4c18785", "unit": 3, "sv": "Nu är det Halloween.", "source": "8 Sidor", "nw": 4, "targets": ["nu/x"], "keys": ["den/x", "nu/x", "vara/vb"], "grammar": []}
+{"id": "lb:10304f3b-10474f7f", "unit": 3, "sv": "Det bara måste han.", "source": "LäSBarT", "nw": 4, "targets": ["måste/vb"], "keys": ["bara/x", "den/x", "han/x", "måste/vb"], "grammar": []}
+{"id": "8s:4c9757d", "unit": 3, "sv": "Nu är han tillbaka.", "source": "8 Sidor", "nw": 4, "targets": ["nu/x"], "keys": ["han/x", "nu/x", "tillbaka/x", "vara/vb"], "grammar": []}
+{"id": "lb:1052077c-103f0bcc", "unit": 3, "sv": "Vad gör han här?", "source": "LäSBarT", "nw": 4, "targets": ["vad/x"], "keys": ["göra/vb", "han/x", "här/x", "vad/x"], "grammar": []}
+{"id": "lb:105335a3-10b53d43", "unit": 3, "sv": "Ska ni med tillbaka?", "source": "LäSBarT", "nw": 4, "targets": ["ni/x"], "keys": ["med/x", "ni/x", "skola/vb", "tillbaka/x"], "grammar": []}
+{"id": "lb:10762500-10741447", "unit": 3, "sv": "Fattar ni?", "source": "LäSBarT", "nw": 2, "targets": ["fatta/vb", "ni/x"], "keys": ["fatta/vb", "ni/x"], "grammar": []}

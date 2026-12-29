@@ -128,3 +128,23 @@
 {"id": "8s:96be00c", "unit": 15, "sv": "Det kan bli krig.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["bli/vb", "den/x", "krig/nn", "kunna/vb"], "grammar": ["inf"]}
 {"id": "lb:b10255016-b18fdc098", "unit": 15, "sv": "Jag måste skriva till Annika.", "source": "LäSBarT", "nw": 5, "targets": ["skriva/vb"], "keys": ["jag/x", "måste/vb", "skriva/vb", "till/x"], "grammar": ["inf"]}
 {"id": "lb:b10a01c11-b188c7a30", "unit": 15, "sv": "Har du nåt vatten kvar?", "source": "LäSBarT", "nw": 5, "targets": ["vatten/nn"], "keys": ["du/x", "ha/vb", "kvar/x", "någon/x", "vatten/nn"], "grammar": ["plur"]}
+{"id": "lb:b150bc0d3-b1939a17f", "unit": 15, "sv": "Vad roligt vi ska ha.", "source": "LäSBarT", "nw": 5, "targets": ["rolig/av"], "keys": ["ha/vb", "rolig/av", "skola/vb", "vad/x", "vi/x"], "grammar": ["inf"]}
+{"id": "8s:96e3324", "unit": 15, "sv": "Där är det krig.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["den/x", "där/x", "krig/nn", "vara/vb"], "grammar": []}
+{"id": "lb:b195a275b-b1d191bde", "unit": 15, "sv": "Har vi något vatten kvar?", "source": "LäSBarT", "nw": 5, "targets": ["vatten/nn"], "keys": ["ha/vb", "kvar/x", "någon/x", "vatten/nn", "vi/x"], "grammar": ["plur"]}
+{"id": "lb:b1bac500e-b17375af1", "unit": 15, "sv": "Den kan gå på vattnet.", "source": "LäSBarT", "nw": 5, "targets": ["vatten/nn"], "keys": ["den/x", "gå/vb", "kunna/vb", "på/x", "vatten/nn"], "grammar": ["def", "inf"]}
+{"id": "8s:be57101", "unit": 15, "sv": "Kriget om Bagdad fortsätter.", "source": "8 Sidor", "nw": 4, "targets": ["krig/nn"], "keys": ["fortsätta/vb", "krig/nn", "om/x"], "grammar": ["def"]}
+{"id": "lb:b1d775cea-b1fee808a", "unit": 15, "sv": "Hur känns det för dig?", "source": "LäSBarT", "nw": 5, "targets": ["kännas/vb"], "keys": ["den/x", "du/x", "för/x", "hur/x", "kännas/vb"], "grammar": ["objpron"]}
+{"id": "8s:c4811c3", "unit": 15, "sv": "Är det för mycket?", "source": "8 Sidor", "nw": 4, "targets": ["mycken/x"], "keys": ["den/x", "för/x", "mycken/x", "vara/vb"], "grammar": []}
+{"id": "8s:cc7d539", "unit": 15, "sv": "Människor blir utan vatten.", "source": "8 Sidor", "nw": 4, "targets": ["vatten/nn"], "keys": ["bli/vb", "människa/nn", "utan/x", "vatten/nn"], "grammar": ["plur"]}
+{"id": "8s:f01a4b6", "unit": 15, "sv": "Mannen är lik Gaddafi.", "source": "8 Sidor", "nw": 4, "targets": ["lik/av"], "keys": ["lik/av", "man/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "lb:10a3c1a6-10a4f1f9", "unit": 15, "sv": "Att jag tycker det är kul?", "source": "LäSBarT", "nw": 6, "targets": ["kul/av"], "keys": ["att/x", "den/x", "jag/x", "kul/av", "tycka/vb", "vara/vb"], "grammar": []}
+{"id": "8s:f0e30a8", "unit": 15, "sv": "Det ska bli kul.", "source": "8 Sidor", "nw": 4, "targets": ["kul/av"], "keys": ["bli/vb", "den/x", "kul/av", "skola/vb"], "grammar": ["inf"]}
+{"id": "lb:10b24617-102e5b2e", "unit": 15, "sv": "Efter ett tag fortsätter Maja berätta.", "source": "LäSBarT", "nw": 6, "targets": ["berätta/vb"], "keys": ["berätta/vb", "efter/x", "en/x", "fortsätta/vb", "tag/nn"], "grammar": ["inf", "plur"]}
+{"id": "8s:f9306b0", "unit": 15, "sv": "Hon vill bara skriva.", "source": "8 Sidor", "nw": 4, "targets": ["skriva/vb"], "keys": ["bara/x", "hon/x", "skriva/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:f98334b", "unit": 15, "sv": "De ligger utanför Afrika.", "source": "8 Sidor", "nw": 4, "targets": ["utanför/x"], "keys": ["de/x", "ligga/vb", "utanför/x"], "grammar": []}
+{"id": "lb:10dba79f-10b78782", "unit": 15, "sv": "Jag har ju inget att berätta.", "source": "LäSBarT", "nw": 6, "targets": ["berätta/vb"], "keys": ["att/x", "berätta/vb", "ha/vb", "ingen/x", "jag/x", "ju/x"], "grammar": ["inf"]}
+{"id": "8s:f990311", "unit": 15, "sv": "Fler och fler dör.", "source": "8 Sidor", "nw": 4, "targets": ["dö/vb"], "keys": ["dö/vb", "mången/x", "och/x"], "grammar": []}
+{"id": "lb:2a01d5fd-2a95a12b", "unit": 15, "sv": "Love berättar för mamma om Marie-Louise.", "source": "LäSBarT", "nw": 6, "targets": ["berätta/vb"], "keys": ["berätta/vb", "för/x", "mamma/nn", "om/x"], "grammar": []}
+{"id": "8s:f9b7d20", "unit": 15, "sv": "Fabriken ligger utanför Stockholm.", "source": "8 Sidor", "nw": 4, "targets": ["utanför/x"], "keys": ["fabrik/nn", "ligga/vb", "utanför/x"], "grammar": ["def"]}
+{"id": "lb:2a1b265c-2a626254", "unit": 15, "sv": "Det blir för mycket för Love.", "source": "LäSBarT", "nw": 6, "targets": ["mycken/x"], "keys": ["bli/vb", "den/x", "för/x", "mycken/x"], "grammar": []}
+{"id": "lb:2a463050-2a252a1a", "unit": 15, "sv": "Nu ska han in och äta.", "source": "LäSBarT", "nw": 6, "targets": ["äta/vb"], "keys": ["han/x", "in/x", "nu/x", "och/x", "skola/vb", "äta/vb"], "grammar": ["inf"]}

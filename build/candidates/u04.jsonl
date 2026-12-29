@@ -128,3 +128,23 @@
 {"id": "8s:0a6d506", "unit": 4, "sv": "De vill vara först.", "source": "8 Sidor", "nw": 4, "targets": ["först/x", "inf"], "keys": ["de/x", "först/x", "vara/vb", "vilja/vb"], "grammar": ["inf"]}
 {"id": "8s:0a6e8dd", "unit": 4, "sv": "Vad ska Sverige göra?", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["göra/vb", "skola/vb", "vad/x"], "grammar": ["inf"]}
 {"id": "lb:10aca7ca-1011eb28", "unit": 4, "sv": "Lisa börjar.", "source": "LäSBarT", "nw": 2, "targets": ["börja/vb"], "keys": ["börja/vb"], "grammar": []}
+{"id": "lb:10b9410d-101f913e", "unit": 4, "sv": "Jag ska göra det!", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["den/x", "göra/vb", "jag/x", "skola/vb"], "grammar": ["inf"]}
+{"id": "8s:0a92c07", "unit": 4, "sv": "Vad kan Sverige göra?", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["göra/vb", "kunna/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "lb:10c4ac20-10ce25d8", "unit": 4, "sv": "Vad ska jag göra?", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["göra/vb", "jag/x", "skola/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "8s:0a9883f", "unit": 4, "sv": "Alla måste vara med.", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["all/x", "med/x", "måste/vb", "vara/vb"], "grammar": ["inf"]}
+{"id": "lb:10c90919-10637b35", "unit": 4, "sv": "Kan ni komma över?", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["komma/vb", "kunna/vb", "ni/x", "över/x"], "grammar": ["inf"]}
+{"id": "8s:0a9b9e0", "unit": 4, "sv": "Jag vill inte sluta.", "source": "8 Sidor", "nw": 4, "targets": ["inf", "sluta/vb"], "keys": ["inte/x", "jag/x", "sluta/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:10d03579-1024f289", "unit": 4, "sv": "Barcelona måste vara med.", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["med/x", "måste/vb", "vara/vb"], "grammar": ["inf"]}
+{"id": "lb:10d77d84-10665be0", "unit": 4, "sv": "Emil vill följa med.", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["följa/vb", "med/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:0adf32e", "unit": 4, "sv": "De ska möta Kanada.", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["de/x", "möta/vb", "skola/vb"], "grammar": ["inf"]}
+{"id": "lb:10e14b23-104739e5", "unit": 4, "sv": "Vad ska jag säga?", "source": "LäSBarT", "nw": 4, "targets": ["inf", "säga/vb"], "keys": ["jag/x", "skola/vb", "säga/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "8s:13215e5", "unit": 4, "sv": "Det får vi se.", "source": "8 Sidor", "nw": 4, "targets": ["inf", "se/vb"], "keys": ["den/x", "få/vb", "se/vb", "vi/x"], "grammar": ["inf"]}
+{"id": "lb:10e1e8c0-100ef692", "unit": 4, "sv": "Jenny är också med.", "source": "LäSBarT", "nw": 4, "targets": ["också/x"], "keys": ["med/x", "också/x", "vara/vb"], "grammar": []}
+{"id": "8s:134f611", "unit": 4, "sv": "Hon vill hjälpa Ukraina.", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["hjälpa/vb", "hon/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:10ef58a6-108e7633", "unit": 4, "sv": "Jag lovar!", "source": "LäSBarT", "nw": 2, "targets": ["lova/vb"], "keys": ["jag/x", "lova/vb"], "grammar": []}
+{"id": "lb:1536a5f7-15192cf9", "unit": 4, "sv": "Det kan ligga kvar.", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["den/x", "kunna/vb", "kvar/x", "ligga/vb"], "grammar": ["inf"]}
+{"id": "8s:13850ae", "unit": 4, "sv": "Den fortsätter.", "source": "8 Sidor", "nw": 2, "targets": ["fortsätta/vb"], "keys": ["den/x", "fortsätta/vb"], "grammar": []}
+{"id": "lb:157a36d4-1591cd9c", "unit": 4, "sv": "Vem kan det vara?", "source": "LäSBarT", "nw": 4, "targets": ["inf"], "keys": ["den/x", "kunna/vb", "vara/vb", "vem/x"], "grammar": ["inf"]}
+{"id": "8s:13ac23e", "unit": 4, "sv": "Det vill alla veta.", "source": "8 Sidor", "nw": 4, "targets": ["inf"], "keys": ["all/x", "den/x", "veta/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:165bb08", "unit": 4, "sv": "Det är inte svårt.", "source": "8 Sidor", "nw": 4, "targets": ["svår/av"], "keys": ["den/x", "inte/x", "svår/av", "vara/vb"], "grammar": []}
+{"id": "lb:2a174051-2a9acb8a", "unit": 4, "sv": "Vad blir det då?", "source": "LäSBarT", "nw": 4, "targets": ["bli/vb"], "keys": ["bli/vb", "den/x", "då/x", "vad/x"], "grammar": []}

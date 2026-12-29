@@ -128,3 +128,23 @@
 {"id": "lb:10210643-10782bf9", "unit": 7, "sv": "Lisa hjälper mig upp.", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["hjälpa/vb", "jag/x", "upp/x"], "grammar": ["objpron"]}
 {"id": "8s:13bf564", "unit": 7, "sv": "Många kommer att titta.", "source": "8 Sidor", "nw": 4, "targets": ["titta/vb"], "keys": ["att/x", "komma/vb", "mången/x", "titta/vb"], "grammar": ["inf"]}
 {"id": "lb:1027a929-1007210a", "unit": 7, "sv": "Dom är snart här.", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["de/x", "här/x", "snart/x", "vara/vb"], "grammar": ["objpron"]}
+{"id": "8s:16369fc", "unit": 7, "sv": "Andra klarar inte det.", "source": "8 Sidor", "nw": 4, "targets": ["klara/vb"], "keys": ["annan/x", "den/x", "inte/x", "klara/vb"], "grammar": []}
+{"id": "lb:10406ff8-10df9eaa", "unit": 7, "sv": "Alla tittar på dem.", "source": "LäSBarT", "nw": 4, "targets": ["objpron", "titta/vb"], "keys": ["all/x", "de/x", "på/x", "titta/vb"], "grammar": ["objpron"]}
+{"id": "lb:10423df8-1088beb1", "unit": 7, "sv": "Jag klarar det inte.", "source": "LäSBarT", "nw": 4, "targets": ["klara/vb"], "keys": ["den/x", "inte/x", "jag/x", "klara/vb"], "grammar": []}
+{"id": "8s:3e3d375", "unit": 7, "sv": "John Guidetti vill spela.", "source": "8 Sidor", "nw": 4, "targets": ["spela/vb"], "keys": ["spela/vb", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:10483ce2-1000a336", "unit": 7, "sv": "Nu har vi honom!", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["ha/vb", "han/x", "nu/x", "vi/x"], "grammar": ["objpron"]}
+{"id": "lb:1052dda8-10643c25", "unit": 7, "sv": "Kommer du och tittar?", "source": "LäSBarT", "nw": 4, "targets": ["titta/vb"], "keys": ["du/x", "komma/vb", "och/x", "titta/vb"], "grammar": []}
+{"id": "8s:464bc6f", "unit": 7, "sv": "Anders Svensson spelar inte.", "source": "8 Sidor", "nw": 4, "targets": ["spela/vb"], "keys": ["inte/x", "spela/vb"], "grammar": []}
+{"id": "lb:107048ac-10a33757", "unit": 7, "sv": "Jag tittar och tittar.", "source": "LäSBarT", "nw": 4, "targets": ["titta/vb"], "keys": ["jag/x", "och/x", "titta/vb"], "grammar": []}
+{"id": "8s:72a8f4f", "unit": 7, "sv": "DO håller med henne.", "source": "8 Sidor", "nw": 4, "targets": ["objpron"], "keys": ["hon/x", "hålla/vb", "med/x"], "grammar": ["objpron"]}
+{"id": "lb:1075fafd-10509f6e", "unit": 7, "sv": "De tittar på mig.", "source": "LäSBarT", "nw": 4, "targets": ["objpron", "titta/vb"], "keys": ["de/x", "jag/x", "på/x", "titta/vb"], "grammar": ["objpron"]}
+{"id": "8s:7b13df0", "unit": 7, "sv": "Han pratar med dem.", "source": "8 Sidor", "nw": 4, "targets": ["objpron"], "keys": ["de/x", "han/x", "med/x", "prata/vb"], "grammar": ["objpron"]}
+{"id": "lb:1082eaad-10d81adf", "unit": 7, "sv": "Jag tittar på Jenny.", "source": "LäSBarT", "nw": 4, "targets": ["titta/vb"], "keys": ["jag/x", "på/x", "titta/vb"], "grammar": []}
+{"id": "lb:108cec8a-10558a82", "unit": 7, "sv": "Hon förstår mig inte.", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["förstå/vb", "hon/x", "inte/x", "jag/x"], "grammar": ["objpron"]}
+{"id": "8s:7b44c28", "unit": 7, "sv": "Det går på sommaren.", "source": "8 Sidor", "nw": 4, "targets": ["sommar/nn"], "keys": ["den/x", "gå/vb", "på/x", "sommar/nn"], "grammar": ["def"]}
+{"id": "lb:109270ff-10cf8050", "unit": 7, "sv": "Alla tittar på mig.", "source": "LäSBarT", "nw": 4, "targets": ["objpron", "titta/vb"], "keys": ["all/x", "jag/x", "på/x", "titta/vb"], "grammar": ["objpron"]}
+{"id": "8s:7b46214", "unit": 7, "sv": "Vad vill den mig?", "source": "8 Sidor", "nw": 4, "targets": ["objpron"], "keys": ["den/x", "jag/x", "vad/x", "vilja/vb"], "grammar": ["objpron"]}
+{"id": "lb:10a05221-10b0f160", "unit": 7, "sv": "Känner du honom bra?", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["bra/av", "du/x", "han/x", "känna/vb"], "grammar": ["objpron"]}
+{"id": "lb:10a6318a-1041ba9a", "unit": 7, "sv": "Milo känner igen dem.", "source": "LäSBarT", "nw": 4, "targets": ["objpron"], "keys": ["de/x", "igen/x", "känna/vb"], "grammar": ["objpron"]}
+{"id": "lb:10a7247d-10ddfdc2", "unit": 7, "sv": "Vi tittar på varandra.", "source": "LäSBarT", "nw": 4, "targets": ["titta/vb"], "keys": ["på/x", "titta/vb", "varandra/x", "vi/x"], "grammar": []}
+{"id": "lb:10afe889-105f51a3", "unit": 7, "sv": "Vi ska bara titta.", "source": "LäSBarT", "nw": 4, "targets": ["titta/vb"], "keys": ["bara/x", "skola/vb", "titta/vb", "vi/x"], "grammar": ["inf"]}

@@ -128,3 +128,23 @@
 {"id": "8s:0381c54", "unit": 11, "sv": "De jobbar för honom.", "source": "8 Sidor", "nw": 4, "targets": ["jobba/vb"], "keys": ["de/x", "för/x", "han/x", "jobba/vb"], "grammar": ["objpron"]}
 {"id": "lb:b1ea943fb-b1cdca26b", "unit": 11, "sv": "Honom känner ju mormor.", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["han/x", "ju/x", "känna/vb", "mormor/nn"], "grammar": ["objpron"]}
 {"id": "8s:03c558b", "unit": 11, "sv": "ICE jobbar med det.", "source": "8 Sidor", "nw": 4, "targets": ["jobba/vb"], "keys": ["den/x", "jobba/vb", "med/x"], "grammar": []}
+{"id": "lb:b1f7f150e-b1c325a35", "unit": 11, "sv": "Vi går nu, mormor!", "source": "LäSBarT", "nw": 4, "targets": ["mormor/nn"], "keys": ["gå/vb", "mormor/nn", "nu/x", "vi/x"], "grammar": []}
+{"id": "8s:03d2016", "unit": 11, "sv": "Han är tre år.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["han/x", "tre/nl", "vara/vb", "år/nn"], "grammar": ["plur"]}
+{"id": "lb:104a752f-10a3ad4e", "unit": 11, "sv": "Pappa ska till Storgård imorgon.", "source": "LäSBarT", "nw": 5, "targets": ["pappa/nn"], "keys": ["imorgon/x", "pappa/nn", "skola/vb", "till/x"], "grammar": []}
+{"id": "8s:03fc726", "unit": 11, "sv": "Är vi inte människor?", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["inte/x", "människa/nn", "vara/vb", "vi/x"], "grammar": ["plur"]}
+{"id": "lb:10a7e3aa-10207a2e", "unit": 11, "sv": "Mamma och Rina håller ihop.", "source": "LäSBarT", "nw": 5, "targets": ["mamma/nn"], "keys": ["hålla/vb", "ihop/x", "mamma/nn", "och/x"], "grammar": []}
+{"id": "8s:06059f2", "unit": 11, "sv": "Alla kvinnor är inne.", "source": "8 Sidor", "nw": 4, "targets": ["kvinna/nn", "plur"], "keys": ["all/x", "inne/x", "kvinna/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:10c2c918-10b70c87", "unit": 11, "sv": "Harry har ju inga vänner.", "source": "LäSBarT", "nw": 5, "targets": ["plur"], "keys": ["ha/vb", "ingen/x", "ju/x", "vän/nn"], "grammar": ["plur"]}
+{"id": "8s:0645c11", "unit": 11, "sv": "Alla andra är män.", "source": "8 Sidor", "nw": 4, "targets": ["man/nn", "plur"], "keys": ["all/x", "annan/x", "man/nn", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:10ef6315-101f1927", "unit": 11, "sv": "Det gör vi nästa år.", "source": "LäSBarT", "nw": 5, "targets": ["plur"], "keys": ["den/x", "göra/vb", "nästa/av", "vi/x", "år/nn"], "grammar": ["plur"]}
+{"id": "8s:0689874", "unit": 11, "sv": "Hon jobbar på Voksenåsen.", "source": "8 Sidor", "nw": 4, "targets": ["jobba/vb"], "keys": ["hon/x", "jobba/vb", "på/x"], "grammar": []}
+{"id": "8s:069763d", "unit": 11, "sv": "De är på fredagar.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["de/x", "fredag/nn", "på/x", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:2a85b293-2ab33411", "unit": 11, "sv": "Det står ett namn där.", "source": "LäSBarT", "nw": 5, "targets": ["plur"], "keys": ["den/x", "där/x", "en/x", "namn/nn", "stå/vb"], "grammar": ["plur"]}
+{"id": "8s:06de0ba", "unit": 11, "sv": "Mannen är från Danmark.", "source": "8 Sidor", "nw": 4, "targets": ["man/nn"], "keys": ["från/x", "man/nn", "vara/vb"], "grammar": ["def"]}
+{"id": "8s:06ee3b8", "unit": 11, "sv": "Människor gör också det.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["den/x", "göra/vb", "människa/nn", "också/x"], "grammar": ["plur"]}
+{"id": "lb:2ab788f0-2afbd9a9", "unit": 11, "sv": "Alla andra barn är ute.", "source": "LäSBarT", "nw": 5, "targets": ["barn/nn", "plur"], "keys": ["all/x", "annan/x", "barn/nn", "ute/x", "vara/vb"], "grammar": ["plur"]}
+{"id": "lb:2ae9c154-2a201cc3", "unit": 11, "sv": "Ni brukar ju vara kompisar.", "source": "LäSBarT", "nw": 5, "targets": ["plur"], "keys": ["bruka/vb", "ju/x", "kompis/nn", "ni/x", "vara/vb"], "grammar": ["inf", "plur"]}
+{"id": "lb:2aee6304-2a620832", "unit": 11, "sv": "Mamma och pappa säger det.", "source": "LäSBarT", "nw": 5, "targets": ["mamma/nn", "pappa/nn"], "keys": ["den/x", "mamma/nn", "och/x", "pappa/nn", "säga/vb"], "grammar": []}
+{"id": "8s:0a3df05", "unit": 11, "sv": "Människor måste vara hemma.", "source": "8 Sidor", "nw": 4, "targets": ["plur"], "keys": ["hemma/x", "människa/nn", "måste/vb", "vara/vb"], "grammar": ["inf", "plur"]}
+{"id": "lb:2af616e7-2afc4d02", "unit": 11, "sv": "Där står Martin och mamma.", "source": "LäSBarT", "nw": 5, "targets": ["mamma/nn"], "keys": ["där/x", "mamma/nn", "och/x", "stå/vb"], "grammar": []}
+{"id": "8s:0a44e6a", "unit": 11, "sv": "Hon arbetar på Hundstallet.", "source": "8 Sidor", "nw": 4, "targets": ["arbeta/vb"], "keys": ["arbeta/vb", "hon/x", "på/x"], "grammar": []}

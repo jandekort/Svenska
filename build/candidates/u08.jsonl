@@ -128,3 +128,23 @@
 {"id": "lb:2a5b6147-2a8a956b", "unit": 8, "sv": "Inez kan inte somna om.", "source": "LäSBarT", "nw": 5, "targets": ["somna/vb"], "keys": ["inte/x", "kunna/vb", "om/x", "somna/vb"], "grammar": ["inf"]}
 {"id": "8s:f94cbbb", "unit": 8, "sv": "Det är helt okej.", "source": "8 Sidor", "nw": 4, "targets": ["hel/av"], "keys": ["den/x", "hel/av", "okej/av", "vara/vb"], "grammar": []}
 {"id": "lb:2a937030-2ae7acc4", "unit": 8, "sv": "Hur gammal är du nu?", "source": "LäSBarT", "nw": 5, "targets": ["gammal/av"], "keys": ["du/x", "gammal/av", "hur/x", "nu/x", "vara/vb"], "grammar": []}
+{"id": "8s:0377c2f", "unit": 8, "sv": "På söndag är VM slut.", "source": "8 Sidor", "nw": 5, "targets": ["slut/av", "söndag/nn"], "keys": ["på/x", "slut/av", "söndag/nn", "vara/vb"], "grammar": []}
+{"id": "8s:03d57da", "unit": 8, "sv": "Jag säger hej till dig.", "source": "8 Sidor", "nw": 5, "targets": ["hej/x"], "keys": ["du/x", "hej/x", "jag/x", "säga/vb", "till/x"], "grammar": ["objpron"]}
+{"id": "lb:3241131ab-32c793800", "unit": 8, "sv": "Lagen möts igen på torsdag.", "source": "LäSBarT", "nw": 5, "targets": ["lag/nn", "mötas/vb", "torsdag/nn"], "keys": ["igen/x", "lag/nn", "mötas/vb", "på/x", "torsdag/nn"], "grammar": ["def"]}
+{"id": "8s:0662a0a", "unit": 8, "sv": "Frankrike är ett bra lag.", "source": "8 Sidor", "nw": 5, "targets": ["lag/nn"], "keys": ["bra/av", "en/x", "lag/nn", "vara/vb"], "grammar": []}
+{"id": "8s:06737d6", "unit": 8, "sv": "Vi ska älska och skratta.", "source": "8 Sidor", "nw": 5, "targets": ["skratta/vb"], "keys": ["och/x", "skola/vb", "skratta/vb", "vi/x", "älska/vb"], "grammar": ["inf"]}
+{"id": "lb:329307000-32ff2f58e", "unit": 8, "sv": "Lagen möts igen på lördag.", "source": "LäSBarT", "nw": 5, "targets": ["lag/nn", "mötas/vb"], "keys": ["igen/x", "lag/nn", "lördag/nn", "mötas/vb", "på/x"], "grammar": ["def"]}
+{"id": "8s:06a956f", "unit": 8, "sv": "De kan komma med förslag.", "source": "8 Sidor", "nw": 5, "targets": ["förslag/nn"], "keys": ["de/x", "förslag/nn", "komma/vb", "kunna/vb", "med/x"], "grammar": ["inf"]}
+{"id": "8s:06aac23", "unit": 8, "sv": "Det gör de på torsdag.", "source": "8 Sidor", "nw": 5, "targets": ["torsdag/nn"], "keys": ["de/x", "den/x", "göra/vb", "på/x", "torsdag/nn"], "grammar": []}
+{"id": "8s:0a0685a", "unit": 8, "sv": "Sverige möter Portugal på söndag.", "source": "8 Sidor", "nw": 5, "targets": ["söndag/nn"], "keys": ["möta/vb", "på/x", "söndag/nn"], "grammar": []}
+{"id": "lb:b1d3bac20-b1f77cf0c", "unit": 8, "sv": "Majsan ser helt borta ut.", "source": "LäSBarT", "nw": 5, "targets": ["helt/x"], "keys": ["borta/x", "helt/x", "se/vb", "ut/x"], "grammar": []}
+{"id": "lb:b1daa178a-b11652405", "unit": 8, "sv": "Inte kan jag somna om!", "source": "LäSBarT", "nw": 5, "targets": ["somna/vb"], "keys": ["inte/x", "jag/x", "kunna/vb", "om/x", "somna/vb"], "grammar": ["inf"]}
+{"id": "8s:0a90842", "unit": 8, "sv": "Jag har svårt att somna.", "source": "8 Sidor", "nw": 5, "targets": ["somna/vb"], "keys": ["att/x", "ha/vb", "jag/x", "somna/vb", "svår/av"], "grammar": ["inf"]}
+{"id": "lb:b1e19e040-b1255fe00", "unit": 8, "sv": "Jag är ju inte kär.", "source": "LäSBarT", "nw": 5, "targets": ["kär/av"], "keys": ["inte/x", "jag/x", "ju/x", "kär/av", "vara/vb"], "grammar": []}
+{"id": "8s:0ad322c", "unit": 8, "sv": "De hinner inte hjälpa alla.", "source": "8 Sidor", "nw": 5, "targets": ["hinna/vb"], "keys": ["all/x", "de/x", "hinna/vb", "hjälpa/vb", "inte/x"], "grammar": ["inf"]}
+{"id": "lb:102a49e8-10d51060", "unit": 8, "sv": "Håller jag på att glömma Joel?", "source": "LäSBarT", "nw": 6, "targets": ["glömma/vb"], "keys": ["att/x", "glömma/vb", "hålla/vb", "jag/x", "på/x"], "grammar": ["inf"]}
+{"id": "8s:0ad4e4f", "unit": 8, "sv": "På tisdagen möter laget Lettland.", "source": "8 Sidor", "nw": 5, "targets": ["lag/nn", "tisdag/nn"], "keys": ["lag/nn", "möta/vb", "på/x", "tisdag/nn"], "grammar": ["def"]}
+{"id": "lb:102bf425-10bc16b2", "unit": 8, "sv": "Jag tror att jag är kär.", "source": "LäSBarT", "nw": 6, "targets": ["kär/av"], "keys": ["att/x", "jag/x", "kär/av", "tro/vb", "vara/vb"], "grammar": []}
+{"id": "8s:0aeeffa", "unit": 8, "sv": "Tjeckien har ett bra lag.", "source": "8 Sidor", "nw": 5, "targets": ["lag/nn"], "keys": ["bra/av", "en/x", "ha/vb", "lag/nn"], "grammar": []}
+{"id": "lb:104ead08-10cf68c5", "unit": 8, "sv": "Du kommer aldrig att glömma det.", "source": "LäSBarT", "nw": 6, "targets": ["glömma/vb"], "keys": ["aldrig/x", "att/x", "den/x", "du/x", "glömma/vb", "komma/vb"], "grammar": ["inf"]}
+{"id": "8s:1335b99", "unit": 8, "sv": "Han är gammal och ledsen.", "source": "8 Sidor", "nw": 5, "targets": ["gammal/av"], "keys": ["gammal/av", "han/x", "ledsen/av", "och/x", "vara/vb"], "grammar": []}

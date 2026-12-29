@@ -128,3 +128,23 @@
 {"id": "8s:853009f", "unit": 21, "sv": "Sveriges ekonomi är dålig.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["dålig/av", "ekonomi/nn", "vara/vb"], "grammar": ["gen"]}
 {"id": "lb:b1ef4c256-b197d359e", "unit": 21, "sv": "Jag är Majsans mamma.", "source": "LäSBarT", "nw": 4, "targets": ["gen"], "keys": ["jag/x", "mamma/nn", "vara/vb"], "grammar": ["gen"]}
 {"id": "lb:b1f96244d-b1f64dfec", "unit": 21, "sv": "Han bor hos Larssons.", "source": "LäSBarT", "nw": 4, "targets": ["gen"], "keys": ["bo/vb", "han/x", "hos/x"], "grammar": ["gen"]}
+{"id": "8s:a47a898", "unit": 21, "sv": "Årets Paralympics är slut.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["slut/av", "vara/vb", "år/nn"], "grammar": ["def", "gen"]}
+{"id": "lb:10638d3f-10799d9d", "unit": 21, "sv": "Simons pappa måste hitta henne.", "source": "LäSBarT", "nw": 5, "targets": ["gen"], "keys": ["hitta/vb", "hon/x", "måste/vb", "pappa/nn"], "grammar": ["gen", "inf", "objpron"]}
+{"id": "8s:db4932e", "unit": 21, "sv": "Sveriges lag är med.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["lag/nn", "med/x", "vara/vb"], "grammar": ["gen"]}
+{"id": "8s:dbf7715", "unit": 21, "sv": "SVT visar Sveriges matcher.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["match/nn", "visa/vb"], "grammar": ["gen", "plur"]}
+{"id": "8s:f053535", "unit": 21, "sv": "Det lovar företagets chefer.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["chef/nn", "den/x", "företag/nn", "lova/vb"], "grammar": ["def", "gen", "plur"]}
+{"id": "8s:f073b7e", "unit": 21, "sv": "Landets pengar är slut.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["land/nn", "peng/nn", "slut/av", "vara/vb"], "grammar": ["def", "gen", "plur"]}
+{"id": "lb:2a0149bd-2aa35b27", "unit": 21, "sv": "Loves mamma förstår.", "source": "LäSBarT", "nw": 3, "targets": ["gen"], "keys": ["förstå/vb", "mamma/nn"], "grammar": ["gen"]}
+{"id": "8s:f3bc900", "unit": 21, "sv": "Företagets pengar är slut.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["företag/nn", "peng/nn", "slut/av", "vara/vb"], "grammar": ["def", "gen", "plur"]}
+{"id": "8s:f94ab8b", "unit": 21, "sv": "Landets ekonomi är dålig.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["dålig/av", "ekonomi/nn", "land/nn", "vara/vb"], "grammar": ["def", "gen"]}
+{"id": "8s:f9c7a3b", "unit": 21, "sv": "Den heter Gileads döttrar.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["den/x", "dotter/nn", "heta/vb"], "grammar": ["gen", "plur"]}
+{"id": "lb:2aa8cc14-2a9bebf7", "unit": 21, "sv": "Loves mamma öppnar.", "source": "LäSBarT", "nw": 3, "targets": ["gen"], "keys": ["mamma/nn", "öppna/vb"], "grammar": ["gen"]}
+{"id": "8s:f9fa860", "unit": 21, "sv": "Sveriges ekonomi är bra.", "source": "8 Sidor", "nw": 4, "targets": ["gen"], "keys": ["bra/av", "ekonomi/nn", "vara/vb"], "grammar": ["gen"]}
+{"id": "8s:032b8b2", "unit": 21, "sv": "Han jobbar med SVTs program.", "source": "8 Sidor", "nw": 5, "targets": ["gen"], "keys": ["han/x", "jobba/vb", "med/x", "program/nn"], "grammar": ["gen"]}
+{"id": "8s:0385ebd", "unit": 21, "sv": "Läckö slott ligger vid Lidköping.", "source": "8 Sidor", "nw": 5, "targets": ["gen"], "keys": ["ligga/vb", "slott/nn", "vid/x"], "grammar": ["gen"]}
+{"id": "lb:3212271f5-321ad75e5", "unit": 21, "sv": "Stockholms vatten är som poesi.", "source": "LäSBarT", "nw": 5, "targets": ["gen", "som/x"], "keys": ["poesi/nn", "som/x", "vara/vb", "vatten/nn"], "grammar": ["gen", "plur"]}
+{"id": "8s:067f40f", "unit": 21, "sv": "Det bryter mot EUs lagar.", "source": "8 Sidor", "nw": 5, "targets": ["gen"], "keys": ["bryta/vb", "den/x", "lag/nn", "mot/x"], "grammar": ["gen", "plur"]}
+{"id": "lb:8a1632dad-8ab36220f", "unit": 21, "sv": "Iris Johannsson är farmoderns syster.", "source": "LäSBarT", "nw": 5, "targets": ["gen"], "keys": ["farmor/nn", "syster/nn", "vara/vb"], "grammar": ["def", "gen"]}
+{"id": "lb:8a4e976e6-8aa66f608", "unit": 21, "sv": "Vänermuseet är Lidköpingsbygdens eget museum.", "source": "LäSBarT", "nw": 5, "targets": ["gen"], "keys": ["egen/av", "museum/nn", "vara/vb"], "grammar": ["gen"]}
+{"id": "8s:0a03a75", "unit": 21, "sv": "Tims mamma kommer från Nigeria.", "source": "8 Sidor", "nw": 5, "targets": ["gen"], "keys": ["från/x", "komma/vb", "mamma/nn"], "grammar": ["gen"]}
+{"id": "8s:0a35310", "unit": 21, "sv": "Nu har SAS stora problem.", "source": "8 Sidor", "nw": 5, "targets": ["gen"], "keys": ["ha/vb", "nu/x", "problem/nn", "stor/av"], "grammar": ["gen", "plur"]}

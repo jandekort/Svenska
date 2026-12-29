@@ -128,3 +128,23 @@
 {"id": "8s:dbbbedd", "unit": 5, "sv": "Det vet ingen än.", "source": "8 Sidor", "nw": 4, "targets": ["än/x"], "keys": ["den/x", "ingen/x", "veta/vb", "än/x"], "grammar": []}
 {"id": "lb:b1b35b1f1-b1dd96afe", "unit": 5, "sv": "Nu är det bra!", "source": "LäSBarT", "nw": 4, "targets": ["bra/av"], "keys": ["bra/av", "den/x", "nu/x", "vara/vb"], "grammar": []}
 {"id": "8s:f9958ef", "unit": 5, "sv": "Många vill ha sådana.", "source": "8 Sidor", "nw": 4, "targets": ["sån/x"], "keys": ["ha/vb", "mången/x", "sån/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "lb:b1b681519-b1414ba5d", "unit": 5, "sv": "Ingenting händer.", "source": "LäSBarT", "nw": 2, "targets": ["hända/vb"], "keys": ["hända/vb", "ingenting/x"], "grammar": []}
+{"id": "8s:f998f1b", "unit": 5, "sv": "Vad kommer att hända?", "source": "8 Sidor", "nw": 4, "targets": ["hända/vb"], "keys": ["att/x", "hända/vb", "komma/vb", "vad/x"], "grammar": ["inf"]}
+{"id": "8s:f999998", "unit": 5, "sv": "Det brukar hon göra.", "source": "8 Sidor", "nw": 4, "targets": ["bruka/vb"], "keys": ["bruka/vb", "den/x", "göra/vb", "hon/x"], "grammar": ["inf"]}
+{"id": "lb:b1e303964-b1656b6d6", "unit": 5, "sv": "Hur mycket får jag?", "source": "LäSBarT", "nw": 4, "targets": ["mycket/x"], "keys": ["få/vb", "hur/x", "jag/x", "mycket/x"], "grammar": []}
+{"id": "8s:f9c8072", "unit": 5, "sv": "Om inget annat händer.", "source": "8 Sidor", "nw": 4, "targets": ["hända/vb"], "keys": ["annan/x", "hända/vb", "ingen/x", "om/x"], "grammar": []}
+{"id": "lb:b1f9f0da2-b17f77419", "unit": 5, "sv": "Det tror då jag.", "source": "LäSBarT", "nw": 4, "targets": ["tro/vb"], "keys": ["den/x", "då/x", "jag/x", "tro/vb"], "grammar": []}
+{"id": "lb:102778e6-101f5b50", "unit": 5, "sv": "Jenny säger inte så mycket.", "source": "LäSBarT", "nw": 5, "targets": ["mycket/x"], "keys": ["inte/x", "mycket/x", "säga/vb", "så/x"], "grammar": []}
+{"id": "8s:035b396", "unit": 5, "sv": "Många behöver vård på sjukhus.", "source": "8 Sidor", "nw": 5, "targets": ["vård/nn"], "keys": ["behöva/vb", "mången/x", "på/x", "sjukhus/nn", "vård/nn"], "grammar": []}
+{"id": "8s:035f1b8", "unit": 5, "sv": "Den brukar inte finnas där.", "source": "8 Sidor", "nw": 5, "targets": ["bruka/vb"], "keys": ["bruka/vb", "den/x", "där/x", "finnas/vb", "inte/x"], "grammar": ["inf"]}
+{"id": "lb:10a23e76-108f6cd2", "unit": 5, "sv": "Jag tänker mycket på Tessa.", "source": "LäSBarT", "nw": 5, "targets": ["mycket/x"], "keys": ["jag/x", "mycket/x", "på/x", "tänka/vb"], "grammar": []}
+{"id": "8s:03d058c", "unit": 5, "sv": "De fortsätter vi förstås med.", "source": "8 Sidor", "nw": 5, "targets": ["förstås/x"], "keys": ["de/x", "fortsätta/vb", "förstås/x", "med/x", "vi/x"], "grammar": []}
+{"id": "lb:10b81286-1075e8f4", "unit": 5, "sv": "Du brukar ju vilja det.", "source": "LäSBarT", "nw": 5, "targets": ["bruka/vb"], "keys": ["bruka/vb", "den/x", "du/x", "ju/x", "vilja/vb"], "grammar": ["inf"]}
+{"id": "8s:0685d66", "unit": 5, "sv": "Fler får vård på sjukhus.", "source": "8 Sidor", "nw": 5, "targets": ["vård/nn"], "keys": ["få/vb", "mången/x", "på/x", "sjukhus/nn", "vård/nn"], "grammar": []}
+{"id": "lb:10bfee0a-105a90e1", "unit": 5, "sv": "Det kommer att gå bra.", "source": "LäSBarT", "nw": 5, "targets": ["bra/av"], "keys": ["att/x", "bra/av", "den/x", "gå/vb", "komma/vb"], "grammar": ["inf"]}
+{"id": "8s:06b21f4", "unit": 5, "sv": "Jocke Lundell tror också det.", "source": "8 Sidor", "nw": 5, "targets": ["tro/vb"], "keys": ["den/x", "också/x", "tro/vb"], "grammar": []}
+{"id": "lb:10da3804-107a99c2", "unit": 5, "sv": "Jag ser att han undrar.", "source": "LäSBarT", "nw": 5, "targets": ["undra/vb"], "keys": ["att/x", "han/x", "jag/x", "se/vb", "undra/vb"], "grammar": []}
+{"id": "8s:0a26b53", "unit": 5, "sv": "Nästan alla kan göra det.", "source": "8 Sidor", "nw": 5, "targets": ["nästan/x"], "keys": ["all/x", "den/x", "göra/vb", "kunna/vb", "nästan/x"], "grammar": ["inf"]}
+{"id": "lb:10da88d4-100f7e62", "unit": 5, "sv": "Det tror jag inte på.", "source": "LäSBarT", "nw": 5, "targets": ["tro/vb"], "keys": ["den/x", "inte/x", "jag/x", "på/x", "tro/vb"], "grammar": []}
+{"id": "8s:0a30488", "unit": 5, "sv": "Nu är det inte bra.", "source": "8 Sidor", "nw": 5, "targets": ["bra/av"], "keys": ["bra/av", "den/x", "inte/x", "nu/x", "vara/vb"], "grammar": []}
+{"id": "lb:10db2108-10485784", "unit": 5, "sv": "Nick brukar hålla till här.", "source": "LäSBarT", "nw": 5, "targets": ["bruka/vb"], "keys": ["bruka/vb", "här/x", "hålla/vb", "till/x"], "grammar": ["inf"]}
