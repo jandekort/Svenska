@@ -1,0 +1,130 @@
+{"id": "lb:1029960d-10d8a1e8", "verdict": "ok", "en": ["Emil, you are so cute!", "Emil, you are so sweet!"]}
+{"id": "lb:109616b6-10eaea4e", "verdict": "ok", "en": ["He is actually quite cute.", "He is actually pretty cute."]}
+{"id": "lb:2a8899ce-2aea6356", "verdict": "ok", "en": ["Stina is kind and cute.", "Stina is nice and cute.", "Stina is kind and sweet."]}
+{"id": "lb:2a712b9b-2af69215", "verdict": "ok", "en": ["She is tired and hungry."]}
+{"id": "lb:b11085a0b-b1f9b8e18", "verdict": "ok", "en": ["He looked so hungry."]}
+{"id": "lb:b160cd081-b1f2fb9d8", "verdict": "ok", "en": ["You get hungry at sea.", "One gets hungry at sea.", "You get hungry on the lake."]}
+{"id": "lb:2a9cb24b-2a5b2733", "verdict": "ok", "en": ["Mom is cooking the dinner.", "Mom is making the dinner.", "Mom is cooking dinner."]}
+{"id": "8s:7e6affb", "verdict": "ok", "en": ["We cook less food at home.", "We are cooking less food at home."]}
+{"id": "lb:2add7c64-2a17e4db", "verdict": "ok", "en": ["Mom cooks food.", "Mom is cooking food.", "Mom is cooking."]}
+{"id": "8s:0a5c1f9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a6fbb9", "verdict": "ok", "en": ["Will you never compete again?", "Are you never going to compete again?"]}
+{"id": "8s:13d470f", "verdict": "ok", "en": ["They must investigate it more.", "They have to investigate it more.", "They must examine it more."]}
+{"id": "8s:0376f1b", "verdict": "ok", "en": ["They got nothing to drink.", "They were given nothing to drink."]}
+{"id": "8s:7ed9d1c", "verdict": "ok", "en": ["They do not eat or drink.", "They are not eating or drinking."]}
+{"id": "8s:969237f", "verdict": "ok", "en": ["They talk and drink coffee.", "They are talking and drinking coffee."]}
+{"id": "lb:b12a088fa-b14c1be67", "verdict": "ok", "en": ["Have you caught any fish?", "Have you got any fish?"]}
+{"id": "8s:13ed522", "verdict": "reject", "reason": "odd proper name, needs context"}
+{"id": "8s:4c032d3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13d9ed7", "verdict": "ok", "en": ["It was a nice dinner.", "It turned out to be a nice dinner."]}
+{"id": "lb:2a6aa072-2a692536", "verdict": "ok", "en": ["It is their dinner.", "That is their dinner."]}
+{"id": "lb:b105b0857-b13560130", "verdict": "ok", "en": ["Mom came home for lunch."]}
+{"id": "lb:b117e8639-b12d1c891", "verdict": "ok", "en": ["I had already missed the lunch.", "I had already missed lunch."]}
+{"id": "lb:b135530f4-b185b12a9", "verdict": "ok", "en": ["I had completely forgotten the lunch.", "I had completely forgotten about lunch."]}
+{"id": "8s:035c27c", "verdict": "ok", "en": ["Ice cream goes well in the summer.", "The ice cream goes well in the summer."]}
+{"id": "lb:2a7273ac-2a531d77", "verdict": "ok", "en": ["You can have my ice cream, Lina.", "You get my ice cream, Lina."]}
+{"id": "8s:0af1f4f", "verdict": "ok", "en": ["Ice cream is tasty.", "Ice cream is good.", "Ice cream is nice."]}
+{"id": "lb:2a42e678-2a22d59a", "verdict": "ok", "en": ["I will get milk for you too.", "I am getting milk for you too.", "I will take milk for you too."]}
+{"id": "lb:3232fb15f-3282fd73c", "verdict": "ok", "en": ["Milk and meat can also become more expensive.", "Even milk and meat can become more expensive."]}
+{"id": "lb:32e7c2216-32c72131d", "verdict": "ok", "en": ["After a while the mother's milk ran out completely."]}
+{"id": "8s:4c8b947", "verdict": "ok", "en": ["The meat should become completely white.", "The meat should turn completely white."]}
+{"id": "lb:b115c893c-b132583be", "verdict": "reject", "reason": "non-standard spelling 'dom', not to imitate"}
+{"id": "8s:134deee", "verdict": "ok", "en": ["Coffee is already unusually expensive."]}
+{"id": "lb:b1a8f05e5-b18a0f20a", "verdict": "ok", "en": ["The coffee was still warm.", "The coffee was still hot."]}
+{"id": "lb:2a55c633-2a3aae06", "verdict": "ok", "en": ["Edvin is looking for his apple.", "Edvin looks for his apple."]}
+{"id": "lb:b15231232-b146e3c40", "verdict": "ok", "en": ["May I give him an apple?", "Can I give him an apple?"]}
+{"id": "lb:2a9ca2f1-2a5097aa", "verdict": "reject", "reason": "Swedish error: 'ett grön'"}
+{"id": "8s:060b911", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bebe17", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03b3dae", "verdict": "ok", "en": ["Ann Göransson likes to read books.", "Ann Göransson likes reading books."]}
+{"id": "8s:0600e47", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e9e43b", "verdict": "ok", "en": ["Others would like to work longer.", "Others want to work longer."]}
+{"id": "lb:320a9a668-324525fa8", "verdict": "ok", "en": ["Best of all was Zlatan Ibrahimovic.", "The very best was Zlatan Ibrahimovic."]}
+{"id": "lb:8acd8e9ef-8a24902ee", "verdict": "ok", "en": ["The girls have it hardest of all.", "The girls have the hardest time of all."]}
+{"id": "8s:3e7eb56", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2ad6ee35-2a0c586f", "verdict": "ok", "en": ["Now we walk on.", "Now we wander on.", "Now we are walking on."]}
+{"id": "lb:10fbb3fb-10be0597", "verdict": "ok", "en": ["It is not going very well for Lisa either.", "Things are not going very well for Lisa either."]}
+{"id": "lb:b12aa08a6-b1ec90554", "verdict": "ok", "en": ["I went on telling.", "I continued telling."]}
+{"id": "lb:b16ed75ab-b116d20c4", "verdict": "reject", "reason": "grammar: reflexive (ger oss iväg)"}
+{"id": "lb:100dd31e-10cd565c", "verdict": "ok", "en": ["It feels better at once.", "It immediately feels better.", "It feels better right away."]}
+{"id": "lb:2a76d57f-2a1dcbb6", "verdict": "ok", "en": ["Inez immediately wants to make her happy.", "Inez wants to make her happy at once."]}
+{"id": "lb:109f992d-103ef2d8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ab5696", "verdict": "ok", "en": ["There were plenty of eggs.", "There came to be plenty of eggs."]}
+{"id": "8s:7e965e9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a22ca1", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0ab9398", "verdict": "ok", "en": ["Now the storm has become weaker.", "The storm has now become weaker.", "Now the storm has got weaker."]}
+{"id": "8s:4cb635c", "verdict": "reject", "reason": "Swedish error: 'kommer EU blir'"}
+{"id": "8s:03373d4", "verdict": "ok", "en": ["She is in pain all the time.", "She hurts all the time."]}
+{"id": "lb:2adb5d3a-2a38580f", "verdict": "ok", "en": ["The school is short of money.", "The school is short on money."]}
+{"id": "lb:32c5b7b7f-327479b0c", "verdict": "ok", "en": ["They were short of money.", "They were short on money."]}
+{"id": "lb:b10e3f9be-b11fd2750", "verdict": "ok", "en": ["She does not get any candy either.", "She gets no candy either.", "She does not get any sweets either."]}
+{"id": "8s:16dae58", "verdict": "ok", "en": ["Candy is also very cheap.", "Sweets are also very cheap."]}
+{"id": "8s:72f1e1e", "verdict": "ok", "en": ["The Swedes eat lots of candy.", "Swedes eat lots of candy.", "The Swedes eat lots of sweets."]}
+{"id": "lb:b1320b6c8-b1ff47870", "verdict": "ok", "en": ["Is there not going to be breakfast soon?", "Will there not be breakfast soon?"]}
+{"id": "lb:10f8ec40-1025dbce", "verdict": "ok", "en": ["I think when I eat breakfast.", "I ponder when I eat breakfast.", "I think when I am eating breakfast."]}
+{"id": "8s:7ee67b4", "verdict": "ok", "en": ["Does your school have free breakfast?"]}
+{"id": "lb:b16c9aa0f-b150d9c95", "verdict": "ok", "en": ["He looked sternly at me.", "He looked at me sternly.", "He looked strictly at me."]}
+{"id": "lb:2a708111-2add1ab9", "verdict": "ok", "en": ["She looks strict, Love thinks.", "She looks stern, Love thinks.", "She looks strict, thinks Love."]}
+{"id": "lb:15a9a7b8-15de5fe2", "verdict": "ok", "en": ["He was strict.", "He was stern."]}
+{"id": "lb:10898709-105e5978", "verdict": "ok", "en": ["Why do you want three sodas?", "Why should you have three sodas?", "Why do you want three soft drinks?"]}
+{"id": "lb:10b2a0fe-1052df03", "verdict": "ok", "en": ["I give her the soda and smile at Emil.", "I give her the soft drink and smile at Emil."]}
+{"id": "lb:32bdb4efe-32265290e", "verdict": "ok", "en": ["The children drink less soda and eat less candy.", "The children are drinking less soda and eating less candy.", "The children drink fewer soft drinks and eat fewer sweets."]}
+{"id": "lb:10d889ca-10630f22", "verdict": "ok", "en": ["Sometimes she comes too close.", "Sometimes she gets too close."]}
+{"id": "lb:2a514c10-2ad80c6d", "verdict": "ok", "en": ["Closer and closer they come.", "They come closer and closer."]}
+{"id": "lb:2a61bf46-2a58ba06", "verdict": "ok", "en": ["Danne and Love come closer.", "Danne and Love are coming closer.", "Danne and Love are getting closer."]}
+{"id": "lb:10a05154-10d62bff", "verdict": "ok", "en": ["She takes cookies out of a bag.", "She takes out cookies from a bag.", "She takes biscuits out of a bag."]}
+{"id": "lb:10f1f07b-1070e590", "verdict": "ok", "en": ["Maja takes a piece of her cookie.", "Maja takes a bite of her cookie.", "Maja takes a piece of her cake."]}
+{"id": "lb:10613872-10127936", "verdict": "ok", "en": ["I always buy cookies to take home from school.", "I always bring cookies home from school that I buy."]}
+{"id": "lb:10b657c5-101db8f6", "verdict": "ok", "en": ["It is really cool there.", "There it is really cool."]}
+{"id": "8s:06866b7", "verdict": "ok", "en": ["In the evening it is cooler.", "It is cooler in the evening."]}
+{"id": "lb:2a25281b-2a922c83", "verdict": "ok", "en": ["It is cool, but not cold, outside.", "It is cool but not cold outside."]}
+{"id": "lb:1003e2be-10e460fb", "verdict": "ok", "en": ["So, can it get better?", "So, can it get any better?", "Well, can it get better?"]}
+{"id": "8s:03050af", "verdict": "ok", "en": ["He is the richest man in the world.", "He is the world's richest man."]}
+{"id": "lb:1013b9cc-10adc6e9", "verdict": "ok", "en": ["Is it going to go even faster?", "Should it go even faster?", "Will it go even faster?"]}
+{"id": "8s:0307b24", "verdict": "ok", "en": ["It makes us all safer.", "That makes us all safer."]}
+{"id": "lb:101fd356-1024a998", "verdict": "ok", "en": ["That does not make the matter better.", "It does not make the matter better.", "That does not make things better."]}
+{"id": "8s:03236ab", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0323974", "verdict": "reject", "reason": "unsuitable content: war deaths"}
+{"id": "lb:1054605d-10e2ba28", "verdict": "ok", "en": ["She runs faster and faster.", "She is running faster and faster."]}
+{"id": "8s:032cbad", "verdict": "ok", "en": ["He is the municipality's highest leader.", "He is the highest leader of the municipality."]}
+{"id": "lb:1055a920-10366569", "verdict": "reject", "reason": "non-standard spelling 'dom', not to imitate"}
+{"id": "lb:10624108-10629435", "verdict": "reject", "reason": "needs context (counterfactual meaning)"}
+{"id": "8s:033e1bd", "verdict": "ok", "en": ["The Social Democrats are Sweden's largest party.", "The Social Democrats are Sweden's biggest party.", "The Social Democrats are the largest party in Sweden."]}
+{"id": "lb:10726072-1074f4f1", "verdict": "ok", "en": ["That does not make it easier.", "It does not make it easier."]}
+{"id": "8s:0344421", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1077bb06-10c20a97", "verdict": "ok", "en": ["We do not get to know more.", "We are not allowed to know more.", "We are not told more."]}
+{"id": "8s:034fbc0", "verdict": "ok", "en": ["On Wednesday it is calmer.", "It is calmer on Wednesday."]}
+{"id": "lb:1079847b-1099cb37", "verdict": "ok", "en": ["The man runs faster than we do.", "The man runs faster than us.", "The man is running faster than we are."]}
+{"id": "8s:035531a", "verdict": "ok", "en": ["It becomes harder to stop.", "It gets harder to stop.", "It will be harder to stop."]}
+{"id": "lb:107f87ae-1023b882", "verdict": "ok", "en": ["I am the happiest girl in the world.", "I am the world's happiest girl."]}
+{"id": "8s:03566eb", "verdict": "ok", "en": ["The second match was more even.", "The second game was more even.", "The second match was closer."]}
+{"id": "8s:03625d8", "verdict": "ok", "en": ["It is about stricter rules.", "It is about tougher rules.", "It is about harder rules."]}
+{"id": "lb:10af3355-10816c0f", "verdict": "ok", "en": ["Most were quite good.", "Most of them were quite good.", "Most were pretty good."]}
+{"id": "8s:036bc5c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10c8332c-100dc625", "verdict": "ok", "en": ["She is not shouting any more now.", "She does not shout any more now.", "She is not calling any more now."]}
+{"id": "8s:038b5f2", "verdict": "ok", "en": ["Some knew each other from before.", "Some already knew each other."]}
+{"id": "8s:03af36e", "verdict": "ok", "en": ["Spain has the best team in the world.", "Spain has the world's best team."]}
+{"id": "lb:15772177-1545e6af", "verdict": "ok", "en": ["Now he felt much better.", "Now he was feeling much better."]}
+{"id": "lb:15b792ef-1559c69a", "verdict": "reject", "reason": "non-standard spelling 'dom', not to imitate"}
+{"id": "8s:03dc5d3", "verdict": "ok", "en": ["Pippi is the strongest girl in the world.", "Pippi is the world's strongest girl."]}
+{"id": "lb:15ba6396-15dfae1f", "verdict": "ok", "en": ["Hugo climbed higher and higher."]}
+{"id": "8s:03e7a72", "verdict": "ok", "en": ["Spain was the better team."]}
+{"id": "lb:15f27929-1515c00c", "verdict": "ok", "en": ["It already felt much better."]}
+{"id": "lb:2a013f87-2a83be0d", "verdict": "reject", "reason": "idiom, needs context"}
+{"id": "8s:03fcbc1", "verdict": "ok", "en": ["It is the best series in the world.", "It is the world's best series."]}
+{"id": "lb:2a136ce6-2a7573ed", "verdict": "ok", "en": ["It gets farther between the houses.", "The houses get farther apart.", "It gets further between the houses."]}
+{"id": "lb:2a3bc332-2ae92679", "verdict": "ok", "en": ["Lisa is Mom's best friend."]}
+{"id": "8s:0607295", "verdict": "reject", "reason": "needs context (news)"}
+{"id": "lb:2a3c85ce-2a051f82", "verdict": "ok", "en": ["Inez does not see Mom any longer.", "Inez no longer sees Mom.", "Inez cannot see Mom any more."]}
+{"id": "8s:063971e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:063bfbe", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0642086", "verdict": "reject", "reason": "needs context (reported news)"}
+{"id": "8s:06429a1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0642b40", "verdict": "ok", "en": ["Now it is getting lighter again.", "Now it gets lighter again.", "Now it is getting brighter again."]}
+{"id": "8s:065d648", "verdict": "ok", "en": ["He has previously been an actor.", "He has been an actor before.", "He was previously an actor."]}
+{"id": "lb:2aa9a75a-2afdd799", "verdict": "ok", "en": ["She does not want to tell more.", "She does not want to say more."]}
+{"id": "8s:06609ee", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2aba6e46-2a814265", "verdict": "ok", "en": ["I never use it any more.", "I never use it any longer."]}
+{"id": "8s:0682a5d", "verdict": "ok", "en": ["Most people do not usually vote.", "Most do not usually vote."]}
+{"id": "lb:2aba741a-2a2f0587", "verdict": "reject", "reason": "needs context (unclear who 'fröken' refers to)"}
+{"id": "lb:2abac917-2a114f0f", "verdict": "ok", "en": ["Shall we play more later?", "Shall we play more afterwards?", "Are we going to play more later?"]}

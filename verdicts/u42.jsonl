@@ -1,0 +1,130 @@
+{"id": "lb:b12c3c5fe-b176332d8", "verdict": "ok", "en": ["What are we going to have the carrots for?", "What shall we have the carrots for?", "What do we need the carrots for?"]}
+{"id": "lb:10f5eb57-1048a78d", "verdict": "ok", "en": ["It was only a small carrot, after all.", "It was just a small carrot, after all.", "It was only a little carrot, after all."]}
+{"id": "lb:b1c40d585-b192f0f68", "verdict": "ok", "en": ["Sally loves carrots."]}
+{"id": "lb:10925e0f-10dd699c", "verdict": "ok", "en": ["Mom is good at cakes.", "Mum is good at cakes.", "Mom is good at making cakes."]}
+{"id": "lb:b1602670e-b1192bb36", "verdict": "ok", "en": ["He himself did not like cake.", "He did not like cake himself."]}
+{"id": "lb:2a4139c6-2ab31e71", "verdict": "ok", "en": ["I am going there to eat cake.", "I am going there and eating cake."]}
+{"id": "lb:2a6e7285-2a6be92c", "verdict": "ok", "en": ["She is both thirsty and hungry."]}
+{"id": "8s:13438c7", "verdict": "ok", "en": ["I am very thirsty."]}
+{"id": "lb:2a79c04c-2a6de26c", "verdict": "ok", "en": ["Inez also forgets that old Lotta is thirsty."]}
+{"id": "lb:b1832cbe6-b1137717e", "verdict": "ok", "en": ["It was a glass of wine."]}
+{"id": "lb:3283c36a0-32fc92e06", "verdict": "ok", "en": ["The Swedes have not got their wine.", "The Swedes have not received their wine.", "The Swedes have not gotten their wine."]}
+{"id": "lb:b1322d98f-b1eea1463", "verdict": "reject", "reason": "unsuitable: presents wine for breakfast as healthy"}
+{"id": "lb:3247dc577-32795e333", "verdict": "ok", "en": ["It has been very useful.", "It has been very healthy."]}
+{"id": "8s:72af25b", "verdict": "ok", "en": ["It should be healthy too.", "It is supposed to be healthy too.", "It should also be healthy."]}
+{"id": "lb:10882ffc-10b697a2", "verdict": "ok", "en": ["The smell can be felt all over the place.", "You can smell it all over the place."]}
+{"id": "lb:2aae964e-2ab7b16e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b4b0b5", "verdict": "ok", "en": ["She cannot smell anymore.", "She can no longer smell.", "She cannot smell any longer."]}
+{"id": "lb:b10ea98cf-b159d10cc", "verdict": "ok", "en": ["I made myself a sandwich."]}
+{"id": "lb:b1180c15b-b18fd04d2", "verdict": "ok", "en": ["Of course you will get a sandwich.", "Of course you shall have a sandwich.", "Sure you will get a sandwich."]}
+{"id": "8s:3ed43f6", "verdict": "ok", "en": ["We had planned to buy sandwiches and water.", "We had intended to buy sandwiches and water."]}
+{"id": "8s:139c747", "verdict": "ok", "en": ["Bananas are a popular fruit."]}
+{"id": "lb:2a9cb595-2a86215f", "verdict": "ok", "en": ["Now he has a fruit, that is good!", "Now he has a piece of fruit, that is good!"]}
+{"id": "8s:7e10757", "verdict": "ok", "en": ["It is also more common to eat fruit."]}
+{"id": "lb:2aa26251-2afe1d8a", "verdict": "ok", "en": ["Grandma sets the round table.", "Grandma is setting the round table.", "Grandmother lays the round table."]}
+{"id": "lb:2a3bf46f-2a0613f9", "verdict": "ok", "en": ["Dad cleared the table."]}
+{"id": "8s:7bc1b77", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc9deed", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a3e71042-8a1b81ab5", "verdict": "ok", "en": ["There may be a lot of sugar left.", "There can be a lot of sugar left.", "There might be a lot of sugar left."]}
+{"id": "lb:8acc6e592-8a5fb7f38", "verdict": "ok", "en": ["You should not eat sugar either.", "You are not to eat sugar either."]}
+{"id": "lb:15c46de7-1524c0e9", "verdict": "reject", "reason": "not to imitate: colloquial spelling dom"}
+{"id": "lb:b10888dab-b1402e7e2", "verdict": "ok", "en": ["She also baked tasty buns.", "She also baked good buns."]}
+{"id": "lb:b1ba360e9-b1c32c3c0", "verdict": "ok", "en": ["I am just baking buns.", "I am in the middle of baking buns.", "I am baking buns right now."]}
+{"id": "8s:034e0b4", "verdict": "ok", "en": ["There is a special cheese."]}
+{"id": "lb:2ac39be2-2aca5253", "verdict": "ok", "en": ["Where is the cheese?"]}
+{"id": "8s:060ad62", "verdict": "ok", "en": ["It is meat, cheese and milk."]}
+{"id": "lb:158bc270-15c35f75", "verdict": "ok", "en": ["Stefan took another bun.", "Stefan took one more bun."]}
+{"id": "8s:0a91dd4", "verdict": "ok", "en": ["The Nobel Prize is a Swedish prize."]}
+{"id": "8s:be45cfa", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:3289f9e7d-3238a78b9", "verdict": "ok", "en": ["The Nobel Prize is ten million kronor.", "The Nobel Prize is worth ten million kronor.", "The Nobel Prize is ten million crowns."]}
+{"id": "lb:2a0550d1-2a6af754", "verdict": "ok", "en": ["She gives Grandpa a helmet.", "She is giving Grandpa a helmet.", "She gives Grandfather a helmet."]}
+{"id": "lb:2aab5a0a-2aafb4e7", "verdict": "ok", "en": ["Johan gets to borrow a helmet.", "Johan is allowed to borrow a helmet.", "Johan may borrow a helmet."]}
+{"id": "lb:1041d9ee-10d47ac0", "verdict": "ok", "en": ["I borrow a helmet.", "I am borrowing a helmet."]}
+{"id": "lb:8a143f45c-8abd91ce9", "verdict": "ok", "en": ["It has become easier to buy goods from other countries.", "It has become easier to buy products from other countries."]}
+{"id": "lb:8a5951783-8a703a166", "verdict": "ok", "en": ["That way we can see how old the product is.", "In that way we can see how old the product is."]}
+{"id": "lb:8a6b27262-8afc6a8dd", "verdict": "ok", "en": ["It became easier for the countries to sell goods to each other.", "It became easier for the countries to sell goods to one another."]}
+{"id": "lb:32046dd69-3249f5deb", "verdict": "ok", "en": ["Volvo wants to be an environmentally friendly company."]}
+{"id": "lb:32e91279d-323998987", "verdict": "reject", "reason": "Swedish error or unclear reference: Den viktigaste"}
+{"id": "lb:3242aab4c-32cad4259", "verdict": "ok", "en": ["Young Swedes are the worst at shopping in an environmentally friendly way.", "Young Swedes are worst at shopping in an environmentally friendly way."]}
+{"id": "8s:0660665", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13c3376", "verdict": "ok", "en": ["The party was an opponent of nuclear power.", "The party was opposed to nuclear power."]}
+{"id": "8s:1662665", "verdict": "ok", "en": ["They are not easy opponents.", "Those are not easy opponents.", "They are no easy opponents."]}
+{"id": "8s:474124b", "verdict": "ok", "en": ["Now the man lives with relatives.", "The man now lives with relatives.", "Now the man is living with relatives."]}
+{"id": "8s:4c25b81", "verdict": "ok", "en": ["The girl now lives with relatives.", "The girl is now living with relatives."]}
+{"id": "8s:a47d9b6", "verdict": "ok", "en": ["The man is a relative of the teacher.", "The man is related to the teacher."]}
+{"id": "8s:1638d42", "verdict": "ok", "en": ["Many take a break from alcohol.", "Many people take a break from alcohol.", "Many are taking a break from alcohol."]}
+{"id": "8s:460671c", "verdict": "ok", "en": ["The Swedish people drink less alcohol.", "The Swedish people are drinking less alcohol."]}
+{"id": "8s:8549977", "verdict": "ok", "en": ["People should drink less alcohol.", "People are to drink less alcohol."]}
+{"id": "lb:329adc0a3-32ff07a75", "verdict": "ok", "en": ["Unemployment continues to fall.", "Unemployment continues to drop.", "Unemployment keeps falling."]}
+{"id": "8s:f08652e", "verdict": "ok", "en": ["Spain has very high unemployment."]}
+{"id": "8s:f9683e9", "verdict": "ok", "en": ["How can they solve unemployment?"]}
+{"id": "lb:10bc1d38-1039b0d0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1f8dcb47-b1e832601", "verdict": "ok", "en": ["He just collapses.", "He just slumps down."]}
+{"id": "lb:10224d6e-10afa6a4", "verdict": "reject", "reason": "grammar: past participle"}
+{"id": "lb:1051fd73-1061587b", "verdict": "ok", "en": ["Grandpa had not locked the door!", "Grandfather had not locked the door!"]}
+{"id": "lb:2a43529d-2a6362a5", "verdict": "reject", "reason": "ambiguous without context: lock up / lock again"}
+{"id": "lb:b1567d014-b10ac7f4d", "verdict": "reject", "reason": "not to imitate: colloquial spelling mej"}
+{"id": "lb:b171e26de-b152eb9e6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b17648ea5-b162b1730", "verdict": "ok", "en": ["Oh, there is nothing much wrong with her.", "Oh, there is nothing seriously wrong with her."]}
+{"id": "lb:10d20fc2-108caef9", "verdict": "reject", "reason": "reporting clause without quotation"}
+{"id": "lb:2a37b6b7-2a9b7baa", "verdict": "ok", "en": ["Inez yawns.", "Inez is yawning."]}
+{"id": "lb:b188460bd-b14408f6f", "verdict": "ok", "en": ["Anne yawned."]}
+{"id": "8s:0a60c56", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1089070f-1019cec8", "verdict": "ok", "en": ["Maybe it was someone from the camp?", "Perhaps it was someone from the camp?", "Maybe it was somebody from the camp?"]}
+{"id": "8s:96da8cc", "verdict": "ok", "en": ["There are camps for refugees."]}
+{"id": "lb:3270e37e5-326488289", "verdict": "ok", "en": ["Forty people had to go to hospital.", "Forty people had to go to the hospital."]}
+{"id": "lb:32202362b-32c74f71d", "verdict": "ok", "en": ["It has not happened in almost forty years.", "That has not happened in almost forty years.", "It has not happened for almost forty years."]}
+{"id": "lb:32b648584-320b28237", "verdict": "ok", "en": ["That is forty people fewer than the year before.", "It is forty people fewer than the year before."]}
+{"id": "8s:884b1e0", "verdict": "ok", "en": ["He is not going to become a presenter.", "He is not going to be a host.", "He will not become a presenter."]}
+{"id": "8s:cc865a3", "verdict": "ok", "en": ["There are to be four presenters.", "There will be four presenters.", "There are to be four hosts."]}
+{"id": "8s:dbd3ac5", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:4690bfe", "verdict": "ok", "en": ["They are opponents of the law.", "They are opposed to the law."]}
+{"id": "lb:325b59224-3262fb325", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3283eef93-3295c482b", "verdict": "ok", "en": ["Those are two more difficult opponents.", "They are two tougher opponents.", "Those are two harder opponents."]}
+{"id": "lb:32ae1e397-3289b6407", "verdict": "ok", "en": ["Portugal will be the toughest opponent.", "Portugal will be the most difficult opponent."]}
+{"id": "8s:4c60899", "verdict": "ok", "en": ["The newspaper is an opponent of the government.", "The newspaper is opposed to the government."]}
+{"id": "8s:72e07ef", "verdict": "ok", "en": ["They are now helping the president's opponents.", "They now help the president's opponents.", "They are now helping the president's opponent."]}
+{"id": "8s:7b80659", "verdict": "ok", "en": ["Next week Malta is the opponent.", "Next week the opponent is Malta."]}
+{"id": "8s:7bb4552", "verdict": "reject", "reason": "political news"}
+{"id": "8s:7ef15dd", "verdict": "reject", "reason": "political news"}
+{"id": "8s:96d58a9", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:15e3d065-15998ccd", "verdict": "ok", "en": ["Anton took out buns and milk.", "Anton got out buns and milk."]}
+{"id": "8s:a47f9f2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c4212e8", "verdict": "ok", "en": ["It is healthy to dance.", "Dancing is healthy.", "It is good for you to dance."]}
+{"id": "lb:2ac6a450-2a6a0653", "verdict": "ok", "en": ["Are we not getting any cake?", "Do we not get any cake?"]}
+{"id": "8s:c4becd5", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:2ac736de-2a7d21fd", "verdict": "ok", "en": ["I lent him the helmet."]}
+{"id": "8s:cc57c0a", "verdict": "ok", "en": ["We are opposed to that.", "We are opponents of that."]}
+{"id": "lb:323dad2ff-326c642f7", "verdict": "ok", "en": ["Fewer young people smoke and drink alcohol."]}
+{"id": "8s:ccc5044", "verdict": "ok", "en": ["The toughest opponent will be the USA.", "The most difficult opponent will be the USA."]}
+{"id": "8s:db32063", "verdict": "ok", "en": ["It is Greece's largest camp.", "It is Greece's biggest camp.", "It is the largest camp in Greece."]}
+{"id": "lb:8a392f5dc-8a43ba681", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f36aeee", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f3bac54", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8a7546a29-8ad74c63f", "verdict": "ok", "en": ["Fish is healthy food."]}
+{"id": "8s:f3d7071", "verdict": "ok", "en": ["The government's opponents do not agree.", "The opponents of the government do not agree."]}
+{"id": "8s:f932553", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:f96a8e4", "verdict": "ok", "en": ["She is an opponent of the ban.", "She is opposed to the ban."]}
+{"id": "8s:f9d5349", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:108df3cb-10f78b05", "verdict": "ok", "en": ["You have talked a lot at the camp, after all.", "You have been talking a lot at the camp, after all."]}
+{"id": "8s:f9f4637", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:030975e", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:030ec8d", "verdict": "ok", "en": ["Her opponents were not allowed to take part.", "Her opponent was not allowed to take part.", "Her opponents were not allowed to participate."]}
+{"id": "8s:03a4314", "verdict": "ok", "en": ["She is at her fourth camp."]}
+{"id": "lb:2a47eab2-2a0a86fd", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a91133d-2a7c4e21", "verdict": "ok", "en": ["Someone locks the door.", "Someone is locking the door.", "Somebody locks the door."]}
+{"id": "8s:03dd77b", "verdict": "ok", "en": ["There were only girls at the camp."]}
+{"id": "lb:3200bf5f9-325ab2a6d", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0651a0c", "verdict": "ok", "en": ["Many ride without wearing a helmet.", "Many people ride without a helmet.", "Many drive without wearing a helmet."]}
+{"id": "lb:32635fc86-32e2877f1", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:065856d", "verdict": "ok", "en": ["They have tough opponents.", "They have difficult opponents."]}
+{"id": "lb:32e205ed5-32a94b3fd", "verdict": "ok", "en": ["Spain and Denmark are the toughest opponents."]}
+{"id": "8s:0684e24", "verdict": "reject", "reason": "violent"}
+{"id": "8s:0a3de4d", "verdict": "ok", "en": ["She celebrated with cake."]}
+{"id": "lb:32f5287f4-320b4e21a", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "8s:0a8ad3c", "verdict": "ok", "en": ["The city is about to sink.", "The city is sinking."]}
+{"id": "8s:0ab87a1", "verdict": "ok", "en": ["Most live with relatives here.", "Most people live with relatives here.", "Most of them live with relatives here."]}
+{"id": "8s:0ac6575", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0ad6c1f", "verdict": "ok", "en": ["The police officers have locked up ten people.", "The police have locked up ten people."]}
+{"id": "lb:2a8bfb79-2a51d5b0", "verdict": "ok", "en": ["Martina unlocks the door with her special key.", "Martina is unlocking the door with her special key."]}
+{"id": "8s:130ab68", "verdict": "reject", "reason": "specific news person or organisation"}

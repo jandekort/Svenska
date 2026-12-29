@@ -1,0 +1,130 @@
+{"id": "lb:b14a92c65-b18b65cef", "verdict": "ok", "en": ["I sit down on the bench outside the classroom."]}
+{"id": "lb:1061f6b9-10de7db1", "verdict": "ok", "en": ["When they came home, they painted the bench blue.", "When they got home, they painted the bench blue."]}
+{"id": "lb:15afa3ac-157936ac", "verdict": "ok", "en": ["Arvid Rask walked slowly back and forth between the benches.", "Arvid Rask walked slowly back and forth between the desks."]}
+{"id": "lb:2a1fefc0-2a0afc43", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:2aec6510-2a77dfbb", "verdict": "ok", "en": ["Oscar tries on the cap.", "Oscar is trying on the cap.", "Oscar tries on the hat."]}
+{"id": "8s:964defa", "verdict": "ok", "en": ["The school gives the students the caps.", "The school gives the pupils the caps.", "The school gives the caps to the students."]}
+{"id": "lb:105dde61-10d0fe30", "verdict": "ok", "en": ["The furniture does not go together.", "The pieces of furniture do not go together.", "The furniture does not belong together."]}
+{"id": "8s:06ede29", "verdict": "ok", "en": ["They sell furniture and other things.", "They are selling furniture and other things."]}
+{"id": "8s:cc06e0f", "verdict": "ok", "en": ["The furniture is quite ugly.", "The furniture is rather ugly."]}
+{"id": "lb:101899c8-10a92ff4", "verdict": "ok", "en": ["Jenny takes all three of her rings.", "Jenny takes all her three rings.", "Jenny is taking all three of her rings."]}
+{"id": "lb:b19721c12-b1ffe6ae0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10bb0f42-10a4ef24", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a20d23b-2af315e0", "verdict": "ok", "en": ["The eyes are brown and kind."]}
+{"id": "lb:2a57a6da-2af566ac", "verdict": "ok", "en": ["She looks at the man's brown hat.", "She is looking at the man's brown hat.", "She looks at the uncle's brown hat."]}
+{"id": "8s:03755f3", "verdict": "ok", "en": ["The water was brown."]}
+{"id": "8s:035d6da", "verdict": "reject", "reason": "specific news person; target word is only a surname"}
+{"id": "8s:0397c75", "verdict": "reject", "reason": "specific news person; target word is only a surname"}
+{"id": "lb:b12c14fc1-b15f3f97c", "verdict": "reject", "reason": "no plain translation; idiom a learner cannot place"}
+{"id": "lb:b1d3d1f3f-b18624e2c", "verdict": "ok", "en": ["Majsan pulls up her trousers a bit.", "Majsan pulls up her pants a bit.", "Majsan pulls the trousers up a bit."]}
+{"id": "8s:7e55e83", "verdict": "ok", "en": ["The paint ended up on the glass."]}
+{"id": "8s:f9644f7", "verdict": "ok", "en": ["There was glass everywhere."]}
+{"id": "8s:13c0ad1", "verdict": "reject", "reason": "target word is only part of a book title"}
+{"id": "lb:b11fb9205-b126fa455", "verdict": "ok", "en": ["The grey one is mine.", "The gray one is mine."]}
+{"id": "lb:b1e13c043-b1cbe40f9", "verdict": "reject", "reason": "colloquial spelling 'dom'; needs context"}
+{"id": "lb:b1793b732-b127a1256", "verdict": "reject", "reason": "colloquial spelling 'dom'; needs context"}
+{"id": "8s:88ac523", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15d66ca6-15c79814", "verdict": "reject", "reason": "fragment without a subject"}
+{"id": "8s:cc9de53", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:034e5b8", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:0334384", "verdict": "ok", "en": ["Women can wear a dress.", "Women can wear dresses."]}
+{"id": "8s:03b187f", "verdict": "ok", "en": ["The dress can make us think of water.", "The dress can make us think about water."]}
+{"id": "8s:cc3e09f", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:2a8871e3-2a5b5a9d", "verdict": "ok", "en": ["It is quiet around her, quiet and soft and white.", "It is silent around her, silent and soft and white."]}
+{"id": "8s:96fa952", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:103c2b9c-1089049b", "verdict": "ok", "en": ["I cycle slowly back and forth.", "I am cycling slowly back and forth.", "I bike slowly back and forth."]}
+{"id": "lb:153ba5e7-15def1e3", "verdict": "ok", "en": ["They walked slowly away from the house.", "They slowly walked away from the house."]}
+{"id": "lb:2a6b44d3-2af6fffd", "verdict": "ok", "en": ["He peeks at Maja.", "He is peeking at Maja.", "He glances at Maja."]}
+{"id": "lb:b1a1af37d-b12f21eda", "verdict": "ok", "en": ["I glance at the clock.", "I peek at the clock.", "I glance at the watch."]}
+{"id": "8s:066d7f7", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:f0b3276", "verdict": "ok", "en": ["He was her personal assistant."]}
+{"id": "lb:8a48a6a4b-8a43cd0b2", "verdict": "ok", "en": ["The cards are personal."]}
+{"id": "8s:7b0e53a", "verdict": "ok", "en": ["He has help from assistants.", "He gets help from assistants."]}
+{"id": "8s:db1ad88", "verdict": "ok", "en": ["He is going to have two assistants.", "He will have two assistants.", "He is to have two assistants."]}
+{"id": "lb:8a42b3fbf-8a8d9cea7", "verdict": "ok", "en": ["We are going to have a referendum.", "We will have a referendum."]}
+{"id": "8s:475106a", "verdict": "ok", "en": ["The referendum goes on all week.", "The referendum goes on the whole week.", "The referendum is going on all week."]}
+{"id": "8s:4cc303e", "verdict": "ok", "en": ["He wants to arrange a referendum.", "He wants to organise a referendum.", "He wants to organize a referendum."]}
+{"id": "lb:3233444b4-32a931846", "verdict": "ok", "en": ["The group is dissatisfied with the country's leaders.", "The group is dissatisfied with the country's leader.", "The group is unhappy with the country's leaders."]}
+{"id": "lb:329a6e8c1-32bc37e9f", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:329e0100b-324f6f6a8", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:32e07002a-326636c94", "verdict": "ok", "en": ["I feel great.", "I am feeling great."]}
+{"id": "lb:32dc9777a-322fee0a2", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f96a76e", "verdict": "ok", "en": ["The mountain has two peaks.", "The mountain has two tops."]}
+{"id": "8s:969da4f", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:f0a93e7", "verdict": "reject", "reason": "Swedish error: 'väldig' for 'väldigt'"}
+{"id": "8s:0304b8e", "verdict": "ok", "en": ["I feel alert.", "I feel lively.", "I feel energetic."]}
+{"id": "lb:2a6057a9-2a0cc951", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:88a5122", "verdict": "ok", "en": ["The police officers caught thirteen young people.", "The police caught thirteen young people."]}
+{"id": "lb:b12215db1-b15679ab5", "verdict": "ok", "en": ["Ditte was also thirteen.", "Ditte was thirteen too."]}
+{"id": "lb:b10556b50-b11cc318e", "verdict": "ok", "en": ["I do not know exactly.", "I do not know so exactly."]}
+{"id": "lb:b1ab5173f-b1d93e8ae", "verdict": "reject", "reason": "fragment without a subject"}
+{"id": "lb:b16976746-b10e03498", "verdict": "reject", "reason": "awkward Swedish; needs context"}
+{"id": "lb:b12d836b7-b12cf22ab", "verdict": "ok", "en": ["She was about fourteen.", "She was around fourteen."]}
+{"id": "8s:462e684", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:4760a38", "verdict": "ok", "en": ["Fourteen thousand people work there."]}
+{"id": "8s:032e750", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:13ddf2f", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:7be7293", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:2a536a20-2a706390", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:0ac9ce5", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1022e929-107f94cf", "verdict": "ok", "en": ["There are three dogs.", "It is three dogs."]}
+{"id": "8s:0abd2e5", "verdict": "ok", "en": ["The parties put up posters for the election.", "The parties are putting up posters for the election."]}
+{"id": "8s:0ac0fad", "verdict": "ok", "en": ["She makes posters herself.", "She makes posters on her own."]}
+{"id": "8s:967cc0c", "verdict": "ok", "en": ["The parties often show politicians on the posters."]}
+{"id": "8s:0abdfe9", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:46fa48b", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:4ce8018", "verdict": "reject", "reason": "needs context: unclear 'they'"}
+{"id": "8s:0a707bd", "verdict": "ok", "en": ["It is going to rain really hard.", "It is going to rain really heavily.", "It will rain really hard."]}
+{"id": "8s:1611981", "verdict": "ok", "en": ["It rained a lot during the weekend.", "During the weekend it rained a lot.", "It rained a lot over the weekend."]}
+{"id": "8s:7e2012b", "verdict": "ok", "en": ["It rained a lot last week."]}
+{"id": "lb:2a2e144b-2acfbf96", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a460e19-2a476351", "verdict": "ok", "en": ["It is going very slowly.", "It goes very slowly."]}
+{"id": "8s:7e8207f", "verdict": "reject", "reason": "Swedish error: preposition missing after 'tävlar'"}
+{"id": "8s:7e93d9c", "verdict": "ok", "en": ["Police officers and dogs are examining the place.", "Police officers and dogs examine the place.", "Police officers and dogs are investigating the place."]}
+{"id": "8s:8535018", "verdict": "ok", "en": ["It is going to keep raining.", "It is going to continue to rain.", "It will continue to rain."]}
+{"id": "8s:854cc71", "verdict": "ok", "en": ["It also rained last week.", "It rained last week too."]}
+{"id": "lb:2a712903-2aa0f71f", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:85b5949", "verdict": "ok", "en": ["It has also rained a lot.", "It has rained a lot too."]}
+{"id": "lb:2aaeff37-2af83de8", "verdict": "ok", "en": ["Now it has stopped raining.", "It has stopped raining now."]}
+{"id": "8s:8831f12", "verdict": "reject", "reason": "Swedish error: 'ovanlig' for 'ovanligt', stray question mark"}
+{"id": "lb:2ad1f7dc-2a896452", "verdict": "ok", "en": ["It rains and rains.", "It is raining and raining."]}
+{"id": "lb:2ae69850-2a19f15f", "verdict": "ok", "en": ["Can dogs sound like that?"]}
+{"id": "8s:96e0a44", "verdict": "ok", "en": ["It has rained very much.", "It has rained an awful lot.", "It has rained a great deal."]}
+{"id": "lb:3242aabf4-32340ae92", "verdict": "reject", "reason": "needs context; no plain translation of 'natten till torsdagen'"}
+{"id": "8s:beb00ce", "verdict": "ok", "en": ["The referendum will be in a week.", "The referendum is in a week."]}
+{"id": "lb:324e0a825-32d1a36e3", "verdict": "ok", "en": ["It rained on Thursday.", "It rained on the Thursday."]}
+{"id": "8s:beffd2b", "verdict": "ok", "en": ["It was fourteen years ago.", "That was fourteen years ago."]}
+{"id": "lb:325730eef-3249bc6bf", "verdict": "reject", "reason": "specific news organisation; political"}
+{"id": "8s:c475aa8", "verdict": "ok", "en": ["It is raining and it is cold.", "It is raining and cold.", "It rains and is cold."]}
+{"id": "8s:db5e50e", "verdict": "reject", "reason": "specific news event; unclear 'him'"}
+{"id": "8s:db6acf7", "verdict": "ok", "en": ["It has rained a lot there."]}
+{"id": "8s:db6c28c", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:b1802a576-b1e9bfee6", "verdict": "ok", "en": ["Ditte is only thirteen years old, after all.", "After all, Ditte is only thirteen years old.", "Ditte is only thirteen, after all."]}
+{"id": "8s:f05a908", "verdict": "ok", "en": ["Only thirteen people work there."]}
+{"id": "lb:b1c703d00-b1ac3e1d6", "verdict": "ok", "en": ["I do not like dogs."]}
+{"id": "8s:f3325e7", "verdict": "ok", "en": ["It almost never rains there.", "It hardly ever rains there."]}
+{"id": "lb:b1f121af7-b1bd5f5e2", "verdict": "ok", "en": ["We are just out with the dog.", "We are only out with the dog."]}
+{"id": "lb:10306208-10fdbcc1", "verdict": "ok", "en": ["I cycle slowly.", "I am cycling slowly.", "I bike slowly."]}
+{"id": "lb:10888c0d-108dcb5c", "verdict": "ok", "en": ["His green eyes were kind and lively.", "His green eyes were kind and alert."]}
+{"id": "8s:038405d", "verdict": "ok", "en": ["It rains all the time.", "It is raining all the time."]}
+{"id": "lb:1088cdf5-103f8216", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:156e1303-15013029", "verdict": "ok", "en": ["Frida peeked down.", "Frida peeped down."]}
+{"id": "8s:03af9f1", "verdict": "ok", "en": ["The dog Hasse gets a fine prize.", "The dog Hasse is getting a fine prize.", "The dog Hasse gets a nice prize."]}
+{"id": "lb:15b6c649-159b58f5", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:15f34ed6-155e8bd2", "verdict": "ok", "en": ["It was a person with a dog."]}
+{"id": "8s:0a1f223", "verdict": "ok", "en": ["Many people want to buy dogs.", "Many want to buy dogs."]}
+{"id": "lb:2ad63fa5-2aa02d2d", "verdict": "ok", "en": ["It is raining, after all.", "After all, it is raining."]}
+{"id": "8s:0a26470", "verdict": "ok", "en": ["The dog came from another country."]}
+{"id": "8s:0a5fde2", "verdict": "ok", "en": ["The dog Zanna has an unusual job."]}
+{"id": "lb:2af6da0e-2a5bd6bc", "verdict": "ok", "en": ["It stops raining.", "It is stopping raining."]}
+{"id": "lb:320623f40-32a0b67f6", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:325184e6b-32f579d98", "verdict": "ok", "en": ["Now Enzo is healthy and lively again.", "Enzo is now healthy and lively again.", "Now Enzo is well and lively again."]}
+{"id": "8s:13c1420", "verdict": "ok", "en": ["It rained very much.", "It rained an awful lot.", "It rained a great deal."]}
+{"id": "8s:13dc8cc", "verdict": "ok", "en": ["Fourteen teams are taking part.", "Fourteen teams are participating.", "Fourteen teams take part."]}
+{"id": "lb:8a5e27fac-8a9c88258", "verdict": "ok", "en": ["The law decides whether you get a personal assistant.", "The law decides if you get a personal assistant."]}
+{"id": "8s:16eab9c", "verdict": "ok", "en": ["It has not rained for a long time.", "It has not rained in a long time."]}
+{"id": "lb:b101b9d3b-b1abb2fee", "verdict": "reject", "reason": "reporting clause; fragment"}
+{"id": "8s:16f6f81", "verdict": "ok", "en": ["The assistants are going to help teachers and students.", "The assistants will help teachers and students.", "The assistants are going to help teachers and pupils."]}
+{"id": "8s:3e79d44", "verdict": "reject", "reason": "ambiguous; needs context"}
+{"id": "8s:4c46025", "verdict": "ok", "en": ["The assistants' job is to help the teachers."]}
+{"id": "8s:4c8a220", "verdict": "ok", "en": ["They became his assistants."]}

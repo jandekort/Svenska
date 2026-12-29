@@ -1,0 +1,130 @@
+{"id": "8s:4c5e523", "verdict": "reject", "reason": "specific news person; Rosa is a name here, not the adjective rosa"}
+{"id": "lb:b1e46920b-b1cf90aac", "verdict": "reject", "reason": "needs context: comparison 'lika ... ' is incomplete"}
+{"id": "8s:8570679", "verdict": "reject", "reason": "specific campaign name (Rosa bandet); not the plain adjective"}
+{"id": "lb:8a5a516a1-8a82f0932", "verdict": "ok", "en": ["The computer talks when the child presses the screen.", "The computer speaks when the child presses on the screen.", "The computer talks when the child presses on the screen."]}
+{"id": "8s:0610004", "verdict": "ok", "en": ["They cannot read on the screens.", "They are not able to read on the screens."]}
+{"id": "8s:0acc98f", "verdict": "ok", "en": ["The politicians saw him on a screen."]}
+{"id": "8s:16c152f", "verdict": "ok", "en": ["They handed the jar over to the police officers.", "They gave the jar to the police officers.", "They handed the can over to the police officers."]}
+{"id": "lb:2a7fa505-2a772753", "verdict": "ok", "en": ["All the children get to take a note out of the jar.", "All children may take a slip of paper from the jar.", "All the children are allowed to take a note from the jar."]}
+{"id": "8s:7e46a1b", "verdict": "ok", "en": ["People do not have to take care of the cans themselves.", "People do not need to take care of the cans themselves."]}
+{"id": "lb:8a5d4fa67-8a1f799b0", "verdict": "ok", "en": ["There are no buttons on old telephones.", "On old telephones there are no buttons.", "There are no buttons on old phones."]}
+{"id": "lb:b11fe22f7-b10877a35", "verdict": "ok", "en": ["Grandma presses the button.", "Grandma is pressing the button.", "Grandmother presses the button."]}
+{"id": "lb:2a576339-2ac93116", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:8a16ba97f-8a5677a1d", "verdict": "reject", "reason": "error: heading merged into the sentence"}
+{"id": "8s:1316b1c", "verdict": "ok", "en": ["Single bananas are often left over.", "Lonely bananas are often left behind.", "Single bananas are often left behind."]}
+{"id": "8s:dbac4a5", "verdict": "ok", "en": ["He got to eat bananas and sleep during the trip.", "He was allowed to eat bananas and sleep during the journey.", "He got to eat bananas and sleep during the journey."]}
+{"id": "8s:03abc04", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:96cfb8b", "verdict": "ok", "en": ["The law does not apply to glass bottles.", "The law does not apply to bottles made of glass."]}
+{"id": "8s:03ab56d", "verdict": "ok", "en": ["The bottle was special."]}
+{"id": "8s:03823bd", "verdict": "ok", "en": ["Recently the Brown family found a bottle on the beach.", "The Brown family recently found a bottle on the beach."]}
+{"id": "8s:7b738d9", "verdict": "ok", "en": ["He also takes care of reindeer.", "He also looks after reindeer."]}
+{"id": "8s:7e87105", "verdict": "ok", "en": ["They have reindeer near Kiruna.", "They have reindeer by Kiruna."]}
+{"id": "8s:f978f06", "verdict": "ok", "en": ["They have their reindeer there."]}
+{"id": "lb:8a776480a-8af24ad58", "verdict": "reject", "reason": "list-style sentence with bare noun; not a pattern to imitate"}
+{"id": "8s:7b29b0a", "verdict": "ok", "en": ["The letter is orange and easy to recognize.", "The letter is orange and easy to recognise."]}
+{"id": "8s:7eb27eb", "verdict": "ok", "en": ["The flower of the year is blue, green and a little orange.", "This year's flower is blue, green and a little orange.", "This year's flower is blue, green and a bit orange."]}
+{"id": "lb:1573171f-155f0e8f", "verdict": "ok", "en": ["It is a small gift for our English boys.", "It is a little gift to our English boys.", "It is a small present for our English boys."]}
+{"id": "8s:f050bce", "verdict": "reject", "reason": "specific news reference (Max)"}
+{"id": "8s:ccaa2e4", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:321026f56-32aa7c292", "verdict": "ok", "en": ["Fifteen of them rode motorcycles.", "Fifteen of them rode a motorcycle.", "Fifteen of them drove motorcycles."]}
+{"id": "8s:3e4d1dc", "verdict": "ok", "en": ["Five of them rode motorcycles.", "Five of them rode a motorcycle.", "Five of them went by motorcycle."]}
+{"id": "8s:4c65e95", "verdict": "ok", "en": ["He rode a motorcycle through the country.", "He travelled by motorcycle through the country."]}
+{"id": "lb:32c3678d3-3231ac7cc", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:0aedfd0", "verdict": "reject", "reason": "needs context: elliptical 'Exakt hur'"}
+{"id": "8s:3e5751e", "verdict": "reject", "reason": "awkward, news context"}
+{"id": "8s:16379ee", "verdict": "ok", "en": ["The state will pay half the salary.", "The state is going to pay half of the salary.", "The state will pay half the wages."]}
+{"id": "lb:3207bf8ce-329c74597", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:324646ac0-32d403338", "verdict": "reject", "reason": "specific organisation (SJ)"}
+{"id": "lb:15f9739c-15ba07b6", "verdict": "ok", "en": ["Moa talked and Samra listened.", "Moa chatted and Samra listened."]}
+{"id": "lb:b157ea919-b11238d29", "verdict": "ok", "en": ["What is she talking about?", "What does she talk about?"]}
+{"id": "lb:b192fb312-b117defd6", "verdict": "reject", "reason": "nonstandard spelling \"dom\""}
+{"id": "8s:c4f6e62", "verdict": "ok", "en": ["They want to defend their country."]}
+{"id": "lb:b1310c3e4-b153ef2d0", "verdict": "ok", "en": ["I should defend her, I know that.", "I ought to defend her, I know that."]}
+{"id": "8s:0a1d9b7", "verdict": "reject", "reason": "specific political topic"}
+{"id": "8s:3efae77", "verdict": "reject", "reason": "specific organisation (ANC), politics"}
+{"id": "8s:469dbf9", "verdict": "ok", "en": ["Many people have grown tired of mobile phones.", "Many have gotten tired of mobile phones.", "Many people have grown tired of cell phones."]}
+{"id": "lb:32e18010a-329daca42", "verdict": "ok", "en": ["Now the school's bosses have had enough.", "Now the school's managers have had enough.", "Now the school's bosses have grown tired."]}
+{"id": "8s:16d93a5", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:4c509d5", "verdict": "ok", "en": ["Plastic is bad for the environment."]}
+{"id": "8s:7b25270", "verdict": "ok", "en": ["Plastic is bad for nature."]}
+{"id": "lb:32381ae27-328025bcb", "verdict": "ok", "en": ["Journalists are not allowed to work with advertisements either.", "Journalists may not work with advertisements either.", "Journalists are not allowed to work with ads either."]}
+{"id": "8s:031c2b8", "verdict": "ok", "en": ["No advertisements may be about politics.", "No advertisements are allowed to be about politics.", "No ads may be about politics."]}
+{"id": "8s:7b7a0da", "verdict": "reject", "reason": "specific organisation (ESA); needs context"}
+{"id": "8s:166e0d4", "verdict": "reject", "reason": "specific technical term (PFAS)"}
+{"id": "8s:4717141", "verdict": "ok", "en": ["The team looks very strong."]}
+{"id": "lb:b151d3b17-b1168c01b", "verdict": "ok", "en": ["You are a strong guy.", "You are a strong boy."]}
+{"id": "8s:4cb12b1", "verdict": "ok", "en": ["There is unrest ahead of the election.", "It is tense ahead of the election.", "There is unrest before the election."]}
+{"id": "lb:8ab337eb9-8aff095b9", "verdict": "ok", "en": ["Everyone shall be equal before the law.", "Everyone should be equal before the law.", "All shall be equal before the law."]}
+{"id": "8s:7e8d695", "verdict": "ok", "en": ["People buy a lot before Christmas.", "People buy a lot ahead of Christmas.", "People are buying a lot before Christmas."]}
+{"id": "lb:b1283c779-b1ffbbe52", "verdict": "ok", "en": ["They tease me about everything.", "They tease me for everything."]}
+{"id": "lb:b194f24c5-b1759a1f8", "verdict": "reject", "reason": "nonstandard spelling \"mej\""}
+{"id": "lb:2aeb1d33-2a53083f", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:2a079e4d-2aa240ca", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "lb:2a6b77c6-2ae93073", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "lb:2a00c8ac-2ab910f9", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "lb:328323fe0-322635142", "verdict": "ok", "en": ["The police have had difficulty stopping the gangs.", "The police have had a hard time stopping the gangs.", "The police have found it hard to stop the gangs."]}
+{"id": "8s:7b7bfab", "verdict": "reject", "reason": "specific sports news (Uefa)"}
+{"id": "8s:be98d6d", "verdict": "reject", "reason": "specific sports news (Royal League)"}
+{"id": "8s:0336616", "verdict": "reject", "reason": "specific organisation (IPC)"}
+{"id": "lb:32e19eb28-3273eb947", "verdict": "reject", "reason": "specific political topic"}
+{"id": "lb:8abfb5516-8a40ae126", "verdict": "ok", "en": ["International schools get money from the state but not from the municipality.", "International schools receive money from the state but not from the municipality."]}
+{"id": "8s:8514196", "verdict": "ok", "en": ["After the meal there will be dancing.", "After the food there will be dancing.", "After the meal there is dancing."]}
+{"id": "8s:0694c74", "verdict": "ok", "en": ["She also does dance.", "She also does dancing.", "She is also involved in dance."]}
+{"id": "8s:135a299", "verdict": "ok", "en": ["They dance different dances.", "They are dancing different dances."]}
+{"id": "lb:32ba66996-32dcaf71e", "verdict": "ok", "en": ["The boy plays computer games on the internet.", "The boy is playing computer games on the internet.", "The boy plays computer games online."]}
+{"id": "lb:2aba9633-2ac458cc", "verdict": "ok", "en": ["I have got a new computer game that we can try.", "I have gotten a new computer game we can try.", "I have received a new computer game that we can try."]}
+{"id": "lb:2a2f942f-2adc0cee", "verdict": "ok", "en": ["Love goes up to his room and tries to play computer games.", "Love goes up to his room and tries to play a computer game."]}
+{"id": "8s:7b0ddce", "verdict": "reject", "reason": "misanalysed: 'Max' is the untaught word max (at most), not a name; specific news context"}
+{"id": "8s:7b97d41", "verdict": "reject", "reason": "awkward, news context"}
+{"id": "8s:f998bcc", "verdict": "ok", "en": ["Only ten people may gather.", "Only ten people are allowed to gather."]}
+{"id": "lb:103b0dbf-10e004d4", "verdict": "ok", "en": ["Erik did not believe his eyes.", "Erik could not believe his eyes."]}
+{"id": "lb:10565a9c-1098d021", "verdict": "ok", "en": ["He did not believe his eyes.", "He could not believe his eyes."]}
+{"id": "8s:06873c0", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:156a04c4-15b87a67", "verdict": "ok", "en": ["We had never thought that.", "We had never believed that.", "We would never have thought that."]}
+{"id": "8s:06911e9", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:15b50680-15581a3c", "verdict": "ok", "en": ["I hardly believed my eyes.", "I barely believed my eyes.", "I could hardly believe my eyes."]}
+{"id": "8s:0a52d49", "verdict": "ok", "en": ["In the past the king lived in the castle.", "The king used to live in the castle.", "Formerly the king lived in the palace."]}
+{"id": "lb:15ccc663-15a2723a", "verdict": "ok", "en": ["Maria and Pia lived there.", "There lived Maria and Pia."]}
+{"id": "lb:15fd2ea8-159661ba", "verdict": "ok", "en": ["Hugo lived with his father.", "Hugo lived with his dad."]}
+{"id": "lb:2a68abaf-2ade3c04", "verdict": "reject", "reason": "needs context: elliptical 'satte på'"}
+{"id": "lb:b10b35037-b1689f257", "verdict": "ok", "en": ["You did not think so, did you?", "You did not think that, did you?", "You did not believe that, did you?"]}
+{"id": "8s:47d2576", "verdict": "ok", "en": ["It was as everyone thought.", "It was as everybody thought.", "It was like everyone thought."]}
+{"id": "lb:10c911c3-10c74da2", "verdict": "ok", "en": ["Monday turned out as Erik had thought.", "Monday was as Erik had thought.", "Monday turned out the way Erik had thought."]}
+{"id": "lb:1560c93c-15740433", "verdict": "ok", "en": ["He did not feel well.", "He was not feeling well.", "He did not feel good."]}
+{"id": "lb:2afdbae7-2a7b2274", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7bcfad1", "verdict": "ok", "en": ["That was where he lived.", "It was there that he lived.", "It was where he lived."]}
+{"id": "8s:7e380db", "verdict": "ok", "en": ["They did not believe the man."]}
+{"id": "8s:7e64294", "verdict": "ok", "en": ["The boy lived with his mother.", "The boy lived with his mom."]}
+{"id": "lb:b11947952-b166d3485", "verdict": "ok", "en": ["He did not think so!", "He did not believe that!", "He did not think that!"]}
+{"id": "8s:7eb5579", "verdict": "ok", "en": ["She has lived there for a long time.", "She has lived there long."]}
+{"id": "8s:7edc0dc", "verdict": "ok", "en": ["People did not believe him."]}
+{"id": "lb:b1727914e-b11db2da1", "verdict": "ok", "en": ["What did you think then?", "What did you believe then?"]}
+{"id": "8s:8537bde", "verdict": "ok", "en": ["The doctors did not think so either.", "The doctors did not believe that either.", "The doctors did not think that either."]}
+{"id": "lb:b1a8232a5-b13ea39a3", "verdict": "ok", "en": ["I did not feel good from that.", "That did not make me feel good.", "It did not make me feel well."]}
+{"id": "8s:858ec5d", "verdict": "ok", "en": ["Hani felt very bad afterwards.", "Hani felt very unwell afterwards."]}
+{"id": "lb:b1b495d1d-b1ee550c7", "verdict": "ok", "en": ["Apparently he lived there.", "He apparently lived there."]}
+{"id": "lb:b1bc61828-b14220c2d", "verdict": "ok", "en": ["Father did not believe it!", "Father did not think so!", "Dad did not believe it!"]}
+{"id": "8s:88a48da", "verdict": "ok", "en": ["After the programme she felt bad.", "After the program she felt bad.", "After the programme she felt unwell."]}
+{"id": "lb:b1d71cff1-b15136ee5", "verdict": "ok", "en": ["Just as I thought.", "Exactly as I thought.", "Just like I thought."]}
+{"id": "8s:96faa3a", "verdict": "ok", "en": ["He also felt very bad.", "He also felt very unwell.", "He was also feeling very bad."]}
+{"id": "lb:b1ee9bd29-b16f8f2dc", "verdict": "ok", "en": ["Did anyone live here?", "Did someone live here?", "Did anybody live here?"]}
+{"id": "8s:be2cea4", "verdict": "ok", "en": ["It turned out as everyone thought.", "It turned out the way everyone thought.", "It turned out as everybody thought."]}
+{"id": "8s:be5ff72", "verdict": "ok", "en": ["The young people lived with American families.", "The youths lived with American families."]}
+{"id": "lb:1526eb8a-157f8fca", "verdict": "ok", "en": ["He thought that it was fully possible.", "He believed that it was entirely possible.", "He thought it was quite possible."]}
+{"id": "lb:2a2f244c-2aaed0b8", "verdict": "ok", "en": ["At first I thought that it was dad.", "First I thought it was dad.", "At first I believed that it was dad."]}
+{"id": "8s:dbfaea5", "verdict": "ok", "en": ["Researchers have thought that for a long time.", "Researchers have believed that for a long time.", "Scientists have thought that for a long time."]}
+{"id": "8s:f003e54", "verdict": "ok", "en": ["It turned out as the experts thought.", "It turned out the way the experts thought.", "It turned out as the experts believed."]}
+{"id": "8s:f01817e", "verdict": "ok", "en": ["That was what everyone thought.", "It was what everyone thought.", "That was what everybody believed."]}
+{"id": "8s:f33c0cc", "verdict": "ok", "en": ["The girls have felt very bad.", "The girls have been feeling very bad.", "The girls have felt very unwell."]}
+{"id": "lb:3284e32bd-32226ccd7", "verdict": "ok", "en": ["It turned out exactly as everyone had thought.", "It turned out just as everyone had thought.", "It turned out exactly as everybody had believed."]}
+{"id": "8s:4738ea0", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:47cfc39", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:4c2e592", "verdict": "ok", "en": ["The Swedish state has decided that.", "That is what the Swedish state has decided."]}
+{"id": "lb:1551c330-151bcb73", "verdict": "reject", "reason": "needs context: unclear 'tryckte till skivan'"}
+{"id": "lb:1553ab20-15a8823e", "verdict": "ok", "en": ["Frida squeezed his hand in reply.", "Frida pressed his hand in reply.", "Frida squeezed his hand in answer."]}
+{"id": "8s:4ce3108", "verdict": "ok", "en": ["That money is from the state.", "That money comes from the state."]}
+{"id": "lb:2a263209-2a042d7b", "verdict": "reject", "reason": "confusing name (Turbin); needs context"}
+{"id": "lb:2ab6c22f-2ad1baa5", "verdict": "ok", "en": ["How strong you are.", "How strong you are!"]}
+{"id": "lb:323930070-323dc10d0", "verdict": "ok", "en": ["It has been expensive for the state.", "That has been expensive for the state."]}
+{"id": "lb:b1037bda9-b153b7985", "verdict": "ok", "en": ["He looks strong."]}
+{"id": "8s:7eaded5", "verdict": "ok", "en": ["Sarah Rashid wants to be strong."]}

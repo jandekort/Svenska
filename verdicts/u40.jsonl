@@ -1,0 +1,130 @@
+{"id": "lb:100f1296-10c451a3", "verdict": "ok", "en": ["He was good at rowing."]}
+{"id": "lb:8a4d4c72e-8ae900736", "verdict": "ok", "en": ["The grade says how good you are.", "The mark says how good you are.", "The grade says how capable you are."]}
+{"id": "lb:b10f00f6f-b1e231ed0", "verdict": "ok", "en": ["She is really good.", "She is really capable.", "She is really clever."]}
+{"id": "8s:7e88378", "verdict": "ok", "en": ["Sweden's bank, Riksbanken, raises the interest rate.", "Sweden's bank, Riksbanken, is raising the interest rate."]}
+{"id": "8s:c472b95", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:cceb226", "verdict": "ok", "en": ["The interest rate is still very low."]}
+{"id": "lb:b1df2fef0-b1d2fd7c1", "verdict": "ok", "en": ["She stops in front of me.", "In front of me she stops for a moment.", "She is stopping in front of me."]}
+{"id": "lb:107bd727-10e11563", "verdict": "ok", "en": ["He is standing in front of me!", "He stands in front of me!"]}
+{"id": "lb:1522c00a-15ff2b09", "verdict": "ok", "en": ["Suddenly I saw someone in front of me.", "Suddenly I saw somebody in front of me."]}
+{"id": "8s:060564d", "verdict": "ok", "en": ["They are worried about democracy."]}
+{"id": "8s:060668c", "verdict": "ok", "en": ["Saudi Arabia is not a democracy."]}
+{"id": "lb:8a5fafefb-8a315c873", "verdict": "reject", "reason": "needs context: unclear 'det', a title"}
+{"id": "lb:107544bd-1024e1b3", "verdict": "reject", "reason": "needs context: ambiguous 'fick', unclear situation"}
+{"id": "lb:2a2c97c1-2a35acba", "verdict": "ok", "en": ["He carefully wipes them away.", "He wipes them away carefully.", "He is carefully wiping them away."]}
+{"id": "lb:b11304433-b1eb86f59", "verdict": "ok", "en": ["Now it just has to dry.", "Now it just needs to dry."]}
+{"id": "8s:03305cc", "verdict": "ok", "en": ["It can create big problems.", "That can create big problems.", "It can cause big problems."]}
+{"id": "lb:8aada0168-8aac4f3d3", "verdict": "ok", "en": ["It creates no new jobs.", "It does not create any new jobs."]}
+{"id": "8s:06933fd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32146b2c0-3235054e0", "verdict": "ok", "en": ["Next month the talks about peace begin.", "The talks about peace begin next month.", "Next month the peace talks start."]}
+{"id": "lb:32ee95479-32396ada6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:85796b5", "verdict": "ok", "en": ["When will there be peace?", "When is there going to be peace?"]}
+{"id": "8s:038c3aa", "verdict": "ok", "en": ["The books are going to become a TV series.", "The books will become a TV series."]}
+{"id": "8s:065bb28", "verdict": "reject", "reason": "needs context: 'another' series, a title"}
+{"id": "8s:7e11151", "verdict": "ok", "en": ["The TV series has a different name.", "The TV series has an unusual name."]}
+{"id": "8s:0300d5c", "verdict": "ok", "en": ["They want to get away from the rain.", "They want to escape the rain."]}
+{"id": "lb:15bcb544-15ca835f", "verdict": "ok", "en": ["It was not possible to get away.", "It was impossible to get away."]}
+{"id": "lb:b1599ed4c-b1215227e", "verdict": "ok", "en": ["He went off a bit while he changed clothes.", "He moved away a little while he changed.", "He stepped aside a bit while he got changed."]}
+{"id": "lb:32da52b97-32467a8d3", "verdict": "ok", "en": ["The accident happened when two trains collided.", "The accident happened when two trains crashed."]}
+{"id": "lb:320d9f6e7-3222a4a3f", "verdict": "ok", "en": ["Two boats with lots of people collided.", "Two boats with masses of people collided."]}
+{"id": "8s:88d4e7e", "verdict": "ok", "en": ["The bus collided with other cars.", "The bus crashed into other cars."]}
+{"id": "8s:06044f9", "verdict": "ok", "en": ["It is a crisis for the climate.", "There is a crisis for the climate."]}
+{"id": "8s:0a873be", "verdict": "ok", "en": ["They are going to talk about the climate.", "They will talk about the climate."]}
+{"id": "8s:1362359", "verdict": "ok", "en": ["Are you worried about the climate?"]}
+{"id": "lb:10f3b5b3-10bf843f", "verdict": "reject", "reason": "grammar: strong past (stack), v4 not reached"}
+{"id": "8s:7e95b11", "verdict": "ok", "en": ["Not everyone can work from home.", "Not all can work from home."]}
+{"id": "8s:be841fd", "verdict": "ok", "en": ["He got no letters from home.", "He did not get any letters from home.", "He received no letters from home."]}
+{"id": "8s:160cb56", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b11c208b3-b11c7ae8e", "verdict": "ok", "en": ["Of course there is nothing wrong with Malte.", "Naturally there is nothing wrong with Malte."]}
+{"id": "lb:b149446c0-b1ce4f854", "verdict": "ok", "en": ["Of course I miss.", "Naturally I miss."]}
+{"id": "lb:8a6b7582c-8a6b0a14e", "verdict": "ok", "en": ["Svartån flows through Örebro.", "Svartån runs through Örebro."]}
+{"id": "lb:b10af3403-b1f507843", "verdict": "reject", "reason": "literary metaphor, not something to imitate"}
+{"id": "lb:b1cc29746-b11c45920", "verdict": "ok", "en": ["The worry runs off me.", "The anxiety runs off me.", "The worry drains off me."]}
+{"id": "lb:2a5e7655-2a0de9d6", "verdict": "ok", "en": ["Inez puts the stones on the shelf.", "Inez is putting the stones on the shelf."]}
+{"id": "lb:103df1a4-108026e7", "verdict": "ok", "en": ["Erik looked over towards the football pitch.", "Erik looked away towards the football field.", "Erik looked over toward the soccer field."]}
+{"id": "lb:10d417ec-109bd0a3", "verdict": "ok", "en": ["He only thought about the football pitch.", "He thought only about the football field.", "He only thought about the soccer field."]}
+{"id": "lb:107a4846-107d9651", "verdict": "ok", "en": ["They have so much fun on the football pitch!", "They are having so much fun on the football field!", "They have so much fun on the soccer field!"]}
+{"id": "8s:063ea4e", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "lb:b10adb8c6-b1bdaf629", "verdict": "ok", "en": ["You have to eat properly.", "You must eat properly."]}
+{"id": "lb:2ad91fd3-2a9649a5", "verdict": "ok", "en": ["Johan eats properly and goes to school.", "Johan eats properly and goes to the school."]}
+{"id": "8s:0a99b23", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0aa3cca", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32394f74a-32a68775b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:328128bb0-3285e8cf7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:328268c9e-3288e29ec", "verdict": "ok", "en": ["The Israeli soldiers are trying to find him.", "The Israeli soldiers try to find him."]}
+{"id": "8s:4696d28", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32aab79c0-32ebe58b2", "verdict": "ok", "en": ["The man came to the school in the morning.", "The man came to the school before noon."]}
+{"id": "lb:2aba3479-2ae0f1e3", "verdict": "ok", "en": ["Mum was at home in the morning and took care of Alva.", "Mom was home in the morning and took care of Alva.", "Mum was at home in the morning and looked after Alva."]}
+{"id": "8s:06b7dd1", "verdict": "ok", "en": ["They are going to continue working the whole morning.", "They will continue to work all morning.", "They are going to keep working all morning."]}
+{"id": "8s:4cab976", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7b4dc8a", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32072b531-32eceb70f", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:10511572-10b7b80a", "verdict": "ok", "en": ["The alarm has gone off, after all.", "The alarm has gone off, you know.", "The alarm has gone off."]}
+{"id": "lb:100988bf-10d1de37", "verdict": "ok", "en": ["Now the alarm stopped.", "The alarm stopped now."]}
+{"id": "8s:7e8f3fa", "verdict": "reject", "reason": "needs context: headline-like, unclear what alarm"}
+{"id": "8s:06aa0b1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ab0f69", "verdict": "ok", "en": ["He has been a refugee himself.", "He himself has been a refugee."]}
+{"id": "lb:3222e48ad-32a84c88f", "verdict": "ok", "en": ["The children come to Sweden as refugees.", "The children are coming to Sweden as refugees."]}
+{"id": "8s:132cda8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13b65fc", "verdict": "ok", "en": ["They think the system is difficult.", "They think the system is hard.", "They think that the system is difficult."]}
+{"id": "lb:8acec0a42-8a96b0c8c", "verdict": "ok", "en": ["I do not believe in our political system."]}
+{"id": "lb:8a41f05dd-8a1fa16ec", "verdict": "ok", "en": ["People should not get sick at their workplaces.", "People should not become ill at their workplaces."]}
+{"id": "8s:be5cdc4", "verdict": "ok", "en": ["Schools and workplaces have closed."]}
+{"id": "lb:8a58c289b-8abe3e7b6", "verdict": "ok", "en": ["Some people cannot work at ordinary workplaces.", "Some people cannot work in ordinary workplaces."]}
+{"id": "lb:8a0f39ec6-8a6a30ae4", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "lb:8a63961cc-8a6f6b1d3", "verdict": "ok", "en": ["It means that everyone should have somewhere to sleep.", "That means that everyone should have somewhere to sleep.", "It means that everyone is to have somewhere to sleep."]}
+{"id": "lb:2a7b859f-2aa67507", "verdict": "ok", "en": ["When he comes out he cannot see her anywhere."]}
+{"id": "8s:1386af9", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32d304f94-32d36d403", "verdict": "ok", "en": ["They discuss economy and trade between the countries.", "They are discussing economy and trade between the countries.", "They discuss the economy and trade between the countries."]}
+{"id": "lb:8acf99bbc-8ac159f4f", "verdict": "ok", "en": ["There is also a lot of trade on the internet.", "There is also much trade on the internet.", "There is also a lot of commerce on the internet."]}
+{"id": "lb:320781a7c-32642749f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:cc2b992", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f032e1d", "verdict": "ok", "en": ["Politicians and ambassadors were there.", "Politicians and ambassadors took part.", "Politicians and ambassadors were present."]}
+{"id": "8s:061f0ad", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a9c1eeab-8a710ac1f", "verdict": "ok", "en": ["Democracy means that the people decide."]}
+{"id": "lb:8ae604b45-8ad49c275", "verdict": "ok", "en": ["They are going to protect our democracy.", "They will protect our democracy.", "They are to protect our democracy."]}
+{"id": "8s:066dc7e", "verdict": "reject", "reason": "needs context: unclear 'they', political"}
+{"id": "8s:069b189", "verdict": "reject", "reason": "needs context: specific news statement"}
+{"id": "lb:100484c3-10d9e83b", "verdict": "ok", "en": ["The paint dried in just one hour.", "The paint dried in only an hour."]}
+{"id": "8s:0a3eb1d", "verdict": "ok", "en": ["It is important for democracy.", "That is important for democracy."]}
+{"id": "8s:0a64f2a", "verdict": "ok", "en": ["We have to work on democracy.", "We must work on democracy.", "We have to work with democracy."]}
+{"id": "8s:0a934a0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1552eacf-15b3f397", "verdict": "ok", "en": ["Now it has to dry.", "Now it can dry.", "Now it gets to dry."]}
+{"id": "8s:0a989fc", "verdict": "ok", "en": ["The country was not a democracy."]}
+{"id": "lb:1599d9bd-154eb3fe", "verdict": "ok", "en": ["I had practised at home in front of the mirror.", "I had trained at home in front of the mirror."]}
+{"id": "8s:0acee85", "verdict": "ok", "en": ["Now we are a democracy.", "We are a democracy now."]}
+{"id": "lb:3239aadcc-32e6d2eb4", "verdict": "ok", "en": ["The area lies on the border with Somalia.", "The area is on the border to Somalia.", "The area is located at the border with Somalia."]}
+{"id": "lb:3253778ef-32ed08645", "verdict": "ok", "en": ["The area is very dangerous."]}
+{"id": "8s:1372512", "verdict": "ok", "en": ["Forest is good for the climate.", "Forests are good for the climate."]}
+{"id": "8s:13bc680", "verdict": "ok", "en": ["They have been allowed to create art.", "They have got to create art."]}
+{"id": "lb:32beb8b8e-326a1dcee", "verdict": "ok", "en": ["Large areas have ended up under water.", "Big areas have ended up under water."]}
+{"id": "8s:13de014", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a3714dd1-8a4870e97", "verdict": "ok", "en": ["People must have knowledge about democracy.", "People have to have knowledge about democracy."]}
+{"id": "8s:163a3c7", "verdict": "ok", "en": ["It is bad for democracy.", "That is bad for democracy."]}
+{"id": "lb:8a433e211-8ac7dd594", "verdict": "ok", "en": ["It is very important for democracy.", "That is very important for democracy."]}
+{"id": "8s:16475f0", "verdict": "ok", "en": ["The refugees have a very hard time.", "The refugees are having a very hard time.", "The refugees have it very hard."]}
+{"id": "8s:168e58e", "verdict": "ok", "en": ["Is it bad for democracy?", "Is that bad for democracy?"]}
+{"id": "8s:3e58018", "verdict": "ok", "en": ["They are going to talk about the refugees.", "They will talk about the refugees."]}
+{"id": "lb:8a7300267-8a3746452", "verdict": "ok", "en": ["Sweden is a democracy."]}
+{"id": "lb:8a8a3153d-8a50b3361", "verdict": "ok", "en": ["It is about democracy."]}
+{"id": "8s:4739046", "verdict": "ok", "en": ["The refugees get too little help.", "The refugees are getting too little help.", "The refugees receive too little help."]}
+{"id": "lb:8acddb942-8a5322540", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c60c2b", "verdict": "ok", "en": ["It is good for the climate.", "That is good for the climate."]}
+{"id": "8s:4cac235", "verdict": "ok", "en": ["The refugees have a very hard time.", "The refugees are having a very hard time.", "The refugees have it very hard."]}
+{"id": "lb:b14792d1d-b10e08e24", "verdict": "ok", "en": ["They stop in front of us.", "They are stopping in front of us."]}
+{"id": "8s:4cdf135", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b18f9d92a-b160128c6", "verdict": "ok", "en": ["He was really good.", "He was really capable.", "He was truly good."]}
+{"id": "8s:72176cd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1bff9bd7-b1e7808ca", "verdict": "ok", "en": ["Two girls stop in front of us.", "Two girls are stopping in front of us."]}
+{"id": "8s:7b1fc0d", "verdict": "ok", "en": ["China is not a democracy."]}
+{"id": "8s:7b36613", "verdict": "ok", "en": ["Above all she helped the children.", "Most of all she helped the children."]}
+{"id": "8s:7b43266", "verdict": "ok", "en": ["They want democracy back.", "They want to have democracy back."]}
+{"id": "8s:7b57813", "verdict": "reject", "reason": "needs context: unclear meaning, political"}
+{"id": "lb:1597db8e-15c6320b", "verdict": "reject", "reason": "needs context: ambiguous 'planet'"}
+{"id": "8s:7b655e4", "verdict": "ok", "en": ["It is a large area.", "It is a big area.", "That is a large area."]}
+{"id": "8s:7b75067", "verdict": "reject", "reason": "doubtful Swedish: adjective agreement (viktig)"}
+{"id": "8s:7b8ac4c", "verdict": "ok", "en": ["The forests are important for the climate."]}
+{"id": "8s:7bee607", "verdict": "ok", "en": ["They do not want democracy.", "They do not want to have democracy."]}
+{"id": "lb:327eb6591-32cf72812", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7e10bc5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32b5686a8-3245d184f", "verdict": "ok", "en": ["We have a tough year ahead of us.", "We have a tough year in front of us."]}

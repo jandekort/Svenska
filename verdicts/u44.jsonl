@@ -1,0 +1,130 @@
+{"id": "8s:4c26a21", "verdict": "ok", "en": ["The bacterium came from fresh chicken."]}
+{"id": "lb:b1747d118-b1188d186", "verdict": "ok", "en": ["It is tastiest fresh and warm.", "It is best fresh and warm.", "It tastes best fresh and warm."]}
+{"id": "lb:b1b01ccb8-b1cf86c19", "verdict": "ok", "en": ["We can take butter."]}
+{"id": "8s:96e8a96", "verdict": "reject", "reason": "needs context: unclear 'they', odd statement"}
+{"id": "8s:3e7199f", "verdict": "ok", "en": ["The taste does not only depend on the price.", "The taste does not depend only on the price."]}
+{"id": "8s:854cf3b", "verdict": "reject", "reason": "needs context: smell and taste of what"}
+{"id": "lb:b1adab92d-b16cf71ad", "verdict": "ok", "en": ["She poured a glass of wine."]}
+{"id": "lb:2a91d847-2ae635bc", "verdict": "ok", "en": ["If I am allowed, I can eat ten pancakes!", "If I may, I can eat ten pancakes!"]}
+{"id": "8s:7bee78b", "verdict": "ok", "en": ["They make pizza together.", "They are making pizza together.", "They cook pizza together."]}
+{"id": "8s:7e141f3", "verdict": "ok", "en": ["The restaurant is called Ria Pizza.", "The restaurant's name is Ria Pizza."]}
+{"id": "8s:85a162d", "verdict": "ok", "en": ["I make pizza the old way.", "I make pizza in the old way."]}
+{"id": "lb:321f0160a-320336642", "verdict": "ok", "en": ["A group wants to change politics.", "A group wants to change the policy."]}
+{"id": "8s:4640841", "verdict": "reject", "reason": "specific organisation, political (Junilistan)"}
+{"id": "lb:8a57fbea7-8a75cb9fd", "verdict": "ok", "en": ["It changed his life.", "That changed his life."]}
+{"id": "lb:109e4a8a-103d9a70", "verdict": "ok", "en": ["The children nag and nag.", "The children keep nagging."]}
+{"id": "lb:2a833283-2ad8849d", "verdict": "reject", "reason": "needs context: the name Love is confusing out of context"}
+{"id": "lb:b1486768a-b12b1268d", "verdict": "ok", "en": ["What good does it do that you nag?", "What does it help that you nag?"]}
+{"id": "8s:f03edb8", "verdict": "ok", "en": ["Together they scored sixteen goals.", "They scored sixteen goals together."]}
+{"id": "lb:323dbfb52-32a672baf", "verdict": "ok", "en": ["It is sixteen years since Nepal became a democracy.", "It has been sixteen years since Nepal became a democracy."]}
+{"id": "8s:46303ff", "verdict": "ok", "en": ["The ban applies to young people under sixteen.", "The ban applies to young people under sixteen years old."]}
+{"id": "lb:32d3d605e-325835333", "verdict": "ok", "en": ["The ferry was on its way from Saudi Arabia to Egypt."]}
+{"id": "8s:0aac559", "verdict": "reject", "reason": "needs context: unclear 'it', specific ferry"}
+{"id": "8s:859570d", "verdict": "ok", "en": ["The ferry is called Marco Polo.", "The ferry's name is Marco Polo."]}
+{"id": "lb:8a9cd7325-8a1053533", "verdict": "reject", "reason": "needs context: unclear 'this', specific project name"}
+{"id": "lb:b15485518-b121763bf", "verdict": "ok", "en": ["Now he was no longer alive.", "Now he was not alive any longer."]}
+{"id": "lb:8a1566d66-8aa398a15", "verdict": "reject", "reason": "grammar: passive (tas); unsuitable content"}
+{"id": "8s:130fc01", "verdict": "ok", "en": ["They had to stop their visit."]}
+{"id": "8s:3ebac04", "verdict": "ok", "en": ["The visit is something very unusual."]}
+{"id": "lb:32995bf15-326e59b5a", "verdict": "ok", "en": ["They were visiting the mother.", "They were on a visit to the mother."]}
+{"id": "lb:8a1e0ab98-8a9a05990", "verdict": "ok", "en": ["He works as an interpreter and journalist.", "He works as an interpreter and a journalist."]}
+{"id": "lb:8acba4e96-8a4d92de8", "verdict": "ok", "en": ["You have even less time if you use an interpreter."]}
+{"id": "8s:034d436", "verdict": "reject", "reason": "grammar: borde ha + supine (auxiliaries of unit 47)"}
+{"id": "8s:0a0d9c2", "verdict": "ok", "en": ["It can be dangerous bacteria.", "It may be dangerous bacteria."]}
+{"id": "8s:0a96346", "verdict": "ok", "en": ["There they can find bacteria.", "They can find bacteria there."]}
+{"id": "8s:032792b", "verdict": "ok", "en": ["The fire burns during the whole Olympics.", "The fire burns throughout the Olympics."]}
+{"id": "lb:2a505c83-2aaa7a06", "verdict": "ok", "en": ["Soon a nice little fire is burning.", "Soon a fine little fire is burning."]}
+{"id": "8s:cc089ae", "verdict": "ok", "en": ["It can easily start burning.", "It can easily start to burn.", "It can easily catch fire."]}
+{"id": "lb:b1d4fa2e9-b15559c38", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:f9bc733", "verdict": "reject", "reason": "needs context: 'other holidays' than which"}
+{"id": "lb:107e3316-109f3638", "verdict": "ok", "en": ["I have got permission from Jansson to borrow four horses.", "I have been given permission by Jansson to borrow four horses."]}
+{"id": "lb:32e423ad7-32a646f47", "verdict": "reject", "reason": "political: party statistics from a news item"}
+{"id": "lb:32f9510f5-32c496d8d", "verdict": "reject", "reason": "political: party statistics from a news item"}
+{"id": "8s:7befed7", "verdict": "ok", "en": ["Unemployment is now nine percent.", "The unemployment is now nine percent."]}
+{"id": "8s:3ef2fe0", "verdict": "reject", "reason": "specific person from a news event"}
+{"id": "lb:32c6abf8d-3231623e2", "verdict": "ok", "en": ["The Frenchmen were half a minute behind the Swedes.", "The French were half a minute behind the Swedes."]}
+{"id": "8s:7e76fd3", "verdict": "ok", "en": ["The French are angry with their government.", "The French are angry at their government."]}
+{"id": "8s:0a9741b", "verdict": "ok", "en": ["Security should be the most important thing.", "Safety should be the most important thing."]}
+{"id": "lb:324e70ccc-3277aab0d", "verdict": "ok", "en": ["People need security.", "People need safety."]}
+{"id": "8s:db2381e", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:1037d6c2-104028e9", "verdict": "ok", "en": ["She thought about grandfather's cat.", "She thought of grandfather's cat.", "She was thinking about grandpa's cat."]}
+{"id": "lb:b1ef2c9ed-b1124e022", "verdict": "ok", "en": ["It was a black cat."]}
+{"id": "lb:100e5aeb-10caec0f", "verdict": "ok", "en": ["It was only a cat, after all.", "It was just a cat, after all.", "It was only a cat."]}
+{"id": "8s:0611289", "verdict": "ok", "en": ["It is popular among tourists.", "It is popular with tourists."]}
+{"id": "8s:062b503", "verdict": "ok", "en": ["He is one of the tourists."]}
+{"id": "8s:06c4423", "verdict": "ok", "en": ["Tourists are important for Thailand.", "Tourists are important to Thailand."]}
+{"id": "8s:7bb38d4", "verdict": "ok", "en": ["Some journalists have investigated the incident.", "Some journalists have investigated the event."]}
+{"id": "8s:7ee242e", "verdict": "reject", "reason": "specific title that a learner cannot place"}
+{"id": "lb:326cf1a1b-32949c38c", "verdict": "reject", "reason": "specific news event, needs context ('that incident')"}
+{"id": "lb:b11168fb2-b1ef521ed", "verdict": "ok", "en": ["Sepp usually obeys."]}
+{"id": "8s:f9ae6f0", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:b1377bd44-b1c518f5c", "verdict": "ok", "en": ["I do not have to obey Staffan if I do not want to.", "I do not need to obey Staffan if I do not want to."]}
+{"id": "8s:85e78fd", "verdict": "ok", "en": ["They are seldom seriously ill.", "They are rarely seriously ill.", "They are seldom seriously sick."]}
+{"id": "lb:32f7b2deb-32dacb52b", "verdict": "reject", "reason": "needs context: 'such questions'; convoluted"}
+{"id": "8s:960b3f6", "verdict": "ok", "en": ["He seldom drinks alcohol.", "He rarely drinks alcohol."]}
+{"id": "lb:b127f147f-b1aeb4fa7", "verdict": "ok", "en": ["It is a memory.", "That is a memory."]}
+{"id": "lb:104aa110-104f9dd0", "verdict": "reject", "reason": "needs context: unclear 'it', apposition fragment"}
+{"id": "8s:c444630", "verdict": "ok", "en": ["He has the best memory in the world.", "He has the world's best memory."]}
+{"id": "8s:8815bc6", "verdict": "reject", "reason": "specific person, dated news"}
+{"id": "8s:be33b81", "verdict": "reject", "reason": "specific person, dated news"}
+{"id": "8s:be6af7d", "verdict": "reject", "reason": "specific person, dated news"}
+{"id": "lb:32d59e292-3268cf536", "verdict": "ok", "en": ["Despite two investigations, nobody knows the truth.", "Despite two investigations, no one knows the truth."]}
+{"id": "8s:f0db1d2", "verdict": "ok", "en": ["He has only told the truth."]}
+{"id": "lb:b18012cff-b14f1d2da", "verdict": "reject", "reason": "needs context: unclear 'it', unidiomatic on its own"}
+{"id": "8s:1643193", "verdict": "ok", "en": ["Unfortunately, it has become worse.", "Unfortunately, it has gotten worse."]}
+{"id": "8s:9601904", "verdict": "ok", "en": ["Unfortunately, it is very little.", "It is unfortunately very little."]}
+{"id": "lb:32bbe6359-32eff37d6", "verdict": "ok", "en": ["Unfortunately, it did not go so well for the Swedes.", "Unfortunately, it did not go very well for the Swedes."]}
+{"id": "lb:1057163b-103fa5e1", "verdict": "ok", "en": ["Cats do that when they are happy.", "Cats do so when they are content.", "Cats do that when they feel at home."]}
+{"id": "lb:105fed5c-1088e2a6", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'Dom'"}
+{"id": "lb:1072bfa7-1005d663", "verdict": "ok", "en": ["I can only have one cat.", "I can only have a cat."]}
+{"id": "8s:1309084", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "lb:10a10026-10465415", "verdict": "ok", "en": ["It is a beautiful cat, after all.", "It is a beautiful cat."]}
+{"id": "lb:10b8908c-104e47b9", "verdict": "ok", "en": ["Lisa was not a cat.", "Lisa was no cat."]}
+{"id": "8s:3eb941d", "verdict": "ok", "en": ["That kind of bacteria is dangerous.", "That sort of bacteria is dangerous.", "Bacteria of that kind are dangerous."]}
+{"id": "lb:10bd4e75-10e2ae2b", "verdict": "ok", "en": ["You are not a cat.", "You are no cat."]}
+{"id": "8s:4620f39", "verdict": "ok", "en": ["Several of them were tourists."]}
+{"id": "lb:2ad5e6da-2a863abd", "verdict": "ok", "en": ["It may have been a cat.", "It could have been a cat.", "It can have been a cat."]}
+{"id": "8s:46a4d64", "verdict": "ok", "en": ["Many of them were tourists."]}
+{"id": "8s:4c3486d", "verdict": "ok", "en": ["The tourists are important for Greece.", "The tourists are important to Greece."]}
+{"id": "lb:8a09f5e1a-8a386cb29", "verdict": "ok", "en": ["EHEC is a bacterium."]}
+{"id": "8s:7e67b53", "verdict": "ok", "en": ["Tussi is our neighbours' cat.", "Tussi is our neighbors' cat."]}
+{"id": "8s:8525845", "verdict": "ok", "en": ["They are popular among tourists.", "They are popular with tourists."]}
+{"id": "8s:a4aa09f", "verdict": "ok", "en": ["It makes the bacteria die.", "It causes the bacteria to die."]}
+{"id": "lb:3203f8004-324b9974b", "verdict": "reject", "reason": "political, war: specific news event"}
+{"id": "8s:cc4b2bb", "verdict": "ok", "en": ["The city makes money from the tourists.", "The town makes money from the tourists.", "The city earns money from the tourists."]}
+{"id": "lb:328ebddd2-3276f7a4c", "verdict": "ok", "en": ["He was a tourist."]}
+{"id": "8s:cce84dd", "verdict": "ok", "en": ["There she will meet the Pope.", "She is going to meet the Pope there."]}
+{"id": "lb:32bef1f34-32ccf0eff", "verdict": "reject", "reason": "specific news event, needs context ('also')"}
+{"id": "8s:db42ae2", "verdict": "ok", "en": ["The tourists are important on Gotland."]}
+{"id": "lb:8a0fa5abe-8a0ad5c47", "verdict": "ok", "en": ["One's own home should be a source of security.", "Your own home should be a place of safety."]}
+{"id": "8s:dbd35c8", "verdict": "ok", "en": ["The tourists provide jobs and money.", "The tourists give jobs and money."]}
+{"id": "lb:8a34e281b-8ac710d8b", "verdict": "reject", "reason": "political campaigning"}
+{"id": "8s:f01628d", "verdict": "ok", "en": ["The group asks the Pope for help.", "The group is asking the Pope for help."]}
+{"id": "lb:8a3ea3023-8aa8eef0a", "verdict": "reject", "reason": "needs context: 'instead', specific place"}
+{"id": "8s:f3043ef", "verdict": "reject", "reason": "political: specific party"}
+{"id": "lb:10c02c86-10f40550", "verdict": "ok", "en": ["One cat more or less does not matter.", "A cat more or less does not matter."]}
+{"id": "8s:f906458", "verdict": "ok", "en": ["It is over ten percent.", "It is more than ten percent."]}
+{"id": "lb:32b58b6c9-32f4ca115", "verdict": "ok", "en": ["Now he is healthy and wants to tell the truth.", "Now he is well and wants to tell the truth."]}
+{"id": "8s:f9098e7", "verdict": "ok", "en": ["Now prosecutors will investigate the incident.", "Now prosecutors are going to investigate the incident."]}
+{"id": "8s:f98e237", "verdict": "ok", "en": ["No tourists are allowed to come there.", "No tourists may come there."]}
+{"id": "8s:f99002b", "verdict": "ok", "en": ["They want to listen to the Pope."]}
+{"id": "8s:f9ad3a0", "verdict": "ok", "en": ["No tourists come to Sweden.", "No tourists are coming to Sweden."]}
+{"id": "lb:8a478537d-8a0771ff0", "verdict": "reject", "reason": "needs context: unclear meaning on its own"}
+{"id": "lb:b107b8541-b185b9987", "verdict": "reject", "reason": "needs context: meaning unclear on its own"}
+{"id": "8s:f9c2fa6", "verdict": "ok", "en": ["It is about two cats."]}
+{"id": "8s:030b6e5", "verdict": "ok", "en": ["Now over seven percent are unemployed.", "Now more than seven percent are unemployed."]}
+{"id": "8s:0355613", "verdict": "reject", "reason": "needs context: comparative without a reference"}
+{"id": "8s:03f6cc5", "verdict": "reject", "reason": "needs context: news fragment, odd on its own"}
+{"id": "8s:0606794", "verdict": "ok", "en": ["They are not tourists.", "It is not tourists."]}
+{"id": "lb:10b47c40-10a4af27", "verdict": "ok", "en": ["The conversation with Maja's mother is the beginning of a lot of events.", "The conversation with Maja's mum is the start of a lot of events."]}
+{"id": "8s:06599df", "verdict": "ok", "en": ["They say that she must obey.", "They say that she should obey.", "They say that she has to obey."]}
+{"id": "lb:2ad33cfb-2a9788db", "verdict": "ok", "en": ["Grandfather does not make a sound, however much Inez nags.", "Grandpa does not say a word, no matter how much Inez nags."]}
+{"id": "8s:066ae8f", "verdict": "ok", "en": ["They were important memories."]}
+{"id": "8s:06b15c9", "verdict": "reject", "reason": "needs context: odd on its own"}
+{"id": "lb:329e44b02-32a52c988", "verdict": "ok", "en": ["Thirty percent say that they want him to quit.", "Thirty percent say that they want him to stop."]}
+{"id": "8s:06b9ad6", "verdict": "ok", "en": ["They do not need to ask for permission.", "They do not have to ask for permission.", "They do not need to ask permission."]}
+{"id": "8s:0a00a9f", "verdict": "ok", "en": ["Now they are investigating the incident.", "Now they investigate the incident."]}
+{"id": "lb:32db3e2ba-3226d13c3", "verdict": "reject", "reason": "specific news context; convoluted"}
+{"id": "8s:0a30a05", "verdict": "ok", "en": ["He also filmed the incident.", "He also filmed the event."]}
+{"id": "lb:8a45385f5-8a468a890", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:0ad6654", "verdict": "ok", "en": ["They are looking for bacteria.", "They look for bacteria."]}
