@@ -15,6 +15,7 @@ POOL = BUILD / "cache" / "pool.jsonl.gz"
 FORMS = BUILD / "cache" / "forms.json"
 PLAN = BUILD / "plan.json"
 REPORTS = BUILD / "reports"
+SITE = ROOT / "docs"          # the course interface; finalize writes course.js next to index.html
 OPEN_CLASSES = ("nn", "vb", "av", "nl")
 
 

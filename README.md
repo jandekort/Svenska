@@ -12,6 +12,7 @@ build in about five seconds, and one agent role.
     config/    the decisions: outline, themes, settings
     verdicts/  the judge's verdict on each candidate sentence, written once
     build/     generated; delete it and rebuild at any time
+    docs/      the course interface: index.html, and course.js which finalize generates
 
 Change the course by changing `config/`. Nobody edits `build/`. Nothing is ever repaired:
 a doubtful sentence is dropped and the next one is used.
@@ -37,7 +38,7 @@ run unless you change `[sentences]` in the settings, `svenska/extract.py`, or th
 | `extract` | the two corpora, Sen*Lex | `build/cache/` (sentence pool), `reports/extract.md` | 4 min |
 | `plan` | pool, `config/` | `build/plan.json`, `build/vocabulary.tsv`, `reports/plan.md` | 4 s |
 | `choose` | pool, plan | `build/candidates/uNN.jsonl` | 1 s |
-| `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `build/course.js`, `reports/status.md`; exit 1 on errors | 1 s |
+| `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `docs/course.js`, `reports/status.md`; exit 1 on errors | 1 s |
 
 `course` runs `plan choose finalize`. `all` runs everything.
 
@@ -139,7 +140,7 @@ To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/huma
 
 ## The course interface
 
-Open `app/index.html` in a browser (double-click; no server needed).
+Open `docs/index.html` in a browser (double-click; no server needed).
 
 - **Outline.** The 16 chapters and 80 units, each with its focus, the grammar it opens,
   how many sentences it has, and your best result.
@@ -148,8 +149,10 @@ Open `app/index.html` in a browser (double-click; no server needed).
 - **Practice.** Three kinds of exercise: build the English sentence from tiles, build the
   Swedish sentence, type the English. Results are remembered in the browser.
 
-The page reads `build/course.js`, which `finalize` rewrites every time, so it always shows
-the current course. Each view has its own address (`#unit=6`, `#practice=6`), and the
+The page reads `course.js` in the same folder, which `finalize` rewrites every time, so it
+always shows the current course. `docs/` is self-contained, so it can be served as a
+static site (for example GitHub Pages from the `docs` folder). A published site makes the
+sentences public: credit the sources as listed below, and see `raw/README.md` on the Kelly list. Each view has its own address (`#unit=6`, `#practice=6`), and the
 browser's Back button works.
 
 "Flag sentence" during practice marks a sentence you want out; "Download flags" at the end

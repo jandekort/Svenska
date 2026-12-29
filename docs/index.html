@@ -161,10 +161,10 @@
   </section>
 </main>
 
-<script src="../build/course.js"></script>
+<script src="course.js"></script>
 <script>
 "use strict";
-// Course data (outline and finished units) comes from build/course.js, written by `python3 -m svenska finalize`.
+// Course data (outline and finished units) comes from course.js in this folder, written by `python3 -m svenska finalize`.
 const GRAMMAR = {"inf": "infinitive", "def": "definite singular", "objpron": "object pronouns", "plur": "plural", "rel": "relative som", "adjdef": "definite adjectives", "demo": "demonstratives", "poss": "possessives", "gen": "genitive -s", "v1": "past tense, 1st conjugation", "defplur": "definite plural", "ord": "ordinal numbers", "v2": "past tense, 2nd conjugation", "v3": "past tense, 3rd conjugation", "cmp": "comparison", "refl": "reflexive sig", "cond": "skulle", "imp": "imperative", "v4": "past tense, strong verbs", "pcprf": "past participle", "pass": "passive", "pcprs": "present participle"};
 const CONTRACTIONS = {"i'm":"i am","you're":"you are","he's":"he is","she's":"she is","it's":"it is","we're":"we are",
   "they're":"they are","that's":"that is","what's":"what is","who's":"who is","where's":"where is","there's":"there is",
@@ -213,7 +213,7 @@ function wordSpan(x) {
 
 function showOutline() {
   const C = window.COURSE, res = results();
-  if (!C) { $("hint").textContent = "The course data was not found. Run  python3 -m svenska finalize  and open this page from the project's app folder."; return; }
+  if (!C) { $("hint").textContent = "The course data was not found. Run  python3 -m svenska finalize  to create course.js next to this page."; return; }
   const ready = C.units.filter(u => u.sentences.length).length;
   $("totals").textContent = `${ready} of ${C.units.length} units ready · ${C.units.reduce((n, u) => n + u.sentences.length, 0)} sentences`;
   const box = $("chapters"); box.innerHTML = "";

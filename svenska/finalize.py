@@ -1,6 +1,6 @@
-"""Step 5: candidates + verdicts -> build/units/uNN.jsonl, build/course.js, and the checks.
+"""Step 5: candidates + verdicts -> build/units/uNN.jsonl, docs/course.js, and the checks.
 
-build/course.js holds the outline and every finished unit in one file that app/index.html
+docs/course.js holds the outline and every finished unit in one file that docs/index.html
 loads, so the course can be browsed and practised by opening that page in a browser.
 
 A verdict is one line in verdicts/uNN.jsonl, written once by the judge:
@@ -107,7 +107,7 @@ def run():
             warnings.append(f"u{n:02d}: only {len(cands)} candidates (the pool has {u['sentences']} sentences for this unit)")
         if judged and len(judged) == len(cands) and len(final) < cfg["sentences_per_unit"]:
             warnings.append(f"u{n:02d}: fully judged, {len(final)} sentences accepted, target {cfg['sentences_per_unit']}")
-    with open(common.BUILD / "course.js", "w", encoding="utf-8") as f:      # the outline and finished units, for app/index.html
+    with open(common.SITE / "course.js", "w", encoding="utf-8") as f:       # the outline and finished units, for docs/index.html
         f.write("window.COURSE = " + json.dumps(dict(target=cfg["sentences_per_unit"], units=course), ensure_ascii=False) + ";\n")
     common.REPORTS.mkdir(parents=True, exist_ok=True)
     with open(common.REPORTS / "status.md", "w", encoding="utf-8") as f:
