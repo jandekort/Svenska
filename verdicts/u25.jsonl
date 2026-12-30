@@ -128,3 +128,84 @@
 {"id": "8s:4c0bd28", "verdict": "ok", "en": ["The USA has great power.", "The USA has a lot of power."]}
 {"id": "lb:b169d4a20-b1783a63c", "verdict": "ok", "en": ["Mom works all the time.", "Mum works all the time.", "Mom is always working."]}
 {"id": "8s:4c412d9", "verdict": "ok", "en": ["He scored four goals."]}
+{"id": "lb:2a214b4d-2a9f98ef", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'"}
+{"id": "8s:163c586", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3efaac9", "verdict": "reject", "reason": "unsuitable: political, unclear party"}
+{"id": "lb:b116b1d37-b1a01cf43", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15d3511d-152c90bd", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0355304", "verdict": "ok", "en": ["She scores many goals.", "She scores a lot of goals."]}
+{"id": "lb:8ad1a62fe-8ab8b38c2", "verdict": "ok", "en": ["That is half as much money.", "It is half as much money."]}
+{"id": "lb:3234fbdd8-322ccb475", "verdict": "ok", "en": ["Thousands of people were left without electricity.", "Thousands of people were without electricity.", "Thousands of people were left without power."]}
+{"id": "lb:8a25b8dbb-8a25082ae", "verdict": "ok", "en": ["They check how the EU uses its money.", "They control how the EU uses its money."]}
+{"id": "lb:8ae1e6e47-8a957c499", "verdict": "ok", "en": ["Gustav's wife Greta is one of them."]}
+{"id": "lb:8aaf01500-8ae0a4d3f", "verdict": "ok", "en": ["Half of them are doctors or nurses."]}
+{"id": "8s:cc57cf5", "verdict": "ok", "en": ["Thousands of people have seen them."]}
+{"id": "8s:1366cf6", "verdict": "ok", "en": ["He then became free.", "Then he became free.", "He was then free."]}
+{"id": "lb:32a4fe331-3216f6339", "verdict": "reject", "reason": "grammar: passive supine"}
+{"id": "lb:b1321b7e9-b19dc37be", "verdict": "reject", "reason": "ambiguous: 'den här'"}
+{"id": "lb:100c9a44-1090ce0b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7eab174", "verdict": "ok", "en": ["He quit last year.", "He stopped last year."]}
+{"id": "lb:32abac87f-320c66d8d", "verdict": "ok", "en": ["Only half as many young people think the same thing.", "Only half as many young people think the same."]}
+{"id": "8s:7ea5608", "verdict": "reject", "reason": "Swedish error: 'Tio tusentals'"}
+{"id": "8s:cc70079", "verdict": "ok", "en": ["The Centre Party has several proposals.", "The Center Party has several proposals."]}
+{"id": "lb:322cf2896-32227ba35", "verdict": "ok", "en": ["His life could not be saved."]}
+{"id": "lb:32b22192e-32186cac8", "verdict": "ok", "en": ["She has not trained since then.", "She has not practised since then."]}
+{"id": "lb:325e699d1-324887406", "verdict": "ok", "en": ["Some of them are immigrants from the Middle East."]}
+{"id": "8s:be765ae", "verdict": "reject", "reason": "specific news person/organisation"}
+{"id": "lb:15c2677a-15759591", "verdict": "reject", "reason": "ambiguous: 'plan', colloquial 'sånt'"}
+{"id": "8s:9616608", "verdict": "ok", "en": ["It came last week.", "It arrived last week."]}
+{"id": "8s:cc1cf8f", "verdict": "ok", "en": ["More than half pay.", "More than half are paying."]}
+{"id": "8s:3eda694", "verdict": "ok", "en": ["Thousands of people had to wait for their trains."]}
+{"id": "8s:03b7897", "verdict": "ok", "en": ["He was the leader of the Centre Party.", "He was leader of the Centre Party.", "He was the leader of the Center Party."]}
+{"id": "lb:8a972592a-8a0e13243", "verdict": "ok", "en": ["People can decide over their lives.", "People can decide about their lives.", "People can make decisions about their lives."]}
+{"id": "lb:b1b4d6792-b1d7e9eb9", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:f953c66", "verdict": "ok", "en": ["They are counted as children.", "They count as children."]}
+{"id": "lb:325603c4f-32f01c180", "verdict": "ok", "en": ["It was not particularly difficult for him.", "It was not especially hard for him.", "It was not particularly hard for him."]}
+{"id": "lb:10323c14-104af7ba", "verdict": "ok", "en": ["I can hardly tell about everything.", "I can barely tell about everything.", "I can hardly tell you about everything."]}
+{"id": "8s:85d8174", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc50132", "verdict": "ok", "en": ["The result was fair."]}
+{"id": "8s:06d31c4", "verdict": "ok", "en": ["Anna-Carin Ahlquist lost the match.", "Anna-Carin Ahlquist lost the game."]}
+{"id": "8s:13b327c", "verdict": "ok", "en": ["There were many goals.", "There were a lot of goals."]}
+{"id": "lb:32906b683-32fdaea5f", "verdict": "ok", "en": ["She scored both of Sweden's goals.", "She made both of Sweden's goals."]}
+{"id": "8s:3eabc90", "verdict": "ok", "en": ["They intend to vote against.", "They intend to vote against it.", "They plan to vote against it."]}
+{"id": "lb:b1d05f4ce-b12f1016d", "verdict": "ok", "en": ["Now he is always happy.", "Now he is happy all the time."]}
+{"id": "8s:46a337b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a3d32e5-2a5dea76", "verdict": "ok", "en": ["He always wants to listen to it.", "He always wants to listen to that one."]}
+{"id": "lb:2ac2aa30-2a1f8943", "verdict": "ok", "en": ["Why are you always with Alva?", "Why are you with Alva all the time?"]}
+{"id": "lb:2af3777f-2ad28069", "verdict": "ok", "en": ["She always gets angry over nothing.", "She always gets angry for nothing.", "She always gets angry about nothing."]}
+{"id": "8s:4c58a7f", "verdict": "ok", "en": ["They are also allowed to vote.", "They may also vote.", "They also get to vote."]}
+{"id": "8s:4c7685f", "verdict": "ok", "en": ["She scored nine goals.", "She made nine goals."]}
+{"id": "lb:3221ddee2-326c75d51", "verdict": "ok", "en": ["After that goal the match was over.", "After that goal the game was over."]}
+{"id": "lb:3223747eb-327c472e3", "verdict": "ok", "en": ["Only six countries voted for Sweden."]}
+{"id": "8s:4cdc1bb", "verdict": "ok", "en": ["The Riksdag voted on the matter.", "Parliament voted on the matter.", "The parliament voted on the matter."]}
+{"id": "lb:323eb6d49-320bbc952", "verdict": "ok", "en": ["There were unusually many who voted.", "Unusually many people voted."]}
+{"id": "8s:4cdc1d9", "verdict": "ok", "en": ["The election is unusually even.", "The election is unusually close."]}
+{"id": "lb:32747b028-3204dbe76", "verdict": "ok", "en": ["He was president before the election too.", "He was president before the election as well.", "He was also president before the election."]}
+{"id": "lb:327c39aab-329aea0ff", "verdict": "reject", "reason": "specific news person/organisation"}
+{"id": "lb:3299be60a-32ce797fa", "verdict": "reject", "reason": "specific news person/organisation"}
+{"id": "8s:72a4148", "verdict": "reject", "reason": "specific news person/organisation"}
+{"id": "lb:32a14453b-32389441a", "verdict": "ok", "en": ["The team lost all five of its matches.", "The team lost all its five matches.", "The team lost all five of their matches."]}
+{"id": "8s:72b0664", "verdict": "ok", "en": ["The party lost many votes.", "The party lost a lot of votes."]}
+{"id": "lb:32aacef06-325b1cb5e", "verdict": "ok", "en": ["He also scored the Swedish goal.", "He also made the Swedish goal."]}
+{"id": "8s:72d2f63", "verdict": "reject", "reason": "specific news person/organisation"}
+{"id": "lb:32abcd08a-32cd4016b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b072aa", "verdict": "ok", "en": ["The president does not like that.", "The president does not like it."]}
+{"id": "lb:32e83b604-32362c95a", "verdict": "ok", "en": ["She scored three of Canada's goals.", "She made three of Canada's goals."]}
+{"id": "8s:7b4f761", "verdict": "ok", "en": ["Four parties voted no."]}
+{"id": "lb:8acc3e2ce-8a86d5fef", "verdict": "ok", "en": ["I have got a new life.", "I have gotten a new life.", "I have been given a new life."]}
+{"id": "8s:7b9966d", "verdict": "ok", "en": ["The police officer lost his job.", "The police officer lost her job.", "The policeman lost his job."]}
+{"id": "lb:8aee9ebd9-8ac64f08c", "verdict": "ok", "en": ["A president can have great power.", "A president can have a lot of power."]}
+{"id": "8s:7be26b1", "verdict": "ok", "en": ["That time Sweden lost.", "Sweden lost that time."]}
+{"id": "lb:b142a0f23-b1f5ec7a8", "verdict": "reject", "reason": "not to imitate: stylistic repetition"}
+{"id": "8s:7e154ea", "verdict": "ok", "en": ["People are also allowed to vote.", "People may also vote.", "People also get to vote."]}
+{"id": "lb:b1c9d7a4c-b1a633569", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e2fe26", "verdict": "ok", "en": ["He becomes the new president.", "He will be the new president.", "He is becoming the new president."]}
+{"id": "lb:b1dfedc07-b1f26c23d", "verdict": "ok", "en": ["I cannot live that life."]}
+{"id": "8s:7e53ae1", "verdict": "ok", "en": ["No team scored a goal.", "No team scored.", "Neither team scored."]}
+{"id": "8s:7e55f0e", "verdict": "ok", "en": ["She scored two goals.", "She made two goals."]}
+{"id": "lb:1096b9ba-1001ceb8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e65440", "verdict": "ok", "en": ["All three scored.", "All three scored goals.", "All three scored a goal."]}
+{"id": "8s:7e8c446", "verdict": "ok", "en": ["Several lose their jobs.", "Several are losing their jobs.", "Several people lose their jobs."]}
+{"id": "lb:2a33bf06-2a49f33c", "verdict": "ok", "en": ["Now she notices that the backpack is heavy.", "Now she notices the backpack is heavy."]}
+{"id": "lb:2a4eeaee-2ad260d3", "verdict": "ok", "en": ["In the summer you can hardly see the house.", "In summer you can barely see the house.", "In the summer one can hardly see the house."]}
+{"id": "8s:7eb0c69", "verdict": "ok", "en": ["Everyone else voted yes.", "All the others voted yes."]}

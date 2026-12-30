@@ -2,6 +2,7 @@
 {"id": "8s:0693c6c", "unit": 17, "sv": "Folk från hela världen är där.", "en": ["People from all over the world are there.", "People from the whole world are there."], "source": "8 Sidor", "targets": ["värld/nn"]}
 {"id": "lb:2aad0418-2ae26e1f", "unit": 17, "sv": "Mormor älskar blommor.", "en": ["Grandma loves flowers.", "Grandmother loves flowers."], "source": "LäSBarT", "targets": ["blomma/nn"]}
 {"id": "lb:1074df3e-108b9e72", "unit": 17, "sv": "Hela gatan kommer att vakna!", "en": ["The whole street will wake up!", "The whole street is going to wake up!"], "source": "LäSBarT", "targets": ["gata/nn"]}
+{"id": "lb:8af8b2dd9-8a12f9b15", "unit": 17, "sv": "Du kan välja att lyssna på texten.", "en": ["You can choose to listen to the text."], "source": "LäSBarT", "targets": ["lyssna/vb", "text/nn"]}
 {"id": "8s:7badc6c", "unit": 17, "sv": "Det blir sex konserter.", "en": ["There will be six concerts."], "source": "8 Sidor", "targets": ["konsert/nn"]}
 {"id": "8s:85f5f99", "unit": 17, "sv": "Tesla är ett amerikanskt företag.", "en": ["Tesla is an American company."], "source": "8 Sidor", "targets": ["amerikansk/av"]}
 {"id": "8s:03211c4", "unit": 17, "sv": "De går mot skogen.", "en": ["They walk towards the forest.", "They are walking towards the forest.", "They go towards the forest."], "source": "8 Sidor", "targets": ["skog/nn"]}
@@ -11,6 +12,7 @@
 {"id": "8s:03f1271", "unit": 17, "sv": "Vi är inte färdiga.", "en": ["We are not finished.", "We are not done.", "We are not ready."], "source": "8 Sidor", "targets": ["färdig/av"]}
 {"id": "lb:1524e640-15a42fa3", "unit": 17, "sv": "Det här fixar jag.", "en": ["I will fix this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["demo", "fixa/vb"]}
 {"id": "8s:0ae3df0", "unit": 17, "sv": "De delar ut priser.", "en": ["They hand out prizes.", "They give out prizes.", "They are handing out prizes."], "source": "8 Sidor", "targets": ["dela/vb", "pris/nn"]}
+{"id": "8s:037dd81", "unit": 17, "sv": "Det är mycket roligt.", "en": ["It is very fun.", "It is a lot of fun."], "source": "8 Sidor", "targets": ["rolig/av"]}
 {"id": "lb:2abf6ef3-2a1f8571", "unit": 17, "sv": "Alla har ryggsäckar.", "en": ["Everyone has backpacks.", "Everybody has backpacks."], "source": "LäSBarT", "targets": ["ryggsäck/nn"]}
 {"id": "8s:a4d7fc6", "unit": 17, "sv": "Maten åker hundra mil.", "en": ["The food travels a hundred Swedish miles.", "The food travels a thousand kilometres.", "The food travels a thousand kilometers."], "source": "8 Sidor", "targets": ["mil/nn"]}
 {"id": "lb:106d74e7-1034ac0c", "unit": 17, "sv": "Milo tar fram kortet.", "en": ["Milo takes out the card.", "Milo gets out the card."], "source": "LäSBarT", "targets": ["kort/nn"]}
@@ -33,6 +35,7 @@
 {"id": "8s:dbf7a28", "unit": 17, "sv": "Det är nio mil.", "en": ["It is nine Swedish miles.", "It is ninety kilometres.", "It is ninety kilometers."], "source": "8 Sidor", "targets": ["mil/nn"]}
 {"id": "lb:2a0201cf-2a1f51c7", "unit": 17, "sv": "Ingen lyssnar på henne.", "en": ["Nobody listens to her.", "No one listens to her.", "Nobody is listening to her."], "source": "LäSBarT", "targets": ["lyssna/vb"]}
 {"id": "lb:3219a8757-32c5fb820", "unit": 17, "sv": "En del tycker att det är för kort tid.", "en": ["Some think that it is too short a time.", "Some people think that it is too short a time."], "source": "LäSBarT", "targets": ["kort/av"]}
+{"id": "8s:030fd04", "unit": 17, "sv": "Det är många tusen sidor.", "en": ["It is many thousand pages.", "It is many thousands of pages."], "source": "8 Sidor", "targets": ["sida/nn"]}
 {"id": "lb:8a3aae53e-8aa2cc40b", "unit": 17, "sv": "Han äter mycket mediciner.", "en": ["He takes a lot of medicines.", "He takes a lot of medicine.", "He takes a lot of medication."], "source": "LäSBarT", "targets": ["medicin/nn"]}
 {"id": "8s:03cbea6", "unit": 17, "sv": "Landet måste spara pengar.", "en": ["The country has to save money.", "The country must save money."], "source": "8 Sidor", "targets": ["spara/vb"]}
 {"id": "8s:4ca6017", "unit": 17, "sv": "Restaurangen är inte på riktigt.", "en": ["The restaurant is not real.", "The restaurant is not for real."], "source": "8 Sidor", "targets": ["restaurang/nn"]}
@@ -43,30 +46,34 @@
 {"id": "lb:2ad7fc12-2ae414a2", "unit": 17, "sv": "Inte en blomma finns att se.", "en": ["Not a flower is to be seen.", "There is not a flower to be seen."], "source": "LäSBarT", "targets": ["blomma/nn"]}
 {"id": "8s:f9792ce", "unit": 17, "sv": "De säljer saker på gatan.", "en": ["They sell things on the street.", "They are selling things on the street.", "They sell things in the street."], "source": "8 Sidor", "targets": ["gata/nn"]}
 {"id": "8s:03b071b", "unit": 17, "sv": "Konserten är på fredag kväll.", "en": ["The concert is on Friday evening.", "The concert is on Friday night."], "source": "8 Sidor", "targets": ["konsert/nn"]}
+{"id": "8s:f95d92c", "unit": 17, "sv": "Många länder tar bort skog.", "en": ["Many countries remove forest.", "Many countries are removing forest."], "source": "8 Sidor", "targets": ["skog/nn"]}
 {"id": "8s:db01b5a", "unit": 17, "sv": "Först kan det vara sol.", "en": ["First it can be sunny.", "At first it can be sunny.", "First there can be sun."], "source": "8 Sidor", "targets": ["sol/nn"]}
 {"id": "8s:cc9dea0", "unit": 17, "sv": "Det är den normala tiden.", "en": ["It is the normal time.", "That is the normal time."], "source": "8 Sidor", "targets": ["normal/av"]}
 {"id": "8s:1354325", "unit": 17, "sv": "Nu finns ett färdigt förslag.", "en": ["Now there is a finished proposal."], "source": "8 Sidor", "targets": ["färdig/av"]}
 {"id": "lb:b1c1912c3-b1d7330f1", "unit": 17, "sv": "Det kan vi fixa.", "en": ["We can fix that.", "We can sort that out."], "source": "LäSBarT", "targets": ["fixa/vb"]}
 {"id": "8s:06067aa", "unit": 17, "sv": "Han får också priset.", "en": ["He also gets the prize.", "He also receives the prize.", "He gets the prize too."], "source": "8 Sidor", "targets": ["pris/nn"]}
+{"id": "lb:32a3ce93f-32f902a07", "unit": 17, "sv": "Det känns riktigt roligt.", "en": ["It feels really fun."], "source": "LäSBarT", "targets": ["rolig/av"]}
 {"id": "lb:2a8e3b2e-2a889b2d", "unit": 17, "sv": "Jag har en bra ryggsäck, tänker Edvin.", "en": ["I have a good backpack, thinks Edvin.", "I have a good backpack, Edvin thinks."], "source": "LäSBarT", "targets": ["ryggsäck/nn"]}
 {"id": "lb:2a7e2ef4-2a172d32", "unit": 17, "sv": "Du lyssnar ju inte!", "en": ["You are not listening!", "You do not listen!"], "source": "LäSBarT", "targets": ["lyssna/vb"]}
 {"id": "lb:b1347696e-b188eafdb", "unit": 17, "sv": "Det gäller att välja rätt sida.", "en": ["It is important to choose the right side.", "You have to choose the right side."], "source": "LäSBarT", "targets": ["sida/nn"]}
 {"id": "8s:724019a", "unit": 17, "sv": "Vanliga mediciner hjälper inte.", "en": ["Ordinary medicines do not help.", "Normal medicines do not help.", "Regular medicines do not help."], "source": "8 Sidor", "targets": ["medicin/nn"]}
 {"id": "8s:1643b44", "unit": 17, "sv": "Företaget måste spara pengar.", "en": ["The company has to save money.", "The company must save money."], "source": "8 Sidor", "targets": ["spara/vb"]}
+{"id": "8s:966f2a0", "unit": 17, "sv": "Restaurangen ligger nära staden Palma.", "en": ["The restaurant is near the city of Palma.", "The restaurant is located near the city of Palma.", "The restaurant lies near the city of Palma."], "source": "8 Sidor", "targets": ["restaurang/nn"]}
+{"id": "8s:db69e74", "unit": 17, "sv": "De visar filmer från hela världen.", "en": ["They show films from the whole world.", "They show films from all over the world.", "They show movies from all over the world.", "They are showing films from the whole world."], "source": "8 Sidor", "targets": ["värld/nn"]}
 {"id": "8s:0a60bb6", "unit": 17, "sv": "Museet handlar också om musik.", "en": ["The museum is also about music."], "source": "8 Sidor", "targets": ["museum/nn"]}
 {"id": "8s:f9d9c15", "unit": 17, "sv": "Känner du igen den texten?", "en": ["Do you recognise that text?", "Do you recognize that text?"], "source": "8 Sidor", "targets": ["text/nn"]}
-{"id": "8s:13bb8ec", "unit": 17, "sv": "Gruppen Roxette gör fyra konserter.", "en": ["The group Roxette is doing four concerts.", "The group Roxette does four concerts.", "The group Roxette is giving four concerts."], "source": "8 Sidor", "targets": ["konsert/nn"]}
 {"id": "8s:4c7238e", "unit": 17, "sv": "Vi behöver dessa människor.", "en": ["We need these people."], "source": "8 Sidor", "targets": ["demo", "denna/x"]}
-{"id": "8s:1602429", "unit": 17, "sv": "Tre författare får priset.", "en": ["Three authors get the prize.", "Three authors receive the prize.", "Three writers get the prize."], "source": "8 Sidor", "targets": ["pris/nn"]}
+{"id": "lb:8a1e5412a-8a47b2abf", "unit": 17, "sv": "Alla tycker olika om vad det är att vara normal.", "en": ["Everyone thinks differently about what it is to be normal.", "Everybody thinks differently about what it is to be normal."], "source": "LäSBarT", "targets": ["normal/av"]}
 {"id": "8s:85c3c9c", "unit": 17, "sv": "Det är åtta mil långt.", "en": ["It is eight Swedish miles long.", "It is eighty kilometres long.", "It is eighty kilometers long."], "source": "8 Sidor", "targets": ["mil/nn"]}
-{"id": "8s:1385e9d", "unit": 17, "sv": "Vad lyssnar du på?", "en": ["What are you listening to?", "What do you listen to?"], "source": "8 Sidor", "targets": ["lyssna/vb"]}
 {"id": "lb:10cc8e3c-10750936", "unit": 17, "sv": "Det är då hon ser kortet.", "en": ["That is when she sees the card.", "It is then that she sees the card."], "source": "LäSBarT", "targets": ["kort/nn"]}
-{"id": "8s:0a9e7da", "unit": 17, "sv": "Beatles har ett eget museum.", "en": ["The Beatles have their own museum.", "Beatles have their own museum.", "The Beatles have a museum of their own."], "source": "8 Sidor", "targets": ["museum/nn"]}
-{"id": "8s:f97f046", "unit": 17, "sv": "Skogen får oss att må bra.", "en": ["The forest makes us feel good.", "The forest makes us feel well."], "source": "8 Sidor", "targets": ["skog/nn"]}
+{"id": "8s:bebea73", "unit": 17, "sv": "Fabriken ligger utanför huvudstaden Dhaka.", "en": ["The factory is outside the capital Dhaka.", "The factory is located outside the capital Dhaka.", "The factory lies outside the capital Dhaka."], "source": "8 Sidor", "targets": ["huvudstad/nn"]}
+{"id": "8s:13f22d7", "unit": 17, "sv": "Vi skriver bara den här texten.", "en": ["We only write this text.", "We are only writing this text.", "We just write this text."], "source": "8 Sidor", "targets": ["demo", "text/nn"]}
+{"id": "8s:0698dc7", "unit": 17, "sv": "Den handlar om den amerikanska författaren Sylvia Plath.", "en": ["It is about the American author Sylvia Plath.", "It is about the American writer Sylvia Plath."], "source": "8 Sidor", "targets": ["amerikansk/av"]}
+{"id": "8s:85aaa06", "unit": 17, "sv": "Det ser ut som en glad sol.", "en": ["It looks like a happy sun."], "source": "8 Sidor", "targets": ["sol/nn"]}
 {"id": "lb:2aa8c8f7-2a1db27f", "unit": 17, "sv": "Detta går inte att förstå.", "en": ["This cannot be understood.", "This is impossible to understand."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
-{"id": "lb:10381ec7-10ff12b6", "unit": 17, "sv": "Jag berättar om allt roligt.", "en": ["I tell about all the fun things.", "I talk about all the fun things.", "I tell about everything fun."], "source": "LäSBarT", "targets": ["rolig/av"]}
-{"id": "lb:3288ee30c-32a82b7b6", "unit": 17, "sv": "Sjukhuset vill inte betala medicinen.", "en": ["The hospital does not want to pay for the medicine."], "source": "LäSBarT", "targets": ["medicin/nn"]}
-{"id": "8s:3eb2c2f", "unit": 17, "sv": "Nu måste företaget spara.", "en": ["Now the company has to save.", "Now the company must save."], "source": "8 Sidor", "targets": ["spara/vb"]}
+{"id": "8s:f9192d6", "unit": 17, "sv": "Tre forskare får dela på priset.", "en": ["Three researchers get to share the prize.", "Three scientists get to share the prize."], "source": "8 Sidor", "targets": ["dela/vb", "pris/nn"]}
+{"id": "8s:1300a5b", "unit": 17, "sv": "Hon undrar om tre år är för kort tid.", "en": ["She wonders if three years is too short a time.", "She wonders whether three years is too short a time."], "source": "8 Sidor", "targets": ["kort/av"]}
+{"id": "lb:8a890e382-8a21636b8", "unit": 17, "sv": "Du får betala för ett nytt kort.", "en": ["You have to pay for a new card.", "You must pay for a new card."], "source": "LäSBarT", "targets": ["kort/nn"]}
 {"id": "lb:108c6593-10580fb5", "unit": 17, "sv": "Det här ordnar jag.", "en": ["I will arrange this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:1548882d-1531e12e", "unit": 17, "sv": "Vad är det där?", "en": ["What is that?"], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:15ab2fbf-1596a256", "unit": 17, "sv": "Vad heter den här?", "en": ["What is this one called?", "What is this called?"], "source": "LäSBarT", "targets": ["demo"]}
@@ -86,15 +93,8 @@
 {"id": "lb:b166d285b-b1ded88d8", "unit": 17, "sv": "Vad ska det där bli?", "en": ["What is that going to be?", "What will that be?", "What is that supposed to be?"], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:b19bac979-b1f553b3a", "unit": 17, "sv": "Detta är Ulric.", "en": ["This is Ulric."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
 {"id": "8s:be32d54", "unit": 17, "sv": "Nu är den här.", "en": ["Now it is here.", "It is here now."], "source": "8 Sidor", "targets": ["demo"]}
+{"id": "lb:b1c09211c-b17b50a7b", "unit": 17, "sv": "Det här året är bra.", "en": ["This year is good."], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:10637c4f-10aa3a13", "unit": 17, "sv": "Elias vet inte allt det där.", "en": ["Elias does not know all that.", "Elias does not know all of that."], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:2a166304-2ae7c22c", "unit": 17, "sv": "Vet du vad det här är?", "en": ["Do you know what this is?"], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:2a222cd3-2abfd945", "unit": 17, "sv": "Känner du igen de här, Inez?", "en": ["Do you recognise these, Inez?", "Do you recognize these, Inez?"], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "lb:2af1d64d-2a188b9b", "unit": 17, "sv": "Vad menar du med det här?", "en": ["What do you mean by this?"], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "8s:0a04aed", "unit": 17, "sv": "Vi måste lösa det här.", "en": ["We have to solve this.", "We must solve this."], "source": "8 Sidor", "targets": ["demo"]}
-{"id": "lb:8a058f684-8ab0e1eb8", "unit": 17, "sv": "Dessa kan vi äta utan risk.", "en": ["We can eat these without risk."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
-{"id": "lb:b1382bd16-b12a1b39f", "unit": 17, "sv": "Jag är trött på det här.", "en": ["I am tired of this."], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "8s:3e526b6", "unit": 17, "sv": "Det ser roligt ut.", "en": ["It looks fun.", "It looks funny."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "8s:4621f20", "unit": 17, "sv": "Ericsson ska spara pengar.", "en": ["Ericsson is going to save money.", "Ericsson will save money."], "source": "8 Sidor", "targets": ["spara/vb"]}
-{"id": "8s:4756318", "unit": 17, "sv": "Nu måste landet spara.", "en": ["Now the country has to save.", "Now the country must save."], "source": "8 Sidor", "targets": ["spara/vb"]}
-{"id": "lb:2a028dbe-2a6cce73", "unit": 17, "sv": "Vi ska göra roliga saker.", "en": ["We are going to do fun things.", "We will do fun things."], "source": "LäSBarT", "targets": ["rolig/av"]}
-{"id": "8s:4ce1869", "unit": 17, "sv": "EU måste spara pengar.", "en": ["The EU has to save money.", "The EU must save money."], "source": "8 Sidor", "targets": ["spara/vb"]}
+{"id": "lb:2a54d945-2a2af2e8", "unit": 17, "sv": "Det här är det jag kan.", "en": ["This is what I know.", "This is what I can do."], "source": "LäSBarT", "targets": ["demo"]}

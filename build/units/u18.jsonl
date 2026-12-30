@@ -1,5 +1,7 @@
+{"id": "8s:0ac9734", "unit": 18, "sv": "Många bibliotek är borta.", "en": ["Many libraries are gone."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
 {"id": "8s:06fc57d", "unit": 18, "sv": "Är historien sann?", "en": ["Is the story true?"], "source": "8 Sidor", "targets": ["historia/nn"]}
 {"id": "lb:15c60bfa-15f7dec1", "unit": 18, "sv": "Du kan ju engelska!", "en": ["You know English, after all!", "But you know English!", "You do know English!"], "source": "LäSBarT", "targets": ["engelsk/av"]}
+{"id": "lb:324de1dde-322f5c0de", "unit": 18, "sv": "Resan tar sex minuter med tunnelbana.", "en": ["The trip takes six minutes by subway.", "The journey takes six minutes by subway.", "The trip takes six minutes by metro."], "source": "LäSBarT", "targets": ["tunnelbana/nn"]}
 {"id": "8s:f94474a", "unit": 18, "sv": "Amy älskar att måla.", "en": ["Amy loves to paint.", "Amy loves painting."], "source": "8 Sidor", "targets": ["måla/vb"]}
 {"id": "8s:0322c9f", "unit": 18, "sv": "Bron är alltid öppen.", "en": ["The bridge is always open."], "source": "8 Sidor", "targets": ["bro/nn"]}
 {"id": "8s:f9b6d46", "unit": 18, "sv": "Många sover på stranden.", "en": ["Many sleep on the beach.", "Many people sleep on the beach.", "Many are sleeping on the beach."], "source": "8 Sidor", "targets": ["strand/nn"]}
@@ -12,12 +14,15 @@
 {"id": "lb:1051da36-10b6bde1", "unit": 18, "sv": "Jag sätter mig upp.", "en": ["I sit up.", "I am sitting up."], "source": "LäSBarT", "targets": ["sätta/vb"]}
 {"id": "lb:10bd6afb-105abcc0", "unit": 18, "sv": "Det ser kul ut.", "en": ["It looks fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
 {"id": "lb:b17162b47-b137d0c23", "unit": 18, "sv": "Det är Malte, va?", "en": ["It is Malte, right?", "That is Malte, right?", "It is Malte, isn't it?"], "source": "LäSBarT", "targets": ["pron3", "va/x"]}
+{"id": "8s:03c0f4f", "unit": 18, "sv": "Linus har många vänner.", "en": ["Linus has many friends.", "Linus has a lot of friends."], "source": "8 Sidor", "targets": ["vän/nn"]}
 {"id": "lb:8a3d72c8e-8a22acd0b", "unit": 18, "sv": "På teatern kan detta hända.", "en": ["At the theatre this can happen.", "This can happen at the theatre.", "This can happen in the theatre."], "source": "LäSBarT", "targets": ["teater/nn"]}
 {"id": "8s:131f393", "unit": 18, "sv": "Många kommer till biblioteket.", "en": ["Many come to the library.", "Many people come to the library."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
 {"id": "lb:b124f40c2-b1a28c3e8", "unit": 18, "sv": "Det är en gammal historia.", "en": ["It is an old story.", "That is an old story."], "source": "LäSBarT", "targets": ["historia/nn", "pron3"]}
+{"id": "8s:7e2232f", "unit": 18, "sv": "Där pratar många engelska.", "en": ["Many people speak English there.", "Many speak English there."], "source": "8 Sidor", "targets": ["engelsk/av"]}
 {"id": "8s:9643202", "unit": 18, "sv": "Hon vill hinna med tunnelbanan.", "en": ["She wants to catch the subway.", "She wants to catch the metro.", "She wants to make it to the subway in time."], "source": "8 Sidor", "targets": ["tunnelbana/nn"]}
 {"id": "8s:7be5190", "unit": 18, "sv": "Det finns redan några broar.", "en": ["There are already some bridges.", "There are already a few bridges."], "source": "8 Sidor", "targets": ["bro/nn", "pron3"]}
 {"id": "lb:10928db7-102bf23d", "unit": 18, "sv": "Först ska jag bara titta på stranden.", "en": ["First I am just going to look at the beach.", "First I will just look at the beach."], "source": "LäSBarT", "targets": ["strand/nn"]}
+{"id": "lb:b1fc13ca8-b179d871b", "unit": 18, "sv": "Vi stannar länge vid sjön.", "en": ["We stay by the lake for a long time.", "We are staying by the lake for a long time.", "We stay a long time by the lake."], "source": "LäSBarT", "targets": ["sjö/nn"]}
 {"id": "lb:b1bf59022-b15f495d1", "unit": 18, "sv": "Himlen är hög.", "en": ["The sky is high."], "source": "LäSBarT", "targets": ["himmel/nn"]}
 {"id": "lb:2a18e54d-2a1cd9a5", "unit": 18, "sv": "Alva ser Love gå fram till tavlan.", "en": ["Alva sees Love walk up to the board.", "Alva sees Love go up to the board.", "Alva sees Love walk up to the painting."], "source": "LäSBarT", "targets": ["tavla/nn"]}
 {"id": "lb:10ba1e19-108ae844", "unit": 18, "sv": "Inom mig ser jag Tessa och Joel.", "en": ["Inside me I see Tessa and Joel.", "Within me I see Tessa and Joel."], "source": "LäSBarT", "targets": ["inom/x"]}
@@ -32,10 +37,12 @@
 {"id": "lb:2a60c74a-2a0662de", "unit": 18, "sv": "Alva vill inte gå ut på rasten.", "en": ["Alva does not want to go out at break.", "Alva does not want to go out during the break.", "Alva does not want to go out at recess."], "source": "LäSBarT", "targets": ["rast/nn"]}
 {"id": "lb:1035b6a1-10b915fa", "unit": 18, "sv": "Strax efter henne kommer Tim.", "en": ["Right after her comes Tim.", "Tim comes right after her.", "Just after her comes Tim."], "source": "LäSBarT", "targets": ["strax/x"]}
 {"id": "lb:2a40704f-2ab55748", "unit": 18, "sv": "Det är roligt att vara på biblioteket.", "en": ["It is fun to be at the library.", "It is fun to be in the library."], "source": "LäSBarT", "targets": ["bibliotek/nn", "pron3"]}
+{"id": "lb:10a4ee94-10429d21", "unit": 18, "sv": "Du kan ju redan lite engelska.", "en": ["You already know a little English.", "You already know some English."], "source": "LäSBarT", "targets": ["engelsk/av"]}
 {"id": "lb:2a820829-2a449666", "unit": 18, "sv": "Sen åker de hem med buss och tunnelbana.", "en": ["Then they go home by bus and subway.", "Then they travel home by bus and subway.", "Then they go home by bus and metro."], "source": "LäSBarT", "targets": ["pron3", "tunnelbana/nn"]}
 {"id": "8s:9621b3f", "unit": 18, "sv": "Jag kan ju inte simma.", "en": ["I cannot swim, after all.", "I cannot swim, you know."], "source": "8 Sidor", "targets": ["simma/vb"]}
 {"id": "8s:ccf4e3f", "unit": 18, "sv": "Människor får också gå över bron.", "en": ["People are also allowed to walk across the bridge.", "People may also walk across the bridge.", "People are also allowed to walk over the bridge."], "source": "8 Sidor", "targets": ["bro/nn"]}
 {"id": "lb:b19cfd10e-b1e8427c2", "unit": 18, "sv": "Visst är det en fin sjö?", "en": ["It is a nice lake, isn't it?", "Surely it is a nice lake?"], "source": "LäSBarT", "targets": ["pron3", "sjö/nn"]}
+{"id": "lb:b1e974d0f-b131e06dc", "unit": 18, "sv": "De kan vara där inom några minuter.", "en": ["They can be there within a few minutes.", "They can be there in a few minutes."], "source": "LäSBarT", "targets": ["inom/x", "pron3"]}
 {"id": "lb:8a81cd168-8a4e74af6", "unit": 18, "sv": "Det kostar mycket pengar.", "en": ["It costs a lot of money.", "That costs a lot of money.", "It costs much money."], "source": "LäSBarT", "targets": ["kosta/vb", "pron3"]}
 {"id": "8s:859d0ff", "unit": 18, "sv": "Det är dags för ishockey.", "en": ["It is time for ice hockey.", "It is time for hockey."], "source": "8 Sidor", "targets": ["ishockey/nn", "pron3"]}
 {"id": "8s:0a11462", "unit": 18, "sv": "De flyttar till Afrika.", "en": ["They are moving to Africa.", "They move to Africa."], "source": "8 Sidor", "targets": ["flytta/vb", "pron3"]}
@@ -44,20 +51,36 @@
 {"id": "lb:2a5b1509-2afc1b3a", "unit": 18, "sv": "Det är inte kul!", "en": ["It is not fun!", "That is not fun!"], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
 {"id": "lb:b1a1a74d3-b19994813", "unit": 18, "sv": "Du ska till Staffan, va?", "en": ["You are going to Staffan's, right?", "You are going to Staffan, right?", "You are going to Staffan's, aren't you?"], "source": "LäSBarT", "targets": ["va/x"]}
 {"id": "lb:b1f8f59bf-b175b7689", "unit": 18, "sv": "Frågan är bara hur.", "en": ["The question is just how.", "The only question is how."], "source": "LäSBarT", "targets": ["fråga/nn"]}
+{"id": "8s:163fc57", "unit": 18, "sv": "Det blir fler brott.", "en": ["There will be more crimes.", "There will be more crime.", "There are going to be more crimes."], "source": "8 Sidor", "targets": ["brott/nn", "pron3"]}
 {"id": "lb:2a6c090a-2a31a093", "unit": 18, "sv": "Nu ska vi snart gå ut på rast.", "en": ["Now we will soon go out for break.", "Now we are soon going out for break.", "Now we will soon go out for recess."], "source": "LäSBarT", "targets": ["rast/nn"]}
 {"id": "lb:159fac95-15406d8e", "unit": 18, "sv": "Filmen börjar strax!", "en": ["The film starts soon!", "The movie starts soon!", "The film is about to start!"], "source": "LäSBarT", "targets": ["strax/x"]}
 {"id": "lb:8a3a8ebfd-8a69937fb", "unit": 18, "sv": "De spelar teater, dansar eller målar.", "en": ["They do theatre, dance or paint.", "They act, dance or paint."], "source": "LäSBarT", "targets": ["måla/vb", "pron3", "teater/nn"]}
 {"id": "lb:8a4278777-8a00126a0", "unit": 18, "sv": "Det kan vara en skola eller ett bibliotek.", "en": ["It can be a school or a library.", "It could be a school or a library.", "It may be a school or a library."], "source": "LäSBarT", "targets": ["bibliotek/nn", "pron3"]}
+{"id": "lb:b1d9d0ca9-b16ac81ff", "unit": 18, "sv": "Vill du höra en rolig historia?", "en": ["Do you want to hear a funny story?"], "source": "LäSBarT", "targets": ["historia/nn"]}
 {"id": "8s:13327f3", "unit": 18, "sv": "Pojkar får ofta gamla engelska namn.", "en": ["Boys often get old English names.", "Boys are often given old English names."], "source": "8 Sidor", "targets": ["engelsk/av"]}
+{"id": "8s:96a0596", "unit": 18, "sv": "Nästa tunnelbana kommer om fem minuter.", "en": ["The next subway comes in five minutes.", "The next subway is coming in five minutes.", "The next subway train comes in five minutes."], "source": "8 Sidor", "targets": ["tunnelbana/nn"]}
 {"id": "8s:886a068", "unit": 18, "sv": "Therese Alshammar fortsätter att simma fort.", "en": ["Therese Alshammar continues to swim fast.", "Therese Alshammar keeps swimming fast."], "source": "8 Sidor", "targets": ["simma/vb"]}
+{"id": "8s:db79d0c", "unit": 18, "sv": "Bron ska vara klar nästa år.", "en": ["The bridge will be finished next year.", "The bridge will be ready next year.", "The bridge is going to be finished next year."], "source": "8 Sidor", "targets": ["bro/nn"]}
+{"id": "8s:857b72f", "unit": 18, "sv": "Många vill bo nära en strand.", "en": ["Many people want to live near a beach.", "Many want to live near a beach.", "Many people want to live close to a beach."], "source": "8 Sidor", "targets": ["strand/nn"]}
 {"id": "8s:f9c112c", "unit": 18, "sv": "Staden ligger vid sjön Glafsfjorden.", "en": ["The town is located by the lake Glafsfjorden.", "The city is located by the lake Glafsfjorden.", "The town lies by the lake Glafsfjorden."], "source": "8 Sidor", "targets": ["sjö/nn"]}
+{"id": "8s:7e597d5", "unit": 18, "sv": "Tavlan är över hundra år gammal.", "en": ["The painting is over a hundred years old.", "The painting is more than a hundred years old.", "The painting is over one hundred years old."], "source": "8 Sidor", "targets": ["tavla/nn"]}
+{"id": "8s:7e7ae0c", "unit": 18, "sv": "Hon somnar direkt.", "en": ["She falls asleep right away.", "She falls asleep immediately.", "She falls asleep directly."], "source": "8 Sidor", "targets": ["direkt/x"]}
 {"id": "8s:03dba65", "unit": 18, "sv": "De tycker om att leva.", "en": ["They like living.", "They like to live."], "source": "8 Sidor", "targets": ["leva/vb", "pron3"]}
 {"id": "lb:b1f066a60-b179bf3e1", "unit": 18, "sv": "Jag är snart tolv år.", "en": ["I am soon twelve years old.", "I will soon be twelve years old.", "I am almost twelve years old."], "source": "LäSBarT", "targets": ["tolv/nl"]}
 {"id": "lb:2aae5d30-2a596e89", "unit": 18, "sv": "Hur kul är det?", "en": ["How fun is that?", "How fun is it?"], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
+{"id": "8s:7be8d44", "unit": 18, "sv": "Ofta säger människor vad de tycker genom att prata.", "en": ["Often people say what they think by talking.", "People often say what they think by talking."], "source": "8 Sidor", "targets": ["genom/x", "pron3"]}
 {"id": "lb:10774f46-10c3cabc", "unit": 18, "sv": "Vad är det fråga om?", "en": ["What is it about?", "What is this about?"], "source": "LäSBarT", "targets": ["fråga/nn"]}
+{"id": "8s:db4bbe9", "unit": 18, "sv": "Det är ett brott.", "en": ["It is a crime.", "That is a crime."], "source": "8 Sidor", "targets": ["brott/nn", "pron3"]}
+{"id": "8s:7b4c13f", "unit": 18, "sv": "Vi är goda vänner.", "en": ["We are good friends."], "source": "8 Sidor", "targets": ["vän/nn"]}
+{"id": "8s:f94125a", "unit": 18, "sv": "Hon svarar att hon har rast.", "en": ["She answers that she has a break.", "She answers that she is on a break.", "She replies that she has a break."], "source": "8 Sidor", "targets": ["rast/nn"]}
 {"id": "8s:851f4e3", "unit": 18, "sv": "De ordnar grupper för teater.", "en": ["They organise groups for theatre.", "They organize groups for theatre.", "They arrange groups for theatre."], "source": "8 Sidor", "targets": ["pron3", "teater/nn"]}
+{"id": "8s:7ba238e", "unit": 18, "sv": "Olika affärer och bibliotek får ha öppet som vanligt.", "en": ["Various shops and libraries may stay open as usual.", "Various shops and libraries are allowed to be open as usual.", "Different shops and libraries may stay open as usual."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
+{"id": "8s:c4eb12a", "unit": 18, "sv": "De har en helt annan historia.", "en": ["They have a completely different history.", "They have an entirely different history.", "They have a completely different story."], "source": "8 Sidor", "targets": ["historia/nn", "pron3"]}
 {"id": "8s:ccc3a73", "unit": 18, "sv": "Där pratar alla engelska med varandra.", "en": ["There everyone speaks English with each other.", "Everyone speaks English with each other there.", "There everyone speaks English to each other."], "source": "8 Sidor", "targets": ["engelsk/av"]}
+{"id": "8s:7b07606", "unit": 18, "sv": "Nu målar vi dem för att de ska bli fina.", "en": ["Now we are painting them so that they will be nice.", "Now we paint them so that they will be nice.", "Now we are painting them so that they will look nice."], "source": "8 Sidor", "targets": ["måla/vb", "pron3"]}
+{"id": "8s:962369b", "unit": 18, "sv": "De tänker att de kan ligga på stranden.", "en": ["They think that they can lie on the beach.", "They are thinking that they can lie on the beach."], "source": "8 Sidor", "targets": ["pron3", "strand/nn"]}
 {"id": "8s:9644e4e", "unit": 18, "sv": "Det kostar också pengar.", "en": ["It also costs money.", "That also costs money.", "It costs money too."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
+{"id": "8s:c469633", "unit": 18, "sv": "Nu måste de betala direkt.", "en": ["Now they have to pay right away.", "Now they must pay immediately.", "Now they have to pay directly."], "source": "8 Sidor", "targets": ["direkt/x", "pron3"]}
 {"id": "8s:c45cf1e", "unit": 18, "sv": "Nu måste alla flytta.", "en": ["Now everyone has to move.", "Now everyone must move.", "Now everybody has to move."], "source": "8 Sidor", "targets": ["flytta/vb"]}
 {"id": "8s:0a879d2", "unit": 18, "sv": "Den lever ungefär ett år.", "en": ["It lives about a year.", "It lives for about a year.", "It lives approximately one year."], "source": "8 Sidor", "targets": ["leva/vb", "pron3"]}
 {"id": "lb:10484041-109ee136", "unit": 18, "sv": "Det ska bli så kul.", "en": ["It is going to be so fun.", "It will be so much fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
@@ -66,25 +89,12 @@
 {"id": "lb:b1e3bd8c9-b1a326912", "unit": 18, "sv": "Vi är gamla vänner.", "en": ["We are old friends."], "source": "LäSBarT", "targets": ["vän/nn"]}
 {"id": "8s:7e518b1", "unit": 18, "sv": "Släkt och vänner träffas.", "en": ["Relatives and friends meet.", "Relatives and friends are meeting."], "source": "8 Sidor", "targets": ["vän/nn"]}
 {"id": "8s:be30471", "unit": 18, "sv": "Det kostar för mycket.", "en": ["It costs too much.", "That costs too much."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
+{"id": "lb:10c2c918-10b70c87", "unit": 18, "sv": "Harry har ju inga vänner.", "en": ["Harry has no friends.", "Harry does not have any friends.", "Harry has no friends, after all."], "source": "LäSBarT", "targets": ["vän/nn"]}
 {"id": "lb:10e218be-10910cf0", "unit": 18, "sv": "Ja, det brukar vara kul.", "en": ["Yes, it is usually fun.", "Yes, that is usually fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
 {"id": "lb:10f07020-10465252", "unit": 18, "sv": "Det låter kul.", "en": ["That sounds fun.", "It sounds fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
+{"id": "8s:f0e30a8", "unit": 18, "sv": "Det ska bli kul.", "en": ["It will be fun.", "It is going to be fun."], "source": "8 Sidor", "targets": ["kul/av", "pron3"]}
 {"id": "lb:2a278695-2add448a", "unit": 18, "sv": "Allan behöver vänner.", "en": ["Allan needs friends."], "source": "LäSBarT", "targets": ["vän/nn"]}
 {"id": "lb:2a7baf2c-2acd5d24", "unit": 18, "sv": "De pratar och har kul.", "en": ["They talk and have fun.", "They are talking and having fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
 {"id": "lb:2ab93fb9-2aa0f254", "unit": 18, "sv": "Det känns kul.", "en": ["It feels fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
 {"id": "8s:03d5514", "unit": 18, "sv": "Folk kan flytta hem igen.", "en": ["People can move home again.", "People can move back home again."], "source": "8 Sidor", "targets": ["flytta/vb"]}
 {"id": "lb:32e8c78a2-32b363476", "unit": 18, "sv": "Sådana mediciner kostar mycket pengar.", "en": ["Such medicines cost a lot of money.", "Medicines like that cost a lot of money."], "source": "LäSBarT", "targets": ["kosta/vb"]}
-{"id": "lb:8a813600a-8a67c0b36", "unit": 18, "sv": "Har du frågor?", "en": ["Do you have questions?", "Do you have any questions?"], "source": "LäSBarT", "targets": ["fråga/nn"]}
-{"id": "8s:0a18a20", "unit": 18, "sv": "Det kostar inget att läsa.", "en": ["It costs nothing to read.", "It does not cost anything to read."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
-{"id": "lb:8a9721a19-8a456a1d8", "unit": 18, "sv": "Har du frågor om EU?", "en": ["Do you have questions about the EU?", "Do you have any questions about the EU?"], "source": "LäSBarT", "targets": ["fråga/nn"]}
-{"id": "lb:b10ff4ac6-b1d7ad3de", "unit": 18, "sv": "Det här är inget kul.", "en": ["This is no fun.", "This is not fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
-{"id": "8s:0abc1db", "unit": 18, "sv": "Det kostar inget.", "en": ["It costs nothing.", "It does not cost anything."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
-{"id": "lb:b15205487-b12ade84c", "unit": 18, "sv": "Jag lever ju.", "en": ["I am alive, after all.", "I am alive, you know."], "source": "LäSBarT", "targets": ["leva/vb"]}
-{"id": "lb:b15813b43-b1cf5f634", "unit": 18, "sv": "Vi är vänner.", "en": ["We are friends."], "source": "LäSBarT", "targets": ["vän/nn"]}
-{"id": "lb:b1cc9f249-b1116e164", "unit": 18, "sv": "Vi måste få leva tillsammans.", "en": ["We must be allowed to live together.", "We have to be allowed to live together."], "source": "LäSBarT", "targets": ["leva/vb"]}
-{"id": "8s:3e6c498", "unit": 18, "sv": "Det kostar mycket.", "en": ["It costs a lot.", "It costs much.", "That costs a lot."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
-{"id": "8s:4c69830", "unit": 18, "sv": "Det kostar pengar.", "en": ["It costs money.", "That costs money."], "source": "8 Sidor", "targets": ["kosta/vb", "pron3"]}
-{"id": "lb:2a0c7062-2a00cbdb", "unit": 18, "sv": "Jag vill inte ha några frågor.", "en": ["I do not want any questions.", "I do not want to have any questions."], "source": "LäSBarT", "targets": ["fråga/nn"]}
-{"id": "8s:7b5630a", "unit": 18, "sv": "De blir vänner.", "en": ["They become friends.", "They are becoming friends."], "source": "8 Sidor", "targets": ["pron3", "vän/nn"]}
-{"id": "lb:8a6f6d744-8a699bfdd", "unit": 18, "sv": "Det kommer också att kosta pengar.", "en": ["It will also cost money.", "It is also going to cost money."], "source": "LäSBarT", "targets": ["kosta/vb", "pron3"]}
-{"id": "lb:b14ac7d3b-b10b14e10", "unit": 18, "sv": "Lever Malte?", "en": ["Is Malte alive?", "Is Malte living?"], "source": "LäSBarT", "targets": ["leva/vb"]}
-{"id": "lb:b1f1ad205-b1451eb47", "unit": 18, "sv": "Han lever.", "en": ["He is alive.", "He lives."], "source": "LäSBarT", "targets": ["leva/vb"]}

@@ -128,3 +128,71 @@
 {"id": "8s:7b5a9a9", "verdict": "ok", "en": ["They need medicine."]}
 {"id": "lb:b1f066a60-b179bf3e1", "verdict": "ok", "en": ["I am soon twelve years old.", "I will soon be twelve years old.", "I am almost twelve years old."]}
 {"id": "8s:85c79bd", "verdict": "ok", "en": ["The medicine can help."]}
+{"id": "lb:8af8b2dd9-8a12f9b15", "verdict": "ok", "en": ["You can choose to listen to the text."]}
+{"id": "8s:037dd81", "verdict": "ok", "en": ["It is very fun.", "It is a lot of fun."]}
+{"id": "lb:327065e49-326efb2d6", "verdict": "reject", "reason": "needs context: news item, 'delar lika' has no object"}
+{"id": "8s:030fd04", "verdict": "ok", "en": ["It is many thousand pages.", "It is many thousands of pages."]}
+{"id": "8s:f95d92c", "verdict": "ok", "en": ["Many countries remove forest.", "Many countries are removing forest."]}
+{"id": "8s:038b043", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:32a3ce93f-32f902a07", "verdict": "ok", "en": ["It feels really fun."]}
+{"id": "8s:06d0742", "verdict": "reject", "reason": "translation trap: Swedish mil"}
+{"id": "lb:8a0e913fc-8a7875146", "verdict": "reject", "reason": "error: stray heading 'Kort' fused into the sentence"}
+{"id": "8s:966f2a0", "verdict": "ok", "en": ["The restaurant is near the city of Palma.", "The restaurant is located near the city of Palma.", "The restaurant lies near the city of Palma."]}
+{"id": "lb:b142813ce-b15c8dc6e", "verdict": "reject", "reason": "construction 'är och badar' has no plain translation"}
+{"id": "8s:0639ce5", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:db69e74", "verdict": "ok", "en": ["They show films from the whole world.", "They show films from all over the world.", "They show movies from all over the world.", "They are showing films from the whole world."]}
+{"id": "8s:7e2aef8", "verdict": "reject", "reason": "needs context: unclear 'där', news event"}
+{"id": "8s:06b19b9", "verdict": "ok", "en": ["Anita Karlsson lives on the same street.", "Anita Karlsson lives in the same street."]}
+{"id": "8s:4c80b16", "verdict": "reject", "reason": "needs context: 'det gör ... också' refers back"}
+{"id": "8s:f922a55", "verdict": "ok", "en": ["The forest is fantastic in many ways."]}
+{"id": "8s:f9b28cf", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b126f658a-b141d1991", "verdict": "reject", "reason": "unsuitable: 'sjutton' as a mild oath, not the numeral the unit teaches"}
+{"id": "lb:8a1e5412a-8a47b2abf", "verdict": "ok", "en": ["Everyone thinks differently about what it is to be normal.", "Everybody thinks differently about what it is to be normal."]}
+{"id": "8s:4755c44", "verdict": "ok", "en": ["No proposal is ready yet.", "No proposal is finished yet."]}
+{"id": "8s:135419c", "verdict": "reject", "reason": "news: organisation a learner cannot place (GHF)"}
+{"id": "8s:13a546a", "verdict": "ok", "en": ["They are funny films.", "They are fun films.", "They are funny movies.", "Those are funny films."]}
+{"id": "lb:2a293d03-2aafc178", "verdict": "reject", "reason": "translation trap: modal particle 'visst'"}
+{"id": "8s:7bdc758", "verdict": "ok", "en": ["Many people lack medicines.", "Many people lack medicine."]}
+{"id": "8s:f9a2c2e", "verdict": "ok", "en": ["The food comes from shops and restaurants.", "The food comes from stores and restaurants."]}
+{"id": "8s:06d9a21", "verdict": "ok", "en": ["The town of Lysekil is by the sea on the West Coast.", "The city of Lysekil is by the sea on the West Coast.", "The town of Lysekil lies by the sea on the West Coast."]}
+{"id": "8s:bebea73", "verdict": "ok", "en": ["The factory is outside the capital Dhaka.", "The factory is located outside the capital Dhaka.", "The factory lies outside the capital Dhaka."]}
+{"id": "8s:7ea6d9e", "verdict": "ok", "en": ["He does not see the world like everyone else.", "He does not see the world like everybody else."]}
+{"id": "8s:8579716", "verdict": "ok", "en": ["It can be flowers or something else.", "It may be flowers or something else."]}
+{"id": "8s:4c9085a", "verdict": "ok", "en": ["Roads and streets are under water."]}
+{"id": "8s:13f22d7", "verdict": "ok", "en": ["We only write this text.", "We are only writing this text.", "We just write this text."]}
+{"id": "8s:96f119b", "verdict": "ok", "en": ["There will be three new concerts."]}
+{"id": "8s:0698dc7", "verdict": "ok", "en": ["It is about the American author Sylvia Plath.", "It is about the American writer Sylvia Plath."]}
+{"id": "8s:85aaa06", "verdict": "ok", "en": ["It looks like a happy sun."]}
+{"id": "lb:b1b2dfdd6-b19766a4a", "verdict": "reject", "reason": "unsuitable: oath 'ta mig sjutton'"}
+{"id": "lb:8a4d20808-8a719858a", "verdict": "ok", "en": ["Someone chooses and decides who is not normal.", "Somebody chooses and decides who is not normal.", "Someone selects and decides who is not normal."]}
+{"id": "lb:b17d009f4-b1ac4ca92", "verdict": "reject", "reason": "needs context: unclear 'det', awkward to translate"}
+{"id": "lb:b1518c28f-b182b971a", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'nåt'"}
+{"id": "8s:f9192d6", "verdict": "ok", "en": ["Three researchers get to share the prize.", "Three scientists get to share the prize."]}
+{"id": "8s:85c6649", "verdict": "reject", "reason": "translation trap: Swedish mil"}
+{"id": "8s:1300a5b", "verdict": "ok", "en": ["She wonders if three years is too short a time.", "She wonders whether three years is too short a time."]}
+{"id": "lb:8a890e382-8a21636b8", "verdict": "ok", "en": ["You have to pay for a new card.", "You must pay for a new card."]}
+{"id": "8s:0603e0f", "verdict": "ok", "en": ["It is over two thousand pages long.", "It is more than two thousand pages long."]}
+{"id": "lb:b1c09211c-b17b50a7b", "verdict": "ok", "en": ["This year is good."]}
+{"id": "lb:2a54d945-2a2af2e8", "verdict": "ok", "en": ["This is what I know.", "This is what I can do."]}
+{"id": "lb:b1d6dbc3b-b1d43d152", "verdict": "ok", "en": ["Why do you want to do this?"]}
+{"id": "lb:101be395-10580c9b", "verdict": "ok", "en": ["This time Joel looks at me.", "This time Joel is looking at me."]}
+{"id": "lb:2a7177a3-2a10514e", "verdict": "ok", "en": ["Marie-Louise does not listen to Love.", "Marie-Louise is not listening to Love."]}
+{"id": "lb:2af504f6-2af4df38", "verdict": "ok", "en": ["Inez listens and tries to remember.", "Inez is listening and trying to remember."]}
+{"id": "8s:7e9d72b", "verdict": "reject", "reason": "needs context: unclear 'det'; 'kommer' without 'att'"}
+{"id": "lb:32d522825-32086c6ac", "verdict": "ok", "en": ["Now the company must save money.", "Now the company has to save money."]}
+{"id": "8s:854128a", "verdict": "ok", "en": ["Many need to save money.", "Many people need to save money."]}
+{"id": "8s:85d6d62", "verdict": "ok", "en": ["We listen to them.", "We are listening to them."]}
+{"id": "lb:b150bc0d3-b1939a17f", "verdict": "ok", "en": ["What fun we are going to have.", "What fun we will have."]}
+{"id": "8s:a432ca9", "verdict": "ok", "en": ["Now they must save.", "Now they have to save."]}
+{"id": "8s:cccdc74", "verdict": "ok", "en": ["The bank must save money.", "The bank has to save money."]}
+{"id": "lb:106149f5-104e7360", "verdict": "ok", "en": ["Now the other two are listening too.", "Now the other two listen too.", "Now the other two are also listening."]}
+{"id": "8s:f063994", "verdict": "reject", "reason": "news: specific organisation (SAS)"}
+{"id": "8s:f3c2acb", "verdict": "reject", "reason": "news: specific organisation (Vattenfall)"}
+{"id": "8s:f94895b", "verdict": "ok", "en": ["Do you want to save money?"]}
+{"id": "lb:2a060ac4-2aabab58", "verdict": "ok", "en": ["Everyone listens.", "Everyone is listening.", "Everybody listens.", "Everybody is listening."]}
+{"id": "8s:f9c9858", "verdict": "ok", "en": ["They want to save money."]}
+{"id": "8s:03a5976", "verdict": "reject", "reason": "ambiguous without context: 'priset' (price/prize) and 'klart'"}
+{"id": "lb:2aae21d1-2a97aeca", "verdict": "ok", "en": ["Alva has fun almost all the time.", "Alva is having fun almost all the time."]}
+{"id": "lb:32b088e1f-32d29e8cf", "verdict": "reject", "reason": "ambiguous without context: 'ska man'"}
+{"id": "8s:06e5480", "verdict": "reject", "reason": "news: radio programme 'Sommar' a learner cannot place"}
+{"id": "8s:0a0c083", "verdict": "reject", "reason": "news: specific organisation (SAS)"}

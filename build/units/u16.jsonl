@@ -3,6 +3,7 @@
 {"id": "8s:06d0f93", "unit": 16, "sv": "Vill du läsa den?", "en": ["Do you want to read it?"], "source": "8 Sidor", "targets": ["läsa/vb"]}
 {"id": "8s:038b4c6", "unit": 16, "sv": "Många pratar om boken.", "en": ["Many people talk about the book.", "Many people are talking about the book.", "Many talk about the book."], "source": "8 Sidor", "targets": ["bok/nn"]}
 {"id": "8s:13aa48e", "unit": 16, "sv": "De sjunger och dansar.", "en": ["They sing and dance.", "They are singing and dancing."], "source": "8 Sidor", "targets": ["dansa/vb", "sjunga/vb"]}
+{"id": "8s:3ec637e", "unit": 16, "sv": "Staden ligger nära Turkiet.", "en": ["The city is near Turkey.", "The city lies near Turkey.", "The city is close to Turkey."], "source": "8 Sidor", "targets": ["stad/nn"]}
 {"id": "lb:2ad1e512-2a0e88fb", "unit": 16, "sv": "Han tycker om regn.", "en": ["He likes rain."], "source": "LäSBarT", "targets": ["regn/nn"]}
 {"id": "8s:0351b2e", "unit": 16, "sv": "Ofta spelar de musik.", "en": ["They often play music.", "Often they play music."], "source": "8 Sidor", "targets": ["musik/nn"]}
 {"id": "8s:0a22a78", "unit": 16, "sv": "Det handlar om resor.", "en": ["It is about trips.", "It is about travel.", "It is about journeys."], "source": "8 Sidor", "targets": ["resa/nn"]}
@@ -10,6 +11,7 @@
 {"id": "lb:b19c28677-b1d7f1a33", "unit": 16, "sv": "Ulf är inte fet.", "en": ["Ulf is not fat."], "source": "LäSBarT", "targets": ["fet/av"]}
 {"id": "lb:2a4a845f-2a4c7c36", "unit": 16, "sv": "De hittar en massa fina stenar.", "en": ["They find a lot of nice stones.", "They find lots of nice stones.", "They find a lot of fine stones."], "source": "LäSBarT", "targets": ["adjdef", "sten/nn"]}
 {"id": "lb:2ae1100f-2ac5dc33", "unit": 16, "sv": "Jag är speciell.", "en": ["I am special."], "source": "LäSBarT", "targets": ["speciell/av"]}
+{"id": "lb:1078a98f-108c0934", "unit": 16, "sv": "De är nära vattnet.", "en": ["They are near the water.", "They are close to the water."], "source": "LäSBarT", "targets": ["vatten/nn"]}
 {"id": "8s:13adf9e", "unit": 16, "sv": "Nu ska det försvinna.", "en": ["Now it will disappear.", "Now it is going to disappear."], "source": "8 Sidor", "targets": ["försvinna/vb"]}
 {"id": "lb:156c0676-152834c4", "unit": 16, "sv": "Jag vill inte dö!", "en": ["I do not want to die!"], "source": "LäSBarT", "targets": ["dö/vb"]}
 {"id": "lb:1018cede-1072c397", "unit": 16, "sv": "Jag ser mig omkring.", "en": ["I look around.", "I am looking around."], "source": "LäSBarT", "targets": ["omkring/x"]}
@@ -39,31 +41,39 @@
 {"id": "lb:b16b8a4aa-b11a0ea47", "unit": 16, "sv": "Han läser så bra.", "en": ["He reads so well."], "source": "LäSBarT", "targets": ["läsa/vb"]}
 {"id": "8s:0a61f14", "unit": 16, "sv": "Mycket handlar om böcker.", "en": ["A lot is about books.", "Much is about books."], "source": "8 Sidor", "targets": ["bok/nn"]}
 {"id": "8s:7b2b440", "unit": 16, "sv": "Vi sjunger och dansar.", "en": ["We sing and dance.", "We are singing and dancing."], "source": "8 Sidor", "targets": ["dansa/vb", "sjunga/vb"]}
+{"id": "8s:03d1a39", "unit": 16, "sv": "De bor nära staden Fukushima.", "en": ["They live near the city of Fukushima.", "They live close to the city of Fukushima."], "source": "8 Sidor", "targets": ["stad/nn"]}
+{"id": "lb:2af2900a-2a51443b", "unit": 16, "sv": "Nu kommer kanske äntligen regnet!", "en": ["Now maybe the rain is finally coming!", "Now perhaps the rain is finally coming!", "Maybe the rain is finally coming now!"], "source": "LäSBarT", "targets": ["regn/nn"]}
+{"id": "8s:85a9c3b", "unit": 16, "sv": "Egypten har gräns mot Gaza.", "en": ["Egypt has a border with Gaza.", "Egypt borders Gaza."], "source": "8 Sidor", "targets": ["gräns/nn"]}
 {"id": "8s:1620942", "unit": 16, "sv": "Madonna gör fortfarande musik.", "en": ["Madonna still makes music.", "Madonna is still making music."], "source": "8 Sidor", "targets": ["musik/nn"]}
 {"id": "8s:f95b131", "unit": 16, "sv": "Resan tar sex timmar.", "en": ["The journey takes six hours.", "The trip takes six hours."], "source": "8 Sidor", "targets": ["resa/nn"]}
 {"id": "8s:0652279", "unit": 16, "sv": "Här kan du se bilden.", "en": ["Here you can see the picture."], "source": "8 Sidor", "targets": ["bild/nn"]}
 {"id": "lb:32c8e7c2d-3259b8d7a", "unit": 16, "sv": "Vad betyder kulturen för ett land?", "en": ["What does culture mean for a country?", "What does culture mean to a country?"], "source": "LäSBarT", "targets": ["kultur/nn"]}
+{"id": "lb:2a9705db-2a5f0754", "unit": 16, "sv": "Det är sex stenar allt som allt.", "en": ["There are six stones in all.", "There are six stones all in all.", "There are six stones altogether."], "source": "LäSBarT", "targets": ["sten/nn"]}
 {"id": "lb:1003a308-10bc5efc", "unit": 16, "sv": "Du måste berätta för Anita.", "en": ["You must tell Anita.", "You have to tell Anita."], "source": "LäSBarT", "targets": ["berätta/vb"]}
+{"id": "lb:8af1e20a7-8a15a8e0b", "unit": 16, "sv": "Svenska kyrkan vill hjälpa människor som har det svårt.", "en": ["The Church of Sweden wants to help people who are having a hard time.", "The Church of Sweden wants to help people who have a hard time.", "The Swedish Church wants to help people who are having a hard time."], "source": "LäSBarT", "targets": ["adjdef", "kyrka/nn", "svensk/av"]}
 {"id": "lb:b1ea122eb-b18b2ee62", "unit": 16, "sv": "På långt håll ser jag Malte.", "en": ["From a long way off I see Malte.", "I see Malte from a long way off.", "From far away I see Malte."], "source": "LäSBarT", "targets": ["håll/nn"]}
 {"id": "lb:b1d77ec7e-b12deeaed", "unit": 16, "sv": "Är det nåt speciellt på gång?", "en": ["Is something special going on?", "Is there anything special going on?"], "source": "LäSBarT", "targets": ["speciell/av"]}
 {"id": "lb:8a4397cee-8a4ec11e3", "unit": 16, "sv": "Vatten är mycket bra.", "en": ["Water is very good."], "source": "LäSBarT", "targets": ["vatten/nn"]}
+{"id": "8s:963c820", "unit": 16, "sv": "De hittar många fel.", "en": ["They find many mistakes.", "They find many errors.", "They are finding many mistakes."], "source": "8 Sidor", "targets": ["fel/nn"]}
 {"id": "8s:464381b", "unit": 16, "sv": "Vi kommer att dö.", "en": ["We are going to die.", "We will die."], "source": "8 Sidor", "targets": ["dö/vb"]}
 {"id": "8s:85e507f", "unit": 16, "sv": "De pratar om krig.", "en": ["They talk about war.", "They are talking about war."], "source": "8 Sidor", "targets": ["krig/nn"]}
-{"id": "lb:2a1dab2f-2a90e6d9", "unit": 16, "sv": "Inez slutar sjunga.", "en": ["Inez stops singing."], "source": "LäSBarT", "targets": ["sjunga/vb"]}
-{"id": "8s:13997a8", "unit": 16, "sv": "Han brukar inte dansa.", "en": ["He does not usually dance.", "He usually does not dance."], "source": "8 Sidor", "targets": ["dansa/vb"]}
-{"id": "8s:7bd4dc0", "unit": 16, "sv": "Musiken är ofta gammal.", "en": ["The music is often old."], "source": "8 Sidor", "targets": ["musik/nn"]}
+{"id": "lb:b1c32e2f1-b1cb6ad27", "unit": 16, "sv": "Du kan gå omkring och titta som du vill.", "en": ["You can walk around and look as you like.", "You can walk around and look as you want.", "You can go around and look as you like."], "source": "LäSBarT", "targets": ["omkring/x"]}
+{"id": "8s:7b78e81", "unit": 16, "sv": "Det ska komma mycket snö.", "en": ["A lot of snow is going to come.", "There will be a lot of snow.", "A lot of snow will come."], "source": "8 Sidor", "targets": ["snö/nn"]}
+{"id": "8s:7ef93ff", "unit": 16, "sv": "Jag skriver ofta fel.", "en": ["I often write incorrectly.", "I often write wrong.", "I often make mistakes when I write."], "source": "8 Sidor", "targets": ["skriva/vb"]}
+{"id": "lb:10420b44-108fb70e", "unit": 16, "sv": "Först läser hon länge, länge.", "en": ["First she reads for a long, long time.", "First she reads for a long, long while."], "source": "LäSBarT", "targets": ["läsa/vb"]}
+{"id": "8s:463cee2", "unit": 16, "sv": "Hon arbetar för Läkare utan gränser.", "en": ["She works for Doctors Without Borders.", "She is working for Doctors Without Borders."], "source": "8 Sidor", "targets": ["gräns/nn"]}
 {"id": "8s:7b3569f", "unit": 16, "sv": "Resan ska ta tre veckor.", "en": ["The trip will take three weeks.", "The journey will take three weeks.", "The trip is going to take three weeks."], "source": "8 Sidor", "targets": ["resa/nn"]}
 {"id": "lb:b19fe21b3-b1013c11e", "unit": 16, "sv": "Hon är rädd att jag ska bli fet.", "en": ["She is afraid that I will get fat.", "She is afraid that I will become fat.", "She is afraid that I am going to get fat."], "source": "LäSBarT", "targets": ["fet/av"]}
 {"id": "lb:2a8d347b-2ab352ee", "unit": 16, "sv": "Love och Alva går bort till stora stenen.", "en": ["Love and Alva walk over to the big stone.", "Love and Alva go over to the big stone."], "source": "LäSBarT", "targets": ["adjdef", "sten/nn"]}
-{"id": "lb:2a7e9865-2af8c33a", "unit": 16, "sv": "Nu vet hon att han är speciell.", "en": ["Now she knows that he is special."], "source": "LäSBarT", "targets": ["speciell/av"]}
+{"id": "8s:034829a", "unit": 16, "sv": "Den ser inte ut som andra kyrkor.", "en": ["It does not look like other churches."], "source": "8 Sidor", "targets": ["kyrka/nn"]}
+{"id": "8s:7e4cdcb", "unit": 16, "sv": "Sverige är nu ute ur VM.", "en": ["Sweden is now out of the World Cup.", "Sweden is now out of the World Championship.", "Sweden is out of the World Cup now."], "source": "8 Sidor", "targets": ["ur/x"]}
 {"id": "lb:b14c13909-b170813ad", "unit": 16, "sv": "Kommer han att dö?", "en": ["Will he die?", "Is he going to die?"], "source": "LäSBarT", "targets": ["dö/vb"]}
-{"id": "8s:068a4fc", "unit": 16, "sv": "Många vill ha snö på julen.", "en": ["Many want snow at Christmas.", "Many people want snow at Christmas.", "Many want to have snow at Christmas."], "source": "8 Sidor", "targets": ["snö/nn"]}
-{"id": "8s:72e3bef", "unit": 16, "sv": "Svenska banker har problem.", "en": ["Swedish banks have problems."], "source": "8 Sidor", "targets": ["svensk/av"]}
-{"id": "lb:2a38eab1-2a674424", "unit": 16, "sv": "Han skriver det till Alva.", "en": ["He writes it to Alva.", "He is writing it to Alva."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "8s:9650804", "unit": 16, "sv": "Det är mycket krig.", "en": ["There is a lot of war.", "There is much war."], "source": "8 Sidor", "targets": ["krig/nn"]}
 {"id": "8s:3e3a1f6", "unit": 16, "sv": "Det är en bok.", "en": ["It is a book.", "That is a book."], "source": "8 Sidor", "targets": ["bok/nn"]}
-{"id": "lb:2a38a038-2a5a1cd1", "unit": 16, "sv": "Vad ska jag sjunga då?", "en": ["What should I sing then?", "What shall I sing then?", "What am I going to sing then?"], "source": "LäSBarT", "targets": ["sjunga/vb"]}
-{"id": "8s:7e3c9d7", "unit": 16, "sv": "Cecilia älskar att dansa.", "en": ["Cecilia loves to dance.", "Cecilia loves dancing."], "source": "8 Sidor", "targets": ["dansa/vb"]}
-{"id": "8s:96be00c", "unit": 16, "sv": "Det kan bli krig.", "en": ["There may be a war.", "There could be a war.", "There can be war."], "source": "8 Sidor", "targets": ["krig/nn"]}
+{"id": "8s:72131aa", "unit": 16, "sv": "Peshawar ligger nära gränsen till Afghanistan.", "en": ["Peshawar is near the border with Afghanistan.", "Peshawar lies near the border with Afghanistan.", "Peshawar is close to the border with Afghanistan."], "source": "8 Sidor", "targets": ["gräns/nn"]}
+{"id": "lb:10b24617-102e5b2e", "unit": 16, "sv": "Efter ett tag fortsätter Maja berätta.", "en": ["After a while Maja continues telling.", "After a while Maja continues to tell.", "After a while Maja goes on telling."], "source": "LäSBarT", "targets": ["berätta/vb"]}
+{"id": "lb:b120942f7-b13212950", "unit": 16, "sv": "Redan på långt håll börjar jag ropa på Malte.", "en": ["Already from a long way off I start calling for Malte.", "Already from far away I start calling for Malte.", "Already from a long way off I begin to call for Malte."], "source": "LäSBarT", "targets": ["håll/nn"]}
+{"id": "8s:ccdabbc", "unit": 16, "sv": "Nu är Sverige ute ur EM.", "en": ["Now Sweden is out of the European Championship.", "Sweden is now out of the European Championship.", "Now Sweden is out of the Euros."], "source": "8 Sidor", "targets": ["ur/x"]}
 {"id": "lb:100941ac-10b86a94", "unit": 16, "sv": "De är så snälla.", "en": ["They are so kind.", "They are so nice."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "8s:030e585", "unit": 16, "sv": "Det händer hela tiden.", "en": ["It happens all the time.", "That happens all the time."], "source": "8 Sidor", "targets": ["adjdef"]}
 {"id": "lb:107270a9-1007760d", "unit": 16, "sv": "Vi är inte arga.", "en": ["We are not angry."], "source": "LäSBarT", "targets": ["adjdef"]}
@@ -74,6 +84,8 @@
 {"id": "lb:3239f8d50-32c41664e", "unit": 16, "sv": "Det blir svåra matcher.", "en": ["They will be difficult matches.", "There will be difficult matches.", "They will be hard matches."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:32765e3ef-32cd1d875", "unit": 16, "sv": "Nästan alla är arbetslösa.", "en": ["Almost everyone is unemployed.", "Almost all are unemployed."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:8a08a411b-8adc716ef", "unit": 16, "sv": "Alla är underbara människor.", "en": ["All of them are wonderful people.", "They are all wonderful people.", "All are wonderful people."], "source": "LäSBarT", "targets": ["adjdef"]}
+{"id": "lb:8ad951bae-8adf5f080", "unit": 16, "sv": "Många unga människor röker.", "en": ["Many young people smoke."], "source": "LäSBarT", "targets": ["adjdef"]}
+{"id": "lb:8ada815c1-8a67d133e", "unit": 16, "sv": "Många människor blir sjuka.", "en": ["Many people get sick.", "Many people become ill.", "Many people are getting sick."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:b109c979f-b15461ca8", "unit": 16, "sv": "Pappa pratar hela vägen.", "en": ["Dad talks the whole way.", "Dad talks all the way."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:b14f49c6a-b13f32cc2", "unit": 16, "sv": "Vi börjar bli trötta.", "en": ["We are starting to get tired.", "We are beginning to get tired.", "We start to get tired."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "8s:7ea5946", "unit": 16, "sv": "Det fortsätter hela veckan.", "en": ["It continues all week.", "It continues the whole week."], "source": "8 Sidor", "targets": ["adjdef"]}
@@ -83,13 +95,6 @@
 {"id": "lb:2aa56fb4-2aae88cc", "unit": 16, "sv": "Den nya tjejen heter Melissa.", "en": ["The new girl is called Melissa.", "The new girl's name is Melissa."], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:2aa5da85-2afc531f", "unit": 16, "sv": "Är ni inte rädda då?", "en": ["Are you not afraid then?", "Are you not scared then?"], "source": "LäSBarT", "targets": ["adjdef"]}
 {"id": "lb:2afccc23-2a6c9e35", "unit": 16, "sv": "Filippa pratar nästan hela tiden.", "en": ["Filippa talks almost all the time.", "Filippa talks nearly all the time."], "source": "LäSBarT", "targets": ["adjdef"]}
-{"id": "lb:2a1f15df-2a6b6bc8", "unit": 16, "sv": "Jag kan läsa!", "en": ["I can read!"], "source": "LäSBarT", "targets": ["läsa/vb"]}
-{"id": "lb:2a54828b-2a992c03", "unit": 16, "sv": "Han sjunger bra.", "en": ["He sings well."], "source": "LäSBarT", "targets": ["sjunga/vb"]}
-{"id": "lb:2a682e37-2aa65418", "unit": 16, "sv": "Det kan du skriva upp.", "en": ["You can write that down."], "source": "LäSBarT", "targets": ["skriva/vb"]}
 {"id": "lb:3208ca4af-32239ffc3", "unit": 16, "sv": "Många av dem är unga.", "en": ["Many of them are young."], "source": "LäSBarT", "targets": ["adjdef"]}
-{"id": "lb:8a516b95e-8a293aa90", "unit": 16, "sv": "Vatten betyder allt för mig.", "en": ["Water means everything to me."], "source": "LäSBarT", "targets": ["vatten/nn"]}
+{"id": "8s:f92f0a8", "unit": 16, "sv": "Hela familjen är hemma.", "en": ["The whole family is at home.", "The whole family is home.", "The entire family is at home."], "source": "8 Sidor", "targets": ["adjdef"]}
 {"id": "lb:8a64a5c05-8a3b922fa", "unit": 16, "sv": "Alla behöver äta olika mycket.", "en": ["Everyone needs to eat different amounts.", "Everybody needs to eat different amounts."], "source": "LäSBarT", "targets": ["adjdef"]}
-{"id": "8s:03b3dae", "unit": 16, "sv": "Ann Göransson läser gärna böcker.", "en": ["Ann Göransson likes to read books.", "Ann Göransson likes reading books."], "source": "8 Sidor", "targets": ["bok/nn", "läsa/vb"]}
-{"id": "8s:03be36d", "unit": 16, "sv": "En del dör.", "en": ["Some die.", "Some are dying."], "source": "8 Sidor", "targets": ["dö/vb"]}
-{"id": "lb:8afc02aab-8a1ec9226", "unit": 16, "sv": "Du kan dö utan vatten.", "en": ["You can die without water."], "source": "LäSBarT", "targets": ["dö/vb", "vatten/nn"]}
-{"id": "lb:b10255016-b18fdc098", "unit": 16, "sv": "Jag måste skriva till Annika.", "en": ["I must write to Annika.", "I have to write to Annika."], "source": "LäSBarT", "targets": ["skriva/vb"]}

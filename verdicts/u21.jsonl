@@ -128,3 +128,93 @@
 {"id": "8s:853009f", "verdict": "ok", "en": ["Sweden's economy is bad.", "The economy of Sweden is bad."]}
 {"id": "lb:b1ef4c256-b197d359e", "verdict": "ok", "en": ["I am Majsan's mom.", "I am Majsan's mother."]}
 {"id": "lb:b1f96244d-b1f64dfec", "verdict": "ok", "en": ["He lives with the Larssons.", "He lives at the Larssons'."]}
+{"id": "lb:2a871556-2a22c261", "verdict": "ok", "en": ["Which room is mine?"]}
+{"id": "8s:031f56f", "verdict": "ok", "en": ["France has many parties.", "France has many political parties."]}
+{"id": "lb:10d56f54-101102cb", "verdict": "ok", "en": ["He looks up from the newspaper.", "He is looking up from the newspaper.", "He looks up from the paper."]}
+{"id": "8s:7b16a75", "verdict": "ok", "en": ["Many shops must close.", "Many shops have to close.", "Many stores have to close."]}
+{"id": "lb:8aa1ca35b-8adcd69a4", "verdict": "ok", "en": ["Those who want to get their own room.", "Those who want one get their own room.", "Those who want to get a room of their own."]}
+{"id": "8s:720cc01", "verdict": "ok", "en": ["Many do not compete at all.", "Many people do not compete at all."]}
+{"id": "8s:0a52866", "verdict": "ok", "en": ["They do not like the government."]}
+{"id": "lb:b139b5ebe-b19b0139a", "verdict": "ok", "en": ["How many rooms are there here?", "How many rooms are here?"]}
+{"id": "lb:8a3e14c61-8a106fc0a", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0ad9966", "verdict": "ok", "en": ["Nothing is certain yet.", "Nothing is sure yet."]}
+{"id": "8s:13cc509", "verdict": "ok", "en": ["The government wants to change that.", "The government wants to change it."]}
+{"id": "lb:1035e1c7-104ae7a9", "verdict": "reject", "reason": "needs context: idiom and an unplaceable name"}
+{"id": "lb:2a3f23ac-2a7c3a11", "verdict": "ok", "en": ["It feels empty and strange.", "It feels empty and weird."]}
+{"id": "lb:b1ccc7e63-b1d65e93d", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:10afc396-1015666f", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'såna'"}
+{"id": "8s:7ee3979", "verdict": "ok", "en": ["They have to work very hard.", "They must work very hard."]}
+{"id": "lb:8a1996785-8a053826c", "verdict": "ok", "en": ["A computer asks you and you answer.", "A computer asks you and you reply."]}
+{"id": "8s:96391b9", "verdict": "ok", "en": ["He owns several companies.", "He owns several businesses."]}
+{"id": "lb:2a838aa7-2ac1288f", "verdict": "ok", "en": ["Love leaves the door open.", "Love lets the door stand open."]}
+{"id": "8s:16271b4", "verdict": "ok", "en": ["It is enough to watch TV.", "It is enough to watch television."]}
+{"id": "8s:0a7ed9f", "verdict": "ok", "en": ["That is also important.", "It is also important.", "That is important too."]}
+{"id": "8s:7b0cbad", "verdict": "ok", "en": ["The trial starts next week.", "The trial begins next week."]}
+{"id": "lb:106c6efc-10410581", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:16bdac0", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b161ffceb-b1a1a3ac4", "verdict": "reject", "reason": "needs context: elliptical reply"}
+{"id": "lb:2ab1610a-2afee053", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dej'"}
+{"id": "8s:0a55fd8", "verdict": "ok", "en": ["It depends on two things.", "That depends on two things."]}
+{"id": "8s:1607591", "verdict": "ok", "en": ["We must stop that.", "We have to stop that.", "We must stop it."]}
+{"id": "8s:16723fd", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:b12da6cc7-b1d872136", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2acc05bf-2a0b7054", "verdict": "ok", "en": ["The seat next to Danne is empty.", "The place next to Danne is empty."]}
+{"id": "8s:dbaa45f", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f908107", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:100feb57-109e38d1", "verdict": "ok", "en": ["Do you not want to see your rooms first?"]}
+{"id": "8s:0395627", "verdict": "ok", "en": ["They remove a window.", "They are removing a window.", "They take away a window."]}
+{"id": "8s:f36f68e", "verdict": "ok", "en": ["The country has very harsh laws.", "The country has very strict laws.", "The country has very tough laws."]}
+{"id": "8s:f34020a", "verdict": "reject", "reason": "specific organisation"}
+{"id": "lb:2a168d95-2a1a416d", "verdict": "ok", "en": ["Ruben and Joel walk towards the door first.", "Ruben and Joel go towards the door first.", "Ruben and Joel are the first to walk towards the door."]}
+{"id": "8s:7b4ef5f", "verdict": "ok", "en": ["It can be seen on TV.", "You can watch it on TV.", "It is possible to watch it on TV."]}
+{"id": "8s:161d0db", "verdict": "ok", "en": ["They are very important."]}
+{"id": "lb:2af6e99d-2a3b5f12", "verdict": "ok", "en": ["Now she knows for sure.", "Now she knows for certain."]}
+{"id": "8s:7b55257", "verdict": "ok", "en": ["Now the trial is over.", "The trial is over now."]}
+{"id": "lb:108ec7c3-10d24234", "verdict": "ok", "en": ["Can you ride then?", "Can you ride, then?", "So can you ride?"]}
+{"id": "8s:4c43cf4", "verdict": "ok", "en": ["Five parties agree.", "Five parties are in agreement."]}
+{"id": "lb:322e0a1a8-32c3bd025", "verdict": "ok", "en": ["It feels very nice.", "It feels very good.", "That feels very nice."]}
+{"id": "lb:2a3faa71-2a31ba16", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:be186c5", "verdict": "ok", "en": ["Now they get the chance.", "Now they are getting the chance."]}
+{"id": "8s:7ef2a23", "verdict": "ok", "en": ["The Swedish investigation continues.", "The Swedish investigation is continuing."]}
+{"id": "lb:b173ed0c0-b100dbc52", "verdict": "reject", "reason": "needs context: elliptical"}
+{"id": "8s:1350f91", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:b10a1b8e5-b1c74ec25", "verdict": "ok", "en": ["You seem so strange.", "You seem so weird."]}
+{"id": "8s:1677ca8", "verdict": "ok", "en": ["They are allowed to compete again.", "They get to compete again.", "They may compete again."]}
+{"id": "8s:16433e3", "verdict": "ok", "en": ["We must stop them.", "We have to stop them."]}
+{"id": "8s:168eae0", "verdict": "ok", "en": ["The government does not like that.", "The government does not like it."]}
+{"id": "8s:462f1b9", "verdict": "ok", "en": ["Chile's government says no.", "The government of Chile says no."]}
+{"id": "8s:4cb9c88", "verdict": "ok", "en": ["The countries of the world agree.", "The world's countries agree.", "The world's countries are in agreement."]}
+{"id": "8s:723ad3e", "verdict": "ok", "en": ["The country's government stops him.", "The government of the country stops him."]}
+{"id": "8s:72e52c7", "verdict": "ok", "en": ["Sweden's government agrees.", "The government of Sweden agrees."]}
+{"id": "lb:10638d3f-10799d9d", "verdict": "ok", "en": ["Simon's dad must find her.", "Simon's dad has to find her.", "Simon's father must find her."]}
+{"id": "lb:2a0149bd-2aa35b27", "verdict": "ok", "en": ["Love's mom understands.", "Love's mother understands."]}
+{"id": "lb:10c433d3-10ce05be", "verdict": "ok", "en": ["I am going to ride Bingo.", "I will ride Bingo."]}
+{"id": "lb:10d54540-1002d9e6", "verdict": "ok", "en": ["Now we are going to ride.", "Now we will ride."]}
+{"id": "lb:10de3de5-10b411c9", "verdict": "ok", "en": ["He seems to want something."]}
+{"id": "lb:3215e618d-32eac8c29", "verdict": "reject", "reason": "unplaceable abbreviation 'JK'"}
+{"id": "8s:16cec37", "verdict": "ok", "en": ["They want to stop it."]}
+{"id": "lb:326b98e8e-32691e704", "verdict": "reject", "reason": "Swedish error: 'ha hjälp' (likely 'ha hjälpt')"}
+{"id": "lb:32a40690e-329340596", "verdict": "ok", "en": ["It can become important.", "It may become important.", "It can be important."]}
+{"id": "8s:3e0ee0f", "verdict": "ok", "en": ["Such things are important.", "Things like that are important."]}
+{"id": "8s:3e2587e", "verdict": "ok", "en": ["He works for the government.", "He is working for the government."]}
+{"id": "lb:8a09d4925-8a367a9f6", "verdict": "ok", "en": ["School is very important.", "The school is very important."]}
+{"id": "8s:3e8d6c8", "verdict": "ok", "en": ["It becomes very important.", "It will be very important."]}
+{"id": "lb:8a0aba48f-8a9356d77", "verdict": "ok", "en": ["The government is working on this.", "The government works on this."]}
+{"id": "8s:3eb48aa", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:8a5db0fc3-8a522c048", "verdict": "ok", "en": ["The government wants to stop that.", "The government wants to stop it."]}
+{"id": "lb:8abfe6483-8a348aa7d", "verdict": "reject", "reason": "needs context: unclear what is included"}
+{"id": "lb:8af267bc1-8ab30caa5", "verdict": "ok", "en": ["It costs very little!"]}
+{"id": "8s:46b0eb0", "verdict": "ok", "en": ["The police can stop him."]}
+{"id": "lb:b11dbe65a-b19579a18", "verdict": "reject", "reason": "Swedish error: exclamation written with a question mark"}
+{"id": "8s:4753dfc", "verdict": "ok", "en": ["Nobody knows for sure why.", "No one knows for sure why.", "Nobody knows for certain why."]}
+{"id": "lb:b126ca60b-b1f396ed4", "verdict": "ok", "en": ["Someone must stop her.", "Someone has to stop her.", "Somebody must stop her."]}
+{"id": "8s:4c0d03d", "verdict": "ok", "en": ["One thing is certain.", "One thing is sure."]}
+{"id": "lb:b14e9e3cf-b147c60c3", "verdict": "ok", "en": ["Majsan does not seem to hear."]}
+{"id": "lb:b16072042-b1ee4d087", "verdict": "ok", "en": ["Staffan will surely come soon.", "Staffan is sure to come soon."]}
+{"id": "8s:4c30619", "verdict": "reject", "reason": "needs context: 'sluta' is ambiguous here"}
+{"id": "8s:4c54aa0", "verdict": "ok", "en": ["The government does not want that.", "The government does not want it."]}
+{"id": "8s:4c6410a", "verdict": "ok", "en": ["The result is very good."]}
+{"id": "8s:4ca0e4e", "verdict": "ok", "en": ["It is very funny.", "It is very fun."]}
+{"id": "lb:b181eea66-b1db177ab", "verdict": "ok", "en": ["Who is going to ride first?", "Who will ride first?"]}
+{"id": "8s:4cbfc27", "verdict": "ok", "en": ["I am very happy.", "I am very glad."]}
+{"id": "lb:b1a12ff18-b1d8da813", "verdict": "ok", "en": ["We must ride back.", "We have to ride back."]}

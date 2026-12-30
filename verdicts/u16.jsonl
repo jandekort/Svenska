@@ -128,3 +128,74 @@
 {"id": "lb:2a38a038-2a5a1cd1", "verdict": "ok", "en": ["What should I sing then?", "What shall I sing then?", "What am I going to sing then?"]}
 {"id": "8s:7e3c9d7", "verdict": "ok", "en": ["Cecilia loves to dance.", "Cecilia loves dancing."]}
 {"id": "lb:2a54828b-2a992c03", "verdict": "ok", "en": ["He sings well."]}
+{"id": "8s:3ec637e", "verdict": "ok", "en": ["The city is near Turkey.", "The city lies near Turkey.", "The city is close to Turkey."]}
+{"id": "lb:1078a98f-108c0934", "verdict": "ok", "en": ["They are near the water.", "They are close to the water."]}
+{"id": "8s:0a0ec0d", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:03d1a39", "verdict": "ok", "en": ["They live near the city of Fukushima.", "They live close to the city of Fukushima."]}
+{"id": "lb:2af2900a-2a51443b", "verdict": "ok", "en": ["Now maybe the rain is finally coming!", "Now perhaps the rain is finally coming!", "Maybe the rain is finally coming now!"]}
+{"id": "8s:85a9c3b", "verdict": "ok", "en": ["Egypt has a border with Gaza.", "Egypt borders Gaza."]}
+{"id": "lb:b118966aa-b1d1edeae", "verdict": "reject", "reason": "unsuitable: comment on a person's body, marked word order, needs context"}
+{"id": "lb:2a9705db-2a5f0754", "verdict": "ok", "en": ["There are six stones in all.", "There are six stones all in all.", "There are six stones altogether."]}
+{"id": "lb:8af1e20a7-8a15a8e0b", "verdict": "ok", "en": ["The Church of Sweden wants to help people who are having a hard time.", "The Church of Sweden wants to help people who have a hard time.", "The Swedish Church wants to help people who are having a hard time."]}
+{"id": "8s:963c820", "verdict": "ok", "en": ["They find many mistakes.", "They find many errors.", "They are finding many mistakes."]}
+{"id": "lb:b1c32e2f1-b1cb6ad27", "verdict": "ok", "en": ["You can walk around and look as you like.", "You can walk around and look as you want.", "You can go around and look as you like."]}
+{"id": "8s:7b78e81", "verdict": "ok", "en": ["A lot of snow is going to come.", "There will be a lot of snow.", "A lot of snow will come."]}
+{"id": "8s:7ef93ff", "verdict": "ok", "en": ["I often write incorrectly.", "I often write wrong.", "I often make mistakes when I write."]}
+{"id": "8s:db5e0bb", "verdict": "reject", "reason": "needs context: 'är med' in what"}
+{"id": "lb:10420b44-108fb70e", "verdict": "ok", "en": ["First she reads for a long, long time.", "First she reads for a long, long while."]}
+{"id": "lb:2afc8c50-2a5b840e", "verdict": "ok", "en": ["The rain is coming soon, Inez promises.", "The rain will come soon, Inez promises.", "The rain is coming soon, promises Inez."]}
+{"id": "8s:463cee2", "verdict": "ok", "en": ["She works for Doctors Without Borders.", "She is working for Doctors Without Borders."]}
+{"id": "8s:136fcd0", "verdict": "reject", "reason": "specific news event/person: photo caption about a named person"}
+{"id": "lb:32af991aa-322d4c2d0", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "8s:034829a", "verdict": "ok", "en": ["It does not look like other churches."]}
+{"id": "8s:964717d", "verdict": "reject", "reason": "unsuitable: political campaigning"}
+{"id": "8s:be12bd7", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:7e4cdcb", "verdict": "ok", "en": ["Sweden is now out of the World Cup.", "Sweden is now out of the World Championship.", "Sweden is out of the World Cup now."]}
+{"id": "8s:9650804", "verdict": "ok", "en": ["There is a lot of war.", "There is much war."]}
+{"id": "8s:472e383", "verdict": "reject", "reason": "Swedish error ('fem hundra' written apart); s-form verb; disaster news"}
+{"id": "8s:0a2c6c3", "verdict": "reject", "reason": "needs context: unclear 'en'"}
+{"id": "8s:7ee4c5c", "verdict": "ok", "en": ["He likes to read.", "He likes reading."]}
+{"id": "8s:06bfb22", "verdict": "ok", "en": ["Egypt is getting a new city.", "Egypt gets a new city."]}
+{"id": "lb:b16be40d8-b1d60417b", "verdict": "ok", "en": ["Maybe rain is coming soon.", "Maybe there will be rain soon.", "Perhaps rain is coming soon."]}
+{"id": "8s:72131aa", "verdict": "ok", "en": ["Peshawar is near the border with Afghanistan.", "Peshawar lies near the border with Afghanistan.", "Peshawar is close to the border with Afghanistan."]}
+{"id": "8s:7e7d99e", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:8512db9", "verdict": "ok", "en": ["A lot happens on the trip.", "A lot happens on the journey.", "Much happens on the trip."]}
+{"id": "8s:72fa9d2", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:8a6102880-8a06b3b71", "verdict": "reject", "reason": "needs context: caption-like, unclear 'här'"}
+{"id": "lb:b1d2652fc-b15e26679", "verdict": "ok", "en": ["She is afraid that I will get fat, of course.", "She is afraid that I will become fat, of course.", "She is afraid that I am going to get fat, of course."]}
+{"id": "8s:85d0c80", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "lb:10b24617-102e5b2e", "verdict": "ok", "en": ["After a while Maja continues telling.", "After a while Maja continues to tell.", "After a while Maja goes on telling."]}
+{"id": "lb:b120942f7-b13212950", "verdict": "ok", "en": ["Already from a long way off I start calling for Malte.", "Already from far away I start calling for Malte.", "Already from a long way off I begin to call for Malte."]}
+{"id": "8s:0357445", "verdict": "reject", "reason": "needs context: unclear 'det', unknown person"}
+{"id": "8s:7edb84b", "verdict": "ok", "en": ["A lot of water is left.", "A lot of water remains.", "Much water is left."]}
+{"id": "8s:f3f5efa", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:ccdabbc", "verdict": "ok", "en": ["Now Sweden is out of the European Championship.", "Sweden is now out of the European Championship.", "Now Sweden is out of the Euros."]}
+{"id": "8s:7b07fc8", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:f931cd6", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:134cf19", "verdict": "ok", "en": ["The snow starts coming on Wednesday evening.", "The snow starts to come on Wednesday evening.", "The snow begins to come on Wednesday evening."]}
+{"id": "lb:8ad951bae-8adf5f080", "verdict": "ok", "en": ["Many young people smoke."]}
+{"id": "lb:8ada815c1-8a67d133e", "verdict": "ok", "en": ["Many people get sick.", "Many people become ill.", "Many people are getting sick."]}
+{"id": "8s:7e789a5", "verdict": "ok", "en": ["I love to dance.", "I love dancing."]}
+{"id": "8s:7e8cd1e", "verdict": "ok", "en": ["They want to make music."]}
+{"id": "8s:8578a8e", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:859c8b4", "verdict": "ok", "en": ["The book is called Elon Musk.", "The book is named Elon Musk."]}
+{"id": "8s:85aa9cb", "verdict": "ok", "en": ["She likes music."]}
+{"id": "8s:85ab215", "verdict": "ok", "en": ["Many people read too little.", "Many read too little."]}
+{"id": "8s:9685c78", "verdict": "ok", "en": ["Sometimes they play music.", "They sometimes play music."]}
+{"id": "lb:2a8c38d5-2a04a5af", "verdict": "ok", "en": ["What are you reading?", "What do you read?"]}
+{"id": "8s:96e3324", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:2aa8f40d-2a6b8ac4", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom' as subject"}
+{"id": "8s:be08992", "verdict": "ok", "en": ["There is still war.", "It is still war."]}
+{"id": "lb:2adfaa76-2a8b30d1", "verdict": "ok", "en": ["Shall we dance?", "Should we dance?"]}
+{"id": "8s:be295b1", "verdict": "ok", "en": ["Now the war is near.", "Now the war is close.", "The war is near now."]}
+{"id": "8s:be57101", "verdict": "reject", "reason": "specific news event: battle for Baghdad"}
+{"id": "8s:cc7d539", "verdict": "ok", "en": ["People are left without water.", "People end up without water."]}
+{"id": "8s:db26ac0", "verdict": "ok", "en": ["She also writes books.", "She writes books too."]}
+{"id": "8s:f92f0a8", "verdict": "ok", "en": ["The whole family is at home.", "The whole family is home.", "The entire family is at home."]}
+{"id": "8s:f9306b0", "verdict": "ok", "en": ["She only wants to write.", "She just wants to write."]}
+{"id": "8s:f990311", "verdict": "reject", "reason": "unsuitable: death toll, needs context"}
+{"id": "8s:f9f5a41", "verdict": "ok", "en": ["They dance with each other.", "They are dancing with each other.", "They dance with one another."]}
+{"id": "8s:030d3ba", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:8ae0ff201-8a35d3086", "verdict": "reject", "reason": "needs context: unclear 'den andra'"}
+{"id": "8s:060458f", "verdict": "reject", "reason": "needs context: 'det andra barnet' refers to an unseen first child"}
+{"id": "8s:060d8b1", "verdict": "reject", "reason": "specific person a learner cannot place"}

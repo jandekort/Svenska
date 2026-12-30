@@ -128,3 +128,78 @@
 {"id": "lb:b1d8abe93-b14bd3866", "verdict": "ok", "en": ["Majsan cries.", "Majsan is crying."]}
 {"id": "lb:b1d9f29a3-b1f92c4a1", "verdict": "ok", "en": ["No one will get to see me cry.", "Nobody is going to see me cry.", "No one shall see me cry."]}
 {"id": "8s:96c42fe", "verdict": "ok", "en": ["He is happy about the prize.", "He is glad about the prize."]}
+{"id": "8s:0ac9734", "verdict": "ok", "en": ["Many libraries are gone."]}
+{"id": "lb:324de1dde-322f5c0de", "verdict": "ok", "en": ["The trip takes six minutes by subway.", "The journey takes six minutes by subway.", "The trip takes six minutes by metro."]}
+{"id": "8s:03c0f4f", "verdict": "ok", "en": ["Linus has many friends.", "Linus has a lot of friends."]}
+{"id": "8s:7e2232f", "verdict": "ok", "en": ["Many people speak English there.", "Many speak English there."]}
+{"id": "lb:b1fc13ca8-b179d871b", "verdict": "ok", "en": ["We stay by the lake for a long time.", "We are staying by the lake for a long time.", "We stay a long time by the lake."]}
+{"id": "lb:8a328b614-8a270424a", "verdict": "reject", "reason": "needs context: unclear 'det', list fragment"}
+{"id": "lb:10a4ee94-10429d21", "verdict": "ok", "en": ["You already know a little English.", "You already know some English."]}
+{"id": "lb:b1e974d0f-b131e06dc", "verdict": "ok", "en": ["They can be there within a few minutes.", "They can be there in a few minutes."]}
+{"id": "8s:163fc57", "verdict": "ok", "en": ["There will be more crimes.", "There will be more crime.", "There are going to be more crimes."]}
+{"id": "lb:b1d9d0ca9-b16ac81ff", "verdict": "ok", "en": ["Do you want to hear a funny story?"]}
+{"id": "8s:96a0596", "verdict": "ok", "en": ["The next subway comes in five minutes.", "The next subway is coming in five minutes.", "The next subway train comes in five minutes."]}
+{"id": "8s:db79d0c", "verdict": "ok", "en": ["The bridge will be finished next year.", "The bridge will be ready next year.", "The bridge is going to be finished next year."]}
+{"id": "8s:857b72f", "verdict": "ok", "en": ["Many people want to live near a beach.", "Many want to live near a beach.", "Many people want to live close to a beach."]}
+{"id": "8s:7e597d5", "verdict": "ok", "en": ["The painting is over a hundred years old.", "The painting is more than a hundred years old.", "The painting is over one hundred years old."]}
+{"id": "8s:7e7ae0c", "verdict": "ok", "en": ["She falls asleep right away.", "She falls asleep immediately.", "She falls asleep directly."]}
+{"id": "lb:3253c3307-327f894ed", "verdict": "reject", "reason": "specific person and news event (Foppa)"}
+{"id": "8s:7b3c170", "verdict": "reject", "reason": "needs context: unclear 'de', news detail"}
+{"id": "8s:7be8d44", "verdict": "ok", "en": ["Often people say what they think by talking.", "People often say what they think by talking."]}
+{"id": "8s:db4bbe9", "verdict": "ok", "en": ["It is a crime.", "That is a crime."]}
+{"id": "8s:7b4c13f", "verdict": "ok", "en": ["We are good friends."]}
+{"id": "8s:f94125a", "verdict": "ok", "en": ["She answers that she has a break.", "She answers that she is on a break.", "She replies that she has a break."]}
+{"id": "lb:b167fd4f8-b1787a659", "verdict": "reject", "reason": "Swedish not to imitate: awkward phrasing"}
+{"id": "8s:7ba238e", "verdict": "ok", "en": ["Various shops and libraries may stay open as usual.", "Various shops and libraries are allowed to be open as usual.", "Different shops and libraries may stay open as usual."]}
+{"id": "8s:c4eb12a", "verdict": "ok", "en": ["They have a completely different history.", "They have an entirely different history.", "They have a completely different story."]}
+{"id": "8s:88291ab", "verdict": "reject", "reason": "specific person and news event (Therese Alshammar)"}
+{"id": "8s:7b07606", "verdict": "ok", "en": ["Now we are painting them so that they will be nice.", "Now we paint them so that they will be nice.", "Now we are painting them so that they will look nice."]}
+{"id": "8s:db9d94a", "verdict": "reject", "reason": "needs context: unclear 'där', news detail"}
+{"id": "8s:962369b", "verdict": "ok", "en": ["They think that they can lie on the beach.", "They are thinking that they can lie on the beach."]}
+{"id": "8s:85fd156", "verdict": "reject", "reason": "needs context: unclear 'då'"}
+{"id": "8s:0334a64", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:c469633", "verdict": "ok", "en": ["Now they have to pay right away.", "Now they must pay immediately.", "Now they have to pay directly."]}
+{"id": "8s:0add61a", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:061f99f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:10c2c918-10b70c87", "verdict": "ok", "en": ["Harry has no friends.", "Harry does not have any friends.", "Harry has no friends, after all."]}
+{"id": "8s:f0e30a8", "verdict": "ok", "en": ["It will be fun.", "It is going to be fun."]}
+{"id": "8s:f9be58d", "verdict": "reject", "reason": "ambiguous: 'lagen' is the law or the teams"}
+{"id": "8s:16f5a74", "verdict": "ok", "en": ["Many people are afraid of crime.", "Many are afraid of crime.", "Many people are afraid of crimes."]}
+{"id": "8s:3efe179", "verdict": "ok", "en": ["Anna lives alone."]}
+{"id": "lb:10a3c1a6-10a4f1f9", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:4c882a8", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:72b1d10", "verdict": "reject", "reason": "Swedish not to imitate: 'gör brott'"}
+{"id": "lb:2a345124-2af213c5", "verdict": "ok", "en": ["Someone else is going to move in there.", "Someone else will move in there."]}
+{"id": "8s:7b38831", "verdict": "ok", "en": ["Why do I live so long?", "Why am I living so long?"]}
+{"id": "lb:2aa0eac9-2a0b984f", "verdict": "ok", "en": ["Märklin and Turbin are old friends."]}
+{"id": "8s:7b8f26b", "verdict": "ok", "en": ["They can make new friends.", "They can get new friends."]}
+{"id": "lb:3298f5db4-325558b26", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7bf58b8", "verdict": "ok", "en": ["Crimes are common among young people.", "Crime is common among young people.", "Crimes are common among the young."]}
+{"id": "8s:7e4ec4a", "verdict": "ok", "en": ["More companies are moving to India.", "More companies move to India."]}
+{"id": "8s:7eddaf2", "verdict": "ok", "en": ["I feel that I am alive.", "I feel that I am living."]}
+{"id": "lb:8ac5638ec-8a3cc5aae", "verdict": "ok", "en": ["Many people are afraid of crime.", "Many people are afraid of crimes."]}
+{"id": "8s:8514a79", "verdict": "ok", "en": ["They are going to live completely alone.", "They will live completely alone.", "They are going to live all alone."]}
+{"id": "lb:b118eb143-b10c77151", "verdict": "ok", "en": ["Now we are friends, all three of us.", "Now all three of us are friends.", "Now we are friends, all three."]}
+{"id": "lb:b14635595-b1c675b38", "verdict": "reject", "reason": "needs context: unclear who Ludde is, confusing word order"}
+{"id": "8s:85af20d", "verdict": "ok", "en": ["People can live as usual.", "People can live as normal."]}
+{"id": "8s:8832869", "verdict": "ok", "en": ["More and more Swedes live long.", "More and more Swedes live a long time.", "More and more Swedes are living long."]}
+{"id": "lb:b15760df6-b1f53ba4f", "verdict": "ok", "en": ["It will not be any fun without you!", "It will be no fun without you!"]}
+{"id": "lb:b190d4d22-b13d53e1d", "verdict": "reject", "reason": "needs context: sarcastic reply, unclear 'det'"}
+{"id": "8s:96f03a7", "verdict": "reject", "reason": "specific persons a learner cannot place (Duplantis, Warholm)"}
+{"id": "lb:b1be80ed1-b12099021", "verdict": "reject", "reason": "needs context: literary construction"}
+{"id": "8s:bebaa05", "verdict": "ok", "en": ["Now they can move back."]}
+{"id": "lb:b1cee86ff-b12223c75", "verdict": "ok", "en": ["We are friends, aren't we?", "We are friends, right?"]}
+{"id": "8s:c408c62", "verdict": "ok", "en": ["The question is what it means.", "The question is what that means."]}
+{"id": "8s:c418183", "verdict": "reject", "reason": "headline-like, political topic"}
+{"id": "lb:b1eac7ea3-b1bc3c648", "verdict": "ok", "en": ["I am moving.", "I move."]}
+{"id": "8s:cc1d2d7", "verdict": "ok", "en": ["No one knows if they are alive.", "Nobody knows if they are alive.", "No one knows whether they are alive."]}
+{"id": "8s:cc715ce", "verdict": "ok", "en": ["Today it costs a lot of money.", "Today it costs much money."]}
+{"id": "8s:dbc9235", "verdict": "ok", "en": ["They only live in Antarctica.", "They live only in Antarctica."]}
+{"id": "8s:f0d1f1e", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:f9124fe", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:32b9ca205-32d408924", "verdict": "ok", "en": ["Now he is going to move home to Sweden.", "Now he will move home to Sweden."]}
+{"id": "8s:f928dde", "verdict": "ok", "en": ["It can be a crime.", "It may be a crime.", "That can be a crime."]}
+{"id": "lb:8a2ffff81-8afc2f7ab", "verdict": "ok", "en": ["Many people live the wrong way nowadays.", "Many people live wrongly nowadays.", "Many people live the wrong way these days."]}
+{"id": "lb:8a495da11-8a81c8320", "verdict": "ok", "en": ["What does it cost to be in hospital?", "How much does it cost to be in hospital?", "What does it cost to stay in hospital?"]}
+{"id": "8s:f96cff5", "verdict": "reject", "reason": "needs context: comparison with something unseen"}
+{"id": "8s:f9d0b88", "verdict": "ok", "en": ["Many young people move.", "Many young people are moving."]}

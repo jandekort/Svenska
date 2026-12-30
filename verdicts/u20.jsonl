@@ -128,3 +128,92 @@
 {"id": "8s:db80530", "verdict": "ok", "en": ["They want free and fair elections.", "They want to have free and fair elections."]}
 {"id": "8s:db8f0ec", "verdict": "ok", "en": ["People want free and fair elections.", "People want to have free and fair elections."]}
 {"id": "8s:dba2de0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4a6d64", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a6c07c", "verdict": "ok", "en": ["People will gather here.", "People are going to gather here.", "Here people will gather."]}
+{"id": "8s:3e8ff89", "verdict": "reject", "reason": "grammar: comparative (allt fler); unclear 'there'"}
+{"id": "8s:03dbfc7", "verdict": "reject", "reason": "needs context; 'Stockholm stad' is not something to imitate"}
+{"id": "lb:b1dcbf4ac-b178294f3", "verdict": "ok", "en": ["We gladly obey.", "We are happy to obey."]}
+{"id": "lb:2a925b4b-2ae05757", "verdict": "reject", "reason": "modal particle 'allt' too idiomatic for the unit"}
+{"id": "8s:850f82f", "verdict": "ok", "en": ["From Wednesday the park is open as usual.", "Starting Wednesday, the park is open as usual.", "As of Wednesday the park is open as usual."]}
+{"id": "8s:f3f5752", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:885f7a8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7ea548a", "verdict": "ok", "en": ["There are no police officers who keep order.", "There are no police officers keeping order."]}
+{"id": "8s:4c7bd05", "verdict": "ok", "en": ["Many Swedes borrow money.", "Many Swedes are borrowing money."]}
+{"id": "lb:326744ebb-32ff04088", "verdict": "ok", "en": ["Now she cannot train.", "She cannot train now.", "Now she cannot exercise."]}
+{"id": "lb:b133407a3-b16d502e7", "verdict": "ok", "en": ["Dad is repainting the house.", "Dad repaints the house."]}
+{"id": "8s:13d06d6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:ccec9ac", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:1665718", "verdict": "ok", "en": ["The result is not completely clear.", "The result is not entirely clear.", "The result is not quite ready."]}
+{"id": "8s:be53883", "verdict": "ok", "en": ["More than fifty million people live there.", "Over fifty million people live there."]}
+{"id": "8s:ccec9ae", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4c36667", "verdict": "ok", "en": ["Some say that it breaks the law.", "Some people say that it breaks the law.", "Some say that it is against the law."]}
+{"id": "8s:f0a5994", "verdict": "ok", "en": ["He is not allowed to run any company for three years.", "He may not run a company for three years.", "He is not allowed to run a company for three years."]}
+{"id": "lb:2a4cb01b-2a3add10", "verdict": "ok", "en": ["The house is there.", "There is the house.", "There lies the house."]}
+{"id": "8s:4cd5517", "verdict": "ok", "en": ["Everyone should have the right to study at university.", "Everyone shall have the right to study at university.", "Everybody should have the right to study at university."]}
+{"id": "8s:96886b0", "verdict": "ok", "en": ["The result is usually correct.", "The result is usually right."]}
+{"id": "8s:beb0578", "verdict": "ok", "en": ["About fifty thousand people come to watch.", "About fifty thousand people are coming to watch.", "Approximately fifty thousand people come to watch."]}
+{"id": "8s:72c78ff", "verdict": "ok", "en": ["Now the country must save and get the economy in order.", "Now the country has to save and get the economy in order."]}
+{"id": "8s:f9a8eae", "verdict": "ok", "en": ["No more than ten people may gather.", "No more than ten people are allowed to gather.", "Not more than ten people may gather."]}
+{"id": "8s:131e6d0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f006149", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:03f46c4", "verdict": "ok", "en": ["They know a lot about houses.", "They know much about houses."]}
+{"id": "8s:033bca7", "verdict": "ok", "en": ["It is easy.", "It is light.", "That is easy."]}
+{"id": "8s:06a6200", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06bf5ac", "verdict": "ok", "en": ["The house is on Oxford Street.", "The house is located on Oxford Street."]}
+{"id": "8s:06da354", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13695e6", "verdict": "ok", "en": ["They train a lot.", "They exercise a lot.", "They practise a lot.", "They are training a lot."]}
+{"id": "8s:138ac45", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2aa09c74-2ad66cea", "verdict": "ok", "en": ["It is a nice house, isn't it?", "Isn't it a nice house?", "It is a fine house, isn't it?"]}
+{"id": "lb:8aac49018-8a7b9cefa", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:16201e8", "verdict": "ok", "en": ["Now the team hopes to win again.", "Now the team is hoping to win again."]}
+{"id": "lb:8ab1c3758-8a6bfffe2", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:46ab3ab", "verdict": "ok", "en": ["Many houses are under water.", "Many houses are underwater."]}
+{"id": "8s:46d0aa1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1c2d7701-b1ff99b49", "verdict": "ok", "en": ["You just have to practise a little more.", "You just have to train a little more.", "You just need to practise a bit more."]}
+{"id": "8s:471d527", "verdict": "ok", "en": ["It is big but light.", "It is large but light."]}
+{"id": "lb:b1ebae644-b10555db7", "verdict": "ok", "en": ["Do you train?", "Are you training?", "Do you exercise?"]}
+{"id": "8s:7b4d684", "verdict": "ok", "en": ["Now the team may start training.", "Now the team is allowed to start training.", "Now the team gets to start training."]}
+{"id": "8s:7ef2bf1", "verdict": "reject", "reason": "centres on a word the learner does not know (vandel)"}
+{"id": "8s:85583ca", "verdict": "ok", "en": ["We start using new words.", "We are starting to use new words.", "We begin to use new words."]}
+{"id": "8s:8810d3b", "verdict": "ok", "en": ["It feels easy.", "It feels light."]}
+{"id": "lb:b1bb94e80-b1ce4e822", "verdict": "ok", "en": ["Do you want to help me train Ludde?", "Do you want to help me to train Ludde?", "Will you help me train Ludde?"]}
+{"id": "lb:10dbe52b-103f7d32", "verdict": "ok", "en": ["He trains there between seven and nine o'clock.", "He exercises there between seven and nine o'clock.", "He trains there between seven and nine."]}
+{"id": "lb:2a205b9b-2a58f9a9", "verdict": "ok", "en": ["Sometimes he thinks that Alva asks too much.", "Sometimes he thinks Alva asks too much."]}
+{"id": "lb:b1123a29b-b187a5b45", "verdict": "ok", "en": ["Before you know it, I am back.", "I will be back before you know it."]}
+{"id": "8s:96a4062", "verdict": "ok", "en": ["New words are coming.", "New words come."]}
+{"id": "lb:b1cd5c5a4-b1b84a9ec", "verdict": "ok", "en": ["I am glad that he asks me.", "I am happy that he asks me.", "I am glad that he is asking me."]}
+{"id": "8s:c41b95c", "verdict": "ok", "en": ["The result from the match stands.", "The result of the match stands."]}
+{"id": "8s:c4db000", "verdict": "ok", "en": ["Now she can train again.", "She can train again now.", "Now she can exercise again."]}
+{"id": "lb:8a1c9be82-8ad560ad4", "verdict": "ok", "en": ["There you can ask what you want about the library.", "There you can ask whatever you want about the library."]}
+{"id": "8s:c4dc086", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4eb68a", "verdict": "ok", "en": ["They have no real houses.", "They do not have any real houses."]}
+{"id": "8s:cc758f1", "verdict": "ok", "en": ["I hope I get in.", "I hope that I get in."]}
+{"id": "lb:b1a2253fc-b1a2bc995", "verdict": "ok", "en": ["What do you think of when you hear the word friend?", "What do you think about when you hear the word friend?"]}
+{"id": "lb:101c52f5-10023fda", "verdict": "ok", "en": ["We can ask him if he knows who the guy is.", "We can ask him whether he knows who the guy is.", "We can ask him if he knows who the boy is."]}
+{"id": "8s:0612852", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a2e6e31-2ade6a3b", "verdict": "reject", "reason": "non-standard spelling (mej); needs context"}
+{"id": "lb:32149d980-32357dc95", "verdict": "ok", "en": ["He misses it and asks when we are going to go back.", "He misses it and asks when we will go back.", "He misses it and asks when we are going back."]}
+{"id": "lb:8aaf7fc30-8ad8f1c72", "verdict": "ok", "en": ["Anyone who needs to exercise at home can get help with it.", "Anyone who needs to train at home can get help with that.", "Those who need to exercise at home can get help with it."]}
+{"id": "8s:0a75989", "verdict": "ok", "en": ["Now she is training as usual again.", "Now she trains as usual again."]}
+{"id": "lb:b1d39ba06-b12e845a7", "verdict": "ok", "en": ["Can't you help out and lend me some money?", "Can't you help and lend me a little money?"]}
+{"id": "8s:0a7c285", "verdict": "reject", "reason": "'studenten' in the cultural sense (graduation) misleads a learner"}
+{"id": "8s:0ab25a7", "verdict": "ok", "en": ["Now it is small and light.", "It is small and light now."]}
+{"id": "8s:139a40b", "verdict": "ok", "en": ["The house will stand there forever.", "There the house will stand forever.", "The house is going to stand there forever."]}
+{"id": "8s:13c38bc", "verdict": "ok", "en": ["Many hope for snow during Christmas.", "Many people hope for snow at Christmas.", "Many are hoping for snow during Christmas."]}
+{"id": "8s:13d9c59", "verdict": "ok", "en": ["With the right things it is easy.", "With the right things it goes easily."]}
+{"id": "8s:13eee2e", "verdict": "ok", "en": ["The result is not completely finished yet.", "The result is not quite finished yet.", "The result is not completely ready yet."]}
+{"id": "8s:16d4f15", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b16f67", "verdict": "ok", "en": ["We do not want to use difficult words.", "We do not want to use hard words."]}
+{"id": "8s:7ec227a", "verdict": "ok", "en": ["We promise to exercise every morning.", "We promise to train every morning.", "We promise to practise every morning."]}
+{"id": "8s:8565e70", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:8814266", "verdict": "ok", "en": ["New words come all the time.", "New words are coming all the time.", "There are new words coming all the time."]}
+{"id": "8s:9643987", "verdict": "ok", "en": ["Words disappear.", "Words are disappearing."]}
+{"id": "8s:9695caa", "verdict": "ok", "en": ["We have to hope that it helps.", "We will have to hope that it helps.", "We must hope that it helps."]}
+{"id": "8s:cc5bd99", "verdict": "reject", "reason": "specific organisation; 'hoppas att hitta' is not something to imitate"}
+{"id": "8s:ccd8b07", "verdict": "ok", "en": ["Cars and houses are under water.", "Cars and houses are standing under water."]}
+{"id": "8s:dba738c", "verdict": "ok", "en": ["He is training with the team Milan again.", "He trains with the team Milan again."]}
+{"id": "8s:dbd1dfd", "verdict": "ok", "en": ["Many do not like that word.", "Many people do not like that word."]}
+{"id": "8s:f943fa9", "verdict": "ok", "en": ["Here you can train with Sofia.", "You can train with Sofia here.", "Here you can exercise with Sofia."]}
+{"id": "8s:03efc9c", "verdict": "ok", "en": ["She hopes that it can help others.", "She hopes it can help others.", "She hopes that it can help other people."]}
+{"id": "8s:0677a84", "verdict": "ok", "en": ["Linus Karlung trains in a different way.", "Linus Karlung trains in another way.", "Linus Karlung exercises in a different way."]}
+{"id": "8s:0691cef", "verdict": "ok", "en": ["Every year we get some new words.", "Each year we get some new words.", "Every year we get a few new words."]}

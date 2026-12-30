@@ -128,3 +128,72 @@
 {"id": "8s:03faf3f", "verdict": "ok", "en": ["It was very old."]}
 {"id": "lb:1081bc5c-102e993e", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:108b1e34-107ee243", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:060e71d", "verdict": "ok", "en": ["Many municipalities say no.", "Many municipalities are saying no."]}
+{"id": "8s:dba471b", "verdict": "ok", "en": ["There are many apartments there.", "There are many flats there."]}
+{"id": "8s:067fbc6", "verdict": "ok", "en": ["It is near the parliament.", "It is close to the parliament.", "It is near the Riksdag."]}
+{"id": "lb:b103a5c92-b1d5bd3fb", "verdict": "ok", "en": ["Felix sighed heavily."]}
+{"id": "8s:13c1303", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:b123cb889-b1bfe61aa", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15676a0a-15fd8b94", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7eb3077", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a14fd1f-2a9d698a", "verdict": "ok", "en": ["You have received a letter!", "You have gotten a letter!", "You have got a letter!"]}
+{"id": "8s:4c9dc12", "verdict": "reject", "reason": "grammar: s-passive"}
+{"id": "lb:b10d26c64-b1445456b", "verdict": "ok", "en": ["Majsan sighs heavily.", "Majsan is sighing heavily."]}
+{"id": "8s:cc5d756", "verdict": "reject", "reason": "specific organisation"}
+{"id": "lb:2a376d00-2ad1254e", "verdict": "ok", "en": ["It was grandpa's present, after all.", "It was grandfather's present, after all.", "After all, it was grandpa's gift."]}
+{"id": "lb:8aeca65ef-8a22fc426", "verdict": "ok", "en": ["Everyone should be able to read important papers.", "Everyone should be able to read important documents."]}
+{"id": "lb:b11a58bc5-b17fde550", "verdict": "reject", "reason": "violent; nonstandard spelling"}
+{"id": "8s:13d9a81", "verdict": "ok", "en": ["They have taken the boy's phone.", "They have taken the boy's telephone."]}
+{"id": "8s:f32b5b4", "verdict": "ok", "en": ["He worked for Sveriges Radio.", "He worked for Swedish Radio."]}
+{"id": "lb:2ac1f4ef-2a65ffd9", "verdict": "ok", "en": ["Here Alva is sitting on her bed.", "Here Alva sits on her bed."]}
+{"id": "lb:1572f96c-150ceac7", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b16a2de46-b1998d269", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b18f6c605-b1c132e5c", "verdict": "ok", "en": ["That is exactly how it is.", "It is exactly like that."]}
+{"id": "8s:13163cf", "verdict": "ok", "en": ["The plane was from Azerbaijan."]}
+{"id": "8s:16bf7d3", "verdict": "ok", "en": ["They are serious crimes.", "These are serious crimes."]}
+{"id": "8s:0a58258", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:7e541ff", "verdict": "ok", "en": ["Sweden only came third.", "Sweden only finished third."]}
+{"id": "lb:b10ffb840-b1b470cc3", "verdict": "ok", "en": ["Do you really mean that?", "Do you really mean it?"]}
+{"id": "8s:f3ef807", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:2a02bd19-2af9ce43", "verdict": "ok", "en": ["He searches and searches.", "He looks and looks.", "He is searching and searching."]}
+{"id": "lb:b1197c1e7-b14883770", "verdict": "reject", "reason": "needs context; nonstandard spelling"}
+{"id": "lb:2a504a2e-2a0405ef", "verdict": "ok", "en": ["He opens the letter.", "He is opening the letter."]}
+{"id": "8s:0a2863f", "verdict": "ok", "en": ["It was heavy and difficult.", "It was heavy and hard."]}
+{"id": "lb:3280c1184-32e3fb1f1", "verdict": "ok", "en": ["Norway took the gold.", "Norway won the gold."]}
+{"id": "lb:2a887436-2a60d2db", "verdict": "ok", "en": ["Do you want a present?", "Would you like a present?", "Do you want a gift?"]}
+{"id": "lb:10fca4a6-10fea313", "verdict": "ok", "en": ["He takes almost all the balls.", "He takes almost all balls."]}
+{"id": "lb:10339be4-109f8336", "verdict": "ok", "en": ["They will probably sign all the papers.", "They are probably going to sign all the papers."]}
+{"id": "8s:4c531f4", "verdict": "reject", "reason": "violent"}
+{"id": "lb:32225dcc6-32cd27231", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0352162", "verdict": "ok", "en": ["Sveriges Radio has talked to him.", "Sveriges Radio has spoken with him.", "Swedish Radio has talked to him."]}
+{"id": "lb:2acc5029-2a910faf", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96b92c5", "verdict": "ok", "en": ["The tent can also have a real floor.", "The tent can also have a proper floor."]}
+{"id": "8s:7ba04b8", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b19434e6a-b1f79da4b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:3e761f0", "verdict": "ok", "en": ["The plane came from Russia."]}
+{"id": "lb:b1100f3bb-b10fa19a4", "verdict": "ok", "en": ["She looked serious."]}
+{"id": "lb:10909cc6-109a6ffe", "verdict": "ok", "en": ["I do not have time anyway.", "I still do not have time."]}
+{"id": "lb:15b8ffd1-15cf94ec", "verdict": "ok", "en": ["It became completely silent.", "It became completely quiet.", "It went completely quiet."]}
+{"id": "8s:96c676f", "verdict": "ok", "en": ["Next week the parliament opens.", "The parliament opens next week.", "Next week the Riksdag opens."]}
+{"id": "lb:3207b4b04-323e5cfdd", "verdict": "ok", "en": ["He finished second.", "He finished in second place."]}
+{"id": "8s:887d4a1", "verdict": "ok", "en": ["Now she finished third.", "Now she finished in third place."]}
+{"id": "lb:b163141ae-b148dfe2a", "verdict": "ok", "en": ["It is really bad.", "That is really bad."]}
+{"id": "8s:03ffe8a", "verdict": "reject", "reason": "Swedish not to imitate"}
+{"id": "lb:2ab364b4-2a7dd377", "verdict": "ok", "en": ["They search and search.", "They look and look.", "They are searching and searching."]}
+{"id": "lb:b11a3e9bb-b1a707d5e", "verdict": "ok", "en": ["It did not even look at us."]}
+{"id": "lb:1037dacf-100e74d2", "verdict": "ok", "en": ["She was often alone.", "Often she was alone."]}
+{"id": "8s:03fd620", "verdict": "ok", "en": ["She became very tired.", "She got very tired."]}
+{"id": "8s:0605d08", "verdict": "ok", "en": ["Now they were gone."]}
+{"id": "8s:060bebb", "verdict": "ok", "en": ["A lot of rain came.", "There was a lot of rain."]}
+{"id": "lb:108ff2e5-104b3724", "verdict": "ok", "en": ["The guy was very big.", "The boy was very big."]}
+{"id": "lb:109107fc-10b1a352", "verdict": "ok", "en": ["Dad looked at the clock.", "Dad looked at his watch."]}
+{"id": "lb:1096a178-10611b50", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0614f28", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1096f9b4-10fb036e", "verdict": "ok", "en": ["No, it did not work.", "No, that did not work.", "No, it was not possible."]}
+{"id": "lb:10a3ebfb-10ee5d92", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10a41557-10eef4c1", "verdict": "ok", "en": ["It was so nice.", "It was so beautiful."]}
+{"id": "8s:062e733", "verdict": "ok", "en": ["He has made songs.", "He has written songs."]}
+{"id": "8s:063005d", "verdict": "ok", "en": ["At first everyone said no.", "First everyone said no."]}
+{"id": "lb:10a85a85-10fb3cc2", "verdict": "ok", "en": ["He looked at Sara."]}
+{"id": "8s:0632f25", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10aedbf7-1057122e", "verdict": "ok", "en": ["Everything was good again.", "Everything was fine again."]}
