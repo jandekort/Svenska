@@ -7,9 +7,9 @@
 {"id": "8s:f9b6d46", "unit": 18, "sv": "Många sover på stranden.", "en": ["Many sleep on the beach.", "Many people sleep on the beach.", "Many are sleeping on the beach."], "source": "8 Sidor", "targets": ["strand/nn"]}
 {"id": "8s:034c269", "unit": 18, "sv": "Lidköping ligger vid sjön Vänern.", "en": ["Lidköping is located by the lake Vänern.", "Lidköping lies by the lake Vänern.", "Lidköping is by Lake Vänern."], "source": "8 Sidor", "targets": ["sjö/nn"]}
 {"id": "8s:0a7351d", "unit": 18, "sv": "Han målar tavlor.", "en": ["He paints pictures.", "He paints paintings.", "He is painting pictures."], "source": "8 Sidor", "targets": ["måla/vb", "tavla/nn"]}
-{"id": "8s:0ac0838", "unit": 18, "sv": "Folk flyttar också inom Sverige.", "en": ["People also move within Sweden.", "People are also moving within Sweden."], "source": "8 Sidor", "targets": ["flytta/vb", "inom/x"]}
 {"id": "lb:321d7d779-32532ec2e", "unit": 18, "sv": "Det kostar ju ingenting.", "en": ["It costs nothing, after all.", "It does not cost anything, you know."], "source": "LäSBarT", "targets": ["kosta/vb", "pron3"]}
 {"id": "8s:7ba6463", "unit": 18, "sv": "De behöver hjälp direkt.", "en": ["They need help immediately.", "They need help right away."], "source": "8 Sidor", "targets": ["direkt/x", "pron3"]}
+{"id": "8s:0ac0838", "unit": 18, "sv": "Folk flyttar också inom Sverige.", "en": ["People also move within Sweden.", "People are also moving within Sweden."], "source": "8 Sidor", "targets": ["flytta/vb", "inom/x"]}
 {"id": "8s:47206a7", "unit": 18, "sv": "Jag slutar att spela ishockey.", "en": ["I am going to stop playing ice hockey.", "I am quitting ice hockey.", "I am stopping playing ice hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
 {"id": "lb:1051da36-10b6bde1", "unit": 18, "sv": "Jag sätter mig upp.", "en": ["I sit up.", "I am sitting up."], "source": "LäSBarT", "targets": ["sätta/vb"]}
 {"id": "lb:10bd6afb-105abcc0", "unit": 18, "sv": "Det ser kul ut.", "en": ["It looks fun."], "source": "LäSBarT", "targets": ["kul/av", "pron3"]}
@@ -25,9 +25,9 @@
 {"id": "lb:b1fc13ca8-b179d871b", "unit": 18, "sv": "Vi stannar länge vid sjön.", "en": ["We stay by the lake for a long time.", "We are staying by the lake for a long time.", "We stay a long time by the lake."], "source": "LäSBarT", "targets": ["sjö/nn"]}
 {"id": "lb:b1bf59022-b15f495d1", "unit": 18, "sv": "Himlen är hög.", "en": ["The sky is high."], "source": "LäSBarT", "targets": ["himmel/nn"]}
 {"id": "lb:2a18e54d-2a1cd9a5", "unit": 18, "sv": "Alva ser Love gå fram till tavlan.", "en": ["Alva sees Love walk up to the board.", "Alva sees Love go up to the board.", "Alva sees Love walk up to the painting."], "source": "LäSBarT", "targets": ["tavla/nn"]}
-{"id": "lb:10ba1e19-108ae844", "unit": 18, "sv": "Inom mig ser jag Tessa och Joel.", "en": ["Inside me I see Tessa and Joel.", "Within me I see Tessa and Joel."], "source": "LäSBarT", "targets": ["inom/x"]}
 {"id": "lb:328cb4fa2-329e72fbd", "unit": 18, "sv": "Kriget kostar mycket pengar.", "en": ["The war costs a lot of money.", "The war costs much money."], "source": "LäSBarT", "targets": ["kosta/vb"]}
 {"id": "8s:f36465c", "unit": 18, "sv": "Martin Andersson slutar direkt.", "en": ["Martin Andersson quits immediately.", "Martin Andersson is quitting immediately.", "Martin Andersson quits right away."], "source": "8 Sidor", "targets": ["direkt/x"]}
+{"id": "lb:10ba1e19-108ae844", "unit": 18, "sv": "Inom mig ser jag Tessa och Joel.", "en": ["Inside me I see Tessa and Joel.", "Within me I see Tessa and Joel."], "source": "LäSBarT", "targets": ["inom/x"]}
 {"id": "lb:32961e0f5-32ab16861", "unit": 18, "sv": "Han ska kunna spela ishockey igen.", "en": ["He will be able to play ice hockey again.", "He will be able to play hockey again."], "source": "LäSBarT", "targets": ["ishockey/nn"]}
 {"id": "lb:107c2af3-10922efe", "unit": 18, "sv": "Ni måste flytta igen.", "en": ["You have to move again.", "You must move again."], "source": "LäSBarT", "targets": ["flytta/vb"]}
 {"id": "8s:db67c06", "unit": 18, "sv": "De ska sätta gränser.", "en": ["They are going to set limits.", "They will set limits.", "They are going to set boundaries."], "source": "8 Sidor", "targets": ["pron3", "sätta/vb"]}
@@ -42,8 +42,8 @@
 {"id": "8s:9621b3f", "unit": 18, "sv": "Jag kan ju inte simma.", "en": ["I cannot swim, after all.", "I cannot swim, you know."], "source": "8 Sidor", "targets": ["simma/vb"]}
 {"id": "8s:ccf4e3f", "unit": 18, "sv": "Människor får också gå över bron.", "en": ["People are also allowed to walk across the bridge.", "People may also walk across the bridge.", "People are also allowed to walk over the bridge."], "source": "8 Sidor", "targets": ["bro/nn"]}
 {"id": "lb:b19cfd10e-b1e8427c2", "unit": 18, "sv": "Visst är det en fin sjö?", "en": ["It is a nice lake, isn't it?", "Surely it is a nice lake?"], "source": "LäSBarT", "targets": ["pron3", "sjö/nn"]}
-{"id": "lb:b1e974d0f-b131e06dc", "unit": 18, "sv": "De kan vara där inom några minuter.", "en": ["They can be there within a few minutes.", "They can be there in a few minutes."], "source": "LäSBarT", "targets": ["inom/x", "pron3"]}
 {"id": "lb:8a81cd168-8a4e74af6", "unit": 18, "sv": "Det kostar mycket pengar.", "en": ["It costs a lot of money.", "That costs a lot of money.", "It costs much money."], "source": "LäSBarT", "targets": ["kosta/vb", "pron3"]}
+{"id": "lb:b1e974d0f-b131e06dc", "unit": 18, "sv": "De kan vara där inom några minuter.", "en": ["They can be there within a few minutes.", "They can be there in a few minutes."], "source": "LäSBarT", "targets": ["inom/x", "pron3"]}
 {"id": "8s:859d0ff", "unit": 18, "sv": "Det är dags för ishockey.", "en": ["It is time for ice hockey.", "It is time for hockey."], "source": "8 Sidor", "targets": ["ishockey/nn", "pron3"]}
 {"id": "8s:0a11462", "unit": 18, "sv": "De flyttar till Afrika.", "en": ["They are moving to Africa.", "They move to Africa."], "source": "8 Sidor", "targets": ["flytta/vb", "pron3"]}
 {"id": "lb:2a0f94fe-2a81fe0c", "unit": 18, "sv": "Jag måste sätta ner henne!", "en": ["I have to put her down!", "I must put her down!"], "source": "LäSBarT", "targets": ["sätta/vb"]}

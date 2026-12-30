@@ -95,6 +95,12 @@ lists are a draft; edit them freely.
 `config/settings.toml`: every number. Sentence length, level windows, words per unit,
 theme weight, candidates per unit.
 
+`config/grammar.toml`: a short grammar note per unit with a grammar topic: one or two
+sentences and one or more tables of forms. The interface shows it behind the "Grammar"
+button on the unit page and during practice. Examples are not written in the file:
+`finalize` adds up to three short sentences of the unit that show the topic. The notes were
+written for this course; edit them freely, then run `python -m svenska finalize`.
+
 `config/exclude.txt`: words never taught (classroom terms such as *verb*, *vokal*).
 
 After any edit: `python -m svenska course`, then read `build/reports/plan.md`.
@@ -174,8 +180,9 @@ To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/huma
 
 Open `docs/index.html` in a browser (double-click; no server needed).
 
-- **Outline.** The 16 chapters and 80 units, each with its focus, the grammar it opens,
-  how many sentences it has, and your best result.
+- **Outline.** The 16 chapters and 80 units, each with its topic, how many sentences it
+  has, and your best result. A filled box "new grammar" marks a unit that opens grammar
+  held back until then; an outlined box "grammar" marks a unit with a grammar note only.
 - **Unit page.** The unit's new words with their common forms, all its sentences with
   translations, and the practice settings. Units that are not judged yet show their planned words.
 - **Practice.** Five kinds of exercise, chosen on the unit page:

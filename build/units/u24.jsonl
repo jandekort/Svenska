@@ -5,9 +5,9 @@
 {"id": "8s:f3bffb6", "unit": 24, "sv": "Det finns bara tre toaletter.", "en": ["There are only three toilets."], "source": "8 Sidor", "targets": ["toalett/nn"]}
 {"id": "8s:0638e6a", "unit": 24, "sv": "Nu är elen tillbaka.", "en": ["Now the electricity is back.", "The electricity is back now."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "8s:0a114c3", "unit": 24, "sv": "Plötsligt var jag mamma.", "en": ["Suddenly I was a mother.", "Suddenly I was a mom."], "source": "8 Sidor", "targets": ["plötslig/av"]}
-{"id": "8s:c470532", "unit": 24, "sv": "Flera ungdomar var där.", "en": ["Several young people were there."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:15c453fa-1589bef4", "unit": 24, "sv": "De verkade planera något.", "en": ["They seemed to be planning something.", "They seemed to plan something."], "source": "LäSBarT", "targets": ["planera/vb"]}
 {"id": "lb:107707a3-10857368", "unit": 24, "sv": "Hon var riktigt sur.", "en": ["She was really grumpy.", "She was really cross."], "source": "LäSBarT", "targets": ["sur/av"]}
+{"id": "8s:c470532", "unit": 24, "sv": "Flera ungdomar var där.", "en": ["Several young people were there."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:105c73c4-10399194", "unit": 24, "sv": "Det orkar vi inte.", "en": ["We do not have the energy for that.", "We cannot manage that."], "source": "LäSBarT", "targets": ["orka/vb"]}
 {"id": "8s:06bbb66", "unit": 24, "sv": "De säger dumma saker.", "en": ["They say stupid things.", "They are saying stupid things."], "source": "8 Sidor", "targets": ["dum/av"]}
 {"id": "8s:0a5976c", "unit": 24, "sv": "Huset är trasigt.", "en": ["The house is broken."], "source": "8 Sidor", "targets": ["trasig/av"]}
@@ -25,9 +25,9 @@
 {"id": "8s:dbe99d7", "unit": 24, "sv": "Det är högt till taket.", "en": ["The ceiling is high.", "It is a long way up to the ceiling."], "source": "8 Sidor", "targets": ["tak/nn"]}
 {"id": "8s:1353540", "unit": 24, "sv": "De måste spara el.", "en": ["They have to save electricity.", "They must save electricity."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "lb:1087e5a3-107c6783", "unit": 24, "sv": "Plötsligt ropade han högt.", "en": ["Suddenly he shouted loudly."], "source": "LäSBarT", "targets": ["plötslig/av"]}
-{"id": "8s:0315950", "unit": 24, "sv": "Många av dem är ungdomar.", "en": ["Many of them are young people.", "Many of them are youths."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:1019b70c-10196002", "unit": 24, "sv": "Det är dags att planera!", "en": ["It is time to plan!"], "source": "LäSBarT", "targets": ["planera/vb"]}
 {"id": "lb:10d1bee1-10233420", "unit": 24, "sv": "Ronja var fortfarande sur.", "en": ["Ronja was still grumpy.", "Ronja was still cross."], "source": "LäSBarT", "targets": ["sur/av"]}
+{"id": "8s:0315950", "unit": 24, "sv": "Många av dem är ungdomar.", "en": ["Many of them are young people.", "Many of them are youths."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:1080a7ad-10068be3", "unit": 24, "sv": "Erik orkade inte lyssna.", "en": ["Erik did not have the energy to listen.", "Erik could not manage to listen."], "source": "LäSBarT", "targets": ["orka/vb"]}
 {"id": "lb:2a83b3b8-2a25f242", "unit": 24, "sv": "Vi ska åka runt.", "en": ["We are going to travel around.", "We will travel around.", "We are going to drive around."], "source": "LäSBarT", "targets": ["runt/x"]}
 {"id": "8s:471842c", "unit": 24, "sv": "Visst är våren här.", "en": ["Spring certainly is here.", "Spring is here, isn't it?"], "source": "8 Sidor", "targets": ["viss/av"]}
@@ -42,9 +42,9 @@
 {"id": "8s:4c531b7", "unit": 24, "sv": "Det finns till och med små toaletter.", "en": ["There are even small toilets."], "source": "8 Sidor", "targets": ["toalett/nn"]}
 {"id": "8s:0aba3a8", "unit": 24, "sv": "Många människor har ingen el.", "en": ["Many people have no electricity.", "Many people do not have electricity."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "lb:15268a9f-15ddae21", "unit": 24, "sv": "Plötsligt kom planet tillbaka.", "en": ["Suddenly the plane came back."], "source": "LäSBarT", "targets": ["plötslig/av"]}
-{"id": "8s:46333a4", "unit": 24, "sv": "Många ungdomar är utan jobb.", "en": ["Many young people are without a job.", "Many young people are without jobs."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:2a7ffab8-2a38948f", "unit": 24, "sv": "De hade planerat så mycket.", "en": ["They had planned so much."], "source": "LäSBarT", "targets": ["planera/vb"]}
 {"id": "lb:156670cf-158326b0", "unit": 24, "sv": "Nu var hon sur.", "en": ["Now she was grumpy.", "Now she was cross."], "source": "LäSBarT", "targets": ["sur/av"]}
+{"id": "8s:46333a4", "unit": 24, "sv": "Många ungdomar är utan jobb.", "en": ["Many young people are without a job.", "Many young people are without jobs."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:10b9433a-10f8dcba", "unit": 24, "sv": "Jag orkar inte prata.", "en": ["I do not have the energy to talk.", "I cannot manage to talk."], "source": "LäSBarT", "targets": ["orka/vb"]}
 {"id": "lb:b10c77d40-b1fb184cd", "unit": 24, "sv": "Hon är inte dum.", "en": ["She is not stupid."], "source": "LäSBarT", "targets": ["dum/av"]}
 {"id": "lb:b1cf956f1-b1b481630", "unit": 24, "sv": "Vi gick runt huset.", "en": ["We walked around the house.", "We went around the house."], "source": "LäSBarT", "targets": ["runt/x"]}
@@ -76,8 +76,8 @@
 {"id": "8s:4ceb75e", "unit": 24, "sv": "Han fick inte ens hjälp att gå på toaletten.", "en": ["He did not even get help to go to the toilet.", "He did not even get help going to the toilet."], "source": "8 Sidor", "targets": ["toalett/nn"]}
 {"id": "8s:16524ac", "unit": 24, "sv": "Många hus är utan el.", "en": ["Many houses are without electricity."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "lb:b104b231e-b1f1b0cc9", "unit": 24, "sv": "Allt verkade plötsligt möjligt.", "en": ["Everything suddenly seemed possible.", "Suddenly everything seemed possible."], "source": "LäSBarT", "targets": ["plötslig/av"]}
-{"id": "8s:720aaa9", "unit": 24, "sv": "Många ungdomar är utan arbete.", "en": ["Many young people are without work."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "lb:102fe864-1042824d", "unit": 24, "sv": "Det kommer inte alls att bli som han planerat.", "en": ["It is not going to turn out at all as he planned.", "It will not turn out at all as he planned.", "It will not be at all as he had planned."], "source": "LäSBarT", "targets": ["planera/vb"]}
+{"id": "8s:720aaa9", "unit": 24, "sv": "Många ungdomar är utan arbete.", "en": ["Many young people are without work."], "source": "8 Sidor", "targets": ["ungdom/nn"]}
 {"id": "8s:ccde0f0", "unit": 24, "sv": "Det var så dumt.", "en": ["It was so stupid."], "source": "8 Sidor", "targets": ["dum/av"]}
 {"id": "lb:109c83f1-10cc86b4", "unit": 24, "sv": "Alla pratade högt runt oss.", "en": ["Everyone was talking loudly around us.", "Everyone talked loudly around us."], "source": "LäSBarT", "targets": ["runt/x"]}
 {"id": "8s:85db2ea", "unit": 24, "sv": "Nu är en av dem trasig.", "en": ["Now one of them is broken."], "source": "8 Sidor", "targets": ["trasig/av"]}

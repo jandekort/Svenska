@@ -6,12 +6,12 @@
 {"id": "8s:857b2f5", "unit": 20, "sv": "Han läser kartan.", "en": ["He reads the map.", "He is reading the map."], "source": "8 Sidor", "targets": ["karta/nn"]}
 {"id": "8s:06132df", "unit": 20, "sv": "De gör klassisk musik.", "en": ["They make classical music.", "They are making classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "8s:7b1be91", "unit": 20, "sv": "Han spelar på en gitarr.", "en": ["He plays on a guitar.", "He is playing on a guitar."], "source": "8 Sidor", "targets": ["gitarr/nn"]}
-{"id": "8s:062f236", "unit": 20, "sv": "På fredag kommer resultatet.", "en": ["The result comes on Friday.", "On Friday the result comes.", "The result is coming on Friday."], "source": "8 Sidor", "targets": ["resultat/nn"]}
 {"id": "8s:16e0d23", "unit": 20, "sv": "Jag har inga ord!", "en": ["I have no words!"], "source": "8 Sidor", "targets": ["ord/nn"]}
 {"id": "lb:8a4342ab6-8ac32b74b", "unit": 20, "sv": "Det kostar femtio kronor.", "en": ["It costs fifty kronor.", "It costs fifty crowns."], "source": "LäSBarT", "targets": ["femtio/nl"]}
 {"id": "lb:2a8326af-2ab4e3cb", "unit": 20, "sv": "Jag måste fråga först.", "en": ["I have to ask first.", "I must ask first."], "source": "LäSBarT", "targets": ["fråga/vb"]}
 {"id": "lb:b11168fb2-b1ef521ed", "unit": 20, "sv": "Sepp brukar lyda.", "en": ["Sepp usually obeys."], "source": "LäSBarT", "targets": ["lyda/vb"]}
 {"id": "lb:1573a4d4-15dbaf16", "unit": 20, "sv": "Jaså här sitter ni!", "en": ["Oh, so this is where you are sitting!", "Oh, so you are sitting here!", "Oh, so here you sit!"], "source": "LäSBarT", "targets": ["jaså/x"]}
+{"id": "8s:0a92d83", "unit": 20, "sv": "Det vill de inte tillåta.", "en": ["They do not want to allow that.", "They do not want to allow it."], "source": "8 Sidor", "targets": ["tillåta/vb"]}
 {"id": "8s:1666484", "unit": 20, "sv": "Det är inte lätt!", "en": ["It is not easy!", "That is not easy!"], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "lb:2a82752c-2a3873eb", "unit": 20, "sv": "Mamma pekar på maten.", "en": ["Mom points at the food.", "Mom is pointing at the food.", "Mum points at the food.", "Mom points to the food."], "source": "LäSBarT", "targets": ["peka/vb"]}
 {"id": "8s:0a6c07c", "unit": 20, "sv": "Här ska människor samlas.", "en": ["People will gather here.", "People are going to gather here.", "Here people will gather."], "source": "8 Sidor", "targets": ["samlas/vb"]}
@@ -26,10 +26,10 @@
 {"id": "8s:7e871f2", "unit": 20, "sv": "Han gör klassisk musik.", "en": ["He makes classical music.", "He is making classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "8s:c46eee7", "unit": 20, "sv": "Han sjunger och spelar gitarr.", "en": ["He sings and plays guitar.", "He sings and plays the guitar.", "He is singing and playing the guitar."], "source": "8 Sidor", "targets": ["gitarr/nn"]}
 {"id": "8s:c420d64", "unit": 20, "sv": "Hon ska börja spela för det franska laget PSG.", "en": ["She is going to start playing for the French team PSG.", "She will start playing for the French team PSG.", "She is going to start to play for the French team PSG."], "source": "8 Sidor", "targets": ["fransk/av"]}
-{"id": "8s:4631b83", "unit": 20, "sv": "Resultatet är riktigt dåligt.", "en": ["The result is really bad.", "The result is very bad."], "source": "8 Sidor", "targets": ["resultat/nn"]}
 {"id": "lb:8a074b1a0-8a3778aca", "unit": 20, "sv": "Vem ska du fråga?", "en": ["Who are you going to ask?", "Whom are you going to ask?", "Who will you ask?"], "source": "LäSBarT", "targets": ["fråga/vb"]}
 {"id": "lb:b1dcbf4ac-b178294f3", "unit": 20, "sv": "Vi lyder gärna.", "en": ["We gladly obey.", "We are happy to obey."], "source": "LäSBarT", "targets": ["lyda/vb"]}
 {"id": "lb:b118e93e9-b1905328d", "unit": 20, "sv": "Jaså, är den öppen?", "en": ["Oh, is it open?", "Oh really, is it open?"], "source": "LäSBarT", "targets": ["jaså/x"]}
+{"id": "8s:4c841f2", "unit": 20, "sv": "Det kan vi inte tillåta.", "en": ["We cannot allow that.", "We cannot allow it."], "source": "8 Sidor", "targets": ["tillåta/vb"]}
 {"id": "8s:7e6e4e8", "unit": 20, "sv": "Det känns så lätt!", "en": ["It feels so easy!"], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "lb:104777aa-10ecbccf", "unit": 20, "sv": "Jag tittar på Lisa och pekar.", "en": ["I look at Lisa and point.", "I am looking at Lisa and pointing."], "source": "LäSBarT", "targets": ["peka/vb"]}
 {"id": "8s:0676a21", "unit": 20, "sv": "Det är bra att träna.", "en": ["It is good to exercise.", "It is good to train."], "source": "8 Sidor", "targets": ["träna/vb"]}
@@ -43,58 +43,58 @@
 {"id": "8s:13e0245", "unit": 20, "sv": "Hon jobbar med klassisk musik.", "en": ["She works with classical music.", "She is working with classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "8s:850f82f", "unit": 20, "sv": "Från och med onsdag har parken öppet som vanligt.", "en": ["From Wednesday the park is open as usual.", "Starting Wednesday, the park is open as usual.", "As of Wednesday the park is open as usual."], "source": "8 Sidor", "targets": ["park/nn"]}
 {"id": "8s:0a3b751", "unit": 20, "sv": "Kim Carlsson spelar gitarr och sjunger.", "en": ["Kim Carlsson plays guitar and sings.", "Kim Carlsson plays the guitar and sings."], "source": "8 Sidor", "targets": ["gitarr/nn"]}
-{"id": "8s:7b546bf", "unit": 20, "sv": "Nu är resultatet klart.", "en": ["Now the result is ready.", "The result is ready now.", "Now the result is in."], "source": "8 Sidor", "targets": ["resultat/nn"]}
-{"id": "lb:1022e197-10bec782", "unit": 20, "sv": "Maja säger inte ett ord.", "en": ["Maja does not say a word.", "Maja is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
+{"id": "8s:7e9aee2", "unit": 20, "sv": "Ordet är ganska nytt.", "en": ["The word is quite new.", "The word is fairly new.", "The word is pretty new."], "source": "8 Sidor", "targets": ["ord/nn"]}
 {"id": "lb:b128f4b89-b100837fa", "unit": 20, "sv": "Jag måste fråga honom!", "en": ["I have to ask him!", "I must ask him!"], "source": "LäSBarT", "targets": ["fråga/vb"]}
-{"id": "lb:b1377bd44-b1c518f5c", "unit": 20, "sv": "Inte behöver jag lyda Staffan om jag inte vill.", "en": ["I do not have to obey Staffan if I do not want to.", "I do not need to obey Staffan if I do not want to."], "source": "LäSBarT", "targets": ["lyda/vb"]}
+{"id": "8s:7e8a026", "unit": 20, "sv": "Det är ganska lätt.", "en": ["It is quite easy.", "It is pretty easy.", "It is fairly easy."], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "8s:7ea548a", "unit": 20, "sv": "Det finns inga poliser som håller ordning.", "en": ["There are no police officers who keep order.", "There are no police officers keeping order."], "source": "8 Sidor", "targets": ["ordning/nn"]}
 {"id": "8s:4c7bd05", "unit": 20, "sv": "Många svenskar lånar pengar.", "en": ["Many Swedes borrow money.", "Many Swedes are borrowing money."], "source": "8 Sidor", "targets": ["låna/vb"]}
 {"id": "lb:106419b1-10c66ca8", "unit": 20, "sv": "Han pekar.", "en": ["He points.", "He is pointing."], "source": "LäSBarT", "targets": ["peka/vb"]}
 {"id": "lb:326744ebb-32ff04088", "unit": 20, "sv": "Nu kan hon inte träna.", "en": ["Now she cannot train.", "She cannot train now.", "Now she cannot exercise."], "source": "LäSBarT", "targets": ["träna/vb"]}
 {"id": "lb:b1cd20d63-b19a876ba", "unit": 20, "sv": "Menar hon det eller driver hon bara med mig?", "en": ["Does she mean it or is she just making fun of me?", "Does she mean it or is she just kidding me?"], "source": "LäSBarT", "targets": ["driva/vb"]}
 {"id": "lb:b133407a3-b16d502e7", "unit": 20, "sv": "Pappa målar om huset.", "en": ["Dad is repainting the house.", "Dad repaints the house."], "source": "LäSBarT", "targets": ["hus/nn"]}
-{"id": "8s:1665718", "unit": 20, "sv": "Resultatet är inte helt klart.", "en": ["The result is not completely clear.", "The result is not entirely clear.", "The result is not quite ready."], "source": "8 Sidor", "targets": ["resultat/nn"]}
-{"id": "8s:7e9aee2", "unit": 20, "sv": "Ordet är ganska nytt.", "en": ["The word is quite new.", "The word is fairly new.", "The word is pretty new."], "source": "8 Sidor", "targets": ["ord/nn"]}
+{"id": "lb:1022e197-10bec782", "unit": 20, "sv": "Maja säger inte ett ord.", "en": ["Maja does not say a word.", "Maja is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
 {"id": "8s:be53883", "unit": 20, "sv": "Där bor fler än femtio miljoner människor.", "en": ["More than fifty million people live there.", "Over fifty million people live there."], "source": "8 Sidor", "targets": ["femtio/nl"]}
 {"id": "lb:b14ea0acb-b1927f881", "unit": 20, "sv": "Varför frågar du om det?", "en": ["Why are you asking about that?", "Why are you asking about it?", "Why do you ask about that?"], "source": "LäSBarT", "targets": ["fråga/vb"]}
-{"id": "lb:b1d48d98d-b1630c0a2", "unit": 20, "sv": "Det är så lätt.", "en": ["It is so easy.", "That is so easy."], "source": "LäSBarT", "targets": ["lätt/av"]}
+{"id": "8s:06599df", "unit": 20, "sv": "De säger att hon ska lyda.", "en": ["They say that she must obey.", "They say that she should obey.", "They say that she has to obey."], "source": "8 Sidor", "targets": ["lyda/vb"]}
 {"id": "8s:f998bcc", "unit": 20, "sv": "Bara tio personer får samlas.", "en": ["Only ten people may gather.", "Only ten people are allowed to gather."], "source": "8 Sidor", "targets": ["samlas/vb"]}
 {"id": "8s:0ad9d0c", "unit": 20, "sv": "Hon ska också träna själv.", "en": ["She is also going to train by herself.", "She will also train by herself.", "She is also going to train on her own."], "source": "8 Sidor", "targets": ["träna/vb"]}
 {"id": "8s:4c36667", "unit": 20, "sv": "En del säger att det bryter mot lagen.", "en": ["Some say that it breaks the law.", "Some people say that it breaks the law.", "Some say that it is against the law."], "source": "8 Sidor", "targets": ["bryta/vb"]}
 {"id": "8s:f0a5994", "unit": 20, "sv": "Han får inte driva något företag på tre år.", "en": ["He is not allowed to run any company for three years.", "He may not run a company for three years.", "He is not allowed to run a company for three years."], "source": "8 Sidor", "targets": ["driva/vb"]}
-{"id": "lb:2a029040-2a7e840b", "unit": 20, "sv": "Hon hoppas att mamma sover.", "en": ["She hopes that mom is sleeping.", "She hopes that mum is sleeping.", "She hopes mom is asleep."], "source": "LäSBarT", "targets": ["hoppas/vb"]}
+{"id": "8s:85e22dc", "unit": 20, "sv": "Det hoppas jag med.", "en": ["I hope so too.", "I hope so as well."], "source": "8 Sidor", "targets": ["hoppas/vb"]}
 {"id": "lb:2a4cb01b-2a3add10", "unit": 20, "sv": "Där ligger huset.", "en": ["The house is there.", "There is the house.", "There lies the house."], "source": "LäSBarT", "targets": ["hus/nn"]}
 {"id": "8s:4cd5517", "unit": 20, "sv": "Alla ska ha rätt att studera på universitet.", "en": ["Everyone should have the right to study at university.", "Everyone shall have the right to study at university.", "Everybody should have the right to study at university."], "source": "8 Sidor", "targets": ["universitet/nn"]}
 {"id": "8s:cc14476", "unit": 20, "sv": "Ann-Sophie Mutter spelar klassisk musik.", "en": ["Ann-Sophie Mutter plays classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
-{"id": "8s:96886b0", "unit": 20, "sv": "Resultatet brukar stämma.", "en": ["The result is usually correct.", "The result is usually right."], "source": "8 Sidor", "targets": ["resultat/nn"]}
 {"id": "lb:2acad187-2aa9e925", "unit": 20, "sv": "Inte ett ord säger hon.", "en": ["She does not say a word.", "Not a word does she say.", "She is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
 {"id": "8s:beb0578", "unit": 20, "sv": "Ungefär femtio tusen människor kommer för att titta på.", "en": ["About fifty thousand people come to watch.", "About fifty thousand people are coming to watch.", "Approximately fifty thousand people come to watch."], "source": "8 Sidor", "targets": ["femtio/nl"]}
 {"id": "lb:b1d7928ef-b199c4a3e", "unit": 20, "sv": "Varför frågar du?", "en": ["Why are you asking?", "Why do you ask?"], "source": "LäSBarT", "targets": ["fråga/vb"]}
-{"id": "8s:06599df", "unit": 20, "sv": "De säger att hon ska lyda.", "en": ["They say that she must obey.", "They say that she should obey.", "They say that she has to obey."], "source": "8 Sidor", "targets": ["lyda/vb"]}
-{"id": "8s:7e8a026", "unit": 20, "sv": "Det är ganska lätt.", "en": ["It is quite easy.", "It is pretty easy.", "It is fairly easy."], "source": "8 Sidor", "targets": ["lätt/av"]}
+{"id": "lb:b1377bd44-b1c518f5c", "unit": 20, "sv": "Inte behöver jag lyda Staffan om jag inte vill.", "en": ["I do not have to obey Staffan if I do not want to.", "I do not need to obey Staffan if I do not want to."], "source": "LäSBarT", "targets": ["lyda/vb"]}
+{"id": "8s:ccd6e32", "unit": 20, "sv": "Det kan vi aldrig tillåta.", "en": ["We can never allow that.", "We can never allow it."], "source": "8 Sidor", "targets": ["tillåta/vb"]}
+{"id": "lb:b1d48d98d-b1630c0a2", "unit": 20, "sv": "Det är så lätt.", "en": ["It is so easy.", "That is so easy."], "source": "LäSBarT", "targets": ["lätt/av"]}
 {"id": "8s:72c78ff", "unit": 20, "sv": "Nu måste landet spara och få ordning på ekonomin.", "en": ["Now the country must save and get the economy in order.", "Now the country has to save and get the economy in order."], "source": "8 Sidor", "targets": ["ordning/nn"]}
 {"id": "8s:0362a38", "unit": 20, "sv": "Hon lånar dem på biblioteket.", "en": ["She borrows them at the library.", "She borrows them from the library."], "source": "8 Sidor", "targets": ["låna/vb"]}
 {"id": "8s:f9a8eae", "unit": 20, "sv": "Inte fler än tio personer får samlas.", "en": ["No more than ten people may gather.", "No more than ten people are allowed to gather.", "Not more than ten people may gather."], "source": "8 Sidor", "targets": ["samlas/vb"]}
-{"id": "8s:85e22dc", "unit": 20, "sv": "Det hoppas jag med.", "en": ["I hope so too.", "I hope so as well."], "source": "8 Sidor", "targets": ["hoppas/vb"]}
+{"id": "lb:2a029040-2a7e840b", "unit": 20, "sv": "Hon hoppas att mamma sover.", "en": ["She hopes that mom is sleeping.", "She hopes that mum is sleeping.", "She hopes mom is asleep."], "source": "LäSBarT", "targets": ["hoppas/vb"]}
 {"id": "8s:03f46c4", "unit": 20, "sv": "De kan mycket om hus.", "en": ["They know a lot about houses.", "They know much about houses."], "source": "8 Sidor", "targets": ["hus/nn"]}
 {"id": "8s:033bca7", "unit": 20, "sv": "Det är lätt.", "en": ["It is easy.", "It is light.", "That is easy."], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "lb:2af33e10-2a75ef68", "unit": 20, "sv": "Han säger inte ett ord.", "en": ["He does not say a word.", "He is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
-{"id": "lb:8a28e3c6a-8aef9aaf2", "unit": 20, "sv": "Hur mycket får jag låna?", "en": ["How much may I borrow?", "How much can I borrow?", "How much am I allowed to borrow?"], "source": "LäSBarT", "targets": ["låna/vb"]}
 {"id": "8s:06bf5ac", "unit": 20, "sv": "Huset ligger på Oxford Street.", "en": ["The house is on Oxford Street.", "The house is located on Oxford Street."], "source": "8 Sidor", "targets": ["hus/nn"]}
-{"id": "lb:b1407af2a-b107c9a9a", "unit": 20, "sv": "Hoppas att det går bra.", "en": ["I hope that it goes well.", "I hope it goes well.", "Hope it goes well."], "source": "LäSBarT", "targets": ["hoppas/vb"]}
+{"id": "lb:8a28e3c6a-8aef9aaf2", "unit": 20, "sv": "Hur mycket får jag låna?", "en": ["How much may I borrow?", "How much can I borrow?", "How much am I allowed to borrow?"], "source": "LäSBarT", "targets": ["låna/vb"]}
 {"id": "8s:0a56f55", "unit": 20, "sv": "Pride är ett engelskt ord.", "en": ["Pride is an English word."], "source": "8 Sidor", "targets": ["ord/nn"]}
+{"id": "lb:b1407af2a-b107c9a9a", "unit": 20, "sv": "Hoppas att det går bra.", "en": ["I hope that it goes well.", "I hope it goes well.", "Hope it goes well."], "source": "LäSBarT", "targets": ["hoppas/vb"]}
 {"id": "8s:0aa7225", "unit": 20, "sv": "Vad hoppas de ska hända?", "en": ["What do they hope will happen?", "What do they hope is going to happen?"], "source": "8 Sidor", "targets": ["hoppas/vb"]}
 {"id": "8s:0aa9081", "unit": 20, "sv": "De är lätta att se.", "en": ["They are easy to see."], "source": "8 Sidor", "targets": ["lätt/av"]}
-{"id": "lb:101838ea-10734769", "unit": 20, "sv": "Hon frågar om vi är okej.", "en": ["She asks if we are okay.", "She asks whether we are okay.", "She is asking if we are okay."], "source": "LäSBarT", "targets": ["fråga/vb"]}
 {"id": "8s:1342fa0", "unit": 20, "sv": "Den är lätt att läsa.", "en": ["It is easy to read."], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "8s:134f294", "unit": 20, "sv": "Saknas något ord?", "en": ["Is any word missing?", "Is a word missing?", "Is some word missing?"], "source": "8 Sidor", "targets": ["ord/nn"]}
+{"id": "lb:101838ea-10734769", "unit": 20, "sv": "Hon frågar om vi är okej.", "en": ["She asks if we are okay.", "She asks whether we are okay.", "She is asking if we are okay."], "source": "LäSBarT", "targets": ["fråga/vb"]}
 {"id": "8s:13695e6", "unit": 20, "sv": "De tränar mycket.", "en": ["They train a lot.", "They exercise a lot.", "They practise a lot.", "They are training a lot."], "source": "8 Sidor", "targets": ["träna/vb"]}
-{"id": "lb:2aa09c74-2ad66cea", "unit": 20, "sv": "Visst är det ett fint hus?", "en": ["It is a nice house, isn't it?", "Isn't it a nice house?", "It is a fine house, isn't it?"], "source": "LäSBarT", "targets": ["hus/nn"]}
 {"id": "8s:16201e8", "unit": 20, "sv": "Nu hoppas laget vinna igen.", "en": ["Now the team hopes to win again.", "Now the team is hoping to win again."], "source": "8 Sidor", "targets": ["hoppas/vb"]}
+{"id": "lb:2aa09c74-2ad66cea", "unit": 20, "sv": "Visst är det ett fint hus?", "en": ["It is a nice house, isn't it?", "Isn't it a nice house?", "It is a fine house, isn't it?"], "source": "LäSBarT", "targets": ["hus/nn"]}
+{"id": "8s:46ab3ab", "unit": 20, "sv": "Många hus ligger under vatten.", "en": ["Many houses are under water.", "Many houses are underwater."], "source": "8 Sidor", "targets": ["hus/nn"]}
 {"id": "lb:b1133b280-b152cc2c9", "unit": 20, "sv": "Jag får inte fram ett ord.", "en": ["I cannot get a word out.", "I cannot get out a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
 {"id": "lb:b12f8f3ed-b1d6ce3e7", "unit": 20, "sv": "Inte ett ord får jag fram.", "en": ["I cannot get a word out.", "Not a word can I get out."], "source": "LäSBarT", "targets": ["ord/nn"]}
+{"id": "8s:471d527", "unit": 20, "sv": "Den är stor men lätt.", "en": ["It is big but light.", "It is large but light."], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "lb:b13b6b035-b185a0899", "unit": 20, "sv": "Det finns inget riktigt svenskt ord.", "en": ["There is no real Swedish word.", "There is no proper Swedish word."], "source": "LäSBarT", "targets": ["ord/nn"]}
-{"id": "8s:46ab3ab", "unit": 20, "sv": "Många hus ligger under vatten.", "en": ["Many houses are under water.", "Many houses are underwater."], "source": "8 Sidor", "targets": ["hus/nn"]}
 {"id": "lb:b1add21ea-b117f9322", "unit": 20, "sv": "Ingen säger ett ord till mig.", "en": ["Nobody says a word to me.", "No one says a word to me."], "source": "LäSBarT", "targets": ["ord/nn"]}
 {"id": "lb:b1c2d7701-b1ff99b49", "unit": 20, "sv": "Du måste bara träna lite till.", "en": ["You just have to practise a little more.", "You just have to train a little more.", "You just need to practise a bit more."], "source": "LäSBarT", "targets": ["träna/vb"]}
-{"id": "8s:471d527", "unit": 20, "sv": "Den är stor men lätt.", "en": ["It is big but light.", "It is large but light."], "source": "8 Sidor", "targets": ["lätt/av"]}
+{"id": "lb:b1c53666c-b172eb106", "unit": 20, "sv": "Sen börjar hon fråga ut mig.", "en": ["Then she starts questioning me.", "Then she starts to question me.", "Then she begins to question me."], "source": "LäSBarT", "targets": ["fråga/vb"]}
+{"id": "lb:b1ebae644-b10555db7", "unit": 20, "sv": "Tränar ni?", "en": ["Do you train?", "Are you training?", "Do you exercise?"], "source": "LäSBarT", "targets": ["träna/vb"]}

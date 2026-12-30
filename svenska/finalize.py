@@ -16,7 +16,7 @@ Checks (errors make the command exit with status 1):
   by its unit; every verdict is well formed; no Swedish sentence appears twice in the course.
 Everything is written to build/reports/status.md.
 """
-import collections, json, sys
+import collections, json, sys, tomllib
 from . import common
 
 
@@ -50,6 +50,45 @@ def read_file(path, out, errors, repeats):
         if v["id"] in out:
             repeats.append((where, v["id"], v["verdict"] == out[v["id"]]["verdict"])); continue
         out[v["id"]] = v
+
+
+def grammar_notes(units, errors):
+    """config/grammar.toml -> {unit number: note}, checked. The file is optional."""
+    path = common.CONFIG / "grammar.toml"
+    if not path.exists():
+        return {}
+    try:
+        data = tomllib.loads(path.read_text(encoding="utf-8")).get("unit", {})
+    except tomllib.TOMLDecodeError as e:
+        errors.append(f"grammar.toml: {e}"); return {}
+    out = {}
+    for name, g in data.items():
+        if not name.isdigit() or int(name) not in units:
+            errors.append(f"grammar.toml: [unit.{name}] is not a unit of the outline"); continue
+        tables = g.get("table", [])
+        for t in tables:
+            if not t.get("head") or any(len(r) != len(t["head"]) for r in t.get("rows", [])):
+                errors.append(f"grammar.toml: [unit.{name}] has a table row that is not as long as its head")
+        out[int(name)] = dict(note=g.get("note", ""), tables=[dict(head=t.get("head", []), rows=t.get("rows", [])) for t in tables],
+                              words=g.get("words", []))
+    return out
+
+
+def examples(items, final, by_id, limit=3):
+    """Up to `limit` short sentences of the unit: one per item (grammar feature or word) in
+    turn, shortest first, no two with the same first two words. Without items: the shortest."""
+    shows = lambda x, i: i in by_id[x["id"]]["grammar"] or i in by_id[x["id"]]["keys"]
+    ranked = sorted(final, key=lambda x: (by_id[x["id"]]["nw"], x["id"]))
+    chosen, starts = [], set()
+    for round_ in range(limit):
+        for i in (items or [None]):
+            for x in ranked:
+                start = " ".join(x["sv"].lower().split()[:2])
+                if x not in chosen and start not in starts and (i is None or shows(x, i)):
+                    chosen.append(x); starts.add(start); break
+            if len(chosen) >= limit:
+                return [dict(sv=x["sv"], en=x["en"][0]) for x in chosen]
+    return [dict(sv=x["sv"], en=x["en"][0]) for x in chosen]
 
 
 def todo(unit):
@@ -90,6 +129,7 @@ def run():
                     errors.append(f"human.jsonl: cannot read line: {line[:60]}")
     repeats = []
     verdicts = read_verdicts(errors, repeats)
+    notes = grammar_notes({u["unit"] for u in plan["units"]}, errors)
     if repeats:
         differ = [r for r in repeats if not r[2]]
         warnings.append(f"{len(repeats)} sentence(s) were judged twice; the first verdict counts"
@@ -128,7 +168,12 @@ def run():
             cover.update(c["targets"])
         if final:
             common.write_jsonl(out / f"u{n:02d}.jsonl", final)
-        course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"],
+        note = notes.get(n)
+        if note:
+            by_id = {c["id"]: c for c in cands}
+            note = dict(note=note["note"], tables=note["tables"],
+                        examples=examples(u["opens"] + u.get("practise", []) + note["words"], final, by_id))
+        course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"], grammar=note,
                            words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3])
                                   for w in u["words"]],
                            sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], source=x["source"], targets=x["targets"]) for x in final]))

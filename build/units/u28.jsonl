@@ -6,8 +6,8 @@
 {"id": "lb:2a752882-2ac935e7", "unit": 28, "sv": "Dikten finns kvar.", "en": ["The poem remains.", "The poem is still there."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7b20e89", "unit": 28, "sv": "Konsten ska vara fri.", "en": ["Art should be free.", "Art must be free.", "Art shall be free."], "source": "8 Sidor", "targets": ["konst/nn"]}
 {"id": "lb:b1710d691-b108ed3df", "unit": 28, "sv": "Hur är läget?", "en": ["How are things?", "How is it going?", "How are you?"], "source": "LäSBarT", "targets": ["läge/nn"]}
-{"id": "lb:32d1a7e90-3293ac09c", "unit": 28, "sv": "Det var för få politiker som röstade.", "en": ["There were too few politicians who voted.", "Too few politicians voted."], "source": "LäSBarT", "targets": ["få/av", "politiker/nn"]}
 {"id": "8s:3e5fbaa", "unit": 28, "sv": "De har låga löner.", "en": ["They have low wages.", "They have low salaries.", "They have low pay."], "source": "8 Sidor", "targets": ["låg/av"]}
+{"id": "lb:32d1a7e90-3293ac09c", "unit": 28, "sv": "Det var för få politiker som röstade.", "en": ["There were too few politicians who voted.", "Too few politicians voted."], "source": "LäSBarT", "targets": ["få/av", "politiker/nn"]}
 {"id": "8s:1381b75", "unit": 28, "sv": "De pratar inte svenska.", "en": ["They do not speak Swedish.", "They are not speaking Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
 {"id": "8s:032cef8", "unit": 28, "sv": "Sommaren har många ljud.", "en": ["Summer has many sounds.", "The summer has many sounds."], "source": "8 Sidor", "targets": ["ljud/nn"]}
 {"id": "lb:108d3c7d-109a43d4", "unit": 28, "sv": "Är din pappa död?", "en": ["Is your dad dead?", "Is your father dead?"], "source": "LäSBarT", "targets": ["död/av"]}
@@ -25,8 +25,8 @@
 {"id": "lb:2a6bcaff-2ae0a222", "unit": 28, "sv": "Först då blev dikten hennes egen.", "en": ["Only then did the poem become her own.", "Only then did the poem become hers."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7efcc1e", "unit": 28, "sv": "Ljuset kan vara grönt.", "en": ["The light can be green."], "source": "8 Sidor", "targets": ["grön/av"]}
 {"id": "8s:f92ed1a", "unit": 28, "sv": "Läget är mycket allvarligt.", "en": ["The situation is very serious."], "source": "8 Sidor", "targets": ["läge/nn"]}
-{"id": "lb:b1af61c32-b1b4422bd", "unit": 28, "sv": "Det är bara några få timmar kvar.", "en": ["There are only a few hours left."], "source": "LäSBarT", "targets": ["få/av"]}
 {"id": "lb:8a8a3eb2a-8a7cc40ba", "unit": 28, "sv": "Vi sköter kommunens maskiner och bilar.", "en": ["We take care of the municipality's machines and cars.", "We look after the municipality's machines and cars."], "source": "LäSBarT", "targets": ["sköta/vb"]}
+{"id": "lb:b1af61c32-b1b4422bd", "unit": 28, "sv": "Det är bara några få timmar kvar.", "en": ["There are only a few hours left."], "source": "LäSBarT", "targets": ["få/av"]}
 {"id": "8s:13e7c26", "unit": 28, "sv": "De pratade inte svenska.", "en": ["They did not speak Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
 {"id": "lb:b14704134-b17b99671", "unit": 28, "sv": "Ingen säger ett ljud.", "en": ["Nobody makes a sound.", "No one makes a sound.", "Nobody says a word."], "source": "LäSBarT", "targets": ["ljud/nn"]}
 {"id": "8s:134342a", "unit": 28, "sv": "Det kan göra skillnad.", "en": ["It can make a difference.", "That can make a difference."], "source": "8 Sidor", "targets": ["skillnad/nn"]}
@@ -63,9 +63,9 @@
 {"id": "8s:c4a98ed", "unit": 28, "sv": "Han var förut landets premiärminister.", "en": ["He was previously the country's prime minister.", "He was the country's prime minister before."], "source": "8 Sidor", "targets": ["förut/x"]}
 {"id": "lb:32012a6d3-32a2df328", "unit": 28, "sv": "Hon skriver sina dikter på ryska först.", "en": ["She writes her poems in Russian first."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7b9aa01", "unit": 28, "sv": "Läget är allvarligt.", "en": ["The situation is serious."], "source": "8 Sidor", "targets": ["läge/nn"]}
-{"id": "lb:8a71afeb5-8ada1866b", "unit": 28, "sv": "Du kan bara få studiemedel en viss tid.", "en": ["You can only get student aid for a certain time.", "You can only get student aid for a certain period."], "source": "LäSBarT", "targets": ["få/av"]}
 {"id": "lb:8a8d6d71f-8a85023f4", "unit": 28, "sv": "Det handlar om hur landet sköter sin ekonomi.", "en": ["It is about how the country manages its economy.", "It is about how the country handles its economy."], "source": "LäSBarT", "targets": ["sköta/vb"]}
 {"id": "lb:3220ead8e-320036c7a", "unit": 28, "sv": "Hon har arbetat där och fått alldeles för låg lön.", "en": ["She has worked there and received far too low a salary.", "She has worked there and got far too low a salary.", "She has worked there and received much too low a salary."], "source": "LäSBarT", "targets": ["låg/av"]}
+{"id": "lb:8a71afeb5-8ada1866b", "unit": 28, "sv": "Du kan bara få studiemedel en viss tid.", "en": ["You can only get student aid for a certain time.", "You can only get student aid for a certain period."], "source": "LäSBarT", "targets": ["få/av"]}
 {"id": "8s:4725ecf", "unit": 28, "sv": "De finns på svenska.", "en": ["They are available in Swedish.", "They exist in Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
 {"id": "8s:f3d9b0a", "unit": 28, "sv": "Regeringen försöker minska skillnaden.", "en": ["The government is trying to reduce the difference.", "The government tries to reduce the difference."], "source": "8 Sidor", "targets": ["minska/vb", "skillnad/nn"]}
 {"id": "lb:2a83a089-2ab9e3e3", "unit": 28, "sv": "Mamma läser alla lappar från fröken.", "en": ["Mom reads all the notes from the teacher.", "Mum reads all the notes from the teacher.", "Mom is reading all the notes from the teacher."], "source": "LäSBarT", "targets": ["lapp/nn"]}

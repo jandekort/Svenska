@@ -18,12 +18,12 @@
 {"id": "lb:b1c31e67d-b198f0442", "unit": 13, "sv": "Han är här inne.", "source": "LäSBarT", "nw": 4, "targets": ["inne/x"], "keys": ["han/x", "här/x", "inne/x", "vara/vb"], "grammar": []}
 {"id": "lb:2ac4db97-2ad7ccbf", "unit": 13, "sv": "Alltså stannar dom hemma.", "source": "LäSBarT", "nw": 4, "targets": ["alltså/x"], "keys": ["alltså/x", "de/x", "hemma/x", "stanna/vb"], "grammar": ["objpron"]}
 {"id": "8s:0ab1d35", "unit": 13, "sv": "Många vill bada.", "source": "8 Sidor", "nw": 3, "targets": ["bada/vb"], "keys": ["bada/vb", "mången/x", "vilja/vb"], "grammar": ["inf"]}
-{"id": "lb:32fe5735e-32bc545a8", "unit": 13, "sv": "Det är emot lagen.", "source": "LäSBarT", "nw": 4, "targets": ["emot/x"], "keys": ["den/x", "emot/x", "lag/nn", "vara/vb"], "grammar": ["def", "pron3"]}
 {"id": "lb:10c15d17-10e8b06e", "unit": 13, "sv": "Vem bor var?", "source": "LäSBarT", "nw": 3, "targets": ["bo/vb"], "keys": ["bo/vb", "var/x", "vem/x"], "grammar": ["question"]}
 {"id": "lb:2ab87980-2a7e4730", "unit": 13, "sv": "Danne kanske har rätt.", "source": "LäSBarT", "nw": 4, "targets": ["rätt/nn"], "keys": ["ha/vb", "kanske/x", "rätt/nn"], "grammar": ["partverb"]}
 {"id": "8s:cce7ef6", "unit": 13, "sv": "Ungefär tio människor saknas.", "source": "8 Sidor", "nw": 4, "targets": ["ungefär/x"], "keys": ["människa/nn", "saknas/vb", "tio/nl", "ungefär/x"], "grammar": ["plur"]}
 {"id": "lb:2a96f029-2a6142c9", "unit": 13, "sv": "Argt låter det.", "source": "LäSBarT", "nw": 3, "targets": ["arg/av"], "keys": ["arg/av", "den/x", "låta/vb"], "grammar": ["pron3"]}
 {"id": "8s:0acda5e", "unit": 13, "sv": "Vi måste vinna.", "source": "8 Sidor", "nw": 3, "targets": ["vinna/vb"], "keys": ["måste/vb", "vi/x", "vinna/vb"], "grammar": ["inf"]}
+{"id": "lb:32fe5735e-32bc545a8", "unit": 13, "sv": "Det är emot lagen.", "source": "LäSBarT", "nw": 4, "targets": ["emot/x"], "keys": ["den/x", "emot/x", "lag/nn", "vara/vb"], "grammar": ["def", "pron3"]}
 {"id": "8s:9626e82", "unit": 13, "sv": "Det är kris.", "source": "8 Sidor", "nw": 3, "targets": ["kris/nn"], "keys": ["den/x", "kris/nn", "vara/vb"], "grammar": ["pron3"]}
 {"id": "8s:7b04ca6", "unit": 13, "sv": "Allt fler saknar jobb.", "source": "8 Sidor", "nw": 4, "targets": ["allt/x"], "keys": ["allt/x", "jobb/nn", "mången/x", "sakna/vb"], "grammar": []}
 {"id": "lb:b1f8d1710-b12c80fb9", "unit": 13, "sv": "Vad ska farfar göra nu?", "source": "LäSBarT", "nw": 5, "targets": ["farfar/nn"], "keys": ["farfar/nn", "göra/vb", "nu/x", "skola/vb", "vad/x"], "grammar": ["compound", "inf", "question"]}
@@ -45,12 +45,12 @@
 {"id": "lb:328fe3d8d-32389115f", "unit": 13, "sv": "Sverige brukar lika högt upp på listan.", "source": "LäSBarT", "nw": 7, "targets": ["lista/nn"], "keys": ["bruka/vb", "hög/av", "lika/x", "lista/nn", "på/x", "upp/x"], "grammar": ["compound", "def", "idiom"]}
 {"id": "8s:06059f2", "unit": 13, "sv": "Alla kvinnor är inne.", "source": "8 Sidor", "nw": 4, "targets": ["inne/x"], "keys": ["all/x", "inne/x", "kvinna/nn", "vara/vb"], "grammar": ["compound", "plur"]}
 {"id": "lb:b1797a4e7-b19c8aef5", "unit": 13, "sv": "Om vi ska bada, alltså.", "source": "LäSBarT", "nw": 5, "targets": ["alltså/x", "bada/vb"], "keys": ["alltså/x", "bada/vb", "om/x", "skola/vb", "vi/x"], "grammar": ["inf"]}
-{"id": "lb:8adc319be-8a4823b0c", "unit": 13, "sv": "Det är vi emot.", "source": "LäSBarT", "nw": 4, "targets": ["emot/x"], "keys": ["den/x", "emot/x", "vara/vb", "vi/x"], "grammar": ["pron3"]}
 {"id": "lb:2a3266d0-2a82e23b", "unit": 13, "sv": "Var bor du?", "source": "LäSBarT", "nw": 3, "targets": ["bo/vb"], "keys": ["bo/vb", "du/x", "var/x"], "grammar": ["question"]}
 {"id": "8s:be966da", "unit": 13, "sv": "Har folket rätt?", "source": "8 Sidor", "nw": 3, "targets": ["rätt/nn"], "keys": ["folk/nn", "ha/vb", "rätt/nn"], "grammar": ["def", "partverb", "question"]}
 {"id": "8s:032b906", "unit": 13, "sv": "Ungefär hundra människor saknas fortfarande.", "source": "8 Sidor", "nw": 5, "targets": ["ungefär/x"], "keys": ["fortfarande/x", "hundra/nl", "människa/nn", "saknas/vb", "ungefär/x"], "grammar": ["plur"]}
 {"id": "lb:2aa49ca6-2a52ec74", "unit": 13, "sv": "Love blir arg.", "source": "LäSBarT", "nw": 3, "targets": ["arg/av"], "keys": ["arg/av", "bli/vb"], "grammar": []}
 {"id": "8s:471b321", "unit": 13, "sv": "Djurgården måste vinna.", "source": "8 Sidor", "nw": 3, "targets": ["vinna/vb"], "keys": ["måste/vb", "vinna/vb"], "grammar": ["inf"]}
+{"id": "lb:8adc319be-8a4823b0c", "unit": 13, "sv": "Det är vi emot.", "source": "LäSBarT", "nw": 4, "targets": ["emot/x"], "keys": ["den/x", "emot/x", "vara/vb", "vi/x"], "grammar": ["pron3"]}
 {"id": "lb:8afd8fa65-8a9f96d6c", "unit": 13, "sv": "Vad är en kris?", "source": "LäSBarT", "nw": 4, "targets": ["kris/nn"], "keys": ["en/x", "kris/nn", "vad/x", "vara/vb"], "grammar": ["question"]}
 {"id": "8s:7b7ab25", "unit": 13, "sv": "Allt fler säger ja.", "source": "8 Sidor", "nw": 4, "targets": ["allt/x"], "keys": ["allt/x", "ja/x", "mången/x", "säga/vb"], "grammar": []}
 {"id": "lb:b14b22959-b17566de8", "unit": 13, "sv": "Du vet ju hur farfar är.", "source": "LäSBarT", "nw": 6, "targets": ["farfar/nn"], "keys": ["du/x", "farfar/nn", "hur/x", "ju/x", "vara/vb", "veta/vb"], "grammar": ["compound"]}
@@ -72,12 +72,12 @@
 {"id": "lb:b1f4e4557-b1be2ca2f", "unit": 13, "sv": "Det är några där inne!", "source": "LäSBarT", "nw": 5, "targets": ["inne/x"], "keys": ["den/x", "där/x", "inne/x", "någon/x", "vara/vb"], "grammar": ["pron3"]}
 {"id": "lb:328b01fd5-3263c6f65", "unit": 13, "sv": "Nu väljer han alltså att sluta.", "source": "LäSBarT", "nw": 6, "targets": ["alltså/x"], "keys": ["alltså/x", "att/x", "han/x", "nu/x", "sluta/vb", "välja/vb"], "grammar": ["inf"]}
 {"id": "8s:3e1caa1", "unit": 13, "sv": "Ingen får bada.", "source": "8 Sidor", "nw": 3, "targets": ["bada/vb"], "keys": ["bada/vb", "få/vb", "ingen/x"], "grammar": ["inf"]}
-{"id": "lb:3231da40a-32bc7e90f", "unit": 13, "sv": "Japan gör saker emot oss.", "source": "LäSBarT", "nw": 5, "targets": ["emot/x", "sak/nn"], "keys": ["emot/x", "göra/vb", "sak/nn", "vi/x"], "grammar": ["objpron", "partverb", "plur"]}
 {"id": "lb:107e8d9a-10389785", "unit": 13, "sv": "Var bor han egentligen?", "source": "LäSBarT", "nw": 4, "targets": ["bo/vb"], "keys": ["bo/vb", "egentligen/x", "han/x", "var/x"], "grammar": ["question"]}
 {"id": "8s:f91dc4a", "unit": 13, "sv": "Han har rätt.", "source": "8 Sidor", "nw": 3, "targets": ["rätt/nn"], "keys": ["ha/vb", "han/x", "rätt/nn"], "grammar": ["partverb"]}
 {"id": "8s:1385439", "unit": 13, "sv": "Mannen är ungefär hundra år.", "source": "8 Sidor", "nw": 5, "targets": ["ungefär/x"], "keys": ["hundra/nl", "man/nn", "ungefär/x", "vara/vb", "år/nn"], "grammar": ["compound", "def", "plur"]}
 {"id": "lb:324efd5f0-327bfbfb5", "unit": 13, "sv": "Jag är arg.", "source": "LäSBarT", "nw": 3, "targets": ["arg/av"], "keys": ["arg/av", "jag/x", "vara/vb"], "grammar": []}
 {"id": "lb:2a205064-2a38fffe", "unit": 13, "sv": "Jaff vinner.", "source": "LäSBarT", "nw": 2, "targets": ["vinna/vb"], "keys": ["vinna/vb"], "grammar": []}
+{"id": "lb:3231da40a-32bc7e90f", "unit": 13, "sv": "Japan gör saker emot oss.", "source": "LäSBarT", "nw": 5, "targets": ["emot/x", "sak/nn"], "keys": ["emot/x", "göra/vb", "sak/nn", "vi/x"], "grammar": ["objpron", "partverb", "plur"]}
 {"id": "8s:06dc90a", "unit": 13, "sv": "Det är en kris.", "source": "8 Sidor", "nw": 4, "targets": ["kris/nn"], "keys": ["den/x", "en/x", "kris/nn", "vara/vb"], "grammar": ["pron3"]}
 {"id": "8s:03c79a6", "unit": 13, "sv": "Allt fler människor blir gamla.", "source": "8 Sidor", "nw": 5, "targets": ["allt/x"], "keys": ["allt/x", "bli/vb", "fler/x", "gammal/av", "människa/nn"], "grammar": ["attr", "plur"]}
 {"id": "lb:b162170d3-b17c85b6e", "unit": 13, "sv": "Vad ska farfar med det till?", "source": "LäSBarT", "nw": 6, "targets": ["farfar/nn"], "keys": ["den/x", "farfar/nn", "med/x", "skola/vb", "till/x", "vad/x"], "grammar": ["compound", "pron3", "question"]}
@@ -97,12 +97,12 @@
 {"id": "lb:100660d1-1051a9d5", "unit": 13, "sv": "Maja är inte ensam här inne.", "source": "LäSBarT", "nw": 6, "targets": ["advpos", "inne/x"], "keys": ["ensam/av", "här/x", "inne/x", "inte/x", "vara/vb"], "grammar": ["advpos"]}
 {"id": "lb:10b08009-103bce3b", "unit": 13, "sv": "Han känner alltså någon som känner mig.", "source": "LäSBarT", "nw": 7, "targets": ["alltså/x"], "keys": ["alltså/x", "han/x", "jag/x", "känna/vb", "någon/x", "som/x"], "grammar": ["objpron", "partverb", "rel"]}
 {"id": "lb:101fbb1c-106d9101", "unit": 13, "sv": "När ska vi bada?", "source": "LäSBarT", "nw": 4, "targets": ["bada/vb"], "keys": ["bada/vb", "när/x", "skola/vb", "vi/x"], "grammar": ["inf", "question"]}
-{"id": "lb:b18e222b9-b165919c0", "unit": 13, "sv": "Det finns ingenting att se fram emot.", "source": "LäSBarT", "nw": 7, "targets": ["emot/x"], "keys": ["att/x", "den/x", "emot/x", "finnas/vb", "fram/x", "ingenting/x", "se/vb"], "grammar": ["inf", "partverb", "pron3"]}
 {"id": "lb:10b20086-103358a5", "unit": 13, "sv": "Var bor Milo egentligen?", "source": "LäSBarT", "nw": 4, "targets": ["bo/vb"], "keys": ["bo/vb", "egentligen/x", "var/x"], "grammar": ["question"]}
 {"id": "8s:7e5b2f5", "unit": 13, "sv": "Nu får de rätt.", "source": "8 Sidor", "nw": 4, "targets": ["rätt/nn"], "keys": ["de/x", "få/vb", "nu/x", "rätt/nn"], "grammar": ["partverb", "pron3"]}
 {"id": "8s:8568595", "unit": 13, "sv": "Det kan ta ungefär fyra veckor.", "source": "8 Sidor", "nw": 6, "targets": ["ungefär/x"], "keys": ["den/x", "fyra/nl", "kunna/vb", "ta/vb", "ungefär/x", "vecka/nn"], "grammar": ["inf", "plur", "pron3"]}
 {"id": "8s:16de0a2", "unit": 13, "sv": "Han är arg.", "source": "8 Sidor", "nw": 3, "targets": ["arg/av"], "keys": ["arg/av", "han/x", "vara/vb"], "grammar": []}
 {"id": "8s:cc4d830", "unit": 13, "sv": "Vi vill vinna.", "source": "8 Sidor", "nw": 3, "targets": ["vinna/vb"], "keys": ["vi/x", "vilja/vb", "vinna/vb"], "grammar": ["inf"]}
+{"id": "lb:b18e222b9-b165919c0", "unit": 13, "sv": "Det finns ingenting att se fram emot.", "source": "LäSBarT", "nw": 7, "targets": ["emot/x"], "keys": ["att/x", "den/x", "emot/x", "finnas/vb", "fram/x", "ingenting/x", "se/vb"], "grammar": ["inf", "partverb", "pron3"]}
 {"id": "8s:47003b8", "unit": 13, "sv": "Krisen är inte slut.", "source": "8 Sidor", "nw": 4, "targets": ["advpos", "kris/nn"], "keys": ["inte/x", "kris/nn", "slut/av", "vara/vb"], "grammar": ["advpos", "compound", "def"]}
 {"id": "8s:1650e9e", "unit": 13, "sv": "Allt fler människor får jobb.", "source": "8 Sidor", "nw": 5, "targets": ["allt/x"], "keys": ["allt/x", "fler/x", "få/vb", "jobb/nn", "människa/nn"], "grammar": ["attr", "plur"]}
 {"id": "lb:b1d764063-b1d8b7fef", "unit": 13, "sv": "Jag undrar bara varför farfar alltid är så arg.", "source": "LäSBarT", "nw": 9, "targets": ["advpos", "arg/av", "farfar/nn"], "keys": ["alltid/x", "arg/av", "bara/x", "farfar/nn", "jag/x", "så/x", "undra/vb", "vara/vb", "varför/x"], "grammar": ["advpos", "compound"]}
@@ -124,11 +124,11 @@
 {"id": "lb:b185152e4-b197a21d4", "unit": 13, "sv": "Tur för oss att han sitter inne.", "source": "LäSBarT", "nw": 7, "targets": ["inne/x"], "keys": ["att/x", "för/x", "han/x", "inne/x", "sitta/vb", "tur/nn", "vi/x"], "grammar": ["objpron", "partverb"]}
 {"id": "lb:b1b011e59-b1313165d", "unit": 13, "sv": "Det finns alltså en person till där ute.", "source": "LäSBarT", "nw": 8, "targets": ["alltså/x"], "keys": ["alltså/x", "den/x", "där/x", "en/x", "finnas/vb", "person/nn", "till/x", "ute/x"], "grammar": ["compound", "pron3"]}
 {"id": "lb:b12a6d150-b1e338f0b", "unit": 13, "sv": "Ska vi bada nu?", "source": "LäSBarT", "nw": 4, "targets": ["bada/vb"], "keys": ["bada/vb", "nu/x", "skola/vb", "vi/x"], "grammar": ["inf", "question"]}
-{"id": "lb:b17959c4b-b115c4f01", "unit": 13, "sv": "När jag går ut kommer han emot mig.", "source": "LäSBarT", "nw": 8, "targets": ["emot/x"], "keys": ["emot/x", "gå/vb", "han/x", "jag/x", "komma/vb", "när/x", "ut/x"], "grammar": ["objpron", "partverb"]}
 {"id": "8s:db0f3e5", "unit": 13, "sv": "Vilka bor där?", "source": "8 Sidor", "nw": 3, "targets": ["bo/vb"], "keys": ["bo/vb", "där/x", "vilka/x"], "grammar": ["question"]}
 {"id": "8s:967ae15", "unit": 13, "sv": "Nu får skolan rätt.", "source": "8 Sidor", "nw": 4, "targets": ["rätt/nn"], "keys": ["få/vb", "nu/x", "rätt/nn", "skola/nn"], "grammar": ["compound", "def", "partverb"]}
 {"id": "8s:13f219b", "unit": 13, "sv": "Ungefär fem tusen personer jobbar på Northvolt.", "source": "8 Sidor", "nw": 7, "targets": ["ungefär/x"], "keys": ["fem/nl", "jobba/vb", "person/nn", "på/x", "tusen/nl", "ungefär/x"], "grammar": ["plur"]}
 {"id": "8s:06017bc", "unit": 13, "sv": "En kommer att vinna.", "source": "8 Sidor", "nw": 4, "targets": ["vinna/vb"], "keys": ["att/x", "komma/vb", "man/x", "vinna/vb"], "grammar": ["inf"]}
+{"id": "lb:b17959c4b-b115c4f01", "unit": 13, "sv": "När jag går ut kommer han emot mig.", "source": "LäSBarT", "nw": 8, "targets": ["emot/x"], "keys": ["emot/x", "gå/vb", "han/x", "jag/x", "komma/vb", "när/x", "ut/x"], "grammar": ["objpron", "partverb"]}
 {"id": "8s:db87291", "unit": 13, "sv": "Krisen är inte över.", "source": "8 Sidor", "nw": 4, "targets": ["advpos", "kris/nn"], "keys": ["inte/x", "kris/nn", "vara/vb", "över/x"], "grammar": ["advpos", "compound", "def"]}
 {"id": "8s:4ceeec6", "unit": 13, "sv": "Allt fler unga får jobb.", "source": "8 Sidor", "nw": 5, "targets": ["allt/x"], "keys": ["allt/x", "fler/x", "få/vb", "jobb/nn", "ung/av"], "grammar": ["plur"]}
 {"id": "lb:2a58f733-2a880885", "unit": 13, "sv": "Han är inte arg.", "source": "LäSBarT", "nw": 4, "targets": ["advpos", "arg/av"], "keys": ["arg/av", "han/x", "inte/x", "vara/vb"], "grammar": ["advpos"]}

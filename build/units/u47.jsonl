@@ -1,5 +1,5 @@
-{"id": "lb:32ac2f4a6-3259ca05e", "unit": 47, "sv": "Han ska troligen heta Newton.", "en": ["He will probably be called Newton.", "He is probably going to be called Newton."], "source": "LäSBarT", "targets": ["troligen/x"]}
 {"id": "8s:0a4ec1f", "unit": 47, "sv": "De vägrar att flytta sig.", "en": ["They refuse to move."], "source": "8 Sidor", "targets": ["vägra/vb"]}
+{"id": "lb:32ac2f4a6-3259ca05e", "unit": 47, "sv": "Han ska troligen heta Newton.", "en": ["He will probably be called Newton.", "He is probably going to be called Newton."], "source": "LäSBarT", "targets": ["troligen/x"]}
 {"id": "8s:13cef17", "unit": 47, "sv": "Det är en skön känsla.", "en": ["It is a nice feeling.", "It is a pleasant feeling.", "That is a nice feeling."], "source": "8 Sidor", "targets": ["känsla/nn"]}
 {"id": "lb:2a6e4db4-2abae268", "unit": 47, "sv": "Martina ler ett litet, litet leende.", "en": ["Martina smiles a small, small smile.", "Martina smiles a little, little smile.", "Martina smiles a tiny, tiny smile."], "source": "LäSBarT", "targets": ["leende/nn"]}
 {"id": "lb:1089fd48-10b32b32", "unit": 47, "sv": "Lisa bryter nästan ihop av skratt.", "en": ["Lisa almost breaks down with laughter.", "Lisa nearly breaks down with laughter.", "Lisa almost breaks down from laughter."], "source": "LäSBarT", "targets": ["skratt/nn"]}
@@ -53,8 +53,8 @@
 {"id": "lb:326252957-3291b2953", "unit": 47, "sv": "Han vill tvinga kommunen att betala.", "en": ["He wants to force the municipality to pay."], "source": "LäSBarT", "targets": ["tvinga/vb"]}
 {"id": "8s:7b9baf4", "unit": 47, "sv": "Frances McDormand fick pris som bästa skådespelerska.", "en": ["Frances McDormand got an award as best actress.", "Frances McDormand won an award for best actress.", "Frances McDormand got a prize as best actress."], "source": "8 Sidor", "targets": ["skådespelerska/nn"]}
 {"id": "lb:8af5fa149-8a4fe56d6", "unit": 47, "sv": "Du får kortet av Försäkringskassan.", "en": ["You get the card from Försäkringskassan.", "You receive the card from Försäkringskassan.", "You get the card from the Social Insurance Agency."], "source": "LäSBarT", "targets": ["försäkringskassa/nn"]}
-{"id": "8s:1372c83", "unit": 47, "sv": "De kände troligen inte varandra.", "en": ["They probably did not know each other.", "They probably did not know one another."], "source": "8 Sidor", "targets": ["troligen/x"]}
 {"id": "8s:47399f0", "unit": 47, "sv": "Massor av människor vägrade arbeta.", "en": ["Lots of people refused to work.", "Masses of people refused to work."], "source": "8 Sidor", "targets": ["vägra/vb"]}
+{"id": "8s:1372c83", "unit": 47, "sv": "De kände troligen inte varandra.", "en": ["They probably did not know each other.", "They probably did not know one another."], "source": "8 Sidor", "targets": ["troligen/x"]}
 {"id": "lb:b1945437f-b1ff3dfbf", "unit": 47, "sv": "Jag njuter av att se honom äta.", "en": ["I enjoy watching him eat.", "I enjoy seeing him eat."], "source": "LäSBarT", "targets": ["njuta/vb"]}
 {"id": "8s:7b0cc75", "unit": 47, "sv": "Det finns för lite vaccin.", "en": ["There is too little vaccine."], "source": "8 Sidor", "targets": ["vaccin/nn"]}
 {"id": "8s:8579f1b", "unit": 47, "sv": "Mer utsläpp gör klimatet varmare.", "en": ["More emissions make the climate warmer."], "source": "8 Sidor", "targets": ["utsläpp/nn"]}

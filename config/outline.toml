@@ -19,7 +19,7 @@ units = [
   { focus = "questions and word order", opens = [], practise = ["question"] },
   { focus = "vocabulary", opens = [] },
   { focus = "auxiliaries with an infinitive: kan, vill, ska, måste", opens = ["inf"] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "talking about the future: ska, kommer att", opens = [] },
 ]
 
 [[chapter]]
@@ -29,8 +29,8 @@ units = [
   { focus = "definite singular: bilen, huset", opens = ["def"] },
   { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
   { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av"] },
-  { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "days of the week", opens = [] },
+  { focus = "och, men, eller, för, så", opens = [] },
 ]
 
 [[chapter]]
@@ -41,7 +41,7 @@ units = [
   { focus = "the relative pronoun som", opens = ["rel"] },
   { focus = "placement of adverbs: inte, alltid", opens = [], practise = ["advpos"] },
   { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "numbers", opens = [] },
 ]
 
 [[chapter]]
@@ -52,7 +52,7 @@ units = [
   { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
   { focus = "den, det, de as pronouns", opens = [], practise = ["pron3"] },
   { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "verbs ending in -s: finns, hoppas", opens = [] },
 ]
 
 [[chapter]]
@@ -62,7 +62,7 @@ units = [
   { focus = "possessives and the genitive: min, din, Annas", opens = ["poss", "gen"] },
   { focus = "first conjugation, past and supine: talade, talat", opens = ["v1"] },
   { focus = "word order after adverbs and in subordinate clauses", opens = [], practise = ["subadv"] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "perfect and pluperfect: har talat, hade talat", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
 
@@ -72,7 +72,7 @@ themes = ["time", "colors", "feelings", "hobbies"]
 units = [
   { focus = "consolidation", opens = [] },
   { focus = "consolidation", opens = [] },
-  { focus = "consolidation", opens = [] },
+  { focus = "mycket and många, lite and få", opens = [] },
   { focus = "consolidation", opens = [] },
   { focus = "consolidation", opens = [] },
 ]

@@ -12,16 +12,16 @@
 {"id": "8s:03ab7cd", "unit": 15, "sv": "OS startar.", "source": "8 Sidor", "nw": 2, "targets": ["starta/vb"], "keys": ["starta/vb"], "grammar": []}
 {"id": "8s:db99129", "unit": 15, "sv": "Ekonomin är dålig.", "source": "8 Sidor", "nw": 3, "targets": ["ekonomi/nn"], "keys": ["dålig/av", "ekonomi/nn", "vara/vb"], "grammar": ["compound", "def"]}
 {"id": "8s:f947090", "unit": 15, "sv": "De är överens.", "source": "8 Sidor", "nw": 3, "targets": ["överens/x"], "keys": ["de/x", "vara/vb", "överens/x"], "grammar": ["pron3"]}
-{"id": "8s:168ffa7", "unit": 15, "sv": "Ett av dem vinner.", "source": "8 Sidor", "nw": 4, "targets": ["ett/x"], "keys": ["av/x", "de/x", "ett/x", "vinna/vb"], "grammar": ["objpron", "pron3"]}
 {"id": "lb:2a1663f0-2a7f6b24", "unit": 15, "sv": "Du är lik henne.", "source": "LäSBarT", "nw": 4, "targets": ["lik/av"], "keys": ["du/x", "hon/x", "lik/av", "vara/vb"], "grammar": ["objpron"]}
 {"id": "lb:1003febd-10a2e3a2", "unit": 15, "sv": "Vi hör det.", "source": "LäSBarT", "nw": 3, "targets": ["höra/vb"], "keys": ["den/x", "höra/vb", "vi/x"], "grammar": ["pron3"]}
+{"id": "8s:168ffa7", "unit": 15, "sv": "Ett av dem vinner.", "source": "8 Sidor", "nw": 4, "targets": ["ett/x"], "keys": ["av/x", "de/x", "ett/x", "vinna/vb"], "grammar": ["objpron", "pron3"]}
 {"id": "lb:102604a9-10af3fe3", "unit": 15, "sv": "Det är underbart.", "source": "LäSBarT", "nw": 3, "targets": ["underbar/av"], "keys": ["den/x", "underbar/av", "vara/vb"], "grammar": ["pron3"]}
 {"id": "8s:7e92988", "unit": 15, "sv": "Lagen är enkel.", "source": "8 Sidor", "nw": 3, "targets": ["enkel/av"], "keys": ["enkel/av", "lag/nn", "vara/vb"], "grammar": ["def"]}
 {"id": "8s:1386482", "unit": 15, "sv": "Åsa Landberg är psykolog.", "source": "8 Sidor", "nw": 4, "targets": ["psykolog/nn"], "keys": ["psykolog/nn", "vara/vb"], "grammar": []}
 {"id": "8s:96d23f6", "unit": 15, "sv": "Ett oväder heter Yagi.", "source": "8 Sidor", "nw": 4, "targets": ["oväder/nn"], "keys": ["en/x", "heta/vb", "oväder/nn"], "grammar": []}
-{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 15, "sv": "Röker du själv?", "source": "LäSBarT", "nw": 3, "targets": ["röka/vb"], "keys": ["du/x", "röka/vb", "själv/x"], "grammar": ["question"]}
 {"id": "lb:10db0cfe-108540d1", "unit": 15, "sv": "De äter nu.", "source": "LäSBarT", "nw": 3, "targets": ["äta/vb"], "keys": ["de/x", "nu/x", "äta/vb"], "grammar": ["pron3"]}
 {"id": "8s:cc01be0", "unit": 15, "sv": "Åtta länder är med.", "source": "8 Sidor", "nw": 4, "targets": ["åtta/nl"], "keys": ["land/nn", "med/x", "vara/vb", "åtta/nl"], "grammar": ["partverb", "plur"]}
+{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 15, "sv": "Röker du själv?", "source": "LäSBarT", "nw": 3, "targets": ["röka/vb"], "keys": ["du/x", "röka/vb", "själv/x"], "grammar": ["question"]}
 {"id": "lb:10e33c33-10175eba", "unit": 15, "sv": "Det känns bra.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["bra/av", "den/x", "kännas/vb"], "grammar": ["pron3"]}
 {"id": "lb:2a6d2012-2a0a18e6", "unit": 15, "sv": "Där vaknar Inez.", "source": "LäSBarT", "nw": 3, "targets": ["vakna/vb"], "keys": ["där/x", "vakna/vb"], "grammar": []}
 {"id": "8s:13d834c", "unit": 15, "sv": "Det heter På Spåret.", "source": "8 Sidor", "nw": 4, "targets": ["spår/nn"], "keys": ["den/x", "heta/vb", "på/x", "spår/nn"], "grammar": ["compound", "def", "idiom", "pron3"]}
@@ -39,16 +39,16 @@
 {"id": "lb:32392fb04-326afcb88", "unit": 15, "sv": "Han tror inte att företaget kommer att starta igen.", "source": "LäSBarT", "nw": 9, "targets": ["starta/vb"], "keys": ["att/x", "företag/nn", "han/x", "igen/x", "inte/x", "komma/vb", "starta/vb", "tro/vb"], "grammar": ["advpos", "compound", "def", "inf"]}
 {"id": "8s:3ea3d88", "unit": 15, "sv": "Ekonomin ser bra ut.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["bra/x", "ekonomi/nn", "se/vb", "ut/x"], "grammar": ["compound", "def", "partverb"]}
 {"id": "8s:a4826c1", "unit": 15, "sv": "Alla är inte överens.", "source": "8 Sidor", "nw": 4, "targets": ["överens/x"], "keys": ["all/x", "inte/x", "vara/vb", "överens/x"], "grammar": ["advpos"]}
-{"id": "8s:0a8304e", "unit": 15, "sv": "Sverige är ett av dem.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["av/x", "de/x", "ett/x", "vara/vb"], "grammar": ["objpron", "pron3"]}
 {"id": "lb:b1fffd76d-b144e51b7", "unit": 15, "sv": "Den är lik Malte.", "source": "LäSBarT", "nw": 4, "targets": ["lik/av"], "keys": ["den/x", "lik/av", "vara/vb"], "grammar": ["pron3"]}
 {"id": "lb:2a31a4fa-2aa01eb5", "unit": 15, "sv": "Hon hör ingenting.", "source": "LäSBarT", "nw": 3, "targets": ["höra/vb"], "keys": ["hon/x", "höra/vb", "ingenting/x"], "grammar": []}
+{"id": "8s:0a8304e", "unit": 15, "sv": "Sverige är ett av dem.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["av/x", "de/x", "ett/x", "vara/vb"], "grammar": ["objpron", "pron3"]}
 {"id": "lb:32da7b38f-32de8cd68", "unit": 15, "sv": "Det känns underbart.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb", "underbar/av"], "keys": ["den/x", "kännas/vb", "underbar/av"], "grammar": ["pron3"]}
 {"id": "8s:0631bc5", "unit": 15, "sv": "Jag vill vara enkel.", "source": "8 Sidor", "nw": 4, "targets": ["enkel/av"], "keys": ["enkel/av", "jag/x", "vara/vb", "vilja/vb"], "grammar": ["inf"]}
 {"id": "8s:dbba0bc", "unit": 15, "sv": "Hon är också psykolog.", "source": "8 Sidor", "nw": 4, "targets": ["psykolog/nn"], "keys": ["hon/x", "också/x", "psykolog/nn", "vara/vb"], "grammar": ["advpos"]}
 {"id": "8s:db81215", "unit": 15, "sv": "Ovädret fortsätter på torsdagen.", "source": "8 Sidor", "nw": 4, "targets": ["oväder/nn"], "keys": ["fortsätta/vb", "oväder/nn", "på/x", "torsdag/nn"], "grammar": ["def"]}
-{"id": "lb:b1a1cf597-b16db72ac", "unit": 15, "sv": "Han röker Chesterfield.", "source": "LäSBarT", "nw": 3, "targets": ["röka/vb"], "keys": ["han/x", "röka/vb"], "grammar": []}
 {"id": "8s:7b708c5", "unit": 15, "sv": "Han äter inte.", "source": "8 Sidor", "nw": 3, "targets": ["äta/vb"], "keys": ["han/x", "inte/x", "äta/vb"], "grammar": ["advpos"]}
 {"id": "8s:13bb932", "unit": 15, "sv": "Klockan åtta börjar folk åka.", "source": "8 Sidor", "nw": 5, "targets": ["åtta/nl"], "keys": ["börja/vb", "folk/nn", "klocka/nn", "åka/vb", "åtta/nl"], "grammar": ["def", "inf", "plur"]}
+{"id": "lb:b1a1cf597-b16db72ac", "unit": 15, "sv": "Han röker Chesterfield.", "source": "LäSBarT", "nw": 3, "targets": ["röka/vb"], "keys": ["han/x", "röka/vb"], "grammar": []}
 {"id": "lb:b127086ad-b19ff3e36", "unit": 15, "sv": "Mormor kan vakna.", "source": "LäSBarT", "nw": 3, "targets": ["vakna/vb"], "keys": ["kunna/vb", "mormor/nn", "vakna/vb"], "grammar": ["compound", "inf"]}
 {"id": "lb:10457053-108e77e2", "unit": 15, "sv": "Vi kanske hittar några spår.", "source": "LäSBarT", "nw": 5, "targets": ["spår/nn"], "keys": ["hitta/vb", "kanske/x", "någon/x", "spår/nn", "vi/x"], "grammar": ["plur"]}
 {"id": "8s:f9183c0", "unit": 15, "sv": "De blir som syskon.", "source": "8 Sidor", "nw": 4, "targets": ["syskon/nn"], "keys": ["bli/vb", "de/x", "som/x", "syskon/nn"], "grammar": ["compound", "plur", "pron3"]}
@@ -66,16 +66,16 @@
 {"id": "lb:103f331e-10aff21c", "unit": 15, "sv": "Jag ska bara visa att jag kan starta en bil.", "source": "LäSBarT", "nw": 10, "targets": ["starta/vb"], "keys": ["att/x", "bara/x", "bil/nn", "en/x", "jag/x", "kunna/vb", "skola/vb", "starta/vb", "visa/vb"], "grammar": ["advpos", "inf"]}
 {"id": "8s:4c32192", "unit": 15, "sv": "Ekonomin är mycket bra.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["bra/av", "ekonomi/nn", "mycket/x", "vara/vb"], "grammar": ["compound", "def"]}
 {"id": "lb:325ae57ab-32c339ccd", "unit": 15, "sv": "Zlatan och Inter är överens.", "source": "LäSBarT", "nw": 5, "targets": ["överens/x"], "keys": ["och/x", "vara/vb", "överens/x"], "grammar": []}
-{"id": "8s:0aae35c", "unit": 15, "sv": "Nu har de bara ett.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["bara/x", "de/x", "ett/x", "ha/vb", "nu/x"], "grammar": ["advpos", "pron3"]}
 {"id": "8s:f01a4b6", "unit": 15, "sv": "Mannen är lik Gaddafi.", "source": "8 Sidor", "nw": 4, "targets": ["lik/av"], "keys": ["lik/av", "man/nn", "vara/vb"], "grammar": ["compound", "def"]}
 {"id": "lb:b19f035e8-b15b9832a", "unit": 15, "sv": "Hör du mig!", "source": "LäSBarT", "nw": 3, "targets": ["höra/vb"], "keys": ["du/x", "höra/vb", "jag/x"], "grammar": ["objpron"]}
+{"id": "8s:0aae35c", "unit": 15, "sv": "Nu har de bara ett.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["bara/x", "de/x", "ett/x", "ha/vb", "nu/x"], "grammar": ["advpos", "pron3"]}
 {"id": "lb:3282efd58-3267cb54b", "unit": 15, "sv": "Det känns helt underbart.", "source": "LäSBarT", "nw": 4, "targets": ["kännas/vb", "underbar/av"], "keys": ["den/x", "helt/x", "kännas/vb", "underbar/av"], "grammar": ["pron3"]}
 {"id": "8s:cc8caf2", "unit": 15, "sv": "Det är inte enkelt.", "source": "8 Sidor", "nw": 4, "targets": ["enkel/av"], "keys": ["den/x", "enkel/av", "inte/x", "vara/vb"], "grammar": ["advpos", "pron3"]}
 {"id": "lb:320f03e28-32c0bae6a", "unit": 15, "sv": "Den får också prata med en psykolog.", "source": "LäSBarT", "nw": 7, "targets": ["psykolog/nn"], "keys": ["den/x", "en/x", "få/vb", "med/x", "också/x", "prata/vb", "psykolog/nn"], "grammar": ["advpos", "inf", "pron3"]}
 {"id": "8s:f9818c8", "unit": 15, "sv": "Det blir fler oväder.", "source": "8 Sidor", "nw": 4, "targets": ["oväder/nn"], "keys": ["bli/vb", "den/x", "fler/x", "oväder/nn"], "grammar": ["attr", "plur", "pron3"]}
-{"id": "8s:06ff254", "unit": 15, "sv": "Ska du sluta röka?", "source": "8 Sidor", "nw": 4, "targets": ["röka/vb"], "keys": ["du/x", "röka/vb", "skola/vb", "sluta/vb"], "grammar": ["inf", "question"]}
 {"id": "8s:7e8c7e6", "unit": 15, "sv": "Sen äter de.", "source": "8 Sidor", "nw": 3, "targets": ["äta/vb"], "keys": ["de/x", "sen/x", "äta/vb"], "grammar": ["pron3"]}
 {"id": "8s:8504228", "unit": 15, "sv": "Lag från åtta länder är med.", "source": "8 Sidor", "nw": 6, "targets": ["åtta/nl"], "keys": ["från/x", "lag/nn", "land/nn", "med/x", "vara/vb", "åtta/nl"], "grammar": ["partverb", "plur"]}
+{"id": "8s:06ff254", "unit": 15, "sv": "Ska du sluta röka?", "source": "8 Sidor", "nw": 4, "targets": ["röka/vb"], "keys": ["du/x", "röka/vb", "skola/vb", "sluta/vb"], "grammar": ["inf", "question"]}
 {"id": "lb:2a3a765c-2acc0b56", "unit": 15, "sv": "Hon vaknar.", "source": "LäSBarT", "nw": 2, "targets": ["vakna/vb"], "keys": ["hon/x", "vakna/vb"], "grammar": []}
 {"id": "lb:1071237f-109355e6", "unit": 15, "sv": "Du är inne på rätt spår.", "source": "LäSBarT", "nw": 6, "targets": ["spår/nn"], "keys": ["du/x", "inne/x", "på/x", "rätt/av", "spår/nn", "vara/vb"], "grammar": ["attr", "plur"]}
 {"id": "8s:856b9cd", "unit": 15, "sv": "De är syskon med varandra.", "source": "8 Sidor", "nw": 5, "targets": ["syskon/nn"], "keys": ["de/x", "med/x", "syskon/nn", "vara/vb", "varandra/x"], "grammar": ["compound", "plur", "pron3"]}
@@ -93,16 +93,16 @@
 {"id": "8s:7b4d101", "unit": 15, "sv": "Den startar från Storbritannien och åker till USA.", "source": "8 Sidor", "nw": 8, "targets": ["starta/vb"], "keys": ["den/x", "från/x", "och/x", "starta/vb", "till/x", "åka/vb"], "grammar": ["pron3"]}
 {"id": "8s:4cd5392", "unit": 15, "sv": "Sverige har bra ekonomi.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["bra/av", "ekonomi/nn", "ha/vb"], "grammar": ["attr"]}
 {"id": "8s:47ff87e", "unit": 15, "sv": "Det är alla överens om.", "source": "8 Sidor", "nw": 5, "targets": ["överens/x"], "keys": ["all/x", "den/x", "om/x", "vara/vb", "överens/x"], "grammar": ["pron3"]}
-{"id": "8s:4ccda3c", "unit": 15, "sv": "Nu får hon ett till.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["ett/x", "få/vb", "hon/x", "nu/x", "till/x"], "grammar": []}
 {"id": "lb:b1dabeae3-b170aab35", "unit": 15, "sv": "Hon är rätt lik dig.", "source": "LäSBarT", "nw": 5, "targets": ["lik/av"], "keys": ["du/x", "hon/x", "lik/av", "rätt/av", "vara/vb"], "grammar": ["objpron"]}
 {"id": "8s:136923a", "unit": 15, "sv": "Mayotte hör till Frankrike.", "source": "8 Sidor", "nw": 4, "targets": ["höra/vb"], "keys": ["höra/vb", "till/x"], "grammar": []}
+{"id": "8s:4ccda3c", "unit": 15, "sv": "Nu får hon ett till.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["ett/x", "få/vb", "hon/x", "nu/x", "till/x"], "grammar": []}
 {"id": "lb:328aeb294-32828fa89", "unit": 15, "sv": "Underbart att vi vinner.", "source": "LäSBarT", "nw": 4, "targets": ["underbar/av"], "keys": ["att/x", "underbar/av", "vi/x", "vinna/vb"], "grammar": []}
 {"id": "8s:f97487f", "unit": 15, "sv": "Det är ganska enkelt.", "source": "8 Sidor", "nw": 4, "targets": ["enkel/av"], "keys": ["den/x", "enkel/av", "ganska/x", "vara/vb"], "grammar": ["pron3"]}
 {"id": "8s:7e8a534", "unit": 15, "sv": "De får hjälp av psykolog.", "source": "8 Sidor", "nw": 5, "targets": ["psykolog/nn"], "keys": ["av/x", "de/x", "få/vb", "hjälp/nn", "psykolog/nn"], "grammar": ["pron3"]}
 {"id": "8s:0373e99", "unit": 15, "sv": "Ovädret ska fortsätta flera dagar.", "source": "8 Sidor", "nw": 5, "targets": ["oväder/nn"], "keys": ["dag/nn", "flera/x", "fortsätta/vb", "oväder/nn", "skola/vb"], "grammar": ["attr", "def", "inf", "plur"]}
-{"id": "lb:32a479f3c-3235ab9aa", "unit": 15, "sv": "De får röka ute men inte inne.", "source": "LäSBarT", "nw": 7, "targets": ["röka/vb"], "keys": ["de/x", "få/vb", "inne/x", "inte/x", "men/x", "röka/vb", "ute/x"], "grammar": ["inf", "pron3"]}
 {"id": "lb:2a5eb0f9-2ae2de69", "unit": 15, "sv": "Ska vi äta nu?", "source": "LäSBarT", "nw": 4, "targets": ["äta/vb"], "keys": ["nu/x", "skola/vb", "vi/x", "äta/vb"], "grammar": ["inf", "question"]}
 {"id": "8s:cc92341", "unit": 15, "sv": "Där spelar han åtta olika personer.", "source": "8 Sidor", "nw": 6, "targets": ["åtta/nl"], "keys": ["där/x", "han/x", "olik/av", "person/nn", "spela/vb", "åtta/nl"], "grammar": ["attr", "plur"]}
+{"id": "lb:32a479f3c-3235ab9aa", "unit": 15, "sv": "De får röka ute men inte inne.", "source": "LäSBarT", "nw": 7, "targets": ["röka/vb"], "keys": ["de/x", "få/vb", "inne/x", "inte/x", "men/x", "röka/vb", "ute/x"], "grammar": ["inf", "pron3"]}
 {"id": "8s:7b6d39b", "unit": 15, "sv": "De vaknar när våren kommer.", "source": "8 Sidor", "nw": 5, "targets": ["vakna/vb"], "keys": ["de/x", "komma/vb", "när/x", "vakna/vb", "vår/nn"], "grammar": ["def", "pron3"]}
 {"id": "lb:323ec2e4e-32b44bf64", "unit": 15, "sv": "Polisen har inga spår efter mamman.", "source": "LäSBarT", "nw": 6, "targets": ["spår/nn"], "keys": ["efter/x", "ha/vb", "ingen/x", "mamma/nn", "polis/nn", "spår/nn"], "grammar": ["compound", "def", "plur"]}
 {"id": "8s:7b1cb4b", "unit": 15, "sv": "Ingen människa bor vid Treriksröset.", "source": "8 Sidor", "nw": 5, "targets": ["vid/x"], "keys": ["bo/vb", "ingen/x", "människa/nn", "vid/x"], "grammar": []}
@@ -118,16 +118,16 @@
 {"id": "8s:130a730", "unit": 15, "sv": "Det är några dagar kvar till pausen ska starta.", "source": "8 Sidor", "nw": 9, "targets": ["starta/vb"], "keys": ["dag/nn", "den/x", "kvar/x", "någon/x", "paus/nn", "skola/vb", "starta/vb", "till/x", "vara/vb"], "grammar": ["def", "inf", "plur", "pron3"]}
 {"id": "8s:a4512d9", "unit": 15, "sv": "Krisen handlar om ekonomin.", "source": "8 Sidor", "nw": 4, "targets": ["ekonomi/nn"], "keys": ["ekonomi/nn", "handla/vb", "kris/nn", "om/x"], "grammar": ["compound", "def"]}
 {"id": "8s:cc1aa6b", "unit": 15, "sv": "Kanske börjar de bli överens.", "source": "8 Sidor", "nw": 5, "targets": ["överens/x"], "keys": ["bli/vb", "börja/vb", "de/x", "kanske/x", "överens/x"], "grammar": ["inf", "pron3"]}
-{"id": "8s:7bf4218", "unit": 15, "sv": "Sverige är ett av lagen.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["av/x", "ett/x", "lag/nn", "vara/vb"], "grammar": ["def"]}
 {"id": "lb:1046a5e4-10fb20ed", "unit": 15, "sv": "En som är mycket lik Tessa.", "source": "LäSBarT", "nw": 6, "targets": ["lik/av"], "keys": ["lik/av", "man/x", "mycket/x", "som/x", "vara/vb"], "grammar": ["rel"]}
 {"id": "lb:2ae1910f-2ad629b1", "unit": 15, "sv": "Sistan hör det också.", "source": "LäSBarT", "nw": 4, "targets": ["höra/vb"], "keys": ["den/x", "höra/vb", "också/x"], "grammar": ["advpos", "pron3"]}
+{"id": "8s:7bf4218", "unit": 15, "sv": "Sverige är ett av lagen.", "source": "8 Sidor", "nw": 5, "targets": ["ett/x"], "keys": ["av/x", "ett/x", "lag/nn", "vara/vb"], "grammar": ["def"]}
 {"id": "lb:b17734a44-b195320b3", "unit": 15, "sv": "Är det inte underbart?", "source": "LäSBarT", "nw": 4, "targets": ["underbar/av"], "keys": ["den/x", "inte/x", "underbar/av", "vara/vb"], "grammar": ["advpos", "pron3", "question"]}
 {"id": "lb:b1d360005-b1b0f2a96", "unit": 15, "sv": "Han är helt enkelt underbar!", "source": "LäSBarT", "nw": 5, "targets": ["enkel/av", "underbar/av"], "keys": ["enkel/av", "han/x", "helt/x", "underbar/av", "vara/vb"], "grammar": ["idiom"]}
 {"id": "8s:85de993", "unit": 15, "sv": "Anna Bennich jobbar som psykolog.", "source": "8 Sidor", "nw": 5, "targets": ["psykolog/nn"], "keys": ["jobba/vb", "psykolog/nn", "som/x"], "grammar": []}
 {"id": "8s:03c9315", "unit": 15, "sv": "Ovädret ger inte samma problem.", "source": "8 Sidor", "nw": 5, "targets": ["oväder/nn"], "keys": ["ge/vb", "inte/x", "oväder/nn", "problem/nn", "samma/x"], "grammar": ["advpos", "def"]}
-{"id": "lb:8aaa14a13-8a00c2fdf", "unit": 15, "sv": "Du kan få hjälp att sluta röka.", "source": "LäSBarT", "nw": 7, "targets": ["röka/vb"], "keys": ["att/x", "du/x", "få/vb", "hjälp/nn", "kunna/vb", "röka/vb", "sluta/vb"], "grammar": ["inf"]}
 {"id": "8s:7b66d0d", "unit": 15, "sv": "Människor äter god mat.", "source": "8 Sidor", "nw": 4, "targets": ["äta/vb"], "keys": ["god/av", "mat/nn", "människa/nn", "äta/vb"], "grammar": ["attr", "plur"]}
 {"id": "8s:47a616a", "unit": 15, "sv": "Här är de åtta lag som möts.", "source": "8 Sidor", "nw": 7, "targets": ["åtta/nl"], "keys": ["en/x", "här/x", "lag/nn", "mötas/vb", "som/x", "vara/vb", "åtta/nl"], "grammar": ["plur", "rel"]}
+{"id": "lb:8aaa14a13-8a00c2fdf", "unit": 15, "sv": "Du kan få hjälp att sluta röka.", "source": "LäSBarT", "nw": 7, "targets": ["röka/vb"], "keys": ["att/x", "du/x", "få/vb", "hjälp/nn", "kunna/vb", "röka/vb", "sluta/vb"], "grammar": ["inf"]}
 {"id": "lb:2ab5416d-2a5c66b9", "unit": 15, "sv": "Den känns bra.", "source": "LäSBarT", "nw": 3, "targets": ["kännas/vb"], "keys": ["bra/av", "den/x", "kännas/vb"], "grammar": ["pron3"]}
 {"id": "lb:2a411a7c-2a7c021a", "unit": 15, "sv": "När Johan vaknar nästa morgon är han bara helt vanlig.", "source": "LäSBarT", "nw": 10, "targets": ["vakna/vb"], "keys": ["bara/x", "han/x", "helt/x", "morgon/nn", "när/x", "nästa/av", "vakna/vb", "vanlig/av", "vara/vb"], "grammar": ["advpos", "attr", "compound"]}
 {"id": "lb:326af752d-32346ce25", "unit": 15, "sv": "Polisen har inga spår efter honom.", "source": "LäSBarT", "nw": 6, "targets": ["spår/nn"], "keys": ["efter/x", "ha/vb", "han/x", "ingen/x", "polis/nn", "spår/nn"], "grammar": ["compound", "def", "objpron", "plur"]}

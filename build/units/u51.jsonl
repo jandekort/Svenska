@@ -88,6 +88,7 @@
 {"id": "lb:10bf4ad1-10f34405", "unit": 51, "sv": "Man måste hålla det man lovar.", "en": ["You must keep what you promise.", "One must keep what one promises.", "You have to keep your promises."], "source": "LäSBarT", "targets": ["man/x"]}
 {"id": "lb:10c825d0-10614d5c", "unit": 51, "sv": "Man kan undra varför, tänkte Erik.", "en": ["One may wonder why, thought Erik.", "You can wonder why, Erik thought."], "source": "LäSBarT", "targets": ["man/x"]}
 {"id": "lb:10ec2b29-1053595e", "unit": 51, "sv": "Vet du hur man kör också?", "en": ["Do you know how to drive too?", "Do you also know how one drives?"], "source": "LäSBarT", "targets": ["man/x"]}
+{"id": "lb:325a62d8f-3289bbaa8", "unit": 51, "sv": "Man skriker inte på ett möte.", "en": ["You do not shout at a meeting.", "One does not shout at a meeting.", "You do not shout in a meeting."], "source": "LäSBarT", "targets": ["man/x"]}
 {"id": "lb:8a9666b56-8ab71636b", "unit": 51, "sv": "Det kan man inte göra längre.", "en": ["You cannot do that any longer.", "One cannot do that anymore."], "source": "LäSBarT", "targets": ["man/x"]}
 {"id": "lb:8af7808e0-8a6aab7b2", "unit": 51, "sv": "Man kan få olika mycket pengar.", "en": ["You can get different amounts of money.", "One can get different amounts of money."], "source": "LäSBarT", "targets": ["man/x"]}
 {"id": "lb:b10f1e273-b1a474ffe", "unit": 51, "sv": "Man får ju inte gå in.", "en": ["You are not allowed to go in.", "One is not allowed to go in, after all.", "You may not go in, you know."], "source": "LäSBarT", "targets": ["man/x"]}
@@ -97,4 +98,3 @@
 {"id": "8s:0a8c331", "unit": 51, "sv": "Jag tycker att man måste rösta.", "en": ["I think that you have to vote.", "I think that one must vote.", "I think people have to vote."], "source": "8 Sidor", "targets": ["man/x"]}
 {"id": "8s:134a58a", "unit": 51, "sv": "Hon är en av myndighetens experter.", "en": ["She is one of the authority's experts.", "She is one of the agency's experts."], "source": "8 Sidor", "targets": ["man/x"]}
 {"id": "8s:136ba5d", "unit": 51, "sv": "Hon är en av de bästa.", "en": ["She is one of the best."], "source": "8 Sidor", "targets": ["man/x"]}
-{"id": "lb:10b3cdc5-10be2274", "unit": 51, "sv": "Man skrattade för att inte vara utanför.", "en": ["People laughed in order not to be left out.", "You laughed so as not to be left out.", "One laughed in order not to be on the outside."], "source": "LäSBarT", "targets": ["man/x"]}

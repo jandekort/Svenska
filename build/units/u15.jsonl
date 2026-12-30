@@ -15,8 +15,8 @@
 {"id": "lb:102604a9-10af3fe3", "unit": 15, "sv": "Det är underbart.", "en": ["It is wonderful.", "That is wonderful."], "source": "LäSBarT", "targets": ["underbar/av"]}
 {"id": "8s:7e92988", "unit": 15, "sv": "Lagen är enkel.", "en": ["The law is simple."], "source": "8 Sidor", "targets": ["enkel/av"]}
 {"id": "8s:1386482", "unit": 15, "sv": "Åsa Landberg är psykolog.", "en": ["Åsa Landberg is a psychologist."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
-{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 15, "sv": "Röker du själv?", "en": ["Do you smoke yourself?"], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "lb:10db0cfe-108540d1", "unit": 15, "sv": "De äter nu.", "en": ["They are eating now.", "They eat now."], "source": "LäSBarT", "targets": ["äta/vb"]}
+{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 15, "sv": "Röker du själv?", "en": ["Do you smoke yourself?"], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "lb:10e33c33-10175eba", "unit": 15, "sv": "Det känns bra.", "en": ["It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
 {"id": "8s:96d5ba5", "unit": 15, "sv": "De är syskon.", "en": ["They are siblings."], "source": "8 Sidor", "targets": ["syskon/nn"]}
 {"id": "8s:0325abd", "unit": 15, "sv": "Många poliser arbetar vid skolan.", "en": ["Many police officers work at the school.", "Many police officers are working at the school.", "Many policemen work at the school."], "source": "8 Sidor", "targets": ["vid/x"]}
@@ -52,9 +52,9 @@
 {"id": "8s:4c32192", "unit": 15, "sv": "Ekonomin är mycket bra.", "en": ["The economy is very good."], "source": "8 Sidor", "targets": ["ekonomi/nn"]}
 {"id": "lb:3282efd58-3267cb54b", "unit": 15, "sv": "Det känns helt underbart.", "en": ["It feels absolutely wonderful.", "It feels completely wonderful."], "source": "LäSBarT", "targets": ["kännas/vb", "underbar/av"]}
 {"id": "8s:cc8caf2", "unit": 15, "sv": "Det är inte enkelt.", "en": ["It is not simple.", "It is not easy."], "source": "8 Sidor", "targets": ["enkel/av"]}
-{"id": "8s:06ff254", "unit": 15, "sv": "Ska du sluta röka?", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"], "source": "8 Sidor", "targets": ["röka/vb"]}
 {"id": "8s:7e8c7e6", "unit": 15, "sv": "Sen äter de.", "en": ["Then they eat."], "source": "8 Sidor", "targets": ["äta/vb"]}
 {"id": "8s:8504228", "unit": 15, "sv": "Lag från åtta länder är med.", "en": ["Teams from eight countries are taking part.", "Teams from eight countries take part.", "Teams from eight countries are participating."], "source": "8 Sidor", "targets": ["åtta/nl"]}
+{"id": "8s:06ff254", "unit": 15, "sv": "Ska du sluta röka?", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"], "source": "8 Sidor", "targets": ["röka/vb"]}
 {"id": "lb:2a3a765c-2acc0b56", "unit": 15, "sv": "Hon vaknar.", "en": ["She wakes up.", "She is waking up."], "source": "LäSBarT", "targets": ["vakna/vb"]}
 {"id": "lb:1071237f-109355e6", "unit": 15, "sv": "Du är inne på rätt spår.", "en": ["You are on the right track."], "source": "LäSBarT", "targets": ["spår/nn"]}
 {"id": "8s:0392b94", "unit": 15, "sv": "Elaf Ali är journalist.", "en": ["Elaf Ali is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
@@ -70,8 +70,8 @@
 {"id": "8s:f97487f", "unit": 15, "sv": "Det är ganska enkelt.", "en": ["It is quite simple.", "It is quite easy.", "It is fairly simple."], "source": "8 Sidor", "targets": ["enkel/av"]}
 {"id": "8s:7e8a534", "unit": 15, "sv": "De får hjälp av psykolog.", "en": ["They get help from a psychologist.", "They are getting help from a psychologist."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
 {"id": "8s:0373e99", "unit": 15, "sv": "Ovädret ska fortsätta flera dagar.", "en": ["The storm will continue for several days.", "The storm is going to continue for several days.", "The bad weather will continue for several days."], "source": "8 Sidor", "targets": ["oväder/nn"]}
-{"id": "lb:32a479f3c-3235ab9aa", "unit": 15, "sv": "De får röka ute men inte inne.", "en": ["They are allowed to smoke outside but not inside.", "They may smoke outside but not inside."], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "lb:2a5eb0f9-2ae2de69", "unit": 15, "sv": "Ska vi äta nu?", "en": ["Shall we eat now?", "Should we eat now?", "Are we going to eat now?"], "source": "LäSBarT", "targets": ["äta/vb"]}
+{"id": "lb:32a479f3c-3235ab9aa", "unit": 15, "sv": "De får röka ute men inte inne.", "en": ["They are allowed to smoke outside but not inside.", "They may smoke outside but not inside."], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "8s:7b6d39b", "unit": 15, "sv": "De vaknar när våren kommer.", "en": ["They wake up when spring comes.", "They wake when spring comes."], "source": "8 Sidor", "targets": ["vakna/vb"]}
 {"id": "8s:13d8667", "unit": 15, "sv": "Journalisten heter Jeffrey Goldberg.", "en": ["The journalist is called Jeffrey Goldberg.", "The journalist's name is Jeffrey Goldberg."], "source": "8 Sidor", "targets": ["journalist/nn"]}
 {"id": "lb:109892aa-106bb63b", "unit": 15, "sv": "Han ser rädd ut.", "en": ["He looks scared.", "He looks afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
@@ -86,8 +86,8 @@
 {"id": "lb:b17734a44-b195320b3", "unit": 15, "sv": "Är det inte underbart?", "en": ["Is it not wonderful?", "Is that not wonderful?"], "source": "LäSBarT", "targets": ["underbar/av"]}
 {"id": "lb:b1d360005-b1b0f2a96", "unit": 15, "sv": "Han är helt enkelt underbar!", "en": ["He is simply wonderful!"], "source": "LäSBarT", "targets": ["enkel/av", "underbar/av"]}
 {"id": "8s:85de993", "unit": 15, "sv": "Anna Bennich jobbar som psykolog.", "en": ["Anna Bennich works as a psychologist."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
-{"id": "lb:8aaa14a13-8a00c2fdf", "unit": 15, "sv": "Du kan få hjälp att sluta röka.", "en": ["You can get help to stop smoking.", "You can get help to quit smoking."], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "8s:7b66d0d", "unit": 15, "sv": "Människor äter god mat.", "en": ["People eat good food.", "People are eating good food."], "source": "8 Sidor", "targets": ["äta/vb"]}
+{"id": "lb:8aaa14a13-8a00c2fdf", "unit": 15, "sv": "Du kan få hjälp att sluta röka.", "en": ["You can get help to stop smoking.", "You can get help to quit smoking."], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "lb:2ab5416d-2a5c66b9", "unit": 15, "sv": "Den känns bra.", "en": ["It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
 {"id": "lb:2a411a7c-2a7c021a", "unit": 15, "sv": "När Johan vaknar nästa morgon är han bara helt vanlig.", "en": ["When Johan wakes up the next morning, he is just completely normal.", "When Johan wakes up the next morning, he is just completely ordinary."], "source": "LäSBarT", "targets": ["vakna/vb"]}
 {"id": "lb:32b24624c-322620ad7", "unit": 15, "sv": "Det känns skönt.", "en": ["It feels nice.", "It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}

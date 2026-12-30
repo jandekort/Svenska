@@ -1,0 +1,516 @@
+# Grammar notes, one per unit that has a grammar topic. Shown by the course interface
+# behind the "Grammar" button on the unit page and during practice.
+#
+#   [unit.N]              N = unit number (config/outline.toml)
+#   note  = "..."         one or two sentences; the Swedish term in brackets once
+#   words = [...]         optional: vocabulary keys whose sentences may serve as examples,
+#                         for units that open or practise nothing
+#   [[unit.N.table]]      one or more tables
+#   head = [...]          column headings
+#   rows = [[...], ...]   every row as long as head
+#
+# Examples are not written here. `finalize` takes up to three short sentences of the unit
+# that show what the unit opens or practises, with their translations.
+# After an edit: python3 -m svenska finalize
+
+[unit.1]
+note = "Every noun is an en-word (utrum) or an ett-word (neutrum). The present tense (presens) has one form for all persons: jag är, du är, vi är."
+[[unit.1.table]]
+head = ["", "en-word", "ett-word"]
+rows = [["a, an", "en bil", "ett hus"]]
+[[unit.1.table]]
+head = ["infinitive", "present", "ending"]
+rows = [["tala", "talar", "-ar"], ["läsa", "läser", "-er"], ["bo", "bor", "-r"], ["vara", "är", "irregular"]]
+
+[unit.2]
+note = "In a question (fråga) the verb comes before the subject."
+[[unit.2.table]]
+head = ["", "word order", "example"]
+rows = [["statement", "subject, verb", "Du bor här."],
+        ["yes or no question", "verb, subject", "Bor du här?"],
+        ["with a question word", "question word, verb, subject", "Var bor du?"]]
+[[unit.2.table]]
+head = ["Swedish", "English"]
+rows = [["vad", "what"], ["vem", "who"], ["var", "where"], ["vart", "where to"], ["när", "when"], ["hur", "how"], ["varför", "why"]]
+
+[unit.4]
+note = "After an auxiliary (hjälpverb) the main verb is in the infinitive (infinitiv), without att."
+[[unit.4.table]]
+head = ["auxiliary", "meaning", "example"]
+rows = [["kan", "can", "Jag kan komma."],
+        ["vill", "want to", "Hon vill sova."],
+        ["ska", "will, am going to", "Vi ska äta."],
+        ["måste", "must, have to", "Du måste gå."],
+        ["får", "may, am allowed to", "Får jag se?"]]
+
+[unit.5]
+note = "Swedish has no future tense (futurum) of its own. It uses ska for a plan, kommer att for what will happen anyway, or simply the present with a time word. In everyday Swedish att is often dropped: Det kommer regna."
+words = ["skola/vb", "komma/vb"]
+[[unit.5.table]]
+head = ["form", "use", "example"]
+rows = [["ska + infinitive", "a plan or decision", "Jag ska resa i morgon."],
+        ["kommer att + infinitive", "a prediction", "Det kommer att regna."],
+        ["present + time word", "a fixed or near future", "Vi åker i morgon."]]
+
+[unit.6]
+note = "The definite form (bestämd form) is an ending on the noun: -en or -n for en-words, -et or -t for ett-words."
+[[unit.6.table]]
+head = ["", "a, an", "the"]
+rows = [["en-word", "en bil", "bilen"],
+        ["en-word ending in a vowel", "en flicka", "flickan"],
+        ["ett-word", "ett hus", "huset"],
+        ["ett-word ending in a vowel", "ett äpple", "äpplet"]]
+
+[unit.7]
+note = "The object form (objektsform) is used after a verb or a preposition: Jag ser dig. Kom med mig. In informal writing mig and dig also appear as mej and dej."
+[[unit.7.table]]
+head = ["subject", "object", "English"]
+rows = [["jag", "mig", "me"], ["du", "dig", "you"], ["han", "honom", "him"], ["hon", "henne", "her"],
+        ["den, det", "den, det", "it"], ["vi", "oss", "us"], ["ni", "er", "you (several)"], ["de", "dem", "them"]]
+
+[unit.8]
+note = "Telling the time (klockan). halv counts towards the next hour: halv fyra is 3:30."
+[[unit.8.table]]
+head = ["Swedish", "English"]
+rows = [["Vad är klockan?", "What time is it?"],
+        ["Klockan är tre.", "It is three o'clock."],
+        ["fem över tre", "five past three"],
+        ["kvart över tre", "quarter past three"],
+        ["halv fyra", "half past three"],
+        ["kvart i fyra", "quarter to four"],
+        ["fem i fyra", "five to four"]]
+
+[unit.9]
+note = "The days of the week (veckodagar) are written with a small letter and are en-words: en måndag, måndagen."
+words = ["tisdag/nn", "onsdag/nn", "torsdag/nn", "måndag/nn", "fredag/nn", "lördag/nn", "söndag/nn"]
+[[unit.9.table]]
+head = ["Swedish", "English"]
+rows = [["måndag", "Monday"], ["tisdag", "Tuesday"], ["onsdag", "Wednesday"], ["torsdag", "Thursday"],
+        ["fredag", "Friday"], ["lördag", "Saturday"], ["söndag", "Sunday"]]
+[[unit.9.table]]
+head = ["Swedish", "English"]
+rows = [["på måndag", "on Monday (the coming one)"], ["i måndags", "last Monday"], ["på måndagar", "on Mondays"]]
+
+[unit.10]
+note = "These words (samordnande konjunktioner) join two main clauses. After them the word order stays that of a main clause: the verb before inte."
+words = ["men/x", "eller/x", "och/x", "så/x", "för/x"]
+[[unit.10.table]]
+head = ["Swedish", "English", "example"]
+rows = [["och", "and", "Han läser och hon skriver."],
+        ["men", "but", "Jag vill, men jag kan inte."],
+        ["eller", "or", "Kommer du i dag eller i morgon?"],
+        ["för", "because, for", "Jag stannar hemma, för jag är sjuk."],
+        ["så", "so", "Det regnar, så vi stannar inne."]]
+
+[unit.11]
+note = "Swedish nouns form the plural (plural) in five ways. The ending is learned together with the noun."
+[[unit.11.table]]
+head = ["group", "singular", "plural", "ending"]
+rows = [["1", "en flicka", "flickor", "-or"],
+        ["2", "en bil", "bilar", "-ar"],
+        ["3", "en park", "parker", "-er"],
+        ["4", "ett äpple", "äpplen", "-n"],
+        ["5", "ett hus", "hus", "none"],
+        ["5", "en lärare", "lärare", "none"]]
+[[unit.11.table]]
+head = ["the noun is", "examples", "group"]
+rows = [["an en-word ending in unstressed -a", "gata, lampa", "1"],
+        ["an ett-word ending in a vowel", "äpple", "4"],
+        ["an ett-word ending in a consonant", "hus, barn, tåg", "5"],
+        ["an en-word ending in -are", "lärare, skådespelare", "5"]]
+
+[unit.12]
+note = "som is the relative pronoun (relativt pronomen): who, which, that. It never changes form. As an object it can be left out: boken jag läser."
+[[unit.12.table]]
+head = ["som is", "example", "English"]
+rows = [["the subject", "mannen som bor här", "the man who lives here"],
+        ["the object", "boken som jag läser", "the book that I am reading"],
+        ["after det är", "Det är hon som ringer.", "It is she who is calling."]]
+
+[unit.13]
+note = "In a main clause (huvudsats) the verb is the second element. inte, alltid, aldrig and ofta (satsadverb) come after the verb, and after the subject if that follows the verb."
+[[unit.13.table]]
+head = ["", "first", "verb", "subject", "adverb", "rest"]
+rows = [["statement", "Han", "kommer", "", "inte", "i dag."],
+        ["another word first", "I dag", "kommer", "han", "inte.", ""],
+        ["question", "", "Kommer", "han", "inte", "i dag?"]]
+
+[unit.15]
+note = "Numbers (grundtal). Only one changes form: en bil, ett hus. Higher numbers are written as one word: tjugofem, trettiotvå."
+words = ["åtta/nl", "nio/nl", "sju/nl", "tio/nl", "fem/nl", "sex/nl", "fyra/nl", "tre/nl", "två/nl"]
+[[unit.15.table]]
+head = ["", "Swedish", "", "Swedish"]
+rows = [["1", "en, ett", "7", "sju"], ["2", "två", "8", "åtta"], ["3", "tre", "9", "nio"],
+        ["4", "fyra", "10", "tio"], ["5", "fem", "11", "elva"], ["6", "sex", "12", "tolv"]]
+[[unit.15.table]]
+head = ["", "Swedish", "", "Swedish"]
+rows = [["13", "tretton", "20", "tjugo"], ["14", "fjorton", "30", "trettio"], ["15", "femton", "40", "fyrtio"],
+        ["16", "sexton", "50", "femtio"], ["17", "sjutton", "100", "hundra"], ["18", "arton", "1000", "tusen"],
+        ["19", "nitton", "0", "noll"]]
+
+[unit.16]
+note = "The adjective (adjektiv) takes -t with ett-words, and -a in the plural and in the definite form."
+[[unit.16.table]]
+head = ["", "en-word", "ett-word", "plural"]
+rows = [["indefinite", "en stor bil", "ett stort hus", "stora bilar"],
+        ["definite", "den stora bilen", "det stora huset", "de stora bilarna"],
+        ["after är", "Bilen är stor.", "Huset är stort.", "Bilarna är stora."]]
+
+[unit.17]
+note = "Demonstratives (demonstrativa pronomen). After den här and den där the noun is definite. After denna, detta and dessa it is indefinite."
+[[unit.17.table]]
+head = ["", "en-word", "ett-word", "plural"]
+rows = [["this, these", "den här bilen", "det här huset", "de här bilarna"],
+        ["that, those", "den där bilen", "det där huset", "de där bilarna"],
+        ["this, these (written style)", "denna bil", "detta hus", "dessa bilar"]]
+
+[unit.18]
+note = "den, det and de are the personal pronouns (personliga pronomen) for things. det is also used without referring to anything: Det regnar. Det är kallt."
+[[unit.18.table]]
+head = ["refers to", "subject", "object", "example"]
+rows = [["an en-word", "den", "den", "Var är boken? Den är här."],
+        ["an ett-word", "det", "det", "Var är huset? Det är där."],
+        ["a plural", "de", "dem", "Var är barnen? De sover."]]
+
+[unit.20]
+note = "Some verbs always end in -s without being passive (deponens). In the present the ending is -s, not -r. Det finns means there is or there are."
+words = ["hoppas/vb", "finnas/vb", "träffas/vb", "minnas/vb", "saknas/vb", "behövas/vb", "kännas/vb"]
+[[unit.20.table]]
+head = ["infinitive", "present", "English", "example"]
+rows = [["finnas", "finns", "exist; there is", "Det finns kaffe."],
+        ["hoppas", "hoppas", "hope", "Jag hoppas det."],
+        ["träffas", "träffas", "meet (each other)", "Vi träffas i morgon."],
+        ["minnas", "minns", "remember", "Jag minns dig."],
+        ["behövas", "behövs", "be needed", "Det behövs mer tid."],
+        ["saknas", "saknas", "be missing", "En person saknas."]]
+
+[unit.21]
+note = "Possessives (possessiva pronomen) agree with the thing owned, not with the owner. In the third person sin, sitt, sina are used when the owner is the subject of the clause. The genitive (genitiv) adds -s to the owner, without an apostrophe: Annas bil, pojkens mamma. The noun that follows is indefinite: min bil, Annas bil."
+[[unit.21.table]]
+head = ["owner", "en-word", "ett-word", "plural"]
+rows = [["jag", "min", "mitt", "mina"], ["du", "din", "ditt", "dina"], ["han", "hans", "hans", "hans"],
+        ["hon", "hennes", "hennes", "hennes"], ["den, det", "dess", "dess", "dess"], ["vi", "vår", "vårt", "våra"],
+        ["ni", "er", "ert", "era"], ["de", "deras", "deras", "deras"]]
+[[unit.21.table]]
+head = ["owner is the subject", "en-word", "ett-word", "plural"]
+rows = [["han, hon, den, det, de", "sin", "sitt", "sina"]]
+[[unit.21.table]]
+head = ["Swedish", "English"]
+rows = [["Han kör sin bil.", "He drives his own car."],
+        ["Han kör hennes bil.", "He drives her car."],
+        ["Han kör hans bil.", "He drives some other man's car."]]
+
+[unit.22]
+note = "First conjugation (första konjugationen). The past (preteritum) adds -de, the supine (supinum) adds -t. The supine follows har or hade: Jag har talat."
+[[unit.22.table]]
+head = ["infinitive", "present", "past", "supine"]
+rows = [["tala", "talar", "talade", "talat"], ["arbeta", "arbetar", "arbetade", "arbetat"], ["fråga", "frågar", "frågade", "frågat"]]
+[[unit.22.table]]
+head = ["common irregular verbs", "present", "past", "supine"]
+rows = [["vara", "är", "var", "varit"], ["ha", "har", "hade", "haft"], ["komma", "kommer", "kom", "kommit"],
+        ["gå", "går", "gick", "gått"], ["få", "får", "fick", "fått"], ["göra", "gör", "gjorde", "gjort"],
+        ["säga", "säger", "sa", "sagt"], ["se", "ser", "såg", "sett"], ["bli", "blir", "blev", "blivit"],
+        ["ta", "tar", "tog", "tagit"]]
+
+[unit.23]
+note = "In a subordinate clause (bisats), after att, om, när, som or eftersom, the adverb comes before the verb."
+[[unit.23.table]]
+head = ["clause", "order", "example"]
+rows = [["main clause", "verb, inte", "Han kommer inte."],
+        ["subordinate clause", "inte, verb", "Hon säger att han inte kommer."],
+        ["subordinate clause", "alltid, verb", "Jag vet att hon alltid läser."],
+        ["subordinate clause", "inte, verb", "Vi stannar hemma om det inte går."]]
+
+[unit.24]
+note = "The perfect (perfekt) is har and the supine; the pluperfect (pluskvamperfekt) is hade and the supine. With a finished time such as i går Swedish uses the past, as English does. inte comes after har: Jag har inte talat."
+words = ["ha/vb"]
+[[unit.24.table]]
+head = ["tense", "form", "example", "English"]
+rows = [["perfect", "har + supine", "Jag har talat med henne.", "I have talked to her."],
+        ["pluperfect", "hade + supine", "Jag hade talat med henne.", "I had talked to her."],
+        ["past", "", "Jag talade med henne i går.", "I talked to her yesterday."]]
+
+[unit.28]
+note = "Words for amounts (mängdord). många and få go with things you can count, mycket and lite with things you cannot."
+words = ["få/av", "många/x", "mycket/x", "lite/x"]
+[[unit.28.table]]
+head = ["", "countable", "uncountable"]
+rows = [["a lot", "många böcker", "mycket kaffe"],
+        ["a little, few", "få böcker", "lite kaffe"],
+        ["more", "fler böcker", "mer kaffe"],
+        ["how much?", "Hur många?", "Hur mycket?"]]
+
+[unit.31]
+note = "The definite plural (bestämd form plural): -na after -or, -ar and -er; -a after -n; -en when the plural has no ending."
+[[unit.31.table]]
+head = ["plural", "the ...", "ending"]
+rows = [["flickor", "flickorna", "-na"], ["bilar", "bilarna", "-na"], ["parker", "parkerna", "-na"],
+        ["äpplen", "äpplena", "-a"], ["hus", "husen", "-en"]]
+[[unit.31.table]]
+head = ["all four forms", "indefinite", "definite"]
+rows = [["singular", "en bok", "boken"], ["plural", "böcker", "böckerna"],
+        ["singular", "ett äpple", "äpplet"], ["plural", "äpplen", "äpplena"]]
+
+[unit.32]
+note = "With an adjective, the definite noun gets an article in front as well as its ending (dubbel bestämning). The adjective ends in -a."
+[[unit.32.table]]
+head = ["", "example", "English"]
+rows = [["en-word", "den stora bilen", "the big car"],
+        ["ett-word", "det stora huset", "the big house"],
+        ["plural", "de stora bilarna", "the big cars"],
+        ["after a possessive: no article, no ending", "min stora bil", "my big car"]]
+
+[unit.33]
+note = "ligga, sitta and stå say where something is. lägga, sätta and ställa say that someone puts it there, and take an object: Boken ligger på bordet. Jag lägger boken på bordet."
+[[unit.33.table]]
+head = ["English", "infinitive", "present", "past", "supine"]
+rows = [["lie", "ligga", "ligger", "låg", "legat"],
+        ["lay, put down", "lägga", "lägger", "lade", "lagt"],
+        ["sit", "sitta", "sitter", "satt", "suttit"],
+        ["set, put", "sätta", "sätter", "satte", "satt"],
+        ["stand", "stå", "står", "stod", "stått"],
+        ["put upright", "ställa", "ställer", "ställde", "ställt"]]
+
+[unit.34]
+note = "Ordinal numbers (ordningstal) do not change form: första gången, den andra dagen."
+[[unit.34.table]]
+head = ["number", "ordinal", "English"]
+rows = [["en, ett", "första", "first"], ["två", "andra", "second"], ["tre", "tredje", "third"], ["fyra", "fjärde", "fourth"],
+        ["fem", "femte", "fifth"], ["sex", "sjätte", "sixth"], ["sju", "sjunde", "seventh"], ["åtta", "åttonde", "eighth"],
+        ["nio", "nionde", "ninth"], ["tio", "tionde", "tenth"]]
+
+[unit.36]
+note = "vilken means which or what (frågande pronomen) and agrees with its noun. vilka alone also means who, of several people: Vilka kommer?"
+[[unit.36.table]]
+head = ["", "form", "example"]
+rows = [["en-word", "vilken", "Vilken bil är din?"],
+        ["ett-word", "vilket", "Vilket hus bor du i?"],
+        ["plural", "vilka", "Vilka böcker läser du?"]]
+
+[unit.37]
+note = "Used alone (indefinita pronomen) they mean somebody, something, nobody, nothing, everything, everybody: Någon ringer. Ingen vet. Alla kommer."
+[[unit.37.table]]
+head = ["", "en-word", "ett-word", "plural"]
+rows = [["some, any", "någon", "något", "några"],
+        ["no, none", "ingen", "inget", "inga"],
+        ["all", "all", "allt", "alla"]]
+
+[unit.38]
+note = "Second conjugation (andra konjugationen): present -er, past -de, or -te after k, p, s and t."
+[[unit.38.table]]
+head = ["past in", "infinitive", "present", "past", "supine"]
+rows = [["-de", "ringa", "ringer", "ringde", "ringt"],
+        ["-de", "stänga", "stänger", "stängde", "stängt"],
+        ["-te", "köpa", "köper", "köpte", "köpt"],
+        ["-te", "läsa", "läser", "läste", "läst"]]
+
+[unit.39]
+note = "Third conjugation (tredje konjugationen): short verbs that end in a stressed vowel. Past -dde, supine -tt."
+[[unit.39.table]]
+head = ["infinitive", "present", "past", "supine"]
+rows = [["bo", "bor", "bodde", "bott"], ["tro", "tror", "trodde", "trott"], ["må", "mår", "mådde", "mått"], ["nå", "når", "nådde", "nått"]]
+
+[unit.40]
+note = "Swedish uses one adverb (adverb) for being in a place and another for moving to it: Jag är här. Kom hit!"
+[[unit.40.table]]
+head = ["where?", "where to?", "where from?"]
+rows = [["här", "hit", "härifrån"], ["där", "dit", "därifrån"], ["hemma", "hem", "hemifrån"], ["ute", "ut", "utifrån"],
+        ["inne", "in", "inifrån"], ["uppe", "upp", "uppifrån"], ["nere", "ner", "nerifrån"], ["borta", "bort", "bortifrån"]]
+
+[unit.41]
+note = "Comparison (komparation): most adjectives add -are and -ast. Than is än: Hon är äldre än jag. Before a definite noun the superlative ends in -e or -a: den största bilen, den billigaste bilen."
+[[unit.41.table]]
+head = ["", "comparative", "superlative"]
+rows = [["stark", "starkare", "starkast"], ["billig", "billigare", "billigast"], ["stor", "större", "störst"],
+        ["ung", "yngre", "yngst"], ["gammal", "äldre", "äldst"], ["bra", "bättre", "bäst"],
+        ["dålig", "sämre", "sämst"], ["liten", "mindre", "minst"], ["intressant", "mer intressant", "mest intressant"]]
+
+[unit.42]
+note = "Adverbs (adverb) are compared like adjectives. Several common ones are irregular."
+[[unit.42.table]]
+head = ["", "comparative", "superlative"]
+rows = [["fort", "fortare", "fortast"], ["ofta", "oftare", "oftast"], ["länge", "längre", "längst"],
+        ["gärna", "hellre", "helst"], ["bra", "bättre", "bäst"], ["mycket", "mer", "mest"],
+        ["lite", "mindre", "minst"], ["nära", "närmare", "närmast"]]
+
+[unit.43]
+note = "Before a noun the adjective (attributivt adjektiv) agrees with it. liten is irregular: en liten bil, ett litet hus, den lilla bilen, små bilar."
+[[unit.43.table]]
+head = ["after", "en-word", "ett-word", "plural"]
+rows = [["en, ett, or nothing", "en ny bil", "ett nytt hus", "nya bilar"],
+        ["den, det, de", "den nya bilen", "det nya huset", "de nya bilarna"],
+        ["min, Annas, denna", "min nya bil", "mitt nya hus", "mina nya bilar"]]
+[[unit.43.table]]
+head = ["colours", "en-word", "ett-word", "plural and definite"]
+rows = [["white", "vit", "vitt", "vita"], ["green", "grön", "grönt", "gröna"], ["brown", "brun", "brunt", "bruna"],
+        ["black", "svart", "svart", "svarta"], ["grey", "grå", "grått", "gråa"], ["red", "röd", "rött", "röda"],
+        ["blue", "blå", "blått", "blåa"], ["pink", "rosa", "rosa", "rosa"]]
+
+[unit.46]
+note = "Reflexive verbs (reflexiva verb) take a pronoun that refers back to the subject. Common ones: sätta sig (sit down), lägga sig (go to bed), känna sig (feel), lära sig (learn), bestämma sig (decide)."
+[[unit.46.table]]
+head = ["subject", "pronoun", "example"]
+rows = [["jag", "mig", "Jag sätter mig."], ["du", "dig", "Du sätter dig."], ["han, hon, den, det", "sig", "Hon sätter sig."],
+        ["vi", "oss", "Vi sätter oss."], ["ni", "er", "Ni sätter er."], ["de", "sig", "De sätter sig."]]
+
+[unit.47]
+note = "skulle is the past of ska and forms the conditional (konditionalis): Om jag hade tid, skulle jag komma. The verb after it stays in the infinitive."
+[[unit.47.table]]
+head = ["form", "meaning", "example"]
+rows = [["skulle", "would; was going to", "Jag skulle vilja ha kaffe."],
+        ["borde", "ought to, should", "Du borde sova."],
+        ["vore", "would be", "Det vore bra."]]
+
+[unit.48]
+note = "The imperative (imperativ). First-conjugation verbs keep the -a of the infinitive; other verbs drop it. Negative: Vänta inte!"
+[[unit.48.table]]
+head = ["infinitive", "imperative", "English"]
+rows = [["vänta", "Vänta!", "Wait!"], ["ringa", "Ring!", "Call!"], ["läsa", "Läs!", "Read!"], ["tro", "Tro mig!", "Believe me!"],
+        ["komma", "Kom!", "Come!"], ["gå", "Gå!", "Go!"], ["vara", "Var snäll!", "Be kind!"]]
+
+[unit.49]
+note = "då points at a moment or a condition; sedan says what comes next, or since when (tidsadverb). In speech sedan is often sen."
+[[unit.49.table]]
+head = ["word", "meaning", "example"]
+rows = [["då", "then, at that time", "Jag var ung då."],
+        ["då", "then, in that case", "Då går vi."],
+        ["sedan", "then, after that", "Först äter vi, sedan går vi."],
+        ["sedan", "since", "Hon bor här sedan maj."],
+        ["för ... sedan", "ago", "för två år sedan"]]
+
+[unit.50]
+note = "före is a preposition (preposition), innan a conjunction (konjunktion). In everyday Swedish innan is also heard before a noun: innan filmen."
+[[unit.50.table]]
+head = ["word", "followed by", "example"]
+rows = [["före", "a noun or pronoun", "Vi äter före filmen."],
+        ["innan", "a clause", "Vi äter innan filmen börjar."],
+        ["efter", "a noun or pronoun", "Vi går hem efter filmen."]]
+
+[unit.51]
+note = "man means one, you, or people in general (indefinit pronomen). It takes the verb like han: Hur säger man det?"
+[[unit.51.table]]
+head = ["", "form", "example"]
+rows = [["subject", "man", "Man vet aldrig."],
+        ["object", "en", "Det gör en glad."],
+        ["possessive", "ens", "ens egna barn"]]
+
+[unit.52]
+note = "Time expressions (tidsadverbial). When one starts the sentence, the verb comes directly after it: I dag arbetar jag."
+words = ["nu/x", "snart/x", "ofta/x", "alltid/x", "aldrig/x", "ibland/x", "i_går/x"]
+[[unit.52.table]]
+head = ["Swedish", "English"]
+rows = [["i dag, i går, i morgon", "today, yesterday, tomorrow"],
+        ["nu, snart", "now, soon"],
+        ["alltid, ofta, ibland, aldrig", "always, often, sometimes, never"],
+        ["på måndag", "on Monday (coming)"],
+        ["i måndags", "last Monday"],
+        ["förra veckan, nästa vecka", "last week, next week"],
+        ["om en timme", "in an hour"],
+        ["för en timme sedan", "an hour ago"],
+        ["i två år", "for two years"]]
+
+[unit.53]
+note = "Nationality adjectives and languages (nationalitetsord) are written with a small letter: Hon är svensk. Han talar svenska."
+words = ["svensk/av", "engelsk/av", "tysk/av", "fransk/av", "språk/nn", "land/nn"]
+[[unit.53.table]]
+head = ["country", "adjective", "person", "language"]
+rows = [["Sverige", "svensk", "en svensk", "svenska"], ["Norge", "norsk", "en norrman", "norska"],
+        ["Danmark", "dansk", "en dansk", "danska"], ["Finland", "finsk", "en finländare", "finska"],
+        ["England", "engelsk", "en engelsman", "engelska"], ["Tyskland", "tysk", "en tysk", "tyska"],
+        ["Frankrike", "fransk", "en fransman", "franska"], ["USA", "amerikansk", "en amerikan", "engelska"]]
+
+[unit.56]
+note = "Prepositions of place (prepositioner). The choice between i and på often has to be learned with the noun: i skolan, på jobbet."
+words = ["vid/x", "hos/x", "under/x", "över/x", "mellan/x", "bakom/x", "framför/x", "bredvid/x"]
+[[unit.56.table]]
+head = ["preposition", "meaning", "example"]
+rows = [["i", "in", "i huset, i Sverige"], ["på", "on; at", "på bordet, på jobbet"], ["vid", "by, at", "vid fönstret"],
+        ["hos", "at someone's place", "hos Anna"], ["under", "under", "under bordet"], ["över", "over, above", "över staden"],
+        ["framför", "in front of", "framför huset"], ["bakom", "behind", "bakom huset"], ["bredvid", "next to", "bredvid mig"],
+        ["mellan", "between", "mellan husen"], ["till", "to", "till Stockholm"], ["från", "from", "från Sverige"]]
+
+[unit.57]
+note = "The adverb (satsadverb) stands after the first verb in a main clause and before it in a subordinate clause."
+[[unit.57.table]]
+head = ["clause", "order", "example"]
+rows = [["main clause", "verb, subject, adverb", "I dag kommer han inte."],
+        ["main clause, two verbs", "first verb, adverb, second verb", "Jag kan inte komma."],
+        ["main clause, perfect", "har, adverb, supine", "Hon har aldrig varit där."],
+        ["subordinate clause", "subject, adverb, verb", "... eftersom han inte kommer."],
+        ["subordinate clause, two verbs", "adverb, first verb", "... att jag inte kan komma."]]
+
+[unit.58]
+note = "Fixed expressions (fasta uttryck) are learned as one unit; the words cannot be translated one by one."
+[[unit.58.table]]
+head = ["expression", "meaning"]
+rows = [["ha rätt", "be right"], ["ha tur", "be lucky"], ["ha råd", "be able to afford"], ["i alla fall", "anyway"],
+        ["för det mesta", "mostly"], ["till slut", "in the end"], ["så klart", "of course"], ["i stället", "instead"]]
+
+[unit.61]
+note = "Strong verbs (starka verb, fjärde konjugationen) change their vowel in the past and take no ending there. The supine ends in -it. A few very common verbs are irregular in other ways."
+[[unit.61.table]]
+head = ["infinitive", "present", "past", "supine"]
+rows = [["skriva", "skriver", "skrev", "skrivit"], ["dricka", "dricker", "drack", "druckit"], ["flyga", "flyger", "flög", "flugit"],
+        ["sova", "sover", "sov", "sovit"], ["äta", "äter", "åt", "ätit"], ["veta", "vet", "visste", "vetat"],
+        ["kunna", "kan", "kunde", "kunnat"], ["vilja", "vill", "ville", "velat"]]
+
+[unit.62]
+note = "Three verbs for English think. tycka gives an opinion, tro a belief one is not sure of, tänka the activity of thinking or an intention."
+[[unit.62.table]]
+head = ["verb", "meaning", "example"]
+rows = [["tycka", "think: an opinion", "Jag tycker att filmen är bra."],
+        ["tro", "think, believe: not sure", "Jag tror att hon kommer."],
+        ["tänka", "think: use one's mind", "Jag tänker på dig."],
+        ["tänka", "intend to", "Jag tänker resa i morgon."],
+        ["tycka om", "like", "Jag tycker om kaffe."]]
+[[unit.62.table]]
+head = ["infinitive", "present", "past", "supine"]
+rows = [["tycka", "tycker", "tyckte", "tyckt"], ["tro", "tror", "trodde", "trott"], ["tänka", "tänker", "tänkte", "tänkt"]]
+
+[unit.63]
+note = "där and dit can open a relative clause after a place (relativa adverb): där for being there, dit for going there."
+[[unit.63.table]]
+head = ["", "example", "English"]
+rows = [["där: place", "huset där jag bor", "the house where I live"],
+        ["dit: direction", "staden dit vi reser", "the town we are travelling to"],
+        ["compare som", "huset som jag bor i", "the house that I live in"]]
+
+[unit.66]
+note = "The past participle (perfekt particip) works as an adjective and agrees with its noun: Dörren är stängd. Fönstret är stängt. It is not the supine, which follows har: Jag har stängt dörren."
+[[unit.66.table]]
+head = ["verb", "en-word", "ett-word", "plural and definite"]
+rows = [["måla", "målad", "målat", "målade"], ["stänga", "stängd", "stängt", "stängda"], ["köpa", "köpt", "köpt", "köpta"],
+        ["sy", "sydd", "sytt", "sydda"], ["skriva", "skriven", "skrivet", "skrivna"]]
+
+[unit.67]
+note = "The s-passive (passiv) adds -s to the verb form. In the present the -r drops, and usually the -e- before it: stänger, stängs. By is av: Dörren stängs av vakten."
+[[unit.67.table]]
+head = ["", "active", "passive"]
+rows = [["present", "Han stänger dörren.", "Dörren stängs."],
+        ["past", "Han stängde dörren.", "Dörren stängdes."],
+        ["perfect", "Han har stängt dörren.", "Dörren har stängts."],
+        ["with bli", "", "Dörren blev stängd."]]
+
+[unit.68]
+note = "The present participle (presens particip) ends in -ande after verbs in -a and in -ende after other vowels. It never changes form. It does not make a progressive: she is running is hon springer."
+[[unit.68.table]]
+head = ["infinitive", "participle", "example"]
+rows = [["sova", "sovande", "en sovande hund"], ["springa", "springande", "Hon kom springande."],
+        ["le", "leende", "ett leende barn"], ["gå", "gående", "en gående"], ["leva", "levande", "levande musik"]]
+
+[unit.71]
+note = "A compound (sammansatt ord) is written as one word. Its last part decides en or ett and the plural: ett sjukhus, en tandläkare. Between the parts there is often an -s-, and a final -a may drop or change."
+[[unit.71.table]]
+head = ["parts", "compound", "English"]
+rows = [["sjuk + hus", "sjukhus", "hospital"], ["tand + läkare", "tandläkare", "dentist"], ["fot + boll", "fotboll", "football"],
+        ["barn + vagn", "barnvagn", "pram"], ["arbete + plats", "arbetsplats", "workplace"],
+        ["skola + bok", "skolbok", "schoolbook"], ["vecka + slut", "veckoslut", "weekend"]]
+
+[unit.72]
+note = "A verb and a stressed particle form one meaning (partikelverb). inte comes between them: Jag tycker inte om det. In the participle the particle goes first: avstängd, igenkänd."
+[[unit.72.table]]
+head = ["verb", "meaning", "example"]
+rows = [["tycka om", "like", "Jag tycker om dig."], ["komma ihåg", "remember", "Kommer du ihåg det?"],
+        ["känna igen", "recognise", "Jag känner igen honom."], ["hålla med", "agree", "Jag håller med dig."],
+        ["stänga av", "turn off", "Stäng av teven!"], ["hälsa på", "visit", "Vi hälsar på mormor."],
+        ["ta med", "bring", "Ta med en vän!"]]

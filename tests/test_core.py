@@ -127,6 +127,21 @@ class Verdicts(unittest.TestCase):
             self.assertEqual((out["a"]["verdict"], errors, len(repeats), repeats[0][2]), ("ok", [], 1, False))
 
 
+class GrammarNotes(unittest.TestCase):
+    def test_examples_cover_each_item_shortest_first(self):
+        by_id = {"a": dict(nw=5, grammar=["rel"], keys=[]), "b": dict(nw=3, grammar=["rel"], keys=[]),
+                 "c": dict(nw=4, grammar=[], keys=["ligga/vb"]), "d": dict(nw=2, grammar=[], keys=[])}
+        final = [dict(id=i, sv=f"{i} x y", en=[i.upper()]) for i in "abcd"]
+        got = finalize.examples(["rel", "ligga/vb"], final, by_id)
+        self.assertEqual([e["sv"][0] for e in got], ["b", "c", "a"])
+
+    def test_every_note_belongs_to_a_unit_and_its_tables_are_regular(self):
+        errors = []
+        notes = finalize.grammar_notes({u["unit"] for u in common.outline()[0]}, errors)
+        self.assertEqual(errors, [])
+        self.assertGreater(len(notes), 40)
+
+
 class Extracting(unittest.TestCase):
     def test_relative_som_and_practised_features(self):
         toks = [("Mannen", "NN", "NN.UTR.SIN.DEF.NOM", "man"), ("som", "HP", "HP.-.-.-", "som"),

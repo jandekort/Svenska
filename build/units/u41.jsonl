@@ -17,8 +17,8 @@
 {"id": "lb:10361fc3-1088075a", "unit": 41, "sv": "Vill du ha lite godis?", "en": ["Do you want some candy?", "Do you want some sweets?", "Would you like some candy?"], "source": "LäSBarT", "targets": ["godis/nn"]}
 {"id": "lb:10898709-105e5978", "unit": 41, "sv": "Varför ska du ha tre läsk?", "en": ["Why do you want three sodas?", "Why should you have three sodas?", "Why do you want three soft drinks?"], "source": "LäSBarT", "targets": ["läsk/nn"]}
 {"id": "8s:03373d4", "unit": 41, "sv": "Hon har ont hela tiden.", "en": ["She is in pain all the time.", "She hurts all the time."], "source": "8 Sidor", "targets": ["ond/av"]}
-{"id": "8s:1638d42", "unit": 41, "sv": "Många tar paus från alkohol.", "en": ["Many take a break from alcohol.", "Many people take a break from alcohol.", "Many are taking a break from alcohol."], "source": "8 Sidor", "targets": ["alkohol/nn"]}
 {"id": "8s:ccde6a5", "unit": 41, "sv": "Många varor kommer med båt.", "en": ["Many goods come by boat.", "Many goods arrive by boat."], "source": "8 Sidor", "targets": ["vara/nn"]}
+{"id": "8s:1638d42", "unit": 41, "sv": "Många tar paus från alkohol.", "en": ["Many take a break from alcohol.", "Many people take a break from alcohol.", "Many are taking a break from alcohol."], "source": "8 Sidor", "targets": ["alkohol/nn"]}
 {"id": "8s:0a91dd4", "unit": 41, "sv": "Nobelpriset är ett svenskt pris.", "en": ["The Nobel Prize is a Swedish prize."], "source": "8 Sidor", "targets": ["nobelpris/nn"]}
 {"id": "8s:06044f9", "unit": 41, "sv": "Det är kris för klimatet.", "en": ["It is a crisis for the climate.", "There is a crisis for the climate."], "source": "8 Sidor", "targets": ["klimat/nn"]}
 {"id": "8s:4c23fab", "unit": 41, "sv": "Det är världens bästa liga.", "en": ["It is the best league in the world.", "It is the world's best league."], "source": "8 Sidor", "targets": ["cmp", "liga/nn"]}
@@ -97,4 +97,4 @@
 {"id": "8s:3e0284b", "unit": 41, "sv": "Det finns många olika sorters äpplen.", "en": ["There are many different kinds of apples.", "There are many different sorts of apples.", "There are many different types of apples."], "source": "8 Sidor", "targets": ["äpple/nn"]}
 {"id": "8s:851a495", "unit": 41, "sv": "Folk köper mer godis och läsk.", "en": ["People buy more candy and soda.", "People are buying more sweets and soft drinks."], "source": "8 Sidor", "targets": ["cmp", "godis/nn", "läsk/nn", "mer/x"]}
 {"id": "lb:32c5b9ed6-32809fe0b", "unit": 41, "sv": "Värst är det för ungdomar.", "en": ["It is worst for young people.", "It is worst for youths."], "source": "LäSBarT", "targets": ["cmp", "ond/av"]}
-{"id": "8s:7b90a23", "unit": 41, "sv": "På resor köper många alkohol.", "en": ["On trips, many people buy alcohol.", "Many buy alcohol on trips."], "source": "8 Sidor", "targets": ["alkohol/nn"]}
+{"id": "lb:8a6b27262-8afc6a8dd", "unit": 41, "sv": "Det blev lättare för länderna att sälja varor till varandra.", "en": ["It became easier for the countries to sell goods to each other.", "It became easier for the countries to sell goods to one another."], "source": "LäSBarT", "targets": ["cmp", "vara/nn"]}

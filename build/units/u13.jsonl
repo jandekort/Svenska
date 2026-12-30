@@ -15,11 +15,11 @@
 {"id": "lb:2a334b05-2a29e553", "unit": 13, "sv": "Klockan är bara halv sju.", "en": ["It is only half past six.", "It is only six thirty."], "source": "LäSBarT", "targets": ["advpos", "sju/nl"]}
 {"id": "lb:b1c31e67d-b198f0442", "unit": 13, "sv": "Han är här inne.", "en": ["He is in here."], "source": "LäSBarT", "targets": ["inne/x"]}
 {"id": "8s:0ab1d35", "unit": 13, "sv": "Många vill bada.", "en": ["Many want to swim.", "Many people want to swim.", "Many want to go swimming."], "source": "8 Sidor", "targets": ["bada/vb"]}
-{"id": "lb:32fe5735e-32bc545a8", "unit": 13, "sv": "Det är emot lagen.", "en": ["It is against the law.", "That is against the law."], "source": "LäSBarT", "targets": ["emot/x"]}
 {"id": "lb:10c15d17-10e8b06e", "unit": 13, "sv": "Vem bor var?", "en": ["Who lives where?"], "source": "LäSBarT", "targets": ["bo/vb"]}
 {"id": "lb:2ab87980-2a7e4730", "unit": 13, "sv": "Danne kanske har rätt.", "en": ["Danne may be right.", "Maybe Danne is right.", "Perhaps Danne is right."], "source": "LäSBarT", "targets": ["rätt/nn"]}
 {"id": "8s:cce7ef6", "unit": 13, "sv": "Ungefär tio människor saknas.", "en": ["About ten people are missing.", "Approximately ten people are missing."], "source": "8 Sidor", "targets": ["ungefär/x"]}
 {"id": "8s:0acda5e", "unit": 13, "sv": "Vi måste vinna.", "en": ["We must win.", "We have to win."], "source": "8 Sidor", "targets": ["vinna/vb"]}
+{"id": "lb:32fe5735e-32bc545a8", "unit": 13, "sv": "Det är emot lagen.", "en": ["It is against the law.", "That is against the law."], "source": "LäSBarT", "targets": ["emot/x"]}
 {"id": "8s:9626e82", "unit": 13, "sv": "Det är kris.", "en": ["There is a crisis.", "It is a crisis."], "source": "8 Sidor", "targets": ["kris/nn"]}
 {"id": "8s:7b04ca6", "unit": 13, "sv": "Allt fler saknar jobb.", "en": ["More and more people lack a job.", "More and more people are without a job."], "source": "8 Sidor", "targets": ["allt/x"]}
 {"id": "lb:b1f8d1710-b12c80fb9", "unit": 13, "sv": "Vad ska farfar göra nu?", "en": ["What is Grandpa going to do now?", "What will Grandpa do now?", "What is Grandfather going to do now?"], "source": "LäSBarT", "targets": ["farfar/nn"]}
@@ -67,9 +67,9 @@
 {"id": "lb:100660d1-1051a9d5", "unit": 13, "sv": "Maja är inte ensam här inne.", "en": ["Maja is not alone in here."], "source": "LäSBarT", "targets": ["advpos", "inne/x"]}
 {"id": "lb:10b08009-103bce3b", "unit": 13, "sv": "Han känner alltså någon som känner mig.", "en": ["So he knows someone who knows me.", "So he knows somebody who knows me."], "source": "LäSBarT", "targets": ["alltså/x"]}
 {"id": "lb:101fbb1c-106d9101", "unit": 13, "sv": "När ska vi bada?", "en": ["When shall we swim?", "When are we going to swim?", "When are we going swimming?"], "source": "LäSBarT", "targets": ["bada/vb"]}
-{"id": "lb:b18e222b9-b165919c0", "unit": 13, "sv": "Det finns ingenting att se fram emot.", "en": ["There is nothing to look forward to."], "source": "LäSBarT", "targets": ["emot/x"]}
 {"id": "8s:16de0a2", "unit": 13, "sv": "Han är arg.", "en": ["He is angry."], "source": "8 Sidor", "targets": ["arg/av"]}
 {"id": "8s:cc4d830", "unit": 13, "sv": "Vi vill vinna.", "en": ["We want to win."], "source": "8 Sidor", "targets": ["vinna/vb"]}
+{"id": "lb:b18e222b9-b165919c0", "unit": 13, "sv": "Det finns ingenting att se fram emot.", "en": ["There is nothing to look forward to."], "source": "LäSBarT", "targets": ["emot/x"]}
 {"id": "8s:47003b8", "unit": 13, "sv": "Krisen är inte slut.", "en": ["The crisis is not over.", "The crisis has not ended."], "source": "8 Sidor", "targets": ["advpos", "kris/nn"]}
 {"id": "lb:b1d764063-b1d8b7fef", "unit": 13, "sv": "Jag undrar bara varför farfar alltid är så arg.", "en": ["I just wonder why Grandpa is always so angry.", "I am just wondering why Grandpa is always so angry."], "source": "LäSBarT", "targets": ["advpos", "arg/av", "farfar/nn"]}
 {"id": "8s:f9f10b3", "unit": 13, "sv": "Mannen jobbar som advokat.", "en": ["The man works as a lawyer.", "The man is working as a lawyer."], "source": "8 Sidor", "targets": ["advokat/nn"]}

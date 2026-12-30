@@ -19,8 +19,8 @@
 {"id": "lb:2aca863a-2ab7a7f5", "unit": 12, "sv": "Är det möjligt?", "en": ["Is it possible?", "Is that possible?"], "source": "LäSBarT", "targets": ["möjlig/av"]}
 {"id": "lb:2a26e907-2ac1821c", "unit": 12, "sv": "Vi kommer tillbaka, lovar morfar.", "en": ["We are coming back, Grandpa promises.", "We will come back, Grandpa promises.", "We are coming back, Grandfather promises."], "source": "LäSBarT", "targets": ["morfar/nn"]}
 {"id": "8s:4cde5f5", "unit": 12, "sv": "Flera hela familjer saknas.", "en": ["Several whole families are missing.", "Several entire families are missing."], "source": "8 Sidor", "targets": ["familj/nn", "saknas/vb"]}
-{"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "en": ["It cannot be sold.", "It is not possible to sell it."], "source": "8 Sidor", "targets": ["sälja/vb"]}
 {"id": "8s:7b3fea4", "unit": 12, "sv": "De är trötta.", "en": ["They are tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "en": ["It cannot be sold.", "It is not possible to sell it."], "source": "8 Sidor", "targets": ["sälja/vb"]}
 {"id": "8s:cca6f26", "unit": 12, "sv": "Pojken heter Dante.", "en": ["The boy is called Dante.", "The boy is named Dante.", "The boy's name is Dante."], "source": "8 Sidor", "targets": ["pojke/nn"]}
 {"id": "8s:0af26bc", "unit": 12, "sv": "Flickan kommer från Ohio.", "en": ["The girl comes from Ohio.", "The girl is from Ohio."], "source": "8 Sidor", "targets": ["flicka/nn"]}
 {"id": "8s:cc15878", "unit": 12, "sv": "Läkaren är från Spanien.", "en": ["The doctor is from Spain."], "source": "8 Sidor", "targets": ["läkare/nn"]}

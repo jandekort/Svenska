@@ -1,7 +1,7 @@
 {"id": "lb:2a351737-2a163e53", "unit": 12, "sv": "Det vill morfar gärna.", "source": "LäSBarT", "nw": 4, "targets": ["morfar/nn"], "keys": ["den/x", "gärna/x", "morfar/nn", "vilja/vb"], "grammar": ["advpos", "compound", "pron3"]}
 {"id": "8s:064e543", "unit": 12, "sv": "Familjen heter Knyckertz.", "source": "8 Sidor", "nw": 3, "targets": ["familj/nn"], "keys": ["familj/nn", "heta/vb"], "grammar": ["def"]}
-{"id": "8s:729fd1f", "unit": 12, "sv": "Ford vill sälja Volvo.", "source": "8 Sidor", "nw": 4, "targets": ["sälja/vb"], "keys": ["sälja/vb", "vilja/vb"], "grammar": ["inf"]}
 {"id": "lb:2a1f1c32-2a51dd98", "unit": 12, "sv": "Mamma låter trött.", "source": "LäSBarT", "nw": 3, "targets": ["trött/av"], "keys": ["låta/vb", "mamma/nn", "trött/av"], "grammar": []}
+{"id": "8s:729fd1f", "unit": 12, "sv": "Ford vill sälja Volvo.", "source": "8 Sidor", "nw": 4, "targets": ["sälja/vb"], "keys": ["sälja/vb", "vilja/vb"], "grammar": ["inf"]}
 {"id": "8s:8501357", "unit": 12, "sv": "Folk är lediga.", "source": "8 Sidor", "nw": 3, "targets": ["ledig/av"], "keys": ["folk/nn", "ledig/av", "vara/vb"], "grammar": ["plur"]}
 {"id": "8s:96e9544", "unit": 12, "sv": "Hon hjälper pojken.", "source": "8 Sidor", "nw": 3, "targets": ["pojke/nn"], "keys": ["hjälpa/vb", "hon/x", "pojke/nn"], "grammar": ["def"]}
 {"id": "8s:f97df9d", "unit": 12, "sv": "Mannen känner flickan.", "source": "8 Sidor", "nw": 3, "targets": ["flicka/nn"], "keys": ["flicka/nn", "känna/vb", "man/nn"], "grammar": ["compound", "def"]}
@@ -28,8 +28,8 @@
 {"id": "lb:2aca863a-2ab7a7f5", "unit": 12, "sv": "Är det möjligt?", "source": "LäSBarT", "nw": 3, "targets": ["möjlig/av"], "keys": ["den/x", "möjlig/av", "vara/vb"], "grammar": ["pron3", "question"]}
 {"id": "lb:2a26e907-2ac1821c", "unit": 12, "sv": "Vi kommer tillbaka, lovar morfar.", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["komma/vb", "lova/vb", "morfar/nn", "tillbaka/x", "vi/x"], "grammar": ["compound", "partverb"]}
 {"id": "8s:4cde5f5", "unit": 12, "sv": "Flera hela familjer saknas.", "source": "8 Sidor", "nw": 4, "targets": ["familj/nn", "saknas/vb"], "keys": ["familj/nn", "flera/x", "hel/av", "saknas/vb"], "grammar": ["attr", "plur"]}
-{"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["att/x", "den/x", "gå/vb", "inte/x", "sälja/vb"], "grammar": ["advpos", "inf", "pron3"]}
 {"id": "8s:7b3fea4", "unit": 12, "sv": "De är trötta.", "source": "8 Sidor", "nw": 3, "targets": ["trött/av"], "keys": ["de/x", "trött/av", "vara/vb"], "grammar": ["pron3"]}
+{"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["att/x", "den/x", "gå/vb", "inte/x", "sälja/vb"], "grammar": ["advpos", "inf", "pron3"]}
 {"id": "lb:b100b5593-b1f0dd1dd", "unit": 12, "sv": "Om jag får ledigt.", "source": "LäSBarT", "nw": 4, "targets": ["ledig/av"], "keys": ["få/vb", "jag/x", "ledig/av", "om/x"], "grammar": []}
 {"id": "8s:cca6f26", "unit": 12, "sv": "Pojken heter Dante.", "source": "8 Sidor", "nw": 3, "targets": ["pojke/nn"], "keys": ["heta/vb", "pojke/nn"], "grammar": ["def"]}
 {"id": "8s:0af26bc", "unit": 12, "sv": "Flickan kommer från Ohio.", "source": "8 Sidor", "nw": 4, "targets": ["flicka/nn"], "keys": ["flicka/nn", "från/x", "komma/vb"], "grammar": ["def"]}
@@ -55,8 +55,8 @@
 {"id": "lb:b109fb5f0-b105037a0", "unit": 12, "sv": "Det är möjligt.", "source": "LäSBarT", "nw": 3, "targets": ["möjlig/av"], "keys": ["den/x", "möjlig/av", "vara/vb"], "grammar": ["pron3"]}
 {"id": "lb:2a892cc5-2ad371a5", "unit": 12, "sv": "Morfar vad han måste undra!", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["han/x", "morfar/nn", "måste/vb", "undra/vb", "vad/x"], "grammar": ["compound", "inf"]}
 {"id": "8s:7b8c663", "unit": 12, "sv": "Det är Familjen Knyckertz.", "source": "8 Sidor", "nw": 4, "targets": ["familj/nn"], "keys": ["den/x", "familj/nn", "vara/vb"], "grammar": ["def", "pron3"]}
-{"id": "8s:3ec351b", "unit": 12, "sv": "Nu ska Vattenfall sälja dem.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["de/x", "nu/x", "skola/vb", "sälja/vb"], "grammar": ["inf", "objpron", "pron3"]}
 {"id": "lb:2afcfa66-2a03d5ed", "unit": 12, "sv": "Är du trött?", "source": "LäSBarT", "nw": 3, "targets": ["trött/av"], "keys": ["du/x", "trött/av", "vara/vb"], "grammar": ["question"]}
+{"id": "8s:3ec351b", "unit": 12, "sv": "Nu ska Vattenfall sälja dem.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["de/x", "nu/x", "skola/vb", "sälja/vb"], "grammar": ["inf", "objpron", "pron3"]}
 {"id": "8s:06fe3bd", "unit": 12, "sv": "Många människor är lediga.", "source": "8 Sidor", "nw": 4, "targets": ["ledig/av"], "keys": ["ledig/av", "människa/nn", "många/x", "vara/vb"], "grammar": ["attr", "plur"]}
 {"id": "8s:0a0a82b", "unit": 12, "sv": "Skolan är för pojkar.", "source": "8 Sidor", "nw": 4, "targets": ["pojke/nn"], "keys": ["för/x", "pojke/nn", "skola/nn", "vara/vb"], "grammar": ["compound", "def", "plur"]}
 {"id": "lb:b1b00a761-b15593721", "unit": 12, "sv": "Efter honom kommer en flicka.", "source": "LäSBarT", "nw": 5, "targets": ["flicka/nn"], "keys": ["efter/x", "en/x", "flicka/nn", "han/x", "komma/vb"], "grammar": ["objpron"]}
@@ -81,8 +81,8 @@
 {"id": "8s:85c93c9", "unit": 12, "sv": "Allt är möjligt!", "source": "8 Sidor", "nw": 3, "targets": ["möjlig/av"], "keys": ["all/x", "möjlig/av", "vara/vb"], "grammar": []}
 {"id": "lb:2aa1abf9-2a87e47b", "unit": 12, "sv": "Det tror inte morfar heller.", "source": "LäSBarT", "nw": 5, "targets": ["morfar/nn"], "keys": ["den/x", "heller/x", "inte/x", "morfar/nn", "tro/vb"], "grammar": ["advpos", "compound", "pron3"]}
 {"id": "lb:8a3cf0bab-8aa994ab9", "unit": 12, "sv": "Familjen Gunnarsson är en sådan familj.", "source": "LäSBarT", "nw": 6, "targets": ["familj/nn"], "keys": ["en/x", "familj/nn", "sån/x", "vara/vb"], "grammar": ["attr", "def"]}
-{"id": "8s:7b7f7e6", "unit": 12, "sv": "De vill ofta sälja något.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["de/x", "någon/x", "ofta/x", "sälja/vb", "vilja/vb"], "grammar": ["advpos", "inf", "pron3"]}
 {"id": "lb:1033bd7e-100344fb", "unit": 12, "sv": "Är trött.", "source": "LäSBarT", "nw": 2, "targets": ["trött/av"], "keys": ["trött/av", "vara/vb"], "grammar": []}
+{"id": "8s:7b7f7e6", "unit": 12, "sv": "De vill ofta sälja något.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["de/x", "någon/x", "ofta/x", "sälja/vb", "vilja/vb"], "grammar": ["advpos", "inf", "pron3"]}
 {"id": "8s:7e6956e", "unit": 12, "sv": "Många ska vara lediga.", "source": "8 Sidor", "nw": 4, "targets": ["ledig/av"], "keys": ["ledig/av", "mången/x", "skola/vb", "vara/vb"], "grammar": ["inf"]}
 {"id": "8s:0aa2355", "unit": 12, "sv": "Pojken är två år.", "source": "8 Sidor", "nw": 4, "targets": ["pojke/nn"], "keys": ["pojke/nn", "två/nl", "vara/vb", "år/nn"], "grammar": ["def", "plur"]}
 {"id": "lb:32255ed98-32c517f98", "unit": 12, "sv": "Flickan är bara fyra år gammal.", "source": "LäSBarT", "nw": 6, "targets": ["flicka/nn"], "keys": ["bara/x", "flicka/nn", "fyra/nl", "gammal/av", "vara/vb", "år/nn"], "grammar": ["advpos", "def", "plur"]}
@@ -106,8 +106,8 @@
 {"id": "lb:b1e22d7f1-b1e00753b", "unit": 12, "sv": "Det är inte möjligt.", "source": "LäSBarT", "nw": 4, "targets": ["möjlig/av"], "keys": ["den/x", "inte/x", "möjlig/av", "vara/vb"], "grammar": ["advpos", "pron3"]}
 {"id": "lb:b1461987a-b1d42ae0c", "unit": 12, "sv": "Jag ska säga till morfar också.", "source": "LäSBarT", "nw": 6, "targets": ["morfar/nn"], "keys": ["jag/x", "morfar/nn", "också/x", "skola/vb", "säga/vb", "till/x"], "grammar": ["compound", "inf"]}
 {"id": "lb:2a76b6d2-2a8f0b8d", "unit": 12, "sv": "Vad ska du med en familj till?", "source": "LäSBarT", "nw": 7, "targets": ["familj/nn"], "keys": ["du/x", "en/x", "familj/nn", "med/x", "skola/vb", "till/x", "vad/x"], "grammar": ["question"]}
-{"id": "8s:85e50bd", "unit": 12, "sv": "Nu ska laget sälja honom.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["han/x", "lag/nn", "nu/x", "skola/vb", "sälja/vb"], "grammar": ["def", "inf", "objpron"]}
 {"id": "8s:85118f0", "unit": 12, "sv": "Folk är trötta.", "source": "8 Sidor", "nw": 3, "targets": ["trött/av"], "keys": ["folk/nn", "trött/av", "vara/vb"], "grammar": ["plur"]}
+{"id": "8s:85e50bd", "unit": 12, "sv": "Nu ska laget sälja honom.", "source": "8 Sidor", "nw": 5, "targets": ["sälja/vb"], "keys": ["han/x", "lag/nn", "nu/x", "skola/vb", "sälja/vb"], "grammar": ["def", "inf", "objpron"]}
 {"id": "8s:db23106", "unit": 12, "sv": "Många är lediga då.", "source": "8 Sidor", "nw": 4, "targets": ["ledig/av"], "keys": ["då/x", "ledig/av", "mången/x", "vara/vb"], "grammar": []}
 {"id": "8s:0ab2f53", "unit": 12, "sv": "Pojken är tre år.", "source": "8 Sidor", "nw": 4, "targets": ["pojke/nn"], "keys": ["pojke/nn", "tre/nl", "vara/vb", "år/nn"], "grammar": ["def", "plur"]}
 {"id": "8s:8534d09", "unit": 12, "sv": "Flickan är lika gammal.", "source": "8 Sidor", "nw": 4, "targets": ["flicka/nn"], "keys": ["flicka/nn", "gammal/av", "lika/x", "vara/vb"], "grammar": ["def"]}

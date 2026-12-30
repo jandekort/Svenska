@@ -42,6 +42,16 @@
     background: var(--tile); color: var(--ink); }
   textarea { display: block; resize: none; overflow: hidden; line-height: 1.4; font-size: max(1em, 16px); }
   textarea[readonly] { opacity: 0.65; }
+  dialog { width: min(640px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; padding: 20px;
+    border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); }
+  dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+  dialog h2 { font-size: 1.1rem; margin: 0 0 8px; padding-right: 70px; }
+  dialog .close { position: absolute; top: 14px; right: 14px; padding: 6px 12px; }
+  dialog .scroll { overflow-x: auto; }
+  dialog table { margin-top: 14px; }
+  dialog th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; }
+  dialog td { font-weight: 600; } dialog td:first-child { font-weight: 400; }
+  dialog .ex { margin: 6px 0 0; } dialog .ex span { display: block; color: var(--muted); font-size: 0.9rem; }
   select { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--tile); color: var(--ink); }
   .fb { border-radius: 12px; padding: 12px 14px; margin-top: 16px; }
   .fb.good { background: var(--good-bg); color: var(--good); }
@@ -72,7 +82,11 @@
   .unit .side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
   .chip { display: inline-block; font-size: 0.75rem; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin: 6px 4px 0 0; color: var(--muted); }
   .chip.g { border-color: var(--accent); color: var(--accent); }
+  .chip.new { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
   .chapter .chip.g { border-color: var(--ct); color: var(--ct); }
+  .chapter .chip.new { border-color: var(--c); background: var(--c); color: #fff; }
+  .key { display: grid; grid-template-columns: max-content max-content 1fr; gap: 4px 8px; align-items: center; margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
+  .key .chip { margin: 0; justify-self: start; }
   .count { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
   .best { color: var(--good); font-size: 0.8rem; white-space: nowrap; }
   .meter { height: 6px; background: var(--slot); border-radius: 99px; overflow: hidden; margin-top: 12px; }
@@ -113,6 +127,10 @@
       <span class="muted" id="totals"></span>
     </div>
     <p class="muted" id="hint">Swedish for English speakers, in 16 chapters and 80 units. Open a unit to see its words and sentences and to practise.</p>
+    <div class="key">
+      <span class="chip new">new grammar</span><span>=</span><span>grammar that first appears in this unit</span>
+      <span class="chip g">grammar</span><span>=</span><span>topic explained in this unit, often practised too</span>
+    </div>
     <div id="chapters"></div>
   </section>
 
@@ -139,7 +157,8 @@
         <div class="row" style="margin-top:10px">
           <label title="When off, a Swedish answer that is right except for å, ä, ö counts as correct and the right spelling is shown."><input type="checkbox" id="strict"> Strict about å, ä, ö</label>
         </div>
-        <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button></div>
+        <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button>
+          <button type="button" id="ugrammar" title="Show the grammar note of this unit" hidden>Grammar</button></div>
       </div>
       <h3>New words</h3>
       <div class="words" id="uwords"></div>
@@ -167,7 +186,8 @@
       </div>
       <div id="fb" class="fb" role="status" hidden></div>
       <div class="foot">
-        <button id="flag" title="Mark this sentence as a problem">Flag sentence</button>
+        <span class="row"><button id="flag" title="Mark this sentence as a problem">Flag sentence</button>
+          <button type="button" id="pgrammar" title="Show the grammar note of this unit" hidden>Grammar</button></span>
         <button class="primary" id="go">Check</button>
       </div>
       <div id="flagbox" hidden>
@@ -222,7 +242,16 @@
     </div>
   </section>
 
-  <footer>
+  <dialog id="gram" aria-labelledby="gramtitle">
+  <button type="button" class="close" id="gramclose">Close</button>
+  <h2 id="gramtitle"></h2>
+  <p id="gramnote"></p>
+  <div id="gramtables"></div>
+  <h3 id="gramexhead">From this unit</h3>
+  <div id="gramex"></div>
+</dialog>
+
+<footer>
     Swedish sentences from the LäSBarT and 8 Sidor corpora, Språkbanken Text, University of Gothenburg,
     <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. English translations added.
     <a href="#credits" id="tocredits">Sources and licences</a>
@@ -299,7 +328,8 @@ function showOutline() {
     const left = el("div");
     const name = el("div", "name"); name.appendChild(el("small", "", "Unit " + u.unit)); name.appendChild(document.createTextNode(u.focus));
     left.appendChild(name);
-    for (const g of u.opens) left.appendChild(el("span", "chip g", GRAMMAR[g] || g));
+    if (u.opens.length) left.appendChild(el("span", "chip new", "new grammar"));
+    else if (u.grammar) left.appendChild(el("span", "chip g", "grammar"));
     const side = el("div", "side");
     side.appendChild(el("span", "count", n ? `${n} sentences` : "planned"));
     if (res[u.unit]) side.appendChild(el("span", "best", "best " + res[u.unit].best));
@@ -309,6 +339,30 @@ function showOutline() {
   }
 }
 
+// The grammar note of a unit (config/grammar.toml), with examples from the unit's own sentences.
+function showGrammar() {
+  const u = unit(unitNo), g = u && u.grammar;
+  if (!g) return;
+  $("gramtitle").textContent = u.focus;
+  $("gramnote").textContent = g.note || ""; $("gramnote").hidden = !g.note;
+  const box = $("gramtables"); box.innerHTML = "";
+  for (const t of g.tables) {
+    const wrap = el("div", "scroll"), table = el("table"), head = el("tr");
+    t.head.forEach(h => head.appendChild(el("th", "", h))); table.appendChild(head);
+    for (const r of t.rows) { const tr = el("tr"); r.forEach(c => tr.appendChild(el("td", "", c))); table.appendChild(tr); }
+    wrap.appendChild(table); box.appendChild(wrap);
+  }
+  const ex = $("gramex"); ex.innerHTML = "";
+  for (const e of g.examples) { const p = el("p", "ex", e.sv); p.lang = "sv"; p.appendChild(el("span", "", e.en)); ex.appendChild(p); }
+  $("gramexhead").hidden = !g.examples.length;
+  $("gram").showModal(); $("gram").scrollTop = 0;
+}
+$("ugrammar").addEventListener("click", showGrammar);
+$("pgrammar").addEventListener("click", showGrammar);
+$("gramclose").addEventListener("click", () => $("gram").close());
+$("gram").addEventListener("click", e => { if (e.target === $("gram")) $("gram").close(); });       // a click outside closes it
+$("gram").addEventListener("close", () => { if (!$("practice").hidden && !$("typing").hidden && !$("answer").readOnly) $("answer").focus(); });
+
 function showUnit(no) {
   const u = unit(no), C = window.COURSE, r = results()[no];
   unitNo = no;
@@ -316,7 +370,9 @@ function showUnit(no) {
   $("uchapter").textContent = `Chapter ${u.chapter} · ${u.title}`;
   const h = $("utitle"); h.innerHTML = ""; h.appendChild(el("small", "", "Unit " + u.unit)); h.appendChild(document.createTextNode(u.focus));
   const chips = $("uchips"); chips.innerHTML = "";
-  for (const g of u.opens) chips.appendChild(el("span", "chip g", "new grammar: " + (GRAMMAR[g] || g)));
+  for (const g of u.opens) chips.appendChild(el("span", "chip new", "new grammar: " + (GRAMMAR[g] || g)));
+  if (!u.opens.length && u.grammar) chips.appendChild(el("span", "chip g", "grammar"));
+  $("ugrammar").hidden = !u.grammar;
   $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = Math.min(100, 100 * n / C.target) + "%";
   $("ustate").textContent = n ? `${n} sentences` + (r ? ` · practised ${r.runs} time${r.runs === 1 ? "" : "s"}, last ${r.last}, best ${r.best}` : " · not practised yet")
                               : "The sentences of this unit have not been selected yet. Its words are planned:";
@@ -342,6 +398,7 @@ function startPractice(no) {
   queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length], tries: 0 }));
   asked = queue.length; pos = 0; right = 0; slips = 0; missed = []; flags = [];
   $("where").textContent = `Unit ${no} · ${u.focus}`;
+  $("pgrammar").hidden = !u.grammar;
   $("done").hidden = true; $("quiz").hidden = false;
   show();
 }
