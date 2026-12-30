@@ -1,100 +1,82 @@
-{"id": "lb:1050cddb-10cab5f0", "unit": 21, "sv": "Jag tittar mot huset.", "en": ["I look toward the house.", "I am looking toward the house.", "I look towards the house."], "source": "LäSBarT", "targets": ["hus/nn"]}
-{"id": "8s:062ae4f", "unit": 21, "sv": "Nu är huset färdigt.", "en": ["Now the house is finished.", "The house is finished now.", "Now the house is ready."], "source": "8 Sidor", "targets": ["hus/nn"]}
-{"id": "8s:13c16e1", "unit": 21, "sv": "Här är vårt hus.", "en": ["Here is our house."], "source": "8 Sidor", "targets": ["hus/nn", "poss"]}
-{"id": "lb:101559e7-10552943", "unit": 21, "sv": "Där är fullt med barn.", "en": ["It is full of children there.", "There are lots of children there."], "source": "LäSBarT", "targets": ["full/av"]}
+{"id": "lb:107a16b4-10163695", "unit": 21, "sv": "Ni måste öppna!", "en": ["You must open!", "You have to open!", "You must open up!"], "source": "LäSBarT", "targets": ["öppna/vb"]}
 {"id": "lb:2ab5089a-2a586bc0", "unit": 21, "sv": "Det är också tomt.", "en": ["It is also empty.", "It is empty too."], "source": "LäSBarT", "targets": ["tom/av"]}
-{"id": "lb:b14cfc888-b1d941617", "unit": 21, "sv": "Det kanske är tomt!", "en": ["Maybe it is empty!", "Perhaps it is empty!"], "source": "LäSBarT", "targets": ["tom/av"]}
-{"id": "lb:10c56955-10d3540a", "unit": 21, "sv": "Den är tom.", "en": ["It is empty."], "source": "LäSBarT", "targets": ["tom/av"]}
-{"id": "lb:2a20588d-2ab251e1", "unit": 21, "sv": "Alla tittar ut genom fönstret.", "en": ["Everyone looks out through the window.", "Everyone is looking out through the window.", "Everybody looks out through the window."], "source": "LäSBarT", "targets": ["fönster/nn"]}
-{"id": "lb:2ab0481f-2a7eb742", "unit": 21, "sv": "De går fram till fönstret.", "en": ["They walk up to the window.", "They go up to the window.", "They are walking up to the window."], "source": "LäSBarT", "targets": ["fönster/nn"]}
-{"id": "lb:2acafdf3-2a924d2c", "unit": 21, "sv": "Hon öppnar fönstret.", "en": ["She opens the window.", "She is opening the window."], "source": "LäSBarT", "targets": ["fönster/nn"]}
 {"id": "lb:10884060-10f12a24", "unit": 21, "sv": "Pappa lägger ner tidningen.", "en": ["Dad puts down the newspaper.", "Dad puts the newspaper down.", "Dad is putting down the newspaper."], "source": "LäSBarT", "targets": ["tidning/nn"]}
-{"id": "8s:883efd9", "unit": 21, "sv": "Tidningen ska spara pengar.", "en": ["The newspaper is going to save money.", "The newspaper will save money."], "source": "8 Sidor", "targets": ["tidning/nn"]}
-{"id": "8s:96a7b05", "unit": 21, "sv": "Vårt lag jobbar hårt.", "en": ["Our team works hard.", "Our team is working hard."], "source": "8 Sidor", "targets": ["hård/av", "poss"]}
-{"id": "lb:b13078cd5-b1f556c3b", "unit": 21, "sv": "Det är ett hårt arbete.", "en": ["It is hard work.", "It is a hard job."], "source": "LäSBarT", "targets": ["hård/av"]}
-{"id": "8s:4cfe878", "unit": 21, "sv": "Ibland måste man vara hård.", "en": ["Sometimes you have to be hard.", "Sometimes one must be hard.", "Sometimes you have to be tough."], "source": "8 Sidor", "targets": ["hård/av"]}
-{"id": "8s:7ee34f1", "unit": 21, "sv": "Han jobbar med datorer.", "en": ["He works with computers.", "He is working with computers."], "source": "8 Sidor", "targets": ["dator/nn"]}
-{"id": "8s:03cd637", "unit": 21, "sv": "Vi använder datorer till mycket.", "en": ["We use computers for a lot.", "We use computers for many things."], "source": "8 Sidor", "targets": ["dator/nn"]}
-{"id": "lb:b10953b55-b118e065f", "unit": 21, "sv": "Dörren brukar stå öppen.", "en": ["The door usually stands open.", "The door is usually open."], "source": "LäSBarT", "targets": ["dörr/nn"]}
-{"id": "lb:b12d70a0f-b189c8ab0", "unit": 21, "sv": "Där finns tre dörrar.", "en": ["There are three doors there."], "source": "LäSBarT", "targets": ["dörr/nn"]}
-{"id": "lb:2a3de2fd-2a28ed8a", "unit": 21, "sv": "Hon öppnar dörren.", "en": ["She opens the door.", "She is opening the door."], "source": "LäSBarT", "targets": ["dörr/nn"]}
 {"id": "8s:0ab8494", "unit": 21, "sv": "Mamman stänger av filmen.", "en": ["The mother turns off the film.", "The mother turns off the movie.", "The mom turns the film off."], "source": "8 Sidor", "targets": ["stänga/vb"]}
-{"id": "8s:85d5a7f", "unit": 21, "sv": "Några restauranger ska stänga.", "en": ["Some restaurants are going to close.", "Some restaurants will close."], "source": "8 Sidor", "targets": ["stänga/vb"]}
-{"id": "8s:f0e3f90", "unit": 21, "sv": "Företaget kommer att stänga.", "en": ["The company is going to close.", "The company will close."], "source": "8 Sidor", "targets": ["stänga/vb"]}
-{"id": "8s:0a11902", "unit": 21, "sv": "De har ett program på tv.", "en": ["They have a programme on TV.", "They have a program on TV.", "They have a show on TV."], "source": "8 Sidor", "targets": ["tv/nn"]}
-{"id": "8s:0a7d997", "unit": 21, "sv": "Arbetet handlar om att göra tv.", "en": ["The work is about making TV.", "The job is about making TV.", "The work is about making television."], "source": "8 Sidor", "targets": ["tv/nn"]}
-{"id": "lb:108ca251-10641baa", "unit": 21, "sv": "Det låter som Cissi.", "en": ["It sounds like Cissi.", "That sounds like Cissi."], "source": "LäSBarT", "targets": ["som/x"]}
-{"id": "8s:06875e7", "unit": 21, "sv": "Jobbet är för tungt.", "en": ["The job is too heavy.", "The job is too hard."], "source": "8 Sidor", "targets": ["tung/av"]}
-{"id": "8s:855a3e6", "unit": 21, "sv": "Det blir för tungt.", "en": ["It gets too heavy.", "It becomes too heavy.", "It will be too heavy."], "source": "8 Sidor", "targets": ["tung/av"]}
-{"id": "8s:7bbd62e", "unit": 21, "sv": "Arbetet är tungt.", "en": ["The work is heavy.", "The work is hard."], "source": "8 Sidor", "targets": ["tung/av"]}
-{"id": "lb:1098eefd-1018afe1", "unit": 21, "sv": "Är det din boll?", "en": ["Is it your ball?", "Is that your ball?"], "source": "LäSBarT", "targets": ["boll/nn", "poss"]}
-{"id": "lb:2a7b68f7-2a9e37d2", "unit": 21, "sv": "Jaff hittar snart bollen.", "en": ["Jaff soon finds the ball.", "Jaff will soon find the ball."], "source": "LäSBarT", "targets": ["boll/nn"]}
-{"id": "lb:10be7237-106b5cc1", "unit": 21, "sv": "Det är ju min boll!", "en": ["It is my ball, after all!", "That is my ball, you know!", "But that is my ball!"], "source": "LäSBarT", "targets": ["boll/nn", "poss"]}
+{"id": "lb:2a20588d-2ab251e1", "unit": 21, "sv": "Alla tittar ut genom fönstret.", "en": ["Everyone looks out through the window.", "Everyone is looking out through the window.", "Everybody looks out through the window."], "source": "LäSBarT", "targets": ["fönster/nn"]}
+{"id": "8s:96a7b05", "unit": 21, "sv": "Vårt lag jobbar hårt.", "en": ["Our team works hard.", "Our team is working hard."], "source": "8 Sidor", "targets": ["hård/av", "poss"]}
+{"id": "8s:7ee34f1", "unit": 21, "sv": "Han jobbar med datorer.", "en": ["He works with computers.", "He is working with computers."], "source": "8 Sidor", "targets": ["dator/nn"]}
+{"id": "lb:b10953b55-b118e065f", "unit": 21, "sv": "Dörren brukar stå öppen.", "en": ["The door usually stands open.", "The door is usually open."], "source": "LäSBarT", "targets": ["dörr/nn"]}
 {"id": "8s:031c012", "unit": 21, "sv": "Det är mycket viktigt.", "en": ["It is very important.", "That is very important."], "source": "8 Sidor", "targets": ["viktig/av"]}
-{"id": "8s:033bb44", "unit": 21, "sv": "Två viktiga spelare saknas.", "en": ["Two important players are missing."], "source": "8 Sidor", "targets": ["viktig/av"]}
-{"id": "8s:0a0f67d", "unit": 21, "sv": "Det är det viktiga.", "en": ["That is the important thing.", "It is the important thing."], "source": "8 Sidor", "targets": ["viktig/av"]}
 {"id": "lb:10287169-10d6a34b", "unit": 21, "sv": "Det är helt säkert.", "en": ["It is completely certain.", "That is completely certain.", "It is completely safe."], "source": "LäSBarT", "targets": ["säker/av"]}
-{"id": "lb:2a14e514-2ad6baec", "unit": 21, "sv": "Alva är inte säker.", "en": ["Alva is not sure.", "Alva is not certain."], "source": "LäSBarT", "targets": ["säker/av"]}
-{"id": "lb:2a6b9491-2a450809", "unit": 21, "sv": "Hon är inte säker.", "en": ["She is not sure.", "She is not certain."], "source": "LäSBarT", "targets": ["säker/av"]}
 {"id": "8s:1650ccc", "unit": 21, "sv": "Nu är rättegången klar.", "en": ["Now the trial is finished.", "The trial is finished now.", "Now the trial is over."], "source": "8 Sidor", "targets": ["rättegång/nn"]}
-{"id": "8s:3e0b003", "unit": 21, "sv": "Nu är rättegången färdig.", "en": ["Now the trial is finished.", "The trial is finished now.", "Now the trial is over."], "source": "8 Sidor", "targets": ["rättegång/nn"]}
-{"id": "8s:471b36f", "unit": 21, "sv": "Rättegången börjar nästa år.", "en": ["The trial starts next year.", "The trial begins next year."], "source": "8 Sidor", "targets": ["rättegång/nn"]}
 {"id": "lb:102c14ab-102981cd", "unit": 21, "sv": "Jenny ska också rida!", "en": ["Jenny is going to ride too!", "Jenny will ride too!", "Jenny is also going to ride!"], "source": "LäSBarT", "targets": ["rida/vb"]}
-{"id": "lb:10322d51-10f4e14e", "unit": 21, "sv": "Vi rider genom skogen.", "en": ["We ride through the forest.", "We are riding through the forest.", "We ride through the woods."], "source": "LäSBarT", "targets": ["rida/vb"]}
-{"id": "lb:10526b7f-10a40bcd", "unit": 21, "sv": "Jag ska börja rida.", "en": ["I am going to start riding.", "I will start riding.", "I am going to begin to ride."], "source": "LäSBarT", "targets": ["rida/vb"]}
-{"id": "lb:2a106b9f-2a9c89aa", "unit": 21, "sv": "Det gillar nog Alva.", "en": ["Alva probably likes that.", "Alva probably likes it."], "source": "LäSBarT", "targets": ["nog/x"]}
-{"id": "lb:2aafc4f4-2ae8dcb0", "unit": 21, "sv": "Det behövs nog inte.", "en": ["That is probably not needed.", "It is probably not needed.", "That is probably not necessary."], "source": "LäSBarT", "targets": ["nog/x"]}
-{"id": "lb:b133a777a-b12708682", "unit": 21, "sv": "Det förstår du nog?", "en": ["You probably understand that?", "You probably understand that, right?"], "source": "LäSBarT", "targets": ["nog/x"]}
-{"id": "8s:7b26b42", "unit": 21, "sv": "Nu får han chansen.", "en": ["Now he gets the chance.", "Now he is getting the chance."], "source": "8 Sidor", "targets": ["chans/nn"]}
-{"id": "8s:85d86bc", "unit": 21, "sv": "Laget har stora chanser.", "en": ["The team has great chances.", "The team has big chances.", "The team has good chances."], "source": "8 Sidor", "targets": ["chans/nn"]}
 {"id": "8s:039e8b5", "unit": 21, "sv": "Den är väldigt speciell.", "en": ["It is very special."], "source": "8 Sidor", "targets": ["väldig/av"]}
-{"id": "8s:06ad9ab", "unit": 21, "sv": "Martin mår väldigt dåligt.", "en": ["Martin feels very bad.", "Martin is feeling very bad.", "Martin feels very ill."], "source": "8 Sidor", "targets": ["väldig/av"]}
-{"id": "8s:139c4b3", "unit": 21, "sv": "Det känns väldigt bra.", "en": ["It feels very good.", "That feels very good."], "source": "8 Sidor", "targets": ["väldig/av"]}
-{"id": "8s:16d6a63", "unit": 21, "sv": "Det är åtta partier.", "en": ["There are eight parties."], "source": "8 Sidor", "targets": ["parti/nn"]}
+{"id": "lb:2a106b9f-2a9c89aa", "unit": 21, "sv": "Det gillar nog Alva.", "en": ["Alva probably likes that.", "Alva probably likes it."], "source": "LäSBarT", "targets": ["nog/x"]}
 {"id": "8s:0abc412", "unit": 21, "sv": "Nu fortsätter deras undersökning.", "en": ["Now their investigation continues.", "Their investigation continues now.", "Now their investigation is continuing."], "source": "8 Sidor", "targets": ["poss", "undersökning/nn"]}
-{"id": "8s:4c2b80f", "unit": 21, "sv": "Nu är undersökningen klar.", "en": ["Now the investigation is finished.", "The investigation is finished now.", "Now the examination is finished."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
-{"id": "8s:4cfd034", "unit": 21, "sv": "Den undersökningen tar tid.", "en": ["That investigation takes time.", "That examination takes time."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
-{"id": "lb:10dc6e4c-107e0cd6", "unit": 21, "sv": "Han spelar verkligen bra!", "en": ["He really plays well!", "He plays really well!"], "source": "LäSBarT", "targets": ["verkligen/x"]}
-{"id": "lb:8ab166f2b-8a599f902", "unit": 21, "sv": "Hjälper verkligen alla mediciner?", "en": ["Do all medicines really help?"], "source": "LäSBarT", "targets": ["verkligen/x"]}
 {"id": "8s:0afd399", "unit": 21, "sv": "Det beror på kriget.", "en": ["It is because of the war.", "That is because of the war.", "It depends on the war."], "source": "8 Sidor", "targets": ["bero/vb"]}
-{"id": "8s:dbe6085", "unit": 21, "sv": "Vad beror det på?", "en": ["What does it depend on?", "What is the reason for that?", "What is that due to?"], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:10628473-10c5ceea", "unit": 21, "sv": "Det kanske verkar konstigt?", "en": ["Maybe it seems strange?", "Perhaps it seems strange?", "Maybe that seems odd?"], "source": "LäSBarT", "targets": ["konstig/av", "verka/vb"]}
-{"id": "lb:10c86e15-10dddbea", "unit": 21, "sv": "Hon verkar må bra.", "en": ["She seems to be well.", "She seems to feel good.", "She seems to be doing well."], "source": "LäSBarT", "targets": ["verka/vb"]}
+{"id": "8s:0368f5b", "unit": 21, "sv": "Sverige tävlar mot Finland.", "en": ["Sweden competes against Finland.", "Sweden is competing against Finland."], "source": "8 Sidor", "targets": ["tävla/vb"]}
+{"id": "8s:03fb327", "unit": 21, "sv": "De är Sveriges regering.", "en": ["They are Sweden's government.", "They are the government of Sweden."], "source": "8 Sidor", "targets": ["gen", "regering/nn"]}
+{"id": "8s:7b7fb64", "unit": 21, "sv": "Nu öppnar de igen.", "en": ["Now they open again.", "Now they are opening again."], "source": "8 Sidor", "targets": ["öppna/vb"]}
+{"id": "lb:b14cfc888-b1d941617", "unit": 21, "sv": "Det kanske är tomt!", "en": ["Maybe it is empty!", "Perhaps it is empty!"], "source": "LäSBarT", "targets": ["tom/av"]}
+{"id": "lb:2ab0481f-2a7eb742", "unit": 21, "sv": "De går fram till fönstret.", "en": ["They walk up to the window.", "They go up to the window.", "They are walking up to the window."], "source": "LäSBarT", "targets": ["fönster/nn"]}
+{"id": "lb:b13078cd5-b1f556c3b", "unit": 21, "sv": "Det är ett hårt arbete.", "en": ["It is hard work.", "It is a hard job."], "source": "LäSBarT", "targets": ["hård/av"]}
+{"id": "8s:03cd637", "unit": 21, "sv": "Vi använder datorer till mycket.", "en": ["We use computers for a lot.", "We use computers for many things."], "source": "8 Sidor", "targets": ["dator/nn"]}
+{"id": "lb:b12d70a0f-b189c8ab0", "unit": 21, "sv": "Där finns tre dörrar.", "en": ["There are three doors there."], "source": "LäSBarT", "targets": ["dörr/nn"]}
+{"id": "8s:0a11902", "unit": 21, "sv": "De har ett program på tv.", "en": ["They have a programme on TV.", "They have a program on TV.", "They have a show on TV."], "source": "8 Sidor", "targets": ["tv/nn"]}
+{"id": "8s:033bb44", "unit": 21, "sv": "Två viktiga spelare saknas.", "en": ["Two important players are missing."], "source": "8 Sidor", "targets": ["viktig/av"]}
+{"id": "lb:2a14e514-2ad6baec", "unit": 21, "sv": "Alva är inte säker.", "en": ["Alva is not sure.", "Alva is not certain."], "source": "LäSBarT", "targets": ["säker/av"]}
+{"id": "8s:3e0b003", "unit": 21, "sv": "Nu är rättegången färdig.", "en": ["Now the trial is finished.", "The trial is finished now.", "Now the trial is over."], "source": "8 Sidor", "targets": ["rättegång/nn"]}
+{"id": "lb:10322d51-10f4e14e", "unit": 21, "sv": "Vi rider genom skogen.", "en": ["We ride through the forest.", "We are riding through the forest.", "We ride through the woods."], "source": "LäSBarT", "targets": ["rida/vb"]}
+{"id": "8s:06ad9ab", "unit": 21, "sv": "Martin mår väldigt dåligt.", "en": ["Martin feels very bad.", "Martin is feeling very bad.", "Martin feels very ill."], "source": "8 Sidor", "targets": ["väldig/av"]}
+{"id": "lb:2aafc4f4-2ae8dcb0", "unit": 21, "sv": "Det behövs nog inte.", "en": ["That is probably not needed.", "It is probably not needed.", "That is probably not necessary."], "source": "LäSBarT", "targets": ["nog/x"]}
+{"id": "8s:7b26b42", "unit": 21, "sv": "Nu får han chansen.", "en": ["Now he gets the chance.", "Now he is getting the chance."], "source": "8 Sidor", "targets": ["chans/nn"]}
+{"id": "8s:4c2b80f", "unit": 21, "sv": "Nu är undersökningen klar.", "en": ["Now the investigation is finished.", "The investigation is finished now.", "Now the examination is finished."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
 {"id": "lb:10a564f6-10439d8d", "unit": 21, "sv": "Jag känner mig konstig.", "en": ["I feel strange.", "I am feeling strange.", "I feel weird."], "source": "LäSBarT", "targets": ["konstig/av"]}
+{"id": "lb:101559e7-10552943", "unit": 21, "sv": "Där är fullt med barn.", "en": ["It is full of children there.", "There are lots of children there."], "source": "LäSBarT", "targets": ["full/av"]}
+{"id": "lb:10c56955-10d3540a", "unit": 21, "sv": "Den är tom.", "en": ["It is empty."], "source": "LäSBarT", "targets": ["tom/av"]}
+{"id": "8s:883efd9", "unit": 21, "sv": "Tidningen ska spara pengar.", "en": ["The newspaper is going to save money.", "The newspaper will save money."], "source": "8 Sidor", "targets": ["tidning/nn"]}
+{"id": "8s:85d5a7f", "unit": 21, "sv": "Några restauranger ska stänga.", "en": ["Some restaurants are going to close.", "Some restaurants will close."], "source": "8 Sidor", "targets": ["stänga/vb"]}
+{"id": "lb:2acafdf3-2a924d2c", "unit": 21, "sv": "Hon öppnar fönstret.", "en": ["She opens the window.", "She is opening the window."], "source": "LäSBarT", "targets": ["fönster/nn", "öppna/vb"]}
+{"id": "8s:4cfe878", "unit": 21, "sv": "Ibland måste man vara hård.", "en": ["Sometimes you have to be hard.", "Sometimes one must be hard.", "Sometimes you have to be tough."], "source": "8 Sidor", "targets": ["hård/av"]}
+{"id": "lb:2a3de2fd-2a28ed8a", "unit": 21, "sv": "Hon öppnar dörren.", "en": ["She opens the door.", "She is opening the door."], "source": "LäSBarT", "targets": ["dörr/nn", "öppna/vb"]}
+{"id": "8s:0a7d997", "unit": 21, "sv": "Arbetet handlar om att göra tv.", "en": ["The work is about making TV.", "The job is about making TV.", "The work is about making television."], "source": "8 Sidor", "targets": ["tv/nn"]}
+{"id": "8s:0a0f67d", "unit": 21, "sv": "Det är det viktiga.", "en": ["That is the important thing.", "It is the important thing."], "source": "8 Sidor", "targets": ["viktig/av"]}
+{"id": "8s:471b36f", "unit": 21, "sv": "Rättegången börjar nästa år.", "en": ["The trial starts next year.", "The trial begins next year."], "source": "8 Sidor", "targets": ["rättegång/nn"]}
+{"id": "lb:10526b7f-10a40bcd", "unit": 21, "sv": "Jag ska börja rida.", "en": ["I am going to start riding.", "I will start riding.", "I am going to begin to ride."], "source": "LäSBarT", "targets": ["rida/vb"]}
+{"id": "8s:139c4b3", "unit": 21, "sv": "Det känns väldigt bra.", "en": ["It feels very good.", "That feels very good."], "source": "8 Sidor", "targets": ["väldig/av"]}
+{"id": "lb:b133a777a-b12708682", "unit": 21, "sv": "Det förstår du nog?", "en": ["You probably understand that?", "You probably understand that, right?"], "source": "LäSBarT", "targets": ["nog/x"]}
+{"id": "8s:85d86bc", "unit": 21, "sv": "Laget har stora chanser.", "en": ["The team has great chances.", "The team has big chances.", "The team has good chances."], "source": "8 Sidor", "targets": ["chans/nn"]}
+{"id": "8s:4cfd034", "unit": 21, "sv": "Den undersökningen tar tid.", "en": ["That investigation takes time.", "That examination takes time."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
+{"id": "8s:dbe6085", "unit": 21, "sv": "Vad beror det på?", "en": ["What does it depend on?", "What is the reason for that?", "What is that due to?"], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:2a0f32bb-2ac3d90f", "unit": 21, "sv": "Den är bara konstig.", "en": ["It is just strange.", "It is only strange.", "It is just weird."], "source": "LäSBarT", "targets": ["konstig/av"]}
-{"id": "8s:03341b4", "unit": 21, "sv": "Nu är det tyst.", "en": ["Now it is quiet.", "It is quiet now.", "Now it is silent."], "source": "8 Sidor", "targets": ["tyst/av"]}
-{"id": "lb:1066c38a-10e76e63", "unit": 21, "sv": "Nu gråter jag tyst.", "en": ["Now I cry quietly.", "Now I am crying quietly.", "Now I cry silently."], "source": "LäSBarT", "targets": ["tyst/av"]}
-{"id": "lb:10671695-107bc05a", "unit": 21, "sv": "Vi är helt tysta.", "en": ["We are completely silent.", "We are completely quiet."], "source": "LäSBarT", "targets": ["tyst/av"]}
+{"id": "lb:10c86e15-10dddbea", "unit": 21, "sv": "Hon verkar må bra.", "en": ["She seems to be well.", "She seems to feel good.", "She seems to be doing well."], "source": "LäSBarT", "targets": ["verka/vb"]}
+{"id": "8s:06716bc", "unit": 21, "sv": "Han tävlar för USA.", "en": ["He competes for the USA.", "He is competing for the USA.", "He competes for the United States."], "source": "8 Sidor", "targets": ["tävla/vb"]}
+{"id": "8s:f0e3f90", "unit": 21, "sv": "Företaget kommer att stänga.", "en": ["The company is going to close.", "The company will close."], "source": "8 Sidor", "targets": ["stänga/vb"]}
+{"id": "lb:2a6b9491-2a450809", "unit": 21, "sv": "Hon är inte säker.", "en": ["She is not sure.", "She is not certain."], "source": "LäSBarT", "targets": ["säker/av"]}
+{"id": "8s:16d6a63", "unit": 21, "sv": "Det är åtta partier.", "en": ["There are eight parties."], "source": "8 Sidor", "targets": ["parti/nn"]}
+{"id": "8s:725c788", "unit": 21, "sv": "Polisens undersökning är klar.", "en": ["The police's investigation is finished.", "The police investigation is finished.", "The police's investigation is complete."], "source": "8 Sidor", "targets": ["gen", "undersökning/nn"]}
+{"id": "8s:1374f2a", "unit": 21, "sv": "Eric gillar att tävla.", "en": ["Eric likes to compete.", "Eric likes competing."], "source": "8 Sidor", "targets": ["tävla/vb"]}
 {"id": "lb:103f11a6-10623e9b", "unit": 21, "sv": "Nu kommer hans kompisar.", "en": ["Now his friends are coming.", "Now his friends come.", "His friends are coming now."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "8s:03dd183", "unit": 21, "sv": "Många gillar hennes musik.", "en": ["Many people like her music.", "Many like her music."], "source": "8 Sidor", "targets": ["poss"]}
+{"id": "lb:1073f0b2-103dfa9f", "unit": 21, "sv": "Mina föräldrar blir arga.", "en": ["My parents get angry.", "My parents become angry.", "My parents are getting angry."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "8s:06195d6", "unit": 21, "sv": "De träffar sina familjer.", "en": ["They meet their families.", "They are meeting their families."], "source": "8 Sidor", "targets": ["poss"]}
 {"id": "8s:064407e", "unit": 21, "sv": "Amin är hans vän.", "en": ["Amin is his friend."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "lb:1073f0b2-103dfa9f", "unit": 21, "sv": "Mina föräldrar blir arga.", "en": ["My parents get angry.", "My parents become angry.", "My parents are getting angry."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:15f04103-155d9aa2", "unit": 21, "sv": "Vi behöver deras hjälp.", "en": ["We need their help."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:2a1e4ff4-2a7e8823", "unit": 21, "sv": "Han är min pappa.", "en": ["He is my dad.", "He is my father."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:2a36a230-2ae71c08", "unit": 21, "sv": "Är det din mamma?", "en": ["Is that your mom?", "Is it your mom?", "Is that your mother?"], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "8s:3eebadd", "unit": 21, "sv": "Många gillar hans filmer.", "en": ["Many people like his films.", "Many like his films.", "Many people like his movies."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "8s:47ac493", "unit": 21, "sv": "Det är vårt jobb.", "en": ["It is our job.", "That is our job."], "source": "8 Sidor", "targets": ["poss"]}
+{"id": "8s:13c16e1", "unit": 21, "sv": "Här är vårt hus.", "en": ["Here is our house."], "source": "8 Sidor", "targets": ["poss"]}
 {"id": "lb:2a8ed1d0-2a6b5e17", "unit": 21, "sv": "Du får låna min.", "en": ["You can borrow mine.", "You may borrow mine."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:2ab53eea-2ad89c8b", "unit": 21, "sv": "Ja, det är min.", "en": ["Yes, it is mine.", "Yes, that is mine."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:2ae44cc4-2a787083", "unit": 21, "sv": "Den är ju din.", "en": ["It is yours, after all.", "It is yours, you know."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "8s:7b24a2a", "unit": 21, "sv": "Hans dotter bor där.", "en": ["His daughter lives there."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "8s:7b637c3", "unit": 21, "sv": "Alla måste göra sitt.", "en": ["Everyone must do their part.", "Everyone has to do their part.", "Everyone must do their bit."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "8s:7e892d1", "unit": 21, "sv": "Hans pappa blir arg.", "en": ["His dad gets angry.", "His father gets angry.", "His dad becomes angry."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "lb:b134d83cb-b1e496f3f", "unit": 21, "sv": "Staffan är min kompis.", "en": ["Staffan is my friend.", "Staffan is my buddy."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "8s:8513265", "unit": 21, "sv": "Många älskar hans musik.", "en": ["Many people love his music.", "Many love his music."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "lb:b16d86dd9-b1760e09b", "unit": 21, "sv": "Staffan är min vän.", "en": ["Staffan is my friend."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "lb:b1711037a-b18fdf788", "unit": 21, "sv": "Du är min nu.", "en": ["You are mine now."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "8s:967459e", "unit": 21, "sv": "Hennes hus finns kvar.", "en": ["Her house is still there.", "Her house remains."], "source": "8 Sidor", "targets": ["hus/nn", "poss"]}
-{"id": "lb:b1c8c87fb-b1f5d37bd", "unit": 21, "sv": "Duger inte mitt sätt?", "en": ["Is my way not good enough?"], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "lb:1023494e-1000125c", "unit": 21, "sv": "Mitt namn är Nick Carter.", "en": ["My name is Nick Carter."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "8s:db6751f", "unit": 21, "sv": "Hennes vänner är borta.", "en": ["Her friends are gone.", "Her friends are away."], "source": "8 Sidor", "targets": ["poss"]}
-{"id": "lb:109122e9-107e2389", "unit": 21, "sv": "Jag tittar på min klocka.", "en": ["I look at my watch.", "I am looking at my watch.", "I look at my clock."], "source": "LäSBarT", "targets": ["poss"]}
-{"id": "lb:10e8d330-1085a8f5", "unit": 21, "sv": "Nu är det min tur.", "en": ["Now it is my turn.", "It is my turn now."], "source": "LäSBarT", "targets": ["poss"]}
 {"id": "lb:1010ba60-10c57863", "unit": 21, "sv": "Det här är Legolas.", "en": ["This is Legolas."], "source": "LäSBarT", "targets": ["gen"]}
 {"id": "lb:2a0998a5-2af5e8b7", "unit": 21, "sv": "Loves pappa startar bilen.", "en": ["Love's dad starts the car.", "Love's father starts the car.", "Love's dad is starting the car."], "source": "LäSBarT", "targets": ["gen"]}
 {"id": "lb:2a14aacf-2a20b11b", "unit": 21, "sv": "Loves mamma är snäll.", "en": ["Love's mom is kind.", "Love's mother is kind.", "Love's mom is nice."], "source": "LäSBarT", "targets": ["gen"]}
 {"id": "8s:4799e6d", "unit": 21, "sv": "Bagdad är Iraks huvudstad.", "en": ["Baghdad is Iraq's capital.", "Baghdad is the capital of Iraq.", "Bagdad is Iraq's capital."], "source": "8 Sidor", "targets": ["gen"]}
 {"id": "8s:4c19192", "unit": 21, "sv": "Bamses vänner är rädda.", "en": ["Bamse's friends are scared.", "Bamse's friends are afraid."], "source": "8 Sidor", "targets": ["gen"]}
-{"id": "8s:725c788", "unit": 21, "sv": "Polisens undersökning är klar.", "en": ["The police's investigation is finished.", "The police investigation is finished.", "The police's investigation is complete."], "source": "8 Sidor", "targets": ["gen", "undersökning/nn"]}
-{"id": "8s:853009f", "unit": 21, "sv": "Sveriges ekonomi är dålig.", "en": ["Sweden's economy is bad.", "The economy of Sweden is bad."], "source": "8 Sidor", "targets": ["gen"]}
+{"id": "lb:b1ef4c256-b197d359e", "unit": 21, "sv": "Jag är Majsans mamma.", "en": ["I am Majsan's mom.", "I am Majsan's mother."], "source": "LäSBarT", "targets": ["gen"]}
+{"id": "lb:b1f96244d-b1f64dfec", "unit": 21, "sv": "Han bor hos Larssons.", "en": ["He lives with the Larssons.", "He lives at the Larssons'."], "source": "LäSBarT", "targets": ["gen"]}
+{"id": "8s:3eebadd", "unit": 21, "sv": "Många gillar hans filmer.", "en": ["Many people like his films.", "Many like his films.", "Many people like his movies."], "source": "8 Sidor", "targets": ["poss"]}
+{"id": "lb:b134d83cb-b1e496f3f", "unit": 21, "sv": "Staffan är min kompis.", "en": ["Staffan is my friend.", "Staffan is my buddy."], "source": "LäSBarT", "targets": ["poss"]}
+{"id": "lb:b16d86dd9-b1760e09b", "unit": 21, "sv": "Staffan är min vän.", "en": ["Staffan is my friend."], "source": "LäSBarT", "targets": ["poss"]}
+{"id": "lb:b1711037a-b18fdf788", "unit": 21, "sv": "Du är min nu.", "en": ["You are mine now."], "source": "LäSBarT", "targets": ["poss"]}

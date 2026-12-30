@@ -1,5 +1,6 @@
-# Words never planned, one lemma per line: vocabulary that coursebooks use to talk about
-# themselves. Single letters are excluded automatically.
+# Words excluded, one lemma per line. 
+# Listed: words that coursebooks use to talk about grammar, and words unwanted for their subject.
+# Single letters are excluded automatically.
 verb
 substantiv
 adjektiv
@@ -33,3 +34,9 @@ exempel
 ordföljd
 huvudsats
 bisats
+cancer
+misshandla
+folkmord
+dödsstraff
+narkotika
+drog

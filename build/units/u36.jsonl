@@ -1,93 +1,72 @@
-{"id": "8s:037ab4f", "unit": 36, "sv": "Det var ett snyggt mål.", "en": ["It was a nice goal.", "That was a nice goal."], "source": "8 Sidor", "targets": ["snygg/av"]}
-{"id": "lb:1012dd10-10fde023", "unit": 36, "sv": "Det ser snyggt ut.", "en": ["It looks nice.", "It looks good."], "source": "LäSBarT", "targets": ["snygg/av"]}
-{"id": "8s:a45b7f2", "unit": 36, "sv": "Människor har inget rent vatten.", "en": ["People have no clean water.", "People do not have any clean water."], "source": "8 Sidor", "targets": ["ren/av"]}
-{"id": "lb:100f710b-102f93f0", "unit": 36, "sv": "Mamma tar fram rena kläder till Milo.", "en": ["Mom takes out clean clothes for Milo.", "Mum takes out clean clothes for Milo.", "Mom is taking out clean clothes for Milo."], "source": "LäSBarT", "targets": ["ren/av"]}
 {"id": "lb:1094195a-100617b2", "unit": 36, "sv": "Varför ska han byta tröja?", "en": ["Why should he change sweaters?", "Why is he going to change his sweater?", "Why should he change his sweater?"], "source": "LäSBarT", "targets": ["byta/vb", "tröja/nn"]}
-{"id": "8s:0632eab", "unit": 36, "sv": "Nu ska han byta lag.", "en": ["Now he is going to change teams.", "Now he will change teams."], "source": "8 Sidor", "targets": ["byta/vb"]}
-{"id": "lb:b1c409896-b1c92d710", "unit": 36, "sv": "Jag hoppas att den passar.", "en": ["I hope that it fits.", "I hope it fits."], "source": "LäSBarT", "targets": ["passa/vb"]}
-{"id": "lb:1065ead0-109f24a5", "unit": 36, "sv": "Färgen passar hennes ögon.", "en": ["The color suits her eyes.", "The colour suits her eyes.", "The color matches her eyes."], "source": "LäSBarT", "targets": ["passa/vb"]}
-{"id": "lb:10df877e-10fb73f6", "unit": 36, "sv": "Du kan ta Johns tröja!", "en": ["You can take John's sweater!", "You can take John's jumper!"], "source": "LäSBarT", "targets": ["tröja/nn"]}
-{"id": "lb:2a844a58-2a27fa54", "unit": 36, "sv": "Vicke håller ut sin tröja.", "en": ["Vicke holds out his sweater.", "Vicke is holding out his sweater.", "Vicke holds out her sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
-{"id": "lb:2ae012fc-2ad4cbc6", "unit": 36, "sv": "Han bär ryggsäcken hela vägen hem.", "en": ["He carries the backpack all the way home.", "He is carrying the backpack all the way home."], "source": "LäSBarT", "targets": ["bära/vb"]}
-{"id": "lb:8abf5f61d-8a4e68751", "unit": 36, "sv": "Böcker är tunga att bära hem.", "en": ["Books are heavy to carry home."], "source": "LäSBarT", "targets": ["bära/vb"]}
-{"id": "8s:137ff2d", "unit": 36, "sv": "Vi tvättade händerna ofta och länge.", "en": ["We washed our hands often and for a long time."], "source": "8 Sidor", "targets": ["tvätta/vb"]}
-{"id": "lb:156eac79-15d87e29", "unit": 36, "sv": "När jag hade tvättat händerna gick jag in.", "en": ["When I had washed my hands, I went in.", "When I had washed my hands, I went inside."], "source": "LäSBarT", "targets": ["tvätta/vb"]}
+{"id": "8s:037ab4f", "unit": 36, "sv": "Det var ett snyggt mål.", "en": ["It was a nice goal.", "That was a nice goal."], "source": "8 Sidor", "targets": ["snygg/av"]}
 {"id": "8s:46390b1", "unit": 36, "sv": "Östersjön är ett smutsigt hav.", "en": ["The Baltic Sea is a dirty sea."], "source": "8 Sidor", "targets": ["smutsig/av"]}
-{"id": "8s:7e3c729", "unit": 36, "sv": "Oleksij är smutsig och blek.", "en": ["Oleksij is dirty and pale."], "source": "8 Sidor", "targets": ["smutsig/av"]}
+{"id": "lb:105cc065-104cb2da", "unit": 36, "sv": "Ni måste prova först.", "en": ["You must try first.", "You have to try first."], "source": "LäSBarT", "targets": ["prova/vb"]}
 {"id": "lb:108a80d3-106bcb70", "unit": 36, "sv": "Han hämtade sina skor och sin jacka.", "en": ["He fetched his shoes and his jacket.", "He got his shoes and his jacket."], "source": "LäSBarT", "targets": ["jacka/nn", "sko/nn"]}
+{"id": "lb:10f8b1b9-10a92e52", "unit": 36, "sv": "Det kanske var ett djur?", "en": ["Maybe it was an animal?", "Perhaps it was an animal?"], "source": "LäSBarT", "targets": ["djur/nn"]}
+{"id": "8s:47491ae", "unit": 36, "sv": "Idrott är viktigt för ungdomar.", "en": ["Sport is important for young people.", "Sports are important for young people."], "source": "8 Sidor", "targets": ["idrott/nn"]}
+{"id": "lb:2a4f4eea-2a1beb4f", "unit": 36, "sv": "De skriver ut trettio lappar.", "en": ["They print thirty notes.", "They print out thirty notes.", "They are printing thirty notes."], "source": "LäSBarT", "targets": ["trettio/nl"]}
+{"id": "8s:03f18e0", "unit": 36, "sv": "Kung Carl Gustaf var där.", "en": ["King Carl Gustaf was there."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "8s:0a0dd21", "unit": 36, "sv": "Han är politiker för Demokraterna.", "en": ["He is a politician for the Democrats."], "source": "8 Sidor", "targets": ["demokrat/nn"]}
+{"id": "lb:2a40ea82-2ad0660f", "unit": 36, "sv": "Måste du slå så hårt?", "en": ["Do you have to hit so hard?", "Must you hit so hard?"], "source": "LäSBarT", "targets": ["slå/vb"]}
+{"id": "8s:13bcc5c", "unit": 36, "sv": "Nu är han frisk igen.", "en": ["Now he is healthy again.", "Now he is well again.", "He is healthy again now."], "source": "8 Sidor", "targets": ["frisk/av"]}
+{"id": "lb:b1c409896-b1c92d710", "unit": 36, "sv": "Jag hoppas att den passar.", "en": ["I hope that it fits.", "I hope it fits."], "source": "LäSBarT", "targets": ["passa/vb"]}
+{"id": "8s:a45b7f2", "unit": 36, "sv": "Människor har inget rent vatten.", "en": ["People have no clean water.", "People do not have any clean water."], "source": "8 Sidor", "targets": ["ren/av"]}
+{"id": "lb:10df877e-10fb73f6", "unit": 36, "sv": "Du kan ta Johns tröja!", "en": ["You can take John's sweater!", "You can take John's jumper!"], "source": "LäSBarT", "targets": ["tröja/nn"]}
+{"id": "lb:2ae012fc-2ad4cbc6", "unit": 36, "sv": "Han bär ryggsäcken hela vägen hem.", "en": ["He carries the backpack all the way home.", "He is carrying the backpack all the way home."], "source": "LäSBarT", "targets": ["bära/vb"]}
+{"id": "8s:7e3c729", "unit": 36, "sv": "Oleksij är smutsig och blek.", "en": ["Oleksij is dirty and pale."], "source": "8 Sidor", "targets": ["smutsig/av"]}
+{"id": "lb:2a765f59-2ade02e7", "unit": 36, "sv": "Detta måste jag få prova på!", "en": ["I must get to try this!", "I have to try this!"], "source": "LäSBarT", "targets": ["prova/vb"]}
+{"id": "lb:156eac79-15d87e29", "unit": 36, "sv": "När jag hade tvättat händerna gick jag in.", "en": ["When I had washed my hands, I went in.", "When I had washed my hands, I went inside."], "source": "LäSBarT", "targets": ["tvätta/vb"]}
 {"id": "lb:10d3c056-105457b9", "unit": 36, "sv": "Vi tog av våra jackor och skor.", "en": ["We took off our jackets and shoes."], "source": "LäSBarT", "targets": ["jacka/nn", "sko/nn"]}
+{"id": "lb:8a0de9203-8a80de949", "unit": 36, "sv": "Djuren ska få bra mat.", "en": ["The animals will get good food.", "The animals are to get good food.", "The animals should get good food."], "source": "LäSBarT", "targets": ["djur/nn"]}
+{"id": "8s:0628abf", "unit": 36, "sv": "Hon är expert på politik.", "en": ["She is an expert on politics.", "She is an expert in politics."], "source": "8 Sidor", "targets": ["politik/nn"]}
+{"id": "lb:b13b27a83-b1b792db3", "unit": 36, "sv": "Du måste skämta.", "en": ["You must be joking.", "You have to be joking."], "source": "LäSBarT", "targets": ["skämta/vb"]}
+{"id": "lb:3225f6a46-3289e0038", "unit": 36, "sv": "Trettio tusen människor förlorar sina jobb.", "en": ["Thirty thousand people lose their jobs.", "Thirty thousand people are losing their jobs."], "source": "LäSBarT", "targets": ["trettio/nl"]}
+{"id": "8s:034f6c3", "unit": 36, "sv": "Han är minister för försvaret.", "en": ["He is the minister of defence.", "He is the minister of defense.", "He is the minister for defence."], "source": "8 Sidor", "targets": ["försvar/nn"]}
+{"id": "lb:10575c45-1034d9c7", "unit": 36, "sv": "Mamma plockar upp dem.", "en": ["Mom picks them up.", "Mom is picking them up.", "Mum picks them up."], "source": "LäSBarT", "targets": ["plocka/vb"]}
+{"id": "lb:3233444b4-32a931846", "unit": 36, "sv": "Gruppen är missnöjd med landets ledare.", "en": ["The group is dissatisfied with the country's leaders.", "The group is dissatisfied with the country's leader.", "The group is unhappy with the country's leaders."], "source": "LäSBarT", "targets": ["missnöjd/av"]}
+{"id": "8s:0a3dc6f", "unit": 36, "sv": "Kungen är stolt över det.", "en": ["The king is proud of it.", "The king is proud of that."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "8s:4c57eac", "unit": 36, "sv": "Hillary Clinton tillhör partiet Demokraterna.", "en": ["Hillary Clinton belongs to the party the Democrats.", "Hillary Clinton belongs to the Democrats party."], "source": "8 Sidor", "targets": ["demokrat/nn"]}
+{"id": "8s:1696386", "unit": 36, "sv": "Nu är hon frisk igen.", "en": ["Now she is healthy again.", "Now she is well again.", "She is healthy again now."], "source": "8 Sidor", "targets": ["frisk/av"]}
+{"id": "lb:1065ead0-109f24a5", "unit": 36, "sv": "Färgen passar hennes ögon.", "en": ["The color suits her eyes.", "The colour suits her eyes.", "The color matches her eyes."], "source": "LäSBarT", "targets": ["passa/vb"]}
+{"id": "lb:100f710b-102f93f0", "unit": 36, "sv": "Mamma tar fram rena kläder till Milo.", "en": ["Mom takes out clean clothes for Milo.", "Mum takes out clean clothes for Milo.", "Mom is taking out clean clothes for Milo."], "source": "LäSBarT", "targets": ["ren/av"]}
+{"id": "lb:1012dd10-10fde023", "unit": 36, "sv": "Det ser snyggt ut.", "en": ["It looks nice.", "It looks good."], "source": "LäSBarT", "targets": ["snygg/av"]}
+{"id": "lb:2a844a58-2a27fa54", "unit": 36, "sv": "Vicke håller ut sin tröja.", "en": ["Vicke holds out his sweater.", "Vicke is holding out his sweater.", "Vicke holds out her sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
+{"id": "lb:8abf5f61d-8a4e68751", "unit": 36, "sv": "Böcker är tunga att bära hem.", "en": ["Books are heavy to carry home."], "source": "LäSBarT", "targets": ["bära/vb"]}
+{"id": "lb:8aa56e4ed-8a998f1cf", "unit": 36, "sv": "Arbetet var tungt, smutsigt och farligt.", "en": ["The work was heavy, dirty and dangerous.", "The work was hard, dirty and dangerous."], "source": "LäSBarT", "targets": ["smutsig/av"]}
+{"id": "lb:8aead4e06-8a94b1a40", "unit": 36, "sv": "Vi måste prova först.", "en": ["We must try first.", "We have to try first."], "source": "LäSBarT", "targets": ["prova/vb"]}
+{"id": "8s:137ff2d", "unit": 36, "sv": "Vi tvättade händerna ofta och länge.", "en": ["We washed our hands often and for a long time."], "source": "8 Sidor", "targets": ["tvätta/vb"]}
+{"id": "8s:0a9b496", "unit": 36, "sv": "Han är expert på politik.", "en": ["He is an expert on politics.", "He is an expert in politics."], "source": "8 Sidor", "targets": ["politik/nn"]}
+{"id": "lb:b1960b7f8-b17f05ed7", "unit": 36, "sv": "Han skämtade.", "en": ["He was joking.", "He joked."], "source": "LäSBarT", "targets": ["skämta/vb"]}
+{"id": "8s:169320e", "unit": 36, "sv": "Det svenska försvaret är bra.", "en": ["The Swedish defence is good.", "The Swedish defense is good."], "source": "8 Sidor", "targets": ["försvar/nn"]}
+{"id": "lb:10d776df-10ae460d", "unit": 36, "sv": "Lisa gick ut och plockade blommor.", "en": ["Lisa went out and picked flowers."], "source": "LäSBarT", "targets": ["plocka/vb"]}
+{"id": "8s:0a85f32", "unit": 36, "sv": "Nu har Charles blivit kung.", "en": ["Now Charles has become king.", "Charles has now become king."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "8s:463543b", "unit": 36, "sv": "Nu är han helt frisk.", "en": ["Now he is completely healthy.", "Now he is completely well.", "He is completely healthy now."], "source": "8 Sidor", "targets": ["frisk/av"]}
+{"id": "lb:2ae13723-2a40e246", "unit": 36, "sv": "Den passar inte Alva.", "en": ["It does not fit Alva.", "It does not suit Alva."], "source": "LäSBarT", "targets": ["passa/vb"]}
+{"id": "8s:0632eab", "unit": 36, "sv": "Nu ska han byta lag.", "en": ["Now he is going to change teams.", "Now he will change teams."], "source": "8 Sidor", "targets": ["byta/vb"]}
+{"id": "lb:103f603f-10fcde2d", "unit": 36, "sv": "Han hade den säkert under tröjan.", "en": ["He surely had it under his sweater.", "He probably had it under his sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
 {"id": "8s:7e1a469", "unit": 36, "sv": "Han jobbar bland annat med skor.", "en": ["He works with shoes, among other things.", "Among other things, he works with shoes."], "source": "8 Sidor", "targets": ["sko/nn"]}
 {"id": "lb:107f79c4-10c388e7", "unit": 36, "sv": "Milo tycker att han ser Elias gröna jacka.", "en": ["Milo thinks that he sees Elias's green jacket.", "Milo thinks he sees Elias's green jacket.", "Milo thinks that he sees Elias' green jacket."], "source": "LäSBarT", "targets": ["jacka/nn"]}
-{"id": "8s:06f1056", "unit": 36, "sv": "Jag kan knappt förstå det.", "en": ["I can hardly understand it.", "I can barely understand it."], "source": "8 Sidor", "targets": ["knapp/av"]}
-{"id": "8s:3ea53e7", "unit": 36, "sv": "Sverige hade knappt några anfall.", "en": ["Sweden had hardly any attacks.", "Sweden had barely any attacks."], "source": "8 Sidor", "targets": ["anfall/nn", "knapp/av"]}
-{"id": "8s:88f96c2", "unit": 36, "sv": "Det finns knappt någon mat.", "en": ["There is hardly any food.", "There is barely any food."], "source": "8 Sidor", "targets": ["knapp/av"]}
-{"id": "lb:105cc065-104cb2da", "unit": 36, "sv": "Ni måste prova först.", "en": ["You must try first.", "You have to try first."], "source": "LäSBarT", "targets": ["prova/vb"]}
-{"id": "lb:2a765f59-2ade02e7", "unit": 36, "sv": "Detta måste jag få prova på!", "en": ["I must get to try this!", "I have to try this!"], "source": "LäSBarT", "targets": ["prova/vb"]}
-{"id": "lb:8aead4e06-8a94b1a40", "unit": 36, "sv": "Vi måste prova först.", "en": ["We must try first.", "We have to try first."], "source": "LäSBarT", "targets": ["prova/vb"]}
-{"id": "lb:102a4f1b-105987a6", "unit": 36, "sv": "Jag hjälper henne ända upp.", "en": ["I help her all the way up.", "I am helping her all the way up."], "source": "LäSBarT", "targets": ["ända/x"]}
-{"id": "lb:b1bbf2497-b1e1a89d9", "unit": 36, "sv": "Staffan kör mig ända hem.", "en": ["Staffan drives me all the way home.", "Staffan is driving me all the way home."], "source": "LäSBarT", "targets": ["ända/x"]}
-{"id": "lb:b1f2f23d6-b19964926", "unit": 36, "sv": "Doktorn kom ända från stan.", "en": ["The doctor came all the way from town.", "The doctor came all the way from the town."], "source": "LäSBarT", "targets": ["ända/x"]}
-{"id": "lb:10663de1-10583b56", "unit": 36, "sv": "Jag var varm om kinderna.", "en": ["My cheeks were warm.", "I was warm in the cheeks."], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "lb:10f6edbf-1026bb30", "unit": 36, "sv": "Jag blir varm om kinderna.", "en": ["My cheeks get warm.", "My cheeks are getting warm.", "I get warm in the cheeks."], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "lb:2a806109-2a00c8d2", "unit": 36, "sv": "Inez blir varm om kinderna.", "en": ["Inez's cheeks get warm.", "Inez's cheeks are getting warm.", "Inez gets warm in the cheeks."], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "lb:b17aad357-b1ef1abd8", "unit": 36, "sv": "Ögonen lyser på honom.", "en": ["His eyes shine.", "His eyes are shining."], "source": "LäSBarT", "targets": ["lysa/vb"]}
-{"id": "lb:2a6eb33f-2a096cba", "unit": 36, "sv": "Alva glider ner från stolen.", "en": ["Alva slides down from the chair.", "Alva is sliding down from the chair."], "source": "LäSBarT", "targets": ["glida/vb"]}
-{"id": "lb:10ea2f82-10cb3f31", "unit": 36, "sv": "Milo glider försiktigt ur sängen och ner på golvet.", "en": ["Milo slides carefully out of the bed and down onto the floor.", "Milo slides carefully out of bed and down onto the floor.", "Milo carefully slides out of bed and down onto the floor."], "source": "LäSBarT", "targets": ["glida/vb"]}
-{"id": "lb:b1776f91c-b1c7b6f54", "unit": 36, "sv": "Ska jag hjälpa dig att ro?", "en": ["Shall I help you row?", "Should I help you row?", "Shall I help you to row?"], "source": "LäSBarT", "targets": ["ro/vb"]}
-{"id": "lb:b182e4084-b15f719f2", "unit": 36, "sv": "Vi ror snabbt dit och hem igen.", "en": ["We row there quickly and home again.", "We quickly row there and home again."], "source": "LäSBarT", "targets": ["ro/vb"]}
-{"id": "lb:b19f1a800-b1876f3e6", "unit": 36, "sv": "Kan vi inte ro ut en stund?", "en": ["Can we not row out for a while?", "Can't we row out for a bit?"], "source": "LäSBarT", "targets": ["ro/vb"]}
-{"id": "lb:8ab5df828-8adc3186a", "unit": 36, "sv": "Du kan också skicka e-post.", "en": ["You can also send e-mail.", "You can also send an e-mail.", "You can send e-mail too."], "source": "LäSBarT", "targets": ["e-post/nn"]}
-{"id": "lb:2afff183-2aaf1a74", "unit": 36, "sv": "Du blir ju alldeles våt.", "en": ["You are getting all wet.", "You are getting completely wet.", "You will get all wet."], "source": "LäSBarT", "targets": ["våt/av"]}
-{"id": "lb:b16bb960b-b15138eaf", "unit": 36, "sv": "Våt var han också.", "en": ["He was wet too.", "He was also wet."], "source": "LäSBarT", "targets": ["våt/av"]}
-{"id": "8s:03f18e0", "unit": 36, "sv": "Kung Carl Gustaf var där.", "en": ["King Carl Gustaf was there."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:0a3dc6f", "unit": 36, "sv": "Kungen är stolt över det.", "en": ["The king is proud of it.", "The king is proud of that."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:0a85f32", "unit": 36, "sv": "Nu har Charles blivit kung.", "en": ["Now Charles has become king.", "Charles has now become king."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:4662ae9", "unit": 36, "sv": "Kinesiska arbetare bygger om hotellet.", "en": ["Chinese workers are rebuilding the hotel.", "Chinese workers rebuild the hotel."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
-{"id": "8s:4cd0641", "unit": 36, "sv": "Arbetarna är arga och ledsna.", "en": ["The workers are angry and sad.", "The workers are angry and upset."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
-{"id": "8s:88b8727", "unit": 36, "sv": "Arbetarna tjänade väldigt lite pengar.", "en": ["The workers earned very little money.", "The workers made very little money."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
-{"id": "8s:a48e6f9", "unit": 36, "sv": "Ingen vet varför resultatet dröjer.", "en": ["Nobody knows why the result is delayed.", "No one knows why the result is delayed.", "Nobody knows why the result is taking so long."], "source": "8 Sidor", "targets": ["dröja/vb"]}
-{"id": "lb:b138b2eb4-b11e4037e", "unit": 36, "sv": "Det dröjer en stund.", "en": ["It takes a while.", "It will take a while."], "source": "LäSBarT", "targets": ["dröja/vb"]}
-{"id": "8s:16b7024", "unit": 36, "sv": "Våren kommer att dröja.", "en": ["Spring is going to be late.", "Spring will be late.", "Spring will be delayed."], "source": "8 Sidor", "targets": ["dröja/vb"]}
-{"id": "lb:1094415d-100c1491", "unit": 36, "sv": "Den var kall och hård.", "en": ["It was cold and hard."], "source": "LäSBarT", "targets": ["kall/av"]}
-{"id": "8s:0697f39", "unit": 36, "sv": "Det har varit väldigt kallt.", "en": ["It has been very cold."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "lb:1592b59b-15aa5486", "unit": 36, "sv": "Stefan såg kallt på honom.", "en": ["Stefan looked coldly at him.", "Stefan looked at him coldly."], "source": "LäSBarT", "targets": ["kall/av"]}
+{"id": "8s:13d7b0a", "unit": 36, "sv": "Det finns andra djur där.", "en": ["There are other animals there."], "source": "8 Sidor", "targets": ["djur/nn"]}
+{"id": "lb:324ec3a16-324d0d875", "unit": 36, "sv": "Det svenska försvaret var också bra.", "en": ["The Swedish defence was also good.", "The Swedish defense was also good.", "The Swedish defence was good too."], "source": "LäSBarT", "targets": ["försvar/nn"]}
+{"id": "lb:2ae54548-2adf6a81", "unit": 36, "sv": "Jag bryr mig.", "en": ["I care."], "source": "LäSBarT", "targets": ["bry/vb"]}
 {"id": "8s:13407ef", "unit": 36, "sv": "De får priserna av kungen.", "en": ["They get the prizes from the king.", "They receive the prizes from the king."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:1680caa", "unit": 36, "sv": "Det är mörkt och kallt.", "en": ["It is dark and cold."], "source": "8 Sidor", "targets": ["kall/av"]}
+{"id": "lb:3287e0811-32a9afc3b", "unit": 36, "sv": "Två av dem har blivit friska.", "en": ["Two of them have become healthy.", "Two of them have recovered.", "Two of them have gotten well."], "source": "LäSBarT", "targets": ["frisk/av"]}
 {"id": "8s:3e9d510", "unit": 36, "sv": "De får inte byta jobb.", "en": ["They are not allowed to change jobs.", "They may not change jobs."], "source": "8 Sidor", "targets": ["byta/vb"]}
-{"id": "8s:464be79", "unit": 36, "sv": "Det var kallt och mörkt.", "en": ["It was cold and dark."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "8s:7251119", "unit": 36, "sv": "De vill byta ut regeringen.", "en": ["They want to replace the government."], "source": "8 Sidor", "targets": ["byta/vb"]}
-{"id": "lb:b196568ff-b1884021f", "unit": 36, "sv": "Det är ju inte kallt.", "en": ["It is not cold, you know.", "It is not cold, after all."], "source": "LäSBarT", "targets": ["kall/av"]}
-{"id": "8s:728d230", "unit": 36, "sv": "Han var kung på planen.", "en": ["He was king on the pitch.", "He was king on the field.", "He was the king of the pitch."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:7b25d94", "unit": 36, "sv": "Våren har varit ovanligt kall.", "en": ["The spring has been unusually cold.", "Spring has been unusually cold."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "8s:7ba2de2", "unit": 36, "sv": "Kungen och hans familj bestämmer.", "en": ["The king and his family decide.", "The king and his family are in charge."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "lb:103f603f-10fcde2d", "unit": 36, "sv": "Han hade den säkert under tröjan.", "en": ["He surely had it under his sweater.", "He probably had it under his sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
-{"id": "8s:7e6e495", "unit": 36, "sv": "Kungen ska hålla ett tal.", "en": ["The king is going to give a speech.", "The king will give a speech."], "source": "8 Sidor", "targets": ["kung/nn"]}
 {"id": "lb:10428fa5-10df8687", "unit": 36, "sv": "Hon är så snygg.", "en": ["She is so good-looking.", "She is so pretty."], "source": "LäSBarT", "targets": ["snygg/av"]}
-{"id": "8s:85535b5", "unit": 36, "sv": "Sverige är ett kallt land.", "en": ["Sweden is a cold country."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "lb:10fc83de-10c9cdcb", "unit": 36, "sv": "Milo blir alldeles kall.", "en": ["Milo gets completely cold.", "Milo goes completely cold.", "Milo gets all cold."], "source": "LäSBarT", "targets": ["kall/av"]}
-{"id": "lb:2a22840b-2a674e0a", "unit": 36, "sv": "Inez lägger stenen mot sin kind.", "en": ["Inez puts the stone against her cheek.", "Inez lays the stone against her cheek.", "Inez is putting the stone against her cheek."], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "8s:9649276", "unit": 36, "sv": "Det var rätt att byta.", "en": ["It was right to change.", "It was right to switch."], "source": "8 Sidor", "targets": ["byta/vb"]}
 {"id": "lb:2a8a94e6-2aff335c", "unit": 36, "sv": "Alva tittar ner på sin tröja.", "en": ["Alva looks down at her sweater.", "Alva is looking down at her sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
-{"id": "8s:96b988f", "unit": 36, "sv": "Det var inte för kallt.", "en": ["It was not too cold."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "lb:2ae13723-2a40e246", "unit": 36, "sv": "Den passar inte Alva.", "en": ["It does not fit Alva.", "It does not suit Alva."], "source": "LäSBarT", "targets": ["passa/vb"]}
+{"id": "8s:4caaf2a", "unit": 36, "sv": "De undrar vad politik är.", "en": ["They wonder what politics is.", "They are wondering what politics is."], "source": "8 Sidor", "targets": ["politik/nn"]}
+{"id": "8s:728d230", "unit": 36, "sv": "Han var kung på planen.", "en": ["He was king on the pitch.", "He was king on the field.", "He was the king of the pitch."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "8s:47fd3ba", "unit": 36, "sv": "Djur ska ha det bra.", "en": ["Animals should have a good life.", "Animals should be treated well.", "Animals should have it good."], "source": "8 Sidor", "targets": ["djur/nn"]}
+{"id": "lb:2a6dd228-2ae70004", "unit": 36, "sv": "Har du nåt djur?", "en": ["Do you have any animals?", "Do you have an animal?", "Do you have a pet?"], "source": "LäSBarT", "targets": ["djur/nn"]}
+{"id": "8s:4cba8b0", "unit": 36, "sv": "De handlar inte om politik.", "en": ["They are not about politics."], "source": "8 Sidor", "targets": ["politik/nn"]}
+{"id": "8s:4cd8583", "unit": 36, "sv": "De gillar inte hans politik.", "en": ["They do not like his politics.", "They do not like his policies."], "source": "8 Sidor", "targets": ["politik/nn"]}
+{"id": "8s:7251119", "unit": 36, "sv": "De vill byta ut regeringen.", "en": ["They want to replace the government."], "source": "8 Sidor", "targets": ["byta/vb"]}
+{"id": "8s:7b910fe", "unit": 36, "sv": "Hon sköter politiken för skolorna.", "en": ["She handles the policy for the schools.", "She is in charge of the policy for the schools.", "She handles the politics for the schools."], "source": "8 Sidor", "targets": ["politik/nn"]}
 {"id": "lb:3246d5602-3289fa460", "unit": 36, "sv": "Tre ministrar byter plats.", "en": ["Three ministers change places.", "Three ministers are changing places.", "Three ministers swap places."], "source": "LäSBarT", "targets": ["byta/vb"]}
+{"id": "8s:7ba2de2", "unit": 36, "sv": "Kungen och hans familj bestämmer.", "en": ["The king and his family decide.", "The king and his family are in charge."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "lb:324b9c6bd-325eeca94", "unit": 36, "sv": "Hon tar en paus från politiken.", "en": ["She is taking a break from politics.", "She takes a break from politics."], "source": "LäSBarT", "targets": ["politik/nn"]}
+{"id": "8s:7e6e495", "unit": 36, "sv": "Kungen ska hålla ett tal.", "en": ["The king is going to give a speech.", "The king will give a speech."], "source": "8 Sidor", "targets": ["kung/nn"]}
+{"id": "8s:7ed20a6", "unit": 36, "sv": "Partierna har väldigt olika politik.", "en": ["The parties have very different policies.", "The parties have very different politics."], "source": "8 Sidor", "targets": ["politik/nn"]}
 {"id": "lb:32b9511da-32fa50378", "unit": 36, "sv": "Han var kungens farbror.", "en": ["He was the king's uncle."], "source": "LäSBarT", "targets": ["kung/nn"]}
-{"id": "8s:be7e33c", "unit": 36, "sv": "Det fick kungen inte säga.", "en": ["The king was not allowed to say that.", "The king was not allowed to say it."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "lb:8a9d712e8-8a487a2c7", "unit": 36, "sv": "Nu fick arbetarna lön.", "en": ["Now the workers got paid.", "Now the workers got wages.", "Now the workers received pay."], "source": "LäSBarT", "targets": ["arbetare/nn"]}
-{"id": "lb:8aa56e4ed-8a998f1cf", "unit": 36, "sv": "Arbetet var tungt, smutsigt och farligt.", "en": ["The work was heavy, dirty and dangerous.", "The work was hard, dirty and dangerous."], "source": "LäSBarT", "targets": ["smutsig/av"]}
-{"id": "8s:c46140d", "unit": 36, "sv": "Laget hade massor av anfall.", "en": ["The team had lots of attacks.", "The team had a lot of attacks."], "source": "8 Sidor", "targets": ["anfall/nn"]}
-{"id": "8s:c4d82f5", "unit": 36, "sv": "Han förlorade matchen mycket knappt.", "en": ["He lost the match very narrowly.", "He lost the game very narrowly."], "source": "8 Sidor", "targets": ["knapp/av"]}
-{"id": "8s:c4ea479", "unit": 36, "sv": "Hon visade en grön tröja.", "en": ["She showed a green sweater.", "She showed a green jumper."], "source": "8 Sidor", "targets": ["tröja/nn"]}
-{"id": "8s:cc9ce8b", "unit": 36, "sv": "Nu ska han byta häst.", "en": ["Now he is going to change horses.", "Now he will change horses."], "source": "8 Sidor", "targets": ["byta/vb"]}
-{"id": "lb:b1307c5aa-b11f24d43", "unit": 36, "sv": "Varför är du röd på kinden?", "en": ["Why is your cheek red?", "Why are you red on the cheek?"], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "8s:cca70fb", "unit": 36, "sv": "Det har varit mycket kallt.", "en": ["It has been very cold."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "8s:ccc3350", "unit": 36, "sv": "Alla tre målen var snygga.", "en": ["All three goals were nice.", "All three of the goals were nice."], "source": "8 Sidor", "targets": ["snygg/av"]}
-{"id": "lb:b1589e184-b130cb2c1", "unit": 36, "sv": "Pia hade röda kinder.", "en": ["Pia had red cheeks."], "source": "LäSBarT", "targets": ["kind/nn"]}
-{"id": "8s:dbe9e0c", "unit": 36, "sv": "Kungen kommer att hålla tal.", "en": ["The king is going to give a speech.", "The king will give a speech."], "source": "8 Sidor", "targets": ["kung/nn"]}
-{"id": "8s:f3188d3", "unit": 36, "sv": "Det var ett snyggt anfall.", "en": ["It was a nice attack.", "That was a nice attack."], "source": "8 Sidor", "targets": ["anfall/nn", "snygg/av"]}
-{"id": "8s:f3839a5", "unit": 36, "sv": "Det var mörkt och kallt.", "en": ["It was dark and cold."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "lb:b1919a865-b19460def", "unit": 36, "sv": "Jag tänker byta om.", "en": ["I am going to change clothes.", "I am going to get changed.", "I intend to change clothes."], "source": "LäSBarT", "targets": ["byta/vb"]}
-{"id": "8s:f9e578d", "unit": 36, "sv": "Östersjön har varit smutsig länge.", "en": ["The Baltic Sea has been dirty for a long time."], "source": "8 Sidor", "targets": ["smutsig/av"]}
-{"id": "lb:b1b072738-b10db7fb0", "unit": 36, "sv": "Det är för kallt.", "en": ["It is too cold."], "source": "LäSBarT", "targets": ["kall/av"]}
-{"id": "8s:031f000", "unit": 36, "sv": "Där är det kallt just nu.", "en": ["It is cold there right now.", "There it is cold right now."], "source": "8 Sidor", "targets": ["kall/av"]}
-{"id": "lb:b1e622be3-b1f614bfc", "unit": 36, "sv": "Ögonen lyser på henne.", "en": ["Her eyes shine.", "Her eyes are shining."], "source": "LäSBarT", "targets": ["lysa/vb"]}
+{"id": "8s:9649276", "unit": 36, "sv": "Det var rätt att byta.", "en": ["It was right to change.", "It was right to switch."], "source": "8 Sidor", "targets": ["byta/vb"]}

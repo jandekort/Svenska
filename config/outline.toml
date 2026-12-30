@@ -6,6 +6,9 @@
 #
 # For each unit:  focus = what the unit is about (for people; not used by the code)
 #                 opens = grammar features allowed from this unit on (see README, "Grammar features")
+#                 practise = optional: grammar features or words (written as in the vocabulary,
+#                            "ligga/vb") that the unit's sentences must show. Nothing is held back
+#                            for it. A listed word that is not yet taught is taught in this unit.
 # A feature that no unit opens is never restricted.
 
 [[chapter]]
@@ -13,7 +16,7 @@ title = "Getting Around"
 themes = ["directions", "travel", "places"]
 units = [
   { focus = "en and ett; present tense", opens = [] },
-  { focus = "questions and word order", opens = [] },
+  { focus = "questions and word order", opens = [], practise = ["question"] },
   { focus = "vocabulary", opens = [] },
   { focus = "auxiliaries with an infinitive: kan, vill, ska, måste", opens = ["inf"] },
   { focus = "vocabulary", opens = [] },
@@ -25,7 +28,7 @@ themes = ["greetings", "people", "time"]
 units = [
   { focus = "definite singular: bilen, huset", opens = ["def"] },
   { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
-  { focus = "telling time", opens = [] },
+  { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -36,7 +39,7 @@ themes = ["family", "work"]
 units = [
   { focus = "indefinite plural: bilar, hus", opens = ["plur"] },
   { focus = "the relative pronoun som", opens = ["rel"] },
-  { focus = "placement of adverbs: inte, alltid", opens = [] },
+  { focus = "placement of adverbs: inte, alltid", opens = [], practise = ["advpos"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -47,7 +50,7 @@ themes = ["places", "geography", "arts"]
 units = [
   { focus = "adjectives ending in -a, plural and definite: trötta, den stora bilen", opens = ["adjdef"] },
   { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
-  { focus = "den, det, de as pronouns", opens = [] },
+  { focus = "den, det, de as pronouns", opens = [], practise = ["pron3"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -58,7 +61,7 @@ themes = ["home", "objects"]
 units = [
   { focus = "possessives and the genitive: min, din, Annas", opens = ["poss", "gen"] },
   { focus = "first conjugation, past and supine: talade, talat", opens = ["v1"] },
-  { focus = "word order after adverbs and in subordinate clauses", opens = [] },
+  { focus = "word order after adverbs and in subordinate clauses", opens = [], practise = ["subadv"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -79,8 +82,8 @@ title = "At the Office"
 themes = ["work", "business", "communication", "education"]
 units = [
   { focus = "definite plural: bilarna, husen", opens = ["defplur"] },
-  { focus = "definite noun with adjective", opens = [] },
-  { focus = "ligga and lägga, sitta and sätta", opens = [] },
+  { focus = "definite noun with adjective", opens = [], practise = ["detadj"] },
+  { focus = "ligga and lägga, sitta and sätta", opens = [], practise = ["ligga/vb", "lägga/vb", "sitta/vb", "sätta/vb"] },
   { focus = "ordinal numbers: första, andra", opens = ["ord"] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -89,11 +92,11 @@ units = [
 title = "Shopping for Clothes"
 themes = ["clothing", "colors", "objects"]
 units = [
-  { focus = "vilken, vilket, vilka", opens = [] },
-  { focus = "någon, ingen, all", opens = [] },
+  { focus = "vilken, vilket, vilka", opens = [], practise = ["vilken/x", "vilket/x", "vilka/x"] },
+  { focus = "någon, ingen, all", opens = [], practise = ["någon/x", "ingen/x", "all/x"] },
   { focus = "second conjugation, past and supine: köpte, köpt", opens = ["v2"] },
   { focus = "third conjugation, past and supine: bodde, bott", opens = ["v3"] },
-  { focus = "adverbs of place: här and hit, där and dit", opens = [] },
+  { focus = "adverbs of place: här and hit, där and dit", opens = [], practise = ["här/x", "hit/x", "där/x", "dit/x"] },
 ]
 
 [[chapter]]
@@ -101,8 +104,8 @@ title = "Eating in a Restaurant"
 themes = ["food"]
 units = [
   { focus = "comparison of adjectives: större, störst", opens = ["cmp"] },
-  { focus = "comparison of adverbs", opens = [] },
-  { focus = "adjectives before nouns", opens = [] },
+  { focus = "comparison of adverbs", opens = [], practise = ["advcmp"] },
+  { focus = "adjectives before nouns", opens = [], practise = ["attr"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -114,15 +117,15 @@ units = [
   { focus = "reflexive verbs: sätta sig", opens = ["refl"] },
   { focus = "more auxiliaries: skulle, borde", opens = ["cond"] },
   { focus = "the imperative: kom, vänta", opens = ["imp"] },
-  { focus = "då and sedan", opens = [] },
-  { focus = "före and innan", opens = [] },
+  { focus = "då and sedan", opens = [], practise = ["då/x", "sedan/x"] },
+  { focus = "före and innan", opens = [], practise = ["före/x", "innan/x"] },
 ]
 
 [[chapter]]
 title = "Nations, Languages and Nationalities"
 themes = ["geography", "travel", "people"]
 units = [
-  { focus = "the pronoun man", opens = [] },
+  { focus = "the pronoun man", opens = [], practise = ["man/x"] },
   { focus = "time adverbials", opens = [] },
   { focus = "nations, nationalities, languages", opens = [] },
   { focus = "vocabulary", opens = [] },
@@ -134,8 +137,8 @@ title = "Social Gatherings"
 themes = ["people", "feelings", "celebration", "communication"]
 units = [
   { focus = "prepositions of place", opens = [] },
-  { focus = "placement of adverbs, continued", opens = [] },
-  { focus = "idiomatic expressions", opens = [] },
+  { focus = "placement of adverbs, continued", opens = [], practise = ["advpos", "subadv"] },
+  { focus = "idiomatic expressions", opens = [], practise = ["idiom"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -145,8 +148,8 @@ title = "On the Way to the Country"
 themes = ["nature", "animals", "travel"]
 units = [
   { focus = "fourth conjugation and irregular verbs, past and supine: skrev, skrivit", opens = ["v4"] },
-  { focus = "tycka, tänka, tro", opens = [] },
-  { focus = "där and dit as relative adverbs", opens = [] },
+  { focus = "tycka, tänka, tro", opens = [], practise = ["tycka/vb", "tänka/vb", "tro/vb"] },
+  { focus = "där and dit as relative adverbs", opens = [], practise = ["reladv"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
@@ -166,8 +169,8 @@ units = [
 title = "Holidays and Traditions"
 themes = ["celebration", "belief", "food"]
 units = [
-  { focus = "compound nouns", opens = [] },
-  { focus = "compound verbs", opens = [] },
+  { focus = "compound nouns", opens = [], practise = ["compound"] },
+  { focus = "compound verbs", opens = [], practise = ["partverb"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },

@@ -1,88 +1,83 @@
-{"id": "8s:7baeef0", "unit": 25, "sv": "Boet var tomt.", "en": ["The nest was empty."], "source": "8 Sidor", "targets": ["bo/nn"]}
-{"id": "lb:b1f29d40c-b1fd9ed5d", "unit": 25, "sv": "Han gick bort till skrivbordet.", "en": ["He walked over to the desk.", "He went over to the desk."], "source": "LäSBarT", "targets": ["skrivbord/nn"]}
-{"id": "8s:7ec7cb3", "unit": 25, "sv": "Där finns skrivbord, lampor och andra saker.", "en": ["There are desks, lamps and other things there.", "There are desks, lamps and other things."], "source": "8 Sidor", "targets": ["skrivbord/nn"]}
-{"id": "lb:15d622f5-158afaa8", "unit": 25, "sv": "Rösten kom från mina föräldrars sovrum.", "en": ["The voice came from my parents' bedroom."], "source": "LäSBarT", "targets": ["sovrum/nn"]}
-{"id": "lb:b12b48fda-b1280fa8d", "unit": 25, "sv": "De verkar inte särskilt trevliga.", "en": ["They do not seem particularly nice.", "They do not seem especially nice."], "source": "LäSBarT", "targets": ["särskilt/x"]}
-{"id": "lb:b161603c6-b130c86ac", "unit": 25, "sv": "Det var inte särskilt kul.", "en": ["It was not particularly fun.", "It was not especially fun."], "source": "LäSBarT", "targets": ["särskilt/x"]}
-{"id": "lb:104566a3-10337ab0", "unit": 25, "sv": "Mr Browns kontor var inte särskilt stort.", "en": ["Mr Brown's office was not particularly big.", "Mr Brown's office was not especially large."], "source": "LäSBarT", "targets": ["särskilt/x"]}
-{"id": "lb:109eb8e0-101e6f96", "unit": 25, "sv": "Båda mår bra nu.", "en": ["Both are well now.", "Both are feeling fine now.", "Both feel fine now."], "source": "LäSBarT", "targets": ["båda/x"]}
-{"id": "8s:069299b", "unit": 25, "sv": "De har förlorat båda.", "en": ["They have lost both."], "source": "8 Sidor", "targets": ["båda/x", "förlora/vb"]}
-{"id": "lb:2a4b0ff5-2a3348a0", "unit": 25, "sv": "Danne märker det förstås.", "en": ["Danne notices it, of course.", "Of course Danne notices it."], "source": "LäSBarT", "targets": ["märka/vb"]}
-{"id": "lb:b1c106fcb-b1ce2e484", "unit": 25, "sv": "Han märker mig inte.", "en": ["He does not notice me."], "source": "LäSBarT", "targets": ["märka/vb"]}
-{"id": "lb:b1ff2e700-b11c99ab8", "unit": 25, "sv": "Det märker förstås mamma.", "en": ["Mom notices that, of course.", "Of course Mom notices that.", "Mum notices that, of course."], "source": "LäSBarT", "targets": ["märka/vb"]}
+{"id": "lb:32d9ace43-3271e10b5", "unit": 25, "sv": "Sverige får det tufft.", "en": ["Sweden is going to have a tough time.", "Sweden will have a tough time."], "source": "LäSBarT", "targets": ["tuff/av"]}
 {"id": "8s:03f5d35", "unit": 25, "sv": "Serien har åtta delar.", "en": ["The series has eight parts."], "source": "8 Sidor", "targets": ["serie/nn"]}
-{"id": "8s:06491d7", "unit": 25, "sv": "Serien heter Squid game.", "en": ["The series is called Squid Game."], "source": "8 Sidor", "targets": ["serie/nn"]}
-{"id": "8s:0a6aac1", "unit": 25, "sv": "Serien är från Sydkorea.", "en": ["The series is from South Korea."], "source": "8 Sidor", "targets": ["serie/nn"]}
-{"id": "lb:10844485-10d76167", "unit": 25, "sv": "Det gör hon jämt.", "en": ["She does that all the time.", "She always does that."], "source": "LäSBarT", "targets": ["jämt/x"]}
-{"id": "lb:156453c1-157895cc", "unit": 25, "sv": "Jämt var det likadant.", "en": ["It was always the same.", "It was the same all the time."], "source": "LäSBarT", "targets": ["jämt/x"]}
-{"id": "lb:3221b2c57-32c548329", "unit": 25, "sv": "Han gjorde ett mål.", "en": ["He scored a goal.", "He scored one goal."], "source": "LäSBarT", "targets": ["mål/nn"]}
-{"id": "lb:32ac14345-3271eb221", "unit": 25, "sv": "Ukraina gjorde tre mål.", "en": ["Ukraine scored three goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
-{"id": "lb:b123e8f7d-b17213c05", "unit": 25, "sv": "Allting är bra.", "en": ["Everything is fine.", "Everything is good."], "source": "LäSBarT", "targets": ["allting/x"]}
-{"id": "lb:b1fc9d1c0-b1e4671fb", "unit": 25, "sv": "Du gör ju allting rätt.", "en": ["You do everything right, you know.", "You do everything right."], "source": "LäSBarT", "targets": ["allting/x"]}
-{"id": "lb:32bc04970-32181340b", "unit": 25, "sv": "Sverige kom femma.", "en": ["Sweden came fifth.", "Sweden finished fifth."], "source": "LäSBarT", "targets": ["femma/nn"]}
-{"id": "8s:0a36eeb", "unit": 25, "sv": "De måste ha utbildning.", "en": ["They must have an education.", "They must have training.", "They have to have an education."], "source": "8 Sidor", "targets": ["utbildning/nn"]}
-{"id": "lb:8a35ecec5-8a59ab81b", "unit": 25, "sv": "Personal ska få utbildning.", "en": ["Staff will get training.", "Staff are going to get training.", "Staff will get education."], "source": "LäSBarT", "targets": ["utbildning/nn"]}
-{"id": "lb:10f870df-108b94f0", "unit": 25, "sv": "Nu är Milo glad att han har två askar.", "en": ["Now Milo is glad that he has two boxes.", "Now Milo is happy that he has two boxes."], "source": "LäSBarT", "targets": ["ask/nn"]}
-{"id": "lb:2a02dc2c-2af363d0", "unit": 25, "sv": "Sen kommer han på att han behöver en ask.", "en": ["Then he realizes that he needs a box.", "Then he realises that he needs a box."], "source": "LäSBarT", "targets": ["ask/nn"]}
-{"id": "lb:10facd40-103f8f5b", "unit": 25, "sv": "Jag vänder mig om.", "en": ["I turn around.", "I am turning around."], "source": "LäSBarT", "targets": ["vända/vb"]}
-{"id": "lb:b19b4fd2b-b199839d3", "unit": 25, "sv": "Vi kanske ska vända tillbaka?", "en": ["Maybe we should turn back?", "Perhaps we should turn back?"], "source": "LäSBarT", "targets": ["vända/vb"]}
-{"id": "lb:8a861d3ff-8af2bd23f", "unit": 25, "sv": "Han har ingen makt.", "en": ["He has no power."], "source": "LäSBarT", "targets": ["makt/nn"]}
 {"id": "lb:321862ae0-3207da57d", "unit": 25, "sv": "Landet behöver en president.", "en": ["The country needs a president."], "source": "LäSBarT", "targets": ["president/nn"]}
-{"id": "8s:069eb3f", "unit": 25, "sv": "Han är Kinas president.", "en": ["He is China's president.", "He is the president of China."], "source": "8 Sidor", "targets": ["president/nn"]}
-{"id": "8s:c48ae14", "unit": 25, "sv": "Teodor förlorade den kampen.", "en": ["Teodor lost that fight.", "Teodor lost that battle."], "source": "8 Sidor", "targets": ["förlora/vb", "kamp/nn"]}
-{"id": "lb:b1943edcf-b124ec2bc", "unit": 25, "sv": "Ingen vet nånting än.", "en": ["Nobody knows anything yet.", "No one knows anything yet."], "source": "LäSBarT", "targets": ["nånting/x"]}
-{"id": "lb:2a241230-2ab327b5", "unit": 25, "sv": "Ruben hade inte gjort nånting.", "en": ["Ruben had not done anything.", "Ruben had done nothing."], "source": "LäSBarT", "targets": ["nånting/x"]}
-{"id": "lb:2a458c2c-2ad90a11", "unit": 25, "sv": "Skolgården är nästan tom.", "en": ["The schoolyard is almost empty."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
-{"id": "lb:156f823e-150f8355", "unit": 25, "sv": "Vi fick börja dagen ute på skolgården.", "en": ["We got to start the day out in the schoolyard.", "We had to start the day out in the schoolyard."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
-{"id": "lb:2aa3e8e8-2af99839", "unit": 25, "sv": "Nästa dag ser han Stina på skolgården.", "en": ["The next day he sees Stina in the schoolyard."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
-{"id": "lb:8a1b1c8fd-8ad0e486c", "unit": 25, "sv": "Svenska kyrkan ordnar mycket för ungdomar.", "en": ["The Church of Sweden organizes a lot for young people.", "The Church of Sweden arranges a lot for young people."], "source": "LäSBarT", "targets": ["ungdom/nn"]}
-{"id": "lb:32634f825-32d916d70", "unit": 25, "sv": "Bara tre av tio ungdomar har gått till polisen.", "en": ["Only three out of ten young people have gone to the police.", "Only three of ten young people have gone to the police."], "source": "LäSBarT", "targets": ["ungdom/nn"]}
-{"id": "8s:0636e70", "unit": 25, "sv": "Det var förra veckan.", "en": ["It was last week.", "That was last week."], "source": "8 Sidor", "targets": ["förra/av"]}
-{"id": "8s:0a3036d", "unit": 25, "sv": "Den kom förra sommaren.", "en": ["It came last summer."], "source": "8 Sidor", "targets": ["förra/av"]}
 {"id": "8s:062f893", "unit": 25, "sv": "Han har redan röstat.", "en": ["He has already voted."], "source": "8 Sidor", "targets": ["rösta/vb"]}
+{"id": "8s:7b80cc2", "unit": 25, "sv": "Ungefär hälften är tillbaka.", "en": ["About half are back.", "Approximately half are back.", "Roughly half are back."], "source": "8 Sidor", "targets": ["hälft/nn"]}
 {"id": "8s:06b9d38", "unit": 25, "sv": "Han var från Centerpartiet.", "en": ["He was from the Centre Party.", "He was from the Center Party."], "source": "8 Sidor", "targets": ["centerparti/nn"]}
+{"id": "lb:105b5495-103cff17", "unit": 25, "sv": "Hon måste rädda honom!", "en": ["She has to save him!", "She must save him!"], "source": "LäSBarT", "targets": ["rädda/vb"]}
+{"id": "lb:10844485-10d76167", "unit": 25, "sv": "Det gör hon jämt.", "en": ["She does that all the time.", "She always does that."], "source": "LäSBarT", "targets": ["jämt/x"]}
+{"id": "lb:10eea069-1068b44a", "unit": 25, "sv": "Det här är livet!", "en": ["This is the life!", "This is life!"], "source": "LäSBarT", "targets": ["liv/nn"]}
+{"id": "lb:2a4b0ff5-2a3348a0", "unit": 25, "sv": "Danne märker det förstås.", "en": ["Danne notices it, of course.", "Of course Danne notices it."], "source": "LäSBarT", "targets": ["märka/vb"]}
+{"id": "8s:061a414", "unit": 25, "sv": "Vad gör de sedan?", "en": ["What do they do then?", "What do they do afterwards?", "What are they doing then?"], "source": "8 Sidor", "targets": ["sedan/x"]}
+{"id": "8s:3e971f8", "unit": 25, "sv": "De kontrollerar sina gränser.", "en": ["They check their borders.", "They control their borders.", "They are checking their borders."], "source": "8 Sidor", "targets": ["kontrollera/vb"]}
+{"id": "lb:b12b48fda-b1280fa8d", "unit": 25, "sv": "De verkar inte särskilt trevliga.", "en": ["They do not seem particularly nice.", "They do not seem especially nice."], "source": "LäSBarT", "targets": ["särskilt/x"]}
+{"id": "lb:b1f29d40c-b1fd9ed5d", "unit": 25, "sv": "Han gick bort till skrivbordet.", "en": ["He walked over to the desk.", "He went over to the desk."], "source": "LäSBarT", "targets": ["skrivbord/nn"]}
+{"id": "lb:15d622f5-158afaa8", "unit": 25, "sv": "Rösten kom från mina föräldrars sovrum.", "en": ["The voice came from my parents' bedroom."], "source": "LäSBarT", "targets": ["sovrum/nn"]}
+{"id": "lb:1057f69d-10637ec2", "unit": 25, "sv": "Milo fattar det knappt.", "en": ["Milo hardly understands it.", "Milo barely understands it."], "source": "LäSBarT", "targets": ["knappt/x"]}
+{"id": "8s:032db1d", "unit": 25, "sv": "Planen är inte rättvis.", "en": ["The plan is not fair."], "source": "8 Sidor", "targets": ["rättvis/av"]}
+{"id": "lb:109c2171-1023924b", "unit": 25, "sv": "Det ser så tufft ut.", "en": ["It looks so cool.", "It looks so tough."], "source": "LäSBarT", "targets": ["tuff/av"]}
+{"id": "8s:06491d7", "unit": 25, "sv": "Serien heter Squid game.", "en": ["The series is called Squid Game."], "source": "8 Sidor", "targets": ["serie/nn"]}
+{"id": "8s:0636e70", "unit": 25, "sv": "Det var förra veckan.", "en": ["It was last week.", "That was last week."], "source": "8 Sidor", "targets": ["förra/av"]}
 {"id": "8s:4c035df", "unit": 25, "sv": "Det gillar inte Centerpartiet.", "en": ["The Centre Party does not like that.", "The Center Party does not like that."], "source": "8 Sidor", "targets": ["centerparti/nn"]}
-{"id": "lb:32a3ea468-320fee205", "unit": 25, "sv": "Anna Carin blev sexa.", "en": ["Anna Carin came sixth.", "Anna Carin finished sixth.", "Anna Carin was sixth."], "source": "LäSBarT", "targets": ["sexa/nn"]}
-{"id": "lb:2a853839-2a48ebea", "unit": 25, "sv": "Den var full av leksaker.", "en": ["It was full of toys."], "source": "LäSBarT", "targets": ["leksak/nn"]}
-{"id": "8s:ccc96a8", "unit": 25, "sv": "Det var en leksak.", "en": ["It was a toy."], "source": "8 Sidor", "targets": ["leksak/nn"]}
-{"id": "8s:f971877", "unit": 25, "sv": "Det var bara en leksak.", "en": ["It was only a toy.", "It was just a toy."], "source": "8 Sidor", "targets": ["leksak/nn"]}
-{"id": "lb:b1db48825-b1017bde9", "unit": 25, "sv": "Joakim kom en bit efter dem.", "en": ["Joakim came a little way behind them.", "Joakim came a bit behind them."], "source": "LäSBarT", "targets": ["bit/nn"]}
-{"id": "8s:067bbd7", "unit": 25, "sv": "Det brukar många missa.", "en": ["Many people usually miss that.", "Many usually miss that."], "source": "8 Sidor", "targets": ["missa/vb"]}
-{"id": "8s:0a964f7", "unit": 25, "sv": "Många har missat mycket.", "en": ["Many have missed a lot.", "Many people have missed a lot."], "source": "8 Sidor", "targets": ["missa/vb"]}
-{"id": "lb:1081d3af-10886179", "unit": 25, "sv": "Milo missade igen.", "en": ["Milo missed again."], "source": "LäSBarT", "targets": ["missa/vb"]}
+{"id": "lb:15acf192-15fc5a55", "unit": 25, "sv": "De måste rädda Ricke!", "en": ["They have to save Ricke!", "They must save Ricke!"], "source": "LäSBarT", "targets": ["rädda/vb"]}
+{"id": "lb:156453c1-157895cc", "unit": 25, "sv": "Jämt var det likadant.", "en": ["It was always the same.", "It was the same all the time."], "source": "LäSBarT", "targets": ["jämt/x"]}
+{"id": "8s:068a61f", "unit": 25, "sv": "Läkare räddade hans liv.", "en": ["Doctors saved his life."], "source": "8 Sidor", "targets": ["liv/nn", "rädda/vb"]}
+{"id": "8s:7baeef0", "unit": 25, "sv": "Boet var tomt.", "en": ["The nest was empty."], "source": "8 Sidor", "targets": ["bo/nn"]}
+{"id": "lb:b1c106fcb-b1ce2e484", "unit": 25, "sv": "Han märker mig inte.", "en": ["He does not notice me."], "source": "LäSBarT", "targets": ["märka/vb"]}
+{"id": "lb:2abdaf05-2a0c6374", "unit": 25, "sv": "Vi får ta det sedan.", "en": ["We will have to take that later.", "We will have to take it later.", "We will have to deal with that later."], "source": "LäSBarT", "targets": ["sedan/x"]}
+{"id": "lb:b161603c6-b130c86ac", "unit": 25, "sv": "Det var inte särskilt kul.", "en": ["It was not particularly fun.", "It was not especially fun."], "source": "LäSBarT", "targets": ["särskilt/x"]}
+{"id": "8s:7ec7cb3", "unit": 25, "sv": "Där finns skrivbord, lampor och andra saker.", "en": ["There are desks, lamps and other things there.", "There are desks, lamps and other things."], "source": "8 Sidor", "targets": ["skrivbord/nn"]}
+{"id": "lb:b1cd4569f-b1c4d95ad", "unit": 25, "sv": "Jag känner knappt igen honom.", "en": ["I hardly recognize him.", "I barely recognize him."], "source": "LäSBarT", "targets": ["knappt/x"]}
 {"id": "8s:06639e7", "unit": 25, "sv": "På onsdagen förlorade de.", "en": ["On Wednesday they lost.", "They lost on Wednesday."], "source": "8 Sidor", "targets": ["förlora/vb"]}
-{"id": "8s:0a4d29c", "unit": 25, "sv": "Jag hade förlorat allt.", "en": ["I had lost everything."], "source": "8 Sidor", "targets": ["förlora/vb"]}
-{"id": "lb:32faab9db-3201e4f2b", "unit": 25, "sv": "Han gjorde två mål.", "en": ["He scored two goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
+{"id": "8s:4cdcf97", "unit": 25, "sv": "De bygger hus också.", "en": ["They build houses too.", "They are building houses too.", "They also build houses."], "source": "8 Sidor", "targets": ["bygga/vb"]}
+{"id": "lb:3295f0b2d-32305777f", "unit": 25, "sv": "Det är en tuff grupp.", "en": ["It is a tough group."], "source": "LäSBarT", "targets": ["tuff/av"]}
+{"id": "8s:0a6aac1", "unit": 25, "sv": "Serien är från Sydkorea.", "en": ["The series is from South Korea."], "source": "8 Sidor", "targets": ["serie/nn"]}
+{"id": "8s:0a3036d", "unit": 25, "sv": "Den kom förra sommaren.", "en": ["It came last summer."], "source": "8 Sidor", "targets": ["förra/av"]}
+{"id": "8s:069eb3f", "unit": 25, "sv": "Han är Kinas president.", "en": ["He is China's president.", "He is the president of China."], "source": "8 Sidor", "targets": ["president/nn"]}
+{"id": "lb:15773913-15bfb44e", "unit": 25, "sv": "Du har räddat hans liv.", "en": ["You have saved his life."], "source": "LäSBarT", "targets": ["liv/nn", "rädda/vb"]}
+{"id": "8s:85b0bfc", "unit": 25, "sv": "Branden blev mycket stor.", "en": ["The fire became very big.", "The fire got very big.", "The fire became very large."], "source": "8 Sidor", "targets": ["brand/nn"]}
+{"id": "lb:b1ff2e700-b11c99ab8", "unit": 25, "sv": "Det märker förstås mamma.", "en": ["Mom notices that, of course.", "Of course Mom notices that.", "Mum notices that, of course."], "source": "LäSBarT", "targets": ["märka/vb"]}
+{"id": "lb:8aa826342-8a48f61c7", "unit": 25, "sv": "Det gäller särskilt kvinnor och invandrare.", "en": ["That applies especially to women and immigrants.", "It applies especially to women and immigrants.", "This applies especially to women and immigrants."], "source": "LäSBarT", "targets": ["invandrare/nn", "särskilt/x"]}
+{"id": "lb:b1f431cb5-b1b18ce06", "unit": 25, "sv": "Mig verkade han knappt se.", "en": ["He hardly seemed to see me.", "He barely seemed to see me."], "source": "LäSBarT", "targets": ["knappt/x"]}
+{"id": "8s:16e093e", "unit": 25, "sv": "Det är inte rättvist.", "en": ["It is not fair.", "That is not fair."], "source": "8 Sidor", "targets": ["rättvis/av"]}
+{"id": "lb:3221b2c57-32c548329", "unit": 25, "sv": "Han gjorde ett mål.", "en": ["He scored a goal.", "He scored one goal."], "source": "LäSBarT", "targets": ["mål/nn"]}
+{"id": "8s:0ad9add", "unit": 25, "sv": "Följer du någon serie?", "en": ["Do you follow any series?", "Are you following any series?"], "source": "8 Sidor", "targets": ["serie/nn"]}
+{"id": "8s:13edc06", "unit": 25, "sv": "Han var landets president.", "en": ["He was the country's president.", "He was the president of the country."], "source": "8 Sidor", "targets": ["president/nn"]}
 {"id": "8s:0aa8275", "unit": 25, "sv": "Bara män fick rösta.", "en": ["Only men were allowed to vote.", "Only men got to vote."], "source": "8 Sidor", "targets": ["rösta/vb"]}
 {"id": "lb:b171a1653-b137b68c2", "unit": 25, "sv": "Det gjorde han jämt.", "en": ["He did that all the time.", "He always did that."], "source": "LäSBarT", "targets": ["jämt/x"]}
-{"id": "8s:0ad9add", "unit": 25, "sv": "Följer du någon serie?", "en": ["Do you follow any series?", "Are you following any series?"], "source": "8 Sidor", "targets": ["serie/nn"]}
-{"id": "lb:b19c90bd4-b13719bb9", "unit": 25, "sv": "De vinner nästan jämt.", "en": ["They almost always win.", "They win almost all the time."], "source": "LäSBarT", "targets": ["jämt/x"]}
-{"id": "8s:0af252a", "unit": 25, "sv": "Hon gjorde tre mål.", "en": ["She scored three goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
-{"id": "lb:10b8ff0e-1040fe4a", "unit": 25, "sv": "Båda är rädda för bollar.", "en": ["Both are afraid of balls.", "Both are scared of balls."], "source": "LäSBarT", "targets": ["båda/x"]}
+{"id": "8s:96d0a59", "unit": 25, "sv": "Det blev stora bränder.", "en": ["There were big fires.", "There were large fires."], "source": "8 Sidor", "targets": ["brand/nn"]}
 {"id": "lb:10cd6b5a-1010efe7", "unit": 25, "sv": "De märker det.", "en": ["They notice it.", "They notice that."], "source": "LäSBarT", "targets": ["märka/vb"]}
-{"id": "8s:1364167", "unit": 25, "sv": "Serien är nästan sann.", "en": ["The series is almost true."], "source": "8 Sidor", "targets": ["serie/nn"]}
-{"id": "lb:15ad0a6d-15dc2aac", "unit": 25, "sv": "Båda såg nästan sjuka ut.", "en": ["Both looked almost ill.", "Both looked almost sick."], "source": "LäSBarT", "targets": ["båda/x"]}
+{"id": "8s:dbdae82", "unit": 25, "sv": "Hennes resultat räknas inte.", "en": ["Her result does not count.", "Her results do not count."], "source": "8 Sidor", "targets": ["räknas/vb"]}
+{"id": "lb:104566a3-10337ab0", "unit": 25, "sv": "Mr Browns kontor var inte särskilt stort.", "en": ["Mr Brown's office was not particularly big.", "Mr Brown's office was not especially large."], "source": "LäSBarT", "targets": ["särskilt/x"]}
+{"id": "lb:b1f8e3721-b18b1cc49", "unit": 25, "sv": "Vi ser dig ju knappt.", "en": ["We hardly see you, you know.", "We barely see you.", "We hardly see you."], "source": "LäSBarT", "targets": ["knappt/x"]}
+{"id": "8s:0327bb5", "unit": 25, "sv": "Han har fru och tre barn.", "en": ["He has a wife and three children.", "He has a wife and three kids."], "source": "8 Sidor", "targets": ["fru/nn"]}
+{"id": "8s:bea26a5", "unit": 25, "sv": "Det blir tuffa matcher.", "en": ["There will be tough matches.", "They will be tough matches."], "source": "8 Sidor", "targets": ["tuff/av"]}
+{"id": "lb:32ac14345-3271eb221", "unit": 25, "sv": "Ukraina gjorde tre mål.", "en": ["Ukraine scored three goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
+{"id": "lb:32de09743-32e789fa9", "unit": 25, "sv": "Andra röstade nej.", "en": ["Others voted no."], "source": "LäSBarT", "targets": ["rösta/vb"]}
+{"id": "lb:b19c90bd4-b13719bb9", "unit": 25, "sv": "De vinner nästan jämt.", "en": ["They almost always win.", "They win almost all the time."], "source": "LäSBarT", "targets": ["jämt/x"]}
+{"id": "8s:f995090", "unit": 25, "sv": "Det är stora bränder.", "en": ["There are big fires.", "There are large fires."], "source": "8 Sidor", "targets": ["brand/nn"]}
 {"id": "lb:2a241ab7-2a0b4a5d", "unit": 25, "sv": "Märker du ingenting?", "en": ["Do you not notice anything?", "Do you notice nothing?"], "source": "LäSBarT", "targets": ["märka/vb"]}
-{"id": "8s:13c8bb9", "unit": 25, "sv": "Vad är ditt mål?", "en": ["What is your goal?"], "source": "8 Sidor", "targets": ["mål/nn"]}
-{"id": "8s:13edc06", "unit": 25, "sv": "Han var landets president.", "en": ["He was the country's president.", "He was the president of the country."], "source": "8 Sidor", "targets": ["president/nn"]}
-{"id": "lb:2aac9a92-2a9a5e15", "unit": 25, "sv": "Det vill han inte missa.", "en": ["He does not want to miss that.", "He does not want to miss it."], "source": "LäSBarT", "targets": ["missa/vb"]}
-{"id": "8s:16143a7", "unit": 25, "sv": "Han gjorde mål direkt.", "en": ["He scored right away.", "He scored immediately.", "He scored a goal right away."], "source": "8 Sidor", "targets": ["mål/nn"]}
+{"id": "8s:c4ae919", "unit": 25, "sv": "Ingen ska kontrollera det.", "en": ["Nobody is going to check that.", "No one is going to check that.", "Nobody will check it."], "source": "8 Sidor", "targets": ["kontrollera/vb"]}
+{"id": "8s:069299b", "unit": 25, "sv": "De har förlorat båda.", "en": ["They have lost both."], "source": "8 Sidor", "targets": ["förlora/vb"]}
+{"id": "lb:32faab9db-3201e4f2b", "unit": 25, "sv": "Han gjorde två mål.", "en": ["He scored two goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
+{"id": "8s:0a4d29c", "unit": 25, "sv": "Jag hade förlorat allt.", "en": ["I had lost everything."], "source": "8 Sidor", "targets": ["förlora/vb"]}
+{"id": "8s:0af252a", "unit": 25, "sv": "Hon gjorde tre mål.", "en": ["She scored three goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
 {"id": "lb:2aee50b1-2aa0f2ef", "unit": 25, "sv": "Alva verkar inte märka något.", "en": ["Alva does not seem to notice anything."], "source": "LäSBarT", "targets": ["märka/vb"]}
+{"id": "8s:1364167", "unit": 25, "sv": "Serien är nästan sann.", "en": ["The series is almost true."], "source": "8 Sidor", "targets": ["serie/nn"]}
 {"id": "lb:2af42598-2a24a3e7", "unit": 25, "sv": "Jag gjorde mål.", "en": ["I scored.", "I scored a goal."], "source": "LäSBarT", "targets": ["mål/nn"]}
 {"id": "lb:3205fafa0-32b5113d8", "unit": 25, "sv": "USA gjorde mål.", "en": ["The USA scored.", "The USA scored a goal.", "USA scored."], "source": "LäSBarT", "targets": ["mål/nn"]}
+{"id": "8s:13c8bb9", "unit": 25, "sv": "Vad är ditt mål?", "en": ["What is your goal?"], "source": "8 Sidor", "targets": ["mål/nn"]}
+{"id": "8s:16143a7", "unit": 25, "sv": "Han gjorde mål direkt.", "en": ["He scored right away.", "He scored immediately.", "He scored a goal right away."], "source": "8 Sidor", "targets": ["mål/nn"]}
 {"id": "8s:167f0d8", "unit": 25, "sv": "Han gjorde sex mål.", "en": ["He scored six goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
+{"id": "lb:32a2b817a-32a1f2cc0", "unit": 25, "sv": "Linnea gjorde hela nio mål.", "en": ["Linnea scored as many as nine goals.", "Linnea scored a whole nine goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
 {"id": "8s:169d07d", "unit": 25, "sv": "Hon gjorde fem mål.", "en": ["She scored five goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
 {"id": "8s:16ae389", "unit": 25, "sv": "Zlatan gjorde också mål.", "en": ["Zlatan also scored.", "Zlatan scored too.", "Zlatan also scored a goal."], "source": "8 Sidor", "targets": ["mål/nn"]}
-{"id": "8s:16b7f6c", "unit": 25, "sv": "Folket ska välja president.", "en": ["The people will elect a president.", "The people are going to elect a president.", "The people will choose a president."], "source": "8 Sidor", "targets": ["president/nn"]}
-{"id": "lb:326088a4f-328f98ef0", "unit": 25, "sv": "De missade alla sina chanser.", "en": ["They missed all their chances."], "source": "LäSBarT", "targets": ["missa/vb"]}
-{"id": "lb:32a2b817a-32a1f2cc0", "unit": 25, "sv": "Linnea gjorde hela nio mål.", "en": ["Linnea scored as many as nine goals.", "Linnea scored a whole nine goals."], "source": "LäSBarT", "targets": ["mål/nn"]}
-{"id": "lb:32de09743-32e789fa9", "unit": 25, "sv": "Andra röstade nej.", "en": ["Others voted no."], "source": "LäSBarT", "targets": ["rösta/vb"]}
-{"id": "8s:3ef636f", "unit": 25, "sv": "Serien blev mycket populär.", "en": ["The series became very popular."], "source": "8 Sidor", "targets": ["serie/nn"]}
 {"id": "lb:8aaa616c5-8a223a379", "unit": 25, "sv": "Man ska inte förlora den.", "en": ["You should not lose it.", "One should not lose it."], "source": "LäSBarT", "targets": ["förlora/vb"]}
-{"id": "8s:3efcc5f", "unit": 25, "sv": "Han gjorde tre mål.", "en": ["He scored three goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
-{"id": "lb:b10e266f4-b1dde102b", "unit": 25, "sv": "De såg båda snälla ut.", "en": ["They both looked kind.", "Both of them looked kind.", "They both looked nice."], "source": "LäSBarT", "targets": ["båda/x"]}
+{"id": "8s:16b7f6c", "unit": 25, "sv": "Folket ska välja president.", "en": ["The people will elect a president.", "The people are going to elect a president.", "The people will choose a president."], "source": "8 Sidor", "targets": ["president/nn"]}
 {"id": "lb:b12ad185f-b1c74724c", "unit": 25, "sv": "Majsan märker ingenting.", "en": ["Majsan notices nothing.", "Majsan does not notice anything."], "source": "LäSBarT", "targets": ["märka/vb"]}
-{"id": "8s:47ebbc1", "unit": 25, "sv": "Det är mitt mål.", "en": ["That is my goal.", "It is my goal."], "source": "8 Sidor", "targets": ["mål/nn"]}
-{"id": "8s:4c0bd28", "unit": 25, "sv": "USA har stor makt.", "en": ["The USA has great power.", "The USA has a lot of power."], "source": "8 Sidor", "targets": ["makt/nn"]}
 {"id": "lb:b169d4a20-b1783a63c", "unit": 25, "sv": "Mamma jobbar jämt.", "en": ["Mom works all the time.", "Mum works all the time.", "Mom is always working."], "source": "LäSBarT", "targets": ["jämt/x"]}
+{"id": "8s:3ef636f", "unit": 25, "sv": "Serien blev mycket populär.", "en": ["The series became very popular."], "source": "8 Sidor", "targets": ["serie/nn"]}
+{"id": "8s:3efcc5f", "unit": 25, "sv": "Han gjorde tre mål.", "en": ["He scored three goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
+{"id": "8s:47ebbc1", "unit": 25, "sv": "Det är mitt mål.", "en": ["That is my goal.", "It is my goal."], "source": "8 Sidor", "targets": ["mål/nn"]}
 {"id": "8s:4c412d9", "unit": 25, "sv": "Han gjorde fyra mål.", "en": ["He scored four goals."], "source": "8 Sidor", "targets": ["mål/nn"]}
+{"id": "8s:7bc0191", "unit": 25, "sv": "Deras liv är hårt.", "en": ["Their lives are hard.", "Their life is hard."], "source": "8 Sidor", "targets": ["liv/nn"]}

@@ -100,7 +100,7 @@ def run():
     for k, idx in index.items():
         support[k] = sum(weight[i] for i in idx)
 
-    known, intro = set(), {}
+    known, intro, unknown_practise = set(), {}, []
     sole, two = collections.Counter(), collections.Counter()   # weighted sentences 1 / 2 words short
     usable = collections.Counter()                             # sentences per unit (plain count)
     plan = []
@@ -118,9 +118,14 @@ def run():
         here = {w for t in u["themes"] for w in theme_words[t]}
         later = {w for v in units if v["chapter"] > u["chapter"] for t in v["themes"] for w in theme_words[t]} - here
         words, themed = [], 0
+        due = [k for k in u["practise"] if "/" in k and k not in known]      # a practised word is taught here at the latest
+        for k in due:
+            if k not in universe:
+                unknown_practise.append(f"unit {n}: {k}")
+        due = [k for k in due if k in universe]
         for _ in range(P["words_per_unit"]):
-            best, best_score = None, None
-            for k in universe - known:
+            best, best_score = (due.pop(0), None) if due else (None, None)
+            for k in (universe - known if best is None else ()):
                 if n < L["opens"][level[k]]:
                     continue                                   # this level is not taught yet
                 lemma = lemma_of(k)
@@ -152,6 +157,8 @@ def run():
     common.BUILD.mkdir(exist_ok=True)
     json.dump(dict(gates=gates, units=plan), open(common.PLAN, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     report(plan, universe, level, intro, len(keys), len(pool))
+    for x in unknown_practise:
+        print(f"plan: warning: practise word without a level or with too few sentences, {x}")
     print(f"plan: {len(intro)} words in {len(plan)} units; {sum(usable.values())} of {len(pool)} pool sentences usable")
 
 

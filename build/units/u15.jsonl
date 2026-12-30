@@ -1,100 +1,100 @@
-{"id": "8s:f9c0e41", "unit": 15, "sv": "Fanny Ponce är frisör.", "en": ["Fanny Ponce is a hairdresser."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "8s:7b5c4ef", "unit": 15, "sv": "Frisörer får ha öppet igen.", "en": ["Hairdressers are allowed to be open again.", "Hairdressers may be open again."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "8s:7b8e0ec", "unit": 15, "sv": "De kan också gå till frisören.", "en": ["They can also go to the hairdresser.", "They can go to the hairdresser too."], "source": "8 Sidor", "targets": ["frisör/nn"]}
 {"id": "8s:4ca6b59", "unit": 15, "sv": "Grekland ligger vid Medelhavet.", "en": ["Greece is on the Mediterranean.", "Greece lies on the Mediterranean.", "Greece is by the Mediterranean."], "source": "8 Sidor", "targets": ["vid/x"]}
-{"id": "8s:f97032a", "unit": 15, "sv": "De jobbar extra mycket.", "en": ["They work extra hard.", "They are working extra hard."], "source": "8 Sidor", "targets": ["extra/x"]}
-{"id": "lb:8aedcaa95-8a5b4ca77", "unit": 15, "sv": "Hon är extra glad över Snurre.", "en": ["She is extra happy about Snurre.", "She is especially happy about Snurre."], "source": "LäSBarT", "targets": ["extra/x"]}
-{"id": "lb:2a6ae5d5-2a77ad3f", "unit": 15, "sv": "Love står kvar utanför.", "en": ["Love stays outside.", "Love remains outside.", "Love is still standing outside."], "source": "LäSBarT", "targets": ["utanför/x"]}
-{"id": "8s:0327bb5", "unit": 15, "sv": "Han har fru och tre barn.", "en": ["He has a wife and three children.", "He has a wife and three kids."], "source": "8 Sidor", "targets": ["fru/nn"]}
 {"id": "8s:136e51c", "unit": 15, "sv": "Han är journalist.", "en": ["He is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
-{"id": "8s:7bdf755", "unit": 15, "sv": "Hon är journalist.", "en": ["She is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
-{"id": "8s:859b8d6", "unit": 15, "sv": "Flera av dem mår dåligt.", "en": ["Several of them feel bad.", "Several of them are feeling bad.", "Several of them are unwell."], "source": "8 Sidor", "targets": ["flera/x"]}
-{"id": "8s:06b701b", "unit": 15, "sv": "Det är mycket.", "en": ["It is a lot.", "That is a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "8s:03fd398", "unit": 15, "sv": "Det är inte mycket.", "en": ["It is not much.", "That is not much.", "It is not a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "8s:0a62078", "unit": 15, "sv": "Allt tillsammans blir mycket.", "en": ["Everything together becomes a lot.", "All together it becomes a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "lb:10db0cfe-108540d1", "unit": 15, "sv": "De äter nu.", "en": ["They are eating now.", "They eat now."], "source": "LäSBarT", "targets": ["äta/vb"]}
-{"id": "8s:7b708c5", "unit": 15, "sv": "Han äter inte.", "en": ["He does not eat.", "He is not eating."], "source": "8 Sidor", "targets": ["äta/vb"]}
-{"id": "8s:7e8c7e6", "unit": 15, "sv": "Sen äter de.", "en": ["Then they eat."], "source": "8 Sidor", "targets": ["äta/vb"]}
-{"id": "lb:2ac776bb-2a8bad60", "unit": 15, "sv": "Vad ska jag skriva?", "en": ["What should I write?", "What shall I write?", "What am I going to write?"], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "lb:8aa98fd27-8a1ad6132", "unit": 15, "sv": "Du kan också skriva.", "en": ["You can also write.", "You can write too."], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "lb:b174e0800-b105636e4", "unit": 15, "sv": "Berättar du för Bitte?", "en": ["Are you telling Bitte?", "Will you tell Bitte?", "Do you tell Bitte?"], "source": "LäSBarT", "targets": ["berätta/vb"]}
-{"id": "lb:1003a308-10bc5efc", "unit": 15, "sv": "Du måste berätta för Anita.", "en": ["You must tell Anita.", "You have to tell Anita."], "source": "LäSBarT", "targets": ["berätta/vb"]}
-{"id": "8s:7bf1c37", "unit": 15, "sv": "Olyckor är vanliga.", "en": ["Accidents are common."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:7e124aa", "unit": 15, "sv": "Ibland händer olyckor.", "en": ["Sometimes accidents happen.", "Accidents sometimes happen."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:0a863d5", "unit": 15, "sv": "Det kan hända olyckor.", "en": ["Accidents can happen."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "lb:2a1663f0-2a7f6b24", "unit": 15, "sv": "Du är lik henne.", "en": ["You are like her.", "You look like her.", "You resemble her."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "lb:b1fffd76d-b144e51b7", "unit": 15, "sv": "Den är lik Malte.", "en": ["It is like Malte.", "It looks like Malte."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "lb:b1dabeae3-b170aab35", "unit": 15, "sv": "Hon är rätt lik dig.", "en": ["She is quite like you.", "She looks quite like you.", "She is rather like you."], "source": "LäSBarT", "targets": ["lik/av"]}
+{"id": "8s:f97032a", "unit": 15, "sv": "De jobbar extra mycket.", "en": ["They work extra hard.", "They are working extra hard."], "source": "8 Sidor", "targets": ["extra/x"]}
+{"id": "lb:2aa7a4de-2a39048d", "unit": 15, "sv": "Johan blir rädd.", "en": ["Johan gets scared.", "Johan becomes afraid.", "Johan gets frightened."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:b1afe78c3-b1e62000b", "unit": 15, "sv": "Jag kanske stör.", "en": ["Maybe I am disturbing.", "Perhaps I am disturbing.", "Maybe I am disturbing you."], "source": "LäSBarT", "targets": ["störa/vb"]}
+{"id": "8s:0316ad3", "unit": 15, "sv": "Filmen är lång.", "en": ["The film is long.", "The movie is long."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "8s:166474d", "unit": 15, "sv": "Det är tråkigt.", "en": ["It is boring.", "That is boring.", "It is sad."], "source": "8 Sidor", "targets": ["tråkig/av"]}
+{"id": "lb:8ad114cb6-8a37d21ba", "unit": 15, "sv": "Vad är studiemedel?", "en": ["What is student aid?", "What is student finance?"], "source": "LäSBarT", "targets": ["studiemedel/nn"]}
+{"id": "lb:10372c63-10663932", "unit": 15, "sv": "Kanske sover hon.", "en": ["Maybe she is sleeping.", "Perhaps she is sleeping.", "Maybe she is asleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
 {"id": "8s:0324a7f", "unit": 15, "sv": "Han vill lösa det.", "en": ["He wants to solve it."], "source": "8 Sidor", "targets": ["lösa/vb"]}
-{"id": "8s:03f6558", "unit": 15, "sv": "Jag vill lösa det.", "en": ["I want to solve it."], "source": "8 Sidor", "targets": ["lösa/vb"]}
-{"id": "lb:2ae1100f-2ac5dc33", "unit": 15, "sv": "Jag är speciell.", "en": ["I am special."], "source": "LäSBarT", "targets": ["speciell/av"]}
-{"id": "lb:b1d77ec7e-b12deeaed", "unit": 15, "sv": "Är det nåt speciellt på gång?", "en": ["Is something special going on?", "Is there anything special going on?"], "source": "LäSBarT", "targets": ["speciell/av"]}
-{"id": "lb:2a7e9865-2af8c33a", "unit": 15, "sv": "Nu vet hon att han är speciell.", "en": ["Now she knows that he is special."], "source": "LäSBarT", "targets": ["speciell/av"]}
-{"id": "lb:2abf6ef3-2a1f8571", "unit": 15, "sv": "Alla har ryggsäckar.", "en": ["Everyone has backpacks.", "Everybody has backpacks."], "source": "LäSBarT", "targets": ["ryggsäck/nn"]}
-{"id": "lb:2aca524d-2a473bdb", "unit": 15, "sv": "Jag ska visa dig ryggsäcken.", "en": ["I will show you the backpack.", "I am going to show you the backpack."], "source": "LäSBarT", "targets": ["ryggsäck/nn"]}
-{"id": "lb:2a8e3b2e-2a889b2d", "unit": 15, "sv": "Jag har en bra ryggsäck, tänker Edvin.", "en": ["I have a good backpack, thinks Edvin.", "I have a good backpack, Edvin thinks."], "source": "LäSBarT", "targets": ["ryggsäck/nn"]}
-{"id": "8s:16bde32", "unit": 15, "sv": "Sverige är borta ur fotbolls-VM.", "en": ["Sweden is out of the football World Cup.", "Sweden is out of the soccer World Cup."], "source": "8 Sidor", "targets": ["ur/x"]}
-{"id": "lb:106d74e7-1034ac0c", "unit": 15, "sv": "Milo tar fram kortet.", "en": ["Milo takes out the card.", "Milo gets out the card."], "source": "LäSBarT", "targets": ["kort/nn"]}
-{"id": "lb:10cc8e3c-10750936", "unit": 15, "sv": "Det är då hon ser kortet.", "en": ["That is when she sees the card.", "It is then that she sees the card."], "source": "LäSBarT", "targets": ["kort/nn"]}
-{"id": "lb:32961e0f5-32ab16861", "unit": 15, "sv": "Han ska kunna spela ishockey igen.", "en": ["He will be able to play ice hockey again.", "He will be able to play hockey again."], "source": "LäSBarT", "targets": ["ishockey/nn"]}
-{"id": "8s:47206a7", "unit": 15, "sv": "Jag slutar att spela ishockey.", "en": ["I am going to stop playing ice hockey.", "I am quitting ice hockey.", "I am stopping playing ice hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
-{"id": "8s:859d0ff", "unit": 15, "sv": "Det är dags för ishockey.", "en": ["It is time for ice hockey.", "It is time for hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
+{"id": "8s:db99129", "unit": 15, "sv": "Ekonomin är dålig.", "en": ["The economy is bad."], "source": "8 Sidor", "targets": ["ekonomi/nn"]}
+{"id": "lb:2a1663f0-2a7f6b24", "unit": 15, "sv": "Du är lik henne.", "en": ["You are like her.", "You look like her.", "You resemble her."], "source": "LäSBarT", "targets": ["lik/av"]}
+{"id": "lb:1003febd-10a2e3a2", "unit": 15, "sv": "Vi hör det.", "en": ["We hear it.", "We hear that."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:102604a9-10af3fe3", "unit": 15, "sv": "Det är underbart.", "en": ["It is wonderful.", "That is wonderful."], "source": "LäSBarT", "targets": ["underbar/av"]}
+{"id": "8s:7e92988", "unit": 15, "sv": "Lagen är enkel.", "en": ["The law is simple."], "source": "8 Sidor", "targets": ["enkel/av"]}
+{"id": "8s:1386482", "unit": 15, "sv": "Åsa Landberg är psykolog.", "en": ["Åsa Landberg is a psychologist."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
+{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 15, "sv": "Röker du själv?", "en": ["Do you smoke yourself?"], "source": "LäSBarT", "targets": ["röka/vb"]}
+{"id": "lb:10db0cfe-108540d1", "unit": 15, "sv": "De äter nu.", "en": ["They are eating now.", "They eat now."], "source": "LäSBarT", "targets": ["äta/vb"]}
 {"id": "lb:10e33c33-10175eba", "unit": 15, "sv": "Det känns bra.", "en": ["It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:2ab5416d-2a5c66b9", "unit": 15, "sv": "Den känns bra.", "en": ["It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:2ab93fb9-2aa0f254", "unit": 15, "sv": "Det känns kul.", "en": ["It feels fun."], "source": "LäSBarT", "targets": ["kul/av", "kännas/vb"]}
-{"id": "8s:13adf9e", "unit": 15, "sv": "Nu ska det försvinna.", "en": ["Now it will disappear.", "Now it is going to disappear."], "source": "8 Sidor", "targets": ["försvinna/vb"]}
-{"id": "8s:88829be", "unit": 15, "sv": "Kanske försvinner de nästa gång.", "en": ["Maybe they will disappear next time.", "Perhaps they will disappear next time."], "source": "8 Sidor", "targets": ["försvinna/vb"]}
-{"id": "8s:9645671", "unit": 15, "sv": "Vattnet är bra.", "en": ["The water is good."], "source": "8 Sidor", "targets": ["vatten/nn"]}
-{"id": "8s:03be36d", "unit": 15, "sv": "En del dör.", "en": ["Some die.", "Some are dying."], "source": "8 Sidor", "targets": ["dö/vb"]}
-{"id": "8s:7b4a805", "unit": 15, "sv": "De kan dö.", "en": ["They can die.", "They may die."], "source": "8 Sidor", "targets": ["dö/vb"]}
-{"id": "8s:0ab2cb5", "unit": 15, "sv": "Det är krig.", "en": ["There is a war.", "It is war."], "source": "8 Sidor", "targets": ["krig/nn"]}
-{"id": "8s:96145f9", "unit": 15, "sv": "Kriget bara fortsätter.", "en": ["The war just continues.", "The war just goes on."], "source": "8 Sidor", "targets": ["krig/nn"]}
-{"id": "lb:b1a43338a-b1bd5c59a", "unit": 15, "sv": "Ingenting är roligt.", "en": ["Nothing is fun."], "source": "LäSBarT", "targets": ["rolig/av"]}
-{"id": "8s:859f3e8", "unit": 15, "sv": "Det är roligt.", "en": ["It is fun.", "That is fun.", "It is funny."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "8s:88bbfb7", "unit": 15, "sv": "Det känns roligt.", "en": ["It feels fun."], "source": "8 Sidor", "targets": ["kännas/vb", "rolig/av"]}
-{"id": "lb:10f07020-10465252", "unit": 15, "sv": "Det låter kul.", "en": ["That sounds fun.", "It sounds fun."], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "8s:0ad7c4a", "unit": 15, "sv": "Det är kul.", "en": ["It is fun.", "That is fun."], "source": "8 Sidor", "targets": ["kul/av"]}
-{"id": "8s:7b04ca6", "unit": 15, "sv": "Allt fler saknar jobb.", "en": ["More and more people lack jobs.", "More and more people are without a job."], "source": "8 Sidor", "targets": ["allt/x"]}
-{"id": "8s:7b7ab25", "unit": 15, "sv": "Allt fler säger ja.", "en": ["More and more people say yes.", "More and more people are saying yes."], "source": "8 Sidor", "targets": ["allt/x"]}
-{"id": "lb:32b24624c-322620ad7", "unit": 15, "sv": "Det känns skönt.", "en": ["It feels nice.", "It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:32da7b38f-32de8cd68", "unit": 15, "sv": "Det känns underbart.", "en": ["It feels wonderful."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:b152843f6-b1d38f4d8", "unit": 15, "sv": "Hur känns det?", "en": ["How does it feel?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:1006932f-10e2d76f", "unit": 15, "sv": "Det känns inte bra.", "en": ["It does not feel good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:107a344f-107e34b5", "unit": 15, "sv": "Det känns så svårt.", "en": ["It feels so hard.", "It feels so difficult."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:10bd6afb-105abcc0", "unit": 15, "sv": "Det ser kul ut.", "en": ["It looks fun."], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "lb:10e24022-1081e810", "unit": 15, "sv": "Det låter fortfarande kul.", "en": ["It still sounds fun.", "That still sounds fun."], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "lb:156c0676-152834c4", "unit": 15, "sv": "Jag vill inte dö!", "en": ["I do not want to die!"], "source": "LäSBarT", "targets": ["dö/vb"]}
-{"id": "lb:2a5b1509-2afc1b3a", "unit": 15, "sv": "Det är inte kul!", "en": ["It is not fun!", "That is not fun!"], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "lb:2a5eb0f9-2ae2de69", "unit": 15, "sv": "Ska vi äta nu?", "en": ["Shall we eat now?", "Should we eat now?", "Are we going to eat now?"], "source": "LäSBarT", "targets": ["äta/vb"]}
-{"id": "8s:c440bef", "unit": 15, "sv": "Allt känns tråkigt.", "en": ["Everything feels boring."], "source": "8 Sidor", "targets": ["kännas/vb"]}
-{"id": "lb:2aae5d30-2a596e89", "unit": 15, "sv": "Hur kul är det?", "en": ["How fun is that?", "How fun is it?"], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "8s:f951853", "unit": 15, "sv": "Den är rolig.", "en": ["It is fun.", "It is funny."], "source": "8 Sidor", "targets": ["rolig/av"]}
+{"id": "8s:7bdf755", "unit": 15, "sv": "Hon är journalist.", "en": ["She is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
+{"id": "lb:8aedcaa95-8a5b4ca77", "unit": 15, "sv": "Hon är extra glad över Snurre.", "en": ["She is extra happy about Snurre.", "She is especially happy about Snurre."], "source": "LäSBarT", "targets": ["extra/x"]}
+{"id": "lb:2ac2770c-2ad8ab58", "unit": 15, "sv": "Felix är rädd.", "en": ["Felix is afraid.", "Felix is scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:b1c2d83df-b1b3e6edd", "unit": 15, "sv": "Han stör mig.", "en": ["He disturbs me.", "He is disturbing me.", "He bothers me."], "source": "LäSBarT", "targets": ["störa/vb"]}
+{"id": "8s:880d59a", "unit": 15, "sv": "De har två små döttrar.", "en": ["They have two small daughters.", "They have two little daughters."], "source": "8 Sidor", "targets": ["dotter/nn"]}
+{"id": "8s:c440bef", "unit": 15, "sv": "Allt känns tråkigt.", "en": ["Everything feels boring."], "source": "8 Sidor", "targets": ["kännas/vb", "tråkig/av"]}
+{"id": "lb:8a6228588-8a50b154b", "unit": 15, "sv": "Vem kan få studiemedel?", "en": ["Who can get student aid?", "Who can get student finance?"], "source": "LäSBarT", "targets": ["studiemedel/nn"]}
+{"id": "lb:15b797fd-15dcbadb", "unit": 15, "sv": "Ska vi sova?", "en": ["Shall we sleep?", "Are we going to sleep?"], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "8s:03f6558", "unit": 15, "sv": "Jag vill lösa det.", "en": ["I want to solve it."], "source": "8 Sidor", "targets": ["lösa/vb"]}
+{"id": "lb:32392fb04-326afcb88", "unit": 15, "sv": "Han tror inte att företaget kommer att starta igen.", "en": ["He does not think that the company will start again.", "He does not believe that the company will start again."], "source": "LäSBarT", "targets": ["starta/vb"]}
+{"id": "8s:3ea3d88", "unit": 15, "sv": "Ekonomin ser bra ut.", "en": ["The economy looks good."], "source": "8 Sidor", "targets": ["ekonomi/nn"]}
+{"id": "lb:b1fffd76d-b144e51b7", "unit": 15, "sv": "Den är lik Malte.", "en": ["It is like Malte.", "It looks like Malte."], "source": "LäSBarT", "targets": ["lik/av"]}
+{"id": "lb:2a31a4fa-2aa01eb5", "unit": 15, "sv": "Hon hör ingenting.", "en": ["She hears nothing.", "She does not hear anything."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:32da7b38f-32de8cd68", "unit": 15, "sv": "Det känns underbart.", "en": ["It feels wonderful."], "source": "LäSBarT", "targets": ["kännas/vb", "underbar/av"]}
+{"id": "8s:dbba0bc", "unit": 15, "sv": "Hon är också psykolog.", "en": ["She is also a psychologist.", "She is a psychologist too."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
+{"id": "8s:db81215", "unit": 15, "sv": "Ovädret fortsätter på torsdagen.", "en": ["The storm continues on Thursday.", "The bad weather continues on Thursday."], "source": "8 Sidor", "targets": ["oväder/nn"]}
+{"id": "8s:7b708c5", "unit": 15, "sv": "Han äter inte.", "en": ["He does not eat.", "He is not eating."], "source": "8 Sidor", "targets": ["äta/vb"]}
+{"id": "8s:13bb932", "unit": 15, "sv": "Klockan åtta börjar folk åka.", "en": ["At eight o'clock people start to leave.", "At eight o'clock people start leaving.", "At eight o'clock people begin to leave."], "source": "8 Sidor", "targets": ["åtta/nl"]}
+{"id": "lb:b127086ad-b19ff3e36", "unit": 15, "sv": "Mormor kan vakna.", "en": ["Grandma may wake up.", "Grandma can wake up.", "Grandmother may wake up."], "source": "LäSBarT", "targets": ["vakna/vb"]}
+{"id": "lb:10457053-108e77e2", "unit": 15, "sv": "Vi kanske hittar några spår.", "en": ["We may find some tracks.", "Maybe we will find some tracks.", "Maybe we will find some traces."], "source": "LäSBarT", "targets": ["spår/nn"]}
+{"id": "8s:7eb4fcb", "unit": 15, "sv": "Jag blir rädd.", "en": ["I get scared.", "I become afraid.", "I am getting scared."], "source": "8 Sidor", "targets": ["rädd/av"]}
+{"id": "8s:3e48a36", "unit": 15, "sv": "Filmen är spännande.", "en": ["The film is exciting.", "The movie is exciting."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "lb:10c49aae-109a35c2", "unit": 15, "sv": "Det är inte tråkigt.", "en": ["It is not boring.", "That is not boring."], "source": "LäSBarT", "targets": ["tråkig/av"]}
+{"id": "8s:7ebb091", "unit": 15, "sv": "Hur sover du?", "en": ["How do you sleep?", "How are you sleeping?"], "source": "8 Sidor", "targets": ["sova/vb"]}
+{"id": "8s:4c32192", "unit": 15, "sv": "Ekonomin är mycket bra.", "en": ["The economy is very good."], "source": "8 Sidor", "targets": ["ekonomi/nn"]}
+{"id": "8s:cc8caf2", "unit": 15, "sv": "Det är inte enkelt.", "en": ["It is not simple.", "It is not easy."], "source": "8 Sidor", "targets": ["enkel/av"]}
+{"id": "8s:06ff254", "unit": 15, "sv": "Ska du sluta röka?", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"], "source": "8 Sidor", "targets": ["röka/vb"]}
+{"id": "8s:7e8c7e6", "unit": 15, "sv": "Sen äter de.", "en": ["Then they eat."], "source": "8 Sidor", "targets": ["äta/vb"]}
+{"id": "lb:2a3a765c-2acc0b56", "unit": 15, "sv": "Hon vaknar.", "en": ["She wakes up.", "She is waking up."], "source": "LäSBarT", "targets": ["vakna/vb"]}
+{"id": "lb:1071237f-109355e6", "unit": 15, "sv": "Du är inne på rätt spår.", "en": ["You are on the right track."], "source": "LäSBarT", "targets": ["spår/nn"]}
 {"id": "8s:0392b94", "unit": 15, "sv": "Elaf Ali är journalist.", "en": ["Elaf Ali is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
-{"id": "8s:039d915", "unit": 15, "sv": "Alla har roligt tillsammans.", "en": ["Everyone has fun together.", "Everyone is having fun together.", "Everybody has fun together."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "lb:325681829-32d1c51d2", "unit": 15, "sv": "Det känns helt fantastiskt.", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:32e3bfa58-3271f35d3", "unit": 15, "sv": "Kriget fortsätter.", "en": ["The war continues.", "The war goes on.", "The war is continuing."], "source": "LäSBarT", "targets": ["krig/nn"]}
-{"id": "8s:0a378dd", "unit": 15, "sv": "Människor dör.", "en": ["People die.", "People are dying."], "source": "8 Sidor", "targets": ["dö/vb"]}
-{"id": "lb:32e73d0e8-3202e9df1", "unit": 15, "sv": "Många dör.", "en": ["Many die.", "Many people die.", "Many are dying."], "source": "LäSBarT", "targets": ["dö/vb"]}
-{"id": "lb:8a4397cee-8a4ec11e3", "unit": 15, "sv": "Vatten är mycket bra.", "en": ["Water is very good."], "source": "LäSBarT", "targets": ["vatten/nn"]}
-{"id": "8s:1354ac2", "unit": 15, "sv": "Jag har inget vatten.", "en": ["I have no water.", "I do not have any water."], "source": "8 Sidor", "targets": ["vatten/nn"]}
-{"id": "lb:b10239199-b1f6547c1", "unit": 15, "sv": "Börjar det kännas ensamt?", "en": ["Is it starting to feel lonely?", "Is it beginning to feel lonely?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "lb:b110d315e-b12b7759f", "unit": 15, "sv": "Vem skriver du till?", "en": ["Who are you writing to?", "Whom are you writing to?"], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "lb:b14b30481-b190f5f5d", "unit": 15, "sv": "Hur känns det nu?", "en": ["How does it feel now?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:105175f4-10cab0dd", "unit": 15, "sv": "Jag är inte rädd.", "en": ["I am not afraid.", "I am not scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:b11965446-b12bdb44f", "unit": 15, "sv": "Stör jag?", "en": ["Am I disturbing?", "Am I disturbing you?"], "source": "LäSBarT", "targets": ["störa/vb"]}
+{"id": "8s:3e5de5a", "unit": 15, "sv": "Filmen är sann.", "en": ["The film is true.", "The movie is true."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "lb:8a20d7ac3-8a189c3eb", "unit": 15, "sv": "Hur mycket kan jag studera med studiemedel?", "en": ["How much can I study with student aid?", "How much can I study with student finance?"], "source": "LäSBarT", "targets": ["studiemedel/nn"]}
+{"id": "lb:b18970517-b1c1015ea", "unit": 15, "sv": "Nu sover vi.", "en": ["Now we sleep.", "Now we are sleeping."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "8s:4cd5392", "unit": 15, "sv": "Sverige har bra ekonomi.", "en": ["Sweden has a good economy."], "source": "8 Sidor", "targets": ["ekonomi/nn"]}
+{"id": "lb:b1dabeae3-b170aab35", "unit": 15, "sv": "Hon är rätt lik dig.", "en": ["She is quite like you.", "She looks quite like you.", "She is rather like you."], "source": "LäSBarT", "targets": ["lik/av"]}
+{"id": "8s:f97487f", "unit": 15, "sv": "Det är ganska enkelt.", "en": ["It is quite simple.", "It is quite easy.", "It is fairly simple."], "source": "8 Sidor", "targets": ["enkel/av"]}
+{"id": "8s:7e8a534", "unit": 15, "sv": "De får hjälp av psykolog.", "en": ["They get help from a psychologist.", "They are getting help from a psychologist."], "source": "8 Sidor", "targets": ["psykolog/nn"]}
+{"id": "lb:32a479f3c-3235ab9aa", "unit": 15, "sv": "De får röka ute men inte inne.", "en": ["They are allowed to smoke outside but not inside.", "They may smoke outside but not inside."], "source": "LäSBarT", "targets": ["röka/vb"]}
+{"id": "lb:2a5eb0f9-2ae2de69", "unit": 15, "sv": "Ska vi äta nu?", "en": ["Shall we eat now?", "Should we eat now?", "Are we going to eat now?"], "source": "LäSBarT", "targets": ["äta/vb"]}
 {"id": "8s:13d8667", "unit": 15, "sv": "Journalisten heter Jeffrey Goldberg.", "en": ["The journalist is called Jeffrey Goldberg.", "The journalist's name is Jeffrey Goldberg."], "source": "8 Sidor", "targets": ["journalist/nn"]}
-{"id": "lb:b14ba6aaa-b1d6f9c57", "unit": 15, "sv": "Jag dör!", "en": ["I am dying!"], "source": "LäSBarT", "targets": ["dö/vb"]}
-{"id": "8s:1663412", "unit": 15, "sv": "Nu är kriget slut.", "en": ["Now the war is over.", "The war is over now."], "source": "8 Sidor", "targets": ["krig/nn"]}
-{"id": "lb:b14c13909-b170813ad", "unit": 15, "sv": "Kommer han att dö?", "en": ["Will he die?", "Is he going to die?"], "source": "LäSBarT", "targets": ["dö/vb"]}
-{"id": "lb:b15de3249-b1727795a", "unit": 15, "sv": "Nu ska vi äta.", "en": ["Now we are going to eat.", "Now we will eat."], "source": "LäSBarT", "targets": ["äta/vb"]}
-{"id": "8s:3e526b6", "unit": 15, "sv": "Det ser roligt ut.", "en": ["It looks fun.", "It looks funny."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "lb:b160de18a-b1f430b04", "unit": 15, "sv": "Alla skriver.", "en": ["Everyone writes.", "Everyone is writing.", "Everybody writes."], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "8s:464381b", "unit": 15, "sv": "Vi kommer att dö.", "en": ["We are going to die.", "We will die."], "source": "8 Sidor", "targets": ["dö/vb"]}
-{"id": "lb:10381ec7-10ff12b6", "unit": 15, "sv": "Jag berättar om allt roligt.", "en": ["I tell about all the fun things.", "I talk about all the fun things.", "I tell about everything fun."], "source": "LäSBarT", "targets": ["berätta/vb", "rolig/av"]}
-{"id": "lb:10484041-109ee136", "unit": 15, "sv": "Det ska bli så kul.", "en": ["It is going to be so fun.", "It will be so much fun."], "source": "LäSBarT", "targets": ["kul/av"]}
+{"id": "lb:109892aa-106bb63b", "unit": 15, "sv": "Han ser rädd ut.", "en": ["He looks scared.", "He looks afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "8s:8585918", "unit": 15, "sv": "Filmen heter Barbie.", "en": ["The film is called Barbie.", "The movie is called Barbie."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "8s:03bb490", "unit": 15, "sv": "Det är så klart tråkigt.", "en": ["It is of course boring.", "Of course it is boring.", "Of course it is sad."], "source": "8 Sidor", "targets": ["tråkig/av"]}
+{"id": "lb:b1fbc89c9-b11a1d115", "unit": 15, "sv": "Jag ska sova.", "en": ["I am going to sleep.", "I will sleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:b17734a44-b195320b3", "unit": 15, "sv": "Är det inte underbart?", "en": ["Is it not wonderful?", "Is that not wonderful?"], "source": "LäSBarT", "targets": ["underbar/av"]}
+{"id": "lb:b1d360005-b1b0f2a96", "unit": 15, "sv": "Han är helt enkelt underbar!", "en": ["He is simply wonderful!"], "source": "LäSBarT", "targets": ["enkel/av", "underbar/av"]}
+{"id": "lb:8aaa14a13-8a00c2fdf", "unit": 15, "sv": "Du kan få hjälp att sluta röka.", "en": ["You can get help to stop smoking.", "You can get help to quit smoking."], "source": "LäSBarT", "targets": ["röka/vb"]}
 {"id": "8s:7b66d0d", "unit": 15, "sv": "Människor äter god mat.", "en": ["People eat good food.", "People are eating good food."], "source": "8 Sidor", "targets": ["äta/vb"]}
-{"id": "lb:10e218be-10910cf0", "unit": 15, "sv": "Ja, det brukar vara kul.", "en": ["Yes, it is usually fun.", "Yes, that is usually fun."], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "lb:2a38eab1-2a674424", "unit": 15, "sv": "Han skriver det till Alva.", "en": ["He writes it to Alva.", "He is writing it to Alva."], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "lb:2a682e37-2aa65418", "unit": 15, "sv": "Det kan du skriva upp.", "en": ["You can write that down."], "source": "LäSBarT", "targets": ["skriva/vb"]}
-{"id": "lb:2a7baf2c-2acd5d24", "unit": 15, "sv": "De pratar och har kul.", "en": ["They talk and have fun.", "They are talking and having fun."], "source": "LäSBarT", "targets": ["kul/av"]}
-{"id": "8s:85e507f", "unit": 15, "sv": "De pratar om krig.", "en": ["They talk about war.", "They are talking about war."], "source": "8 Sidor", "targets": ["krig/nn"]}
-{"id": "lb:8a516b95e-8a293aa90", "unit": 15, "sv": "Vatten betyder allt för mig.", "en": ["Water means everything to me."], "source": "LäSBarT", "targets": ["vatten/nn"]}
-{"id": "8s:8865edc", "unit": 15, "sv": "Det händer ofta olyckor.", "en": ["Accidents often happen.", "Accidents happen often."], "source": "8 Sidor", "targets": ["olycka/nn"]}
+{"id": "lb:2ab5416d-2a5c66b9", "unit": 15, "sv": "Den känns bra.", "en": ["It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:32b24624c-322620ad7", "unit": 15, "sv": "Det känns skönt.", "en": ["It feels nice.", "It feels good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:b152843f6-b1d38f4d8", "unit": 15, "sv": "Hur känns det?", "en": ["How does it feel?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "8s:03b5e74", "unit": 15, "sv": "Filmen finns på Youtube.", "en": ["The film is on Youtube.", "The movie is on Youtube.", "The film is available on Youtube."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "lb:1006932f-10e2d76f", "unit": 15, "sv": "Det känns inte bra.", "en": ["It does not feel good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "8s:061e405", "unit": 15, "sv": "Folk kan inte sova.", "en": ["People cannot sleep."], "source": "8 Sidor", "targets": ["sova/vb"]}
+{"id": "lb:107a344f-107e34b5", "unit": 15, "sv": "Det känns så svårt.", "en": ["It feels so hard.", "It feels so difficult."], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:108fd0f4-10f231f9", "unit": 15, "sv": "Jag kan inte sova.", "en": ["I cannot sleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:10a6cdad-10d2dbd0", "unit": 15, "sv": "Hon sover.", "en": ["She is sleeping.", "She sleeps.", "She is asleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:10e7be67-10eb8e06", "unit": 15, "sv": "Där ska vi sova.", "en": ["We are going to sleep there.", "We will sleep there.", "That is where we are going to sleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:2a2768c0-2a01b9e8", "unit": 15, "sv": "Mamma och pappa sover.", "en": ["Mom and Dad are sleeping.", "Mum and Dad are sleeping.", "Mom and Dad sleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:2a64549e-2ac6ef8d", "unit": 15, "sv": "Först blir Inez rädd.", "en": ["At first Inez gets scared.", "First Inez gets scared.", "At first Inez becomes afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:2a69f614-2a0bc3a8", "unit": 15, "sv": "Hon ser rädd ut.", "en": ["She looks scared.", "She looks afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:2aa1c775-2acc3d93", "unit": 15, "sv": "Sover du?", "en": ["Are you sleeping?", "Are you asleep?", "Do you sleep?"], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "8s:7b2ffb5", "unit": 15, "sv": "Det finns två filmer.", "en": ["There are two films.", "There are two movies."], "source": "8 Sidor", "targets": ["film/nn"]}
+{"id": "lb:325681829-32d1c51d2", "unit": 15, "sv": "Det känns helt fantastiskt.", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:b10239199-b1f6547c1", "unit": 15, "sv": "Börjar det kännas ensamt?", "en": ["Is it starting to feel lonely?", "Is it beginning to feel lonely?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:b12f775af-b176bbcce", "unit": 15, "sv": "Sepp sover ju bara.", "en": ["Sepp is just sleeping.", "Sepp is only sleeping."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:b14b30481-b190f5f5d", "unit": 15, "sv": "Hur känns det nu?", "en": ["How does it feel now?"], "source": "LäSBarT", "targets": ["kännas/vb"]}
+{"id": "lb:b15c36638-b1d3f2644", "unit": 15, "sv": "Kan ni sova över?", "en": ["Can you sleep over?", "Can you stay the night?"], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:b15de3249-b1727795a", "unit": 15, "sv": "Nu ska vi äta.", "en": ["Now we are going to eat.", "Now we will eat."], "source": "LäSBarT", "targets": ["äta/vb"]}
+{"id": "lb:b187b40b1-b1dcab00a", "unit": 15, "sv": "Amanda sover inte, Jonathan!", "en": ["Amanda is not sleeping, Jonathan!", "Amanda is not asleep, Jonathan!"], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:108d3004-10fea4bd", "unit": 15, "sv": "Vi ska sova hos Lisa.", "en": ["We are going to sleep at Lisa's.", "We will sleep at Lisa's place."], "source": "LäSBarT", "targets": ["sova/vb"]}
+{"id": "lb:2a674df5-2aa71ef8", "unit": 15, "sv": "Nu ska ni få höra.", "en": ["Now you will get to hear.", "Now you are going to hear."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:2a69c4a8-2a657563", "unit": 15, "sv": "Nu ska du få höra.", "en": ["Now you will get to hear.", "Now you are going to hear."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:2acbfbe6-2af76dba", "unit": 15, "sv": "Hon glömmer att vara rädd.", "en": ["She forgets to be afraid.", "She forgets to be scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "lb:2af42372-2a898f60", "unit": 15, "sv": "Alva hör när bilen kommer.", "en": ["Alva hears when the car comes.", "Alva hears when the car is coming."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:1006b386-10dd8013", "unit": 15, "sv": "Milo hör, men han svarar inte.", "en": ["Milo hears, but he does not answer.", "Milo hears, but he does not reply."], "source": "LäSBarT", "targets": ["höra/vb"]}
+{"id": "lb:15177cc9-15192759", "unit": 15, "sv": "Hur tråkig kan man vara egentligen?", "en": ["How boring can one really be?", "How boring can you really be?", "How boring can a person be, really?"], "source": "LäSBarT", "targets": ["tråkig/av"]}
+{"id": "lb:2ac53c6d-2adbf6ea", "unit": 15, "sv": "Love tycker att filmen är tråkig.", "en": ["Love thinks that the film is boring.", "Love thinks the movie is boring."], "source": "LäSBarT", "targets": ["film/nn", "tråkig/av"]}

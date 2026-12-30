@@ -1,100 +1,81 @@
-{"id": "8s:06d4ba2", "unit": 9, "sv": "Det är kväll.", "en": ["It is evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
-{"id": "8s:ccf040f", "unit": 9, "sv": "De väntar till kvällen.", "en": ["They wait until the evening.", "They are waiting until the evening.", "They wait until evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
-{"id": "lb:b17485c92-b1a204990", "unit": 9, "sv": "På kvällen kan jag inte somna.", "en": ["In the evening I cannot fall asleep.", "I cannot fall asleep in the evening."], "source": "LäSBarT", "targets": ["kväll/nn"]}
-{"id": "lb:b17cf7648-b1ee0a442", "unit": 9, "sv": "Vi får prata imorgon.", "en": ["We will have to talk tomorrow.", "We can talk tomorrow."], "source": "LäSBarT", "targets": ["imorgon/x"]}
-{"id": "lb:2aea42f5-2a9d3995", "unit": 9, "sv": "Jag kommer imorgon, tror jag.", "en": ["I am coming tomorrow, I think.", "I will come tomorrow, I think."], "source": "LäSBarT", "targets": ["imorgon/x"]}
-{"id": "8s:3e36207", "unit": 9, "sv": "Det kan ta ett helt år innan hon blir bra.", "en": ["It can take a whole year before she gets well.", "It may take a whole year before she gets well."], "source": "8 Sidor", "targets": ["innan/x"]}
-{"id": "lb:10b881b2-10f3d345", "unit": 9, "sv": "Vi har tur.", "en": ["We are lucky.", "We are in luck."], "source": "LäSBarT", "targets": ["tur/nn"]}
-{"id": "8s:1361605", "unit": 9, "sv": "Jag har tur.", "en": ["I am lucky.", "I am in luck."], "source": "8 Sidor", "targets": ["tur/nn"]}
-{"id": "8s:858a734", "unit": 9, "sv": "Julen är slut.", "en": ["Christmas is over."], "source": "8 Sidor", "targets": ["jul/nn"]}
-{"id": "8s:7b8e7c7", "unit": 9, "sv": "Nu är det jul.", "en": ["Now it is Christmas.", "It is Christmas now."], "source": "8 Sidor", "targets": ["jul/nn"]}
-{"id": "lb:b18a93de0-b15e6e9c8", "unit": 9, "sv": "Nu kan vi vara tillsammans.", "en": ["Now we can be together.", "We can be together now."], "source": "LäSBarT", "targets": ["tillsammans/x"]}
-{"id": "8s:13c68a2", "unit": 9, "sv": "Tillsammans kan vi hjälpa varandra.", "en": ["Together we can help each other."], "source": "8 Sidor", "targets": ["tillsammans/x"]}
-{"id": "8s:db7efea", "unit": 9, "sv": "De åker till USA tillsammans.", "en": ["They go to the USA together.", "They are going to the USA together.", "They travel to the USA together."], "source": "8 Sidor", "targets": ["tillsammans/x"]}
-{"id": "lb:8a797f113-8a85d11c7", "unit": 9, "sv": "Behöver du hjälp på natten?", "en": ["Do you need help at night?", "Do you need help during the night?"], "source": "LäSBarT", "targets": ["natt/nn"]}
-{"id": "8s:9682d73", "unit": 9, "sv": "Dagen och natten är lika långa.", "en": ["The day and the night are equally long.", "Day and night are equally long."], "source": "8 Sidor", "targets": ["natt/nn"]}
+{"id": "8s:96602a5", "unit": 9, "sv": "Det börjar på onsdag.", "en": ["It starts on Wednesday.", "It begins on Wednesday."], "source": "8 Sidor", "targets": ["onsdag/nn"]}
 {"id": "8s:0a08fe7", "unit": 9, "sv": "Folket ska bestämma.", "en": ["The people shall decide.", "The people will decide.", "The people are going to decide."], "source": "8 Sidor", "targets": ["folk/nn"]}
-{"id": "8s:7e6df07", "unit": 9, "sv": "Vi är ett folk.", "en": ["We are one people.", "We are a people."], "source": "8 Sidor", "targets": ["folk/nn"]}
-{"id": "8s:13b2955", "unit": 9, "sv": "Den är god!", "en": ["It is good!", "It is tasty!"], "source": "8 Sidor", "targets": ["god/av"]}
-{"id": "lb:15c29e48-1570063b", "unit": 9, "sv": "Tjejen har rätt.", "en": ["The girl is right."], "source": "LäSBarT", "targets": ["tjej/nn"]}
-{"id": "lb:1086c28c-106a4e24", "unit": 9, "sv": "Han kanske inte vill ha en tjej.", "en": ["Maybe he does not want a girl.", "Maybe he does not want a girlfriend.", "Perhaps he does not want a girl."], "source": "LäSBarT", "targets": ["tjej/nn"]}
-{"id": "lb:2a73dbb8-2acd28a0", "unit": 9, "sv": "Vad ger man egentligen till en tjej?", "en": ["What do you actually give to a girl?", "What does one actually give to a girl?", "What do you really give a girl?"], "source": "LäSBarT", "targets": ["tjej/nn"]}
-{"id": "8s:4c1d87f", "unit": 9, "sv": "Våren är här.", "en": ["Spring is here.", "The spring is here."], "source": "8 Sidor", "targets": ["vår/nn"]}
-{"id": "8s:7eacd6c", "unit": 9, "sv": "Nu är våren här.", "en": ["Now spring is here.", "Spring is here now.", "Now the spring is here."], "source": "8 Sidor", "targets": ["vår/nn"]}
-{"id": "8s:7ec626d", "unit": 9, "sv": "Våren kommer.", "en": ["Spring is coming.", "The spring is coming."], "source": "8 Sidor", "targets": ["vår/nn"]}
-{"id": "lb:2aa4aa95-2ad12f25", "unit": 9, "sv": "Love är hos Nathalie.", "en": ["Love is at Nathalie's.", "Love is at Nathalie's place."], "source": "LäSBarT", "targets": ["hos/x"]}
-{"id": "lb:32b7b4293-3264fdf42", "unit": 9, "sv": "Vi ska klaga på domen.", "en": ["We are going to complain about the verdict.", "We will complain about the verdict.", "We are going to appeal the verdict."], "source": "LäSBarT", "targets": ["dom/nn", "klaga/vb"]}
-{"id": "8s:dbeb98a", "unit": 9, "sv": "Nu kommer domen.", "en": ["Now the verdict is coming.", "Now the verdict comes."], "source": "8 Sidor", "targets": ["dom/nn"]}
+{"id": "lb:100cf7c6-10ae4295", "unit": 9, "sv": "Hej, vem är du?", "en": ["Hi, who are you?", "Hello, who are you?"], "source": "LäSBarT", "targets": ["hej/x"]}
+{"id": "lb:2a6a28d7-2a568f47", "unit": 9, "sv": "Martina är inte bara en kompis.", "en": ["Martina is not just a friend.", "Martina is not only a friend."], "source": "LäSBarT", "targets": ["kompis/nn"]}
+{"id": "lb:10b881b2-10f3d345", "unit": 9, "sv": "Vi har tur.", "en": ["We are lucky.", "We are in luck."], "source": "LäSBarT", "targets": ["tur/nn"]}
+{"id": "8s:858a734", "unit": 9, "sv": "Julen är slut.", "en": ["Christmas is over."], "source": "8 Sidor", "targets": ["jul/nn"]}
+{"id": "8s:06d4ba2", "unit": 9, "sv": "Det är kväll.", "en": ["It is evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
+{"id": "lb:8a797f113-8a85d11c7", "unit": 9, "sv": "Behöver du hjälp på natten?", "en": ["Do you need help at night?", "Do you need help during the night?"], "source": "LäSBarT", "targets": ["natt/nn"]}
+{"id": "8s:06a1070", "unit": 9, "sv": "De somnar sent.", "en": ["They fall asleep late."], "source": "8 Sidor", "targets": ["somna/vb"]}
+{"id": "8s:16a809a", "unit": 9, "sv": "Det är helt klart.", "en": ["It is completely clear.", "That is completely clear."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "8s:06e2b4e", "unit": 9, "sv": "Det är ett problem.", "en": ["It is a problem.", "That is a problem."], "source": "8 Sidor", "targets": ["problem/nn"]}
+{"id": "lb:b145e0944-b18caaed9", "unit": 9, "sv": "Det är rätt.", "en": ["It is right.", "That is right.", "It is correct."], "source": "LäSBarT", "targets": ["rätt/av"]}
+{"id": "lb:2a757439-2a6da971", "unit": 9, "sv": "Felix är liten.", "en": ["Felix is small.", "Felix is little."], "source": "LäSBarT", "targets": ["liten/av"]}
+{"id": "lb:b13969226-b192f220b", "unit": 9, "sv": "Alla skrattar åt Staffan.", "en": ["Everyone laughs at Staffan.", "Everyone is laughing at Staffan.", "Everybody laughs at Staffan."], "source": "LäSBarT", "targets": ["skratta/vb", "åt/x"]}
+{"id": "lb:2ac36564-2a35f8d9", "unit": 9, "sv": "Jo, jag vet!", "en": ["Yes, I know!"], "source": "LäSBarT", "targets": ["jo/x"]}
 {"id": "lb:109c023e-10eac362", "unit": 9, "sv": "Hon sitter ner.", "en": ["She is sitting down.", "She sits down."], "source": "LäSBarT", "targets": ["ner/x"]}
-{"id": "lb:2a26f7de-2a1bbd25", "unit": 9, "sv": "Hon går ner till honom.", "en": ["She goes down to him.", "She is going down to him."], "source": "LäSBarT", "targets": ["ner/x"]}
-{"id": "lb:2a335a02-2a334a5f", "unit": 9, "sv": "Ska vi gå ner igen?", "en": ["Shall we go down again?", "Should we go down again?"], "source": "LäSBarT", "targets": ["ner/x"]}
+{"id": "lb:32323ac9f-328ad4a1c", "unit": 9, "sv": "På tisdag möter Sverige Kroatien.", "en": ["On Tuesday Sweden meets Croatia.", "On Tuesday Sweden plays Croatia.", "Sweden meets Croatia on Tuesday."], "source": "LäSBarT", "targets": ["tisdag/nn"]}
+{"id": "lb:32e8a9139-32f07026b", "unit": 9, "sv": "Laget möter Frankrike på onsdag.", "en": ["The team meets France on Wednesday.", "The team plays France on Wednesday."], "source": "LäSBarT", "targets": ["lag/nn", "onsdag/nn"]}
+{"id": "8s:7e6df07", "unit": 9, "sv": "Vi är ett folk.", "en": ["We are one people.", "We are a people."], "source": "8 Sidor", "targets": ["folk/nn"]}
+{"id": "8s:7e1a290", "unit": 9, "sv": "De säger hej då.", "en": ["They say goodbye.", "They are saying goodbye.", "They say bye."], "source": "8 Sidor", "targets": ["hej/x"]}
+{"id": "lb:b10eb6458-b173fa6b6", "unit": 9, "sv": "Du är ju kompis med Kajsa.", "en": ["You are friends with Kajsa, after all.", "You are friends with Kajsa, you know."], "source": "LäSBarT", "targets": ["kompis/nn"]}
+{"id": "8s:1361605", "unit": 9, "sv": "Jag har tur.", "en": ["I am lucky.", "I am in luck."], "source": "8 Sidor", "targets": ["tur/nn"]}
+{"id": "8s:7b8e7c7", "unit": 9, "sv": "Nu är det jul.", "en": ["Now it is Christmas.", "It is Christmas now."], "source": "8 Sidor", "targets": ["jul/nn"]}
+{"id": "8s:ccf040f", "unit": 9, "sv": "De väntar till kvällen.", "en": ["They wait until the evening.", "They are waiting until the evening.", "They wait until evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
+{"id": "lb:2ae3245a-2a335dfc", "unit": 9, "sv": "Sen somnar de.", "en": ["Then they fall asleep."], "source": "LäSBarT", "targets": ["somna/vb"]}
+{"id": "8s:7b941c7", "unit": 9, "sv": "Vi är helt slut.", "en": ["We are completely exhausted.", "We are completely worn out."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "lb:2a8cd333-2a5f76df", "unit": 9, "sv": "Jag har nästan alltid rätt.", "en": ["I am almost always right."], "source": "LäSBarT", "targets": ["rätt/av"]}
 {"id": "8s:f971bcb", "unit": 9, "sv": "Många stannar hemma just nu.", "en": ["Many are staying at home right now.", "Many people are staying at home right now.", "Many stay at home right now."], "source": "8 Sidor", "targets": ["just/x"]}
-{"id": "lb:2a17b518-2aca956a", "unit": 9, "sv": "Jag måste hem!", "en": ["I have to go home!", "I must go home!"], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "lb:2a9a5a7b-2af65317", "unit": 9, "sv": "Vi går hem.", "en": ["We are going home.", "We go home."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:7b9a465", "unit": 9, "sv": "Han åker hem.", "en": ["He is going home.", "He goes home.", "He travels home."], "source": "8 Sidor", "targets": ["hem/x"]}
-{"id": "8s:851e90e", "unit": 9, "sv": "Det är skönt.", "en": ["It is nice.", "It feels good.", "That is nice."], "source": "8 Sidor", "targets": ["skön/av"]}
-{"id": "lb:b12993f00-b1bd870f5", "unit": 9, "sv": "Det är skönt att vara ensam.", "en": ["It is nice to be alone."], "source": "LäSBarT", "targets": ["skön/av"]}
-{"id": "lb:1023f2be-1075f0a7", "unit": 9, "sv": "Förresten, heter du Kajsa?", "en": ["By the way, is your name Kajsa?", "By the way, are you called Kajsa?"], "source": "LäSBarT", "targets": ["förresten/x"]}
-{"id": "lb:b103186ba-b105b63a0", "unit": 9, "sv": "Vad heter du förresten?", "en": ["What is your name, by the way?", "By the way, what is your name?"], "source": "LäSBarT", "targets": ["förresten/x"]}
-{"id": "lb:10c7b459-10bb6c75", "unit": 9, "sv": "Förresten, själv heter jag Kajsa.", "en": ["By the way, my own name is Kajsa.", "By the way, I myself am called Kajsa."], "source": "LäSBarT", "targets": ["förresten/x"]}
-{"id": "8s:7b23252", "unit": 9, "sv": "SVT visar VM.", "en": ["SVT is showing the World Championship.", "SVT shows the World Championship.", "SVT is showing the World Cup."], "source": "8 Sidor", "targets": ["visa/vb"]}
-{"id": "8s:db6acd9", "unit": 9, "sv": "SVT visar matchen.", "en": ["SVT is showing the match.", "SVT shows the match.", "SVT is showing the game."], "source": "8 Sidor", "targets": ["match/nn", "visa/vb"]}
-{"id": "lb:b1787e389-b18c7cc9d", "unit": 9, "sv": "När hämtar de honom?", "en": ["When are they picking him up?", "When do they pick him up?", "When are they fetching him?"], "source": "LäSBarT", "targets": ["hämta/vb"]}
-{"id": "lb:1554ffeb-1530962e", "unit": 9, "sv": "Jag hämtar Pia och Maria!", "en": ["I will pick up Pia and Maria!", "I am picking up Pia and Maria!", "I will fetch Pia and Maria!"], "source": "LäSBarT", "targets": ["hämta/vb"]}
-{"id": "lb:b1bf4a26b-b15430905", "unit": 9, "sv": "Majsan går och hämtar Ludde.", "en": ["Majsan goes and gets Ludde.", "Majsan goes and fetches Ludde.", "Majsan goes and picks up Ludde."], "source": "LäSBarT", "targets": ["hämta/vb"]}
-{"id": "8s:13badb7", "unit": 9, "sv": "Det kan stämma.", "en": ["That may be right.", "That could be right.", "That may be correct."], "source": "8 Sidor", "targets": ["stämma/vb"]}
-{"id": "lb:b14bb3954-b164c2936", "unit": 9, "sv": "Det stämmer inte.", "en": ["That is not right.", "That is not correct.", "It is not correct."], "source": "LäSBarT", "targets": ["stämma/vb"]}
-{"id": "8s:7e55834", "unit": 9, "sv": "Det stämmer ibland.", "en": ["That is right sometimes.", "That is sometimes correct.", "It is sometimes true."], "source": "8 Sidor", "targets": ["stämma/vb"]}
-{"id": "lb:b1278f580-b1cf68cf9", "unit": 9, "sv": "Egentligen har hon alldeles rätt.", "en": ["Actually, she is absolutely right.", "Actually, she is quite right."], "source": "LäSBarT", "targets": ["alldeles/x"]}
-{"id": "8s:a4ab396", "unit": 9, "sv": "Det är alldeles för många.", "en": ["That is far too many.", "There are far too many.", "It is far too many."], "source": "8 Sidor", "targets": ["alldeles/x"]}
-{"id": "lb:2af64360-2a5cc7ea", "unit": 9, "sv": "Vad kan man hitta på när man är alldeles ensam?", "en": ["What can you come up with when you are all alone?", "What can one come up with when one is completely alone?", "What can you do when you are all alone?"], "source": "LäSBarT", "targets": ["alldeles/x"]}
-{"id": "8s:3e4ce6f", "unit": 9, "sv": "Det är därför hon slutar.", "en": ["That is why she is quitting.", "That is why she quits.", "That is why she is stopping."], "source": "8 Sidor", "targets": ["därför/x"]}
-{"id": "lb:10b70ef6-10e5ac55", "unit": 9, "sv": "Det är kanske därför Maja är hemma.", "en": ["Maybe that is why Maja is at home.", "Perhaps that is why Maja is at home.", "That is maybe why Maja is at home."], "source": "LäSBarT", "targets": ["därför/x"]}
-{"id": "lb:2a64ce60-2afa6297", "unit": 9, "sv": "Minns du ingenting?", "en": ["Do you remember nothing?", "Do you not remember anything?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "lb:b1ba35c2e-b18a3d10a", "unit": 9, "sv": "Minns du det?", "en": ["Do you remember that?", "Do you remember it?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "lb:b1f1fcd91-b1c62c2b8", "unit": 9, "sv": "Jag minns inte.", "en": ["I do not remember."], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "lb:b1c31e67d-b198f0442", "unit": 9, "sv": "Han är här inne.", "en": ["He is in here."], "source": "LäSBarT", "targets": ["inne/x"]}
-{"id": "lb:100660d1-1051a9d5", "unit": 9, "sv": "Maja är inte ensam här inne.", "en": ["Maja is not alone in here."], "source": "LäSBarT", "targets": ["inne/x"]}
-{"id": "8s:066d86f", "unit": 9, "sv": "Alla andra ska vara inne.", "en": ["Everyone else must be inside.", "Everyone else is to be inside.", "All the others must be inside."], "source": "8 Sidor", "targets": ["inne/x"]}
-{"id": "lb:b18a20c84-b1223f0b9", "unit": 9, "sv": "Spelar du match?", "en": ["Are you playing a match?", "Are you playing a game?"], "source": "LäSBarT", "targets": ["match/nn"]}
-{"id": "8s:850207d", "unit": 9, "sv": "Matchen blir av.", "en": ["The match is taking place.", "The match will take place.", "The match is going ahead."], "source": "8 Sidor", "targets": ["match/nn"]}
+{"id": "lb:2aa7f5b0-2aee7ca6", "unit": 9, "sv": "Du är fortfarande för liten.", "en": ["You are still too small.", "You are still too little."], "source": "LäSBarT", "targets": ["liten/av"]}
+{"id": "lb:2a26f7de-2a1bbd25", "unit": 9, "sv": "Hon går ner till honom.", "en": ["She goes down to him.", "She is going down to him."], "source": "LäSBarT", "targets": ["ner/x"]}
+{"id": "lb:2aa4aa95-2ad12f25", "unit": 9, "sv": "Love är hos Nathalie.", "en": ["Love is at Nathalie's.", "Love is at Nathalie's place."], "source": "LäSBarT", "targets": ["hos/x"]}
+{"id": "lb:b18623c1e-b1335f655", "unit": 9, "sv": "Hej, det är jag.", "en": ["Hi, it is me.", "Hello, it is me."], "source": "LäSBarT", "targets": ["hej/x"]}
+{"id": "lb:b19080696-b1aaa11ba", "unit": 9, "sv": "Alla vill vara kompis med henne.", "en": ["Everyone wants to be friends with her.", "Everybody wants to be friends with her."], "source": "LäSBarT", "targets": ["kompis/nn"]}
 {"id": "8s:7b45f7a", "unit": 9, "sv": "Han har tur.", "en": ["He is lucky.", "He is in luck."], "source": "8 Sidor", "targets": ["tur/nn"]}
-{"id": "8s:960e919", "unit": 9, "sv": "Kanske stämmer det.", "en": ["Maybe that is right.", "Perhaps that is correct.", "Maybe it is true."], "source": "8 Sidor", "targets": ["stämma/vb"]}
-{"id": "8s:036b1df", "unit": 9, "sv": "Matchen blir mot Frankrike.", "en": ["The match will be against France.", "The game will be against France."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:2adc4b91-2a42eb33", "unit": 9, "sv": "Sen går Love hem.", "en": ["Then Love goes home."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "lb:2aebbffb-2a4bada8", "unit": 9, "sv": "Minns du inte det?", "en": ["Do you not remember that?", "Do you not remember it?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "8s:061a89b", "unit": 9, "sv": "Jag minns dem alla.", "en": ["I remember them all.", "I remember all of them."], "source": "8 Sidor", "targets": ["minnas/vb"]}
-{"id": "8s:06730aa", "unit": 9, "sv": "Ibland har de tur.", "en": ["Sometimes they are lucky.", "They are lucky sometimes."], "source": "8 Sidor", "targets": ["tur/nn"]}
-{"id": "lb:b1741e4db-b175394c5", "unit": 9, "sv": "Vi sticker hem nu.", "en": ["We are heading home now.", "We are going home now.", "We are off home now."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:067515e", "unit": 9, "sv": "Matchen är nästa vecka.", "en": ["The match is next week.", "The game is next week."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "8s:068a20c", "unit": 9, "sv": "Matchen är på fredagen.", "en": ["The match is on the Friday.", "The match is on Friday."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "8s:0a809cc", "unit": 9, "sv": "Matchen är på tisdag.", "en": ["The match is on Tuesday.", "The game is on Tuesday."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:b1d7e6ee6-b1c21bb0a", "unit": 9, "sv": "När kommer du hem?", "en": ["When are you coming home?", "When do you come home?", "When will you come home?"], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:13f95f6", "unit": 9, "sv": "Många pratar om matchen.", "en": ["Many are talking about the match.", "Many people are talking about the match.", "Many talk about the match."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "8s:3e8f7a2", "unit": 9, "sv": "Många vill se matchen.", "en": ["Many want to see the match.", "Many people want to watch the match."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:2a07f89d-2a347f1e", "unit": 9, "sv": "Hon kan inte gå hem.", "en": ["She cannot go home."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:7b1a687", "unit": 9, "sv": "Matchen är mot Frankrike.", "en": ["The match is against France.", "The game is against France."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "8s:7b1e51a", "unit": 9, "sv": "Ibland har vi tur.", "en": ["Sometimes we are lucky.", "We are lucky sometimes."], "source": "8 Sidor", "targets": ["tur/nn"]}
-{"id": "8s:7b6b33c", "unit": 9, "sv": "Matchen är på onsdag.", "en": ["The match is on Wednesday.", "The game is on Wednesday."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:2a629a42-2aa81821", "unit": 9, "sv": "Nu kan hon gå hem.", "en": ["Now she can go home.", "She can go home now."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:7b6e29c", "unit": 9, "sv": "Det stämmer.", "en": ["That is right.", "That is correct.", "That is true."], "source": "8 Sidor", "targets": ["stämma/vb"]}
-{"id": "8s:8539c73", "unit": 9, "sv": "Vem vill du minnas?", "en": ["Who do you want to remember?", "Whom do you want to remember?"], "source": "8 Sidor", "targets": ["minnas/vb"]}
-{"id": "lb:32de63022-32d4636f7", "unit": 9, "sv": "Det blir en svår match.", "en": ["It will be a difficult match.", "It is going to be a hard match.", "It will be a hard game."], "source": "LäSBarT", "targets": ["match/nn"]}
-{"id": "8s:964258f", "unit": 9, "sv": "Jag kan inte klaga.", "en": ["I cannot complain."], "source": "8 Sidor", "targets": ["klaga/vb"]}
-{"id": "8s:a46a4e8", "unit": 9, "sv": "Hon måste åka hem.", "en": ["She has to go home.", "She must go home.", "She has to travel home."], "source": "8 Sidor", "targets": ["hem/x"]}
-{"id": "8s:cc33e46", "unit": 9, "sv": "Matchen blir mycket svår.", "en": ["The match will be very difficult.", "The match is going to be very hard."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:b1281e3d4-b133a5fab", "unit": 9, "sv": "Jag tycker vi sticker hem.", "en": ["I think we should head home.", "I think we should go home."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "lb:b1336e82f-b1d6d1e75", "unit": 9, "sv": "Jag måste åka hem nu.", "en": ["I have to go home now.", "I must go home now."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:ccf4abf", "unit": 9, "sv": "SVT Play visar matchen.", "en": ["SVT Play is showing the match.", "SVT Play shows the match.", "SVT Play is showing the game."], "source": "8 Sidor", "targets": ["match/nn", "visa/vb"]}
-{"id": "lb:b15105244-b16dbc9ec", "unit": 9, "sv": "Vi åker hem redan idag.", "en": ["We are going home already today.", "We are going home today already."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:db25087", "unit": 9, "sv": "Matchen är på Island.", "en": ["The match is in Iceland.", "The game is in Iceland."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "8s:db28780", "unit": 9, "sv": "Våren är på väg.", "en": ["Spring is on its way.", "Spring is on the way."], "source": "8 Sidor", "targets": ["vår/nn"]}
+{"id": "lb:b17485c92-b1a204990", "unit": 9, "sv": "På kvällen kan jag inte somna.", "en": ["In the evening I cannot fall asleep.", "I cannot fall asleep in the evening."], "source": "LäSBarT", "targets": ["kväll/nn", "somna/vb"]}
+{"id": "8s:7eac430", "unit": 9, "sv": "Problemet fortsätter.", "en": ["The problem continues.", "The problem is continuing."], "source": "8 Sidor", "targets": ["problem/nn"]}
+{"id": "lb:b18f34beb-b10f55d95", "unit": 9, "sv": "Det finns inget rätt eller fel.", "en": ["There is no right or wrong."], "source": "LäSBarT", "targets": ["rätt/av"]}
+{"id": "8s:13dd4d5", "unit": 9, "sv": "Han spelar en liten roll.", "en": ["He plays a small role.", "He plays a small part."], "source": "8 Sidor", "targets": ["liten/av"]}
+{"id": "lb:1599ba29-153d79b4", "unit": 9, "sv": "Vi måste göra något åt det.", "en": ["We must do something about it.", "We have to do something about it."], "source": "LäSBarT", "targets": ["åt/x"]}
+{"id": "8s:db9dfd1", "unit": 9, "sv": "Jo, hon stickar.", "en": ["Yes, she knits.", "Yes, she is knitting."], "source": "8 Sidor", "targets": ["jo/x"]}
+{"id": "lb:2a335a02-2a334a5f", "unit": 9, "sv": "Ska vi gå ner igen?", "en": ["Shall we go down again?", "Should we go down again?"], "source": "LäSBarT", "targets": ["ner/x"]}
+{"id": "lb:32e828fc2-3246b1026", "unit": 9, "sv": "På onsdag spelar Sverige mot Island.", "en": ["On Wednesday Sweden plays against Iceland.", "On Wednesday Sweden plays Iceland.", "Sweden plays against Iceland on Wednesday."], "source": "LäSBarT", "targets": ["onsdag/nn"]}
+{"id": "8s:0adb45c", "unit": 9, "sv": "Det börjar på torsdag.", "en": ["It starts on Thursday.", "It begins on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
+{"id": "lb:b1f279c3a-b11d12f9d", "unit": 9, "sv": "Hej, Sigrid heter jag.", "en": ["Hi, my name is Sigrid.", "Hello, my name is Sigrid.", "Hi, I am called Sigrid."], "source": "LäSBarT", "targets": ["hej/x"]}
+{"id": "8s:9682d73", "unit": 9, "sv": "Dagen och natten är lika långa.", "en": ["The day and the night are equally long.", "Day and night are equally long."], "source": "8 Sidor", "targets": ["natt/nn"]}
+{"id": "8s:bebc492", "unit": 9, "sv": "Det är helt sant.", "en": ["It is completely true.", "That is completely true."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "lb:10a32988-105a7e49", "unit": 9, "sv": "De skrattar högt.", "en": ["They laugh loudly.", "They are laughing loudly.", "They laugh out loud."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:1012171d-10b95916", "unit": 9, "sv": "Jo, det är sant.", "en": ["Yes, it is true.", "Yes, that is true."], "source": "LäSBarT", "targets": ["jo/x"]}
 {"id": "lb:b19471e9a-b162c4b34", "unit": 9, "sv": "Jag kommer ner till dig!", "en": ["I am coming down to you!", "I will come down to you!"], "source": "LäSBarT", "targets": ["ner/x"]}
-{"id": "8s:f9e81f1", "unit": 9, "sv": "Matchen är på torsdag.", "en": ["The match is on Thursday.", "The game is on Thursday."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:10d9fe6a-109b2d38", "unit": 9, "sv": "Nu kör vi snart hem igen.", "en": ["Now we will soon drive home again.", "Now we are soon driving home again.", "We will soon drive home again."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:069dd79", "unit": 9, "sv": "Nästa match är mot Grekland.", "en": ["The next match is against Greece.", "The next game is against Greece."], "source": "8 Sidor", "targets": ["match/nn"]}
-{"id": "lb:2a27f3fa-2a801161", "unit": 9, "sv": "Love går in och hämtar Hoppsan.", "en": ["Love goes in and gets Hoppsan.", "Love goes in and fetches Hoppsan."], "source": "LäSBarT", "targets": ["hämta/vb"]}
-{"id": "lb:2aa514fb-2ac1ff79", "unit": 9, "sv": "Sen flyger vi hem på lördag.", "en": ["Then we fly home on Saturday.", "Then we are flying home on Saturday."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:0a57a08", "unit": 9, "sv": "Nu kommer våren och sommaren.", "en": ["Now spring and summer are coming.", "Now the spring and the summer are coming."], "source": "8 Sidor", "targets": ["vår/nn"]}
-{"id": "lb:2aaa6a4f-2abf03e8", "unit": 9, "sv": "Jag kommer aldrig hem, tänker Edvin.", "en": ["I will never get home, Edvin thinks.", "I am never coming home, thinks Edvin.", "I will never come home, Edvin thinks."], "source": "LäSBarT", "targets": ["hem/x"]}
-{"id": "8s:0a7b83f", "unit": 9, "sv": "Han ska klaga på domen.", "en": ["He is going to complain about the verdict.", "He will complain about the verdict.", "He is going to appeal the verdict."], "source": "8 Sidor", "targets": ["dom/nn", "klaga/vb"]}
+{"id": "8s:85adb11", "unit": 9, "sv": "På torsdagen fortsätter EM.", "en": ["On Thursday the European Championship continues.", "The European Championship continues on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
+{"id": "lb:b1fee4efc-b1ec51d1b", "unit": 9, "sv": "Hej, det är Johnny.", "en": ["Hi, it is Johnny.", "Hello, it is Johnny.", "Hi, this is Johnny."], "source": "LäSBarT", "targets": ["hej/x"]}
+{"id": "lb:2a9abecd-2a1e2931", "unit": 9, "sv": "Inez somnar.", "en": ["Inez falls asleep.", "Inez is falling asleep."], "source": "LäSBarT", "targets": ["somna/vb"]}
+{"id": "lb:2a08363b-2acc0161", "unit": 9, "sv": "Hon skrattar högt.", "en": ["She laughs loudly.", "She is laughing loudly.", "She laughs out loud."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:10c08a43-10c1092e", "unit": 9, "sv": "Jo, det vet vi.", "en": ["Yes, we know that.", "Yes, we know."], "source": "LäSBarT", "targets": ["jo/x"]}
+{"id": "8s:167caab", "unit": 9, "sv": "Laget möter Sydkorea.", "en": ["The team meets South Korea.", "The team plays South Korea.", "The team is playing South Korea."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "lb:2a1e3dfd-2a3a34b9", "unit": 9, "sv": "Love skrattar också.", "en": ["Love laughs too.", "Love is laughing too.", "Love also laughs."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:4678cb9", "unit": 9, "sv": "Sådan är lagen.", "en": ["Such is the law.", "That is the law."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "lb:b12b0f34a-b114d1d8e", "unit": 9, "sv": "Sen skrattar hon.", "en": ["Then she laughs."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:b130050e0-b101a438d", "unit": 9, "sv": "Jag skrattar högt.", "en": ["I laugh loudly.", "I am laughing loudly.", "I laugh out loud."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:b13dc29d8-b1dcd1f09", "unit": 9, "sv": "Majsan skrattar till.", "en": ["Majsan gives a laugh.", "Majsan lets out a laugh."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:b150d1374-b1e8c470c", "unit": 9, "sv": "Mirran måste skratta.", "en": ["Mirran has to laugh.", "Mirran must laugh."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:03aa492", "unit": 9, "sv": "Anette skrattar.", "en": ["Anette laughs.", "Anette is laughing."], "source": "8 Sidor", "targets": ["skratta/vb"]}
+{"id": "lb:10582a46-10968370", "unit": 9, "sv": "De skrattar och skrattar.", "en": ["They laugh and laugh."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:10928a7d-10d1150b", "unit": 9, "sv": "Snart skrattar vi högt.", "en": ["Soon we laugh loudly.", "Soon we are laughing loudly.", "Soon we laugh out loud."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:06730aa", "unit": 9, "sv": "Ibland har de tur.", "en": ["Sometimes they are lucky.", "They are lucky sometimes."], "source": "8 Sidor", "targets": ["tur/nn"]}
+{"id": "lb:10e51e1e-100dc4d9", "unit": 9, "sv": "Vi skrattar.", "en": ["We laugh.", "We are laughing."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:3e79d7e", "unit": 9, "sv": "Han vill ändra lagen.", "en": ["He wants to change the law."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "8s:7b1e51a", "unit": 9, "sv": "Ibland har vi tur.", "en": ["Sometimes we are lucky.", "We are lucky sometimes."], "source": "8 Sidor", "targets": ["tur/nn"]}
+{"id": "8s:7b83e17", "unit": 9, "sv": "Jag skrattar!", "en": ["I laugh!", "I am laughing!"], "source": "8 Sidor", "targets": ["skratta/vb"]}
+{"id": "lb:2ac8b475-2a76bbc1", "unit": 9, "sv": "Hon somnar.", "en": ["She falls asleep.", "She is falling asleep."], "source": "LäSBarT", "targets": ["somna/vb"]}
+{"id": "lb:2acd4158-2acc9811", "unit": 9, "sv": "De pratar och skrattar.", "en": ["They talk and laugh.", "They are talking and laughing."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:322948f6d-32c1b8487", "unit": 9, "sv": "Lagen är inte klar.", "en": ["The law is not ready.", "The law is not finished."], "source": "LäSBarT", "targets": ["lag/nn"]}
+{"id": "lb:b15b8ae10-b1f8e42da", "unit": 9, "sv": "Han skrattar.", "en": ["He laughs.", "He is laughing."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:854a1d2", "unit": 9, "sv": "Hon kan skratta ibland.", "en": ["She can laugh sometimes.", "Sometimes she can laugh."], "source": "8 Sidor", "targets": ["skratta/vb"]}
+{"id": "lb:b1c9432a9-b111dbf5b", "unit": 9, "sv": "Hon skrattar!", "en": ["She laughs!", "She is laughing!"], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "8s:9608c62", "unit": 9, "sv": "Laget kommer från Gävle.", "en": ["The team comes from Gävle.", "The team is from Gävle."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "8s:bef0f2d", "unit": 9, "sv": "Lagen ska vara kvar.", "en": ["The law will remain.", "The law is going to remain.", "The law shall remain."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "8s:dbe9864", "unit": 9, "sv": "Många vill ändra lagen.", "en": ["Many want to change the law.", "Many people want to change the law."], "source": "8 Sidor", "targets": ["lag/nn"]}
+{"id": "lb:10706de6-10024a9b", "unit": 9, "sv": "Vi pratar högt och skrattar.", "en": ["We talk loudly and laugh.", "We are talking loudly and laughing."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:2a3302bf-2a142f98", "unit": 9, "sv": "Några till och med skrattar.", "en": ["Some even laugh.", "Some are even laughing.", "A few even laugh."], "source": "LäSBarT", "targets": ["skratta/vb"]}
+{"id": "lb:2a5b6147-2a8a956b", "unit": 9, "sv": "Inez kan inte somna om.", "en": ["Inez cannot fall asleep again.", "Inez cannot go back to sleep."], "source": "LäSBarT", "targets": ["somna/vb"]}

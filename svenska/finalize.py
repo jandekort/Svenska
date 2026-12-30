@@ -16,14 +16,20 @@ Checks (errors make the command exit with status 1):
   by its unit; every verdict is well formed; no Swedish sentence appears twice in the course.
 Everything is written to build/reports/status.md.
 """
-import collections, json
+import collections, json, sys
 from . import common
 
 
-def read_verdicts(unit, errors):
-    path, out = common.VERDICTS / f"u{unit:02d}.jsonl", {}
-    if not path.exists():
-        return out
+def read_verdicts(errors):
+    """Every verdict in verdicts/u*.jsonl, by sentence id. A verdict belongs to the sentence,
+    not to the unit whose file holds it: when the plan changes, sentences keep their verdicts."""
+    out = {}
+    for path in sorted(common.VERDICTS.glob("u*.jsonl")):
+        read_file(path, out, errors)
+    return out
+
+
+def read_file(path, out, errors):
     for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
             continue
@@ -42,7 +48,17 @@ def read_verdicts(unit, errors):
         if v["id"] in out:
             errors.append(f"{where}: second verdict for {v['id']}"); continue
         out[v["id"]] = v
-    return out
+
+
+def todo(unit):
+    """Print the candidates of a unit that nobody has judged yet, one JSON object per line."""
+    verdicts = read_verdicts([])
+    path = common.BUILD / "candidates" / f"u{unit:02d}.jsonl"
+    left = [c for c in common.read_jsonl(path) if c["id"] not in verdicts] if path.exists() else []
+    for c in left:
+        print(json.dumps(dict(id=c["id"], sv=c["sv"], grammar=c["grammar"]), ensure_ascii=False))
+    print(f"todo: {len(left)} candidates of unit {unit} without a verdict", file=sys.stderr)
+    return 0
 
 
 def run():
@@ -70,18 +86,28 @@ def run():
                     by_hand[json.loads(line)["id"]] = True
                 except (json.JSONDecodeError, KeyError, TypeError):
                     errors.append(f"human.jsonl: cannot read line: {line[:60]}")
+    verdicts = read_verdicts(errors)
     for u in plan["units"]:
         n = u["unit"]
         cand_path = common.BUILD / "candidates" / f"u{n:02d}.jsonl"
         cands = list(common.read_jsonl(cand_path)) if cand_path.exists() else []
-        verdicts = read_verdicts(n, errors)
-        stale = set(verdicts) - {c["id"] for c in cands}
-        if stale:
-            warnings.append(f"u{n:02d}: {len(stale)} verdict(s) for sentences that are no longer candidates (kept, unused)")
+        accepted = [c for c in cands if verdicts.get(c["id"], {}).get("verdict") == "ok" and c["id"] not in by_hand]
+        # Which accepted sentences to keep: first those a new word or a grammar point still
+        # needs, in candidate order; then the rest, in candidate order, up to the target.
+        focus = set(u["opens"]) | set(u.get("practise", []))
+        share = -(-cfg["keep_per_grammar"] // max(1, len(focus)))    # shared between the unit's grammar points
+        need, keep = collections.Counter(), set()
+        for c in accepted:
+            wanted = [t for t in c["targets"] if need[t] < (share if t in focus else cfg["keep_per_word"])]
+            if wanted and len(keep) < cfg["sentences_per_unit"]:
+                keep.add(c["id"]); need.update(c["targets"])
+        for c in accepted:
+            if len(keep) < cfg["sentences_per_unit"]:
+                keep.add(c["id"])
         final, cover = [], collections.Counter()
-        for c in cands:
-            v = verdicts.get(c["id"])
-            if not v or v["verdict"] != "ok" or c["id"] in by_hand or len(final) >= cfg["sentences_per_unit"]:
+        for c in accepted:
+            v = verdicts[c["id"]]
+            if c["id"] not in keep:
                 continue
             unknown = [k for k in c["keys"] if intro.get(k, 999) > n]
             closed = [f for f in c["grammar"] if plan["gates"].get(f, 0) > n]
@@ -100,7 +126,7 @@ def run():
                                   for w in u["words"]],
                            sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], source=x["source"], targets=x["targets"]) for x in final]))
         judged = [c for c in cands if c["id"] in verdicts]
-        thin = [w["key"] for w in u["words"] if cover[w["key"]] < cfg["min_per_word"]] if final else []
+        thin = [w["key"] for w in u["words"] if cover[w["key"]] < cfg["keep_per_word"]] if final else []
         rows.append((n, u["title"], len(u["words"]), u["sentences"], len(cands), len(judged),
                      sum(1 for c in judged if verdicts[c["id"]]["verdict"] == "reject" or c["id"] in by_hand), len(final), len(thin)))
         if len(cands) < cfg["candidates_per_unit"]:

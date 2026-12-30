@@ -31,7 +31,7 @@ def outline():
         for u in ch["units"]:
             n = len(units) + 1
             units.append(dict(unit=n, chapter=c, title=ch["title"], themes=ch["themes"],
-                              focus=u["focus"], opens=u["opens"]))
+                              focus=u["focus"], opens=u["opens"], practise=u.get("practise", [])))
             for f in u["opens"]:
                 if f in gates:
                     sys.exit(f"outline.toml: feature '{f}' is opened twice")

@@ -1,100 +1,100 @@
-{"id": "8s:0331e7f", "unit": 26, "sv": "Inget är klart ännu.", "en": ["Nothing is ready yet.", "Nothing is finished yet.", "Nothing is settled yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
-{"id": "8s:168cefb", "unit": 26, "sv": "Ingen vet ännu varför.", "en": ["Nobody knows why yet.", "No one knows why yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
-{"id": "8s:7bf5088", "unit": 26, "sv": "Tre personer saknas ännu.", "en": ["Three people are still missing.", "Three persons are still missing."], "source": "8 Sidor", "targets": ["ännu/x"]}
-{"id": "8s:06eb0cf", "unit": 26, "sv": "Hon tränade hela tiden.", "en": ["She trained all the time.", "She trained the whole time.", "She exercised all the time."], "source": "8 Sidor", "targets": ["träna/vb"]}
-{"id": "8s:88f43bd", "unit": 26, "sv": "Han kan träna igen.", "en": ["He can train again.", "He can exercise again."], "source": "8 Sidor", "targets": ["träna/vb"]}
-{"id": "8s:0676a21", "unit": 26, "sv": "Det är bra att träna.", "en": ["It is good to exercise.", "It is good to train."], "source": "8 Sidor", "targets": ["träna/vb"]}
 {"id": "lb:1037f487-10d8da90", "unit": 26, "sv": "Alla har varit oroliga.", "en": ["Everyone has been worried.", "Everybody has been worried."], "source": "LäSBarT", "targets": ["orolig/av"]}
+{"id": "8s:0331e7f", "unit": 26, "sv": "Inget är klart ännu.", "en": ["Nothing is ready yet.", "Nothing is finished yet.", "Nothing is settled yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
 {"id": "8s:7b9e14c", "unit": 26, "sv": "Resan tog sex månader.", "en": ["The journey took six months.", "The trip took six months."], "source": "8 Sidor", "targets": ["månad/nn"]}
-{"id": "lb:108ef855-10fdc088", "unit": 26, "sv": "Det är tre månader sedan.", "en": ["It was three months ago.", "It has been three months."], "source": "LäSBarT", "targets": ["månad/nn"]}
 {"id": "lb:102d0931-10c5dd15", "unit": 26, "sv": "Någon eller något springer.", "en": ["Someone or something is running.", "Somebody or something is running.", "Someone or something runs."], "source": "LäSBarT", "targets": ["springa/vb"]}
-{"id": "8s:96fdf96", "unit": 26, "sv": "Jag fick springa mycket.", "en": ["I had to run a lot.", "I got to run a lot."], "source": "8 Sidor", "targets": ["springa/vb"]}
-{"id": "lb:2ad7d893-2a28323a", "unit": 26, "sv": "Han springer hela vägen.", "en": ["He runs the whole way.", "He runs all the way.", "He is running the whole way."], "source": "LäSBarT", "targets": ["springa/vb"]}
 {"id": "lb:1082561a-10efab9c", "unit": 26, "sv": "Det är ju mörkt.", "en": ["It is dark, after all.", "It is dark, you know."], "source": "LäSBarT", "targets": ["mörk/av"]}
-{"id": "8s:0adb937", "unit": 26, "sv": "Det blev alldeles mörkt.", "en": ["It became completely dark.", "It got completely dark."], "source": "8 Sidor", "targets": ["mörk/av"]}
-{"id": "lb:10e83448-10d919d2", "unit": 26, "sv": "Det var mörkt ute.", "en": ["It was dark outside.", "It was dark out."], "source": "LäSBarT", "targets": ["mörk/av"]}
-{"id": "lb:105b0942-1073eb21", "unit": 26, "sv": "Pappa väntade en stund.", "en": ["Dad waited a while.", "Dad waited for a while.", "Dad waited a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:109a3b49-10db5abc", "unit": 26, "sv": "De tänker en stund.", "en": ["They think for a while.", "They are thinking for a while.", "They think for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:10c9717d-10b052d2", "unit": 26, "sv": "Det går en stund.", "en": ["A while passes.", "A moment passes.", "Some time passes."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:f95b131", "unit": 26, "sv": "Resan tar sex timmar.", "en": ["The journey takes six hours.", "The trip takes six hours."], "source": "8 Sidor", "targets": ["timme/nn"]}
-{"id": "8s:4c4e985", "unit": 26, "sv": "Det tar bara en timme.", "en": ["It only takes an hour.", "It takes only one hour.", "It just takes an hour."], "source": "8 Sidor", "targets": ["timme/nn"]}
 {"id": "lb:106d9890-10e88e94", "unit": 26, "sv": "Oliver står lugnt kvar.", "en": ["Oliver calmly stays where he is.", "Oliver calmly remains standing."], "source": "LäSBarT", "targets": ["lugn/av"]}
-{"id": "8s:16e209f", "unit": 26, "sv": "Jag känner mig lugn.", "en": ["I feel calm."], "source": "8 Sidor", "targets": ["lugn/av"]}
-{"id": "lb:1022ac56-100e064d", "unit": 26, "sv": "Klockan är halv elva.", "en": ["It is half past ten.", "It is ten thirty.", "The time is half past ten."], "source": "LäSBarT", "targets": ["halv/av"]}
-{"id": "lb:b1f11fc61-b19737254", "unit": 26, "sv": "Klockan var halv fem.", "en": ["It was half past four.", "It was four thirty.", "The time was half past four."], "source": "LäSBarT", "targets": ["halv/av"]}
-{"id": "8s:06fcf02", "unit": 26, "sv": "Det är halva mitt liv.", "en": ["It is half of my life.", "That is half my life.", "It is half my life."], "source": "8 Sidor", "targets": ["halv/av"]}
-{"id": "8s:7e17694", "unit": 26, "sv": "Sex minuter tog det.", "en": ["It took six minutes.", "Six minutes it took."], "source": "8 Sidor", "targets": ["minut/nn"]}
-{"id": "8s:069c927", "unit": 26, "sv": "Det blir en tyst minut.", "en": ["There will be a minute of silence.", "There will be a minute's silence."], "source": "8 Sidor", "targets": ["minut/nn"]}
-{"id": "8s:06a745e", "unit": 26, "sv": "Resan tog ungefär elva minuter.", "en": ["The journey took about eleven minutes.", "The trip took about eleven minutes.", "The journey took approximately eleven minutes."], "source": "8 Sidor", "targets": ["minut/nn"]}
-{"id": "lb:10891a10-10a2629e", "unit": 26, "sv": "Strax före rasten kommer hon tillbaka.", "en": ["Just before the break she comes back.", "She comes back just before the break.", "Right before recess she comes back."], "source": "LäSBarT", "targets": ["före/x"]}
-{"id": "8s:0a067db", "unit": 26, "sv": "Nu är Paralympics slut.", "en": ["Now the Paralympics are over.", "The Paralympics are over now."], "source": "8 Sidor", "targets": ["slut/nn"]}
-{"id": "lb:10afa47a-1000ca8f", "unit": 26, "sv": "Till slut går hon.", "en": ["In the end she leaves.", "Finally she leaves.", "In the end she goes."], "source": "LäSBarT", "targets": ["slut/nn"]}
-{"id": "lb:10c78f61-1090f773", "unit": 26, "sv": "Till slut frågar jag.", "en": ["In the end I ask.", "Finally I ask."], "source": "LäSBarT", "targets": ["slut/nn"]}
-{"id": "lb:10672a2b-10b2a0cb", "unit": 26, "sv": "Erik tvekade en sekund.", "en": ["Erik hesitated for a second.", "Erik hesitated a second."], "source": "LäSBarT", "targets": ["sekund/nn"]}
-{"id": "8s:06467ff", "unit": 26, "sv": "Det tog bara några sekunder.", "en": ["It only took a few seconds.", "It took only a few seconds.", "It just took a few seconds."], "source": "8 Sidor", "targets": ["sekund/nn"]}
-{"id": "lb:10cc24c1-103e1b49", "unit": 26, "sv": "En sekund gick.", "en": ["A second passed.", "One second passed.", "A second went by."], "source": "LäSBarT", "targets": ["sekund/nn"]}
-{"id": "lb:2afef430-2a60633b", "unit": 26, "sv": "Hon ler mot Inez.", "en": ["She smiles at Inez.", "She is smiling at Inez."], "source": "LäSBarT", "targets": ["le/vb"]}
-{"id": "lb:b11a9b3a3-b19e8233e", "unit": 26, "sv": "Han ler inte ens.", "en": ["He does not even smile.", "He is not even smiling."], "source": "LäSBarT", "targets": ["le/vb"]}
-{"id": "8s:16f8bd1", "unit": 26, "sv": "Mannen var ute och cyklade.", "en": ["The man was out cycling.", "The man was out biking.", "The man was out riding his bike."], "source": "8 Sidor", "targets": ["cykla/vb"]}
-{"id": "8s:8534dca", "unit": 26, "sv": "Min syster älskar att cykla.", "en": ["My sister loves to cycle.", "My sister loves cycling.", "My sister loves to bike."], "source": "8 Sidor", "targets": ["cykla/vb"]}
-{"id": "lb:10c85475-100b8b83", "unit": 26, "sv": "Hans ögon vandrar runt.", "en": ["His eyes wander around.", "His eyes are wandering around."], "source": "LäSBarT", "targets": ["öga/nn"]}
-{"id": "lb:b158bcbf7-b10d4e2f5", "unit": 26, "sv": "Farfars ögon var alldeles röda.", "en": ["Grandpa's eyes were completely red.", "Grandfather's eyes were completely red.", "Grandpa's eyes were all red."], "source": "LäSBarT", "targets": ["röd/av", "öga/nn"]}
-{"id": "lb:320d16518-326fc1c60", "unit": 26, "sv": "Onsdagens match var hans sista.", "en": ["Wednesday's match was his last.", "Wednesday's game was his last."], "source": "LäSBarT", "targets": ["sista/av"]}
-{"id": "lb:b15313fb9-b17f581b6", "unit": 26, "sv": "Det är ju sista kvällen.", "en": ["It is the last evening, after all.", "It is the last night, after all."], "source": "LäSBarT", "targets": ["sista/av"]}
+{"id": "lb:105b0942-1073eb21", "unit": 26, "sv": "Pappa väntade en stund.", "en": ["Dad waited a while.", "Dad waited for a while.", "Dad waited a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
 {"id": "lb:b1120c334-b1b8eb003", "unit": 26, "sv": "Jag längtar efter Staffan.", "en": ["I long for Staffan.", "I am longing for Staffan.", "I miss Staffan."], "source": "LäSBarT", "targets": ["längta/vb"]}
-{"id": "lb:10ac2b62-109aa37d", "unit": 26, "sv": "Åh, vad hon hade längtat!", "en": ["Oh, how she had longed!", "Oh, how she had been longing!"], "source": "LäSBarT", "targets": ["längta/vb"]}
-{"id": "8s:7bb1782", "unit": 26, "sv": "Många har längtat efter det.", "en": ["Many have longed for it.", "Many people have longed for it.", "Many have longed for that."], "source": "8 Sidor", "targets": ["längta/vb"]}
-{"id": "8s:f9fc657", "unit": 26, "sv": "Himlen är alldeles blå.", "en": ["The sky is completely blue.", "The sky is entirely blue."], "source": "8 Sidor", "targets": ["blå/av"]}
-{"id": "lb:2a1bb811-2a235b11", "unit": 26, "sv": "Den har redan blivit blå.", "en": ["It has already turned blue.", "It has already become blue."], "source": "LäSBarT", "targets": ["blå/av"]}
-{"id": "8s:7bbdaea", "unit": 26, "sv": "Blomman är blå.", "en": ["The flower is blue."], "source": "8 Sidor", "targets": ["blå/av"]}
-{"id": "8s:0a75cb2", "unit": 26, "sv": "Naturen blir så vacker.", "en": ["Nature becomes so beautiful.", "Nature gets so beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
-{"id": "8s:1355fce", "unit": 26, "sv": "Han var så vacker.", "en": ["He was so beautiful.", "He was so handsome."], "source": "8 Sidor", "targets": ["vacker/av"]}
-{"id": "8s:8873a7f", "unit": 26, "sv": "Målet var riktigt vackert.", "en": ["The goal was really beautiful.", "The goal was truly beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
-{"id": "lb:322ce8e98-32665375f", "unit": 26, "sv": "Dahab ligger vid Röda havet.", "en": ["Dahab is by the Red Sea.", "Dahab is on the Red Sea.", "Dahab lies by the Red Sea."], "source": "LäSBarT", "targets": ["röd/av"]}
+{"id": "8s:0a067db", "unit": 26, "sv": "Nu är Paralympics slut.", "en": ["Now the Paralympics are over.", "The Paralympics are over now."], "source": "8 Sidor", "targets": ["slut/nn"]}
+{"id": "lb:10c85475-100b8b83", "unit": 26, "sv": "Hans ögon vandrar runt.", "en": ["His eyes wander around.", "His eyes are wandering around."], "source": "LäSBarT", "targets": ["öga/nn"]}
+{"id": "lb:10672a2b-10b2a0cb", "unit": 26, "sv": "Erik tvekade en sekund.", "en": ["Erik hesitated for a second.", "Erik hesitated a second."], "source": "LäSBarT", "targets": ["sekund/nn"]}
 {"id": "lb:10db1486-1065d231", "unit": 26, "sv": "Spelar du inte fotboll?", "en": ["Do you not play football?", "Do you not play soccer?"], "source": "LäSBarT", "targets": ["fotboll/nn"]}
-{"id": "lb:2aaa4c26-2a263ef5", "unit": 26, "sv": "De tittade på fotboll.", "en": ["They watched football.", "They were watching football.", "They watched soccer."], "source": "LäSBarT", "targets": ["fotboll/nn"]}
+{"id": "8s:0a75cb2", "unit": 26, "sv": "Naturen blir så vacker.", "en": ["Nature becomes so beautiful.", "Nature gets so beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
+{"id": "8s:1685466", "unit": 26, "sv": "Banken flyttar nästa höst.", "en": ["The bank is moving next autumn.", "The bank moves next autumn.", "The bank is moving next fall."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "8s:f9fc657", "unit": 26, "sv": "Himlen är alldeles blå.", "en": ["The sky is completely blue.", "The sky is entirely blue."], "source": "8 Sidor", "targets": ["blå/av"]}
 {"id": "8s:068941e", "unit": 26, "sv": "Vi tar det från början.", "en": ["We take it from the beginning.", "We will take it from the beginning.", "We take it from the start."], "source": "8 Sidor", "targets": ["början/nn"]}
-{"id": "8s:13a1d2e", "unit": 26, "sv": "Från början var de tolv.", "en": ["At first there were twelve of them.", "In the beginning there were twelve of them.", "At first they were twelve."], "source": "8 Sidor", "targets": ["början/nn"]}
-{"id": "8s:7bf78b1", "unit": 26, "sv": "Början av matchen var jämn.", "en": ["The beginning of the match was even.", "The start of the match was even.", "The beginning of the game was even."], "source": "8 Sidor", "targets": ["början/nn"]}
-{"id": "lb:2a9b1122-2a4f92ab", "unit": 26, "sv": "Nu vill jag leka!", "en": ["Now I want to play!", "I want to play now!"], "source": "LäSBarT", "targets": ["leka/vb"]}
-{"id": "8s:0a013a2", "unit": 26, "sv": "De ska leka och tävla.", "en": ["They are going to play and compete.", "They will play and compete."], "source": "8 Sidor", "targets": ["leka/vb"]}
-{"id": "lb:10f46535-10636f53", "unit": 26, "sv": "Hur har helgen varit?", "en": ["How has the weekend been?"], "source": "LäSBarT", "targets": ["helg/nn"]}
+{"id": "8s:13fae5f", "unit": 26, "sv": "Det var ovanligt tidigt.", "en": ["It was unusually early."], "source": "8 Sidor", "targets": ["tidig/av"]}
 {"id": "lb:10cd7e5b-100499a2", "unit": 26, "sv": "Det var sen eftermiddag.", "en": ["It was late afternoon.", "It was late in the afternoon."], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
+{"id": "8s:4cac54c", "unit": 26, "sv": "Det blev bara svart.", "en": ["It just went black.", "It just turned black.", "Everything just went black."], "source": "8 Sidor", "targets": ["svart/av"]}
+{"id": "lb:b1b7afc28-b10d154fa", "unit": 26, "sv": "Det har jag gjort förr.", "en": ["I have done that before.", "I have done it before."], "source": "LäSBarT", "targets": ["förr/x"]}
+{"id": "8s:168cefb", "unit": 26, "sv": "Ingen vet ännu varför.", "en": ["Nobody knows why yet.", "No one knows why yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:108ef855-10fdc088", "unit": 26, "sv": "Det är tre månader sedan.", "en": ["It was three months ago.", "It has been three months."], "source": "LäSBarT", "targets": ["månad/nn"]}
+{"id": "8s:0adb937", "unit": 26, "sv": "Det blev alldeles mörkt.", "en": ["It became completely dark.", "It got completely dark."], "source": "8 Sidor", "targets": ["mörk/av"]}
+{"id": "lb:109a3b49-10db5abc", "unit": 26, "sv": "De tänker en stund.", "en": ["They think for a while.", "They are thinking for a while.", "They think for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
+{"id": "lb:2afef430-2a60633b", "unit": 26, "sv": "Hon ler mot Inez.", "en": ["She smiles at Inez.", "She is smiling at Inez."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "lb:10afa47a-1000ca8f", "unit": 26, "sv": "Till slut går hon.", "en": ["In the end she leaves.", "Finally she leaves.", "In the end she goes."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "8s:06467ff", "unit": 26, "sv": "Det tog bara några sekunder.", "en": ["It only took a few seconds.", "It took only a few seconds.", "It just took a few seconds."], "source": "8 Sidor", "targets": ["sekund/nn"]}
+{"id": "lb:2aaa4c26-2a263ef5", "unit": 26, "sv": "De tittade på fotboll.", "en": ["They watched football.", "They were watching football.", "They watched soccer."], "source": "LäSBarT", "targets": ["fotboll/nn"]}
+{"id": "8s:1355fce", "unit": 26, "sv": "Han var så vacker.", "en": ["He was so beautiful.", "He was so handsome."], "source": "8 Sidor", "targets": ["vacker/av"]}
+{"id": "lb:320d16518-326fc1c60", "unit": 26, "sv": "Onsdagens match var hans sista.", "en": ["Wednesday's match was his last.", "Wednesday's game was his last."], "source": "LäSBarT", "targets": ["sista/av"]}
+{"id": "lb:322ce8e98-32665375f", "unit": 26, "sv": "Dahab ligger vid Röda havet.", "en": ["Dahab is by the Red Sea.", "Dahab is on the Red Sea.", "Dahab lies by the Red Sea."], "source": "LäSBarT", "targets": ["röd/av"]}
+{"id": "lb:2a1bb811-2a235b11", "unit": 26, "sv": "Den har redan blivit blå.", "en": ["It has already turned blue.", "It has already become blue."], "source": "LäSBarT", "targets": ["blå/av"]}
+{"id": "8s:13a1d2e", "unit": 26, "sv": "Från början var de tolv.", "en": ["At first there were twelve of them.", "In the beginning there were twelve of them.", "At first they were twelve."], "source": "8 Sidor", "targets": ["början/nn"]}
+{"id": "lb:10f46535-10636f53", "unit": 26, "sv": "Hur har helgen varit?", "en": ["How has the weekend been?"], "source": "LäSBarT", "targets": ["helg/nn"]}
+{"id": "lb:2a9b1122-2a4f92ab", "unit": 26, "sv": "Nu vill jag leka!", "en": ["Now I want to play!", "I want to play now!"], "source": "LäSBarT", "targets": ["leka/vb"]}
+{"id": "8s:16c472b", "unit": 26, "sv": "Det börjar så tidigt.", "en": ["It starts so early.", "It begins so early.", "It is starting so early."], "source": "8 Sidor", "targets": ["tidig/av"]}
 {"id": "lb:b19f3316a-b10f43029", "unit": 26, "sv": "Det var redan eftermiddag.", "en": ["It was already afternoon."], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
-{"id": "lb:b10462c3d-b1fe71366", "unit": 26, "sv": "Blir det bra på eftermiddagen?", "en": ["Will it be fine in the afternoon?", "Will it be good in the afternoon?", "Will it be all right in the afternoon?"], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
-{"id": "lb:1079adbd-107bdd01", "unit": 26, "sv": "Mamma är inte nöjd.", "en": ["Mom is not satisfied.", "Mum is not satisfied.", "Mom is not pleased."], "source": "LäSBarT", "targets": ["nöjd/av"]}
-{"id": "lb:32b335121-325e7d986", "unit": 26, "sv": "Jag är nöjd ändå.", "en": ["I am satisfied anyway.", "I am pleased anyway.", "I am happy anyway."], "source": "LäSBarT", "targets": ["nöjd/av"]}
-{"id": "8s:460a84d", "unit": 26, "sv": "Valet gick lugnt till.", "en": ["The election went calmly.", "The election proceeded calmly."], "source": "8 Sidor", "targets": ["lugn/av"]}
+{"id": "lb:10b87db3-100b8e20", "unit": 26, "sv": "Förr var Ronja och Kalle ihop.", "en": ["Ronja and Kalle used to be together.", "Before, Ronja and Kalle were together.", "Ronja and Kalle were together before."], "source": "LäSBarT", "targets": ["förr/x"]}
+{"id": "8s:7bf5088", "unit": 26, "sv": "Tre personer saknas ännu.", "en": ["Three people are still missing.", "Three persons are still missing."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:2ad7d893-2a28323a", "unit": 26, "sv": "Han springer hela vägen.", "en": ["He runs the whole way.", "He runs all the way.", "He is running the whole way."], "source": "LäSBarT", "targets": ["springa/vb"]}
+{"id": "lb:10e83448-10d919d2", "unit": 26, "sv": "Det var mörkt ute.", "en": ["It was dark outside.", "It was dark out."], "source": "LäSBarT", "targets": ["mörk/av"]}
 {"id": "lb:1501b611-15bae8f3", "unit": 26, "sv": "Du kan vara lugn.", "en": ["You can be calm.", "You can rest easy."], "source": "LäSBarT", "targets": ["lugn/av"]}
-{"id": "8s:886bcca", "unit": 26, "sv": "USAs ledare är oroliga.", "en": ["The USA's leaders are worried.", "The leaders of the USA are worried."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "lb:2aa89b26-2a550af7", "unit": 26, "sv": "Rasten är snart slut.", "en": ["The break is over soon.", "The break will soon be over.", "The break is almost over."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "lb:10c9717d-10b052d2", "unit": 26, "sv": "Det går en stund.", "en": ["A while passes.", "A moment passes.", "Some time passes."], "source": "LäSBarT", "targets": ["stund/nn"]}
+{"id": "lb:10891a10-10a2629e", "unit": 26, "sv": "Strax före rasten kommer hon tillbaka.", "en": ["Just before the break she comes back.", "She comes back just before the break.", "Right before recess she comes back."], "source": "LäSBarT", "targets": ["före/x"]}
+{"id": "8s:7bb1782", "unit": 26, "sv": "Många har längtat efter det.", "en": ["Many have longed for it.", "Many people have longed for it.", "Many have longed for that."], "source": "8 Sidor", "targets": ["längta/vb"]}
+{"id": "lb:b11a9b3a3-b19e8233e", "unit": 26, "sv": "Han ler inte ens.", "en": ["He does not even smile.", "He is not even smiling."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "lb:10c78f61-1090f773", "unit": 26, "sv": "Till slut frågar jag.", "en": ["In the end I ask.", "Finally I ask."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "lb:b158bcbf7-b10d4e2f5", "unit": 26, "sv": "Farfars ögon var alldeles röda.", "en": ["Grandpa's eyes were completely red.", "Grandfather's eyes were completely red.", "Grandpa's eyes were all red."], "source": "LäSBarT", "targets": ["röd/av", "öga/nn"]}
+{"id": "lb:10cc24c1-103e1b49", "unit": 26, "sv": "En sekund gick.", "en": ["A second passed.", "One second passed.", "A second went by."], "source": "LäSBarT", "targets": ["sekund/nn"]}
 {"id": "lb:2ab2b611-2aed9bf2", "unit": 26, "sv": "Vad vacker den är!", "en": ["How beautiful it is!"], "source": "LäSBarT", "targets": ["vacker/av"]}
-{"id": "8s:c4a2154", "unit": 26, "sv": "Målet var mycket vackert.", "en": ["The goal was very beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
+{"id": "lb:b15313fb9-b17f581b6", "unit": 26, "sv": "Det är ju sista kvällen.", "en": ["It is the last evening, after all.", "It is the last night, after all."], "source": "LäSBarT", "targets": ["sista/av"]}
+{"id": "lb:2a49726d-2a92dff1", "unit": 26, "sv": "Det är höst nu.", "en": ["It is autumn now.", "It is fall now."], "source": "LäSBarT", "targets": ["höst/nn"]}
+{"id": "8s:7bbdaea", "unit": 26, "sv": "Blomman är blå.", "en": ["The flower is blue."], "source": "8 Sidor", "targets": ["blå/av"]}
+{"id": "8s:7bf78b1", "unit": 26, "sv": "Början av matchen var jämn.", "en": ["The beginning of the match was even.", "The start of the match was even.", "The beginning of the game was even."], "source": "8 Sidor", "targets": ["början/nn"]}
+{"id": "8s:0a013a2", "unit": 26, "sv": "De ska leka och tävla.", "en": ["They are going to play and compete.", "They will play and compete."], "source": "8 Sidor", "targets": ["leka/vb"]}
+{"id": "8s:8897e8d", "unit": 26, "sv": "Många dör för tidigt.", "en": ["Many die too early.", "Many people die too early.", "Many die too soon."], "source": "8 Sidor", "targets": ["tidig/av"]}
+{"id": "lb:b10462c3d-b1fe71366", "unit": 26, "sv": "Blir det bra på eftermiddagen?", "en": ["Will it be fine in the afternoon?", "Will it be good in the afternoon?", "Will it be all right in the afternoon?"], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
+{"id": "lb:10b8cb0c-10a35f3a", "unit": 26, "sv": "Den är svart.", "en": ["It is black."], "source": "LäSBarT", "targets": ["svart/av"]}
+{"id": "8s:96fdf96", "unit": 26, "sv": "Jag fick springa mycket.", "en": ["I had to run a lot.", "I got to run a lot."], "source": "8 Sidor", "targets": ["springa/vb"]}
 {"id": "8s:cc5a170", "unit": 26, "sv": "Den är ganska mörk.", "en": ["It is quite dark.", "It is rather dark.", "It is pretty dark."], "source": "8 Sidor", "targets": ["mörk/av"]}
-{"id": "8s:cce0afa", "unit": 26, "sv": "Det gör mig orolig.", "en": ["It makes me worried.", "That makes me worried.", "It worries me."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "8s:db017b9", "unit": 26, "sv": "Ingen vet säkert ännu.", "en": ["Nobody knows for sure yet.", "No one knows for sure yet.", "Nobody knows for certain yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
-{"id": "8s:db4f1fb", "unit": 26, "sv": "Nu är det helg.", "en": ["Now it is the weekend.", "It is the weekend now."], "source": "8 Sidor", "targets": ["helg/nn"]}
-{"id": "lb:8a60e6b71-8a0610d6d", "unit": 26, "sv": "Det är mycket vackert.", "en": ["It is very beautiful.", "That is very beautiful."], "source": "LäSBarT", "targets": ["vacker/av"]}
-{"id": "lb:b10c4c211-b1b504232", "unit": 26, "sv": "Hon blir bara orolig.", "en": ["She just gets worried.", "She only gets worried.", "She just becomes worried."], "source": "LäSBarT", "targets": ["orolig/av"]}
-{"id": "8s:f0e40e2", "unit": 26, "sv": "Många har varit oroliga.", "en": ["Many have been worried.", "Many people have been worried."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "8s:033d21e", "unit": 26, "sv": "De vet inte det ännu.", "en": ["They do not know that yet.", "They do not know it yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "8s:16e209f", "unit": 26, "sv": "Jag känner mig lugn.", "en": ["I feel calm."], "source": "8 Sidor", "targets": ["lugn/av"]}
 {"id": "lb:b17f5ff8a-b14976b44", "unit": 26, "sv": "Mirran funderar en stund.", "en": ["Mirran thinks for a while.", "Mirran is thinking for a while.", "Mirran thinks for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:03ccdcd", "unit": 26, "sv": "Unga är oroliga över krig.", "en": ["Young people are worried about war.", "The young are worried about war."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "8s:06237b1", "unit": 26, "sv": "De är oroliga och rädda.", "en": ["They are worried and afraid.", "They are worried and scared."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "8s:06366f9", "unit": 26, "sv": "De är ännu inte klara.", "en": ["They are not ready yet.", "They are not finished yet.", "They are not yet ready."], "source": "8 Sidor", "targets": ["ännu/x"]}
-{"id": "8s:0636ae7", "unit": 26, "sv": "Hon är orolig.", "en": ["She is worried.", "She is anxious."], "source": "8 Sidor", "targets": ["orolig/av"]}
-{"id": "lb:b1c67c3b7-b14577773", "unit": 26, "sv": "Felix funderade en stund.", "en": ["Felix thought for a while.", "Felix thought for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:0638ce0", "unit": 26, "sv": "Spelar du fotboll?", "en": ["Do you play football?", "Do you play soccer?"], "source": "8 Sidor", "targets": ["fotboll/nn"]}
-{"id": "lb:b1d61ee19-b1ab1e76f", "unit": 26, "sv": "Det var ju mörkt.", "en": ["It was dark, after all.", "It was dark, you know."], "source": "LäSBarT", "targets": ["mörk/av"]}
-{"id": "lb:b1d910375-b1e7b311c", "unit": 26, "sv": "Hon springer ju redan.", "en": ["She is already running, after all.", "She is already running, you know."], "source": "LäSBarT", "targets": ["springa/vb"]}
-{"id": "8s:0649739", "unit": 26, "sv": "Han älskar fotboll.", "en": ["He loves football.", "He loves soccer."], "source": "8 Sidor", "targets": ["fotboll/nn"]}
-{"id": "lb:b1d941ca5-b12945b8d", "unit": 26, "sv": "Jag gjorde honom orolig.", "en": ["I made him worried.", "I worried him."], "source": "LäSBarT", "targets": ["orolig/av"]}
-{"id": "8s:0675c5c", "unit": 26, "sv": "Efter det var det lugnt.", "en": ["After that it was calm.", "After that it was quiet."], "source": "8 Sidor", "targets": ["lugn/av"]}
+{"id": "8s:16f8bd1", "unit": 26, "sv": "Mannen var ute och cyklade.", "en": ["The man was out cycling.", "The man was out biking.", "The man was out riding his bike."], "source": "8 Sidor", "targets": ["cykla/vb"]}
 {"id": "lb:b1e3c3e6d-b176b14a9", "unit": 26, "sv": "Vi ler mot varandra.", "en": ["We smile at each other.", "We are smiling at each other.", "We smile at one another."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "lb:8a60e6b71-8a0610d6d", "unit": 26, "sv": "Det är mycket vackert.", "en": ["It is very beautiful.", "That is very beautiful."], "source": "LäSBarT", "targets": ["vacker/av"]}
+{"id": "8s:961c3bb", "unit": 26, "sv": "Nu är det höst.", "en": ["Now it is autumn.", "Now it is fall."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "lb:1059d462-107e258f", "unit": 26, "sv": "Erik vaknade tidigt.", "en": ["Erik woke up early.", "Erik woke early."], "source": "LäSBarT", "targets": ["tidig/av"]}
+{"id": "lb:b12a96c82-b1263d376", "unit": 26, "sv": "Det var en svart Harley-Davidson.", "en": ["It was a black Harley-Davidson."], "source": "LäSBarT", "targets": ["svart/av"]}
+{"id": "8s:db017b9", "unit": 26, "sv": "Ingen vet säkert ännu.", "en": ["Nobody knows for sure yet.", "No one knows for sure yet.", "Nobody knows for certain yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:b1d910375-b1e7b311c", "unit": 26, "sv": "Hon springer ju redan.", "en": ["She is already running, after all.", "She is already running, you know."], "source": "LäSBarT", "targets": ["springa/vb"]}
+{"id": "lb:b1d61ee19-b1ab1e76f", "unit": 26, "sv": "Det var ju mörkt.", "en": ["It was dark, after all.", "It was dark, you know."], "source": "LäSBarT", "targets": ["mörk/av"]}
+{"id": "8s:460a84d", "unit": 26, "sv": "Valet gick lugnt till.", "en": ["The election went calmly.", "The election proceeded calmly."], "source": "8 Sidor", "targets": ["lugn/av"]}
+{"id": "lb:b1c67c3b7-b14577773", "unit": 26, "sv": "Felix funderade en stund.", "en": ["Felix thought for a while.", "Felix thought for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
 {"id": "lb:b1e411127-b163043bf", "unit": 26, "sv": "Mirjam och Amanda ler.", "en": ["Mirjam and Amanda smile.", "Mirjam and Amanda are smiling."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "lb:2aa89b26-2a550af7", "unit": 26, "sv": "Rasten är snart slut.", "en": ["The break is over soon.", "The break will soon be over.", "The break is almost over."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "8s:8873a7f", "unit": 26, "sv": "Målet var riktigt vackert.", "en": ["The goal was really beautiful.", "The goal was truly beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
+{"id": "8s:0ad28f9", "unit": 26, "sv": "Nu kommer hösten.", "en": ["Now autumn is coming.", "Now fall is coming.", "Autumn is coming now."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "8s:db4f1fb", "unit": 26, "sv": "Nu är det helg.", "en": ["Now it is the weekend.", "It is the weekend now."], "source": "8 Sidor", "targets": ["helg/nn"]}
+{"id": "8s:886bcca", "unit": 26, "sv": "USAs ledare är oroliga.", "en": ["The USA's leaders are worried.", "The leaders of the USA are worried."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "lb:b10c4c211-b1b504232", "unit": 26, "sv": "Hon blir bara orolig.", "en": ["She just gets worried.", "She only gets worried.", "She just becomes worried."], "source": "LäSBarT", "targets": ["orolig/av"]}
+{"id": "8s:c4a2154", "unit": 26, "sv": "Målet var mycket vackert.", "en": ["The goal was very beautiful."], "source": "8 Sidor", "targets": ["vacker/av"]}
+{"id": "8s:cce0afa", "unit": 26, "sv": "Det gör mig orolig.", "en": ["It makes me worried.", "That makes me worried.", "It worries me."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "lb:b1d941ca5-b12945b8d", "unit": 26, "sv": "Jag gjorde honom orolig.", "en": ["I made him worried.", "I worried him."], "source": "LäSBarT", "targets": ["orolig/av"]}
 {"id": "lb:b1f8583b9-b1ea07189", "unit": 26, "sv": "Det var vackert där.", "en": ["It was beautiful there."], "source": "LäSBarT", "targets": ["vacker/av"]}
+{"id": "8s:f0e40e2", "unit": 26, "sv": "Många har varit oroliga.", "en": ["Many have been worried.", "Many people have been worried."], "source": "8 Sidor", "targets": ["orolig/av"]}
 {"id": "lb:100e35df-103178b3", "unit": 26, "sv": "Ännu en gång skrattade alla.", "en": ["Once again everyone laughed.", "Once more everyone laughed.", "Everyone laughed once again."], "source": "LäSBarT", "targets": ["ännu/x"]}
 {"id": "lb:10140cdf-104043d7", "unit": 26, "sv": "Hon verkade vara lugn igen.", "en": ["She seemed to be calm again.", "She seemed calm again."], "source": "LäSBarT", "targets": ["lugn/av"]}
-{"id": "8s:06fdc86", "unit": 26, "sv": "Nu kommer ännu en film.", "en": ["Now another film is coming.", "Now yet another film is coming.", "Now another movie is coming."], "source": "8 Sidor", "targets": ["ännu/x"]}
 {"id": "lb:10360c2f-1045894c", "unit": 26, "sv": "Jag tittar oroligt på Lisa.", "en": ["I look anxiously at Lisa.", "I look at Lisa anxiously.", "I look worriedly at Lisa."], "source": "LäSBarT", "targets": ["orolig/av"]}
-{"id": "8s:0a830f8", "unit": 26, "sv": "Jag känner mig inte orolig.", "en": ["I do not feel worried.", "I do not feel anxious."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "8s:033d21e", "unit": 26, "sv": "De vet inte det ännu.", "en": ["They do not know that yet.", "They do not know it yet."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:10461d84-10ae337c", "unit": 26, "sv": "Nu ler Jenny.", "en": ["Now Jenny smiles.", "Now Jenny is smiling."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "8s:03ccdcd", "unit": 26, "sv": "Unga är oroliga över krig.", "en": ["Young people are worried about war.", "The young are worried about war."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "lb:1051aaf7-10e650f0", "unit": 26, "sv": "Det blir tyst en stund.", "en": ["It becomes quiet for a while.", "It gets quiet for a while.", "It becomes silent for a while."], "source": "LäSBarT", "targets": ["stund/nn"]}
+{"id": "lb:1051e4be-10bb1e9e", "unit": 26, "sv": "Ännu var det bara morgon.", "en": ["It was still only morning.", "It was still just morning."], "source": "LäSBarT", "targets": ["ännu/x"]}
+{"id": "8s:06237b1", "unit": 26, "sv": "De är oroliga och rädda.", "en": ["They are worried and afraid.", "They are worried and scared."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "8s:06366f9", "unit": 26, "sv": "De är ännu inte klara.", "en": ["They are not ready yet.", "They are not finished yet.", "They are not yet ready."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:106f292a-1054a392", "unit": 26, "sv": "Fotboll var allt för Jalle.", "en": ["Football was everything to Jalle.", "Football was everything for Jalle.", "Soccer was everything to Jalle."], "source": "LäSBarT", "targets": ["fotboll/nn"]}
+{"id": "8s:0636ae7", "unit": 26, "sv": "Hon är orolig.", "en": ["She is worried.", "She is anxious."], "source": "8 Sidor", "targets": ["orolig/av"]}
+{"id": "8s:0638ce0", "unit": 26, "sv": "Spelar du fotboll?", "en": ["Do you play football?", "Do you play soccer?"], "source": "8 Sidor", "targets": ["fotboll/nn"]}
+{"id": "8s:0649739", "unit": 26, "sv": "Han älskar fotboll.", "en": ["He loves football.", "He loves soccer."], "source": "8 Sidor", "targets": ["fotboll/nn"]}
+{"id": "8s:0675c5c", "unit": 26, "sv": "Efter det var det lugnt.", "en": ["After that it was calm.", "After that it was quiet."], "source": "8 Sidor", "targets": ["lugn/av"]}

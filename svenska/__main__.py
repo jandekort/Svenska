@@ -6,6 +6,8 @@
   choose     pool + plan          -> build/candidates/uNN.jsonl              (seconds)
   finalize   candidates + verdicts-> build/units/uNN.jsonl, reports/status.md (seconds)
 
+  todo NN    prints the candidates of unit NN that have no verdict yet
+
   all        verify extract plan choose finalize
   course     plan choose finalize      (after editing config/)
 """
@@ -30,6 +32,8 @@ def main(argv):
     from . import extract, plan, choose, finalize
     steps = {"verify": verify, "extract": extract.run, "plan": plan.run, "choose": choose.run, "finalize": finalize.run}
     groups = {"all": list(steps), "course": ["plan", "choose", "finalize"]}
+    if argv[:1] == ["todo"] and len(argv) == 2 and argv[1].isdigit():
+        return finalize.todo(int(argv[1]))
     todo = [s for a in argv for s in groups.get(a, [a])]
     if not todo or any(s not in steps for s in todo):
         print(__doc__); return 2

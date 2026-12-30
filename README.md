@@ -73,14 +73,20 @@ between the two corpora.
 **4. Judge** (the only step that is not a script). One agent pass per unit accepts or
 rejects each candidate and translates the accepted ones. See "Judging" below.
 
-**5. Finalize.** The first 100 accepted candidates become the unit. The same step checks
-everything and writes `reports/status.md`.
+**5. Finalize.** Of the accepted candidates a unit keeps 100: first the sentences that a new
+word still needs (three per word) or that a grammar point still needs (30, shared between
+the unit's points), then the rest in candidate order. The same step checks everything and
+writes `reports/status.md`.
 
 ## The curriculum is in three files
 
 `config/outline.toml`: 16 chapters of 5 units. For each unit a `focus` (for people) and
 `opens`: the grammar features allowed from that unit on. Moving a feature to another unit
-changes when that grammar may appear.
+changes when that grammar may appear. Optionally `practise`: grammar features or words
+(written as in the vocabulary, `"ligga/vb"`) that the unit's sentences must show. Nothing is
+held back for it; candidates for it may also come from sentences that became usable in an
+earlier unit and were never proposed. A listed word that is not yet taught is taught in
+that unit.
 
 `config/themes.toml`: word lists per theme. A preference: a listed word is favoured in
 chapters with that theme, but only planned if its level and sentence support allow. The
@@ -121,6 +127,26 @@ only if some unit in the outline opens it.
 | `v4` | past and supine, strong and irregular verbs | 61 |
 | `pcprf`, `pass`, `pcprs` | past participle, passive, present participle | 66, 67, 68 |
 
+Features that are only practised (`practise` in the outline) and never restrict placement:
+
+| Feature | Meaning |
+|---|---|
+| `question` | the sentence is a question |
+| `pron3` | *den*, *det*, *de*, *dem* as pronouns |
+| `advpos` | *inte*, *alltid* and the like after the verb of a main clause |
+| `subadv` | the same adverbs before the verb of a subordinate clause |
+| `detadj` | *den stora bilen*: article, adjective, definite noun |
+| `advcmp` | comparative or superlative adverb |
+| `attr` | adjective directly before a noun |
+| `reladv` | *där*, *dit* as relative adverbs |
+| `compound` | compound noun |
+| `partverb` | verb with a particle: *tycka om*, *komma ihåg* |
+| `idiom` | other fixed expression of several words |
+
+The corpora give no dictionary entry to some very common words (relative *som*, *många*,
+*varje*, *vilken*). Function words and adjectives without an entry are kept under their
+written form; a noun, verb or participle without an entry still drops the sentence.
+
 A verb's conjugation comes from Sen*Lex. Ten very common irregular verbs (*vara, ha, komma,
 gå, få, göra, säga, se, bli, ta*) are treated as first conjugation, so *var* and *hade* arrive
 at unit 22 and not at unit 61; see `[verb_class_override]` in the settings.
@@ -132,10 +158,14 @@ With Claude Code, per unit:
 
     Use the judge agent on unit 1.
 
-The agent reads `build/candidates/u01.jsonl`, writes one line per candidate to
-`verdicts/u01.jsonl`, runs `finalize`, and reports. One pass; no rounds. Thirty spare
-candidates absorb the rejections. If a unit still ends below 100, it is reported and left:
-raise `candidates_per_unit`, or accept the shorter unit.
+The agent runs `python -m svenska todo 1` to list the candidates of the unit that have no
+verdict yet, appends one line for each to `verdicts/u01.jsonl`, runs `finalize`, and
+reports. One pass; no rounds. Spare candidates absorb the rejections. If a unit still ends
+below 100, it is reported and left: raise `candidates_per_unit`, or accept the shorter unit.
+
+Verdicts are looked up by sentence id in all files of `verdicts/`, so the file a verdict
+sits in does not matter: after a change of plan, a sentence that moves to another unit
+keeps its verdict and is not judged again.
 
 A verdict belongs to a sentence, and sentences never change, so a verdict never expires.
 To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/human.jsonl`.

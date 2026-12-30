@@ -94,18 +94,36 @@ class Choosing(unittest.TestCase):
                     pat=pat or f"p{i}", targets=list(keys) + list(feats))
 
     def test_new_words_are_covered_first_and_duplicates_skipped(self):
-        unit = dict(unit=1, words=[dict(key="hund/nn")], opens=[])
+        unit = dict(unit=1, words=[dict(key="hund/nn")], opens=[], practise=[])
         pool = [self.s(1, "lb", ["vara/vb"]), self.s(2, "lb", ["vara/vb"], pat="p1"), self.s(3, "8s", ["hund/nn"]),
                 self.s(4, "8s", ["katt/nn"])]
-        got = [c["id"] for c in choose.pick(unit, pool, self.CFG)]
+        got = [c["id"] for c in choose.pick(unit, pool, [], self.CFG)]
         self.assertEqual(got[0], "8s:3")
         self.assertNotIn("lb:2", got)
         self.assertEqual(len(got), 3)
 
     def test_order_is_deterministic(self):
         pool = [self.s(i, "lb" if i % 2 else "8s", ["x/nn"]) for i in range(9)]
-        unit = dict(unit=1, words=[], opens=[])
-        self.assertEqual(choose.pick(unit, pool, self.CFG), choose.pick(unit, list(reversed(pool)), self.CFG))
+        unit = dict(unit=1, words=[], opens=[], practise=[])
+        self.assertEqual(choose.pick(unit, pool, [], self.CFG), choose.pick(unit, list(reversed(pool)), [], self.CFG))
+
+    def test_practice_draws_on_earlier_unused_sentences(self):
+        unit = dict(unit=5, words=[dict(key="hund/nn")], opens=[], practise=["ligga/vb"])
+        own = [self.s(1, "lb", ["hund/nn"])]
+        spare = [self.s(2, "lb", ["ligga/vb"]), self.s(3, "8s", ["katt/nn"])]
+        got = choose.pick(unit, own, spare, self.CFG)
+        self.assertEqual([c["id"] for c in got], ["lb:1", "lb:2"])
+        self.assertEqual(got[1]["targets"], ["ligga/vb"])
+
+
+class Extracting(unittest.TestCase):
+    def test_relative_som_and_practised_features(self):
+        toks = [("Mannen", "NN", "NN.UTR.SIN.DEF.NOM", "man"), ("som", "HP", "HP.-.-.-", "som"),
+                ("inte", "AB", "AB", "inte"), ("kommer", "VB", "VB.PRS.AKT", "komma")]
+        f = extract.features(toks, {})
+        self.assertIn("rel", f); self.assertIn("subadv", f); self.assertNotIn("advpos", f)
+        main = [("Han", "PN", "PN.UTR.SIN.DEF.SUB", "han"), ("kommer", "VB", "VB.PRS.AKT", "komma"), ("inte", "AB", "AB", "inte")]
+        self.assertIn("advpos", extract.features(main, {}))
 
 
 class Outline(unittest.TestCase):

@@ -14,9 +14,15 @@ from . import common
 
 TOKEN = re.compile(r"^\s*<(?:w|token)\s(.*?)>([^<]*)</(?:w|token)>")
 SENT_ID = re.compile(r'<sentence[^>]*\sid="([^"]+)"')
-ATTR = {a: re.compile(r'\b' + a + r'="([^"]*)"') for a in ("pos", "msd", "lex", "_tail")}
+ATTR = {a: re.compile(r'\b' + a + r'="([^"]*)"') for a in ("pos", "msd", "lex", "_tail", "compwf")}
 PUNCT = ("MAD", "MID", "PAD")
 PERSONAL = {"jag", "du", "han", "hon", "vi", "ni", "de", "den"}
+# The corpora give no dictionary entry to some of the commonest words (the relative pronoun
+# som, många, varje, vilken). A word of one of these classes without an entry is kept under
+# its own written form; nouns, verbs and participles without an entry still drop the sentence.
+NO_ENTRY_OK = {"HP", "HD", "HA", "HS", "DT", "PN", "PS", "SN", "KN", "PP", "PL", "IE", "IN", "AB", "JJ"}
+SENTENCE_ADVERBS = {"inte", "aldrig", "alltid", "ofta", "bara", "också", "kanske", "gärna", "redan", "sällan", "ännu", "nog"}
+CLAUSE_OPENERS = {"SN", "HP", "HA", "HD"}
 ENTITIES = (("&amp;", "&"), ("&lt;", "<"), ("&gt;", ">"), ("&quot;", '"'), ("&apos;", "'"))
 
 
@@ -34,11 +40,40 @@ def verb_classes():
     return classes
 
 
-def features(tokens, vclass):
-    """Grammar features of a sentence; names match the `opens` lists in config/outline.toml.
-    tokens: (text, pos, msd, lemma)."""
+def finite(tok):
+    return tok[1] == "VB" and any(x in tok[2] for x in ("PRS", "PRT"))
+
+
+def features(tokens, vclass, extra=None):
+    """Grammar features of a sentence; names match the `opens` and `practise` lists in
+    config/outline.toml.  tokens: (text, pos, msd, lemma);  extra: per token
+    (is a compound, lemgrams) or None."""
     f = set()
     low = [t[0].lower() for t in tokens]
+    for i, (text, pos, msd, lemma) in enumerate(tokens):          # features that are practised, not gated
+        nxt = tokens[i + 1] if i + 1 < len(tokens) else ("", "", "", "")
+        if pos == "PN" and low[i] in ("den", "det", "de", "dem"):
+            f.add("pron3")
+        if pos == "AB" and low[i] in SENTENCE_ADVERBS and i > 0:
+            if finite(nxt) and any(t[1] in CLAUSE_OPENERS for t in tokens[:i]):
+                f.add("subadv")                                    # ... att han inte kommer
+            elif finite(tokens[i - 1]) or (i > 1 and finite(tokens[i - 2]) and tokens[i - 1][1] in ("PN", "NN", "PM")):
+                f.add("advpos")                                    # han kommer inte / kommer han inte
+        if pos == "DT" and low[i] in ("den", "det", "de") and nxt[1] == "JJ" and i + 2 < len(tokens) \
+                and tokens[i + 2][1] == "NN" and "DEF" in tokens[i + 2][2].split("."):
+            f.add("detadj")
+        if pos == "AB" and ("KOM" in msd.split(".") or "SUV" in msd.split(".")):
+            f.add("advcmp")
+        if pos == "JJ" and nxt[1] == "NN":
+            f.add("attr")
+        if pos == "HA" and low[i] in ("där", "dit"):
+            f.add("reladv")
+        if extra:
+            compound, lemgrams = extra[i]
+            if compound and pos == "NN": f.add("compound")
+            for g in lemgrams:
+                if "_" in g.split("..")[0]:
+                    f.add("partverb" if "..vbm." in g else "idiom")
     for i, (text, pos, msd, lemma) in enumerate(tokens):
         m = msd.split(".")
         if pos == "NN":
@@ -117,7 +152,8 @@ def sentences(path):
                     for old, new in ENTITIES:
                         text = text.replace(old, new)
                     g = {k: (r.search(a).group(1) if r.search(a) else None) for k, r in ATTR.items()}
-                    toks.append((text, g["pos"] or "", g["msd"] or "", g["lex"] or "", g["_tail"]))
+                    toks.append((text, g["pos"] or "", g["msd"] or "", g["lex"] or "", g["_tail"],
+                                 bool((g["compwf"] or "").strip("|"))))
 
 
 def rebuild_text(toks):
@@ -146,16 +182,19 @@ def run():
                 text = rebuild_text(toks)
                 plain = [(t[0], t[1], t[2], "") for t in toks]
                 why = reject_reason(text, plain, cfg, reporting)
-                keys, tokens, pattern, used = set(), [], [], []
+                keys, tokens, pattern, used, extra = set(), [], [], [], []
                 if not why:
-                    for word, pos, msd, lex, _ in toks:
+                    for word, pos, msd, lex, _, compound in toks:
                         if pos in PUNCT:
                             continue
                         if pos == "PM":
-                            tokens.append((word, pos, msd, "")); pattern.append("N"); continue
+                            tokens.append((word, pos, msd, "")); extra.append((False, [])); pattern.append("N"); continue
                         lemgrams = [x for x in lex.strip("|").split("|") if x]
+                        if not lemgrams and pos in NO_ENTRY_OK and word.isalpha():
+                            lemgrams = [word.lower() + "..xx.1"]
                         if not lemgrams:
                             why = "word without a SALDO entry"; break
+                        extra.append((compound, list(lemgrams)))
                         if pos == "VB" and "SFO" in msd:       # finns is finnas, not a passive of finna
                             lemgrams.sort(key=lambda x: not x.split("..")[0].endswith("s"))
                         k = common.key(lemgrams[0])
@@ -172,7 +211,8 @@ def run():
                 for k, form in used:
                     forms[k][form] += 1
                 yield dict(id=f"{src}:{sid}", src=src, sv=text, nw=len(tokens), keys=sorted(keys),
-                           feats=features(tokens, vclass), pat=" ".join(pattern))
+                           feats=sorted(features(tokens, vclass, extra) + (["question"] if text.endswith("?") else [])),
+                           pat=" ".join(pattern))
 
     n = common.write_jsonl(common.POOL, rows())
     json.dump({k: [f for f, _ in sorted(c.items(), key=lambda x: (-x[1], x[0]))[:4]] for k, c in sorted(forms.items())},

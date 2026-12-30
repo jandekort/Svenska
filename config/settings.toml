@@ -26,15 +26,21 @@ min_support = 5            # a word needs this many pool sentences to be conside
 source_weight = { lb = 4.0, "8s" = 1.0 }
 
 [choose]
-candidates_per_unit = 150  # proposed to the judge
+candidates_per_unit = 200  # proposed to the judge
 sentences_per_unit = 100   # kept after judging
-min_per_word = 3           # candidates covering each new word, where the pool allows
+keep_per_word = 3          # sentences per new word that the final unit keeps before anything else
+keep_per_grammar = 30      # the same for each grammar point the unit opens or practises
+min_per_word = 5           # candidates covering each new word, where the pool allows
 min_per_grammar = 40       # candidates showing a grammar feature in the unit that opens it
 max_same_opening = 8       # candidates per unit that start with the same two words
 
 # Common words that neither word list has under the form the corpora use.
 [extra_levels]
 "mer/x" = "A1"
+"fler/x" = "A1"
+"som/x" = "A1"
+"vilket/x" = "A1"
+"vilka/x" = "A1"
 "pengar/nn" = "A1"
 "tv/nn" = "A1"
 "i_går/x" = "A1"
@@ -53,3 +59,4 @@ max_same_opening = 8       # candidates per unit that start with the same two wo
 "se" = 1
 "bli" = 1
 "ta" = 1
+"skola" = 1               # skulle is the unit on skulle and borde, not an irregular past

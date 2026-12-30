@@ -34,33 +34,43 @@ def order(sentences, ideal):
     return [s for _, _, s in sorted(merged, key=lambda x: (x[0], x[1]))]
 
 
-def pick(unit, sentences, cfg):
-    ranked = order(sentences, ideal=3 + unit["unit"] // 16)
+def shows(s, item):
+    """Does the sentence show this grammar feature or contain this word?"""
+    return item in s["feats"] or item in s["keys"]
+
+
+def pick(unit, sentences, spare, cfg):
+    """Candidates for one unit. `sentences` became usable in this unit; `spare` became usable
+    earlier and was never proposed (used only for what the unit must practise)."""
+    ideal = 3 + unit["unit"] // 16
+    ranked = order(sentences, ideal)
+    focus = unit["opens"] + [p for p in unit["practise"] if p not in unit["opens"]]
     chosen, ids, patterns, openings = [], set(), set(), collections.Counter()
-    cover = collections.Counter()
+    cover, own = collections.Counter(), {s["id"] for s in sentences}
 
     def take(s):
         start = " ".join(s["pat"].split()[:2])
         if s["id"] in ids or s["pat"] in patterns or openings[start] >= cfg["max_same_opening"]:
             return False
+        s["targets"] = sorted(set(s["targets"] if s["id"] in own else []) | {f for f in focus if shows(s, f)})
         chosen.append(s); ids.add(s["id"]); patterns.add(s["pat"]); openings[start] += 1
         cover.update(s["targets"])
         return True
 
-    for w in unit["words"]:                                   # 1. every new word
-        for s in ranked:
-            if cover[w["key"]] >= cfg["min_per_word"] or len(chosen) >= cfg["candidates_per_unit"]:
+    full = lambda: len(chosen) >= cfg["candidates_per_unit"]
+    for round_ in range(1, cfg["min_per_word"] + 1):           # 1. every new word: one sentence each, then a second each, ...
+        for w in unit["words"]:
+            if cover[w["key"]] < round_ and not full():
+                next((s for s in ranked if w["key"] in s["keys"] and take(s)), None)
+    share = -(-cfg["min_per_grammar"] // max(1, len(focus)))     # the grammar budget is shared between the unit's points
+    for f in focus:                                           # 2. what the unit opens or practises
+        for s in ranked + (order(spare, ideal) if cover[f] < share else []):
+            if cover[f] >= share or full():
                 break
-            if w["key"] in s["keys"]:
-                take(s)
-    for f in unit["opens"]:                                   # 2. newly opened grammar
-        for s in ranked:
-            if cover[f] >= cfg["min_per_grammar"] or len(chosen) >= cfg["candidates_per_unit"]:
-                break
-            if f in s["feats"]:
+            if shows(s, f):
                 take(s)
     for s in ranked:                                          # 3. fill
-        if len(chosen) >= cfg["candidates_per_unit"]:
+        if full():
             break
         take(s)
     return chosen
@@ -74,9 +84,11 @@ def run():
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("u*.jsonl"):
         old.unlink()
-    total = 0
+    total, spare = 0, []
     for u in plan["units"]:
-        chosen = pick(u, by_unit[u["unit"]], cfg)
+        chosen = pick(u, by_unit[u["unit"]], spare, cfg)
+        used = {s["id"] for s in chosen}
+        spare = [s for s in spare if s["id"] not in used] + [s for s in by_unit[u["unit"]] if s["id"] not in used]
         total += common.write_jsonl(out / f"u{u['unit']:02d}.jsonl", (
             dict(id=s["id"], unit=u["unit"], sv=s["sv"], source=SOURCE[s["src"]], nw=s["nw"],
                  targets=s["targets"], keys=s["keys"], grammar=s["feats"]) for s in chosen))
