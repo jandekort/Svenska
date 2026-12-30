@@ -128,3 +128,88 @@
 {"id": "8s:0320d96", "verdict": "ok", "en": ["It is about the boy Clint."]}
 {"id": "8s:035665d", "verdict": "ok", "en": ["I am off work.", "I have time off from work.", "I am free from work."]}
 {"id": "lb:104f37f6-109d5203", "verdict": "ok", "en": ["At four o'clock I have to go to bed.", "At four o'clock I must go to bed.", "At four I have to go to bed."]}
+{"id": "lb:2a351737-2a163e53", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:06141ce", "verdict": "ok", "en": ["Several people are missing."]}
+{"id": "lb:2a12a725-2a80b2d8", "verdict": "ok", "en": ["Who are you?"]}
+{"id": "8s:4cde5f5", "verdict": "ok", "en": ["Several whole families are missing.", "Several entire families are missing."]}
+{"id": "8s:4c2eecb", "verdict": "ok", "en": ["Many teachers are needed.", "A lot of teachers are needed."]}
+{"id": "8s:7b9da7f", "verdict": "ok", "en": ["Many pupils also get problems.", "Many students also get problems."]}
+{"id": "8s:7e57a9d", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "lb:2af355e8-2a6232b4", "verdict": "ok", "en": ["They sound as if they are a hundred!", "They sound as though they are a hundred!"]}
+{"id": "lb:b1b5a5168-b1dd8c808", "verdict": "reject", "reason": "not something to imitate: odd without context"}
+{"id": "8s:06fe3bd", "verdict": "ok", "en": ["Many people are off work.", "Many people have time off.", "Many people are free."]}
+{"id": "8s:03a58d7", "verdict": "ok", "en": ["Several hundred people are also missing.", "Several hundred people are missing too."]}
+{"id": "lb:1007ee42-10d2b9de", "verdict": "ok", "en": ["Which others are here?", "Who else is here?"]}
+{"id": "8s:8598464", "verdict": "ok", "en": ["They want to arrange other programmes.", "They want to arrange other programs.", "They want to organise other programmes."]}
+{"id": "8s:7b7f7e6", "verdict": "ok", "en": ["They often want to sell something."]}
+{"id": "8s:13af4ec", "verdict": "ok", "en": ["He is a doctor at the hospital."]}
+{"id": "lb:8a09fd06e-8aed56161", "verdict": "ok", "en": ["Men and women shall have the same pay for the same work.", "Men and women should have the same pay for the same work.", "Men and women shall have the same salary for the same work."]}
+{"id": "8s:be29e2a", "verdict": "ok", "en": ["Today many pupils work by themselves.", "Today many students work by themselves.", "Today many pupils work on their own."]}
+{"id": "8s:7e692fb", "verdict": "reject", "reason": "needs context: 'hemmet' is an unnamed institution"}
+{"id": "8s:7bdf854", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:03a5bfc", "verdict": "reject", "reason": "specific news event; unclear 'där'"}
+{"id": "8s:4793bdd", "verdict": "ok", "en": ["Several hundred people are gone.", "Several hundred people are missing."]}
+{"id": "8s:a4443ce", "verdict": "ok", "en": ["Now she has six children.", "She now has six children."]}
+{"id": "lb:b14b0478e-b172e6ddf", "verdict": "ok", "en": ["Do you know who I mean?", "Do you know which ones I mean?"]}
+{"id": "8s:c4be7cd", "verdict": "ok", "en": ["We want to arrange more jobs.", "We want to create more jobs."]}
+{"id": "lb:32eb401fc-32059b772", "verdict": "reject", "reason": "needs context: refers to an unseen scale"}
+{"id": "lb:b1461987a-b1d42ae0c", "verdict": "ok", "en": ["I will tell grandpa too.", "I will tell grandfather too.", "I am going to tell grandpa too."]}
+{"id": "lb:2a76b6d2-2a8f0b8d", "verdict": "reject", "reason": "elliptical idiom, not something to imitate at this level"}
+{"id": "8s:85e50bd", "verdict": "ok", "en": ["Now the team is going to sell him.", "Now the team will sell him."]}
+{"id": "8s:7b08872", "verdict": "ok", "en": ["He goes to a doctor.", "He is going to a doctor."]}
+{"id": "8s:db6290b", "verdict": "ok", "en": ["They are talking about new salaries.", "They talk about new salaries.", "They are talking about new wages."]}
+{"id": "8s:c457902", "verdict": "ok", "en": ["We still lack teachers.", "We are still short of teachers."]}
+{"id": "8s:db02204", "verdict": "ok", "en": ["Many pupils feel bad then.", "Many students feel bad then.", "Many pupils feel unwell then."]}
+{"id": "8s:96f92d2", "verdict": "reject", "reason": "specific person; 'hemmet' needs context"}
+{"id": "8s:85f5123", "verdict": "ok", "en": ["Among them there are often children.", "There are often children among them."]}
+{"id": "8s:3e3b90c", "verdict": "ok", "en": ["They must apply for more jobs.", "They have to apply for more jobs."]}
+{"id": "8s:061b2ab", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:be779ae", "verdict": "ok", "en": ["Six of them are women."]}
+{"id": "8s:7224b98", "verdict": "ok", "en": ["They do not want to show who they are."]}
+{"id": "8s:db24cdf", "verdict": "reject", "reason": "political; unclear without context"}
+{"id": "8s:85233f5", "verdict": "reject", "reason": "needs context: refers to an unseen scale"}
+{"id": "lb:2a39bff2-2a90376a", "verdict": "ok", "en": ["I think about all sorts of things.", "I am thinking about all sorts of things.", "I think about all kinds of things."]}
+{"id": "lb:10c6567e-10b7832c", "verdict": "reject", "reason": "fragment: no main clause"}
+{"id": "lb:101e7426-108bfa16", "verdict": "reject", "reason": "fragment: no main clause"}
+{"id": "lb:10e60dbf-104a2af9", "verdict": "ok", "en": ["What is it that is happening?", "What is happening?"]}
+{"id": "lb:10f439ae-1043d4cc", "verdict": "ok", "en": ["Who is it that is talking?", "Who is talking?", "Who is it that is speaking?"]}
+{"id": "lb:2a8f2d39-2a2e87fe", "verdict": "reject", "reason": "fragment: no main clause"}
+{"id": "lb:10aa0217-104e3681", "verdict": "ok", "en": ["Is there anyone who has money?", "Is there someone who has money?"]}
+{"id": "lb:321b86827-324e365ff", "verdict": "ok", "en": ["What happens now, nobody knows.", "Nobody knows what happens now.", "No one knows what is happening now."]}
+{"id": "lb:32b75d9b7-321e7c50c", "verdict": "ok", "en": ["Nobody knows what happens now.", "Nobody knows what is happening now.", "No one knows what happens now."]}
+{"id": "lb:32d67612b-3260efdb1", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:32ed420fc-32ad5dd87", "verdict": "ok", "en": ["Now nobody knows what is happening.", "Now nobody knows what happens.", "Now no one knows what is happening."]}
+{"id": "lb:8af53039e-8a2c76296", "verdict": "ok", "en": ["There are laws that say that.", "There are laws which say that."]}
+{"id": "lb:1082bb26-10107b27", "verdict": "ok", "en": ["We do not know what awaits us.", "We do not know what is waiting for us."]}
+{"id": "lb:10853262-103cd323", "verdict": "ok", "en": ["What is it that is happening there, then?", "What is happening there, then?"]}
+{"id": "lb:10a99e25-10edb60f", "verdict": "ok", "en": ["They know something that I do not know.", "They know something I do not know."]}
+{"id": "lb:10ceab90-1063f5dc", "verdict": "ok", "en": ["Now it is he who looks down.", "Now he is the one who looks down.", "Now it is he who is looking down."]}
+{"id": "lb:2ad50aab-2a97415b", "verdict": "reject", "reason": "needs context; awkward apposition"}
+{"id": "lb:2afcef1c-2a4f3ad3", "verdict": "ok", "en": ["Who can it be that is coming here?", "Who can it be who is coming here?"]}
+{"id": "lb:3215f86c8-32dd19d64", "verdict": "ok", "en": ["Soon the spring that many are waiting for will come.", "Soon the spring that many are waiting for is coming.", "Soon spring comes, which many are waiting for."]}
+{"id": "lb:321c055d1-32973e32e", "verdict": "reject", "reason": "specific person; needs context"}
+{"id": "lb:3275f581e-323ef1b83", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:3280c9e4b-32fca7080", "verdict": "ok", "en": ["What happens now is not clear.", "What is happening now is not clear."]}
+{"id": "lb:32afa91fa-3252c0282", "verdict": "ok", "en": ["Nobody knows what is going to happen now.", "Nobody knows what will happen now.", "No one knows what is going to happen now."]}
+{"id": "lb:8a9c44b97-8a9177d14", "verdict": "ok", "en": ["Sweden has a law that says that.", "Sweden has a law which says that."]}
+{"id": "lb:b17b2b942-b18fea768", "verdict": "ok", "en": ["Is it not we who are friends?", "Are we not the ones who are friends?"]}
+{"id": "lb:100bddc2-1070de54", "verdict": "ok", "en": ["Mom is someone who wants to know everything.", "Mum is someone who wants to know everything.", "Mom is the kind of person who wants to know everything."]}
+{"id": "8s:0627c10", "verdict": "ok", "en": ["Nobody knows what is happening.", "Nobody knows what happens.", "No one knows what is happening."]}
+{"id": "lb:102fd6dc-107ca24c", "verdict": "ok", "en": ["As usual, it is we who pick her up.", "As usual, we are the ones who pick her up.", "As usual, it is we who fetch her."]}
+{"id": "lb:108bb7e0-104dd702", "verdict": "ok", "en": ["Is there anyone who gets what I mean?", "Is there anyone who understands what I mean?"]}
+{"id": "lb:321187256-32ff1b78d", "verdict": "ok", "en": ["What is true is hard to say.", "What is true is difficult to say."]}
+{"id": "lb:329409fbb-329ba03fc", "verdict": "ok", "en": ["Many of them are children who need help."]}
+{"id": "lb:3298d332d-3235b5f1f", "verdict": "ok", "en": ["Nobody knows what will happen now.", "Nobody knows what is going to happen now.", "No one knows what will happen now."]}
+{"id": "lb:8a333215a-8a358d460", "verdict": "ok", "en": ["There are things that one cannot choose.", "There are things that you cannot choose.", "There are such things that one cannot choose."]}
+{"id": "lb:8af1c4cdd-8ac5a3e71", "verdict": "ok", "en": ["Why can they not say what applies?", "Why can they not say what the rules are?"]}
+{"id": "lb:b10fa1818-b17731447", "verdict": "ok", "en": ["There is nobody that I want to talk to.", "There is no one that I want to talk to.", "There is nobody I want to talk with."]}
+{"id": "lb:b1ae85eb0-b1da77751", "verdict": "ok", "en": ["I have something that I want to say first.", "I have something I want to say first."]}
+{"id": "lb:b1b0fa26c-b1f5fe09e", "verdict": "ok", "en": ["Where are you going to find someone who does that?", "Where will you find someone who does that?"]}
+{"id": "lb:109d54db-10b2ac31", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a2de63a-2a16382c", "verdict": "ok", "en": ["Inez promises that everyone who wants to will be allowed to come.", "Inez promises that everyone who wants to will get to come.", "Inez promises that all who want to will be allowed to come."]}
+{"id": "lb:2a5e4e5b-2a852b22", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:2a8a26ae-2a101f07", "verdict": "ok", "en": ["Love remains standing and does not understand what is happening.", "Love stays where he is and does not understand what is happening.", "Love remains standing and does not get what is happening."]}
+{"id": "8s:965d426", "verdict": "ok", "en": ["Many people are missing."]}
+{"id": "8s:a479d19", "verdict": "ok", "en": ["Several people are missing."]}
+{"id": "8s:0ad1d90", "verdict": "ok", "en": ["Several people are still missing."]}
+{"id": "8s:7eb5f56", "verdict": "reject", "reason": "needs context: unclear 'där'"}

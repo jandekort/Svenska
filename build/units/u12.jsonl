@@ -9,23 +9,29 @@
 {"id": "8s:06b7381", "unit": 12, "sv": "Många är unga.", "en": ["Many are young."], "source": "8 Sidor", "targets": ["ung/av"]}
 {"id": "8s:0a4f2a1", "unit": 12, "sv": "USA är bland dem.", "en": ["The USA is among them.", "The US is among them."], "source": "8 Sidor", "targets": ["bland/x"]}
 {"id": "lb:b1a6cc1a9-b1a9552a9", "unit": 12, "sv": "Klockan är bara tio.", "en": ["It is only ten o'clock.", "It is only ten."], "source": "LäSBarT", "targets": ["tio/nl"]}
+{"id": "8s:06141ce", "unit": 12, "sv": "Flera personer saknas.", "en": ["Several people are missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
 {"id": "8s:a442989", "unit": 12, "sv": "Fem människor saknas.", "en": ["Five people are missing."], "source": "8 Sidor", "targets": ["fem/nl", "saknas/vb"]}
 {"id": "lb:b1d40f8ac-b15985103", "unit": 12, "sv": "Hon är bara sex år.", "en": ["She is only six years old.", "She is only six."], "source": "LäSBarT", "targets": ["sex/nl"]}
+{"id": "lb:2a12a725-2a80b2d8", "unit": 12, "sv": "Vilka är ni?", "en": ["Who are you?"], "source": "LäSBarT", "targets": ["vilka/x"]}
 {"id": "8s:7be3485", "unit": 12, "sv": "De ropar högt.", "en": ["They shout loudly.", "They are shouting loudly.", "They call out loudly."], "source": "8 Sidor", "targets": ["ropa/vb"]}
 {"id": "lb:2a25345b-2af7b63d", "unit": 12, "sv": "Hon är sjuk.", "en": ["She is sick.", "She is ill."], "source": "LäSBarT", "targets": ["sjuk/av"]}
 {"id": "8s:06669b2", "unit": 12, "sv": "Risken är mycket liten.", "en": ["The risk is very small."], "source": "8 Sidor", "targets": ["risk/nn"]}
 {"id": "lb:2aca863a-2ab7a7f5", "unit": 12, "sv": "Är det möjligt?", "en": ["Is it possible?", "Is that possible?"], "source": "LäSBarT", "targets": ["möjlig/av"]}
 {"id": "lb:2a26e907-2ac1821c", "unit": 12, "sv": "Vi kommer tillbaka, lovar morfar.", "en": ["We are coming back, Grandpa promises.", "We will come back, Grandpa promises.", "We are coming back, Grandfather promises."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "8s:4cde5f5", "unit": 12, "sv": "Flera hela familjer saknas.", "en": ["Several whole families are missing.", "Several entire families are missing."], "source": "8 Sidor", "targets": ["familj/nn", "saknas/vb"]}
 {"id": "8s:0a5b1b7", "unit": 12, "sv": "Den går inte att sälja.", "en": ["It cannot be sold.", "It is not possible to sell it."], "source": "8 Sidor", "targets": ["sälja/vb"]}
 {"id": "8s:7b3fea4", "unit": 12, "sv": "De är trötta.", "en": ["They are tired."], "source": "8 Sidor", "targets": ["trött/av"]}
 {"id": "8s:cca6f26", "unit": 12, "sv": "Pojken heter Dante.", "en": ["The boy is called Dante.", "The boy is named Dante.", "The boy's name is Dante."], "source": "8 Sidor", "targets": ["pojke/nn"]}
 {"id": "8s:0af26bc", "unit": 12, "sv": "Flickan kommer från Ohio.", "en": ["The girl comes from Ohio.", "The girl is from Ohio."], "source": "8 Sidor", "targets": ["flicka/nn"]}
 {"id": "8s:cc15878", "unit": 12, "sv": "Läkaren är från Spanien.", "en": ["The doctor is from Spain."], "source": "8 Sidor", "targets": ["läkare/nn"]}
 {"id": "8s:dbf5028", "unit": 12, "sv": "Läkare har hög lön.", "en": ["Doctors have a high salary.", "Doctors have high salaries.", "Doctors have high pay."], "source": "8 Sidor", "targets": ["läkare/nn", "lön/nn"]}
+{"id": "8s:4c2eecb", "unit": 12, "sv": "Det behövs många lärare.", "en": ["Many teachers are needed.", "A lot of teachers are needed."], "source": "8 Sidor", "targets": ["lärare/nn"]}
+{"id": "8s:7b9da7f", "unit": 12, "sv": "Många elever får också problem.", "en": ["Many pupils also get problems.", "Many students also get problems."], "source": "8 Sidor", "targets": ["elev/nn"]}
 {"id": "8s:f91ad81", "unit": 12, "sv": "Vad är ett hem?", "en": ["What is a home?"], "source": "8 Sidor", "targets": ["hem/nn"]}
 {"id": "lb:32fca9730-32e262e63", "unit": 12, "sv": "Bland annat Volvo får problem.", "en": ["Volvo, among others, gets problems.", "Volvo, among others, is getting problems."], "source": "LäSBarT", "targets": ["bland/x"]}
 {"id": "8s:85301f8", "unit": 12, "sv": "Han söker jobb.", "en": ["He is looking for a job.", "He looks for a job.", "He is looking for work."], "source": "8 Sidor", "targets": ["söka/vb"]}
 {"id": "8s:133fa41", "unit": 12, "sv": "Ahmed är tio år.", "en": ["Ahmed is ten years old.", "Ahmed is ten."], "source": "8 Sidor", "targets": ["tio/nl"]}
+{"id": "lb:2af355e8-2a6232b4", "unit": 12, "sv": "De låter som om de är hundra!", "en": ["They sound as if they are a hundred!", "They sound as though they are a hundred!"], "source": "LäSBarT", "targets": ["hundra/nl"]}
 {"id": "8s:0a28b8f", "unit": 12, "sv": "Det är fem program.", "en": ["It is five programs.", "There are five programs.", "It is five programmes."], "source": "8 Sidor", "targets": ["fem/nl"]}
 {"id": "lb:2a00799a-2a1471c6", "unit": 12, "sv": "Klockan sex kommer de och hämtar Love.", "en": ["At six o'clock they come and pick up Love.", "At six o'clock they come and fetch Love.", "At six they come and pick up Love."], "source": "LäSBarT", "targets": ["sex/nl"]}
 {"id": "lb:1007f538-1008ec45", "unit": 12, "sv": "Någon ropar på honom.", "en": ["Someone is calling for him.", "Someone calls for him.", "Somebody is calling for him."], "source": "LäSBarT", "targets": ["ropa/vb"]}
@@ -34,51 +40,61 @@
 {"id": "lb:328e76832-323e65804", "unit": 12, "sv": "De tar en stor risk.", "en": ["They are taking a big risk.", "They take a big risk.", "They are taking a great risk."], "source": "LäSBarT", "targets": ["risk/nn"]}
 {"id": "lb:b109fb5f0-b105037a0", "unit": 12, "sv": "Det är möjligt.", "en": ["It is possible.", "That is possible."], "source": "LäSBarT", "targets": ["möjlig/av"]}
 {"id": "lb:2afcfa66-2a03d5ed", "unit": 12, "sv": "Är du trött?", "en": ["Are you tired?"], "source": "LäSBarT", "targets": ["trött/av"]}
+{"id": "8s:06fe3bd", "unit": 12, "sv": "Många människor är lediga.", "en": ["Many people are off work.", "Many people have time off.", "Many people are free."], "source": "8 Sidor", "targets": ["ledig/av"]}
 {"id": "8s:0a0a82b", "unit": 12, "sv": "Skolan är för pojkar.", "en": ["The school is for boys."], "source": "8 Sidor", "targets": ["pojke/nn"]}
 {"id": "lb:b1b00a761-b15593721", "unit": 12, "sv": "Efter honom kommer en flicka.", "en": ["After him comes a girl.", "A girl comes after him."], "source": "LäSBarT", "targets": ["flicka/nn"]}
 {"id": "8s:036b659", "unit": 12, "sv": "Han är också ung.", "en": ["He is also young.", "He is young too."], "source": "8 Sidor", "targets": ["ung/av"]}
 {"id": "8s:0a87af3", "unit": 12, "sv": "Bland annat träffar hon Lennart.", "en": ["Among other things, she meets Lennart.", "Among other things, she is meeting Lennart."], "source": "8 Sidor", "targets": ["bland/x"]}
 {"id": "8s:136675d", "unit": 12, "sv": "Tio personer saknas också.", "en": ["Ten people are also missing."], "source": "8 Sidor", "targets": ["saknas/vb", "tio/nl"]}
 {"id": "8s:0370723", "unit": 12, "sv": "Det gäller även unga människor.", "en": ["It also applies to young people.", "That also applies to young people."], "source": "8 Sidor", "targets": ["ung/av", "även/x"]}
+{"id": "8s:03a58d7", "unit": 12, "sv": "Flera hundra människor saknas också.", "en": ["Several hundred people are also missing.", "Several hundred people are missing too."], "source": "8 Sidor", "targets": ["hundra/nl", "saknas/vb"]}
 {"id": "lb:32b1b2315-32547abdb", "unit": 12, "sv": "Fem matcher är kvar att spela.", "en": ["Five matches are left to play.", "Five games are left to play."], "source": "LäSBarT", "targets": ["fem/nl"]}
 {"id": "8s:133db72", "unit": 12, "sv": "Det är om sex år.", "en": ["That is in six years.", "It is in six years."], "source": "8 Sidor", "targets": ["sex/nl"]}
+{"id": "lb:1007ee42-10d2b9de", "unit": 12, "sv": "Vilka andra är här?", "en": ["Which others are here?", "Who else is here?"], "source": "LäSBarT", "targets": ["vilka/x"]}
 {"id": "lb:2a270a7f-2a679aeb", "unit": 12, "sv": "Han ropar två gånger.", "en": ["He shouts twice.", "He calls twice.", "He shouts two times."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "8s:8598464", "unit": 12, "sv": "De vill ordna andra program.", "en": ["They want to arrange other programmes.", "They want to arrange other programs.", "They want to organise other programmes."], "source": "8 Sidor", "targets": ["ordna/vb"]}
 {"id": "lb:2a89ca2d-2a9f19fb", "unit": 12, "sv": "Jag är sjuk.", "en": ["I am sick.", "I am ill."], "source": "LäSBarT", "targets": ["sjuk/av"]}
 {"id": "8s:85c93c9", "unit": 12, "sv": "Allt är möjligt!", "en": ["Everything is possible!", "Anything is possible!"], "source": "8 Sidor", "targets": ["möjlig/av"]}
 {"id": "lb:2aa1abf9-2a87e47b", "unit": 12, "sv": "Det tror inte morfar heller.", "en": ["Grandpa does not think so either.", "Grandpa does not believe that either.", "Grandfather does not think so either."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "8s:7b7f7e6", "unit": 12, "sv": "De vill ofta sälja något.", "en": ["They often want to sell something."], "source": "8 Sidor", "targets": ["sälja/vb"]}
 {"id": "8s:7e6956e", "unit": 12, "sv": "Många ska vara lediga.", "en": ["Many will be off work.", "Many are going to be off work."], "source": "8 Sidor", "targets": ["ledig/av"]}
-{"id": "8s:0aa2355", "unit": 12, "sv": "Pojken är två år.", "en": ["The boy is two years old.", "The boy is two."], "source": "8 Sidor", "targets": ["pojke/nn"]}
-{"id": "lb:32255ed98-32c517f98", "unit": 12, "sv": "Flickan är bara fyra år gammal.", "en": ["The girl is only four years old."], "source": "LäSBarT", "targets": ["flicka/nn"]}
-{"id": "8s:7ba89c9", "unit": 12, "sv": "Det blir tio personer.", "en": ["There will be ten people.", "That makes ten people."], "source": "8 Sidor", "targets": ["tio/nl"]}
-{"id": "8s:96c6b4a", "unit": 12, "sv": "Han är fem år.", "en": ["He is five years old.", "He is five."], "source": "8 Sidor", "targets": ["fem/nl"]}
-{"id": "lb:2a599307-2a110d0b", "unit": 12, "sv": "Martina ropar på henne.", "en": ["Martina is calling for her.", "Martina calls for her."], "source": "LäSBarT", "targets": ["ropa/vb"]}
-{"id": "8s:46f7b49", "unit": 12, "sv": "De är sjuka.", "en": ["They are sick.", "They are ill."], "source": "8 Sidor", "targets": ["sjuk/av"]}
-{"id": "lb:b1e22d7f1-b1e00753b", "unit": 12, "sv": "Det är inte möjligt.", "en": ["It is not possible.", "That is not possible."], "source": "LäSBarT", "targets": ["möjlig/av"]}
-{"id": "8s:85118f0", "unit": 12, "sv": "Folk är trötta.", "en": ["People are tired."], "source": "8 Sidor", "targets": ["trött/av"]}
-{"id": "8s:db23106", "unit": 12, "sv": "Många är lediga då.", "en": ["Many are off work then.", "Many people are off work then."], "source": "8 Sidor", "targets": ["ledig/av"]}
-{"id": "8s:0ab2f53", "unit": 12, "sv": "Pojken är tre år.", "en": ["The boy is three years old.", "The boy is three."], "source": "8 Sidor", "targets": ["pojke/nn"]}
-{"id": "8s:8534d09", "unit": 12, "sv": "Flickan är lika gammal.", "en": ["The girl is just as old.", "The girl is the same age."], "source": "8 Sidor", "targets": ["flicka/nn"]}
+{"id": "lb:8a09fd06e-8aed56161", "unit": 12, "sv": "Män och kvinnor ska ha samma lön för samma arbete.", "en": ["Men and women shall have the same pay for the same work.", "Men and women should have the same pay for the same work.", "Men and women shall have the same salary for the same work."], "source": "LäSBarT", "targets": ["lön/nn", "samma/x"]}
+{"id": "8s:be29e2a", "unit": 12, "sv": "Idag arbetar många elever själva.", "en": ["Today many pupils work by themselves.", "Today many students work by themselves.", "Today many pupils work on their own."], "source": "8 Sidor", "targets": ["elev/nn"]}
+{"id": "8s:4793bdd", "unit": 12, "sv": "Flera hundra människor är borta.", "en": ["Several hundred people are gone.", "Several hundred people are missing."], "source": "8 Sidor", "targets": ["hundra/nl"]}
+{"id": "lb:b14b0478e-b172e6ddf", "unit": 12, "sv": "Vet du vilka jag menar?", "en": ["Do you know who I mean?", "Do you know which ones I mean?"], "source": "LäSBarT", "targets": ["vilka/x"]}
+{"id": "8s:c4be7cd", "unit": 12, "sv": "Vi vill ordna fler jobb.", "en": ["We want to arrange more jobs.", "We want to create more jobs."], "source": "8 Sidor", "targets": ["ordna/vb"]}
+{"id": "lb:b1461987a-b1d42ae0c", "unit": 12, "sv": "Jag ska säga till morfar också.", "en": ["I will tell grandpa too.", "I will tell grandfather too.", "I am going to tell grandpa too."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "8s:85e50bd", "unit": 12, "sv": "Nu ska laget sälja honom.", "en": ["Now the team is going to sell him.", "Now the team will sell him."], "source": "8 Sidor", "targets": ["sälja/vb"]}
+{"id": "8s:c457902", "unit": 12, "sv": "Vi saknar fortfarande lärare.", "en": ["We still lack teachers.", "We are still short of teachers."], "source": "8 Sidor", "targets": ["lärare/nn"]}
 {"id": "8s:f98d45f", "unit": 12, "sv": "Jag har samma problem.", "en": ["I have the same problem."], "source": "8 Sidor", "targets": ["samma/x"]}
-{"id": "8s:7eceee3", "unit": 12, "sv": "Det är tio grupper.", "en": ["There are ten groups.", "It is ten groups."], "source": "8 Sidor", "targets": ["tio/nl"]}
-{"id": "8s:4ce1f3c", "unit": 12, "sv": "Över hundra människor saknas fortfarande.", "en": ["Over a hundred people are still missing.", "More than a hundred people are still missing."], "source": "8 Sidor", "targets": ["hundra/nl", "saknas/vb"]}
-{"id": "lb:b12dea391-b12abd879", "unit": 12, "sv": "Pappa ropar.", "en": ["Dad shouts.", "Dad is shouting.", "Dad calls."], "source": "LäSBarT", "targets": ["ropa/vb"]}
-{"id": "8s:162dc69", "unit": 12, "sv": "Många saknas också.", "en": ["Many are also missing.", "Many people are also missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:47a3820", "unit": 12, "sv": "Två personer saknas.", "en": ["Two people are missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:7bb7341", "unit": 12, "sv": "Många är sjuka.", "en": ["Many are sick.", "Many people are sick.", "Many are ill."], "source": "8 Sidor", "targets": ["sjuk/av"]}
-{"id": "lb:b110aa2cb-b1c6147fb", "unit": 12, "sv": "Är du sjuk?", "en": ["Are you sick?", "Are you ill?"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "8s:7e3a2c5", "unit": 12, "sv": "Många saknas fortfarande.", "en": ["Many are still missing.", "Many people are still missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:7ec4367", "unit": 12, "sv": "Det saknas platser.", "en": ["Places are lacking.", "There are not enough places."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:85035f3", "unit": 12, "sv": "Folk blir sjuka.", "en": ["People get sick.", "People are getting sick.", "People become ill."], "source": "8 Sidor", "targets": ["sjuk/av"]}
-{"id": "8s:88010d9", "unit": 12, "sv": "Människor blir sjuka.", "en": ["People get sick.", "People are getting sick.", "People become ill."], "source": "8 Sidor", "targets": ["sjuk/av"]}
-{"id": "lb:b175a3f2a-b18ebfd6e", "unit": 12, "sv": "Sally är inte sjuk.", "en": ["Sally is not sick.", "Sally is not ill."], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:b1985130c-b1f04db8d", "unit": 12, "sv": "Hon kanske är sjuk.", "en": ["Maybe she is sick.", "Perhaps she is sick.", "She may be sick."], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "8s:ccc6f61", "unit": 12, "sv": "En människa saknas.", "en": ["One person is missing.", "A person is missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:dbf7269", "unit": 12, "sv": "Många blir sjuka.", "en": ["Many get sick.", "Many people get sick.", "Many are getting sick."], "source": "8 Sidor", "targets": ["sjuk/av"]}
-{"id": "lb:2ae7c824-2a30db0c", "unit": 12, "sv": "Nu vill jag vara sjuk!", "en": ["Now I want to be sick!", "Now I want to be ill!"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:b12209754-b14599b5d", "unit": 12, "sv": "Är du också sjuk, eller?", "en": ["Are you sick too, or what?", "Are you also sick, or what?", "Are you ill too, or what?"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "8s:1655c27", "unit": 12, "sv": "Jag blir så trött.", "en": ["I get so tired.", "I am getting so tired.", "I become so tired."], "source": "8 Sidor", "targets": ["trött/av"]}
-{"id": "8s:465ec69", "unit": 12, "sv": "Fortfarande saknas det människor.", "en": ["People are still missing.", "There are still people missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "lb:109ad689-10b7e670", "unit": 12, "sv": "Vi ropar om och om igen.", "en": ["We shout again and again.", "We shout over and over again.", "We are shouting again and again."], "source": "LäSBarT", "targets": ["ropa/vb"]}
-{"id": "lb:2a65de56-2a859bd9", "unit": 12, "sv": "Håller hon på att bli sjuk?", "en": ["Is she getting sick?", "Is she about to get sick?", "Is she getting ill?"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "8s:7be3a37", "unit": 12, "sv": "De är också pojkar.", "en": ["They are also boys.", "They are boys too."], "source": "8 Sidor", "targets": ["pojke/nn"]}
-{"id": "8s:7e261a2", "unit": 12, "sv": "De ser trötta ut.", "en": ["They look tired."], "source": "8 Sidor", "targets": ["trött/av"]}
+{"id": "8s:3e3b90c", "unit": 12, "sv": "De måste söka fler jobb.", "en": ["They must apply for more jobs.", "They have to apply for more jobs."], "source": "8 Sidor", "targets": ["söka/vb"]}
+{"id": "lb:10e60dbf-104a2af9", "unit": 12, "sv": "Vad är det som händer?", "en": ["What is it that is happening?", "What is happening?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:10f439ae-1043d4cc", "unit": 12, "sv": "Vem är det som pratar?", "en": ["Who is it that is talking?", "Who is talking?", "Who is it that is speaking?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:10aa0217-104e3681", "unit": 12, "sv": "Är det någon som har pengar?", "en": ["Is there anyone who has money?", "Is there someone who has money?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:321b86827-324e365ff", "unit": 12, "sv": "Vad som händer nu vet ingen.", "en": ["What happens now, nobody knows.", "Nobody knows what happens now.", "No one knows what is happening now."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:32b75d9b7-321e7c50c", "unit": 12, "sv": "Ingen vet vad som händer nu.", "en": ["Nobody knows what happens now.", "Nobody knows what is happening now.", "No one knows what happens now."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:32ed420fc-32ad5dd87", "unit": 12, "sv": "Nu vet ingen vad som händer.", "en": ["Now nobody knows what is happening.", "Now nobody knows what happens.", "Now no one knows what is happening."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:8af53039e-8a2c76296", "unit": 12, "sv": "Det finns lagar som säger det.", "en": ["There are laws that say that.", "There are laws which say that."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:1082bb26-10107b27", "unit": 12, "sv": "Vi vet inte vad som väntar oss.", "en": ["We do not know what awaits us.", "We do not know what is waiting for us."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:10853262-103cd323", "unit": 12, "sv": "Vad är det som händer där då?", "en": ["What is it that is happening there, then?", "What is happening there, then?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:10a99e25-10edb60f", "unit": 12, "sv": "De vet något som jag inte vet.", "en": ["They know something that I do not know.", "They know something I do not know."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:10ceab90-1063f5dc", "unit": 12, "sv": "Nu är det han som tittar ner.", "en": ["Now it is he who looks down.", "Now he is the one who looks down.", "Now it is he who is looking down."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:2afcef1c-2a4f3ad3", "unit": 12, "sv": "Vem kan det vara som kommer hit?", "en": ["Who can it be that is coming here?", "Who can it be who is coming here?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:3215f86c8-32dd19d64", "unit": 12, "sv": "Snart kommer våren som många väntar på.", "en": ["Soon the spring that many are waiting for will come.", "Soon the spring that many are waiting for is coming.", "Soon spring comes, which many are waiting for."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:3280c9e4b-32fca7080", "unit": 12, "sv": "Vad som händer nu är inte klart.", "en": ["What happens now is not clear.", "What is happening now is not clear."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:32afa91fa-3252c0282", "unit": 12, "sv": "Ingen vet vad som ska hända nu.", "en": ["Nobody knows what is going to happen now.", "Nobody knows what will happen now.", "No one knows what is going to happen now."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:8a9c44b97-8a9177d14", "unit": 12, "sv": "Sverige har en lag som säger det.", "en": ["Sweden has a law that says that.", "Sweden has a law which says that."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:b17b2b942-b18fea768", "unit": 12, "sv": "Är det inte vi som är kompisar?", "en": ["Is it not we who are friends?", "Are we not the ones who are friends?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:100bddc2-1070de54", "unit": 12, "sv": "Mamma är en sådan som vill veta allt.", "en": ["Mom is someone who wants to know everything.", "Mum is someone who wants to know everything.", "Mom is the kind of person who wants to know everything."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "8s:0627c10", "unit": 12, "sv": "Ingen vet vad som händer.", "en": ["Nobody knows what is happening.", "Nobody knows what happens.", "No one knows what is happening."], "source": "8 Sidor", "targets": ["rel"]}
+{"id": "lb:102fd6dc-107ca24c", "unit": 12, "sv": "Som vanligt är det vi som hämtar henne.", "en": ["As usual, it is we who pick her up.", "As usual, we are the ones who pick her up.", "As usual, it is we who fetch her."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:108bb7e0-104dd702", "unit": 12, "sv": "Är det någon som fattar vad jag menar?", "en": ["Is there anyone who gets what I mean?", "Is there anyone who understands what I mean?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:321187256-32ff1b78d", "unit": 12, "sv": "Vad som är sant är svårt att säga.", "en": ["What is true is hard to say.", "What is true is difficult to say."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:329409fbb-329ba03fc", "unit": 12, "sv": "Många av dem är barn som behöver hjälp.", "en": ["Many of them are children who need help."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:3298d332d-3235b5f1f", "unit": 12, "sv": "Ingen vet vad som kommer att hända nu.", "en": ["Nobody knows what will happen now.", "Nobody knows what is going to happen now.", "No one knows what will happen now."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:8a333215a-8a358d460", "unit": 12, "sv": "Det finns sådant som man inte kan välja.", "en": ["There are things that one cannot choose.", "There are things that you cannot choose.", "There are such things that one cannot choose."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:8af1c4cdd-8ac5a3e71", "unit": 12, "sv": "Varför kan de inte säga vad som gäller?", "en": ["Why can they not say what applies?", "Why can they not say what the rules are?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:b10fa1818-b17731447", "unit": 12, "sv": "Det finns ingen som jag vill prata med.", "en": ["There is nobody that I want to talk to.", "There is no one that I want to talk to.", "There is nobody I want to talk with."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:b1ae85eb0-b1da77751", "unit": 12, "sv": "Jag har nåt som jag vill säga först.", "en": ["I have something that I want to say first.", "I have something I want to say first."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:b1b0fa26c-b1f5fe09e", "unit": 12, "sv": "Var ska du hitta någon som gör det?", "en": ["Where are you going to find someone who does that?", "Where will you find someone who does that?"], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:2a2de63a-2a16382c", "unit": 12, "sv": "Inez lovar att alla som vill ska få komma.", "en": ["Inez promises that everyone who wants to will be allowed to come.", "Inez promises that everyone who wants to will get to come.", "Inez promises that all who want to will be allowed to come."], "source": "LäSBarT", "targets": ["rel"]}
