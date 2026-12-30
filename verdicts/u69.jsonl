@@ -237,3 +237,7 @@
 {"id": "8s:0325102", "verdict": "ok", "en": ["Strong winds blew down hundreds of trees."]}
 {"id": "lb:32240a2fb-32c71939b", "verdict": "ok", "en": ["The plane crashed only a few kilometers from the airport and started to burn.", "The plane crashed just a few kilometers from the airport and began to burn."]}
 {"id": "lb:322b6a5a8-32494625c", "verdict": "ok", "en": ["The law is to give people better protection against angry dogs.", "The law will give people better protection against angry dogs."]}
+{"id": "lb:328833a1e-322de3542", "verdict": "ok", "en": ["There are three things that have made people angry.", "It is three things that have made people angry."]}
+{"id": "lb:32aae8f6d-320340f39", "verdict": "ok", "en": ["Hundreds of houses have been destroyed."]}
+{"id": "8s:03c5468", "verdict": "ok", "en": ["The construction of the church has been stopped many times.", "The building of the church has been stopped many times."]}
+{"id": "8s:0655af4", "verdict": "reject", "reason": "needs context: unclear \"där\""}

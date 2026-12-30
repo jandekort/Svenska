@@ -217,3 +217,6 @@
 {"id": "8s:03efc9c", "verdict": "ok", "en": ["She hopes that it can help others.", "She hopes it can help others.", "She hopes that it can help other people."]}
 {"id": "8s:0677a84", "verdict": "ok", "en": ["Linus Karlung trains in a different way.", "Linus Karlung trains in another way.", "Linus Karlung exercises in a different way."]}
 {"id": "8s:0691cef", "verdict": "ok", "en": ["Every year we get some new words.", "Each year we get some new words.", "Every year we get a few new words."]}
+{"id": "8s:06f5d78", "verdict": "ok", "en": ["It is possible to train outside or at home.", "It is possible to exercise outside or at home.", "You can train outside or at home."]}
+{"id": "8s:0a10935", "verdict": "reject", "reason": "grammar: subordinate clause word order (som ord inte kan), taught in unit 23"}
+{"id": "8s:0a233d0", "verdict": "ok", "en": ["Now almost nothing of the house is left.", "Now there is almost nothing left of the house.", "Now almost nothing of the house remains."]}

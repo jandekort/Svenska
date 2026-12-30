@@ -227,3 +227,8 @@
 {"id": "8s:4c9f529", "verdict": "reject", "reason": "unsuitable: political"}
 {"id": "lb:b1a6b4947-b1f78dae7", "verdict": "ok", "en": ["Death is not the end."]}
 {"id": "8s:4cb106f", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:0a9ed87", "verdict": "reject", "reason": "non-standard spelling (Europeiska Unionen with capital U) and unclear \"hon\" from a news context"}
+{"id": "8s:135a764", "verdict": "ok", "en": ["He does not like the European Union."]}
+{"id": "8s:16e73fb", "verdict": "reject", "reason": "specific political party; non-standard spelling (Europeiska Unionen with capital U)"}
+{"id": "8s:16fd54e", "verdict": "reject", "reason": "specific news event (Brexit), dated"}
+{"id": "lb:b1dfb62c4-b14c280a7", "verdict": "ok", "en": ["I promise, I plead.", "I promise, I beg."]}

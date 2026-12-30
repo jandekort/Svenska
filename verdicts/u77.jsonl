@@ -207,3 +207,13 @@
 {"id": "8s:4c87674", "verdict": "ok", "en": ["Someone had happened to read a note wrong.", "Someone had accidentally misread a note.", "Somebody had happened to misread a note."]}
 {"id": "8s:72054c3", "verdict": "ok", "en": ["It is counted as a narcotic if it is sold illegally.", "It counts as a narcotic if it is sold illegally.", "It is classed as a narcotic if it is sold illegally."]}
 {"id": "8s:724fef8", "verdict": "ok", "en": ["Many trains were cancelled and many were delayed.", "Many trains were canceled and many were delayed."]}
+{"id": "8s:72ede82", "verdict": "reject", "reason": "specific news event and organisation (JK) a learner cannot place"}
+{"id": "8s:7b5bf24", "verdict": "ok", "en": ["They will also talk to witnesses.", "They are also going to talk to witnesses.", "They will also speak with witnesses."]}
+{"id": "8s:7eaa1c0", "verdict": "reject", "reason": "needs context: which day is unclear"}
+{"id": "8s:880af55", "verdict": "ok", "en": ["The tests are supposed to help the teachers to give fair grades.", "The tests will help the teachers to give fair grades.", "The tests are supposed to help the teachers to set fair grades."]}
+{"id": "8s:8814c8e", "verdict": "ok", "en": ["More and more children report that they are being bullied.", "More and more children are reporting that they are being bullied.", "More and more children report that they are bullied."]}
+{"id": "8s:88443ec", "verdict": "reject", "reason": "unsuitable: violent, and needs context (there, they, him)"}
+{"id": "8s:964f1da", "verdict": "reject", "reason": "unsuitable: violent (shooting)"}
+{"id": "8s:966eabe", "verdict": "ok", "en": ["Many people think that modern art is something difficult.", "Many think that modern art is something difficult."]}
+{"id": "8s:9696689", "verdict": "reject", "reason": "needs context: unclear she and book, specific event"}
+{"id": "8s:a41051a", "verdict": "ok", "en": ["There were no witnesses to what happened.", "There were no witnesses to that which happened."]}

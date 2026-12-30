@@ -236,3 +236,8 @@
 {"id": "8s:3eb1d1d", "verdict": "ok", "en": ["They only get temporary permits to stay.", "They only get temporary permission to stay."]}
 {"id": "lb:b12f454ab-b1901820e", "verdict": "ok", "en": ["The robbers had planned to strike just outside Trosa."]}
 {"id": "lb:b17a12cba-b10efa889", "verdict": "ok", "en": ["It was awful to know what would happen.", "It was terrible to know what was going to happen."]}
+{"id": "8s:46a8faf", "verdict": "ok", "en": ["The police are now searching intensively for the robbers.", "The police are now searching at full speed for the robbers.", "The police are now looking intensively for the robbers."]}
+{"id": "lb:b1c1fc917-b147df16c", "verdict": "ok", "en": ["I do not want to tell that, it is so terrible.", "I do not want to tell that, it is so awful.", "I do not want to tell you that, it is so terrible."]}
+{"id": "8s:47a428a", "verdict": "reject", "reason": "specific news event: unexplained punishment of Milan"}
+{"id": "8s:4c3090c", "verdict": "ok", "en": ["It was the beginning of a great success.", "It was the start of a great success.", "That was the beginning of a big success."]}
+{"id": "8s:4c4bc10", "verdict": "reject", "reason": "specific TV series a learner cannot place; grammar: perfect of irregular verb (har blivit)"}

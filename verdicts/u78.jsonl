@@ -245,3 +245,7 @@
 {"id": "8s:06c21b7", "verdict": "ok", "en": ["Men use snus more than women."]}
 {"id": "8s:06ec432", "verdict": "ok", "en": ["Many people admire Elon Musk."]}
 {"id": "8s:0a98156", "verdict": "ok", "en": ["We have a strong army."]}
+{"id": "8s:72c2dce", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bfa02c", "verdict": "ok", "en": ["Dario Tedesco is an expert on volcanoes.", "Dario Tedesco is an expert in volcanoes."]}
+{"id": "8s:7ea33bf", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8569c58", "verdict": "reject", "reason": "daglig verksamhet: institution term, no plain translation"}

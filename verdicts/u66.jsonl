@@ -205,3 +205,5 @@
 {"id": "lb:32eed696f-32a7ef7a6", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:03e4fed", "verdict": "ok", "en": ["Several police officers and young people have been injured.", "Several police officers and youths have been injured.", "Several police officers and young people have been hurt."]}
 {"id": "8s:0632afd", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "lb:327ba2387-321ce5011", "verdict": "ok", "en": ["The man is very shocked and the police are keeping him hidden.", "The man is very shocked and the police keep him hidden."]}
+{"id": "lb:106856c5-10a85b49", "verdict": "reject", "reason": "needs context: answer to an unseen question, unclear \"det\""}

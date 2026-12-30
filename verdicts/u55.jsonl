@@ -224,3 +224,12 @@
 {"id": "8s:0a99aa2", "verdict": "reject", "reason": "unsuitable: political party"}
 {"id": "lb:b182a7178-b19d30ddc", "verdict": "ok", "en": ["He shakes his head.", "He is shaking his head."]}
 {"id": "lb:b187eb7a0-b19453a9c", "verdict": "reject", "reason": "needs context: abstract, hard to place"}
+{"id": "8s:46686b7", "verdict": "ok", "en": ["The most important question at the meeting concerns agriculture.", "The most important issue at the meeting concerns agriculture.", "The most important question at the meeting is about agriculture."]}
+{"id": "8s:727a8ca", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "8s:47c6e56", "verdict": "ok", "en": ["More students at universities and colleges cheat.", "More students at universities and colleges are cheating."]}
+{"id": "8s:f92dcb9", "verdict": "ok", "en": ["One second it is sunny.", "One second there is sun."]}
+{"id": "8s:0357045", "verdict": "reject", "reason": "needs context: sports report, \"ena\" implies two goals in an unseen match"}
+{"id": "8s:06266e2", "verdict": "reject", "reason": "needs context: unclear \"den ena\", specific person"}
+{"id": "8s:0a0aee0", "verdict": "reject", "reason": "needs context: unclear \"den ena\", specific person"}
+{"id": "8s:0ae6dd8", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "8s:134ad0b", "verdict": "reject", "reason": "needs context: unclear \"det\""}

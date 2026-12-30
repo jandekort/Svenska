@@ -279,3 +279,52 @@
 {"id": "8s:47e2f2b", "verdict": "reject", "reason": "specific news event or person"}
 {"id": "8s:47ecd28", "verdict": "reject", "reason": "unsuitable: violent or political"}
 {"id": "8s:47f0e92", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03146c4", "verdict": "ok", "en": ["He will take us to victory, the fans sang.", "He is going to take us to victory, the fans sang."]}
+{"id": "8s:06470d8", "verdict": "ok", "en": ["Different kinds of apples become ripe at different times.", "Different sorts of apples become ripe at different times.", "Different kinds of apples ripen at different times."]}
+{"id": "lb:2a70ea0e-2ad77ac0", "verdict": "reject", "reason": "needs context: unclear 'en'"}
+{"id": "8s:064e08b", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:0add08f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7e2f119", "verdict": "ok", "en": ["Many think that the texts are just the right length.", "Many people think that the texts are just the right length.", "Many think the texts are just long enough."]}
+{"id": "8s:0a5e6a4", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4c0598c", "verdict": "ok", "en": ["Maybe their fans can help them to win?", "Perhaps their fans can help them to win?", "Maybe their fans can help them win?"]}
+{"id": "8s:7ef05ee", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:cc20723", "verdict": "reject", "reason": "needs context: unclear 'det ... också'"}
+{"id": "8s:96f1472", "verdict": "reject", "reason": "needs context: unclear what is being pedalled or trodden"}
+{"id": "8s:72f70bf", "verdict": "ok", "en": ["Djurgården's fans were disappointed when they travelled home.", "Djurgården's fans were disappointed when they went home."]}
+{"id": "lb:8ae4faca4-8a23f98d1", "verdict": "ok", "en": ["Eat a moderate amount of fat.", "Eat just the right amount of fat."]}
+{"id": "8s:066459b", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:b1868e277-b1e0c4a74", "verdict": "reject", "reason": "needs context: 'han' is a horse"}
+{"id": "8s:7b3a927", "verdict": "ok", "en": ["The sand has caused several flights to be stopped.", "The sand has meant that several flights have been stopped."]}
+{"id": "8s:7b35a08", "verdict": "ok", "en": ["During the autumn they warned their fans on Instagram.", "During the fall they warned their fans on Instagram.", "In the autumn they warned their fans on Instagram."]}
+{"id": "8s:961e3c1", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:b1de98818-b13c400f3", "verdict": "ok", "en": ["She trampled on the truth, and nobody is allowed to do that.", "She trampled on the truth, and no one may do that."]}
+{"id": "8s:cc5617c", "verdict": "ok", "en": ["This time the fans have waited unusually long.", "This time the fans have waited an unusually long time."]}
+{"id": "8s:f95d15b", "verdict": "ok", "en": ["On the stage Mabel thanked her fans for the prize.", "On stage Mabel thanked her fans for the award."]}
+{"id": "lb:b1fcfb2a6-b1d00d4b6", "verdict": "reject", "reason": "needs context: unclear whether walking or pedalling, literary"}
+{"id": "8s:03326db", "verdict": "ok", "en": ["They love their fans and have received a lot of love.", "They love their fans and have got a lot of love.", "They love their fans and have received much love."]}
+{"id": "lb:2a685304-2addc925", "verdict": "ok", "en": ["He treads around a little, curls up and falls asleep again.", "He steps around a little, curls up and goes back to sleep."]}
+{"id": "8s:063a9a8", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:32c696700-32601620d", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:134150d", "verdict": "reject", "reason": "unsuitable: violent, political"}
+{"id": "8s:1344989", "verdict": "ok", "en": ["In recent years Kent has gained many new fans.", "In the last few years Kent has got many new fans.", "In recent years Kent has got a lot of new fans."]}
+{"id": "lb:b15da9a27-b1e17beda", "verdict": "ok", "en": ["I tread around and do not know what to say.", "I pace around and do not know what I should say.", "I shuffle around and do not know what to say."]}
+{"id": "lb:b1fd8a915-b1175608d", "verdict": "reject", "reason": "unsuitable: crude (swearing)"}
+{"id": "lb:b1fe3c93b-b10cfcf27", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "8s:88b8d7b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:96288cb", "verdict": "reject", "reason": "needs context: comparison and activity unclear"}
+{"id": "8s:be7c271", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:06a8b05", "verdict": "reject", "reason": "not to imitate: 'mycket fans' instead of 'många fans'"}
+{"id": "8s:0a3f39d", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0ab202f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:16f0fd4", "verdict": "ok", "en": ["An opponent stepped on Zlatan's foot.", "An opponent trod on Zlatan's foot."]}
+{"id": "8s:3e5e382", "verdict": "ok", "en": ["He has fans all over the world.", "He has fans across the whole world."]}
+{"id": "8s:3efbecf", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:475bf70", "verdict": "ok", "en": ["She was stepped on by a horse.", "She was trodden on by a horse.", "She was trampled by a horse."]}
+{"id": "8s:4c859e8", "verdict": "ok", "en": ["Many fans are sad and disappointed.", "A lot of fans are sad and disappointed."]}
+{"id": "8s:7b31d9e", "verdict": "ok", "en": ["One day Eva's partner understood that Eva played too much.", "One day Eva's partner realised that Eva was gambling too much.", "One day Eva's partner understood that Eva was playing too much."]}
+{"id": "8s:7b572a5", "verdict": "ok", "en": ["Every year they organise days when we can pick up litter.", "Every year they arrange days when we can pick up rubbish.", "Every year they organise days when we can pick up trash."]}
+{"id": "8s:7b73f8e", "verdict": "reject", "reason": "needs context: 'den andra mannen', crime report"}
+{"id": "8s:7e29d0b", "verdict": "ok", "en": ["Metallica's fans also want to help poor people.", "Even Metallica's fans want to help the poor.", "Metallica's fans also want to help the poor."]}
+{"id": "8s:7e2e927", "verdict": "ok", "en": ["They are just the right size for mice.", "They are just big enough for mice."]}
+{"id": "8s:7efd998", "verdict": "reject", "reason": "needs context: unclear 'laget'; 'plus' is part of a brand name"}
+{"id": "8s:85f051a", "verdict": "reject", "reason": "needs context: 'de andra personerna', crime report"}

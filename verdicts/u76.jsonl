@@ -213,3 +213,5 @@
 {"id": "lb:8a3862389-8af6d6004", "verdict": "ok", "en": ["How much energy we need depends on several things."]}
 {"id": "8s:7b06818", "verdict": "ok", "en": ["The new cars have a new technology.", "The new cars have new technology."]}
 {"id": "8s:7b6e691", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db1a369", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e1745b", "verdict": "ok", "en": ["Last year no bank was robbed.", "No bank was robbed last year.", "Last year no bank got robbed."]}

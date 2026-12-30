@@ -272,3 +272,13 @@
 {"id": "8s:f0e6b49", "verdict": "ok", "en": ["They have found remains of an unknown dinosaur.", "They have found the remains of an unknown dinosaur."]}
 {"id": "8s:f30f39a", "verdict": "ok", "en": ["Afterwards the couple rode by horse and carriage through Stockholm.", "Afterwards the couple travelled by horse and carriage through Stockholm."]}
 {"id": "8s:f3d5c5e", "verdict": "reject", "reason": "specific person, programme or organisation a learner cannot place"}
+{"id": "8s:c4ad805", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:cc385b3", "verdict": "ok", "en": ["The Swedish bank may have helped criminals.", "The Swedish bank might have helped criminals."]}
+{"id": "8s:ccabf49", "verdict": "reject", "reason": "needs context (which animals) and violent content"}
+{"id": "8s:db42135", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "8s:f0291fd", "verdict": "ok", "en": ["The law is there to stop criminals.", "The law exists to stop criminals."]}
+{"id": "8s:f0a5222", "verdict": "ok", "en": ["He says that they are ordinary criminals.", "He says that they are common criminals."]}
+{"id": "8s:f9115ca", "verdict": "reject", "reason": "specific news organisation a learner cannot place"}
+{"id": "8s:f93c4d2", "verdict": "ok", "en": ["He is a criminal who helps the police officers.", "He is a criminal who helps the police."]}
+{"id": "8s:034438b", "verdict": "ok", "en": ["Swedish police officers have caught a suspected criminal.", "Swedish police have caught a suspected criminal."]}
+{"id": "8s:03e11a0", "verdict": "reject", "reason": "needs context (other than whom, also)"}

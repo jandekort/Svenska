@@ -233,3 +233,11 @@
 {"id": "lb:b19b83968-b125d7f76", "verdict": "ok", "en": ["There lay the gun.", "The gun was lying there.", "There lay the pistol."]}
 {"id": "8s:bedc2db", "verdict": "ok", "en": ["The police continued the hunt for the two criminals.", "The police continued the hunt for both criminals."]}
 {"id": "8s:befa587", "verdict": "ok", "en": ["He is one of Serbia's most dangerous criminals."]}
+{"id": "8s:cc25559", "verdict": "ok", "en": ["They also live in more cramped conditions than others.", "They also live more crowded than others."]}
+{"id": "8s:db5fe21", "verdict": "reject", "reason": "needs context: unclear \"där\" and \"de\""}
+{"id": "8s:dba4a90", "verdict": "reject", "reason": "needs context: news event (testing), unclear without background"}
+{"id": "8s:f0706ee", "verdict": "ok", "en": ["Swedish police officers use their guns more and more often.", "Swedish police officers are using their guns more and more often.", "Swedish police officers use their pistols more and more often."]}
+{"id": "8s:f91e811", "verdict": "ok", "en": ["Not everyone who is sick gets tested.", "Not everyone who is sick is tested.", "Not everyone who is ill gets tested."]}
+{"id": "8s:f958338", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "8s:f9c5d1e", "verdict": "reject", "reason": "needs context: unclear \"där\"; subjectless construction not to imitate"}
+{"id": "8s:038da37", "verdict": "reject", "reason": "specific event (Dreamhack) a learner cannot place"}

@@ -205,3 +205,5 @@
 {"id": "lb:32d98820a-32ec84e7a", "verdict": "ok", "en": ["What a star she is."]}
 {"id": "lb:32e9d4bb2-32ddb3b71", "verdict": "ok", "en": ["Drivers who break the rules risk high fines.", "Drivers who break the rules risk heavy fines."]}
 {"id": "8s:dbb8706", "verdict": "ok", "en": ["The boyfriend says that he is innocent.", "The boyfriend says he is innocent."]}
+{"id": "lb:2a42afdc-2afc9296", "verdict": "reject", "reason": "not to imitate: colloquial spelling \"Dom\" for \"De\"; unclear \"they\""}
+{"id": "8s:f023850", "verdict": "reject", "reason": "needs context: unclear \"det\" (explains a drone mentioned earlier); \"plan\" ambiguous"}

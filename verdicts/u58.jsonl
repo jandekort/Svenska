@@ -218,3 +218,11 @@
 {"id": "8s:0386a2c", "verdict": "ok", "en": ["Many clothes are moreover torn and dirty.", "Many clothes are also torn and dirty."]}
 {"id": "8s:03f7472", "verdict": "reject", "reason": "specific news event or person"}
 {"id": "8s:0621b26", "verdict": "ok", "en": ["The parties with crayfish are important to many people.", "The parties with crayfish are important to many."]}
+{"id": "8s:bee7f91", "verdict": "ok", "en": ["The young people were going to go up a high mountain.", "The young people were going to go up on a high mountain.", "The youths were going to go up a high mountain."]}
+{"id": "8s:0639d29", "verdict": "ok", "en": ["They usually walk around in the mountains by themselves.", "They usually walk around in the mountains on their own."]}
+{"id": "8s:06bd7a8", "verdict": "ok", "en": ["Not everyone is allowed to fish for crayfish.", "Not everyone may fish for crayfish.", "Not everyone is allowed to catch crayfish."]}
+{"id": "8s:06d65a7", "verdict": "reject", "reason": "needs context: which figures"}
+{"id": "8s:0a398b9", "verdict": "ok", "en": ["They are trying to stop fake news.", "They try to stop fake news.", "They are trying to stop false news."]}
+{"id": "8s:0a5693a", "verdict": "reject", "reason": "needs context: worse than what, and when"}
+{"id": "8s:0a82ad3", "verdict": "ok", "en": ["Someone is lying and wants to spread false information.", "Somebody is lying and wants to spread false information.", "Someone lies and wants to spread false information."]}
+{"id": "8s:0ae60d2", "verdict": "reject", "reason": "specific news event: an unidentified fire"}

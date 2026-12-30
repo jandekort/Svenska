@@ -214,3 +214,6 @@
 {"id": "lb:32442fa10-320736b7a", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:0a2df26", "verdict": "reject", "reason": "specific news event or person"}
 {"id": "8s:0a520b1", "verdict": "ok", "en": ["The children are always the ones who are hit the hardest.", "The children are always the ones who are affected the worst."]}
+{"id": "8s:0a308fe", "verdict": "reject", "reason": "needs context: unclear 'hon', specific news event"}
+{"id": "lb:b1e076e98-b13ecb8aa", "verdict": "ok", "en": ["Dad loves to go around to auctions and buy things.", "Dad loves going around to auctions and buying things."]}
+{"id": "lb:10f1fa75-10895263", "verdict": "ok", "en": ["We have to tie up the rooster.", "We will have to tie up the rooster.", "We must tie up the rooster.", "We may tie up the rooster."]}

@@ -211,3 +211,24 @@
 {"id": "8s:13ec0fd", "verdict": "reject", "reason": "needs context: unclear reference"}
 {"id": "lb:32ad9b83b-32d9e4878", "verdict": "reject", "reason": "Swedish error or not to imitate"}
 {"id": "8s:1606ad2", "verdict": "ok", "en": ["It is a large increase from last year.", "It is a big increase from last year."]}
+{"id": "lb:10cd199a-10c75ea1", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "lb:32f43f431-327690389", "verdict": "reject", "reason": "specific political news event"}
+{"id": "lb:b18125ad8-b1833eeed", "verdict": "ok", "en": ["We can give you a ride to the stable when you have eaten.", "We can drive you to the stable when you have eaten.", "We can give you a lift to the stable when you have eaten."]}
+{"id": "lb:b1e590677-b181f1f85", "verdict": "ok", "en": ["It was the door out to the big balcony that was opened.", "It was the door out to the big balcony that opened.", "It was the door out to the large balcony that was opened."]}
+{"id": "lb:108e8dd5-10f064ea", "verdict": "ok", "en": ["He has hens.", "He has chickens.", "He keeps hens."]}
+{"id": "8s:165aeaf", "verdict": "ok", "en": ["She has won three gold medals in three days."]}
+{"id": "lb:322c03dc0-324e64482", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:167620e", "verdict": "reject", "reason": "specific political organisation, needs context"}
+{"id": "8s:16802ea", "verdict": "reject", "reason": "unsuitable content: violence, and hard to parse without context"}
+{"id": "lb:1551d54c-15145b02", "verdict": "ok", "en": ["The pilot braked.", "The pilot slowed down."]}
+{"id": "8s:16cb344", "verdict": "ok", "en": ["The fire brigade has worked hard to put out the fire.", "The fire department has worked hard to put out the fire.", "The fire brigade has worked hard to extinguish the fire."]}
+{"id": "lb:2a26433a-2a6b2420", "verdict": "ok", "en": ["Grandpa brakes.", "Grandpa is braking.", "Grandfather brakes."]}
+{"id": "8s:3e00597", "verdict": "ok", "en": ["The fire brigade did not make it to all the places.", "The fire department did not make it to all the places.", "The fire brigade did not have time to get to all the places."]}
+{"id": "8s:3eba500", "verdict": "ok", "en": ["Many houses are also without power.", "Many houses are also without electricity."]}
+{"id": "8s:460163d", "verdict": "ok", "en": ["More than thirty thousand houses were left without power.", "More than thirty thousand houses were left without electricity.", "More than thirty thousand houses lost power."]}
+{"id": "8s:460b882", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "8s:462ad62", "verdict": "ok", "en": ["Most had got the power back during Thursday.", "Most had gotten the power back during Thursday.", "Most had got the electricity back during Thursday."]}
+{"id": "8s:4660e25", "verdict": "ok", "en": ["There were people who saw the assault.", "There were people who saw the beating."]}
+{"id": "8s:46f23d7", "verdict": "reject", "reason": "specific political news event, needs context"}
+{"id": "8s:47684a0", "verdict": "ok", "en": ["The money from the robbery is still missing.", "The money from the robbery is still gone."]}
+{"id": "8s:4778151", "verdict": "reject", "reason": "needs context: unclear \"dem\"; violent crime"}

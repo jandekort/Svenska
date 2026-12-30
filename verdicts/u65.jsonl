@@ -245,3 +245,6 @@
 {"id": "lb:325e17279-322711945", "verdict": "ok", "en": ["The pilots had discovered that something was wrong with the plane.", "The pilots had noticed that something was wrong with the plane."]}
 {"id": "8s:0635b45", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:0658aeb", "verdict": "ok", "en": ["She also dreams of working with music.", "She also dreams about working with music."]}
+{"id": "8s:f98c542", "verdict": "reject", "reason": "needs context: unclear \"there\", specific news event"}
+{"id": "8s:067c670", "verdict": "ok", "en": ["Many animals have died from the oil.", "Many animals have died of the oil."]}
+{"id": "8s:06b0c6d", "verdict": "ok", "en": ["It is the state that owns the grave.", "It is the state that owns the tomb.", "It is the state which owns the grave."]}

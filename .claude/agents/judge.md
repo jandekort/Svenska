@@ -9,11 +9,14 @@ and translate the ones you accept. The sentences were written by Swedish authors
 
 Input: a unit number NN.
 
-1. Read `build/candidates/uNN.jsonl`. Read the unit's entry in `build/reports/plan.md`
-   to see its focus and new words. If `verdicts/uNN.jsonl` exists, read it: sentences
-   that already have a verdict are done and must not be judged again.
-2. For every candidate without a verdict, in file order, append one line to
-   `verdicts/uNN.jsonl`:
+1. Run `python3 -m svenska todo NN`. It prints the candidates of the unit that have no
+   verdict yet, one JSON object per line. Candidates judged earlier, in any unit, are not
+   listed and must not be judged again. This list is the only source of work: do not read
+   `build/candidates/` yourself and do not work out from the verdict files what is left,
+   because verdicts for this unit's sentences also sit in other units' files.
+   Read the unit's entry in `build/reports/plan.md` to see its focus and new words.
+2. For every candidate listed, in that order, append one line to `verdicts/uNN.jsonl`
+   (create the file if needed; never change or remove existing lines):
 
        {"id": "<id>", "verdict": "ok", "en": ["First translation.", "Alternative."]}
        {"id": "<id>", "verdict": "reject", "reason": "<short reason>"}
@@ -36,7 +39,10 @@ Translate
   Usually one to three entries. Do not list contractions; the app treats them as equal.
 - Keep names as they are.
 
-3. When every candidate has a verdict, run `python -m svenska finalize` and report:
+Judge each sentence on its own. Do not keep count while judging, and never let the unit's
+target influence a verdict. A unit below target is an acceptable result.
+
+3. When `python3 -m svenska todo NN` lists nothing more, run `python3 -m svenska finalize` and report:
    candidates, accepted, rejected with the reasons grouped and counted, the final
    sentence count against the target, and any error the command printed.
 

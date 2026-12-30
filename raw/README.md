@@ -1,7 +1,7 @@
 # raw/ : source data, never edited
 
 Put these four files here, with exactly these names. They are not part of the repository
-archive because of their size. `python -m svenska verify` checks them against `SHA256SUMS`.
+archive because of their size. `python3 -m svenska verify` checks them against `SHA256SUMS`.
 
 | File | What it is | Download | Licence |
 |---|---|---|---|
@@ -23,5 +23,5 @@ distributed with their sentences in scrambled order and with every word already 
 
 If Språkbanken publishes a new version of a file, the checksum will differ. To adopt it
 deliberately: replace the file, run `sha256sum lasbart.xml.bz2 attasidor.xml.bz2 sen-lex.csv kelly.xml > SHA256SUMS`
-in this folder, then `python -m svenska all`, and commit the result as one change.
+in this folder, then `python3 -m svenska all`, and commit the result as one change.
 Sentence ids may differ between versions, which would orphan existing verdicts.

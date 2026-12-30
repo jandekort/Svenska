@@ -24,15 +24,15 @@ a doubtful sentence is dropped and the next one is used.
 Python 3.11 or newer. Nothing to install.
 
 1. Put the four raw files in `raw/` (names and links in `raw/README.md`).
-2. `python -m svenska verify` confirms they are the files this was built against.
-3. `python -m unittest` runs the tests.
+2. `python3 -m svenska verify` confirms they are the files this was built against.
+3. `python3 -m unittest` runs the tests.
 
 The archive ships with `build/` already made, so `extract` (the one slow step) need not be
 run unless you change `[sentences]` in the settings, `svenska/extract.py`, or the raw files.
 
 ## Commands
 
-    python -m svenska <step> [<step> ...]
+    python3 -m svenska <step> [<step> ...]
 
 | Step | Reads | Writes | Time |
 |---|---|---|---|
@@ -43,6 +43,7 @@ run unless you change `[sentences]` in the settings, `svenska/extract.py`, or th
 | `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `docs/course.js`, `reports/status.md`; exit 1 on errors | 1 s |
 
 `course` runs `plan choose finalize`. `all` runs everything.
+`python3 -m svenska todo 12` prints the candidates of unit 12 that have no verdict yet.
 
 ## How it works
 
@@ -50,8 +51,9 @@ run unless you change `[sentences]` in the settings, `svenska/extract.py`, or th
 of speech, inflection, dictionary form. This step reads those annotations; no tagger runs
 here. It keeps sentences of 2 to 10 words that can stand alone (a finite verb, a capital
 letter and final punctuation, no quotation, no reporting clause such as "..., säger Anna",
-not a continuation starting with "Men" or "Därför", few names, no digits) and whose words
-are all in the SALDO dictionary. `reports/extract.md` counts what was dropped and why.
+not a continuation starting with "Men" or "Därför", few names, no digits) and whose nouns,
+verbs and participles are all in the SALDO dictionary. It also notes which grammar each
+sentence shows. `reports/extract.md` counts what was dropped and why.
 
 **2. Plan.** Decides which words each unit teaches. A word is a candidate if it has a
 level A1, A2 or B1 and the pool has sentences for it. The level is the first CEFR level at
@@ -66,9 +68,11 @@ so *hundarna* counts as `hund/nn` and the noun *skola* is not the verb *skola* (
 Names are free.
 
 **3. Choose.** A sentence belongs to the first unit where all its words are known and all
-its grammar is open. Each unit proposes 130 candidates in a fixed order: sentences covering
-each new word, then sentences showing newly opened grammar, then the rest, alternating
-between the two corpora.
+its grammar is open. Each unit proposes 200 candidates in a fixed order: sentences covering
+each new word (one for every word, then a second for every word, up to five), then
+sentences showing what the unit opens or practises, then the rest, alternating between the
+two corpora. For what a unit practises, sentences that became usable in an earlier unit
+and were never proposed may be used too. No sentence is a candidate in two units.
 
 **4. Judge** (the only step that is not a script). One agent pass per unit accepts or
 rejects each candidate and translates the accepted ones. See "Judging" below.
@@ -78,7 +82,7 @@ word still needs (three per word) or that a grammar point still needs (30, share
 the unit's points), then the rest in candidate order. The same step checks everything and
 writes `reports/status.md`.
 
-## The curriculum is in three files
+## The curriculum is in config/
 
 `config/outline.toml`: 16 chapters of 5 units. For each unit a `focus` (for people) and
 `opens`: the grammar features allowed from that unit on. Moving a feature to another unit
@@ -99,11 +103,11 @@ theme weight, candidates per unit.
 sentences and one or more tables of forms. The interface shows it behind the "Grammar"
 button on the unit page and during practice. Examples are not written in the file:
 `finalize` adds up to three short sentences of the unit that show the topic. The notes were
-written for this course; edit them freely, then run `python -m svenska finalize`.
+written for this course; edit them freely, then run `python3 -m svenska finalize`.
 
 `config/exclude.txt`: words never taught (classroom terms such as *verb*, *vokal*).
 
-After any edit: `python -m svenska course`, then read `build/reports/plan.md`.
+After any edit: `python3 -m svenska course`, then read `build/reports/plan.md`.
 A change that moves words between units changes the candidates; verdicts already given
 stay valid for the sentences they were given to, wherever those sentences end up.
 
@@ -164,7 +168,7 @@ With Claude Code, per unit:
 
     Use the judge agent on unit 1.
 
-The agent runs `python -m svenska todo 1` to list the candidates of the unit that have no
+The agent runs `python3 -m svenska todo 1` to list the candidates of the unit that have no
 verdict yet, appends one line for each to `verdicts/u01.jsonl`, runs `finalize`, and
 reports. One pass; no rounds. Spare candidates absorb the rejections. If a unit still ends
 below 100, it is reported and left: raise `candidates_per_unit`, or accept the shorter unit.
@@ -183,8 +187,9 @@ Open `docs/index.html` in a browser (double-click; no server needed).
 - **Outline.** The 16 chapters and 80 units, each with its topic, how many sentences it
   has, and your best result. A filled box "new grammar" marks a unit that opens grammar
   held back until then; an outlined box "grammar" marks a unit with a grammar note only.
-- **Unit page.** The unit's new words with their common forms, all its sentences with
-  translations, and the practice settings. Units that are not judged yet show their planned words.
+- **Unit page.** The practice settings, a "Grammar" button that opens the unit's grammar
+  note, and two lists that start closed: the unit's new words with their common forms, and
+  all its sentences with translations.
 - **Practice.** Five kinds of exercise, chosen on the unit page:
   type the Swedish sentence from its English; type the missing word (the unit's new word is
   left out of the sentence); build the Swedish sentence from tiles, where the extra tiles are
@@ -193,7 +198,8 @@ Open `docs/index.html` in a browser (double-click; no server needed).
   of the unit with the same English is accepted. A Swedish answer that is right except for
   å, ä, ö counts as correct but is shown in yellow, with the misspelled words highlighted
   in their correct spelling; the switch "Strict about å, ä, ö" turns that leniency off. A missed sentence comes back at the end of
-  the session, up to twice. The score counts first attempts. Results and the chosen
+  the session, up to twice. The score counts first attempts. The grammar note can be opened
+  during practice too. Results and the chosen
   settings are remembered in the browser.
 
 The page reads `course.js` in the same folder, which `finalize` rewrites every time, so it

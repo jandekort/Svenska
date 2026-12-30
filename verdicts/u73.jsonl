@@ -219,3 +219,15 @@
 {"id": "lb:8a4bb3d05-8a4338b21", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
 {"id": "lb:8aaa46e75-8af2af8fd", "verdict": "ok", "en": ["They must be able to appeal decisions.", "They have to be able to appeal decisions."]}
 {"id": "lb:8af66a24b-8a88c66a4", "verdict": "ok", "en": ["The politicians want to wait with the decision.", "The politicians want to hold off on the decision.", "The politicians want to delay the decision."]}
+{"id": "8s:f01a011", "verdict": "ok", "en": ["Several companies from China have been interested."]}
+{"id": "8s:f92727a", "verdict": "ok", "en": ["He thinks that they have made the wrong decision.", "He thinks they have taken the wrong decision.", "He thinks that they made the wrong decision."]}
+{"id": "8s:f978db0", "verdict": "reject", "reason": "needs context: specific news event, unclear who 'they' and 'he' are"}
+{"id": "8s:0315557", "verdict": "ok", "en": ["Now a court can change the decision."]}
+{"id": "8s:062ece4", "verdict": "ok", "en": ["Several parties think that the government's decision is good."]}
+{"id": "8s:0631231", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "lb:b16b69bca-b14f13703", "verdict": "ok", "en": ["Comforted by the decision, she walked carefully down the stairs again.", "Comforted by the decision, she went carefully down the stairs again."]}
+{"id": "8s:063586c", "verdict": "ok", "en": ["Adaam became interested in music early.", "Adaam got interested in music early."]}
+{"id": "lb:b1bab1036-b1c21fd10", "verdict": "ok", "en": ["Majsan and I curl up.", "Majsan and I are curling up.", "Majsan and I huddle up."]}
+{"id": "8s:064ff47", "verdict": "ok", "en": ["The schools complained about the decision from the authority.", "The schools complained about the decision from the agency."]}
+{"id": "8s:065b26a", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:10ed61e2-107b699f", "verdict": "ok", "en": ["Milo follows close behind.", "Milo is following close behind.", "Milo follows closely behind."]}

@@ -196,3 +196,5 @@
 {"id": "lb:b1aec871c-b1f0b69d5", "verdict": "ok", "en": ["Why have you not visited me?", "Why have you not greeted me?", "Why have you not said hello to me?"]}
 {"id": "8s:be8c78e", "verdict": "ok", "en": ["Several thousand people protested against the violence."]}
 {"id": "lb:b1cbb2f1e-b17dac7a1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10060d58-1016343d", "verdict": "ok", "en": ["We have a surprise!"]}
+{"id": "lb:107836fa-105d0cba", "verdict": "reject", "reason": "needs context: subordinate-clause fragment"}
