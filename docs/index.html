@@ -148,7 +148,7 @@
       <div id="ustart">
         <div class="row" style="margin-top:14px">
           <label>Questions <select id="count"><option>10</option><option selected>15</option><option>25</option><option value="9999">All</option></select></label>
-          <label>Order <select id="order"><option value="easy">Shortest first</option><option value="random">Random</option></select></label>
+          <label>Order <select id="order"><option value="new">Not yet learnt first</option><option value="easy">Shortest first</option><option value="random">Random</option></select></label>
         </div>
         <div class="row" style="margin-top:10px">
           <label><input type="checkbox" id="k5" checked> Type the Swedish</label>
@@ -286,20 +286,25 @@ function norm(s) {             // comparison form
 }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-let unitNo = 0, asked = 0, slips = 0;
+let unitNo = 0, asked = 0, slips = 0, shownAt = 0, known = new Set(), firstRight = [];
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function unit(no) { return window.COURSE && window.COURSE.units.find(u => u.unit === no); }
 
 // Results are remembered in this browser only.
 function results() { try { return JSON.parse(localStorage.getItem("svenska.results") || "{}"); } catch (e) { return {}; } }
-function remember(no, got, of) {
+// Per unit: how often it was practised, the last score, and the ids of the sentences learnt:
+// those answered correctly at the first attempt in any session.
+function remember(no, got, of, ids) {
   try {
-    const all = results(), old = all[no];
-    const pct = got / of;
-    all[no] = { runs: (old ? old.runs : 0) + 1, last: `${got}/${of}`, best: old && old.bestPct >= pct ? old.best : `${got}/${of}`, bestPct: old ? Math.max(old.bestPct, pct) : pct };
+    const all = results(), old = all[no] || {};
+    all[no] = { runs: (old.runs || 0) + 1, last: `${got} of ${of}`, learnt: [...new Set((old.learnt || []).concat(ids))] };
     localStorage.setItem("svenska.results", JSON.stringify(all));
   } catch (e) { /* storage unavailable: nothing is remembered */ }
+}
+function learntIn(u, res) {              // sentences of the unit that are learnt (ids of sentences no longer in the unit do not count)
+  const ids = new Set(((res || results())[u.unit] || {}).learnt || []);
+  return u.sentences.filter(x => ids.has(x.id)).length;
 }
 
 function wordSpan(x) {
@@ -335,7 +340,8 @@ function showOutline() {
     else if (u.grammar) left.appendChild(el("span", "chip g", "grammar"));
     const side = el("div", "side");
     side.appendChild(el("span", "count", n ? `${n} sentences` : "planned"));
-    if (res[u.unit]) side.appendChild(el("span", "best", "best " + res[u.unit].best));
+    const k = learntIn(u, res);
+    if (k) side.appendChild(el("span", "best", `${k} of ${n} learnt`));
     b.appendChild(left); b.appendChild(side);
     b.addEventListener("click", () => go("#unit=" + u.unit));
     chapter.sec.appendChild(b);
@@ -375,8 +381,9 @@ function showUnit(no) {
   if (u.opens.length) h.appendChild(el("span", "chip new", "new grammar"));
   else if (u.grammar) h.appendChild(el("span", "chip g", "grammar"));
   $("ugrammar").hidden = !u.grammar;
-  $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = Math.min(100, 100 * n / C.target) + "%";
-  $("ustate").textContent = n ? `${n} sentences` + (r ? ` · practised ${r.runs} time${r.runs === 1 ? "" : "s"}, last ${r.last}, best ${r.best}` : " · not practised yet")
+  const k = learntIn(u);
+  $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = (n ? 100 * k / n : 0) + "%";
+  $("ustate").textContent = n ? `${n} sentences` + (r ? ` · ${k} learnt · last session ${String(r.last).replace("/", " of ")}` : " · not practised yet")
                               : "The sentences of this unit have not been selected yet. Its words are planned:";
   $("ustart").hidden = !n;
   const w = $("uwords"); w.innerHTML = ""; u.words.forEach(x => w.appendChild(wordSpan(x)));
@@ -395,11 +402,14 @@ function startPractice(no) {
   const u = unit(no), ks = kinds();
   unitNo = no; sentences = u.sentences.map(s => Object.assign({ unit: no }, s));
   let pool = sentences.slice();
-  if ($("order").value === "easy") pool.sort((a, b) => words(a.sv).length - words(b.sv).length || String(a.id).localeCompare(String(b.id)));
+  const byLength = (a, b) => words(a.sv).length - words(b.sv).length || String(a.id).localeCompare(String(b.id));
+  known = new Set((results()[no] || {}).learnt || []);
+  if ($("order").value === "easy") pool.sort(byLength);
+  else if ($("order").value === "new") pool.sort((a, b) => known.has(a.id) - known.has(b.id) || byLength(a, b));
   else shuffle(pool);
   pool = pool.slice(0, Number($("count").value));
   queue = pool.map((r, i) => ({ r, kind: ks[i % ks.length], tries: 0 }));
-  asked = queue.length; pos = 0; right = 0; slips = 0; missed = []; flags = [];
+  asked = queue.length; pos = 0; right = 0; slips = 0; missed = []; flags = []; firstRight = [];
   $("where").textContent = `Unit ${no} · ${u.focus}`;
   $("pgrammar").hidden = !u.grammar;
   $("done").hidden = true; $("quiz").hidden = false;
@@ -489,14 +499,15 @@ function swedishFor(r) {
 function tile(text, from) {
   const b = document.createElement("button");
   b.className = "tile"; b.textContent = text; b.type = "button";
-  b.addEventListener("click", () => { if (checked) return; (b.parentElement.id === "bank" ? $("slot") : $("bank")).appendChild(b); });
+  b.addEventListener("click", () => { if (checked) return; (b.parentElement.id === "bank" ? $("slot") : $("bank")).appendChild(b); label(); });
   from.appendChild(b);
 }
 function show() {
   current = queue[pos]; checked = false;
   const { r, kind } = current, typed = TYPED.includes(kind);
   $("prog").style.width = (100 * pos / queue.length) + "%";
-  $("fb").hidden = true; $("go").textContent = "Check"; $("flag").disabled = false; $("flag").textContent = "Flag sentence"; $("flagbox").hidden = true; $("flagwhy").value = "";
+  shownAt = Date.now();
+  $("fb").hidden = true; $("flag").disabled = false; $("flag").textContent = "Flag sentence"; $("flagbox").hidden = true; $("flagwhy").value = "";
   $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false; fit();
   $("kind").textContent = KINDS[kind] + (current.tries ? " · once more" : "");
   current.gap = kind === "k4" ? gapOf(r) : null;
@@ -513,7 +524,14 @@ function show() {
     for (const w of shuffle(base.concat(distractors(r, lang, Math.min(8, Math.max(4, base.length + 1)))))) tile(w, $("bank"));
   } else { fit(); $("answer").focus(); }
   $("meta").textContent = `${pos + 1} of ${queue.length} · source: ${r.source || "corpus"}, sentence ${r.id}`;
+  label();
 }
+// What the answer is so far, and what the button will do with it: an empty answer may be
+// handed in, and then the button says so.
+function answer() {
+  return (TYPED.includes(current.kind) ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ")).trim();
+}
+function label() { if (!checked) $("go").textContent = answer() ? "Check" : "Show answer"; }
 // A Swedish answer that differs only in å, ä, ö (or é) is a letter slip: unless "strict" is on
 // it counts as correct, and the words concerned are shown with the right letters.
 function fold(s) { return norm(s).normalize("NFD").replace(/\p{M}/gu, ""); }
@@ -531,8 +549,7 @@ function marked(text, given) {            // text as a span, with the words that
 }
 function check() {
   const { r, kind } = current;
-  const given = (TYPED.includes(kind) ? $("answer").value : [...$("slot").children].map(b => b.textContent).join(" ")).trim();
-  if (!given) return;
+  const given = answer();
   const swedish = kind === "k4" || kind === "k5";
   const accepted = kind === "k4" ? [current.gap.word] : kind === "k2" || kind === "k5" ? swedishFor(r) : r.en;
   const exact = accepted.find(a => norm(a) === norm(given));
@@ -552,9 +569,9 @@ function check() {
     line.textContent = r.en.join("  /  ") + "   (" + r.sv + ")";
   }
   fb.appendChild(line);
-  if (state !== "good") fb.appendChild(el("span", "yours", "You wrote: " + given));
+  if (state !== "good" && given) fb.appendChild(el("span", "yours", "You wrote: " + given));
   if (state === "near") slips++;
-  if (ok && !current.tries) right++;
+  if (ok && !current.tries) { right++; firstRight.push(r.id); }
   if (!ok) {
     if (!current.tries) missed.push({ r, given });
     if (current.tries < 2) queue.push({ r, kind, tries: current.tries + 1 });   // it comes back at the end
@@ -563,6 +580,7 @@ function check() {
   if (!TYPED.includes(kind)) $("go").focus();
 }
 $("go").addEventListener("click", () => {
+  if (!checked && !answer() && Date.now() - shownAt < 500) return;      // a second Enter right after "Next" is a slip, not an empty answer
   if (!checked) return check();
   pos++;
   if (pos < queue.length) show(); else finish();
@@ -570,7 +588,7 @@ $("go").addEventListener("click", () => {
 for (const b of document.querySelectorAll("#chars button")) b.addEventListener("click", () => {
   const a = $("answer"); if (a.readOnly) return;
   const i = a.selectionStart ?? a.value.length, j = a.selectionEnd ?? i;
-  a.value = a.value.slice(0, i) + b.textContent + a.value.slice(j); a.focus(); a.setSelectionRange(i + 1, i + 1); fit();
+  a.value = a.value.slice(0, i) + b.textContent + a.value.slice(j); a.focus(); a.setSelectionRange(i + 1, i + 1); fit(); label();
 });
 // Enter checks, a second Enter continues. Focus stays in the field: moving it to the button
 // mid-keypress made the browser "click" the button again and skip the feedback.
@@ -579,7 +597,7 @@ for (const b of document.querySelectorAll("#chars button")) b.addEventListener("
 function fit() { const a = $("answer"); a.style.height = "auto"; a.style.height = (a.scrollHeight + 2) + "px"; }
 $("answer").addEventListener("input", () => {
   const a = $("answer"); if (/[\r\n]/.test(a.value)) a.value = a.value.replace(/\s*[\r\n]+\s*/g, " ");
-  fit();
+  fit(); label();
 });
 // On a phone, a box that is still selected when you come back from another app does not bring
 // the keyboard back when tapped. Deselecting it on leaving makes the next tap a fresh one.
@@ -598,16 +616,18 @@ function saveFlag() {
 $("flagsave").addEventListener("click", saveFlag);
 $("flagwhy").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); saveFlag(); } });
 function finish() {
-  remember(unitNo, right, asked);
+  const fresh = firstRight.filter(id => !known.has(id)).length;
+  remember(unitNo, right, asked, firstRight);
+  const u = unit(unitNo);
   $("quiz").hidden = true; $("done").hidden = false;
   $("score").textContent = `${right} of ${asked} right at the first attempt`;
-  $("summary").textContent = [slips ? `${slips} answer${slips === 1 ? "" : "s"} had letter slips (å, ä, ö).` : "",
+  $("summary").textContent = [`${fresh} newly learnt; ${learntIn(u)} of ${u.sentences.length} learnt in this unit.`, slips ? `${slips} answer${slips === 1 ? "" : "s"} had letter slips (å, ä, ö).` : "",
                               flags.length ? `${flags.length} sentence${flags.length === 1 ? "" : "s"} flagged.` : ""].filter(Boolean).join(" ");
   const box = $("missed"); box.innerHTML = "";
   if (missed.length) {
     const t = el("table");
     t.innerHTML = "<tr><th>Swedish</th><th>English</th><th>You wrote</th></tr>";
-    for (const m of missed) { const tr = el("tr"); for (const v of [m.r.sv, m.r.en[0], m.given]) tr.appendChild(el("td", "", v)); t.appendChild(tr); }
+    for (const m of missed) { const tr = el("tr"); for (const v of [m.r.sv, m.r.en[0], m.given || "(no answer)"]) tr.appendChild(el("td", "", v)); t.appendChild(tr); }
     box.appendChild(t);
   }
   $("dl").hidden = $("dlnote").hidden = !flags.length;
@@ -629,9 +649,10 @@ const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "strict", "count", "order"];
 try {
   const saved = JSON.parse(localStorage.getItem("svenska.settings") || "{}");
   for (const id of SETTINGS) if (id in saved) { if ($(id).type === "checkbox") $(id).checked = saved[id]; else $(id).value = saved[id]; }
+  if (!saved.v) $("order").value = "new";            // settings saved before "Not yet learnt first" existed
 } catch (e) { /* defaults */ }
 for (const id of SETTINGS) $(id).addEventListener("change", () => {
-  try { localStorage.setItem("svenska.settings", JSON.stringify(Object.fromEntries(SETTINGS.map(x => [x, $(x).type === "checkbox" ? $(x).checked : $(x).value])))); } catch (e) { /* not remembered */ }
+  try { localStorage.setItem("svenska.settings", JSON.stringify(Object.assign({ v: 2 }, Object.fromEntries(SETTINGS.map(x => [x, $(x).type === "checkbox" ? $(x).checked : $(x).value]))))); } catch (e) { /* not remembered */ }
 });
 window.addEventListener("popstate", route);
 window.addEventListener("hashchange", route);

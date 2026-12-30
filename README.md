@@ -185,7 +185,7 @@ To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/huma
 Open `docs/index.html` in a browser (double-click; no server needed).
 
 - **Outline.** The 16 chapters and 80 units, each with its topic, how many sentences it
-  has, and your best result. A filled box "new grammar" marks a unit that opens grammar
+  has, and how many of them you have learnt. A filled box "new grammar" marks a unit that opens grammar
   held back until then; an outlined box "grammar" marks a unit with a grammar note only.
 - **Unit page.** The practice settings, a "Grammar" button that opens the unit's grammar
   note, and two lists that start closed: the unit's new words with their common forms, and
@@ -198,7 +198,10 @@ Open `docs/index.html` in a browser (double-click; no server needed).
   of the unit with the same English is accepted. A Swedish answer that is right except for
   å, ä, ö counts as correct but is shown in yellow, with the misspelled words highlighted
   in their correct spelling; the switch "Strict about å, ä, ö" turns that leniency off. A missed sentence comes back at the end of
-  the session, up to twice. The score counts first attempts. The grammar note can be opened
+  the session, up to twice. The score counts first attempts. An empty answer may be handed
+  in ("Show answer"); it counts as a miss. A sentence answered correctly at the first attempt
+  counts as learnt; the unit page and the outline show how many of a unit's sentences are
+  learnt, and the order "Not yet learnt first" (the default) asks the others first. The grammar note can be opened
   during practice too. Results and the chosen
   settings are remembered in the browser.
 
