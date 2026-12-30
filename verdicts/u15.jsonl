@@ -128,3 +128,67 @@
 {"id": "8s:96be00c", "verdict": "ok", "en": ["There may be a war.", "There could be a war.", "There can be war."]}
 {"id": "lb:b10255016-b18fdc098", "verdict": "ok", "en": ["I must write to Annika.", "I have to write to Annika."]}
 {"id": "lb:b10a01c11-b188c7a30", "verdict": "ok", "en": ["Do you have any water left?", "Have you got any water left?"]}
+{"id": "8s:f947090", "verdict": "ok", "en": ["They agree.", "They are in agreement."]}
+{"id": "8s:168ffa7", "verdict": "reject", "reason": "needs context: unclear \"ett av dem\""}
+{"id": "8s:96d5ba5", "verdict": "ok", "en": ["They are siblings."]}
+{"id": "8s:0325abd", "verdict": "ok", "en": ["Many police officers work at the school.", "Many police officers are working at the school.", "Many policemen work at the school."]}
+{"id": "8s:a4826c1", "verdict": "ok", "en": ["Not everyone agrees.", "Not everyone is in agreement.", "Not all agree."]}
+{"id": "8s:0a8304e", "verdict": "reject", "reason": "needs context: unclear \"ett av dem\""}
+{"id": "8s:f9183c0", "verdict": "ok", "en": ["They become like siblings.", "They are becoming like siblings."]}
+{"id": "lb:15adb0ac-152220b5", "verdict": "reject", "reason": "fragment without a main verb"}
+{"id": "lb:8ae3bd681-8a7d156fa", "verdict": "ok", "en": ["How long can I get student aid?", "How long can I receive student aid?", "How long can I get student finance?"]}
+{"id": "8s:0a456cf", "verdict": "ok", "en": ["They are trying to solve the crisis.", "They try to solve the crisis."]}
+{"id": "lb:103f331e-10aff21c", "verdict": "ok", "en": ["I am just going to show that I can start a car.", "I will just show that I can start a car."]}
+{"id": "lb:325ae57ab-32c339ccd", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:0aae35c", "verdict": "reject", "reason": "needs context: unclear \"ett\""}
+{"id": "8s:f01a4b6", "verdict": "reject", "reason": "specific news person, political"}
+{"id": "lb:3282efd58-3267cb54b", "verdict": "ok", "en": ["It feels absolutely wonderful.", "It feels completely wonderful."]}
+{"id": "lb:320f03e28-32c0bae6a", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:f9818c8", "verdict": "reject", "reason": "grammar: comparative (fler)"}
+{"id": "8s:8504228", "verdict": "ok", "en": ["Teams from eight countries are taking part.", "Teams from eight countries take part.", "Teams from eight countries are participating."]}
+{"id": "8s:856b9cd", "verdict": "reject", "reason": "awkward, not something to imitate"}
+{"id": "8s:db142ba", "verdict": "ok", "en": ["They have an especially hard time.", "They have it especially hard.", "They have it extra hard."]}
+{"id": "8s:069769a", "verdict": "ok", "en": ["She has a daughter who is two years old.", "She has a daughter who is two."]}
+{"id": "lb:8ab4f9e6a-8af9bb316", "verdict": "reject", "reason": "brand name, needs context"}
+{"id": "8s:7b4d101", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:47ff87e", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:4ccda3c", "verdict": "reject", "reason": "needs context: unclear \"ett till\""}
+{"id": "8s:0373e99", "verdict": "ok", "en": ["The storm will continue for several days.", "The storm is going to continue for several days.", "The bad weather will continue for several days."]}
+{"id": "8s:cc92341", "verdict": "reject", "reason": "needs context: unclear \"där\" and \"han\""}
+{"id": "8s:7b6d39b", "verdict": "ok", "en": ["They wake up when spring comes.", "They wake when spring comes."]}
+{"id": "8s:7b1cb4b", "verdict": "reject", "reason": "specific place a learner cannot place"}
+{"id": "8s:f9405bf", "verdict": "reject", "reason": "ambiguous without context (får: may or must)"}
+{"id": "lb:b19c4bf3b-b1f1e8efe", "verdict": "ok", "en": ["Does it bother you that I am here?", "Does it disturb you that I am here?"]}
+{"id": "lb:8a0b4190d-8a2f298d1", "verdict": "ok", "en": ["How much may I earn when I have student aid?", "How much am I allowed to earn when I have student aid?", "How much can I earn when I have student aid?"]}
+{"id": "8s:1695e0e", "verdict": "ok", "en": ["How do you want to solve the problem?"]}
+{"id": "8s:130a730", "verdict": "reject", "reason": "needs context: which break"}
+{"id": "8s:a4512d9", "verdict": "ok", "en": ["The crisis is about the economy."]}
+{"id": "8s:cc1aa6b", "verdict": "ok", "en": ["Maybe they are starting to agree.", "Perhaps they are starting to agree.", "Maybe they are beginning to agree."]}
+{"id": "8s:7bf4218", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:1046a5e4-10fb20ed", "verdict": "reject", "reason": "fragment without a main clause"}
+{"id": "8s:85de993", "verdict": "ok", "en": ["Anna Bennich works as a psychologist."]}
+{"id": "8s:03c9315", "verdict": "reject", "reason": "needs context: same problems as what"}
+{"id": "8s:47a616a", "verdict": "reject", "reason": "needs context: headline-like, news event"}
+{"id": "lb:2a411a7c-2a7c021a", "verdict": "ok", "en": ["When Johan wakes up the next morning, he is just completely normal.", "When Johan wakes up the next morning, he is just completely ordinary."]}
+{"id": "8s:166c95b", "verdict": "ok", "en": ["It feels really big.", "It feels really great."]}
+{"id": "8s:7eb46ba", "verdict": "ok", "en": ["Many journalists work there.", "Many journalists are working there."]}
+{"id": "8s:9619cdd", "verdict": "ok", "en": ["They cannot sleep.", "They are not able to sleep."]}
+{"id": "8s:9687058", "verdict": "ok", "en": ["They plan to sleep there.", "They are planning to sleep there.", "They intend to sleep there."]}
+{"id": "8s:9690ef8", "verdict": "reject", "reason": "grammar: plural adjective in -a (rädda), unit 16"}
+{"id": "lb:10079067-105e482c", "verdict": "ok", "en": ["I am actually a little afraid.", "I am actually a little scared.", "I am actually a bit afraid."]}
+{"id": "8s:be8da70", "verdict": "reject", "reason": "needs context: news, which economy"}
+{"id": "8s:c401ded", "verdict": "ok", "en": ["He works as a journalist.", "He is working as a journalist."]}
+{"id": "lb:b14be9f65-b1575e638", "verdict": "ok", "en": ["Can you not sleep, Tess?", "Are you not able to sleep, Tess?"]}
+{"id": "lb:b1999a285-b17f10662", "verdict": "ok", "en": ["It must be absolutely wonderful!", "It must be completely wonderful!"]}
+{"id": "lb:b1d775cea-b1fee808a", "verdict": "ok", "en": ["How does it feel for you?", "How does it feel to you?"]}
+{"id": "8s:f9ba4da", "verdict": "ok", "en": ["We humans must sleep.", "We humans have to sleep.", "We people must sleep."]}
+{"id": "8s:03236a0", "verdict": "reject", "reason": "specific news person, unclear \"där\""}
+{"id": "lb:2a463050-2a252a1a", "verdict": "ok", "en": ["Now he is going in to eat.", "Now he is going inside to eat."]}
+{"id": "8s:03fd677", "verdict": "ok", "en": ["They have trouble sleeping.", "They have difficulty sleeping.", "They find it hard to sleep."]}
+{"id": "lb:2aa38a5a-2a5ad3fb", "verdict": "ok", "en": ["How do you think it feels?"]}
+{"id": "lb:2ab4bf8a-2a84c369", "verdict": "ok", "en": ["We eat when we come home.", "We eat when we get home.", "We will eat when we get home."]}
+{"id": "8s:0aa41a8", "verdict": "ok", "en": ["Why can I not sleep?"]}
+{"id": "lb:32ec26c3f-32e6b05fd", "verdict": "ok", "en": ["You can only eat and sleep.", "One can only eat and sleep."]}
+{"id": "8s:0aa9cd2", "verdict": "ok", "en": ["We have nothing to eat.", "We do not have anything to eat."]}
+{"id": "lb:8ae106937-8a1af6915", "verdict": "ok", "en": ["Do you need help eating?", "Do you need help with eating?", "Do you need help to eat?"]}
+{"id": "lb:b15587705-b168b55c5", "verdict": "ok", "en": ["May I sleep over at your place?", "Can I sleep over at your place?", "May I stay over at your place?"]}

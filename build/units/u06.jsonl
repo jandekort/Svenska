@@ -6,9 +6,11 @@
 {"id": "8s:0310f05", "unit": 6, "sv": "Han mår bra igen.", "en": ["He is feeling well again.", "He feels well again.", "He is well again."], "source": "8 Sidor", "targets": ["bra/x", "igen/x", "må/vb"]}
 {"id": "8s:0609a88", "unit": 6, "sv": "Jag blir glad.", "en": ["I become happy.", "I get happy.", "I am getting happy."], "source": "8 Sidor", "targets": ["glad/av"]}
 {"id": "8s:06ea66f", "unit": 6, "sv": "Hon är ledsen.", "en": ["She is sad."], "source": "8 Sidor", "targets": ["ledsen/av"]}
+{"id": "lb:1038ddd4-1000cdf1", "unit": 6, "sv": "Vi följer efter.", "en": ["We follow.", "We are following.", "We follow behind."], "source": "LäSBarT", "targets": ["efter/x"]}
 {"id": "8s:7e57a0f", "unit": 6, "sv": "Tiden stannar inte.", "en": ["Time does not stop.", "The time does not stop."], "source": "8 Sidor", "targets": ["def", "tid/nn"]}
 {"id": "lb:109e71c4-10f0829b", "unit": 6, "sv": "Pratar ni aldrig?", "en": ["Do you never talk?", "Do you never speak?"], "source": "LäSBarT", "targets": ["aldrig/x", "prata/vb"]}
 {"id": "8s:03f6fac", "unit": 6, "sv": "Det gillar jag.", "en": ["I like that.", "I like it."], "source": "8 Sidor", "targets": ["gilla/vb"]}
+{"id": "lb:32820873b-324275f5d", "unit": 6, "sv": "Ingen vet hur länge.", "en": ["No one knows how long.", "Nobody knows how long."], "source": "LäSBarT", "targets": ["länge/x"]}
 {"id": "8s:0ab7ed9", "unit": 6, "sv": "Vi behöver varandra.", "en": ["We need each other.", "We need one another."], "source": "8 Sidor", "targets": ["varandra/x"]}
 {"id": "lb:10523470-109ed78b", "unit": 6, "sv": "Det är fint.", "en": ["It is nice.", "It is beautiful.", "It is fine."], "source": "LäSBarT", "targets": ["fin/av"]}
 {"id": "lb:2af2deae-2aeccdf2", "unit": 6, "sv": "Jag kommer snart.", "en": ["I am coming soon.", "I will come soon.", "I will be there soon."], "source": "LäSBarT", "targets": ["snart/x"]}
@@ -57,6 +59,8 @@
 {"id": "lb:2a720e95-2a68e3a2", "unit": 6, "sv": "Under tiden går tiden.", "en": ["Meanwhile, time passes.", "In the meantime, time passes.", "Meanwhile, time goes by."], "source": "LäSBarT", "targets": ["def", "tid/nn"]}
 {"id": "lb:2a48c59c-2a685c5e", "unit": 6, "sv": "Du behöver aldrig komma!", "en": ["You never need to come!", "You never have to come!"], "source": "LäSBarT", "targets": ["aldrig/x"]}
 {"id": "8s:1326924", "unit": 6, "sv": "Det gillar många.", "en": ["Many like that.", "Many people like that.", "Many people like it."], "source": "8 Sidor", "targets": ["gilla/vb"]}
+{"id": "lb:b148f1834-b1947c527", "unit": 6, "sv": "Vi får prata sen.", "en": ["We can talk later.", "We will have to talk later.", "We may talk later."], "source": "LäSBarT", "targets": ["prata/vb", "sen/x"]}
+{"id": "lb:2a8bcd40-2aebd954", "unit": 6, "sv": "De ser länge på varandra.", "en": ["They look at each other for a long time.", "They are looking at each other for a long time."], "source": "LäSBarT", "targets": ["länge/x", "varandra/x"]}
 {"id": "lb:b14147b1a-b15d203ed", "unit": 6, "sv": "Han är snart här!", "en": ["He is here soon!", "He will be here soon!"], "source": "LäSBarT", "targets": ["snart/x"]}
 {"id": "lb:2a77eb1d-2a3d7ea1", "unit": 6, "sv": "Vad snäll du är!", "en": ["How kind you are!", "How nice you are!"], "source": "LäSBarT", "targets": ["snäll/av"]}
 {"id": "lb:155edb00-1539c9a9", "unit": 6, "sv": "Jag är ensam hemma.", "en": ["I am home alone.", "I am alone at home."], "source": "LäSBarT", "targets": ["ensam/av"]}
@@ -65,13 +69,12 @@
 {"id": "8s:f9f2c06", "unit": 6, "sv": "Annan vård får vänta.", "en": ["Other care has to wait.", "Other care will have to wait."], "source": "8 Sidor", "targets": ["vård/nn"]}
 {"id": "lb:b1dae1a39-b1cc7448e", "unit": 6, "sv": "Jag ska tala med Eva.", "en": ["I will speak with Eva.", "I am going to talk to Eva.", "I will talk to Eva."], "source": "LäSBarT", "targets": ["tala/vb"]}
 {"id": "8s:1331b69", "unit": 6, "sv": "Det är dags att sluta.", "en": ["It is time to stop.", "It is time to quit."], "source": "8 Sidor", "targets": ["dag/nn"]}
-{"id": "8s:163b421", "unit": 6, "sv": "Det förstår jag.", "en": ["I understand that.", "I understand it."], "source": "8 Sidor", "targets": ["förstå/vb"]}
-{"id": "lb:2a8bb304-2a669feb", "unit": 6, "sv": "Hon låter glad.", "en": ["She sounds happy.", "She sounds glad."], "source": "LäSBarT", "targets": ["glad/av"]}
-{"id": "8s:13801ca", "unit": 6, "sv": "Han är ledsen.", "en": ["He is sad."], "source": "8 Sidor", "targets": ["ledsen/av"]}
+{"id": "lb:2afa4f9e-2affa5bd", "unit": 6, "sv": "Hon känner igen det.", "en": ["She recognizes it.", "She recognises it.", "She recognizes that.", "She recognises that."], "source": "LäSBarT", "targets": ["igen/x", "känna/vb"]}
 {"id": "lb:2ac669be-2a1a1502", "unit": 6, "sv": "Love tänker efter.", "en": ["Love thinks it over.", "Love thinks about it.", "Love reflects."], "source": "LäSBarT", "targets": ["efter/x"]}
+{"id": "lb:b15b4fe06-b16a62a57", "unit": 6, "sv": "Sen får vi prata.", "en": ["Then we can talk.", "Later we can talk.", "Then we will have to talk.", "We can talk later."], "source": "LäSBarT", "targets": ["prata/vb", "sen/x"]}
 {"id": "lb:10098e1a-10aaefa2", "unit": 6, "sv": "Nadina och Tessa känner ju varandra.", "en": ["Nadina and Tessa know each other, after all.", "Nadina and Tessa do know each other.", "Nadina and Tessa know each other, you know."], "source": "LäSBarT", "targets": ["känna/vb", "varandra/x"]}
-{"id": "lb:2a760094-2acbd0a1", "unit": 6, "sv": "Allan förstår ingenting.", "en": ["Allan understands nothing.", "Allan does not understand anything."], "source": "LäSBarT", "targets": ["förstå/vb"]}
-{"id": "8s:3e0ab83", "unit": 6, "sv": "Andra är ledsna.", "en": ["Others are sad."], "source": "8 Sidor", "targets": ["ledsen/av"]}
+{"id": "lb:2a5844ca-2a6d3f4e", "unit": 6, "sv": "Inez vet vad det betyder.", "en": ["Inez knows what it means.", "Inez knows what that means."], "source": "LäSBarT", "targets": ["betyda/vb"]}
+{"id": "lb:10e6f261-10b519e7", "unit": 6, "sv": "Vi vet inte vad det betyder.", "en": ["We do not know what it means.", "We do not know what that means."], "source": "LäSBarT", "targets": ["betyda/vb"]}
 {"id": "8s:46592ea", "unit": 6, "sv": "Landet är Bosnien.", "en": ["The country is Bosnia."], "source": "8 Sidor", "targets": ["def"]}
 {"id": "lb:8a797af09-8a0b2e20a", "unit": 6, "sv": "Platsen heter Clab.", "en": ["The place is called Clab.", "The place is named Clab."], "source": "LäSBarT", "targets": ["def"]}
 {"id": "8s:c43ef8b", "unit": 6, "sv": "Hjälpen är för dålig.", "en": ["The help is too poor.", "The help is too bad."], "source": "8 Sidor", "targets": ["def"]}
@@ -95,6 +98,3 @@
 {"id": "8s:dbceb5f", "unit": 6, "sv": "Hon kommer från landet Belarus.", "en": ["She comes from the country Belarus.", "She comes from the country of Belarus."], "source": "8 Sidor", "targets": ["def", "från/x"]}
 {"id": "lb:b17c47508-b12206097", "unit": 6, "sv": "Du är ju aldrig hemma nu för tiden.", "en": ["You are never at home these days, after all.", "You are never home these days, you know.", "You are never at home nowadays, after all."], "source": "LäSBarT", "targets": ["aldrig/x", "def", "tid/nn"]}
 {"id": "lb:2a0d0405-2a62b539", "unit": 6, "sv": "Varför är du aldrig med Filippa nu för tiden?", "en": ["Why are you never with Filippa these days?", "Why are you never with Filippa nowadays?"], "source": "LäSBarT", "targets": ["aldrig/x", "def", "tid/nn"]}
-{"id": "lb:2ac3428a-2a0f84db", "unit": 6, "sv": "Du brukar ju tycka om att vara på landet.", "en": ["You usually like being in the countryside, after all.", "You usually like to be in the countryside, you know.", "You usually like being in the country, after all."], "source": "LäSBarT", "targets": ["def"]}
-{"id": "lb:328fde648-32fc8e3f3", "unit": 6, "sv": "De är kvar på sjukhuset för att få vård.", "en": ["They are still at the hospital to get care.", "They are still in the hospital to get care.", "They remain in the hospital to receive care."], "source": "LäSBarT", "targets": ["def", "vård/nn"]}
-{"id": "8s:0adaf9d", "unit": 6, "sv": "Nu kan landet inte göra det.", "en": ["Now the country cannot do that.", "Now the country cannot do it.", "The country cannot do that now."], "source": "8 Sidor", "targets": ["def"]}

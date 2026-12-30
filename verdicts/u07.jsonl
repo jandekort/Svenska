@@ -128,3 +128,80 @@
 {"id": "lb:10210643-10782bf9", "verdict": "ok", "en": ["Lisa helps me up.", "Lisa is helping me up."]}
 {"id": "8s:13bf564", "verdict": "ok", "en": ["Many will watch.", "Many are going to watch.", "Many people will watch."]}
 {"id": "lb:1027a929-1007210a", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:13ace11", "verdict": "ok", "en": ["I am just as in love now.", "I am equally in love now."]}
+{"id": "lb:10b7f73d-1057ad48", "verdict": "ok", "en": ["Time goes fast.", "Time goes quickly.", "Time passes quickly.", "Time passes fast."]}
+{"id": "8s:8518737", "verdict": "ok", "en": ["It is already happening now.", "It already happens now.", "That is already happening now."]}
+{"id": "8s:7b8a71f", "verdict": "ok", "en": ["It will be as usual.", "It is going to be as usual.", "It will be like usual."]}
+{"id": "8s:c4dafd4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f087e64", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4c0846f", "verdict": "ok", "en": ["On Monday Sweden meets Croatia.", "On Monday Sweden is meeting Croatia.", "On Monday Sweden faces Croatia.", "On Monday Sweden plays Croatia."]}
+{"id": "8s:1642bd6", "verdict": "ok", "en": ["It is not okay.", "That is not okay.", "It is not OK."]}
+{"id": "lb:2a65025d-2a984503", "verdict": "ok", "en": ["It goes fast.", "It is going fast.", "It goes quickly."]}
+{"id": "lb:b1d3bac20-b1f77cf0c", "verdict": "reject", "reason": "idiom, no plain translation"}
+{"id": "lb:b166c5fbc-b1bd39051", "verdict": "ok", "en": ["Soon it is too late.", "Soon it will be too late."]}
+{"id": "8s:3e89546", "verdict": "ok", "en": ["Sweden meets Switzerland on Saturday.", "Sweden is meeting Switzerland on Saturday.", "Sweden faces Switzerland on Saturday.", "Sweden plays Switzerland on Saturday."]}
+{"id": "8s:dbc3bd4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:ccf17af", "verdict": "ok", "en": ["Sweden meets Canada on Monday.", "Sweden is meeting Canada on Monday.", "Sweden faces Canada on Monday.", "Sweden plays Canada on Monday."]}
+{"id": "8s:be4a7f9", "verdict": "ok", "en": ["One can understand that.", "You can understand that.", "That is understandable."]}
+{"id": "8s:16369fc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96a397d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:155802a7-15b63e1c", "verdict": "ok", "en": ["We stick together, you know that.", "We are sticking together, you know that."]}
+{"id": "lb:10441b81-10669e55", "verdict": "ok", "en": ["It can actually happen.", "That can actually happen."]}
+{"id": "lb:151f5bfb-1546b434", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a960390-2a339c87", "verdict": "ok", "en": ["He does it at once.", "He does it right away.", "He does it immediately.", "He is doing it at once."]}
+{"id": "8s:0aac64d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f0fe076", "verdict": "ok", "en": ["They are not allowed to drive a car either.", "They may not drive a car either.", "They are not allowed to drive either."]}
+{"id": "8s:7e5a5e6", "verdict": "ok", "en": ["Much is as usual again.", "A lot is as usual again."]}
+{"id": "lb:2ab8436a-2ad93676", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "lb:10b78239-10794b06", "verdict": "ok", "en": ["I still miss him."]}
+{"id": "8s:7e161eb", "verdict": "ok", "en": ["Sometimes I think so.", "Sometimes I believe so.", "Sometimes I think that."]}
+{"id": "lb:32558e8b2-323450e95", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4793f3", "verdict": "ok", "en": ["It is already going badly for them.", "Things are already going badly for them."]}
+{"id": "lb:2a8ce260-2a39854d", "verdict": "reject", "reason": "fragment or reporting clause"}
+{"id": "8s:857027d", "verdict": "ok", "en": ["It is on Friday."]}
+{"id": "8s:47c6636", "verdict": "reject", "reason": "not to imitate: awkward word order; news event"}
+{"id": "8s:f92ec43", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:2aff66db-2abb54bb", "verdict": "ok", "en": ["The guy looks at Inez.", "The guy is looking at Inez.", "The boy looks at Inez."]}
+{"id": "8s:cc5b24d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03206d1", "verdict": "ok", "en": ["We are as good as Germany.", "We are just as good as Germany."]}
+{"id": "lb:1014320c-108425a9", "verdict": "ok", "en": ["Lisa is also sad, but I do not understand why.", "Lisa is sad too, but I do not understand why."]}
+{"id": "lb:2a9c62a4-2a63a1d0", "verdict": "ok", "en": ["How can you be together with him?", "How can you be going out with him?", "How can you be with him?"]}
+{"id": "lb:b14a96c95-b1f6039ae", "verdict": "ok", "en": ["It is actually going really well.", "It actually goes really well.", "It is actually going very well."]}
+{"id": "lb:15c5a771-1583db26", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "lb:2a1bb0be-2a84c409", "verdict": "ok", "en": ["It goes so fast.", "It is going so fast.", "It goes so quickly."]}
+{"id": "lb:b18e5b282-b17aba2cc", "verdict": "ok", "en": ["We have to leave at once!", "We must leave at once!", "We have to leave right away!", "We have to go at once!"]}
+{"id": "8s:4c9a5d6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a44d38d-2a46a55e", "verdict": "ok", "en": ["Love does not like Marie-Louise either."]}
+{"id": "lb:2a6b80bd-2a8b0be8", "verdict": "reject", "reason": "Swedish error: headline merged with sentence"}
+{"id": "8s:72a8f4f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7b13df0", "verdict": "ok", "en": ["He talks with them.", "He is talking with them.", "He talks to them.", "He is talking to them."]}
+{"id": "8s:7b46214", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ba46fe", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bf03b9", "verdict": "ok", "en": ["Many recognize her.", "Many recognise her.", "Many people recognize her.", "Many people recognise her."]}
+{"id": "8s:7e021ad", "verdict": "ok", "en": ["Who will help them?", "Who is going to help them?", "Who should help them?"]}
+{"id": "lb:10406ff8-10df9eaa", "verdict": "ok", "en": ["Everyone looks at them.", "Everyone is looking at them.", "Everybody looks at them.", "Everybody is looking at them."]}
+{"id": "lb:10423df8-1088beb1", "verdict": "ok", "en": ["I cannot manage it.", "I cannot do it.", "I cannot handle it."]}
+{"id": "lb:10483ce2-1000a336", "verdict": "ok", "en": ["Now we have him!", "We have him now!"]}
+{"id": "8s:9683e3e", "verdict": "ok", "en": ["Many talk about her.", "Many are talking about her.", "Many people talk about her.", "Many people are talking about her."]}
+{"id": "lb:1052dda8-10643c25", "verdict": "ok", "en": ["Are you coming to look?", "Will you come and look?", "Are you coming to watch?"]}
+{"id": "8s:969f59a", "verdict": "ok", "en": ["Many still like them.", "Many people still like them."]}
+{"id": "lb:107048ac-10a33757", "verdict": "ok", "en": ["I look and look.", "I am looking and looking.", "I watch and watch."]}
+{"id": "lb:1075fafd-10509f6e", "verdict": "ok", "en": ["They look at me.", "They are looking at me."]}
+{"id": "lb:1082eaad-10d81adf", "verdict": "ok", "en": ["I look at Jenny.", "I am looking at Jenny."]}
+{"id": "lb:108cec8a-10558a82", "verdict": "ok", "en": ["She does not understand me."]}
+{"id": "lb:109270ff-10cf8050", "verdict": "ok", "en": ["Everyone looks at me.", "Everyone is looking at me.", "Everybody looks at me.", "Everybody is looking at me."]}
+{"id": "lb:10a05221-10b0f160", "verdict": "ok", "en": ["Do you know him well?"]}
+{"id": "lb:10a6318a-1041ba9a", "verdict": "ok", "en": ["Milo recognizes them.", "Milo recognises them."]}
+{"id": "lb:10a7247d-10ddfdc2", "verdict": "ok", "en": ["We look at each other.", "We are looking at each other.", "We look at one another."]}
+{"id": "lb:10afe889-105f51a3", "verdict": "ok", "en": ["We are just going to look.", "We will just look.", "We are only going to look.", "We are just going to watch."]}
+{"id": "8s:f050575", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10b7a14b-10867e8d", "verdict": "ok", "en": ["She looks at me.", "She is looking at me."]}
+{"id": "lb:10cf12d2-10006174", "verdict": "ok", "en": ["Everyone looks at us.", "Everyone is looking at us.", "Everybody looks at us.", "Everybody is looking at us."]}
+{"id": "lb:10d1b791-10f900eb", "verdict": "ok", "en": ["We look and look.", "We are looking and looking.", "We watch and watch."]}
+{"id": "8s:f9a8195", "verdict": "ok", "en": ["Many come and look.", "Many people come and look.", "Many come and watch.", "Many people come and watch."]}
+{"id": "lb:10e8fb15-10c4cd76", "verdict": "ok", "en": ["Maja sees him first."]}
+{"id": "8s:f9fd3e6", "verdict": "ok", "en": ["They make me happy.", "They make me glad."]}
+{"id": "lb:15ae2d35-15cf1c91", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:0375541", "verdict": "ok", "en": ["Everyone should be able to understand them.", "Everyone must be able to understand them.", "Everybody should be able to understand them."]}
+{"id": "lb:2a0304cd-2a9544b6", "verdict": "reject", "reason": "not to imitate: colloquial spelling (dom/mej/dej/sej)"}
+{"id": "8s:06366e6", "verdict": "reject", "reason": "needs context"}

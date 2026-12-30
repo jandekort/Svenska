@@ -128,3 +128,74 @@
 {"id": "lb:b1f97b1dc-b17abe03c", "verdict": "ok", "en": ["Are you not angry with me?", "Are you not angry at me?", "Are you not mad at me?"]}
 {"id": "8s:c4d83fb", "verdict": "ok", "en": ["Some are angry too.", "Some are also angry.", "Some people are angry too."]}
 {"id": "8s:cc0ccf7", "verdict": "ok", "en": ["It can be exciting.", "It could get exciting.", "It may be exciting."]}
+{"id": "8s:13ab457", "verdict": "ok", "en": ["There is a lot to do before Christmas.", "There is much to do before Christmas."]}
+{"id": "lb:2a9570fd-2ae8dac9", "verdict": "ok", "en": ["She does that every morning.", "She does it every morning."]}
+{"id": "8s:f959ceb", "verdict": "reject", "reason": "needs context: unclear 'den', unknown title"}
+{"id": "lb:106c1b39-1058327f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:85b25fe", "verdict": "ok", "en": ["It is possible to play alone or together with others.", "You can play alone or together with others."]}
+{"id": "8s:7b697a5", "verdict": "ok", "en": ["They do not see Sam as a real person.", "They do not see Sam as a real human being."]}
+{"id": "8s:a45610f", "verdict": "ok", "en": ["It is as good as usual.", "It is just as good as usual."]}
+{"id": "lb:b15bec9e8-b1b4e060a", "verdict": "ok", "en": ["The girl stops and looks at me."]}
+{"id": "8s:db003dc", "verdict": "ok", "en": ["Now winter is here.", "Winter is here now.", "Now the winter is here."]}
+{"id": "8s:88e97c0", "verdict": "ok", "en": ["It is far too little.", "That is far too little.", "It is much too little."]}
+{"id": "lb:159715e5-15b214f9", "verdict": "reject", "reason": "needs context: unclear 'det', answer to an unseen question"}
+{"id": "lb:b1603867c-b139e8791", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'; unclear 'där'"}
+{"id": "lb:b1fd8d194-b154ce02c", "verdict": "ok", "en": ["She has so many others to choose from.", "She has so many others to choose between."]}
+{"id": "8s:46dd321", "verdict": "ok", "en": ["All three are from Austria.", "All three come from Austria."]}
+{"id": "8s:3e517d6", "verdict": "reject", "reason": "needs context: news-specific, unclear 'det'"}
+{"id": "8s:7e020fb", "verdict": "ok", "en": ["Now they get to meet again.", "Now they are allowed to meet again.", "Now they may meet again."]}
+{"id": "8s:7beca37", "verdict": "ok", "en": ["There is a law about names.", "There is a law on names."]}
+{"id": "8s:f9a2307", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:4c895d4", "verdict": "ok", "en": ["She is going to appeal the verdict.", "She will appeal the verdict.", "She is going to complain about the verdict."]}
+{"id": "8s:16b2f6d", "verdict": "reject", "reason": "news-specific: sports team"}
+{"id": "lb:101d2393-1099403e", "verdict": "ok", "en": ["Will it be nice to come home?", "Is it going to be nice to come home?", "Will it be nice to get home?"]}
+{"id": "8s:7b9dc31", "verdict": "reject", "reason": "news-specific: organisation and sports event"}
+{"id": "lb:1036ce91-1086a3a9", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'"}
+{"id": "lb:2a6c9932-2a59e293", "verdict": "ok", "en": ["She feels like laughing at nothing.", "She wants to laugh at nothing."]}
+{"id": "lb:b10c0f42a-b1e724c83", "verdict": "ok", "en": ["By the way, I do not have time to talk now.", "Besides, I do not have time to talk now."]}
+{"id": "8s:c4bb358", "verdict": "ok", "en": ["Everyone should get to choose for themselves.", "Everyone will get to choose for themselves.", "Everyone shall be allowed to choose for themselves."]}
+{"id": "lb:10d080db-10373aca", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:db4c8c0", "verdict": "ok", "en": ["Now the time is up.", "Now time is up.", "Time is up now."]}
+{"id": "lb:3290a57d2-3216b11eb", "verdict": "ok", "en": ["On Saturday Sweden plays the next match.", "On Saturday Sweden is playing the next match.", "On Saturday Sweden plays the next game."]}
+{"id": "lb:b1c8da178-b108f6a8d", "verdict": "reject", "reason": "needs context: reporting clause, unclear 'det'"}
+{"id": "8s:f9e7864", "verdict": "ok", "en": ["The program comes from the USA.", "The programme comes from the USA.", "The program is from the USA."]}
+{"id": "8s:03362a0", "verdict": "ok", "en": ["Hungary has a new law."]}
+{"id": "lb:10fe7f3e-1006e9e0", "verdict": "ok", "en": ["It will be nice to come home.", "It is going to be nice to come home.", "It will be nice to get home."]}
+{"id": "8s:06d1226", "verdict": "ok", "en": ["The program is not finished yet.", "The programme is not finished yet.", "The program is not ready yet."]}
+{"id": "lb:154616da-15c4af92", "verdict": "ok", "en": ["Is it time to come home now?"]}
+{"id": "lb:2a7b0f72-2a8a7dc0", "verdict": "reject", "reason": "needs context: reporting clause with unmarked quotation"}
+{"id": "8s:0ab7509", "verdict": "ok", "en": ["The program can be watched now.", "The programme can be watched now.", "It is possible to watch the program now."]}
+{"id": "lb:2aaa6b05-2a2ef3e7", "verdict": "ok", "en": ["No, I have to go home at once.", "No, I must go home at once.", "No, I have to go home right away."]}
+{"id": "8s:0acea19", "verdict": "reject", "reason": "grammar: demonstrative 'den matchen'"}
+{"id": "lb:8aaa9102e-8a93829c3", "verdict": "reject", "reason": "news-specific: organisation (JO)"}
+{"id": "8s:134ca68", "verdict": "ok", "en": ["He is going to complain about it.", "He will complain about it."]}
+{"id": "lb:b15cb61a6-b177b2c27", "verdict": "reject", "reason": "not to imitate: subject left out"}
+{"id": "8s:1370086", "verdict": "ok", "en": ["A new program is going to start.", "A new programme is going to start.", "A new program will begin."]}
+{"id": "lb:b161ade34-b18291f2a", "verdict": "ok", "en": ["Shall we take it home with us?", "Should we take it home with us?", "Are we going to take it home with us?"]}
+{"id": "lb:b18c4ab57-b1b0a1a4b", "verdict": "ok", "en": ["Yes, Felix, we are going home on Monday.", "Yes, Felix, we go home on Monday."]}
+{"id": "lb:b1e9b7e40-b1b33d1bc", "verdict": "ok", "en": ["Are they not coming to pick us up soon?", "Are they not coming to fetch us soon?", "Will they not come and pick us up soon?"]}
+{"id": "8s:3ee216f", "verdict": "ok", "en": ["The next match is next week.", "The next game is next week."]}
+{"id": "lb:10eeb273-1069fb19", "verdict": "ok", "en": ["He understands that he should go home too.", "He understands that he is going to go home too.", "He understands that he should also go home."]}
+{"id": "lb:2aeaa518-2ab455a6", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'; needs context"}
+{"id": "8s:7280352", "verdict": "ok", "en": ["Now winter is on its way.", "Winter is on its way now.", "Now winter is coming."]}
+{"id": "lb:b1d4a754e-b15bdf4ca", "verdict": "ok", "en": ["It will be nice to come home, won't it?", "Surely it will be nice to come home?"]}
+{"id": "8s:7b70468", "verdict": "ok", "en": ["The next match is on Friday.", "The next game is on Friday."]}
+{"id": "lb:2a0dd19e-2ae6b55e", "verdict": "reject", "reason": "needs context: reporting clause with unmarked quotation"}
+{"id": "lb:3211c8324-32d8edbd9", "verdict": "reject", "reason": "news-specific: Swedish football leagues"}
+{"id": "8s:7bbcb2e", "verdict": "reject", "reason": "news-specific: organisation, unclear 'det'"}
+{"id": "lb:321fd055d-32f63e5a3", "verdict": "reject", "reason": "news-specific: sports report"}
+{"id": "8s:7bce3d5", "verdict": "ok", "en": ["They want to complain about it.", "They want to complain about that."]}
+{"id": "lb:32b28f385-32ee7b7a7", "verdict": "reject", "reason": "news-specific: sports event"}
+{"id": "8s:7bd4d3c", "verdict": "ok", "en": ["Some of them are new."]}
+{"id": "lb:b17580c8d-b1dbfe43b", "verdict": "reject", "reason": "needs context: answer in a dialogue, unclear 'det'"}
+{"id": "8s:7bff02b", "verdict": "ok", "en": ["They are going to appeal the verdict.", "They will appeal the verdict.", "They are going to complain about the verdict."]}
+{"id": "8s:7e727c6", "verdict": "ok", "en": ["Now there is a new proposal.", "There is a new proposal now.", "Now there is a new suggestion."]}
+{"id": "lb:151c9016-1597c6ce", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dom'; needs context"}
+{"id": "8s:7e8f8ff", "verdict": "reject", "reason": "needs context: 'ett nytt' has no referent"}
+{"id": "8s:85403e1", "verdict": "ok", "en": ["Eritrea is a new country."]}
+{"id": "lb:3231a771b-325591a4c", "verdict": "reject", "reason": "news-specific: sports team and event"}
+{"id": "lb:b10391478-b1990f84c", "verdict": "reject", "reason": "needs context: 'en ny' has no referent"}
+{"id": "lb:b1f732ff4-b1777a78c", "verdict": "ok", "en": ["Can we not just meet here and at each other's homes?", "Can we not just meet here and at each other's places?"]}
+{"id": "8s:bedb386", "verdict": "ok", "en": ["Tomorrow Sweden plays against Denmark.", "Tomorrow Sweden is playing against Denmark.", "Tomorrow Sweden plays Denmark."]}
+{"id": "8s:cc80237", "verdict": "ok", "en": ["The next match is on Sunday.", "The next game is on Sunday."]}
+{"id": "8s:cc9c405", "verdict": "ok", "en": ["The next match is on Wednesday.", "The next game is on Wednesday."]}

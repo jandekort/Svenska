@@ -128,3 +128,93 @@
 {"id": "8s:0a7b83f", "verdict": "ok", "en": ["He is going to complain about the verdict.", "He will complain about the verdict.", "He is going to appeal the verdict."]}
 {"id": "lb:3254717b5-323da8d8d", "verdict": "ok", "en": ["It will be a very difficult match.", "It is going to be a very hard match.", "It will be a very hard game."]}
 {"id": "8s:0a8179e", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:2a8f4def-2afb8e39", "verdict": "reject", "reason": "needs context: unclear 'det', unknown person"}
+{"id": "8s:0667aa3", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:15258ef5-15a98896", "verdict": "ok", "en": ["I do not know which.", "I do not know which one."]}
+{"id": "lb:b10a4c0cf-b1b2c581c", "verdict": "ok", "en": ["Do you feel sick?", "Are you feeling sick?", "Do you feel ill?"]}
+{"id": "lb:107af621-10f06a15", "verdict": "ok", "en": ["He laughs a little.", "He is laughing a little.", "He laughs a bit."]}
+{"id": "8s:06e9359", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:3241131ab-32c793800", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:2a36ac37-2a10b372", "verdict": "ok", "en": ["Love does not know which.", "Love does not know which one."]}
+{"id": "lb:b1cdcdb53-b13259b8d", "verdict": "ok", "en": ["I feel sick.", "I am feeling sick.", "I feel ill."]}
+{"id": "lb:2a93b586-2a237666", "verdict": "ok", "en": ["What are you laughing at, Victoria?", "What do you laugh at, Victoria?"]}
+{"id": "8s:162ae53", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:2afd22cb-2a68093d", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:db7cb3f", "verdict": "ok", "en": ["It looks like night.", "It looks like nighttime."]}
+{"id": "8s:f9776e8", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:13c2dcc", "verdict": "ok", "en": ["What a team we are."]}
+{"id": "lb:2a3d6dc0-2ace270b", "verdict": "ok", "en": ["She feels a little sick.", "She is feeling a little sick.", "She feels a bit ill."]}
+{"id": "8s:0ad4e4f", "verdict": "ok", "en": ["On Tuesday the team meets Latvia.", "On Tuesday the team plays Latvia.", "On Tuesday the team faces Latvia."]}
+{"id": "8s:06519fe", "verdict": "ok", "en": ["There will be a lot of people.", "There are going to be a lot of people.", "There will be many people."]}
+{"id": "8s:85aff7f", "verdict": "ok", "en": ["It can be a friend.", "It could be a friend.", "It may be a friend."]}
+{"id": "lb:b11d576c3-b188acf66", "verdict": "reject", "reason": "hard idiom (lika gärna ... som att låta bli), not a model sentence"}
+{"id": "lb:8ad3cd6ae-8a2bc75eb", "verdict": "ok", "en": ["She makes sure that you get to talk to the right person.", "She makes sure that you get to speak with the right person.", "She sees to it that you get to talk to the right person."]}
+{"id": "lb:2a12d293-2a11cd21", "verdict": "reject", "reason": "Swedish error: broken sentence (heading run into the text)"}
+{"id": "lb:b1b7e730d-b1fbfb5a8", "verdict": "reject", "reason": "grammar: demonstrative (den kvällen)"}
+{"id": "lb:2abb4882-2a555db8", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:3e5267e", "verdict": "ok", "en": ["It is a big problem.", "That is a big problem."]}
+{"id": "lb:104abb3d-10c8533f", "verdict": "ok", "en": ["Which team do you want to see?", "Which team do you want to watch?"]}
+{"id": "8s:0620669", "verdict": "ok", "en": ["Right now there is no other proposal.", "Right now there is no other suggestion.", "There is no other proposal right now."]}
+{"id": "8s:16b7df6", "verdict": "ok", "en": ["They mean no harm.", "They do not mean any harm."]}
+{"id": "lb:1075abba-10460741", "verdict": "ok", "en": ["She looks so small and lonely.", "She looks so little and lonely.", "She looks so small and alone."]}
+{"id": "lb:b1e1f468f-b1486d6b9", "verdict": "ok", "en": ["It is me he is after.", "It is me he wants to get at."]}
+{"id": "8s:136d306", "verdict": "ok", "en": ["What does Christmas look like at your place?", "How does Christmas look at your place?", "What is Christmas like at your place?"]}
+{"id": "8s:13aac8a", "verdict": "ok", "en": ["On Tuesday they meet Denmark.", "On Tuesday they play Denmark.", "On Tuesday they face Denmark."]}
+{"id": "8s:4c1e2fd", "verdict": "ok", "en": ["On Wednesday we will find out.", "On Wednesday we get to know.", "We will find out on Wednesday."]}
+{"id": "8s:0a38b6c", "verdict": "ok", "en": ["I meet so many people.", "I am meeting so many people."]}
+{"id": "lb:2a32302e-2ae994f4", "verdict": "ok", "en": ["She is kind and happy and a good friend.", "She is nice and happy and a good friend."]}
+{"id": "8s:46ff89d", "verdict": "ok", "en": ["We would like to see something like that again.", "We would gladly see something like that again.", "Something like that we would like to see again."]}
+{"id": "8s:0376bca", "verdict": "reject", "reason": "needs context: unclear 'personen'"}
+{"id": "8s:bee735b", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:061b7a0", "verdict": "ok", "en": ["On the night between Saturday and Sunday we are going to change the clock.", "On the night between Saturday and Sunday we will change the clock.", "The night between Saturday and Sunday we are going to change the clock."]}
+{"id": "8s:06fa118", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:4cad182", "verdict": "ok", "en": ["Now it is completely clear.", "Now it is quite clear.", "It is completely clear now."]}
+{"id": "lb:10fddb53-10f7f733", "verdict": "ok", "en": ["The problem is just that he is a boy.", "The problem is only that he is a boy.", "The only problem is that he is a guy."]}
+{"id": "lb:329307000-32ff2f58e", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:b1a132b19-b111c2eba", "verdict": "ok", "en": ["You know which one I mean?", "Do you know which one I mean?", "You know which I mean?"]}
+{"id": "lb:10dc0766-1026148f", "verdict": "reject", "reason": "needs context: unclear 'de', odd phrase"}
+{"id": "8s:7ecf8af", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:b1d46e0aa-b143abc61", "verdict": "ok", "en": ["I myself feel sick.", "Myself, I feel sick.", "I feel sick myself."]}
+{"id": "8s:0626804", "verdict": "ok", "en": ["Something small can be enough.", "Something small may be enough.", "It can be enough with something small."]}
+{"id": "lb:b190533cb-b151e4924", "verdict": "ok", "en": ["Here you will see what I have for you.", "Here, you are going to see what I have for you."]}
+{"id": "lb:2a35876c-2ac72363", "verdict": "reject", "reason": "needs context: confusing run-on"}
+{"id": "8s:03d57da", "verdict": "ok", "en": ["I say hello to you.", "I say hi to you.", "I am saying hello to you."]}
+{"id": "8s:0662a0a", "verdict": "ok", "en": ["France is a good team."]}
+{"id": "8s:06737d6", "verdict": "ok", "en": ["We shall love and laugh.", "We are going to love and laugh.", "We will love and laugh."]}
+{"id": "8s:06aac23", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0a85f30", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:0a90842", "verdict": "ok", "en": ["I have difficulty falling asleep.", "I have trouble falling asleep.", "I find it hard to fall asleep."]}
+{"id": "8s:0aeeffa", "verdict": "ok", "en": ["The Czech Republic has a good team.", "Czechia has a good team."]}
+{"id": "lb:b1daa178a-b11652405", "verdict": "reject", "reason": "marked word order, needs context"}
+{"id": "lb:10479b93-1099300f", "verdict": "ok", "en": ["Now we are in real trouble.", "Now we are in a really bad position.", "We are in real trouble now."]}
+{"id": "8s:162325a", "verdict": "ok", "en": ["The team meets Colombia or England.", "The team plays Colombia or England.", "The team faces Colombia or England."]}
+{"id": "lb:10c4de8a-1020c0a0", "verdict": "ok", "en": ["Finally we can laugh a little again.", "At last we can laugh a little again.", "Finally we can laugh a bit again."]}
+{"id": "8s:1690458", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:321ffb614-322af0456", "verdict": "ok", "en": ["On Tuesday Sweden plays against England.", "On Tuesday Sweden is playing against England.", "On Tuesday Sweden plays England."]}
+{"id": "lb:b15e3a8df-b102b77d3", "verdict": "ok", "en": ["Majsan looks at me and laughs.", "Majsan is looking at me and laughing."]}
+{"id": "8s:3efa0c0", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "8s:460e34c", "verdict": "ok", "en": ["Only the people can do that.", "Only the people can do it."]}
+{"id": "8s:4c10f01", "verdict": "ok", "en": ["On Thursday Sweden meets Latvia.", "On Thursday Sweden plays Latvia.", "On Thursday Sweden faces Latvia."]}
+{"id": "8s:4c24464", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:b1e643d48-b1dc983ca", "verdict": "ok", "en": ["We look at each other and laugh.", "We are looking at each other and laughing.", "We look at one another and laugh."]}
+{"id": "8s:4c89ce5", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:b1f94abcf-b1bff17e0", "verdict": "ok", "en": ["You are crazy, Majsan laughs.", "You are crazy, laughs Majsan.", "You are mad, Majsan laughs."]}
+{"id": "8s:4c90343", "verdict": "ok", "en": ["Sweden meets Estonia on Thursday.", "Sweden plays Estonia on Thursday.", "Sweden faces Estonia on Thursday."]}
+{"id": "lb:10ae4c92-10547b74", "verdict": "ok", "en": ["We cannot help laughing.", "We cannot help but laugh."]}
+{"id": "8s:4cc43b4", "verdict": "ok", "en": ["The team meets Germany today, Thursday.", "The team plays Germany today, Thursday.", "The team faces Germany today, Thursday."]}
+{"id": "8s:721f42b", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "lb:2a00fee2-2a1ae6e2", "verdict": "ok", "en": ["They just look at each other and laugh.", "They are just looking at each other and laughing.", "They only look at each other and laugh."]}
+{"id": "8s:724d5a1", "verdict": "ok", "en": ["It happens almost every year.", "That happens almost every year.", "It happens nearly every year."]}
+{"id": "8s:7b01420", "verdict": "ok", "en": ["Sweden meets Ukraine on Tuesday.", "Sweden plays Ukraine on Tuesday.", "Sweden faces Ukraine on Tuesday."]}
+{"id": "lb:2a38fe1d-2a3c2a88", "verdict": "ok", "en": ["Elin talks to Madde and laughs loudly.", "Elin talks with Madde and laughs out loud.", "Elin is talking to Madde and laughing loudly."]}
+{"id": "lb:2a3d3ef0-2a095573", "verdict": "ok", "en": ["When Jeanette laughs, I start laughing too.", "When Jeanette laughs, I also start to laugh.", "When Jeanette laughs, I begin to laugh too."]}
+{"id": "lb:2a8f0cf9-2a21ac48", "verdict": "ok", "en": ["Alva cannot help laughing.", "Alva cannot help but laugh."]}
+{"id": "lb:321aaa11d-322d8cad3", "verdict": "reject", "reason": "news: specific sports clubs a learner cannot place"}
+{"id": "8s:7e5ef0c", "verdict": "ok", "en": ["There is only one problem.", "There is just one problem."]}
+{"id": "lb:3225370e0-32d2d1cb5", "verdict": "reject", "reason": "grammar: definite plural (lagen)"}
+{"id": "8s:7ec6850", "verdict": "ok", "en": ["It can be a problem.", "That can be a problem.", "It may be a problem."]}
+{"id": "lb:8a7921d7b-8a05e10cd", "verdict": "ok", "en": ["The law decides what help you can get.", "The law decides which help you can get.", "The law determines what help you can get."]}
+{"id": "lb:b1017f087-b12887397", "verdict": "ok", "en": ["I feel sick when I see it.", "I feel sick when I see that.", "I feel ill when I see it."]}
+{"id": "8s:852fd10", "verdict": "ok", "en": ["Sweden meets Germany on Wednesday.", "Sweden plays Germany on Wednesday.", "Sweden faces Germany on Wednesday."]}
+{"id": "lb:b15bba26b-b1e1ee3da", "verdict": "ok", "en": ["Which one do you think I should take?", "Which do you think I should take?", "Which one do you think that I should take?"]}
+{"id": "lb:b1d52d815-b1c1d8f03", "verdict": "ok", "en": ["I cannot help laughing.", "I cannot help but laugh."]}

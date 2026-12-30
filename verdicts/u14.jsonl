@@ -128,3 +128,99 @@
 {"id": "8s:4ce1f3c", "verdict": "ok", "en": ["Over a hundred people are still missing.", "More than a hundred people are still missing."]}
 {"id": "lb:8aaa14a13-8a00c2fdf", "verdict": "ok", "en": ["You can get help to stop smoking.", "You can get help to quit smoking."]}
 {"id": "8s:7b6543b", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:10c69c54-10105f24", "verdict": "ok", "en": ["It looks like an office.", "That looks like an office."]}
+{"id": "8s:857d066", "verdict": "reject", "reason": "needs context: news fragment, 'får sluta' ambiguous"}
+{"id": "8s:166d5ae", "verdict": "ok", "en": ["Two players are missing."]}
+{"id": "8s:85dd2c1", "verdict": "reject", "reason": "specific news event: political"}
+{"id": "8s:0a0eff9", "verdict": "ok", "en": ["Someone can make a mistake.", "Somebody can make a mistake."]}
+{"id": "8s:06a3781", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:c499111", "verdict": "reject", "reason": "needs context: odd without its setting"}
+{"id": "8s:c412397", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "8s:0a83aab", "verdict": "ok", "en": ["More accidents happen.", "More accidents are happening."]}
+{"id": "8s:964e0f2", "verdict": "ok", "en": ["Many who work in offices are going to work at home.", "Many who work in an office will work at home.", "Many who work in offices will work from home."]}
+{"id": "8s:cca3d9f", "verdict": "reject", "reason": "needs context: unclear \"det\" and \"dem\""}
+{"id": "8s:dbfd735", "verdict": "ok", "en": ["It is exciting.", "That is exciting."]}
+{"id": "8s:f98334b", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "8s:963034c", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:13238a3", "verdict": "reject", "reason": "needs context: news fragment"}
+{"id": "8s:3e5dfde", "verdict": "reject", "reason": "specific news event: political"}
+{"id": "8s:7b7f920", "verdict": "ok", "en": ["Many players are sick.", "Many players are ill."]}
+{"id": "lb:2aa7c788-2a635aed", "verdict": "ok", "en": ["There must be something wrong with it."]}
+{"id": "8s:dbec539", "verdict": "reject", "reason": "needs context: unclear \"så\""}
+{"id": "lb:105f204d-10262263", "verdict": "ok", "en": ["I go to bed after the meal.", "I am going to bed after the meal.", "I go to bed after the food."]}
+{"id": "8s:cc9642c", "verdict": "ok", "en": ["She drives fantastically well."]}
+{"id": "8s:f9b7d20", "verdict": "ok", "en": ["The factory is outside Stockholm.", "The factory is located outside Stockholm.", "The factory lies outside Stockholm."]}
+{"id": "8s:c41f305", "verdict": "ok", "en": ["The staff must have time for all the children.", "The staff have to have time for all the children."]}
+{"id": "8s:13657e5", "verdict": "reject", "reason": "specific news event: political"}
+{"id": "lb:b16a6d541-b158e3a84", "verdict": "reject", "reason": "needs context: odd without its setting"}
+{"id": "8s:0360d01", "verdict": "ok", "en": ["Many other players are new."]}
+{"id": "lb:322ef453d-32c062541", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:c4811c3", "verdict": "ok", "en": ["Is it too much?", "Is that too much?"]}
+{"id": "8s:bec754e", "verdict": "reject", "reason": "needs context: unclear what is counted"}
+{"id": "lb:b1249c5b4-b1a3d2225", "verdict": "ok", "en": ["He is good enough as he is."]}
+{"id": "8s:13b91d5", "verdict": "ok", "en": ["Many people lack food."]}
+{"id": "lb:2a667b39-2a46ad81", "verdict": "ok", "en": ["What food is there?", "What kind of food is there?"]}
+{"id": "lb:2ade279c-2adcc63c", "verdict": "reject", "reason": "not to imitate: informal spelling 'nån'"}
+{"id": "8s:856273e", "verdict": "ok", "en": ["They have free elections."]}
+{"id": "lb:32c52acd0-329d5191e", "verdict": "ok", "en": ["The election is in two weeks."]}
+{"id": "8s:a4ae8db", "verdict": "ok", "en": ["They have no food.", "They do not have any food."]}
+{"id": "lb:b1377b6b5-b1dd414e0", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "lb:b19636a3c-b1d8f8f7c", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "lb:b1e69ccdf-b17991abe", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "lb:b1f3cd0f5-b1691af69", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:cc465a3", "verdict": "ok", "en": ["Now the election is finished.", "Now the election is done.", "The election is finished now."]}
+{"id": "lb:1519a163-15e6194e", "verdict": "ok", "en": ["We have to arrange some food.", "We must arrange some food.", "We have to organise some food."]}
+{"id": "8s:f3d8949", "verdict": "ok", "en": ["There is food there."]}
+{"id": "lb:2a1b265c-2a626254", "verdict": "reject", "reason": "needs context: unclear \"det\", name 'Love' confusing"}
+{"id": "8s:f98b22e", "verdict": "ok", "en": ["They can be fantastic."]}
+{"id": "8s:0305088", "verdict": "ok", "en": ["There is almost no food.", "There is hardly any food."]}
+{"id": "lb:b1f8f7f55-b11df60ac", "verdict": "ok", "en": ["It becomes too much for them.", "It gets too much for them.", "It is getting too much for them."]}
+{"id": "lb:10376aad-10ae714b", "verdict": "ok", "en": ["Now we also start working on the food.", "Now we also begin to work on the food.", "Now we are also starting to work with the food."]}
+{"id": "8s:036b62b", "verdict": "ok", "en": ["They give money to researchers.", "They are giving money to researchers."]}
+{"id": "lb:10e214d5-10efc043", "verdict": "ok", "en": ["Maybe you do not want to answer that?", "Perhaps you do not want to answer that?"]}
+{"id": "8s:03f6730", "verdict": "ok", "en": ["All players have to do that.", "All players must do that.", "All the players have to do that."]}
+{"id": "lb:2a067708-2a57e57b", "verdict": "ok", "en": ["Maybe she has no food for them.", "Perhaps she has no food for them.", "Maybe she does not have any food for them."]}
+{"id": "8s:06711f5", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:2a2fe349-2a5cd009", "verdict": "ok", "en": ["She continues to talk and Dad answers.", "She keeps talking and Dad answers."]}
+{"id": "lb:2a4c9f43-2a46272b", "verdict": "ok", "en": ["It takes a while before someone answers.", "It takes a while before anyone answers."]}
+{"id": "8s:06caab8", "verdict": "ok", "en": ["He is a doctor and a researcher.", "He is a doctor and researcher."]}
+{"id": "lb:2a99db1f-2a6b7de3", "verdict": "ok", "en": ["Love does not know what he should answer.", "Love does not know what to answer."]}
+{"id": "8s:06eccb1", "verdict": "ok", "en": ["It will be an exciting match.", "It is going to be an exciting match.", "It will be an exciting game."]}
+{"id": "lb:2a99e22a-2af59192", "verdict": "ok", "en": ["He does not want any food today.", "He does not want to have any food today."]}
+{"id": "8s:0a674b3", "verdict": "reject", "reason": "needs context: 'valet' ambiguous without setting"}
+{"id": "lb:324e629ef-329a54a4b", "verdict": "reject", "reason": "needs context: news fragment"}
+{"id": "8s:1317229", "verdict": "ok", "en": ["Chat GPT can answer wrong.", "Chat GPT can answer incorrectly.", "Chat GPT can give the wrong answer."]}
+{"id": "lb:3290d26fe-32642e3b3", "verdict": "ok", "en": ["Only one week is left until the election.", "Only a week is left until the election.", "There is only one week left until the election."]}
+{"id": "8s:1350590", "verdict": "ok", "en": ["Many people have no food.", "Many people do not have any food."]}
+{"id": "lb:8a9f29c83-8a4a1e2af", "verdict": "ok", "en": ["The school is in the countryside a little outside Borås.", "The school is located in the countryside a little outside Borås.", "The school is in the country a bit outside Borås."]}
+{"id": "lb:b14731e94-b1a878412", "verdict": "ok", "en": ["I do not know what I should answer.", "I do not know what to answer."]}
+{"id": "8s:13d5844", "verdict": "ok", "en": ["Many are angry after the election.", "Many people are angry after the election."]}
+{"id": "lb:b183792b3-b1707abeb", "verdict": "ok", "en": ["Before I have time to answer, Amanda does it.", "Before I manage to answer, Amanda does it."]}
+{"id": "8s:13d8722", "verdict": "ok", "en": ["There can be a new election.", "There may be a new election.", "There could be a new election."]}
+{"id": "8s:13ee87a", "verdict": "ok", "en": ["Everyone must have food, after all.", "Everyone has to have food, after all.", "Everyone must have food."]}
+{"id": "8s:13fb7c8", "verdict": "ok", "en": ["There are no free elections."]}
+{"id": "lb:2a0c6a1d-2a71c335", "verdict": "reject", "reason": "fragment: no main clause"}
+{"id": "8s:16d1067", "verdict": "ok", "en": ["We are a fantastic team."]}
+{"id": "lb:2aeb713c-2a5af13d", "verdict": "ok", "en": ["Maria looks at grandfather for a long time before she answers.", "Maria looks at Grandpa for a long time before she answers."]}
+{"id": "8s:16f1b59", "verdict": "ok", "en": ["Many are still missing after the accident.", "Many people are still missing after the accident."]}
+{"id": "lb:8a435969b-8ac933868", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:47f1c45", "verdict": "ok", "en": ["On Sunday there is an election.", "There is an election on Sunday."]}
+{"id": "8s:4c52be6", "verdict": "ok", "en": ["Next year there is an election.", "There is an election next year."]}
+{"id": "lb:b1c837122-b15ce17f7", "verdict": "ok", "en": ["I know who it is before I answer."]}
+{"id": "8s:72f4f64", "verdict": "reject", "reason": "needs context: unclear \"de\", political"}
+{"id": "8s:7b19c48", "verdict": "ok", "en": ["The country does not have free elections."]}
+{"id": "lb:b1eb62e6f-b16528adb", "verdict": "ok", "en": ["You have a friend who is waiting outside here.", "You have a friend who is waiting out here.", "You have a friend waiting outside here."]}
+{"id": "8s:7b5bf60", "verdict": "ok", "en": ["There are no free elections there."]}
+{"id": "lb:321de3778-32d0af71c", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:323704525-325f750bf", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:7bb0996", "verdict": "ok", "en": ["They play a fantastic match.", "They are playing a fantastic match.", "They play a fantastic game."]}
+{"id": "lb:b19ebb622-b1e7d8c83", "verdict": "ok", "en": ["I do not answer, because I do not want to make him sad.", "I am not answering, because I do not want to make him sad."]}
+{"id": "8s:7bdecda", "verdict": "ok", "en": ["Spain has many good players.", "Spain has a lot of good players."]}
+{"id": "8s:7e4d605", "verdict": "ok", "en": ["I cannot let it go.", "I cannot let go of it."]}
+{"id": "8s:7e6d0b4", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:7efda2a", "verdict": "ok", "en": ["There are usually many accidents.", "There tend to be many accidents.", "There are usually a lot of accidents."]}
+{"id": "8s:8539abc", "verdict": "ok", "en": ["We have many good players.", "We have a lot of good players."]}
+{"id": "8s:88b0f64", "verdict": "reject", "reason": "needs context: 'är med' unclear without setting"}
+{"id": "8s:9630174", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:9649c3c", "verdict": "ok", "en": ["People are short of food.", "People have little food."]}
+{"id": "8s:a4c8af5", "verdict": "ok", "en": ["Five people are missing after the accident."]}
