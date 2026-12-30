@@ -82,7 +82,7 @@
   .unit .side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
   .chip { display: inline-block; font-size: 0.75rem; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin: 6px 4px 0 0; color: var(--muted); }
   .chip.g { border-color: var(--accent); color: var(--accent); }
-  .chip.new { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
+  .chip.new { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); font-weight: 600; }
   .chapter .chip.g { border-color: var(--ct); color: var(--ct); }
   .chapter .chip.new { border-color: var(--c); background: var(--c); color: #fff; }
   .key { display: grid; grid-template-columns: max-content max-content 1fr; gap: 4px 8px; align-items: center; margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
@@ -100,6 +100,10 @@
   .legend { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
   a.back { color: var(--accent); cursor: pointer; text-decoration: none; font-size: 0.92rem; }
   details { margin-top: 18px; }
+  details .words { margin-top: 10px; }
+  h1 .chip { vertical-align: middle; margin: 0 0 0 10px; font-weight: 400; letter-spacing: 0; }
+  h1 .chip.new { font-weight: 600; }
+  #ugrammar { padding: 11px 20px; font-weight: 600; }
   summary { cursor: pointer; color: var(--muted); }
   #flagbox { margin-top: 12px; display: flex; gap: 8px; }
   #flagbox input { flex: 1; }
@@ -139,7 +143,6 @@
     <div class="top"><a class="back" href="#">&larr; All units</a><span class="muted" id="uchapter"></span></div>
     <div class="card">
       <h1 id="utitle"></h1>
-      <div id="uchips"></div>
       <div class="meter" id="umeter"><div></div></div>
       <p class="muted" id="ustate"></p>
       <div id="ustart">
@@ -160,9 +163,10 @@
         <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button>
           <button type="button" id="ugrammar" title="Show the grammar note of this unit" hidden>Grammar</button></div>
       </div>
-      <h3>New words</h3>
-      <div class="words" id="uwords"></div>
-      <p class="legend">Underlined: a word of the chapter's theme. A2 and B1 mark the word's level; unmarked words are A1.</p>
+      <details id="uwordbox"><summary id="uwordsum"></summary>
+        <div class="words" id="uwords"></div>
+        <p class="legend">Underlined: a word of the chapter's theme. A2 and B1 mark the word's level; unmarked words are A1.</p>
+      </details>
       <details id="usentbox"><summary id="usentsum"></summary><table id="usent"></table></details>
     </div>
   </section>
@@ -262,7 +266,6 @@
 <script>
 "use strict";
 // Course data (outline and finished units) comes from course.js in this folder, written by `python3 -m svenska finalize`.
-const GRAMMAR = {"inf": "infinitive", "def": "definite singular", "objpron": "object pronouns", "plur": "plural", "rel": "relative som", "adjdef": "definite adjectives", "demo": "demonstratives", "poss": "possessives", "gen": "genitive -s", "v1": "past tense, 1st conjugation", "defplur": "definite plural", "ord": "ordinal numbers", "v2": "past tense, 2nd conjugation", "v3": "past tense, 3rd conjugation", "cmp": "comparison", "refl": "reflexive sig", "cond": "skulle", "imp": "imperative", "v4": "past tense, strong verbs", "pcprf": "past participle", "pass": "passive", "pcprs": "present participle"};
 const CONTRACTIONS = {"i'm":"i am","you're":"you are","he's":"he is","she's":"she is","it's":"it is","we're":"we are",
   "they're":"they are","that's":"that is","what's":"what is","who's":"who is","where's":"where is","there's":"there is",
   "isn't":"is not","aren't":"are not","don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot",
@@ -369,15 +372,15 @@ function showUnit(no) {
   const n = u.sentences.length;
   $("uchapter").textContent = `Chapter ${u.chapter} · ${u.title}`;
   const h = $("utitle"); h.innerHTML = ""; h.appendChild(el("small", "", "Unit " + u.unit)); h.appendChild(document.createTextNode(u.focus));
-  const chips = $("uchips"); chips.innerHTML = "";
-  for (const g of u.opens) chips.appendChild(el("span", "chip new", "new grammar: " + (GRAMMAR[g] || g)));
-  if (!u.opens.length && u.grammar) chips.appendChild(el("span", "chip g", "grammar"));
+  if (u.opens.length) h.appendChild(el("span", "chip new", "new grammar"));
+  else if (u.grammar) h.appendChild(el("span", "chip g", "grammar"));
   $("ugrammar").hidden = !u.grammar;
   $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = Math.min(100, 100 * n / C.target) + "%";
   $("ustate").textContent = n ? `${n} sentences` + (r ? ` · practised ${r.runs} time${r.runs === 1 ? "" : "s"}, last ${r.last}, best ${r.best}` : " · not practised yet")
                               : "The sentences of this unit have not been selected yet. Its words are planned:";
   $("ustart").hidden = !n;
   const w = $("uwords"); w.innerHTML = ""; u.words.forEach(x => w.appendChild(wordSpan(x)));
+  $("uwordbox").open = !n; $("uwordsum").textContent = `${u.words.length} new words`;
   $("usentbox").hidden = !n; $("usentbox").open = false;
   $("usentsum").textContent = `All ${n} sentences`;
   const t = $("usent"); t.innerHTML = "";
