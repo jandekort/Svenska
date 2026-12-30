@@ -128,3 +128,87 @@
 {"id": "lb:32e2e60be-3272f44bb", "verdict": "ok", "en": ["The meeting is important."]}
 {"id": "8s:06fc25d", "verdict": "ok", "en": ["His horse is called King Edward.", "His horse's name is King Edward."]}
 {"id": "lb:8ad78ca0b-8a228679d", "verdict": "ok", "en": ["Sometimes you need help afterwards.", "Sometimes one needs help afterwards.", "Sometimes you need help afterward."]}
+{"id": "8s:ccff05e", "verdict": "ok", "en": ["They sail the boat together.", "They are sailing the boat together."]}
+{"id": "8s:7e38bdc", "verdict": "ok", "en": ["He plays a lot of tennis.", "He plays much tennis."]}
+{"id": "8s:f9b308d", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "8s:0adb889", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "8s:0aacf81", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:be5ca32", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:132777a", "verdict": "ok", "en": ["The boat seems to be empty.", "The boat appears to be empty."]}
+{"id": "8s:f97bcc4", "verdict": "ok", "en": ["They also use gas.", "They use gas too.", "They are also using gas."]}
+{"id": "8s:f3c94b2", "verdict": "ok", "en": ["He sent a question."]}
+{"id": "8s:0ae4a71", "verdict": "ok", "en": ["She is an expert on tennis.", "She is an expert in tennis."]}
+{"id": "8s:033fd00", "verdict": "ok", "en": ["Sweden's government wants to lower several taxes.", "The Swedish government wants to lower several taxes.", "Sweden's government wants to cut several taxes."]}
+{"id": "8s:0affb37", "verdict": "ok", "en": ["Many police officers came there.", "Many policemen came there."]}
+{"id": "lb:2a36d6a3-2a752784", "verdict": "ok", "en": ["Grandpa looks a little pale.", "Grandpa looks a bit pale.", "Grandfather looks a little pale."]}
+{"id": "8s:96208f0", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "8s:066c601", "verdict": "ok", "en": ["All countries bring their flag.", "All countries have their flag with them."]}
+{"id": "8s:72f28a4", "verdict": "ok", "en": ["The worry is great.", "The concern is great."]}
+{"id": "8s:f9df7c9", "verdict": "ok", "en": ["The boat is going to sail from the USA to Europe.", "The boat will sail from the USA to Europe.", "The boat is going to sail from the US to Europe."]}
+{"id": "8s:13cebcf", "verdict": "ok", "en": ["Jupiter and Mars can be seen almost all night.", "Jupiter and Mars can be seen almost the whole night."]}
+{"id": "8s:96230ae", "verdict": "ok", "en": ["It has flowers that can have different colours.", "It has flowers that can have different colors.", "It has flowers which can have different colours."]}
+{"id": "8s:8599b76", "verdict": "ok", "en": ["There is also a park where you can climb."]}
+{"id": "8s:88997e9", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "lb:8a0dcb5a2-8afcc208b", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:8a7eb9b35-8a56a2ae5", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:3e89ffe", "verdict": "ok", "en": ["Many experts agree."]}
+{"id": "8s:16cfc06", "verdict": "reject", "reason": "political campaigning"}
+{"id": "lb:10a69e73-10097d1d", "verdict": "ok", "en": ["Elias seems to have difficulty standing still.", "Elias seems to find it hard to stand still.", "Elias seems to have trouble standing still."]}
+{"id": "8s:062b4fe", "verdict": "ok", "en": ["Several countries have sent help.", "Several countries have sent aid."]}
+{"id": "lb:b12e50aa5-b1b4a522e", "verdict": "reject", "reason": "no natural plain translation (ler blekt)"}
+{"id": "lb:329fdd557-32cf73a14", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:06f026c", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:2aee809a-2a20c8a8", "verdict": "ok", "en": ["He is not alone in his worry.", "He is not alone in his concern."]}
+{"id": "8s:3e793a6", "verdict": "ok", "en": ["That means that there can be life on Mars.", "It means that there can be life on Mars.", "That means that there may be life on Mars."]}
+{"id": "8s:16514dd", "verdict": "ok", "en": ["It was like summer although it was only May.", "It was like summer even though it was only May."]}
+{"id": "8s:85304d1", "verdict": "ok", "en": ["It was Emil who had painted Ida with blue paint."]}
+{"id": "lb:10442ecc-10fd091f", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:8a88085e2-8a544865a", "verdict": "ok", "en": ["It is difficult to get permission for that.", "It is hard to get permission for that.", "It is difficult to get a permit for that."]}
+{"id": "lb:15a1845a-15d4cf00", "verdict": "ok", "en": ["They had had a meeting at the big square.", "They had had a meeting by the big square.", "They had had a meeting at the main square."]}
+{"id": "8s:3ee7110", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:47ea388", "verdict": "ok", "en": ["They are also lowering the government's own salaries.", "They also lower the government's own salaries."]}
+{"id": "8s:13cbd9c", "verdict": "ok", "en": ["The boat is outside Karlskrona.", "The boat lies outside Karlskrona.", "The boat is off Karlskrona."]}
+{"id": "8s:0a54922", "verdict": "ok", "en": ["The gas is important for several countries.", "The gas is important to several countries."]}
+{"id": "8s:85e2282", "verdict": "reject", "reason": "news context: unclear which war"}
+{"id": "8s:0a58712", "verdict": "ok", "en": ["They send letters to people.", "They are sending letters to people."]}
+{"id": "lb:8af86b316-8a414b254", "verdict": "ok", "en": ["The meeting is every Thursday."]}
+{"id": "8s:4ce7da9", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:7b9e27f", "verdict": "ok", "en": ["The boat became too heavy.", "The boat got too heavy."]}
+{"id": "8s:7ba2fa5", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:8583f39", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "8s:9676908", "verdict": "ok", "en": ["The boat came from Libya."]}
+{"id": "8s:bedcfa6", "verdict": "ok", "en": ["Many Swedes go there.", "Many Swedes travel there.", "Many Swedes are going there."]}
+{"id": "8s:ccb90c8", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:2a97f653-2ad8578b", "verdict": "ok", "en": ["That is where we are going.", "It is there we are going."]}
+{"id": "8s:db61323", "verdict": "ok", "en": ["Many experts work there."]}
+{"id": "8s:f906f28", "verdict": "ok", "en": ["Many people move there.", "Many people are moving there."]}
+{"id": "8s:f94b0b2", "verdict": "ok", "en": ["The boat is called Ocean Viking.", "The boat's name is Ocean Viking."]}
+{"id": "8s:f9aefd9", "verdict": "ok", "en": ["Several experts are worried."]}
+{"id": "lb:b10dd4c1b-b180d3e3b", "verdict": "ok", "en": ["We have to go there!", "We must go there!"]}
+{"id": "8s:030ca7c", "verdict": "reject", "reason": "political news topic"}
+{"id": "lb:b127aefd6-b16efbb9d", "verdict": "ok", "en": ["We are heading there.", "We are going there.", "We head there."]}
+{"id": "lb:b159b6050-b16932137", "verdict": "ok", "en": ["We run there!", "We are running there!"]}
+{"id": "8s:0689dfa", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:b166d0527-b1bd0fea5", "verdict": "ok", "en": ["Can you find your way there?", "Do you find your way there?"]}
+{"id": "lb:b170cfc1c-b104f48f5", "verdict": "ok", "en": ["I turned pale.", "I became pale.", "I went pale."]}
+{"id": "8s:06adcd2", "verdict": "ok", "en": ["Several boats are looking for them.", "Several boats look for them."]}
+{"id": "8s:06b43a7", "verdict": "reject", "reason": "specific person or news item a learner cannot place"}
+{"id": "lb:b1bb080ef-b1dc4180d", "verdict": "ok", "en": ["I went there three times.", "I walked there three times."]}
+{"id": "lb:b1c81a9e1-b1d865a96", "verdict": "ok", "en": ["The meeting was over.", "The meeting was finished."]}
+{"id": "lb:b1d5da05f-b1957d0de", "verdict": "reject", "reason": "reply to an unseen line"}
+{"id": "lb:b1f08a796-b1db161ef", "verdict": "ok", "en": ["Are you going there?"]}
+{"id": "8s:0aa62e0", "verdict": "ok", "en": ["He is an expert on the law.", "He is an expert in the law."]}
+{"id": "lb:10754c46-10e16f5a", "verdict": "ok", "en": ["Can't you hurry up a little!", "Can't you hurry a little!", "Can't you hurry up a bit!"]}
+{"id": "lb:2a02b4f8-2a9757e9", "verdict": "ok", "en": ["How are we going to find our way there then?", "How will we find our way there then?"]}
+{"id": "8s:0ae5ca2", "verdict": "ok", "en": ["She is an expert on Russia."]}
+{"id": "8s:1339acc", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:1358967", "verdict": "ok", "en": ["He is an expert on laws.", "He is an expert in laws."]}
+{"id": "lb:2af499ba-2ad3578e", "verdict": "ok", "en": ["She also has to go there and check.", "She must also go there and check.", "She also has to go there and have a look."]}
+{"id": "lb:323d8be1a-329f61786", "verdict": "ok", "en": ["It is Portugal that is organising the meeting.", "It is Portugal that is organizing the meeting.", "It is Portugal that arranges the meeting."]}
+{"id": "8s:13db2e7", "verdict": "ok", "en": ["The meeting is going to be on Thursday.", "The meeting will be on Thursday."]}
+{"id": "lb:325a62d8f-3289bbaa8", "verdict": "ok", "en": ["You do not shout at a meeting.", "One does not shout at a meeting.", "You do not shout in a meeting."]}
+{"id": "8s:16ae41a", "verdict": "ok", "en": ["The company pays the rest.", "The company is paying the rest."]}
+{"id": "lb:8a1e7cde2-8a32e1c1a", "verdict": "reject", "reason": "grammar: s-passive (behövs); also needs context (sådana)"}
+{"id": "8s:16d44b6", "verdict": "ok", "en": ["He is an expert on medicine.", "He is an expert in medicine."]}
+{"id": "lb:8a300c14d-8a2cb3423", "verdict": "ok", "en": ["Swedish politicians were at the meeting.", "Swedish politicians took part in the meeting.", "Swedish politicians were present at the meeting."]}
+{"id": "8s:16fca9c", "verdict": "reject", "reason": "political campaigning"}

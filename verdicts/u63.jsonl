@@ -148,3 +148,96 @@
 {"id": "8s:4701511", "verdict": "ok", "en": ["Some have had difficulty breathing.", "Some people have had difficulty breathing.", "Some have had trouble breathing."]}
 {"id": "lb:2a668b74-2a405c72", "verdict": "ok", "en": ["Is that not forbidden?", "Is it not forbidden?", "Is that not prohibited?"]}
 {"id": "lb:2a9c60ce-2ac42fe4", "verdict": "ok", "en": ["He can hardly breathe.", "He can barely breathe."]}
+{"id": "8s:4c097a6", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "lb:15822811-156b9afa", "verdict": "ok", "en": ["I thought my heart would stop.", "I thought my heart was going to stop."]}
+{"id": "lb:325b2e91a-32d9034d7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b19604c39-b1604c8dd", "verdict": "ok", "en": ["I almost crashed.", "I nearly crashed.", "I almost fell over."]}
+{"id": "8s:13ed31e", "verdict": "ok", "en": ["Eleven skiers from Sweden are taking part.", "Eleven racers from Sweden are taking part.", "Eleven riders from Sweden are taking part."]}
+{"id": "lb:8a44b1875-8a8ce26f6", "verdict": "reject", "reason": "Swedish not to imitate: singular 'häst' in a list of plurals"}
+{"id": "8s:c4fdd89", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06bb778", "verdict": "ok", "en": ["Which insect would you like to eat?", "What insect would you like to eat?"]}
+{"id": "lb:b15e1806e-b1e4958d6", "verdict": "reject", "reason": "unsuitable: crude"}
+{"id": "8s:7ea586c", "verdict": "ok", "en": ["More than half of October has passed.", "More than half of October has gone by."]}
+{"id": "8s:061e8a2", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:16d74c5", "verdict": "ok", "en": ["The police officers have searched his house.", "The police have searched his house."]}
+{"id": "8s:8531e08", "verdict": "ok", "en": ["Cut away anything that is ugly.", "Cut off anything that is ugly.", "Cut away what is ugly."]}
+{"id": "lb:32e0f15a0-326f2c8a4", "verdict": "ok", "en": ["Both men plan to appeal the verdict.", "Both men are planning to appeal the verdict.", "Both men plan to appeal the judgment."]}
+{"id": "lb:32b84632d-3263e9232", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7201aa3", "verdict": "ok", "en": ["Johan pulled away from the other skiers.", "Johan pulled away from the other racers.", "Johan left the other skiers behind."]}
+{"id": "8s:03516e5", "verdict": "ok", "en": ["Many apartments do not get rid of the insects.", "Many flats do not get rid of the insects."]}
+{"id": "lb:8affb1854-8ac80b4f5", "verdict": "ok", "en": ["On the other hand, more and more people drink alcohol.", "On the other hand, more and more people are drinking alcohol.", "However, more and more people drink alcohol."]}
+{"id": "8s:7e1c3ab", "verdict": "ok", "en": ["The police officers searched the computers at the office.", "The police searched the computers at the office."]}
+{"id": "8s:c4909d8", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:886acbc", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "8s:7b7fea6", "verdict": "ok", "en": ["Now two skiers from the USA are leading.", "Now two racers from the USA are leading.", "Now two skiers from the USA lead."]}
+{"id": "8s:7b8d0a4", "verdict": "ok", "en": ["Several skiers got injuries from the cold.", "Several racers got injuries from the cold.", "Several skiers were injured by the cold."]}
+{"id": "8s:965e321", "verdict": "ok", "en": ["There are many films about Planet of the Apes.", "There are many movies about Planet of the Apes."]}
+{"id": "lb:32d7384a3-326690dc5", "verdict": "ok", "en": ["The researcher has studied rats.", "The researcher has examined rats.", "The scientist has studied rats."]}
+{"id": "8s:0a0367d", "verdict": "ok", "en": ["It is food for insects.", "That is food for insects."]}
+{"id": "8s:7e0fb86", "verdict": "ok", "en": ["The trees get new leaves.", "The trees are getting new leaves."]}
+{"id": "lb:321cb1d57-3292934ba", "verdict": "ok", "en": ["In some places, several decimetres of snow have fallen.", "In some places, several decimeters of snow have fallen.", "In some places there have been several decimetres of snow."]}
+{"id": "8s:7eacca3", "verdict": "ok", "en": ["Now more than half of October has passed.", "Now more than half of October has gone by."]}
+{"id": "lb:b187196bc-b12bed6ef", "verdict": "ok", "en": ["Where are the oars?"]}
+{"id": "lb:328f12d53-32cefacd1", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b1a147162-b1e474da4", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:4778226", "verdict": "ok", "en": ["The bear got scared and left.", "The bear got scared and went away.", "The bear became afraid and left."]}
+{"id": "8s:7e2862a", "verdict": "ok", "en": ["She needs to grow food for her cows."]}
+{"id": "8s:164c2fc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7edc350", "verdict": "ok", "en": ["Now the park has investigated how the monkeys could escape.", "Now the park has investigated how the monkeys were able to escape.", "Now the park has investigated how the apes could escape."]}
+{"id": "8s:7b898cb", "verdict": "ok", "en": ["People try to get the elephants to choose other routes.", "People are trying to get the elephants to choose other routes.", "People try to get the elephants to choose other paths."]}
+{"id": "8s:85847a5", "verdict": "ok", "en": ["She seemed to think that the leaves were very tasty.", "She seemed to think that the leaves were very good."]}
+{"id": "lb:324db856c-32b817baa", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:b134e8d27-b11b8f8ce", "verdict": "reject", "reason": "unsuitable: crude"}
+{"id": "8s:db9ba17", "verdict": "ok", "en": ["Up to a decimetre of snow fell there.", "Up to a decimeter of snow fell there.", "There, up to a decimetre of snow fell."]}
+{"id": "lb:b1d41a276-b1c63636a", "verdict": "ok", "en": ["I hid the oars."]}
+{"id": "8s:1320bb7", "verdict": "ok", "en": ["It is possible to see right through it.", "You can see right through it.", "It is possible to see straight through it."]}
+{"id": "8s:f306bf5", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7bd4fe5", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:13bdd83", "verdict": "reject", "reason": "Swedish not to imitate: 'mycket människor'"}
+{"id": "8s:72ac410", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7bb175a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8545197", "verdict": "ok", "en": ["The area where there was a fire is called Elsborg.", "The area where it burned is called Elsborg."]}
+{"id": "8s:dbf19ec", "verdict": "ok", "en": ["Put the plastic where it belongs."]}
+{"id": "8s:03b9a2e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a41bfa", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:131e302", "verdict": "ok", "en": ["He feels safe where he lives."]}
+{"id": "8s:1342741", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13f5f01", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:3ebca55", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b9afb3", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7bb16eb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e96f08", "verdict": "ok", "en": ["Women have jobs where the pay is lower.", "Women have jobs where the salary is lower.", "Women have jobs where the wages are lower."]}
+{"id": "8s:85716a4", "verdict": "reject", "reason": "grammar: s-form verb (saknas)"}
+{"id": "8s:88a8c21", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:9617515", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:dbd1e42", "verdict": "ok", "en": ["The places where the tourists usually are were empty."]}
+{"id": "8s:0312457", "verdict": "ok", "en": ["Many people cried at the cinema where I saw the film.", "Many people cried at the movie theater where I saw the movie.", "Many cried at the cinema where I saw the film."]}
+{"id": "8s:063f746", "verdict": "ok", "en": ["The daycare where Amanda Skarstedt works has become bigger.", "The preschool where Amanda Skarstedt works has become bigger.", "The daycare where Amanda Skarstedt works has got bigger."]}
+{"id": "8s:066e174", "verdict": "ok", "en": ["The government wanted to build housing where Bromma Airport is.", "The government wanted to build homes where Bromma Airport is.", "The government wanted to build housing where Bromma Airport is located."]}
+{"id": "8s:06be911", "verdict": "ok", "en": ["They were places where there were a lot of people.", "Those were places where there were a lot of people.", "They were places where there were many people."]}
+{"id": "8s:06c2824", "verdict": "ok", "en": ["Her videos where she dances quickly became popular.", "Her films where she dances quickly became popular."]}
+{"id": "8s:0a62e01", "verdict": "ok", "en": ["More Swedes want to protect the area where they live."]}
+{"id": "8s:0af5013", "verdict": "ok", "en": ["They have meetings where they talk about the war."]}
+{"id": "8s:1310b37", "verdict": "ok", "en": ["Shows where people look for love are popular.", "Programmes where people look for love are popular.", "Programs where people search for love are popular."]}
+{"id": "8s:1347818", "verdict": "ok", "en": ["They say that they like it where they live.", "They say that they are happy where they live."]}
+{"id": "8s:1388122", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4ca978c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4ce63e8", "verdict": "ok", "en": ["They flee from countries where there is war.", "They are fleeing from countries where there is war."]}
+{"id": "8s:7b1eb0a", "verdict": "ok", "en": ["Police officers went to the house where the crime had happened.", "Police officers went to the house where the crime had taken place."]}
+{"id": "8s:7befe5c", "verdict": "ok", "en": ["They should preferably celebrate New Year where they live.", "They should preferably celebrate New Year's where they live."]}
+{"id": "8s:7e1c9ff", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7e3957d", "verdict": "ok", "en": ["Now we are going somewhere where no one needs us.", "Now we are going somewhere where nobody needs us.", "Now we go somewhere where no one needs us."]}
+{"id": "8s:7e7b632", "verdict": "ok", "en": ["Eight ambulances went to the place where the accident happened.", "Eight ambulances drove to the place where the accident happened."]}
+{"id": "8s:7e7eafa", "verdict": "ok", "en": ["Lakes formed where people had their homes.", "There were lakes where people had their homes."]}
+{"id": "8s:7ec764a", "verdict": "ok", "en": ["Many places where children can play have disappeared."]}
+{"id": "8s:7ecd78b", "verdict": "ok", "en": ["Many people were near the place where the accident happened.", "Many people were close to the place where the accident happened."]}
+{"id": "8s:7ee9d24", "verdict": "ok", "en": ["He is going back to the home where he lived.", "He will go back to the home where he lived."]}
+{"id": "lb:2a58a274-2a0dc405", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e2d9b3", "verdict": "ok", "en": ["The girl had several injuries on her body.", "The girl had several injuries on the body."]}
+{"id": "lb:322032af7-322d7477b", "verdict": "ok", "en": ["He died of a heart defect.", "He died from a problem with his heart.", "He died from a heart defect."]}
+{"id": "8s:7e2f0bc", "verdict": "ok", "en": ["The skiers are going to do seven different races.", "The racers are going to do seven different races.", "The skiers will do seven different races."]}
+{"id": "8s:7e8e9b2", "verdict": "ok", "en": ["Their hearts have beaten extra fast.", "Their hearts have been beating extra fast."]}
+{"id": "8s:85fab22", "verdict": "ok", "en": ["Ten skiers from Sweden are taking part.", "Ten racers from Sweden are taking part.", "Ten riders from Sweden are taking part."]}
+{"id": "lb:b117b125f-b157b11a9", "verdict": "ok", "en": ["She clutched her heart.", "She held her hand over her heart."]}
+{"id": "8s:965da6e", "verdict": "ok", "en": ["The hunt for moose is every autumn.", "The hunt for moose is every fall.", "The hunt for elk is every autumn."]}
+{"id": "lb:b182d3682-b1a963b35", "verdict": "reject", "reason": "fragment"}

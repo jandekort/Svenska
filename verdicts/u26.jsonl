@@ -128,3 +128,77 @@
 {"id": "lb:1051e4be-10bb1e9e", "verdict": "ok", "en": ["It was still only morning.", "It was still just morning."]}
 {"id": "8s:1310f35", "verdict": "ok", "en": ["Now it just feels dark.", "Now it only feels dark."]}
 {"id": "lb:106f292a-1054a392", "verdict": "ok", "en": ["Football was everything to Jalle.", "Football was everything for Jalle.", "Soccer was everything to Jalle."]}
+{"id": "lb:32a4e123d-32ec3f7f4", "verdict": "reject", "reason": "specific person and organisation"}
+{"id": "8s:062bb61", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "8s:7b2556f", "verdict": "ok", "en": ["She runs every day.", "She is running every day."]}
+{"id": "8s:db599b5", "verdict": "reject", "reason": "grammar: comparative (fler)"}
+{"id": "8s:13d27ba", "verdict": "ok", "en": ["We have longed for that.", "We have been longing for that."]}
+{"id": "lb:32404f3a8-3265abd0a", "verdict": "ok", "en": ["They have never said that before.", "They have never said that previously."]}
+{"id": "8s:3ef312d", "verdict": "ok", "en": ["Now autumn has come.", "Now fall has come.", "Autumn has come now."]}
+{"id": "8s:0619bf8", "verdict": "ok", "en": ["He has cycled every day.", "He has biked every day."]}
+{"id": "lb:3211ae267-32029625c", "verdict": "reject", "reason": "specific news event (sports teams)"}
+{"id": "8s:0af2211", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:13c30f0", "verdict": "ok", "en": ["Now he is ten months old.", "He is ten months old now."]}
+{"id": "8s:f0de451", "verdict": "ok", "en": ["Just before Christmas the trial begins.", "The trial begins just before Christmas.", "The trial starts just before Christmas."]}
+{"id": "8s:7e4685b", "verdict": "ok", "en": ["She longed for her husband.", "She missed her husband."]}
+{"id": "lb:104946fb-104cfc29", "verdict": "ok", "en": ["She has such nice, wise eyes.", "She has such beautiful, wise eyes."]}
+{"id": "lb:150edeb2-1566bd9c", "verdict": "ok", "en": ["Stefan did not hesitate for a second.", "Stefan did not hesitate a second."]}
+{"id": "lb:b1e7b2783-b1ec19b07", "verdict": "reject", "reason": "context: unclear 'det där sista'"}
+{"id": "lb:b16de398f-b1c1d3252", "verdict": "ok", "en": ["Ebba has turned completely red.", "Ebba has become completely red.", "Ebba has gone completely red."]}
+{"id": "lb:324c83c01-322fcfb2a", "verdict": "reject", "reason": "specific news event; unclear 'hans'"}
+{"id": "lb:b15c0e3ff-b17464faa", "verdict": "ok", "en": ["He had seen something blue.", "Something blue he had seen."]}
+{"id": "8s:db4e3de", "verdict": "ok", "en": ["At first she was alone.", "In the beginning she was alone.", "From the beginning she was alone."]}
+{"id": "8s:13995c3", "verdict": "ok", "en": ["Do you want to play?"]}
+{"id": "lb:b1b84e86b-b1ac778c8", "verdict": "ok", "en": ["It was three o'clock in the afternoon.", "It was three in the afternoon."]}
+{"id": "8s:cccaef8", "verdict": "ok", "en": ["We have done that before.", "We have done it before."]}
+{"id": "8s:3e249f8", "verdict": "ok", "en": ["The trial can take several months.", "The trial may take several months."]}
+{"id": "lb:b11aaa3e1-b1e8152e3", "verdict": "ok", "en": ["I cycled out all alone.", "I biked out all alone.", "I cycled out completely alone."]}
+{"id": "lb:32bc95964-3235c237b", "verdict": "reject", "reason": "Swedish error: missing article (en halv sekund)"}
+{"id": "lb:b1b5bfcfc-b193ffbba", "verdict": "ok", "en": ["Do you long for home?", "Are you longing for home?", "Are you homesick?"]}
+{"id": "lb:2a9ecb17-2ab462d3", "verdict": "reject", "reason": "not to imitate: stammered repetition"}
+{"id": "lb:32ebddc9d-324461250", "verdict": "ok", "en": ["It is the last match before the World Cup.", "It is the last game before the World Cup.", "It is the last match before the World Championship."]}
+{"id": "lb:2a505a80-2a02e8d4", "verdict": "reject", "reason": "not to imitate: colloquial dislocation, needs context"}
+{"id": "lb:320f2eadd-322201a0a", "verdict": "ok", "en": ["Previously, different schools have done it in different ways.", "Previously, different schools have done things in different ways."]}
+{"id": "8s:168ef26", "verdict": "ok", "en": ["At first they were only ten.", "In the beginning they were only ten.", "At first there were only ten of them."]}
+{"id": "lb:2a709046-2a291cee", "verdict": "ok", "en": ["How fun it was to play!", "What fun it was to play!"]}
+{"id": "8s:06d0757", "verdict": "ok", "en": ["Restaurants have had to close early."]}
+{"id": "8s:beb407c", "verdict": "ok", "en": ["It was five o'clock in the afternoon.", "It was five in the afternoon."]}
+{"id": "lb:b16e338a7-b16d64062", "verdict": "ok", "en": ["Everything was black."]}
+{"id": "lb:2aa67b3f-2abe086e", "verdict": "ok", "en": ["Have you not seen people before?"]}
+{"id": "lb:2a3af6d8-2ac6dd85", "verdict": "ok", "en": ["Mom sounds a little worried.", "Mum sounds a little worried.", "Mom sounds a bit worried."]}
+{"id": "8s:85f61e3", "verdict": "ok", "en": ["Now many people became worried.", "Now many became worried.", "Now many people got worried."]}
+{"id": "lb:b12177e9c-b1a11db11", "verdict": "reject", "reason": "context: answer to an unseen question"}
+{"id": "8s:be5450c", "verdict": "ok", "en": ["Many people are worried."]}
+{"id": "8s:dbea13a", "verdict": "ok", "en": ["Many companies are worried."]}
+{"id": "8s:f92f877", "verdict": "ok", "en": ["The fire made many people worried.", "The fire made many worried.", "The fire worried many people."]}
+{"id": "8s:f9ec325", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "lb:1081d681-10f68601", "verdict": "ok", "en": ["I smile at Maja's parents.", "I am smiling at Maja's parents."]}
+{"id": "lb:10b12cb6-107fde6e", "verdict": "ok", "en": ["She sounds worried."]}
+{"id": "lb:10c54247-10505d6c", "verdict": "ok", "en": ["All three look worried."]}
+{"id": "lb:1515d12d-15f288a0", "verdict": "ok", "en": ["Marko stopped smiling."]}
+{"id": "lb:1549fa6c-1563efcf", "verdict": "ok", "en": ["They talked for a long while.", "They talked for a long time."]}
+{"id": "8s:0a97e51", "verdict": "ok", "en": ["During the weekend several Swedes are competing.", "During the weekend several Swedes compete.", "Several Swedes are competing during the weekend."]}
+{"id": "lb:15b4bf0f-15f253b2", "verdict": "ok", "en": ["It became quiet for a while.", "It went quiet for a while.", "It was quiet for a while."]}
+{"id": "lb:2a32c684-2a873cdb", "verdict": "ok", "en": ["We play a while longer.", "We are playing a while longer.", "We play for a while longer."]}
+{"id": "lb:2a3dad09-2ad15d0f", "verdict": "reject", "reason": "context: unclear 'den'"}
+{"id": "8s:1353bc0", "verdict": "reject", "reason": "context: unclear 'där'"}
+{"id": "lb:2a40eb7e-2a0d829a", "verdict": "ok", "en": ["The forest is dark.", "The woods are dark."]}
+{"id": "lb:2a571baa-2adc2f01", "verdict": "ok", "en": ["They sit quietly for a while.", "They sit silent for a while.", "They are sitting quietly for a while."]}
+{"id": "lb:2a71d2cc-2a0fa8ea", "verdict": "ok", "en": ["Alva looks anxiously at Mom.", "Alva looks anxiously at Mum.", "Alva looks worriedly at Mom."]}
+{"id": "8s:1617fa3", "verdict": "ok", "en": ["People become scared and worried.", "People get scared and worried.", "People become afraid and worried."]}
+{"id": "8s:165ef4b", "verdict": "ok", "en": ["Many are worried about that.", "Many people are worried about that.", "Many are worried about it."]}
+{"id": "lb:2a74d639-2ac8aabd", "verdict": "ok", "en": ["Finally he sees her.", "In the end he sees her.", "At last he sees her."]}
+{"id": "8s:167892d", "verdict": "ok", "en": ["Sweden is dark."]}
+{"id": "lb:2aa29ae7-2ad6b47f", "verdict": "ok", "en": ["They run the whole way home.", "They run all the way home.", "They are running all the way home."]}
+{"id": "8s:169723d", "verdict": "ok", "en": ["People are worried."]}
+{"id": "lb:2ab2ee83-2aee06ce", "verdict": "ok", "en": ["Outside it has become dark.", "Outside it has gotten dark.", "It has become dark outside."]}
+{"id": "lb:2ab338a7-2aeeac87", "verdict": "ok", "en": ["He has to work the whole weekend.", "He must work the whole weekend.", "He has to work all weekend."]}
+{"id": "8s:16bc649", "verdict": "ok", "en": ["What are they worried about?"]}
+{"id": "lb:2aba8fc6-2a6d820f", "verdict": "reject", "reason": "context: reporting clause"}
+{"id": "lb:320d144d7-32eec40fe", "verdict": "ok", "en": ["Finally there was a goal.", "In the end there was a goal."]}
+{"id": "8s:3e63139", "verdict": "ok", "en": ["So now it is autumn.", "So now it is fall."]}
+{"id": "8s:3ec5b72", "verdict": "ok", "en": ["The autumn is going to be tough.", "The fall is going to be tough.", "The autumn will be tough."]}
+{"id": "8s:3ed607f", "verdict": "ok", "en": ["People are worried and scared.", "People are worried and afraid."]}
+{"id": "lb:3270de202-32e4f08f5", "verdict": "ok", "en": ["It is not finished yet.", "It is not yet finished.", "It is still not finished."]}
+{"id": "8s:47cd4ef", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:328a13ea0-32d81dfd5", "verdict": "ok", "en": ["Many were scared and worried.", "Many people were scared and worried.", "Many were afraid and worried."]}

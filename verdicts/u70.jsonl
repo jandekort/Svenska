@@ -148,3 +148,66 @@
 {"id": "8s:130778e", "verdict": "ok", "en": ["People often feel bad because of stress.", "Often people feel unwell because of stress."]}
 {"id": "lb:2ac5b20c-2a33b57c", "verdict": "reject", "reason": "fragment"}
 {"id": "8s:130dd27", "verdict": "ok", "en": ["They may be trapped under the landslide.", "They can be stuck under the landslide."]}
+{"id": "8s:1681ef2", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:03ee555", "verdict": "ok", "en": ["The front door and a balcony next to it were destroyed.", "The gate and a balcony beside it were destroyed.", "The entrance and a balcony next to it were destroyed."]}
+{"id": "lb:8a07c56e7-8a140a6ea", "verdict": "ok", "en": ["The lawyers can help you if you wonder how the laws work.", "The lawyers can help you if you are wondering how the laws work."]}
+{"id": "8s:462dd63", "verdict": "ok", "en": ["Several trials about Systembolaget have been held.", "There have been several trials about Systembolaget."]}
+{"id": "8s:47d49a0", "verdict": "ok", "en": ["The fire spread to several houses nearby.", "The fire spread to several adjacent houses."]}
+{"id": "8s:4c901bb", "verdict": "ok", "en": ["Everything that was decided at the meeting is voluntary."]}
+{"id": "lb:327b3f519-32c1ffdf9", "verdict": "ok", "en": ["In several places the municipalities are preparing for floods.", "In several places the municipalities prepare for floods."]}
+{"id": "8s:061628c", "verdict": "ok", "en": ["Many thousands of homes have been left without power.", "Many thousands of homes have lost power.", "Many thousands of homes have been left without electricity."]}
+{"id": "8s:cc185e2", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:13e9407", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:47ee973", "verdict": "ok", "en": ["The increase has been large in recent years.", "The increase has been big in the last few years."]}
+{"id": "8s:72e0396", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:c4c0623", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:f99bcd9", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:3262f5868-32488dba5", "verdict": "ok", "en": ["The police officer was wearing ordinary clothes and no uniform.", "The police officer had ordinary clothes on and no uniform."]}
+{"id": "8s:7e56ff6", "verdict": "ok", "en": ["The man was driven to the hospital by ambulance.", "The man was taken to the hospital by ambulance."]}
+{"id": "8s:720fb5f", "verdict": "ok", "en": ["The increase may be due to the economic crisis.", "The increase can be due to the economic crisis.", "The increase may depend on the economic crisis."]}
+{"id": "lb:8aaca2848-8a2adc11e", "verdict": "ok", "en": ["He is a lawyer."]}
+{"id": "8s:47cb18d", "verdict": "ok", "en": ["No one other than the robber was injured in the robbery.", "Nobody other than the robber was hurt in the robbery."]}
+{"id": "8s:cc008f0", "verdict": "ok", "en": ["There are medicines that can slow down the disease.", "There are medicines that can slow the disease."]}
+{"id": "8s:13007a3", "verdict": "ok", "en": ["Play trains our imagination."]}
+{"id": "8s:0a8ca43", "verdict": "ok", "en": ["The queue to get care has become longer.", "The line to get care has become longer.", "The queue to get care has gotten longer."]}
+{"id": "8s:3e143e9", "verdict": "ok", "en": ["The fire was put out before the fire brigade arrived.", "The fire was extinguished before the fire brigade got there.", "The fire was put out before the fire department arrived."]}
+{"id": "8s:96869da", "verdict": "ok", "en": ["Recently we got help from some carpenters at home.", "We recently got help from some carpenters at home."]}
+{"id": "8s:be3d8cd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7eb2b19", "verdict": "ok", "en": ["The man was driven to the hospital by ambulance.", "The man was taken to the hospital by ambulance."]}
+{"id": "8s:c48235e", "verdict": "ok", "en": ["It was his best placing so far.", "It was his best position so far.", "It was his best placement so far."]}
+{"id": "8s:96f4b4d", "verdict": "ok", "en": ["The increase is greatest among children and young people.", "The increase is largest among children and young people."]}
+{"id": "8s:7b0dcc7", "verdict": "ok", "en": ["The old man had help from a lawyer."]}
+{"id": "lb:32d8d2544-32dbc0c61", "verdict": "ok", "en": ["More than fifty thousand homes were left without power.", "More than fifty thousand homes lost power.", "More than fifty thousand homes were left without electricity."]}
+{"id": "8s:46706ff", "verdict": "ok", "en": ["Some children thought that it was disgusting.", "Some children thought it was disgusting."]}
+{"id": "8s:965113a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f02e4f9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4cd31a1", "verdict": "ok", "en": ["Now she has changed sex and become a woman.", "Now she has changed gender and become a woman."]}
+{"id": "8s:8886d10", "verdict": "reject", "reason": "Swedish error or not to imitate"}
+{"id": "lb:b1aa793c2-b10f222f0", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:067569f", "verdict": "ok", "en": ["They have zero points."]}
+{"id": "8s:96883f1", "verdict": "ok", "en": ["The carpenters happily ate up the buns.", "The carpenters happily ate the buns."]}
+{"id": "8s:13e9ebb", "verdict": "ok", "en": ["On Tuesday several Arab countries said yes to the proposal."]}
+{"id": "8s:f047ebf", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:96cb8f2", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:a4e8cbc", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1eb4548a-b10a4fb58", "verdict": "ok", "en": ["Is it your parents who are driving?", "Is it your parents who are giving a lift?", "Is it your parents who drive?"]}
+{"id": "8s:be03695", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:ccd98eb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32170bfdf-32239f328", "verdict": "reject", "reason": "Swedish error or not to imitate"}
+{"id": "lb:32345ee07-32fdafbd4", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:dbcf8fe", "verdict": "ok", "en": ["It is not clear why the robberies are increasing.", "It is not clear why the robberies increase."]}
+{"id": "8s:f00a2d6", "verdict": "ok", "en": ["The police do not know what the increase is due to.", "What the increase is due to, the police do not know.", "The police do not know what the increase depends on."]}
+{"id": "lb:32887447c-32ba4de17", "verdict": "ok", "en": ["Anyone who wants to buy alcohol must go to Systembolaget.", "Anyone who wants to buy alcohol has to go to Systembolaget.", "Those who want to buy alcohol must go to Systembolaget."]}
+{"id": "8s:f93e634", "verdict": "ok", "en": ["The large increase is due to several things.", "The big increase is due to several things.", "The large increase depends on several things."]}
+{"id": "8s:f971a8c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f9c5b96", "verdict": "ok", "en": ["Police officers and many volunteers are looking for the girl.", "Police officers and many volunteers are searching for the girl."]}
+{"id": "lb:32c813974-325ba21a5", "verdict": "ok", "en": ["No one knows for sure what the large increase is due to.", "Nobody knows for sure what the big increase is due to.", "No one knows for sure what the large increase depends on."]}
+{"id": "8s:038fc1f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1b3c0724-b10362568", "verdict": "ok", "en": ["Now the fun is over, Janne noted.", "Now the fun is over, noted Janne.", "Now the fun is over, Janne stated."]}
+{"id": "lb:b1c760186-b1162afd8", "verdict": "reject", "reason": "Swedish error or not to imitate"}
+{"id": "lb:b1ca1211b-b12874e8b", "verdict": "ok", "en": ["The fire brigade could not have done it better, thought Felix.", "The fire brigade could not have done it better, Felix thought.", "The fire department could not have done it better, thought Felix."]}
+{"id": "lb:2a390c4d-2a6b6a97", "verdict": "ok", "en": ["She puts her arm around him and pulls him close to her.", "She puts her arm around him and pulls him close.", "She is putting her arm around him and pulling him close to her."]}
+{"id": "8s:13df33b", "verdict": "ok", "en": ["The police officers and Systembolaget get the highest marks.", "The police officers and Systembolaget get the highest grade.", "The police officers and Systembolaget get the highest rating."]}
+{"id": "8s:13ec0fd", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "lb:32ad9b83b-32d9e4878", "verdict": "reject", "reason": "Swedish error or not to imitate"}
+{"id": "8s:1606ad2", "verdict": "ok", "en": ["It is a large increase from last year.", "It is a big increase from last year."]}

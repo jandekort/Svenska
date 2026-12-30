@@ -148,3 +148,68 @@
 {"id": "8s:03ee0ab", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:10c8d07d-103560ee", "verdict": "ok", "en": ["They started sitting together in the lessons.", "They began to sit together in the lessons.", "They started sitting together in class."]}
 {"id": "lb:10ca5f8b-10f1fe7d", "verdict": "ok", "en": ["Maja has lied to us again!"]}
+{"id": "lb:10d85ddd-1089420f", "verdict": "ok", "en": ["We let in some fresh air.", "We are letting in some fresh air.", "We let in a little fresh air."]}
+{"id": "8s:47d14a3", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:47a20e6", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:882967b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32a44e717-327c2d80d", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:16b6292", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:2a84f91a-2a425178", "verdict": "ok", "en": ["It sounded as if lightning struck!", "It sounded as if the lightning struck!", "It sounded like lightning struck!"]}
+{"id": "8s:063843b", "verdict": "ok", "en": ["The earthquake made many houses collapse.", "The earthquake caused many houses to collapse."]}
+{"id": "8s:f0bfeae", "verdict": "ok", "en": ["So far sixty people have become ill.", "So far sixty people have become sick.", "Sixty people have fallen ill so far."]}
+{"id": "lb:32abeacb5-323a09351", "verdict": "ok", "en": ["Several people have died from the heat.", "Several people have died of the heat."]}
+{"id": "lb:2a124b0b-2a803577", "verdict": "ok", "en": ["What if it keeps snowing all night!", "Imagine if it continues to snow all night!", "What if it continues snowing the whole night!"]}
+{"id": "8s:06185b1", "verdict": "ok", "en": ["Trees have fallen across many roads.", "Trees have fallen over many roads."]}
+{"id": "lb:32c53dba6-3277a2ba9", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:f04247f", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7eeddb9", "verdict": "ok", "en": ["The sea is several thousand metres deep.", "The sea is several thousand meters deep.", "The ocean is several thousand meters deep."]}
+{"id": "lb:b142a4340-b112fad46", "verdict": "ok", "en": ["He hung it up on a branch.", "He hung it on a branch."]}
+{"id": "lb:32952b327-32c0b1508", "verdict": "ok", "en": ["More than two hundred thousand people have lost their homes."]}
+{"id": "lb:32dba15be-328e873ce", "verdict": "ok", "en": ["The sun shone and there was a light wind.", "The sun was shining and there was a light wind.", "The sun was shining and the wind was blowing gently."]}
+{"id": "lb:2a405dc4-2ab41924", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13db4ed", "verdict": "ok", "en": ["There can also be strong wind.", "There may also be strong winds.", "It can also get very windy."]}
+{"id": "8s:0a98ee5", "verdict": "ok", "en": ["We are not allowed to damage trees either.", "We must not damage trees either.", "We may not harm trees either."]}
+{"id": "lb:b13ec7433-b1d04dcb3", "verdict": "ok", "en": ["Outside the window the shadows had become long.", "Outside the window the shadows had grown long."]}
+{"id": "8s:3e4ef6c", "verdict": "ok", "en": ["Now a new storm is moving in.", "A new storm is coming in now.", "Now a new storm is coming in."]}
+{"id": "8s:7ea277a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b16b3849f-b18a0b720", "verdict": "ok", "en": ["He threw it up onto the jetty.", "He threw it up on the dock.", "He threw it up onto the pier."]}
+{"id": "8s:7bd62f0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a7ca3cc-2a42f097", "verdict": "ok", "en": ["She grits her teeth.", "She is gritting her teeth.", "She clenches her teeth."]}
+{"id": "8s:a4531f4", "verdict": "ok", "en": ["The Swedish girls were deeply disappointed."]}
+{"id": "lb:2a70b39b-2a045cd2", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a0ac68b-2a2d0571", "verdict": "ok", "en": ["It is Martin, the one who never usually swears.", "It is Martin, he who usually never swears.", "It is Martin, the one who usually never swears."]}
+{"id": "8s:7e1cd94", "verdict": "ok", "en": ["People cut down too much forest.", "People are cutting down too much forest."]}
+{"id": "lb:32c8b9250-32d2eb5ac", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:13f7e94", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:108b2a7e-10f51baf", "verdict": "ok", "en": ["He hated the sun and the heat."]}
+{"id": "8s:7e16f4d", "verdict": "ok", "en": ["It is cold and it has snowed.", "It is cold and has snowed.", "It is cold and it has been snowing."]}
+{"id": "lb:2af37cd9-2a9ec626", "verdict": "ok", "en": ["What luck that the hat was so thick!", "How lucky that the hat was so thick!", "What luck that the cap was so thick!"]}
+{"id": "lb:106b24fe-10ad2827", "verdict": "reject", "reason": "needs context: vinden means the attic here, confusing next to the unit word vind (wind)"}
+{"id": "lb:32f246305-32e73398d", "verdict": "ok", "en": ["The man probably crashed into a tree.", "The man probably collided with a tree."]}
+{"id": "lb:101e1363-10f08c05", "verdict": "ok", "en": ["I draw in air.", "I am drawing in air.", "I breathe in."]}
+{"id": "lb:15381fcb-15019656", "verdict": "ok", "en": ["I saw a dark shadow."]}
+{"id": "8s:460f205", "verdict": "ok", "en": ["The storm has caused great damage.", "The storm has caused a lot of damage.", "The storm has caused major damage."]}
+{"id": "8s:8810916", "verdict": "ok", "en": ["Kebnekaise's southern peak is made of ice.", "The southern peak of Kebnekaise is made of ice.", "Kebnekaise's southern summit is made of ice."]}
+{"id": "lb:2ab9245c-2a9b9bf3", "verdict": "ok", "en": ["What if she doesn't get her rabbit!", "Imagine if she does not get her rabbit!"]}
+{"id": "lb:b1a790c12-b1660e87d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b143c36ad-b1de0756c", "verdict": "ok", "en": ["He drove like a madman.", "He drove like a maniac.", "He was driving like a madman."]}
+{"id": "8s:7e5e58c", "verdict": "ok", "en": ["The dog also bit a man.", "The dog bit a man too."]}
+{"id": "lb:320a891fd-32e261f70", "verdict": "ok", "en": ["Lightning struck the market and hit two people.", "The lightning struck the market and hit two people."]}
+{"id": "lb:b12ccbdc7-b188aeb73", "verdict": "ok", "en": ["Felix sighed deeply."]}
+{"id": "8s:be66bf3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c5ca65", "verdict": "ok", "en": ["The airport has opened again after the earthquake.", "The airport has reopened after the earthquake."]}
+{"id": "lb:b17f64d8d-b148db36e", "verdict": "ok", "en": ["The wife herself just kept quiet and turned away.", "The wife herself just stayed silent and turned away.", "The lady herself just kept quiet and turned away."]}
+{"id": "8s:be1a8c9", "verdict": "ok", "en": ["It happened only two hundred metres from land.", "It happened just two hundred meters from land.", "It happened only two hundred meters from shore."]}
+{"id": "8s:850e587", "verdict": "ok", "en": ["Researchers want to know things about the moon.", "Scientists want to know things about the moon."]}
+{"id": "lb:100a9892-1053d0bd", "verdict": "ok", "en": ["He swore never to touch a ball again.", "He swore that he would never touch a ball again."]}
+{"id": "8s:47c781a", "verdict": "ok", "en": ["More than sixty people are missing."]}
+{"id": "8s:033b08d", "verdict": "ok", "en": ["They have bought several good players."]}
+{"id": "8s:033d5a0", "verdict": "ok", "en": ["Both teams took five penalties each."]}
+{"id": "8s:03453a2", "verdict": "ok", "en": ["It was that car that burned.", "It was that car that was burning.", "It was that car that was on fire."]}
+{"id": "8s:0358ca2", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:10678f00-10d4491c", "verdict": "ok", "en": ["Erik's dad only knew a little Spanish.", "Erik's father only knew a little Spanish.", "Erik's dad could only speak a little Spanish."]}
+{"id": "8s:03a2d88", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:10788061-101b143e", "verdict": "ok", "en": ["He had given it a little milk.", "He had given it some milk."]}
+{"id": "8s:03bc835", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:03c46d7", "verdict": "ok", "en": ["Several buildings with apartments started to burn.", "Several houses with apartments began to burn.", "Several buildings with flats started burning."]}
+{"id": "lb:10b6d31f-1058fbcd", "verdict": "ok", "en": ["Erik had known about it for a long time."]}

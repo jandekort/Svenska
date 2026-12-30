@@ -148,3 +148,75 @@
 {"id": "8s:7b7d7ec", "verdict": "reject", "reason": "unsuitable: death"}
 {"id": "lb:b1ab91e4c-b1f5216dc", "verdict": "ok", "en": ["Are you sitting there waiting for the old man?", "Are you sitting there and waiting for the old man?"]}
 {"id": "8s:7bc4333", "verdict": "ok", "en": ["Among the women, Hanna Öberg was the best.", "Among the ladies, Hanna Öberg was the best."]}
+{"id": "8s:3e1e8c9", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:03de289", "verdict": "ok", "en": ["Kiss has had several different members."]}
+{"id": "8s:0a5f1a9", "verdict": "reject", "reason": "needs context: which machine"}
+{"id": "lb:8ac736c83-8a084ac74", "verdict": "ok", "en": ["She would like to work at a hotel abroad.", "She would like to work in hotels abroad.", "She would like to work at hotels abroad."]}
+{"id": "lb:325995be5-328dca566", "verdict": "ok", "en": ["Refugees often come to Sweden by boat or plane.", "Refugees often come to Sweden by boat or by air."]}
+{"id": "lb:b18aa16ef-b1318f9d1", "verdict": "ok", "en": ["We have to get out of here, and fast!", "We must get away from here, and quickly!"]}
+{"id": "8s:852975d", "verdict": "ok", "en": ["Spanish farmers grow a great many tomatoes.", "Spanish farmers grow very many tomatoes.", "Spanish farmers grow a lot of tomatoes."]}
+{"id": "8s:3effe7f", "verdict": "ok", "en": ["The tickets for the match sold out immediately.", "The tickets to the game sold out right away."]}
+{"id": "8s:f9befc9", "verdict": "ok", "en": ["About a thousand guests are at the hotel.", "Around a thousand guests are at the hotel."]}
+{"id": "8s:857b50f", "verdict": "ok", "en": ["Now many people buy trips abroad.", "Now many people are buying trips abroad."]}
+{"id": "8s:4cc5ff0", "verdict": "reject", "reason": "specific news event, person or organisation; violent context"}
+{"id": "lb:3256648b1-327693f3c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32ec167e5-32aa70b3e", "verdict": "reject", "reason": "unsuitable content; needs context"}
+{"id": "8s:f9edf4d", "verdict": "ok", "en": ["The poisons come from cars and factories.", "The toxins come from cars and factories."]}
+{"id": "lb:1516f0a2-15688ab0", "verdict": "ok", "en": ["Everyone was going to go to the village's little church.", "Everyone was to go to the village's little church.", "Everyone would go to the village's small church."]}
+{"id": "8s:7e29fa5", "verdict": "ok", "en": ["He is getting his driving licence.", "He is in the process of getting a driving licence.", "He is getting his driver's license."]}
+{"id": "lb:32e3bbb80-3212da6ca", "verdict": "ok", "en": ["He has taken a taxi to save time.", "He has gone by taxi in order to save time."]}
+{"id": "8s:0303d5e", "verdict": "ok", "en": ["We also have several guests with us.", "We also have several guests at our place."]}
+{"id": "lb:b1f0d36b5-b148a0207", "verdict": "ok", "en": ["With Jonathan as my boyfriend, I do not need to be afraid any longer.", "With Jonathan as a boyfriend, I do not need to be afraid anymore."]}
+{"id": "8s:7e0785a", "verdict": "ok", "en": ["It is Einar's girlfriend who is arranging the meeting.", "It is Einar's girlfriend who arranges the meeting."]}
+{"id": "lb:15f9ab27-1562f1b1", "verdict": "reject", "reason": "ambiguous without context: 'passet' (shift or session), not the passport sense"}
+{"id": "8s:039573a", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:038cd0e", "verdict": "ok", "en": ["The poison PFAS is found almost everywhere.", "The toxin PFAS exists almost everywhere."]}
+{"id": "8s:f96ccee", "verdict": "ok", "en": ["Of course trains are better than planes.", "Surely trains are better than flying."]}
+{"id": "lb:8af67ab26-8a335ac35", "verdict": "ok", "en": ["Many more people who have disabilities must be able to get a driving licence.", "Many more who have disabilities must be able to get a driver's license."]}
+{"id": "lb:2ad77fd4-2ae04917", "verdict": "ok", "en": ["Now we are leaving here.", "Now we are going away from here.", "Now let's get out of here."]}
+{"id": "lb:8abb9b10e-8a9247e02", "verdict": "ok", "en": ["It was not possible to get hold of a taxi.", "It was impossible to get a taxi."]}
+{"id": "8s:3e4064b", "verdict": "ok", "en": ["Other guests at the club tell the same thing.", "Other guests at the club say the same thing."]}
+{"id": "8s:470b31b", "verdict": "ok", "en": ["Ten Spanish players are on the list."]}
+{"id": "8s:88c412f", "verdict": "reject", "reason": "not to imitate: statement punctuated as a question; news event"}
+{"id": "8s:f05f633", "verdict": "ok", "en": ["She has been allowed to go abroad too.", "She has got to go abroad too.", "She has had to go abroad too."]}
+{"id": "8s:4c7cb24", "verdict": "reject", "reason": "unsuitable content (crime); needs context"}
+{"id": "8s:be72b8e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32b18065b-3256a585d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a242503-2ac692e0", "verdict": "ok", "en": ["You see the whole schoolyard, as if from an airplane.", "One sees the whole schoolyard, as from an aeroplane."]}
+{"id": "8s:3ec862b", "verdict": "ok", "en": ["You do not notice the poisons right away.", "One does not notice the toxins immediately."]}
+{"id": "8s:be85298", "verdict": "ok", "en": ["Heathrow is one of the world's largest airports.", "Heathrow is one of the biggest airports in the world."]}
+{"id": "8s:16dde78", "verdict": "ok", "en": ["One and a half million people visited the museum."]}
+{"id": "8s:dbacb1e", "verdict": "ok", "en": ["One of these heroes is a friend of mine."]}
+{"id": "lb:10059f5d-10869b43", "verdict": "ok", "en": ["You can never know with Raja.", "One can never know with Raja."]}
+{"id": "8s:030838d", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:0317162", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:1033db4c-103e8ce2", "verdict": "ok", "en": ["You can read letters many times.", "One can read letters many times."]}
+{"id": "lb:106012c9-10f0a8fe", "verdict": "ok", "en": ["At Grandpa's, people took it easy.", "At Grandfather's, you took it easy."]}
+{"id": "lb:1064ae6c-10c0a8f0", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:10bf4ad1-10f34405", "verdict": "ok", "en": ["You must keep what you promise.", "One must keep what one promises.", "You have to keep your promises."]}
+{"id": "lb:10c825d0-10614d5c", "verdict": "ok", "en": ["One may wonder why, thought Erik.", "You can wonder why, Erik thought."]}
+{"id": "lb:10ec2b29-1053595e", "verdict": "ok", "en": ["Do you know how to drive too?", "Do you also know how one drives?"]}
+{"id": "8s:03b251a", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:03be2a1", "verdict": "reject", "reason": "needs context: which authors; specific news event, person or organisation"}
+{"id": "lb:2a52ccdc-2a3aeab6", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:3239127e8-329eb57c5", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:32d1c53c9-32393ca55", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a9666b56-8ab71636b", "verdict": "ok", "en": ["You cannot do that any longer.", "One cannot do that anymore."]}
+{"id": "lb:8af7808e0-8a6aab7b2", "verdict": "ok", "en": ["You can get different amounts of money.", "One can get different amounts of money."]}
+{"id": "lb:b108b3a1e-b1f01422b", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:b10f1e273-b1a474ffe", "verdict": "ok", "en": ["You are not allowed to go in.", "One is not allowed to go in, after all.", "You may not go in, you know."]}
+{"id": "8s:0a1aa4f", "verdict": "reject", "reason": "needs context: which military; news"}
+{"id": "lb:b14f90155-b14bcc906", "verdict": "ok", "en": ["You cannot decide that yourself.", "One cannot decide that oneself."]}
+{"id": "lb:b16284bdc-b1153d128", "verdict": "ok", "en": ["It is a role you play.", "It is a role one plays."]}
+{"id": "lb:b17d7a54a-b12f45f88", "verdict": "ok", "en": ["You cannot have better friends.", "One cannot have better friends."]}
+{"id": "8s:0a8c331", "verdict": "ok", "en": ["I think that you have to vote.", "I think that one must vote.", "I think people have to vote."]}
+{"id": "lb:b1bdbff52-b15d0c9e8", "verdict": "reject", "reason": "fragment: starts with 'Fast', continues an unseen statement"}
+{"id": "lb:1001fd9a-10096dae", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:130ffed", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:1058c2a4-108113e9", "verdict": "reject", "reason": "not to imitate: nonstandard spelling 'sej'; needs context"}
+{"id": "8s:134a58a", "verdict": "ok", "en": ["She is one of the authority's experts.", "She is one of the agency's experts."]}
+{"id": "8s:136ba5d", "verdict": "ok", "en": ["She is one of the best."]}
+{"id": "lb:10b3cdc5-10be2274", "verdict": "ok", "en": ["People laughed in order not to be left out.", "You laughed so as not to be left out.", "One laughed in order not to be on the outside."]}
+{"id": "lb:10553edc-103f0e77", "verdict": "ok", "en": ["He is coming straight towards me.", "He comes straight toward me."]}
+{"id": "lb:327164a9b-32be98d05", "verdict": "ok", "en": ["Many towns and villages ended up under water.", "Many cities and villages ended up under water."]}
+{"id": "lb:32c4f1cb3-3248c7177", "verdict": "reject", "reason": "specific news event, person or organisation"}

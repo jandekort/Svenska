@@ -148,3 +148,68 @@
 {"id": "8s:3e80d5c", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:4603317", "verdict": "reject", "reason": "unsuitable content: violent news report"}
 {"id": "lb:32d7dba0f-32811dbba", "verdict": "ok", "en": ["She became so popular that she was called the people's princess."]}
+{"id": "lb:10643802-106d0a34", "verdict": "ok", "en": ["Is it you or I who is judging?", "Is it you or me who is judging?", "Is it you or I who judges?"]}
+{"id": "lb:3205f7816-32f98fd3d", "verdict": "ok", "en": ["The number who died fell by a third.", "The number of people who died fell by a third.", "The number who died dropped by a third."]}
+{"id": "lb:8a180870e-8a4791ba5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06031c5", "verdict": "ok", "en": ["Those who rob sometimes have a knife.", "The people who rob sometimes have a knife."]}
+{"id": "8s:47273f5", "verdict": "ok", "en": ["It is a robot that has done the job.", "It is a robot that did the job."]}
+{"id": "lb:32664f7c3-32284d5c3", "verdict": "ok", "en": ["Every day we owe a little more.", "Each day we owe a little more."]}
+{"id": "8s:03edd9e", "verdict": "ok", "en": ["The number of people who are unemployed is also increasing.", "The number of people who are unemployed also increases.", "The number of people who are unemployed is increasing too."]}
+{"id": "lb:32a3a4b93-327f22b8b", "verdict": "ok", "en": ["Several hundred police officers have searched for the murderer.", "Several hundred police officers have looked for the murderer.", "Several hundred police officers have been searching for the murderer."]}
+{"id": "8s:4ceecef", "verdict": "ok", "en": ["Click here to get to the text.", "Click here to come to the text."]}
+{"id": "8s:0ad0afc", "verdict": "ok", "en": ["It is a camera that measures sound.", "It is a camera which measures sound."]}
+{"id": "lb:3216ca667-321c9e1ab", "verdict": "ok", "en": ["The police have a lot of evidence against him.", "The police have much evidence against him."]}
+{"id": "8s:03c1dfb", "verdict": "ok", "en": ["It is a song with a lot of energy.", "It is a song with much energy."]}
+{"id": "8s:16202ba", "verdict": "ok", "en": ["Several companies work with healthcare online.", "Several companies are working with healthcare online.", "Several companies work with care on the internet."]}
+{"id": "lb:32373c307-32a75ac59", "verdict": "ok", "en": ["The bank has helped thousands of people out of poverty.", "The bank has helped thousands of people away from poverty."]}
+{"id": "lb:8ae94c38e-8a36e11ab", "verdict": "ok", "en": ["The law says who may become king or queen.", "The law says who is allowed to become king or queen.", "The law says who can become king or queen."]}
+{"id": "lb:325870b11-3235354ee", "verdict": "ok", "en": ["The police do not know who the murderers are.", "Who the murderers are, the police do not know."]}
+{"id": "lb:8aefc21f5-8a129ea70", "verdict": "ok", "en": ["Each point is one week of studies.", "Every point is a week of studies.", "Each point is a week's studies."]}
+{"id": "8s:7268259", "verdict": "ok", "en": ["Knowledge gives freedom and knowledge gives power."]}
+{"id": "8s:db365ca", "verdict": "ok", "en": ["A kilo of strawberries can cost a hundred kronor.", "One kilo of strawberries can cost one hundred kronor.", "A kilo of strawberries can cost a hundred crowns."]}
+{"id": "lb:2a0265e8-2a6999df", "verdict": "ok", "en": ["It weighs almost nothing.", "It weighs nearly nothing."]}
+{"id": "lb:b1ea46d67-b1d6141c2", "verdict": "ok", "en": ["Now it is Amanda's turn to prove that she is good enough."]}
+{"id": "8s:969a72c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f90c74b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:962abaa", "verdict": "reject", "reason": "unsuitable: missile strike, news event"}
+{"id": "lb:10cb4359-101e00c8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:bee56a9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1375e78", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e3fc30", "verdict": "ok", "en": ["Camilla becomes queen when Charles becomes king.", "Camilla will become queen when Charles becomes king.", "Camilla will be queen when Charles becomes king."]}
+{"id": "lb:32896dc1d-321281e7e", "verdict": "reject", "reason": "Swedish not to imitate: antalet blir fler"}
+{"id": "lb:8afa3944b-8ae2ca8df", "verdict": "ok", "en": ["Click here to be able to choose your own health centre.", "Click here to be able to choose your own health center."]}
+{"id": "8s:065af22", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:8574111", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:160a409", "verdict": "ok", "en": ["Most people change their address online.", "Most people change address on the internet.", "Most change their address online."]}
+{"id": "lb:b1b44abba-b1e8efcb0", "verdict": "ok", "en": ["I am thinking about the human being's freedom to choose their life.", "I think about man's freedom to choose his life.", "I am thinking about people's freedom to choose their life."]}
+{"id": "8s:dba043e", "verdict": "ok", "en": ["A whale weighs about three thousand kilos.", "A whale weighs approximately three thousand kilos.", "A whale weighs around three thousand kilos."]}
+{"id": "8s:db04215", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc74b10", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4cf1938", "verdict": "ok", "en": ["The police are now warning about these thieves.", "The police now warn about these thieves.", "The police are now warning of these thieves."]}
+{"id": "8s:468fc25", "verdict": "ok", "en": ["None of them spoke English well enough.", "None of them spoke sufficiently good English."]}
+{"id": "lb:2a3d059d-2aa77c09", "verdict": "reject", "reason": "Swedish not to imitate: colloquial comma splice"}
+{"id": "8s:969a015", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06f973c", "verdict": "reject", "reason": "Swedish not to imitate: awkward apposition"}
+{"id": "lb:8af7ab762-8ad09e1c6", "verdict": "ok", "en": ["People did not understand the technology and what was happening.", "People did not understand the technology and what happened."]}
+{"id": "lb:8af87e63e-8ad3d35e1", "verdict": "ok", "en": ["When you know too little, you often judge.", "When one knows too little, one often judges."]}
+{"id": "8s:3e71105", "verdict": "ok", "en": ["He thought that the judges had judged wrongly.", "He thought that the judges had judged wrong."]}
+{"id": "8s:4653cd9", "verdict": "ok", "en": ["It does not matter if the murderer confesses.", "It does not matter whether the murderer confesses."]}
+{"id": "lb:32263d0c3-320f2b70d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:46c988d", "verdict": "ok", "en": ["A court had sentenced him to death."]}
+{"id": "lb:322b44af8-32108f578", "verdict": "ok", "en": ["Several people saw the murderer when he fled from the house.", "Several people saw the murderer as he fled from the house."]}
+{"id": "8s:46df9b0", "verdict": "ok", "en": ["Groups of young people started to fight against the police.", "Groups of young people began fighting the police.", "Groups of youths started fighting against the police."]}
+{"id": "8s:470aa5c", "verdict": "ok", "en": ["The district court sentenced them to four years in prison.", "The district court sentenced them to four years' imprisonment."]}
+{"id": "8s:4734913", "verdict": "ok", "en": ["The evidence against him has been too poor.", "The evidence against him has been too weak.", "The evidence against him has been too bad."]}
+{"id": "8s:47450af", "verdict": "ok", "en": ["The threats have been going on for a long time.", "The threats have gone on for a long time."]}
+{"id": "8s:47a732a", "verdict": "ok", "en": ["The court of appeal sentenced the couple to three years in prison.", "The court of appeal sentenced the couple to three years' imprisonment."]}
+{"id": "8s:47c42f8", "verdict": "ok", "en": ["They threatened him and stole his computer."]}
+{"id": "lb:329573a9c-3220c097d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4c8d73d", "verdict": "ok", "en": ["They are afraid of threats and violence.", "They are scared of threats and violence."]}
+{"id": "lb:32ea3929c-324d9555d", "verdict": "ok", "en": ["He did not dare to continue judging.", "He did not dare to go on judging.", "He did not dare continue to judge."]}
+{"id": "8s:725ce38", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:32f62c295-3217545ca", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:72c3148", "verdict": "ok", "en": ["Violence and threats affect pupils every day.", "Violence and threats affect students every day."]}
+{"id": "8s:72d7318", "verdict": "ok", "en": ["The police still have no traces of the murderer.", "The police do not yet have any traces of the murderer.", "The police still have no trace of the murderer."]}
+{"id": "lb:8a3862389-8af6d6004", "verdict": "ok", "en": ["How much energy we need depends on several things."]}
+{"id": "8s:7b06818", "verdict": "ok", "en": ["The new cars have a new technology.", "The new cars have new technology."]}
+{"id": "8s:7b6e691", "verdict": "reject", "reason": "needs context"}

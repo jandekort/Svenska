@@ -148,3 +148,69 @@
 {"id": "lb:3282b1861-321e12430", "verdict": "ok", "en": ["One of them was injured, but not seriously.", "One of them was hurt, but not seriously."]}
 {"id": "8s:0ade149", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:328804646-321e10476", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7b4dc22", "verdict": "ok", "en": ["She is tired and sometimes has a fever.", "She is tired and has a fever sometimes."]}
+{"id": "lb:2afd3d5b-2ae18a78", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a05894d-2ac3d3be", "verdict": "ok", "en": ["He looks at Ruben, who is bleeding from the nose.", "He is looking at Ruben, who is bleeding from the nose."]}
+{"id": "8s:0a4cc11", "verdict": "ok", "en": ["Anyone who is allergic can take medicine.", "Those who are allergic can take medicine."]}
+{"id": "8s:031ee30", "verdict": "ok", "en": ["People are shocked by what has happened.", "People are shocked by what happened."]}
+{"id": "8s:03c0ec2", "verdict": "ok", "en": ["Several people wanted to buy the painting at the auction."]}
+{"id": "lb:32057a176-3244ab5b4", "verdict": "ok", "en": ["Today we operate on a thousand people every year.", "Today we operate on a thousand people each year."]}
+{"id": "8s:c43611b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a6391343-8a5cb0a76", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ba14de", "verdict": "ok", "en": ["Bukowskis is a company that has auctions.", "Bukowskis is a company that holds auctions."]}
+{"id": "lb:32b862a76-32f3dded9", "verdict": "ok", "en": ["They are often put on sick leave and then become unemployed.", "They often end up on sick leave and then unemployed."]}
+{"id": "8s:06c350f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:325fa5c6f-328c5ec37", "verdict": "ok", "en": ["He has reported what happened to the police.", "He has reported what has happened to the police."]}
+{"id": "8s:0612cac", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e8a4d2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4793784", "verdict": "ok", "en": ["Mothers are on sick leave much more often than fathers."]}
+{"id": "8s:3eb0bf9", "verdict": "ok", "en": ["Pakistan has had problems with terrorism for a long time.", "Pakistan has long had problems with terrorism."]}
+{"id": "lb:2abaa964-2a136bcd", "verdict": "ok", "en": ["He just kicks some stones.", "He is just kicking some stones."]}
+{"id": "8s:3e7b633", "verdict": "reject", "reason": "Swedish error"}
+{"id": "8s:470dfb9", "verdict": "ok", "en": ["More and more Swedes give blood to the hospitals.", "More and more Swedes are giving blood to the hospitals."]}
+{"id": "lb:10c40166-10829941", "verdict": "ok", "en": ["I get completely dizzy.", "I am getting completely dizzy."]}
+{"id": "8s:72ecde6", "verdict": "ok", "en": ["He got a cough and a high fever."]}
+{"id": "8s:16e8a69", "verdict": "ok", "en": ["He is charged with twelve different crimes.", "He is indicted for twelve different crimes."]}
+{"id": "8s:8518727", "verdict": "ok", "en": ["Four people were also acquitted by the court."]}
+{"id": "lb:32f0a420a-32f50fe53", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327438637-32bb8aee5", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:32df05bdd-327cf6d33", "verdict": "ok", "en": ["Five ministers will be questioned about what happened.", "Five ministers are going to be questioned about what happened."]}
+{"id": "lb:32a5396af-3238099a4", "verdict": "ok", "en": ["Earlier there were also many who were put on sick leave.", "Previously there were also many who were put on sick leave."]}
+{"id": "lb:3203e3be6-324615d88", "verdict": "ok", "en": ["The police have not arrested any suspect.", "The police have not arrested a suspect."]}
+{"id": "8s:3ec4da7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:03d9b37", "verdict": "ok", "en": ["She is going to interview the leaders of all the parties.", "She will interview the leaders of all the parties."]}
+{"id": "lb:329734f0c-3249195c2", "verdict": "ok", "en": ["Several Swedes were reported to the police for crimes."]}
+{"id": "lb:b147d7d39-b1de32a6e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:326bfbc67-32a6effdb", "verdict": "ok", "en": ["Maybe she will be forced to have surgery on both knees.", "Perhaps she will be forced to have surgery on both knees.", "Maybe she will be forced to have both knees operated on."]}
+{"id": "8s:462076d", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32dead5d2-32f946a66", "verdict": "ok", "en": ["The doctors say that the operation went well.", "The doctors say the surgery went well."]}
+{"id": "8s:4617af8", "verdict": "reject", "reason": "idiom, not literally translatable"}
+{"id": "lb:2a93afe8-2a5a0d86", "verdict": "ok", "en": ["She gets completely dizzy.", "She is getting completely dizzy."]}
+{"id": "8s:8566756", "verdict": "ok", "en": ["Many people can get a cough from the cold.", "Many can get a cough from the cold."]}
+{"id": "lb:32e34e33d-3296a5518", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:461f12e", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:8ae14eef0-8a4caff11", "verdict": "ok", "en": ["The money is paid out to the person you care for.", "The money is paid out to the one you care for."]}
+{"id": "lb:8a251bce6-8a8675b1c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88ceb6c", "verdict": "reject", "reason": "unsuitable: sexual violence"}
+{"id": "lb:b1ccc11d9-b191a04e8", "verdict": "ok", "en": ["It cannot be compared.", "It is not possible to compare."]}
+{"id": "8s:3ee341f", "verdict": "ok", "en": ["He was not injured but very shocked.", "He was not hurt but very shocked."]}
+{"id": "8s:4c96e8c", "verdict": "ok", "en": ["The police officers will now question the suspected men.", "The police officers are now going to question the suspected men."]}
+{"id": "lb:32041a892-3268105af", "verdict": "ok", "en": ["They are both suspected of the murders."]}
+{"id": "8s:46d270f", "verdict": "ok", "en": ["They want to protest against the violence and the terrorism.", "They want to protest against violence and terrorism."]}
+{"id": "8s:06b89f1", "verdict": "ok", "en": ["The researchers have interviewed several thousand people."]}
+{"id": "8s:164e25f", "verdict": "ok", "en": ["Sarah Sjöström finished the season very well.", "Sarah Sjöström ended the season very well."]}
+{"id": "8s:032349e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3211f9bdf-32ec296df", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:061fffe", "verdict": "ok", "en": ["In recent months, several rules have been changed.", "In the last few months, several rules have been changed."]}
+{"id": "8s:066b76b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:322d1aab7-326e2b832", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:322eb4ccf-3277d51d3", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:3232a5dff-32882b87d", "verdict": "reject", "reason": "Swedish error"}
+{"id": "8s:06f59f1", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:06fe409", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:323e86506-3227a44b9", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:3242b6bd3-32109eacd", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0a1b041", "verdict": "reject", "reason": "doubtful usage: 'mot de som'"}
+{"id": "lb:32442fa10-320736b7a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a2df26", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:0a520b1", "verdict": "ok", "en": ["The children are always the ones who are hit the hardest.", "The children are always the ones who are affected the worst."]}

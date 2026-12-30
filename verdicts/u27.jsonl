@@ -128,3 +128,86 @@
 {"id": "8s:032e244", "verdict": "ok", "en": ["It was dead."]}
 {"id": "lb:b15f3f3c3-b1c962813", "verdict": "ok", "en": ["I do not want to be dead!"]}
 {"id": "8s:0624d1d", "verdict": "reject", "reason": "specific news person"}
+{"id": "lb:2aefbc02-2a83d559", "verdict": "ok", "en": ["Finally the film is over.", "The film is finally over.", "Finally the movie is over."]}
+{"id": "8s:881e140", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:063334f", "verdict": "ok", "en": ["Sweden missed many chances.", "Sweden missed a lot of chances."]}
+{"id": "lb:10ff0a75-10ed7353", "verdict": "ok", "en": ["The match was over.", "The game was over."]}
+{"id": "lb:108f9a46-10015a93", "verdict": "reject", "reason": "odd Swedish, not something to imitate"}
+{"id": "lb:b1c091d51-b158bb9ee", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:167ee06", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "lb:8ad8aace0-8a40abb19", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15fcabaa-157174ad", "verdict": "ok", "en": ["The break was over.", "Recess was over."]}
+{"id": "8s:7e27dd0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aed3a8d-2ab594e0", "verdict": "ok", "en": ["Now you can be satisfied.", "Now you can be pleased.", "You can be satisfied now."]}
+{"id": "8s:0a91016", "verdict": "ok", "en": ["The government has run out of money.", "The government is out of money."]}
+{"id": "lb:2a78846e-2a8aeadd", "verdict": "ok", "en": ["Inez and Mom talk a little while they eat.", "Inez and Mom are talking a little while they are eating.", "Inez and Mum talk a little while they eat."]}
+{"id": "8s:be0e650", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:8587775", "verdict": "ok", "en": ["Those who walk are hard to see.", "People who walk are hard to see."]}
+{"id": "8s:06337a9", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "8s:0675c7e", "verdict": "ok", "en": ["It has been a long struggle.", "It has been a long fight."]}
+{"id": "8s:7e28ab2", "verdict": "ok", "en": ["Sweden had the lead.", "Sweden was in the lead."]}
+{"id": "8s:f9e963b", "verdict": "ok", "en": ["The war is far from over."]}
+{"id": "8s:853051d", "verdict": "reject", "reason": "political or news-specific content"}
+{"id": "8s:be52568", "verdict": "ok", "en": ["Sweden only came fifth.", "Sweden only finished fifth.", "Sweden came only fifth."]}
+{"id": "lb:10703cca-109c623f", "verdict": "ok", "en": ["It does not help to turn back.", "Turning back does not help."]}
+{"id": "lb:153a1774-155a5224", "verdict": "ok", "en": ["When we arrived, the schoolyard was full of people.", "When we got there, the schoolyard was full of people."]}
+{"id": "8s:7e4c134", "verdict": "ok", "en": ["Do you like your job?", "Are you happy with your job?", "Do you enjoy your job?"]}
+{"id": "lb:1021002a-109f2af0", "verdict": "reject", "reason": "uses fritids (after-school care), not the unit word fritid"}
+{"id": "8s:0653442", "verdict": "ok", "en": ["Love is exciting."]}
+{"id": "lb:b12397dcd-b103d4893", "verdict": "ok", "en": ["I was satisfied.", "I was pleased.", "I was content."]}
+{"id": "8s:0ab0c37", "verdict": "ok", "en": ["They have run out of money.", "They are out of money."]}
+{"id": "lb:b14aabcfe-b1ea4fa13", "verdict": "ok", "en": ["While I was talking, I thought of something.", "While I talked, I thought of something.", "While I was talking, I thought of one thing."]}
+{"id": "8s:0666f39", "verdict": "ok", "en": ["We wish for things for Christmas."]}
+{"id": "8s:cc496b2", "verdict": "ok", "en": ["The light is on its way back.", "The light is coming back."]}
+{"id": "8s:db31752", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:85dcb87", "verdict": "ok", "en": ["Mountains can be seen far away.", "You can see mountains far away.", "Mountains are visible far away."]}
+{"id": "lb:2ae152eb-2a93a564", "verdict": "ok", "en": ["Are you worried about something?", "Are you worried about anything?"]}
+{"id": "8s:13c2eb9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:472a41b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e59a43", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "lb:b19f99b01-b13b74dcc", "verdict": "ok", "en": ["You were not allowed to leave me!", "You were not allowed to walk away from me!"]}
+{"id": "8s:8814870", "verdict": "ok", "en": ["We miss too much.", "We are missing too much."]}
+{"id": "lb:b1bd8fcca-b1aaeccae", "verdict": "ok", "en": ["We have already decided that.", "We have already decided that, you know."]}
+{"id": "8s:0364b8b", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "lb:b10bcc96d-b151d4038", "verdict": "reject", "reason": "nonstandard spelling sej"}
+{"id": "lb:2a934a2d-2ab26c84", "verdict": "ok", "en": ["She is on her way across the schoolyard together with Filippa.", "She is on her way across the schoolyard with Filippa."]}
+{"id": "8s:dbc356f", "verdict": "ok", "en": ["What have I missed?", "What did I miss?"]}
+{"id": "8s:f3d2419", "verdict": "ok", "en": ["I hate many things.", "I hate a lot of things."]}
+{"id": "8s:f944c3e", "verdict": "ok", "en": ["She missed three times."]}
+{"id": "8s:0388baf", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:132ee00", "verdict": "ok", "en": ["I am proud of us."]}
+{"id": "8s:137aaac", "verdict": "ok", "en": ["There are broken windows everywhere."]}
+{"id": "8s:13b7617", "verdict": "ok", "en": ["He came fifth.", "He finished fifth.", "He came in fifth."]}
+{"id": "8s:13cfedc", "verdict": "reject", "reason": "political or news-specific content"}
+{"id": "8s:13d77b0", "verdict": "ok", "en": ["Last year Sweden came fifth.", "Last year Sweden finished fifth.", "Sweden came fifth last year."]}
+{"id": "8s:1644336", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "8s:1684536", "verdict": "ok", "en": ["I am proud of that.", "That I am proud of."]}
+{"id": "8s:16ef018", "verdict": "ok", "en": ["She came fifth.", "She finished fifth.", "She came in fifth."]}
+{"id": "8s:3e993a1", "verdict": "ok", "en": ["Sweden finished fifth.", "Sweden ended up fifth.", "Sweden came fifth."]}
+{"id": "8s:3ecb5d7", "verdict": "ok", "en": ["We are proud of that.", "That we are proud of."]}
+{"id": "8s:722917f", "verdict": "ok", "en": ["They had run out of money.", "They were out of money."]}
+{"id": "8s:7b30bb3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bf7e98", "verdict": "ok", "en": ["Now they finally get their summer holiday.", "Now they are finally getting their summer holiday.", "Now they finally get summer vacation."]}
+{"id": "8s:7e3a867", "verdict": "reject", "reason": "specific person or organisation"}
+{"id": "8s:7e5913b", "verdict": "reject", "reason": "political or news-specific content"}
+{"id": "8s:7e9a459", "verdict": "ok", "en": ["They came fifth.", "They finished fifth.", "They came in fifth."]}
+{"id": "lb:b15b6b764-b103fc2d0", "verdict": "reject", "reason": "grammar: supine without auxiliary"}
+{"id": "8s:85b4ec9", "verdict": "ok", "en": ["I am proud of the team."]}
+{"id": "lb:b16e2e043-b1d84d702", "verdict": "ok", "en": ["I smile proudly.", "I am smiling proudly."]}
+{"id": "lb:b18ee91d4-b16ceb60a", "verdict": "ok", "en": ["He and Ludde are happy together.", "He and Ludde get along well together.", "He and Ludde enjoy being together."]}
+{"id": "lb:b19a37492-b10d57d61", "verdict": "ok", "en": ["No one said anything.", "Nobody said anything."]}
+{"id": "8s:8877019", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a4c74c5", "verdict": "reject", "reason": "political or news-specific content"}
+{"id": "lb:b1a5ff4d3-b1c4b6430", "verdict": "reject", "reason": "odd Swedish, not something to imitate"}
+{"id": "8s:a4e947b", "verdict": "ok", "en": ["He is very happy there.", "He likes it very much there."]}
+{"id": "lb:b1b159fdf-b1fef93ff", "verdict": "ok", "en": ["The music was over.", "The music was finished."]}
+{"id": "8s:bed222e", "verdict": "ok", "en": ["I am happy with life.", "I am happy with my life."]}
+{"id": "lb:b1c69e78b-b16ba4a26", "verdict": "ok", "en": ["Do you like it at Grandma's?", "Are you happy at Grandma's?", "Do you like it at Grandmother's?"]}
+{"id": "8s:bed428f", "verdict": "ok", "en": ["He does not belong to the government's party."]}
+{"id": "lb:b1ca1b462-b1ddf66d3", "verdict": "ok", "en": ["He sets off.", "He takes off.", "He is setting off."]}
+{"id": "8s:c408997", "verdict": "ok", "en": ["She came fifth.", "She finished fifth.", "She came in fifth."]}
+{"id": "lb:b1d18fe4c-b12d43b02", "verdict": "ok", "en": ["Is something wrong?", "Is something the matter?", "Is there something?"]}
+{"id": "8s:c449e52", "verdict": "reject", "reason": "political or news-specific content"}
+{"id": "lb:b1deef2ca-b1fef51bd", "verdict": "ok", "en": ["Did you get scared of something?", "Did you get scared of anything?", "Were you frightened by something?"]}
+{"id": "8s:c49bb98", "verdict": "ok", "en": ["I am proud of them."]}
+{"id": "lb:b1f146261-b1e5af0e5", "verdict": "ok", "en": ["Not a person is to be seen.", "Not a person can be seen.", "Not a soul is in sight."]}

@@ -9,16 +9,19 @@
 {"id": "lb:10835426-104c1e17", "unit": 34, "sv": "Du ser ju hemsk ut.", "en": ["You look terrible.", "You look awful."], "source": "LäSBarT", "targets": ["hemsk/av"]}
 {"id": "lb:b1447b763-b14ba39b8", "unit": 34, "sv": "Är vi inte framme snart?", "en": ["Are we not there soon?", "Will we not be there soon?"], "source": "LäSBarT", "targets": ["framme/x"]}
 {"id": "8s:0373815", "unit": 34, "sv": "De har gjort fem skivor.", "en": ["They have made five records.", "They have made five albums."], "source": "8 Sidor", "targets": ["skiva/nn"]}
+{"id": "lb:2a5b5952-2a79614c", "unit": 34, "sv": "Det är en varm dag.", "en": ["It is a warm day."], "source": "LäSBarT", "targets": ["varm/av"]}
 {"id": "8s:0a2cd4c", "unit": 34, "sv": "Nu kommer en ny säsong.", "en": ["Now a new season is coming.", "Now a new season comes.", "A new season is coming now."], "source": "8 Sidor", "targets": ["säsong/nn"]}
 {"id": "lb:10cc9cd0-10532be2", "unit": 34, "sv": "Jag kommer inte till festen.", "en": ["I am not coming to the party."], "source": "LäSBarT", "targets": ["fest/nn"]}
 {"id": "8s:0667f6f", "unit": 34, "sv": "Kursen är två halva dagar.", "en": ["The course is two half days."], "source": "8 Sidor", "targets": ["kurs/nn"]}
 {"id": "8s:4662ae9", "unit": 34, "sv": "Kinesiska arbetare bygger om hotellet.", "en": ["Chinese workers are rebuilding the hotel.", "Chinese workers rebuild the hotel."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
 {"id": "lb:2a6fef59-2a2c39e5", "unit": 34, "sv": "Berra och jag går sist.", "en": ["Berra and I go last.", "Berra and I walk last.", "Berra and I are walking last."], "source": "LäSBarT", "targets": ["sist/x"]}
+{"id": "8s:03f8419", "unit": 34, "sv": "Saker fungerar inte som vanligt.", "en": ["Things do not work as usual.", "Things are not working as usual."], "source": "8 Sidor", "targets": ["fungera/vb"]}
 {"id": "lb:10766916-10b02049", "unit": 34, "sv": "Pappa är hos doktorn.", "en": ["Dad is at the doctor's.", "Dad is at the doctor."], "source": "LäSBarT", "targets": ["doktor/nn"]}
 {"id": "lb:2a6db3dc-2a040b4f", "unit": 34, "sv": "När fröken öppnar dörren till klassrummet är hela klassrummet blått.", "en": ["When the teacher opens the door to the classroom, the whole classroom is blue."], "source": "LäSBarT", "targets": ["klassrum/nn"]}
 {"id": "lb:2aa9aa52-2ace1a5f", "unit": 34, "sv": "Har ni några läxor?", "en": ["Do you have any homework?"], "source": "LäSBarT", "targets": ["läxa/nn"]}
 {"id": "lb:323155c79-3273c4461", "unit": 34, "sv": "Affärsmannen är hans vän.", "en": ["The businessman is his friend."], "source": "LäSBarT", "targets": ["affärsman/nn"]}
 {"id": "8s:7e70daa", "unit": 34, "sv": "Nu är det rea på böcker.", "en": ["Now there is a sale on books."], "source": "8 Sidor", "targets": ["rea/nn"]}
+{"id": "8s:7b9664e", "unit": 34, "sv": "Flera butiker har fått stänga.", "en": ["Several shops have had to close.", "Several stores have had to close."], "source": "8 Sidor", "targets": ["butik/nn"]}
 {"id": "lb:b172b9303-b192a670d", "unit": 34, "sv": "Är du också musiker?", "en": ["Are you also a musician?", "Are you a musician too?"], "source": "LäSBarT", "targets": ["musiker/nn"]}
 {"id": "8s:030399b", "unit": 34, "sv": "Han är professor vid Uppsala universitet.", "en": ["He is a professor at Uppsala University."], "source": "8 Sidor", "targets": ["professor/nn"]}
 {"id": "lb:2ad52907-2ae82520", "unit": 34, "sv": "Hon blev inte annorlunda.", "en": ["She did not become different.", "She did not turn out different."], "source": "LäSBarT", "targets": ["annorlunda/av"]}
@@ -27,6 +30,8 @@
 {"id": "8s:0a3ce39", "unit": 34, "sv": "Det är hemskt att se.", "en": ["It is terrible to see.", "It is awful to see."], "source": "8 Sidor", "targets": ["hemsk/av"]}
 {"id": "lb:3216842d0-321de22e5", "unit": 34, "sv": "De ska få nya kläder.", "en": ["They are going to get new clothes.", "They will get new clothes."], "source": "LäSBarT", "targets": ["kläder/nn"]}
 {"id": "8s:0628e8d", "unit": 34, "sv": "Den nya skivan heter Mentor.", "en": ["The new record is called Mentor.", "The new album is called Mentor."], "source": "8 Sidor", "targets": ["skiva/nn"]}
+{"id": "8s:72b797b", "unit": 34, "sv": "Efter nästa säsong slutar hon.", "en": ["After next season she quits.", "After next season she is quitting.", "She quits after next season."], "source": "8 Sidor", "targets": ["säsong/nn"]}
+{"id": "8s:16ed328", "unit": 34, "sv": "Sverige fick en fantastisk start.", "en": ["Sweden got a fantastic start.", "Sweden got off to a fantastic start."], "source": "8 Sidor", "targets": ["start/nn"]}
 {"id": "8s:7b14f20", "unit": 34, "sv": "På kursen händer det mycket.", "en": ["A lot happens on the course.", "A lot happens in the course."], "source": "8 Sidor", "targets": ["kurs/nn"]}
 {"id": "8s:4cd0641", "unit": 34, "sv": "Arbetarna är arga och ledsna.", "en": ["The workers are angry and sad.", "The workers are angry and upset."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
 {"id": "lb:32285981f-324965b7c", "unit": 34, "sv": "Plötsligt fungerade allting för Anja.", "en": ["Suddenly everything worked for Anja."], "source": "LäSBarT", "targets": ["fungera/vb"]}
@@ -35,26 +40,46 @@
 {"id": "8s:db87c5b", "unit": 34, "sv": "Hon pratade med affärsmän från Kina.", "en": ["She talked with businessmen from China.", "She spoke with businessmen from China.", "She talked to businessmen from China."], "source": "8 Sidor", "targets": ["affärsman/nn"]}
 {"id": "8s:f9cabbd", "unit": 34, "sv": "Affärer har stora reor.", "en": ["Shops have big sales.", "Stores have big sales."], "source": "8 Sidor", "targets": ["rea/nn"]}
 {"id": "8s:1319dab", "unit": 34, "sv": "Hon är professor vid Stockholms universitet.", "en": ["She is a professor at Stockholm University."], "source": "8 Sidor", "targets": ["professor/nn"]}
+{"id": "8s:db634b6", "unit": 34, "sv": "Varje jul brukar alla städer ha marknader.", "en": ["Every Christmas all cities usually have markets.", "Every Christmas all towns usually have markets."], "source": "8 Sidor", "targets": ["marknad/nn"]}
 {"id": "8s:7b84999", "unit": 34, "sv": "Den här sommaren blir annorlunda.", "en": ["This summer will be different.", "This summer is going to be different."], "source": "8 Sidor", "targets": ["annorlunda/av"]}
 {"id": "8s:16cfc65", "unit": 34, "sv": "Människor firade över hela landet.", "en": ["People celebrated all over the country.", "People celebrated across the whole country."], "source": "8 Sidor", "targets": ["fira/vb"]}
+{"id": "lb:b167ca70f-b11ac623b", "unit": 34, "sv": "Min nya skola är hemsk.", "en": ["My new school is awful.", "My new school is terrible.", "My new school is horrible."], "source": "LäSBarT", "targets": ["hemsk/av"]}
 {"id": "8s:0a38418", "unit": 34, "sv": "De har nästan inga kläder.", "en": ["They have almost no clothes.", "They have hardly any clothes."], "source": "8 Sidor", "targets": ["kläder/nn"]}
 {"id": "8s:4c14d6d", "unit": 34, "sv": "Han har gjort fem skivor.", "en": ["He has made five records.", "He has made five albums."], "source": "8 Sidor", "targets": ["skiva/nn"]}
+{"id": "lb:8a87427c0-8ab32e4be", "unit": 34, "sv": "Det är varmt och fint.", "en": ["It is warm and nice.", "It is warm and lovely."], "source": "LäSBarT", "targets": ["varm/av"]}
+{"id": "8s:85be040", "unit": 34, "sv": "Nu börjar en ny säsong.", "en": ["Now a new season begins.", "Now a new season is beginning.", "Now a new season starts."], "source": "8 Sidor", "targets": ["säsong/nn"]}
+{"id": "8s:4c92501", "unit": 34, "sv": "Sverige fick en bra start.", "en": ["Sweden got a good start.", "Sweden got off to a good start."], "source": "8 Sidor", "targets": ["start/nn"]}
 {"id": "lb:323586183-32780280a", "unit": 34, "sv": "De har problem att klara kurserna.", "en": ["They have problems passing the courses.", "They have trouble passing the courses."], "source": "LäSBarT", "targets": ["kurs/nn"]}
 {"id": "lb:8a9d712e8-8a487a2c7", "unit": 34, "sv": "Nu fick arbetarna lön.", "en": ["Now the workers got paid.", "Now the workers got wages.", "Now the workers received pay."], "source": "LäSBarT", "targets": ["arbetare/nn"]}
+{"id": "lb:10af5dce-105b01fd", "unit": 34, "sv": "Det gick ju så bra sist.", "en": ["It went so well last time.", "It went so well last time, after all."], "source": "LäSBarT", "targets": ["sist/x"]}
 {"id": "8s:0668206", "unit": 34, "sv": "Kommunens mejl slutade att fungera.", "en": ["The municipality's email stopped working."], "source": "8 Sidor", "targets": ["fungera/vb"]}
+{"id": "lb:b12fd62ee-b1a0a6504", "unit": 34, "sv": "Efter någon timme kom en doktor och sa samma sak.", "en": ["After an hour or so a doctor came and said the same thing.", "After about an hour a doctor came and said the same thing."], "source": "LäSBarT", "targets": ["doktor/nn"]}
+{"id": "lb:2ac9169f-2a423cd4", "unit": 34, "sv": "Det var dikten som var hennes läxa.", "en": ["It was the poem that was her homework."], "source": "LäSBarT", "targets": ["läxa/nn"]}
+{"id": "8s:dba419f", "unit": 34, "sv": "Det är rea.", "en": ["There is a sale.", "It is a sale.", "There is a sale on."], "source": "8 Sidor", "targets": ["rea/nn"]}
+{"id": "8s:06245e8", "unit": 34, "sv": "Det finns människor som samlar på frimärken.", "en": ["There are people who collect stamps."], "source": "8 Sidor", "targets": ["frimärke/nn"]}
+{"id": "8s:c4e406e", "unit": 34, "sv": "Komvux är en skola med många olika ämnen.", "en": ["Komvux is a school with many different subjects."], "source": "8 Sidor", "targets": ["ämne/nn"]}
+{"id": "8s:ccfa198", "unit": 34, "sv": "Han blir kommunens ordförande.", "en": ["He becomes the chairman of the municipality.", "He becomes the municipality's chairman.", "He will be the chairman of the municipality."], "source": "8 Sidor", "targets": ["ordförande/nn"]}
+{"id": "lb:b12b39379-b15418a40", "unit": 34, "sv": "Nu är de annorlunda.", "en": ["Now they are different.", "They are different now."], "source": "LäSBarT", "targets": ["annorlunda/av"]}
+{"id": "8s:db24672", "unit": 34, "sv": "Maten är viktig på midsommar.", "en": ["The food is important at Midsummer."], "source": "8 Sidor", "targets": ["midsommar/nn"]}
+{"id": "lb:b1aa87faa-b1e27abbb", "unit": 34, "sv": "Jag är en hemsk människa.", "en": ["I am an awful person.", "I am a terrible person.", "I am a horrible person."], "source": "LäSBarT", "targets": ["hemsk/av"]}
 {"id": "8s:0acb7ab", "unit": 34, "sv": "Nu använder jag deras kläder.", "en": ["Now I use their clothes.", "Now I am using their clothes."], "source": "8 Sidor", "targets": ["kläder/nn"]}
 {"id": "lb:2a4f721b-2a7db2d2", "unit": 34, "sv": "Äntligen är de framme vid fönstret.", "en": ["Finally they have reached the window.", "At last they are at the window.", "Finally they are at the window."], "source": "LäSBarT", "targets": ["framme/x"]}
+{"id": "8s:0a76310", "unit": 34, "sv": "Det var ju så varmt!", "en": ["It was so warm!", "It was so warm, after all!", "It was so hot!"], "source": "8 Sidor", "targets": ["varm/av"]}
+{"id": "8s:882413c", "unit": 34, "sv": "Sverige fick en dålig start.", "en": ["Sweden got a bad start.", "Sweden got off to a bad start."], "source": "8 Sidor", "targets": ["start/nn"]}
 {"id": "lb:b1fdc6c5d-b18a471aa", "unit": 34, "sv": "Vad är det för fest?", "en": ["What kind of party is it?"], "source": "LäSBarT", "targets": ["fest/nn"]}
+{"id": "lb:32db9af4b-3260be1f0", "unit": 34, "sv": "Många av eleverna slutar innan de har gått färdigt kursen.", "en": ["Many of the students quit before they have finished the course.", "Many of the pupils quit before they have finished the course."], "source": "LäSBarT", "targets": ["kurs/nn"]}
 {"id": "8s:88b8727", "unit": 34, "sv": "Arbetarna tjänade väldigt lite pengar.", "en": ["The workers earned very little money.", "The workers made very little money."], "source": "8 Sidor", "targets": ["arbetare/nn"]}
 {"id": "lb:10697dd5-10561b72", "unit": 34, "sv": "Linus kom sist.", "en": ["Linus came last."], "source": "LäSBarT", "targets": ["sist/x"]}
 {"id": "lb:32b7c23d7-32819cb83", "unit": 34, "sv": "Ingenting fungerade som det brukar.", "en": ["Nothing worked as it usually does.", "Nothing worked the way it usually does."], "source": "LäSBarT", "targets": ["fungera/vb"]}
-{"id": "lb:1006271a-10df2fc6", "unit": 34, "sv": "Hade han mörka kläder?", "en": ["Did he have dark clothes?", "Was he wearing dark clothes?"], "source": "LäSBarT", "targets": ["kläder/nn"]}
+{"id": "8s:f39a2c4", "unit": 34, "sv": "En del får mediciner av sin doktor.", "en": ["Some get medicines from their doctor.", "Some people get medicines from their doctor."], "source": "8 Sidor", "targets": ["doktor/nn"]}
+{"id": "8s:0a31322", "unit": 34, "sv": "De undersöker hur mycket butiker säljer.", "en": ["They investigate how much shops sell.", "They are investigating how much shops sell.", "They are examining how much stores sell."], "source": "8 Sidor", "targets": ["butik/nn"]}
+{"id": "8s:06aed82", "unit": 34, "sv": "Speciella frimärken kan vara värda mycket pengar.", "en": ["Special stamps can be worth a lot of money.", "Special stamps can be worth much money."], "source": "8 Sidor", "targets": ["frimärke/nn"]}
+{"id": "8s:be1570c", "unit": 34, "sv": "Han vill inte fortsätta att vara ordförande.", "en": ["He does not want to continue to be chairman.", "He does not want to continue being chairman."], "source": "8 Sidor", "targets": ["ordförande/nn"]}
+{"id": "8s:855c5fd", "unit": 34, "sv": "Svenskar ska vara extra försiktiga.", "en": ["Swedes should be extra careful.", "Swedes are to be extra careful."], "source": "8 Sidor", "targets": ["försiktig/av"]}
+{"id": "lb:8a46cf5a7-8a8d1b6c4", "unit": 34, "sv": "De firar många barns födelsedagar samtidigt.", "en": ["They celebrate many children's birthdays at the same time.", "They are celebrating many children's birthdays at the same time."], "source": "LäSBarT", "targets": ["fira/vb"]}
+{"id": "lb:8a2a548ca-8a6dc6b08", "unit": 34, "sv": "Vi är svenska och firar midsommar och allt sådant.", "en": ["We are Swedish and celebrate Midsummer and all that.", "We are Swedish and celebrate Midsummer and all such things."], "source": "LäSBarT", "targets": ["fira/vb", "midsommar/nn"]}
 {"id": "lb:2a5a0dd2-2aa9f08d", "unit": 34, "sv": "Nu är Danne framme vid trappan.", "en": ["Now Danne has reached the stairs.", "Now Danne is at the stairs."], "source": "LäSBarT", "targets": ["framme/x"]}
-{"id": "8s:db43f36", "unit": 34, "sv": "Han har gjort nio skivor.", "en": ["He has made nine records.", "He has made nine albums."], "source": "8 Sidor", "targets": ["skiva/nn"]}
-{"id": "lb:32a38ae5f-32764c12c", "unit": 34, "sv": "Starten gick bra.", "en": ["The start went well."], "source": "LäSBarT", "targets": ["start/nn"]}
 {"id": "8s:13d4ab2", "unit": 34, "sv": "Nu ska vi ha fest.", "en": ["Now we are going to have a party.", "Now we will have a party."], "source": "8 Sidor", "targets": ["fest/nn"]}
-{"id": "lb:2a55b0cb-2a410753", "unit": 34, "sv": "Alex går sist.", "en": ["Alex goes last.", "Alex walks last.", "Alex is walking last."], "source": "LäSBarT", "targets": ["sist/x"]}
-{"id": "lb:b198b3cab-b1929ded8", "unit": 34, "sv": "Det fungerar ju ändå inte.", "en": ["It doesn't work anyway."], "source": "LäSBarT", "targets": ["fungera/vb"]}
 {"id": "lb:329c9dd0d-32700a7d4", "unit": 34, "sv": "Han kom på fjärde plats.", "en": ["He came in fourth place.", "He came fourth."], "source": "LäSBarT", "targets": ["ord"]}
 {"id": "8s:133cec4", "unit": 34, "sv": "Det är deras fjärde barn.", "en": ["It is their fourth child."], "source": "8 Sidor", "targets": ["ord"]}
 {"id": "8s:4c95a31", "unit": 34, "sv": "Frida kom på fjärde plats.", "en": ["Frida came in fourth place.", "Frida came fourth."], "source": "8 Sidor", "targets": ["ord"]}
@@ -71,10 +96,5 @@
 {"id": "8s:cc2c95b", "unit": 34, "sv": "Sverige ligger på fjärde plats nu.", "en": ["Sweden is in fourth place now."], "source": "8 Sidor", "targets": ["ord"]}
 {"id": "8s:03ca0c8", "unit": 34, "sv": "Valet till kommunerna är vart fjärde år.", "en": ["The election to the municipalities is every four years.", "The election to the municipalities is every fourth year."], "source": "8 Sidor", "targets": ["ord"]}
 {"id": "8s:3ed16e0", "unit": 34, "sv": "Det här är mitt fjärde år där.", "en": ["This is my fourth year there."], "source": "8 Sidor", "targets": ["ord"]}
+{"id": "8s:cc346d4", "unit": 34, "sv": "Den fjärde kom till USA som barn.", "en": ["The fourth came to the USA as a child.", "The fourth one came to the USA as a child."], "source": "8 Sidor", "targets": ["ord"]}
 {"id": "8s:9661164", "unit": 34, "sv": "Hon har gått på skolan sedan fjärde klass.", "en": ["She has attended the school since fourth grade.", "She has gone to the school since fourth grade."], "source": "8 Sidor", "targets": ["ord"]}
-{"id": "8s:13a263e", "unit": 34, "sv": "Netflix fungerade inte för dem.", "en": ["Netflix did not work for them."], "source": "8 Sidor", "targets": ["fungera/vb"]}
-{"id": "8s:13ab5c2", "unit": 34, "sv": "Elen har slutat att fungera.", "en": ["The electricity has stopped working.", "The power has stopped working."], "source": "8 Sidor", "targets": ["fungera/vb"]}
-{"id": "8s:164f7e3", "unit": 34, "sv": "Vården måste fungera hela året.", "en": ["Healthcare must work all year.", "Healthcare must work the whole year.", "Healthcare has to work all year."], "source": "8 Sidor", "targets": ["fungera/vb"]}
-{"id": "lb:10caef0e-10425c6f", "unit": 34, "sv": "Jag tittar ner på mina kläder.", "en": ["I look down at my clothes.", "I am looking down at my clothes."], "source": "LäSBarT", "targets": ["kläder/nn"]}
-{"id": "lb:2a50144d-2ad1e667", "unit": 34, "sv": "Den är ju varm!", "en": ["It is warm!", "But it is warm!", "It is hot!"], "source": "LäSBarT", "targets": ["varm/av"]}
-{"id": "lb:2a654597-2ad4cf2c", "unit": 34, "sv": "Nu är han framme.", "en": ["Now he has arrived.", "Now he is there."], "source": "LäSBarT", "targets": ["framme/x"]}

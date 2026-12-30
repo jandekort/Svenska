@@ -128,3 +128,81 @@
 {"id": "lb:2a096d41-2a24defe", "verdict": "ok", "en": ["I am going to ask her to teach me that, Inez thinks.", "I will ask her to teach me that, Inez thinks."]}
 {"id": "8s:0ac765a", "verdict": "ok", "en": ["Now the club wants to sort out its finances.", "Now the club wants to put its finances in order."]}
 {"id": "lb:329d45075-32142efaa", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ef0d51", "verdict": "ok", "en": ["Strawberries must get a lot of water.", "Strawberries have to get a lot of water.", "Strawberries need to get a lot of water."]}
+{"id": "8s:3e1171c", "verdict": "ok", "en": ["Many people mix them up.", "Many people confuse them."]}
+{"id": "lb:326e26fd9-323912b40", "verdict": "ok", "en": ["The government may not decide whom the police should arrest or stop.", "The government is not allowed to decide who the police should arrest or stop.", "The government must not decide who the police will arrest or stop."]}
+{"id": "lb:32c45773b-32d75ff40", "verdict": "ok", "en": ["Now peace has come closer.", "Peace has now come closer."]}
+{"id": "8s:f3e787a", "verdict": "ok", "en": ["Many tourists like to drink beer.", "Many tourists like drinking beer."]}
+{"id": "lb:8a5dfd75d-8a9ab88d4", "verdict": "ok", "en": ["If you eat too little, you will not be full.", "If you eat too little, you do not get full.", "If you eat too little, you will not get full."]}
+{"id": "8s:0602530", "verdict": "ok", "en": ["This may be the world's biggest potato.", "This could be the world's biggest potato.", "This may be the world's largest potato."]}
+{"id": "8s:069d359", "verdict": "ok", "en": ["Which bread do you like?", "What bread do you like?"]}
+{"id": "8s:7be789b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16c1c9d", "verdict": "ok", "en": ["On an ordinary day, chicken is the most common dinner for many people.", "On a normal day, chicken is the most common dinner for many."]}
+{"id": "8s:9676e98", "verdict": "ok", "en": ["The price of rice has now become much higher.", "The price of rice has now gotten much higher."]}
+{"id": "lb:32dbd7d71-32663f876", "verdict": "ok", "en": ["Weak people and children become the most ill.", "Weak people and children get the sickest."]}
+{"id": "8s:7b18770", "verdict": "ok", "en": ["The dance comes from the USA.", "The dance comes from the United States."]}
+{"id": "lb:2a93b433-2a00bca7", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "8s:be8b389", "verdict": "ok", "en": ["It is against all international laws.", "That is against all international laws."]}
+{"id": "lb:2a77fe62-2afe0bb8", "verdict": "reject", "reason": "not to imitate: colloquial spelling (mej)"}
+{"id": "8s:88790d2", "verdict": "ok", "en": ["Sweden has problems ahead of the match.", "Sweden has problems before the match.", "Sweden has problems ahead of the game."]}
+{"id": "8s:85ac2a6", "verdict": "ok", "en": ["Has there never been peace?"]}
+{"id": "lb:32a16855c-3265a5905", "verdict": "ok", "en": ["The man has no clear memories of what happened.", "The man does not have any clear memories of what happened."]}
+{"id": "lb:32b0975fa-3261006ff", "verdict": "ok", "en": ["Most of them have never been involved in politics before.", "Most of them have never worked with politics before."]}
+{"id": "8s:bea4bf7", "verdict": "reject", "reason": "unsuitable: violent news"}
+{"id": "lb:b1fa8398c-b1ad21fdc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06eff3a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc1dc6b", "verdict": "ok", "en": ["Right now there are a lot of Swedish strawberries and potatoes.", "Right now there are lots of Swedish strawberries and potatoes."]}
+{"id": "8s:03fbe4f", "verdict": "ok", "en": ["The company says that it is the world's smallest beer."]}
+{"id": "8s:06022df", "verdict": "ok", "en": ["They taste like Christmas.", "They taste of Christmas."]}
+{"id": "8s:db84adb", "verdict": "ok", "en": ["The factory makes the popular bread Polarbröd."]}
+{"id": "8s:16df11d", "verdict": "ok", "en": ["Now it is not certain that the cheese will be enough for everyone.", "Now it is not certain that there is enough cheese for everyone."]}
+{"id": "8s:960a910", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b4495c", "verdict": "ok", "en": ["The company Kronfågel has factories where they make chickens into food.", "The company Kronfågel has factories where they turn chickens into food."]}
+{"id": "8s:96c70ac", "verdict": "ok", "en": ["Now there is not enough rice.", "Now there is not rice enough."]}
+{"id": "8s:c43eb99", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "lb:b191bb652-b1e365960", "verdict": "ok", "en": ["The sound became weaker little by little.", "The sound gradually became weaker.", "The sound got weaker little by little."]}
+{"id": "8s:7e76253", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:034d620", "verdict": "ok", "en": ["The police officers have worked for a long time to arrest him.", "The police officers have long been working to arrest him.", "The policemen have worked for a long time to arrest him."]}
+{"id": "8s:0a88fe3", "verdict": "ok", "en": ["One prize goes to the best international film.", "A prize goes to the best international film.", "One award goes to the best international film."]}
+{"id": "lb:8a31cc6df-8a43db24b", "verdict": "ok", "en": ["The prime minister tells what kind of policy the government intends to have.", "The prime minister says what kind of policy the government plans to have."]}
+{"id": "lb:1030e932-1097e261", "verdict": "ok", "en": ["They had a lot to do before the trip.", "They had a lot to do ahead of the trip.", "They had a lot to do before the journey."]}
+{"id": "8s:becd184", "verdict": "ok", "en": ["They will try to create peace.", "They are going to try to create peace.", "They will try to make peace."]}
+{"id": "8s:be61863", "verdict": "ok", "en": ["The new party will only deal with the EU.", "The new party is only going to deal with the EU.", "The new party will only work with the EU."]}
+{"id": "lb:32ed1a01c-32ad3870a", "verdict": "ok", "en": ["All Israeli soldiers have now left the Gaza area.", "All Israeli soldiers have now left the area of Gaza."]}
+{"id": "8s:0ab2394", "verdict": "ok", "en": ["Some have booked many appointments.", "Some people have booked many appointments.", "Some have booked many times."]}
+{"id": "lb:32202f332-32bd3ecde", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "8s:857862e", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "lb:2a152c63-2ae7b2cf", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "8s:be97011", "verdict": "ok", "en": ["Many were worried ahead of the meeting.", "Many were worried before the meeting.", "Many people were worried ahead of the meeting."]}
+{"id": "lb:2a7110a4-2a9af1df", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "lb:2a89afae-2abdf4f9", "verdict": "reject", "reason": "misanalysed: Lina is a name here, not the target noun lina"}
+{"id": "lb:320101b32-321e1bbbf", "verdict": "ok", "en": ["Soon more clubs will get permission.", "Soon more clubs are going to get permission.", "Soon more clubs will get a permit."]}
+{"id": "8s:c40b5b0", "verdict": "ok", "en": ["They will talk about peace.", "They are going to talk about peace."]}
+{"id": "lb:b14dd3242-b133055d5", "verdict": "ok", "en": ["The line was empty.", "The rope was empty."]}
+{"id": "lb:102ea70d-10a78e75", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "lb:3207262f6-320d8f7e1", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "lb:3240f1191-325240962", "verdict": "ok", "en": ["There are many opponents of the new rules.", "There are many opponents to the new rules."]}
+{"id": "8s:f3a012e", "verdict": "reject", "reason": "political statement about a named person; name misspelled"}
+{"id": "lb:32dba3f19-32d44bc2d", "verdict": "ok", "en": ["The king's opponents want to replace the old government."]}
+{"id": "lb:8a76784d2-8a08a9329", "verdict": "ok", "en": ["The soldiers will make sure that the peace there continues.", "The soldiers are going to make sure that the peace there continues.", "The soldiers will see to it that the peace there continues."]}
+{"id": "8s:038254c", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "lb:1095b628-100419a8", "verdict": "ok", "en": ["After that, it was as if the opponents took over the match.", "After that, it was as if the opponents took over the game."]}
+{"id": "lb:3209c53c8-32b21b7e0", "verdict": "ok", "en": ["How big are the chances, then, that there will really be peace?", "So how great are the chances that there really will be peace?"]}
+{"id": "lb:327095d65-32ea5df6f", "verdict": "ok", "en": ["It actually looks really good ahead of the Olympics next year.", "It actually looks really good before the Olympics next year."]}
+{"id": "lb:8a0e58c26-8aaf75cf1", "verdict": "ok", "en": ["You get to try working at different kinds of jobs.", "You can try working at different kinds of jobs."]}
+{"id": "lb:8ac82bb32-8a97c9c7d", "verdict": "ok", "en": ["What is your worst memory from when you have been a tourist?", "What is your worst memory from being a tourist?"]}
+{"id": "8s:06b5a48", "verdict": "ok", "en": ["It was a party ahead of Christmas.", "It was a party before Christmas."]}
+{"id": "lb:8adb4edd9-8a7c23bba", "verdict": "ok", "en": ["A club called Rotary has had a big meeting.", "A club that is called Rotary has had a big meeting.", "A club called Rotary has had a large meeting."]}
+{"id": "lb:b16552e24-b1cfc81c8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a26fb0", "verdict": "ok", "en": ["The children are very weak."]}
+{"id": "8s:1331a19", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "8s:13b58bc", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "8s:13cb6ff", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:161d903", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16497d4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16799a8", "verdict": "ok", "en": ["Now he is changing clubs.", "Now he changes clubs.", "Now he is changing club."]}
+{"id": "8s:1682e8b", "verdict": "reject", "reason": "specific news person/organisation a learner cannot place"}
+{"id": "8s:16ee8db", "verdict": "ok", "en": ["Many clubs pay well."]}
+{"id": "8s:3e67b14", "verdict": "ok", "en": ["She can train hard ahead of the Olympics.", "She can train hard before the Olympics.", "She can practise hard ahead of the Olympics."]}
+{"id": "8s:3e8781c", "verdict": "ok", "en": ["It will be a memory for life.", "It becomes a memory for life."]}
+{"id": "8s:3eb1fee", "verdict": "ok", "en": ["They must work together for peace.", "They have to work together for peace."]}

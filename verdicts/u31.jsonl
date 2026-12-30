@@ -128,3 +128,88 @@
 {"id": "8s:0a8f41c", "verdict": "ok", "en": ["The police officers caught him."]}
 {"id": "8s:0aa2f80", "verdict": "ok", "en": ["The experts do not know why."]}
 {"id": "lb:10c8a608-1096a58b", "verdict": "ok", "en": ["Milo opens his eyes.", "Milo is opening his eyes."]}
+{"id": "lb:8a4ea11b3-8aa6c8d8d", "verdict": "ok", "en": ["Many countries are poor."]}
+{"id": "8s:7b5591b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1389eb0", "verdict": "ok", "en": ["Someone has filmed it.", "Somebody has filmed it."]}
+{"id": "8s:030c06c", "verdict": "ok", "en": ["The mine is growing all the time.", "The mine grows all the time."]}
+{"id": "8s:0ad064f", "verdict": "ok", "en": ["We will protect it.", "We are going to protect it.", "We shall protect it."]}
+{"id": "lb:322356e48-322fa6b92", "verdict": "ok", "en": ["She is the party's expert on economic issues.", "She is the party's expert on economic questions."]}
+{"id": "8s:8592376", "verdict": "ok", "en": ["She knows many languages.", "She speaks many languages."]}
+{"id": "8s:96abcbe", "verdict": "ok", "en": ["He is going to become a pensioner.", "He will become a pensioner.", "He is going to retire."]}
+{"id": "8s:966a524", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0a64ea5", "verdict": "ok", "en": ["They want to stop the mine."]}
+{"id": "8s:88ff3b5", "verdict": "ok", "en": ["It was something extra.", "That was something extra.", "It was something special."]}
+{"id": "8s:72e13b9", "verdict": "ok", "en": ["WWF wants to protect the wolf.", "The WWF wants to protect the wolf."]}
+{"id": "lb:32f9ad9db-32bb12321", "verdict": "reject", "reason": "unsuitable: violent, and needs context"}
+{"id": "8s:96448e5", "verdict": "ok", "en": ["It is quite cheap.", "It is fairly cheap.", "It is pretty cheap."]}
+{"id": "lb:325b1bb6e-32fa36417", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:ccb62f0", "verdict": "ok", "en": ["They speak different languages.", "They are speaking different languages."]}
+{"id": "8s:a468d70", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3213c490c-32ba72e17", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:320c357c7-32c444fc5", "verdict": "ok", "en": ["A large part of the mines goes under the city.", "A large part of the mines runs under the town.", "A large part of the mines goes under the town."]}
+{"id": "lb:32de01387-329933dc5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bec376", "verdict": "ok", "en": ["The law protects all people.", "The law protects all persons.", "The law protects everyone."]}
+{"id": "lb:102fa8e2-10f8f620", "verdict": "reject", "reason": "Swedish not to imitate: non-standard spelling dej"}
+{"id": "8s:3ee9a22", "verdict": "ok", "en": ["They train the government's soldiers.", "They are training the government's soldiers."]}
+{"id": "8s:130b100", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:46afa60", "verdict": "ok", "en": ["The news came on Tuesday.", "The news came on the Tuesday."]}
+{"id": "lb:b1ca27231-b117bf0e2", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a4e1444c-8a38422fa", "verdict": "ok", "en": ["There should be cheap apartments to rent.", "There should be cheap flats to rent.", "There will be cheap apartments to rent."]}
+{"id": "lb:8a4cd3a86-8a5475863", "verdict": "ok", "en": ["You must pay back the loan.", "You have to pay back the loan.", "You must pay the loan back."]}
+{"id": "lb:b13da2aaf-b12043ff5", "verdict": "ok", "en": ["This time it will be a long conversation.", "This time it is going to be a long conversation."]}
+{"id": "lb:32bbf1c1d-322a3592d", "verdict": "ok", "en": ["The prisoners have not had a trial.", "The prisoners have not received a trial.", "The prisoners have not gotten a trial."]}
+{"id": "8s:ccbaa3a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3eacc73", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:108bf823-1067d701", "verdict": "ok", "en": ["I have a lot left to learn.", "I have much left to learn."]}
+{"id": "lb:8a67bcebe-8a26be7e8", "verdict": "ok", "en": ["While you are thinking, you should be able to pay your bills.", "While you think, you should be able to pay your bills.", "While you are thinking it over, you should be able to pay your bills."]}
+{"id": "8s:85f4e1f", "verdict": "ok", "en": ["Who are the Palestinians' leaders?", "Who are the leaders of the Palestinians?"]}
+{"id": "lb:32bd0400f-3227f73c0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:323bb0f25-32a0fd433", "verdict": "ok", "en": ["We will discuss whether we can send soldiers.", "We are going to discuss whether we can send soldiers.", "We will discuss if we can send soldiers."]}
+{"id": "8s:dbfff72", "verdict": "ok", "en": ["Which language do they speak?", "What language do they speak?", "Which language are they speaking?"]}
+{"id": "lb:32792b806-3219be1bd", "verdict": "ok", "en": ["Here there is staff who speak the same language as the pensioners.", "There is staff here who speak the same language as the pensioners.", "Here there are staff who speak the same language as the pensioners."]}
+{"id": "8s:7e55469", "verdict": "ok", "en": ["Cameras film everything that happens.", "Cameras are filming everything that happens."]}
+{"id": "lb:32a15c1d1-32b4ba450", "verdict": "ok", "en": ["The mines are old and accidents are common.", "The mines are old, and accidents are common there."]}
+{"id": "lb:8a895993e-8a8e70026", "verdict": "ok", "en": ["Do you want to earn extra money in the summer?", "Do you want to make extra money in the summer?"]}
+{"id": "lb:326c255da-32ca0b28d", "verdict": "ok", "en": ["It was an expensive trip.", "It became an expensive trip.", "It turned out to be an expensive trip."]}
+{"id": "lb:2abffb30-2a122818", "verdict": "ok", "en": ["Alva sighs and starts to count again.", "Alva sighs and starts counting again.", "Alva sighs and begins to count again."]}
+{"id": "8s:167db94", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32c9673a7-3203a79ee", "verdict": "ok", "en": ["North Korea is a poor country."]}
+{"id": "8s:4c79931", "verdict": "ok", "en": ["Now good news is coming.", "Good news is coming now.", "Now comes good news."]}
+{"id": "lb:b1db6e4c8-b1ed29b67", "verdict": "ok", "en": ["No, that was not the intention.", "No, it was not the intention.", "No, that was not meant to happen."]}
+{"id": "8s:3ef6b77", "verdict": "ok", "en": ["Brazil has big economic problems.", "Brazil has large economic problems.", "Brazil has major economic problems."]}
+{"id": "lb:b1af19f67-b13878e47", "verdict": "ok", "en": ["A thousand kronor for a friend is cheap.", "One thousand kronor for a friend is cheap.", "A thousand crowns for a friend is cheap."]}
+{"id": "lb:8ab78cb4e-8a6031240", "verdict": "ok", "en": ["You will pay back the loan.", "You are going to pay back the loan.", "You have to pay back the loan."]}
+{"id": "8s:7b4c96f", "verdict": "ok", "en": ["He wants to start a conversation."]}
+{"id": "lb:320161dd9-32108dfaf", "verdict": "ok", "en": ["The Social Democrats lose power.", "The Social Democrats are losing power."]}
+{"id": "8s:06836a7", "verdict": "ok", "en": ["The Liberals have problems.", "The Liberals are having problems."]}
+{"id": "8s:f964668", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b12063981-b1e65fa37", "verdict": "ok", "en": ["Why should I learn to ride?", "Why should I learn how to ride?"]}
+{"id": "8s:136ebd7", "verdict": "ok", "en": ["Now the counting of votes continues.", "The counting of votes continues now.", "Now the counting of the votes continues."]}
+{"id": "lb:327762a47-3230ed6af", "verdict": "ok", "en": ["Now the Palestinians will get help with money.", "Now the Palestinians are going to get help with money."]}
+{"id": "lb:10ba9025-103d88e9", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1448bf6b-b1178b7f9", "verdict": "ok", "en": ["What important thing can it be that he wants to discuss?", "What kind of important thing can it be that he wants to discuss?", "What important thing could it be that he wants to discuss?"]}
+{"id": "lb:2a472a1f-2a1a061b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:bea8626", "verdict": "ok", "en": ["The law has protected him."]}
+{"id": "8s:0346278", "verdict": "ok", "en": ["The proposals get a lot of criticism.", "The proposals are getting a lot of criticism.", "The proposals receive a lot of criticism."]}
+{"id": "8s:0398173", "verdict": "ok", "en": ["The countries are near the Baltic Sea.", "The countries lie near the Baltic Sea.", "The countries are close to the Baltic Sea."]}
+{"id": "lb:32c759509-3238a3944", "verdict": "ok", "en": ["He scored both goals.", "He made both goals."]}
+{"id": "lb:10f3f451-10089d87", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:15afeaf1-15031bb7", "verdict": "ok", "en": ["Everyone saw Moa, especially the boys.", "Everybody saw Moa, especially the boys.", "Everyone saw Moa, especially the guys."]}
+{"id": "lb:15db61b7-15f1d593", "verdict": "reject", "reason": "needs context: talen is ambiguous"}
+{"id": "lb:2a3a3049-2a83e8b4", "verdict": "ok", "en": ["The boys laugh too.", "The boys are laughing too.", "The guys are laughing too."]}
+{"id": "lb:2a4ec8f9-2a7c5548", "verdict": "ok", "en": ["You have seen the maps, after all.", "After all, you have seen the maps.", "You have seen the maps."]}
+{"id": "lb:2a564232-2a15d8d0", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a7509de-2a99d6fa", "verdict": "ok", "en": ["She saw the words."]}
+{"id": "lb:2a8099d4-2a2a0a0a", "verdict": "ok", "en": ["What is it with the eyes?", "What is wrong with the eyes?", "What is the matter with the eyes?"]}
+{"id": "lb:2a9bba43-2ae13810", "verdict": "ok", "en": ["The boys have left.", "The boys have gone.", "The guys have left."]}
+{"id": "lb:2aab6e4a-2acaaebc", "verdict": "reject", "reason": "Swedish not to imitate: subordinate-clause word order in a fragment"}
+{"id": "lb:2aca968a-2aa51648", "verdict": "ok", "en": ["The girls have also come now.", "The girls have come now too.", "The girls have also arrived now."]}
+{"id": "8s:0ab5cdc", "verdict": "ok", "en": ["The other parties decreased.", "The other parties declined.", "The other parties shrank."]}
+{"id": "lb:2aead517-2a5c7535", "verdict": "ok", "en": ["The parents come after.", "The parents are coming after.", "The parents follow."]}
+{"id": "lb:32030fc9a-32e6d2eab", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:321ef9d0b-32f7af35d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ad73e8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:322402655-32a82e108", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0adaaa7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0adaeae", "verdict": "ok", "en": ["The films are not real.", "The movies are not real."]}
+{"id": "lb:323a379e2-321b83620", "verdict": "ok", "en": ["The prices were already high before.", "The prices were already high earlier.", "Prices were already high before."]}

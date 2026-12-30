@@ -128,3 +128,92 @@
 {"id": "lb:b1b072738-b10db7fb0", "verdict": "ok", "en": ["It is too cold."]}
 {"id": "8s:031f000", "verdict": "ok", "en": ["It is cold there right now.", "There it is cold right now."]}
 {"id": "lb:b1e622be3-b1f614bfc", "verdict": "ok", "en": ["Her eyes shine.", "Her eyes are shining."]}
+{"id": "lb:b148258b1-b1cd062e9", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:03ae7aa", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327365aca-325c0ed80", "verdict": "ok", "en": ["The people have long been dissatisfied.", "The people have been dissatisfied for a long time."]}
+{"id": "8s:06dccf5", "verdict": "ok", "en": ["Which sport do you do?", "What sport do you do?"]}
+{"id": "8s:0a21671", "verdict": "ok", "en": ["Research has shown that several times.", "Research has shown it several times."]}
+{"id": "lb:2a774c4a-2a23a231", "verdict": "ok", "en": ["He opens both bags.", "He throws open both bags."]}
+{"id": "lb:321c0ccef-32f0b119a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10d1d896-100fdd57", "verdict": "ok", "en": ["Her shoes and jacket are no longer in the room.", "Her shoes and jacket are not in the room anymore."]}
+{"id": "8s:13f3f81", "verdict": "ok", "en": ["Is your sport expensive?"]}
+{"id": "lb:32b5494d3-32499a4e9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:72f66a8", "verdict": "ok", "en": ["More than thirty were journalists."]}
+{"id": "8s:0a845e1", "verdict": "ok", "en": ["There is research that shows that.", "There is research that shows it."]}
+{"id": "lb:2ad26daf-2a61d6e4", "verdict": "reject", "reason": "colloquial spelling, not to imitate"}
+{"id": "lb:8a061f524-8a20cb27e", "verdict": "ok", "en": ["The water that is there may not be clean.", "The water that is available may not be clean.", "The water that there is might not be clean."]}
+{"id": "lb:101458ac-1092786f", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:a4d61f4", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:be2df21", "verdict": "ok", "en": ["Both teams tried many players.", "Both teams tried out many players."]}
+{"id": "lb:2a40c47e-2a1944d4", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7b4b7fc", "verdict": "ok", "en": ["We are going to wash our hands.", "We will wash our hands.", "We are going to wash the hands."]}
+{"id": "8s:16776e7", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32cdc4e2a-32e06c976", "verdict": "ok", "en": ["Of course you have to be allowed to joke about such things.", "Of course one must be allowed to joke about such things."]}
+{"id": "8s:be65b96", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be573a0", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:32c280756-32051caaf", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1f33dac5-b1cc475ad", "verdict": "ok", "en": ["It does not get really clean, but it will do.", "It does not get quite clean, but it is good enough."]}
+{"id": "lb:b1ed38829-b11a83648", "verdict": "ok", "en": ["Dad carries me out to the car.", "Dad is carrying me out to the car."]}
+{"id": "lb:150d0c91-15dd50df", "verdict": "ok", "en": ["It was both hard and a little dirty.", "It was both tough and a bit dirty."]}
+{"id": "lb:2ad17610-2a8fdf77", "verdict": "ok", "en": ["Felix tries.", "Felix is trying."]}
+{"id": "8s:03f7c7e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:dbf1274", "verdict": "ok", "en": ["People should wash their hands.", "People are to wash their hands."]}
+{"id": "8s:8583a26", "verdict": "ok", "en": ["The shoes cost about four thousand kronor.", "The shoes cost approximately four thousand kronor."]}
+{"id": "8s:7e4beda", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:322204204-32bce1c4d", "verdict": "ok", "en": ["She says herself that she is going to quit all sports.", "She herself says that she will quit all sports."]}
+{"id": "8s:be944fb", "verdict": "ok", "en": ["He said that he had only been joking.", "He said that he had only joked.", "He said that he was only joking."]}
+{"id": "8s:46ec94b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:bedb867", "verdict": "ok", "en": ["It is about Sweden's defence.", "It is about Sweden's defense."]}
+{"id": "lb:2a7ee240-2add4c1b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a1b37ee-2a94ef4e", "verdict": "reject", "reason": "colloquial spelling, not to imitate"}
+{"id": "8s:7b3df46", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88af324", "verdict": "ok", "en": ["He is the leader of the Democratic Party.", "He is the leader of the Democrats."]}
+{"id": "8s:3efc699", "verdict": "ok", "en": ["It was exactly as I hoped.", "It was exactly as I had hoped.", "It was exactly like I hoped."]}
+{"id": "lb:b14c36bed-b1bcc9697", "verdict": "ok", "en": ["You must get well again, Malte.", "You have to get healthy again, Malte."]}
+{"id": "lb:b186baa83-b164b12da", "verdict": "ok", "en": ["Which horse is it that she thinks can suit me?", "Which horse is it that she thinks could suit me?"]}
+{"id": "8s:0345024", "verdict": "ok", "en": ["They talked about which policy they want.", "They talked about what policies they want.", "They talked about which politics they want."]}
+{"id": "8s:039b5c3", "verdict": "ok", "en": ["They talked about which policy they should have.", "They talked about what policies they are going to have."]}
+{"id": "8s:06c6c33", "verdict": "ok", "en": ["They are talking about which policy the party should work on.", "They talk about which policy the party should work on.", "They are talking about what policies the party will work on."]}
+{"id": "8s:0a16280", "verdict": "ok", "en": ["They are also talking about which policy the government should have.", "They also talk about which policy the government should have.", "They are also talking about what policies the government will have."]}
+{"id": "8s:1353969", "verdict": "reject", "reason": "Swedish not to imitate: bestämma om vilken"}
+{"id": "8s:13f6769", "verdict": "ok", "en": ["They have talked about which policy they want.", "They have talked about what policies they want."]}
+{"id": "8s:7e55539", "verdict": "ok", "en": ["It is not clear exactly which day the trial starts.", "It is not clear exactly which day the trial begins."]}
+{"id": "lb:2a59a18d-2acb0da0", "verdict": "ok", "en": ["What luck that the teacher found it!", "How lucky that the teacher found it!"]}
+{"id": "lb:b17a598d8-b1a574df0", "verdict": "ok", "en": ["What luck that Grandpa found you.", "How lucky that Grandpa found you."]}
+{"id": "lb:2a6069a8-2a762efc", "verdict": "ok", "en": ["He cannot know which way she took.", "He cannot know which road she took."]}
+{"id": "lb:2a46bf18-2a7fe17a", "verdict": "ok", "en": ["She runs without thinking about which way she takes.", "She is running without thinking about which way she is taking.", "She runs without thinking about which road she takes."]}
+{"id": "8s:c4f8c9b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a8a7952-2ad6dacf", "verdict": "ok", "en": ["The question is just which home we will come to.", "The question is only which home we are going to come to."]}
+{"id": "lb:8a0fa64da-8a8ce7cf7", "verdict": "ok", "en": ["No one is to know which party you vote for.", "Nobody should find out which party you vote for."]}
+{"id": "8s:0a3bc64", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:060200f", "verdict": "ok", "en": ["We can vote for whichever party we want.", "We can vote for any party we want."]}
+{"id": "8s:3e8f970", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:72959ad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:852e8fe", "verdict": "ok", "en": ["He wants to know which year it can happen.", "He wants to know what year it can happen."]}
+{"id": "8s:88efff7", "verdict": "ok", "en": ["Which country Sweden gets to meet is not clear.", "Which country Sweden will play is not clear."]}
+{"id": "8s:c45f471", "verdict": "ok", "en": ["No one knows yet which country the boys come from.", "Nobody knows yet which country the boys come from."]}
+{"id": "8s:f3f7b64", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06316b4", "verdict": "ok", "en": ["It is not clear which proposal will win.", "It is not clear which proposal is going to win."]}
+{"id": "8s:0a0ed75", "verdict": "ok", "en": ["They ask people which party they want to vote for.", "They are asking people which party they want to vote for."]}
+{"id": "8s:0ae6243", "verdict": "ok", "en": ["It is not clear which team Sweden gets to meet.", "It is not clear which team Sweden will play."]}
+{"id": "8s:0ac2598", "verdict": "ok", "en": ["It is not clear exactly which people have to quit.", "It is not clear exactly which people must stop."]}
+{"id": "8s:0a81ef1", "verdict": "ok", "en": ["The police officers know who the men are.", "The police know who the men are."]}
+{"id": "8s:16965a3", "verdict": "ok", "en": ["Which things is it about?", "What things is it about?"]}
+{"id": "lb:329c8e37a-32f95518e", "verdict": "ok", "en": ["Which authors are important to her?", "Which writers are important to her?"]}
+{"id": "lb:32edac77f-3227cfb0e", "verdict": "ok", "en": ["Who the men were is not clear."]}
+{"id": "lb:b1aa67956-b1383dcad", "verdict": "ok", "en": ["Do you know who those were?", "Do you know who those people were?"]}
+{"id": "8s:f9f84ad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03c7eca", "verdict": "ok", "en": ["Which issues do you think are important?", "Which questions do you think are important?"]}
+{"id": "lb:3207d960a-32be33ce8", "verdict": "ok", "en": ["There it should say which days the child has been away.", "It should say there which days the child has been away."]}
+{"id": "lb:329405401-32902b55d", "verdict": "ok", "en": ["There it should say which days the child has been at home.", "It should say there which days the child has been home."]}
+{"id": "lb:8a604f6b2-8a9bdf338", "verdict": "ok", "en": ["There are rules for who may apply for the money.", "There are rules for who is allowed to apply for the money."]}
+{"id": "lb:3235005f2-3245a21d5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4c7b7a", "verdict": "ok", "en": ["No one else checks whom the police officers investigate.", "Nobody else checks who the police investigate."]}
+{"id": "8s:f3af4f7", "verdict": "ok", "en": ["No one knows yet who the men are.", "Nobody knows yet who the men are."]}
+{"id": "8s:7272eb4", "verdict": "ok", "en": ["Many young people quit politics.", "Many young people are quitting politics."]}
+{"id": "8s:8568113", "verdict": "ok", "en": ["It is twelve different animals.", "There are twelve different animals.", "They are twelve different animals."]}
+{"id": "lb:32cb683f2-325d83aaf", "verdict": "ok", "en": ["You must never hit a child.", "One must never hit a child.", "You are never allowed to hit a child."]}
+{"id": "8s:88f8c96", "verdict": "ok", "en": ["They want to protect their animals."]}
+{"id": "8s:9615cc2", "verdict": "ok", "en": ["They talked about their policy.", "They talked about their politics.", "They talked about their policies."]}
+{"id": "lb:8aaa4fbc8-8a6a28175", "verdict": "ok", "en": ["Here there are books that suit everyone.", "There are books here that suit everyone."]}
+{"id": "8s:96d8466", "verdict": "ok", "en": ["She writes a lot about politics.", "She is writing a lot about politics."]}

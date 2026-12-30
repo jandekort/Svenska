@@ -128,3 +128,96 @@
 {"id": "8s:3e79d44", "verdict": "reject", "reason": "ambiguous; needs context"}
 {"id": "8s:4c46025", "verdict": "ok", "en": ["The assistants' job is to help the teachers."]}
 {"id": "8s:4c8a220", "verdict": "ok", "en": ["They became his assistants."]}
+{"id": "8s:034265e", "verdict": "ok", "en": ["The dolls look like children."]}
+{"id": "8s:031af54", "verdict": "ok", "en": ["Many dogs work with the police officers.", "Many dogs work with the police."]}
+{"id": "8s:85b2b75", "verdict": "ok", "en": ["It can take many years.", "It may take many years."]}
+{"id": "8s:c49171e", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:10b1ccdb-10d10634", "verdict": "ok", "en": ["The chance is small that Manuel shows up.", "The chance is small that Manuel turns up."]}
+{"id": "8s:db27b35", "verdict": "ok", "en": ["Many also play a lot of computer games.", "Many people also play a lot of video games."]}
+{"id": "8s:7bcc508", "verdict": "ok", "en": ["The woman worked as a personal assistant."]}
+{"id": "8s:7e1431a", "verdict": "ok", "en": ["Black cars and grey cars are also common.", "Black cars and gray cars are common too."]}
+{"id": "lb:b1ecd890f-b18dd7fa6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06eee73", "verdict": "ok", "en": ["Many children and young people play computer games.", "Many children and young people play video games."]}
+{"id": "lb:32214bf54-324b0b800", "verdict": "ok", "en": ["Refugees can get loans to buy furniture and other things."]}
+{"id": "lb:2a91ea3e-2a91972b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:cca081e", "verdict": "ok", "en": ["I arrive at a big house of glass.", "I come to a big house made of glass."]}
+{"id": "8s:139580b", "verdict": "ok", "en": ["She also met people who work with sewing clothes.", "She also met people who work sewing clothes."]}
+{"id": "8s:03a605e", "verdict": "ok", "en": ["There are dolls that are called Labubu.", "There are dolls called Labubu."]}
+{"id": "8s:befc2e9", "verdict": "ok", "en": ["Maybe it will take several weeks.", "Perhaps it takes several weeks."]}
+{"id": "8s:db77488", "verdict": "ok", "en": ["Both artists come from the southern USA.", "Both of the artists come from the southern United States."]}
+{"id": "8s:85c09ca", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32f4d68ea-329484204", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10efcb9f-10473794", "verdict": "ok", "en": ["How has it gone for Elise's kids?", "How have things gone for Elise's kids?"]}
+{"id": "8s:4c23b38", "verdict": "ok", "en": ["They borrow for trips, cars, furniture and other things."]}
+{"id": "8s:0a18d8f", "verdict": "ok", "en": ["They have formed a ring around the city.", "They have formed a ring around the town."]}
+{"id": "8s:f95ae8c", "verdict": "ok", "en": ["It can take several months.", "It may take several months."]}
+{"id": "8s:1308bc7", "verdict": "ok", "en": ["In the afternoon the storm comes to southern Norrland.", "In the afternoon the bad weather comes to southern Norrland."]}
+{"id": "lb:2a27f1c6-2a564c13", "verdict": "ok", "en": ["We never usually move out until Midsummer!", "We usually never move out until Midsummer!"]}
+{"id": "8s:96b1afa", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c43f448", "verdict": "ok", "en": ["On many posters is the word no.", "The word no is on many posters."]}
+{"id": "lb:32dae212d-3228ad54f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:32fe3dca9-3241ba269", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b1f8a4d23-b139dc5e0", "verdict": "ok", "en": ["Does he never get tired?", "Does he never tire?"]}
+{"id": "lb:2aa0451e-2ad5ca0c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:968e55f", "verdict": "ok", "en": ["Marius is not a prince.", "Marius is no prince."]}
+{"id": "lb:8abc7e9a2-8af021354", "verdict": "ok", "en": ["Have you dropped something?", "Have you lost something?"]}
+{"id": "lb:2a373a8e-2a802df8", "verdict": "ok", "en": ["You have apparently lost some children!", "You seem to have lost some children!"]}
+{"id": "lb:2a9428ef-2a991eeb", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:bea5ff0", "verdict": "ok", "en": ["There are hardly any medicines left.", "There are barely any medicines left."]}
+{"id": "8s:cc2354d", "verdict": "ok", "en": ["Now there are hardly any houses left.", "Now there are barely any houses left."]}
+{"id": "8s:16bda09", "verdict": "ok", "en": ["Hardly any rain has come at all.", "There has hardly been any rain at all."]}
+{"id": "8s:4cb5df4", "verdict": "ok", "en": ["Scotland had hardly any dangerous attacks at all.", "Scotland had barely any dangerous attacks at all."]}
+{"id": "lb:2a22dcb7-2ad1a0e6", "verdict": "ok", "en": ["Nobody notices the dogs that are standing at the door and want to go out.", "No one notices the dogs that stand by the door and want to go out."]}
+{"id": "8s:f33ecb0", "verdict": "reject", "reason": "political content"}
+{"id": "8s:a4f3ab5", "verdict": "ok", "en": ["Many have hardly any clothes and no food.", "Many people have barely any clothes and no food."]}
+{"id": "8s:f9fc8e4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1001c01b-107731e0", "verdict": "ok", "en": ["Spain was not for him.", "Spain was nothing for him."]}
+{"id": "lb:109195b5-10f0bd37", "verdict": "reject", "reason": "Swedish not to imitate: colloquial 'dom'"}
+{"id": "8s:03a94aa", "verdict": "ok", "en": ["Nobody knows where he is.", "No one knows where he is."]}
+{"id": "8s:03f348a", "verdict": "ok", "en": ["Nobody knows how he is.", "No one knows how he is doing.", "Nobody knows how he feels."]}
+{"id": "lb:153830ad-15fb78b5", "verdict": "ok", "en": ["Lukas and Marko said nothing.", "Lukas and Marko did not say anything."]}
+{"id": "lb:15a6a16d-15dafde9", "verdict": "ok", "en": ["None of them said anything.", "Neither of them said anything."]}
+{"id": "8s:06cf9bc", "verdict": "ok", "en": ["Many know nothing about Afghanistan.", "Many people do not know anything about Afghanistan."]}
+{"id": "8s:1668f41", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3268121bd-3209342d3", "verdict": "ok", "en": ["She has taken care of all the dogs alone.", "She has taken care of all the dogs by herself."]}
+{"id": "lb:32b37f842-325e9982b", "verdict": "reject", "reason": "grammar: passive (räknats)"}
+{"id": "8s:8597446", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:031de0b", "verdict": "ok", "en": ["The children are not allowed to decide everything.", "The children may not decide everything."]}
+{"id": "8s:034d9e9", "verdict": "ok", "en": ["Everyone works for the same thing.", "Everyone is working for the same thing."]}
+{"id": "8s:06134fc", "verdict": "ok", "en": ["All prime ministers usually do that."]}
+{"id": "lb:158db7a5-15272876", "verdict": "ok", "en": ["I looked at them all.", "I looked at all of them."]}
+{"id": "8s:0666db5", "verdict": "ok", "en": ["Not all people like that.", "Not all people like it.", "Not everyone likes that."]}
+{"id": "8s:067446f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:068c503", "verdict": "ok", "en": ["Everyone at the school is taking part.", "Everyone at the school is participating.", "Everybody at the school is joining in."]}
+{"id": "8s:96f5b61", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b1763d400-b18af4b19", "verdict": "ok", "en": ["I have dropped them!", "I have lost them!"]}
+{"id": "lb:107b60c5-102c1289", "verdict": "ok", "en": ["I dropped the ball."]}
+{"id": "lb:2a24bf6f-2a518862", "verdict": "ok", "en": ["The dogs are many.", "There are many dogs."]}
+{"id": "lb:2add47b1-2aa542fe", "verdict": "ok", "en": ["The kids grow fast.", "The kids are growing fast.", "The young ones grow quickly."]}
+{"id": "lb:2af4f899-2a800bd3", "verdict": "ok", "en": ["He runs all the way up to the uncle's door.", "He runs all the way up to the old man's door."]}
+{"id": "lb:32d4c1bc1-320c73c76", "verdict": "reject", "reason": "violent news content"}
+{"id": "lb:b1e785501-b11854c30", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0afc74c", "verdict": "ok", "en": ["I was already a prince."]}
+{"id": "lb:2a170c4c-2a03b66c", "verdict": "ok", "en": ["How will she stand it until then?", "How is she going to stand it all the way until then?"]}
+{"id": "8s:168041b", "verdict": "ok", "en": ["I hardly know where I am.", "I barely know where I am."]}
+{"id": "lb:2a9bb829-2acd8a79", "verdict": "ok", "en": ["Martin is taking a long time.", "Martin lingers.", "Martin is delaying."]}
+{"id": "lb:2aa4d2d0-2a0d1579", "verdict": "ok", "en": ["She hears the dogs but she does not see them.", "She can hear the dogs but she cannot see them."]}
+{"id": "8s:16c22d1", "verdict": "ok", "en": ["People have lost interest in the sport.", "People have lost the interest in the sport."]}
+{"id": "lb:323feb8de-327d4aa7a", "verdict": "ok", "en": ["Now it may take until four o'clock.", "Now it can take all the way until four o'clock."]}
+{"id": "8s:3e07659", "verdict": "ok", "en": ["Now the police officers have grown tired.", "Now the police officers have got tired.", "Now the police have had enough."]}
+{"id": "8s:3ee462f", "verdict": "ok", "en": ["The prince himself was calm."]}
+{"id": "8s:4c732d1", "verdict": "ok", "en": ["She has assistants who help her."]}
+{"id": "lb:8a3a126b5-8a7f977fe", "verdict": "ok", "en": ["The assistants make sure that Stefan gets to school.", "The assistants see to it that Stefan comes to school."]}
+{"id": "lb:8a8c5de5d-8a4b28cda", "verdict": "reject", "reason": "Swedish not to imitate: 'hjälp om'"}
+{"id": "8s:7b33049", "verdict": "ok", "en": ["People get tired of football.", "People are getting tired of soccer."]}
+{"id": "lb:b1fb15a40-b1a84d820", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bc0b5c", "verdict": "ok", "en": ["Barely half have jobs.", "Hardly half have a job."]}
+{"id": "8s:7e01c91", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7e07205", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7e4d962", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e9d3ee", "verdict": "ok", "en": ["Friends had to take care of the dog.", "Friends got to take care of the dog."]}
+{"id": "8s:8500004", "verdict": "ok", "en": ["She collects the dolls."]}
+{"id": "lb:2ab981ae-2a16e897", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8571897", "verdict": "ok", "en": ["Fredrik Steen is an expert on dogs."]}
+{"id": "8s:85e9473", "verdict": "ok", "en": ["Now the dog gets a fine prize.", "Now the dog is getting a nice prize."]}
+{"id": "lb:325c9636d-32f956560", "verdict": "ok", "en": ["It may take a long time before the matches can start again.", "It can take a long time before the games can begin again."]}

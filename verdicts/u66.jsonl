@@ -148,3 +148,60 @@
 {"id": "lb:10269e99-10ecc989", "verdict": "ok", "en": ["Mum is standing leaning over his bed.", "Mom stands leaning over his bed.", "Mum is standing bent over his bed."]}
 {"id": "8s:063eb6f", "verdict": "reject", "reason": "violent content"}
 {"id": "lb:102dc4cd-10c8fd74", "verdict": "ok", "en": ["You can be injured for life.", "You can get injured for life.", "You can be hurt for life."]}
+{"id": "lb:3209660c3-320958d7b", "verdict": "ok", "en": ["Every day eleven thousand people are infected.", "Every day eleven thousand people get infected.", "Every day eleven thousand people become infected."]}
+{"id": "lb:32c5bc45c-326640b74", "verdict": "reject", "reason": "specific sports teams, needs context"}
+{"id": "8s:03deff7", "verdict": "ok", "en": ["She can do a lot with both feet.", "She can do much with both feet."]}
+{"id": "lb:32ff5ae99-325c1ea04", "verdict": "ok", "en": ["The match could just as well have ended in a draw.", "The game could just as well have ended in a draw.", "The match could just as easily have ended in a draw."]}
+{"id": "lb:2a5905ab-2a2d5f16", "verdict": "reject", "reason": "colloquial spelling 'dom', not to imitate; needs context"}
+{"id": "lb:8af6f2357-8ae6e0101", "verdict": "ok", "en": ["Many patients take several different medicines.", "Many patients take several different medications."]}
+{"id": "lb:10c66bbe-101bb3f2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13f9152", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327ac623a-32868265d", "verdict": "ok", "en": ["Pupils have been threatened and assaulted.", "Students have been threatened and assaulted.", "Pupils have been threatened and beaten."]}
+{"id": "8s:069e36c", "verdict": "ok", "en": ["Many children and young people have been infected.", "Many children and young people have become infected."]}
+{"id": "lb:8a77e65eb-8a2d4e690", "verdict": "ok", "en": ["People buy a lot that is bad for their health.", "People buy a lot that is bad for health."]}
+{"id": "8s:06adeef", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:105d51b5-10f20d19", "verdict": "ok", "en": ["At first Erik did not understand that the referee meant him.", "At first Erik did not understand that the judge meant him."]}
+{"id": "lb:b13259e13-b13549741", "verdict": "ok", "en": ["Ditte put her hand on the dog's neck.", "Ditte laid her hand on the dog's neck."]}
+{"id": "8s:16350bd", "verdict": "ok", "en": ["In the autumn many people usually catch a cold.", "In autumn many people usually get a cold.", "In the fall many people usually catch a cold."]}
+{"id": "lb:b1ea57ac9-b1abe73f3", "verdict": "ok", "en": ["Now there are at least two of us who cheer for Majsan.", "Now we are at least two who cheer for Majsan.", "Now there are at least two of us cheering for Majsan."]}
+{"id": "lb:32003565c-3276e6c68", "verdict": "ok", "en": ["It will take a few days before it is approved.", "It is going to take a few days before it is approved.", "It will take some days before it is approved."]}
+{"id": "lb:8a63dfc51-8abce94f6", "verdict": "ok", "en": ["Do you need help washing yourself and brushing your teeth?", "Do you need help with washing yourself and brushing your teeth?"]}
+{"id": "8s:3ef9945", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:320ee5423-3262add82", "verdict": "ok", "en": ["Many are worried that democracy is threatened.", "Many people are worried that democracy is threatened.", "Many are worried that democracy is under threat."]}
+{"id": "lb:322f02361-327cda72d", "verdict": "reject", "reason": "needs context: unclear who or what"}
+{"id": "lb:158f6da2-15de2548", "verdict": "ok", "en": ["He was sure that it was because of his ears.", "He was sure that it was because of the ears.", "He was sure that it was due to his ears."]}
+{"id": "lb:2a0cc67a-2a770a28", "verdict": "ok", "en": ["She cannot even lift her foot.", "She cannot even lift the foot."]}
+{"id": "lb:328fea185-325bd940d", "verdict": "ok", "en": ["He held the old record himself.", "He had the old record himself.", "He himself held the old record."]}
+{"id": "lb:320c368fd-3224b8822", "verdict": "ok", "en": ["The team still leads the league, one point ahead of AIK.", "The team is still leading the league, one point ahead of AIK."]}
+{"id": "lb:10907193-109315ed", "verdict": "ok", "en": ["Mum puts her hand on Milo's back.", "Mom puts her hand on Milo's back.", "Mum is putting her hand on Milo's back."]}
+{"id": "lb:105f4eab-108fbf05", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "8s:06775a0", "verdict": "ok", "en": ["It is not certain that they will survive.", "It is not certain that they survive.", "It is not sure that they will survive."]}
+{"id": "lb:8ab3d67f1-8abcb8b79", "verdict": "ok", "en": ["More younger people had problems with their health.", "More young people had problems with their health."]}
+{"id": "lb:b10c1a9c6-b11aaee4d", "verdict": "ok", "en": ["She does not even smile.", "She does not even crack a smile."]}
+{"id": "8s:03bbce4", "verdict": "ok", "en": ["The USA has many famous universities and colleges.", "The USA has many well-known universities and colleges.", "The US has many famous universities and colleges."]}
+{"id": "8s:035ed0b", "verdict": "ok", "en": ["Six people are suspected of several crimes.", "Six persons are suspected of several crimes."]}
+{"id": "lb:8aa9f4b35-8a553f3e5", "verdict": "ok", "en": ["Fat people can be teased and badly treated.", "Fat people can be teased and treated badly.", "Fat people can get teased and badly treated."]}
+{"id": "lb:32a2568b8-3270d1b5f", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "lb:32c5119d0-32f7ce1c3", "verdict": "ok", "en": ["The referee did not get any serious injuries.", "The referee did not receive any serious injuries.", "The judge did not get any serious injuries."]}
+{"id": "lb:b19b3abdd-b13fb386e", "verdict": "ok", "en": ["She blushes all the way down to her neck.", "She is blushing all the way down to her neck.", "She blushes all the way down to her throat."]}
+{"id": "8s:0680d19", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:322ec90e2-32d9a750a", "verdict": "ok", "en": ["AIK have now won two matches and drawn one.", "AIK has now won two matches and drawn one.", "AIK have now won two games and drawn one."]}
+{"id": "8s:1653918", "verdict": "ok", "en": ["She has a cold and cannot go.", "She has a cold and cannot travel."]}
+{"id": "lb:109e12d9-1047e896", "verdict": "ok", "en": ["My whole team is cheering.", "My whole team cheers.", "My entire team is cheering."]}
+{"id": "8s:7b4d5b4", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "lb:b147c7995-b1c70d14d", "verdict": "reject", "reason": "continuation starting with 'Fast', needs context"}
+{"id": "lb:328f1f9a5-32a830fe0", "verdict": "ok", "en": ["The competition was one of the best that Swedish swimmers have done.", "The competition became one of the best that Swedish swimmers have done.", "The competition was one of the best Swedish swimmers have had."]}
+{"id": "lb:326cb10d9-326e0a97e", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "8s:03084bb", "verdict": "ok", "en": ["Several people are injured and in hospital.", "Several people are injured and in the hospital.", "Several people are hurt and in hospital."]}
+{"id": "8s:030f606", "verdict": "ok", "en": ["The house and several cars were also damaged.", "The house and several cars also got damaged."]}
+{"id": "8s:033b1d7", "verdict": "ok", "en": ["Several people died and many were injured.", "Several people died and many were hurt."]}
+{"id": "8s:033fd96", "verdict": "ok", "en": ["A door and several windows were destroyed.", "One door and several windows were destroyed."]}
+{"id": "8s:036229c", "verdict": "ok", "en": ["No person who protested was seriously injured.", "No person who protested was seriously hurt."]}
+{"id": "8s:037509d", "verdict": "reject", "reason": "violent"}
+{"id": "lb:32897fe2b-327a14558", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "8s:03a1ce6", "verdict": "ok", "en": ["Several houses with apartments were also destroyed.", "Several houses with flats were also destroyed."]}
+{"id": "lb:32ccd7f51-32f623187", "verdict": "reject", "reason": "violent"}
+{"id": "8s:03c3bbb", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "lb:32eed696f-32a7ef7a6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03e4fed", "verdict": "ok", "en": ["Several police officers and young people have been injured.", "Several police officers and youths have been injured.", "Several police officers and young people have been hurt."]}
+{"id": "8s:0632afd", "verdict": "reject", "reason": "fragment, needs context"}

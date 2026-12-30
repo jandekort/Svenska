@@ -128,3 +128,94 @@
 {"id": "lb:3287e0811-32a9afc3b", "verdict": "ok", "en": ["Two of them have become healthy.", "Two of them have recovered.", "Two of them have gotten well."]}
 {"id": "lb:32c7b2708-324d22198", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:85e79c1", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f9b4208", "verdict": "ok", "en": ["They are going to make several million.", "They will manufacture several million."]}
+{"id": "8s:13b2242", "verdict": "ok", "en": ["Which profession do you want to work in?", "What profession do you want to work in?"]}
+{"id": "lb:b1ca95bca-b12a0f021", "verdict": "ok", "en": ["It was a lovely evening.", "It was a wonderful evening."]}
+{"id": "lb:32c4f0061-32e03abf9", "verdict": "ok", "en": ["The election was important for many Frenchmen.", "The election was important for many French people."]}
+{"id": "lb:10699e69-10278242", "verdict": "ok", "en": ["The guy whispered something to him.", "The boy whispered something to him."]}
+{"id": "8s:db7184d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:166dc06", "verdict": "ok", "en": ["I want to see series about even more professions.", "I want to watch series about even more professions."]}
+{"id": "8s:1348ccd", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32cc92b4d-32914b4fa", "verdict": "ok", "en": ["Many Frenchmen are unemployed.", "Many French people are unemployed."]}
+{"id": "lb:10327d1c-1021afbc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dbffbcf", "verdict": "ok", "en": ["It is a discussion that they have every year.", "It is a discussion they have every year."]}
+{"id": "8s:3eba4a8", "verdict": "ok", "en": ["It is about professions where Sweden lacks staff.", "It is about professions where Sweden lacks personnel."]}
+{"id": "8s:88f3672", "verdict": "ok", "en": ["He has to quit as principal.", "He must quit as principal.", "He has to stop as headmaster."]}
+{"id": "lb:103e5331-1051c66c", "verdict": "ok", "en": ["Aunt Minna had taken care of Lassie.", "Aunt Minna had looked after Lassie."]}
+{"id": "8s:3e043c2", "verdict": "ok", "en": ["It was a historic match.", "It was a historic game."]}
+{"id": "8s:163a3f5", "verdict": "ok", "en": ["It turned out as many had guessed.", "It went as many had guessed."]}
+{"id": "lb:2a8fc5c8-2a2adfa2", "verdict": "ok", "en": ["Inez whispers her question.", "Inez is whispering her question."]}
+{"id": "8s:96f6c8f", "verdict": "ok", "en": ["The coins may be about a thousand years old.", "The coins can be about a thousand years old.", "The coins may be approximately a thousand years old."]}
+{"id": "8s:061efba", "verdict": "ok", "en": ["The people on Tonga have difficulty contacting other countries.", "The people on Tonga find it hard to contact other countries."]}
+{"id": "8s:066cdde", "verdict": "ok", "en": ["Many also have meetings by video on the internet.", "Many people also have meetings by video on the internet."]}
+{"id": "8s:3ec30ba", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:10be6a8e-10c8012e", "verdict": "ok", "en": ["It was lovely to get to play again.", "It was wonderful to be allowed to play again."]}
+{"id": "8s:16abc0c", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "lb:2a7e0621-2a145d3a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:100b1828-109c49b4", "verdict": "ok", "en": ["I pull Tessa towards the door and open it.", "I am pulling Tessa towards the door and opening it.", "I pull Tessa toward the door and open it."]}
+{"id": "8s:3e377ab", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0a56c86", "verdict": "ok", "en": ["Can you work from home?"]}
+{"id": "8s:06250e9", "verdict": "ok", "en": ["The water has stopped rising right now.", "The water has stopped rising for now."]}
+{"id": "lb:326a221e6-3245fb8b4", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8a5d23a70-8ae0b985f", "verdict": "ok", "en": ["It is also possible to send questions by email.", "You can also send questions by email."]}
+{"id": "8s:9680c52", "verdict": "ok", "en": ["Under the stone he found thousand-year-old coins.", "Under the stone he found coins a thousand years old."]}
+{"id": "8s:72d03f0", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:db2919a", "verdict": "ok", "en": ["It is he who has made the music for the video.", "He is the one who has made the music for the video.", "He is the one who made the music for the video."]}
+{"id": "lb:108f6c7c-10125b30", "verdict": "ok", "en": ["Afterwards we drop in at Raja's.", "Afterwards we look in at Raja's."]}
+{"id": "8s:96944cc", "verdict": "ok", "en": ["Kaj Majuri is the school's principal.", "Kaj Majuri is the principal of the school.", "Kaj Majuri is the school's headmaster."]}
+{"id": "lb:2ab08ecb-2ac4aa34", "verdict": "ok", "en": ["You can go straight home after school.", "You can go directly home after school."]}
+{"id": "lb:b1aab2ca5-b1fdbfaed", "verdict": "ok", "en": ["It is clear.", "That is clear."]}
+{"id": "8s:0ac67c1", "verdict": "ok", "en": ["After Monday the rain will move away.", "After Monday the rain is going to move away."]}
+{"id": "8s:3ecbc1e", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:7ee3c45", "verdict": "ok", "en": ["It has made many Frenchmen angry.", "It has made many French people angry.", "That has made many French people angry."]}
+{"id": "8s:1367dc3", "verdict": "ok", "en": ["Many adults worked from home.", "Many adults were working from home."]}
+{"id": "lb:159deb67-15b8e537", "verdict": "ok", "en": ["Hugo had been allowed to borrow clothes from his father.", "Hugo had got to borrow clothes from his father."]}
+{"id": "8s:4723639", "verdict": "ok", "en": ["The prices of food continue to rise.", "Food prices continue to rise.", "The prices of food keep rising."]}
+{"id": "8s:db422af", "verdict": "ok", "en": ["Some old people will be allowed to have visitors.", "Some old people are going to be allowed to have visitors."]}
+{"id": "lb:b15d103c4-b10a1853f", "verdict": "ok", "en": ["You can never guess what she did, Majsan continues.", "You will never guess what she did, Majsan continues."]}
+{"id": "lb:8a9b0c32a-8a21a6b03", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:107d176b-10b2d16c", "verdict": "ok", "en": ["It lies very close to my hand.", "It is lying very close to my hand.", "It is very close to my hand."]}
+{"id": "8s:4c2cfdf", "verdict": "ok", "en": ["Many refugees do not want to move."]}
+{"id": "lb:32a6bed2f-32cba7c96", "verdict": "ok", "en": ["Refugees who come here need help.", "Refugees that come here need help."]}
+{"id": "lb:8a39308a7-8aa3414ca", "verdict": "ok", "en": ["Children should not have dangerous jobs.", "Children shall not have dangerous jobs."]}
+{"id": "lb:8a59100d0-8a68e4130", "verdict": "ok", "en": ["Afterwards you can be very tired.", "Afterwards you may be very tired."]}
+{"id": "lb:8af40329b-8ac5b7b28", "verdict": "ok", "en": ["It can become dangerous to eat.", "It can get dangerous to eat."]}
+{"id": "lb:b1a2c25da-b1349543e", "verdict": "ok", "en": ["Do you think that Anton is dangerous?", "Do you think Anton is dangerous?"]}
+{"id": "8s:8505c91", "verdict": "ok", "en": ["They get money from the state.", "They receive money from the state."]}
+{"id": "8s:854303b", "verdict": "ok", "en": ["Many get serious problems afterwards.", "Many people get serious problems afterwards.", "Many get severe problems afterwards."]}
+{"id": "lb:b1fb72f7e-b11270e35", "verdict": "ok", "en": ["Is it not dangerous?", "Is that not dangerous?"]}
+{"id": "8s:85b8897", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:88a4004", "verdict": "ok", "en": ["The refugees came from the country Burma.", "The refugees came from the country of Burma."]}
+{"id": "lb:104552bd-1018882a", "verdict": "reject", "reason": "needs context: 'man' means mane here"}
+{"id": "8s:964391d", "verdict": "ok", "en": ["She also showed with her hand.", "She also showed with the hand."]}
+{"id": "8s:9691fb6", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:96e9122", "verdict": "ok", "en": ["The parents get money from the state.", "The parents receive money from the state."]}
+{"id": "lb:15c85062-15989ce4", "verdict": "ok", "en": ["Is it dangerous?", "Is that dangerous?"]}
+{"id": "8s:a471bef", "verdict": "ok", "en": ["The refugees arrived in Thailand.", "The refugees got to Thailand.", "The refugees reached Thailand."]}
+{"id": "lb:2a4f2834-2a4d3cf6", "verdict": "ok", "en": ["She puts her hand on Inez's shoulder.", "She is putting her hand on Inez's shoulder.", "She lays her hand on Inez's shoulder."]}
+{"id": "8s:a4db5d2", "verdict": "ok", "en": ["A war can become dangerous.", "A war can get dangerous."]}
+{"id": "8s:be3537d", "verdict": "ok", "en": ["It can become very dangerous.", "It can get very dangerous."]}
+{"id": "lb:2ad7e4a2-2a7af9c7", "verdict": "reject", "reason": "Swedish not to imitate: nonstandard spelling 'dej'"}
+{"id": "8s:be8b9cf", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:beb09a2", "verdict": "ok", "en": ["It was dangerous for people.", "It was dangerous to people.", "It was dangerous for humans."]}
+{"id": "lb:32cb53e5b-32a8e0da9", "verdict": "ok", "en": ["The hospitals cannot take care of everyone.", "The hospitals cannot take care of everybody."]}
+{"id": "8s:c44b5e5", "verdict": "ok", "en": ["They get money from the state.", "They receive money from the state."]}
+{"id": "lb:32d7927e9-328e84c3f", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:c494775", "verdict": "ok", "en": ["The state pays the rest of the salary.", "The rest of the salary is paid by the state.", "The state pays the rest of the wages."]}
+{"id": "lb:32dd55916-3234d185e", "verdict": "ok", "en": ["The state will decide where they will live.", "The state is going to decide where they are going to live.", "The state shall decide where they shall live."]}
+{"id": "8s:c4f175e", "verdict": "ok", "en": ["It was far too dangerous.", "It was much too dangerous.", "It was way too dangerous."]}
+{"id": "lb:32e0e8086-322722254", "verdict": "ok", "en": ["Both the woman herself and the state have to pay.", "Both the woman herself and the state must pay."]}
+{"id": "8s:cc88e9e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32f486eb3-32b99ade4", "verdict": "ok", "en": ["In that way the state will earn money.", "That way the state will make money.", "In that way the state is going to earn money."]}
+{"id": "lb:32f65c8c4-324642f1f", "verdict": "ok", "en": ["Every year many refugees come to Sweden.", "Many refugees come to Sweden every year."]}
+{"id": "lb:8a1355150-8a18ad0b4", "verdict": "ok", "en": ["Now Gustav takes care of Greta at home.", "Now Gustav is taking care of Greta at home.", "Now Gustav looks after Greta at home."]}
+{"id": "8s:db68799", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a3adf340-8a1481425", "verdict": "ok", "en": ["They are all in charge of different issues.", "They all handle different issues.", "They are all in charge of different questions."]}
+{"id": "8s:db9b351", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8a72a18f7-8a2191fdf", "verdict": "ok", "en": ["Some refugees come to Stockholm.", "Some refugees are coming to Stockholm.", "A number of refugees come to Stockholm."]}
+{"id": "8s:f37d6bb", "verdict": "ok", "en": ["The state's money is almost gone.", "The state's money has almost run out."]}
+{"id": "lb:8afd3e5ed-8a1eb4e7a", "verdict": "ok", "en": ["The state gets money for that from the taxes.", "The state gets money for it from the taxes.", "The state gets money for that from taxes."]}
+{"id": "8s:f3902f3", "verdict": "ok", "en": ["The police officers took care of the woman.", "The policemen took care of the woman.", "The police officers looked after the woman."]}
+{"id": "8s:f965934", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:f994fe0", "verdict": "ok", "en": ["It was a historic verdict.", "It was a historic judgment.", "It was a historic ruling."]}
+{"id": "8s:f9c23c8", "verdict": "reject", "reason": "needs context"}

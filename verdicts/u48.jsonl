@@ -148,3 +148,62 @@
 {"id": "8s:169f351", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:b1055fa24-b19dbe769", "verdict": "ok", "en": ["I will call you when I know.", "I call you when I know.", "I will phone you when I know."]}
 {"id": "8s:16c8d0a", "verdict": "ok", "en": ["There has been a quarrel about the book.", "There has been a dispute about the book.", "There has been a fight about the book."]}
+{"id": "lb:8a41e1e30-8a598a005", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0669a60", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:10330f08-10ee61f0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03e5742", "verdict": "ok", "en": ["The police officers do not know what exploded.", "The police do not know what exploded."]}
+{"id": "8s:035b060", "verdict": "ok", "en": ["There was a lot of fighting between the politicians.", "There was a lot of trouble between the politicians.", "There was a lot of quarrelling between the politicians."]}
+{"id": "8s:06127f8", "verdict": "ok", "en": ["Moving is good.", "To move is good.", "It is good to move.", "Exercising is good."]}
+{"id": "lb:101d54d9-10a16620", "verdict": "ok", "en": ["Who is it that is ringing the doorbell?", "Who is ringing the doorbell?", "Who is it that rings the doorbell?"]}
+{"id": "8s:1639e87", "verdict": "ok", "en": ["Many houses and roads collapsed."]}
+{"id": "8s:06118bd", "verdict": "reject", "reason": "Swedish not to imitate: 'kommer vara' without 'att'"}
+{"id": "lb:b11a643b1-b19bdee2f", "verdict": "ok", "en": ["It was I who hid them.", "It was me who hid them.", "I was the one who hid them."]}
+{"id": "8s:7b0b343", "verdict": "ok", "en": ["Their parents do not need more benefits.", "Their parents do not need more allowances."]}
+{"id": "lb:10cbd97d-10d50350", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b1304ccf4-b1e5181e4", "verdict": "ok", "en": ["She would never forgive me."]}
+{"id": "8s:0a697b1", "verdict": "ok", "en": ["The wolf has moved near people.", "The wolf has been moving near people.", "The wolf has moved close to people."]}
+{"id": "lb:8a662d688-8a4e62176", "verdict": "ok", "en": ["The municipalities and the county councils are also important.", "The municipalities and county councils are also important."]}
+{"id": "8s:0336159", "verdict": "ok", "en": ["Many people have fled from the country.", "Many people have fled the country."]}
+{"id": "8s:13a823b", "verdict": "ok", "en": ["They move and change colour.", "They move and change color.", "They are moving and changing colour."]}
+{"id": "lb:8aa3e03db-8ad02d3d8", "verdict": "ok", "en": ["It is the county council that runs the healthcare.", "It is the county council that manages healthcare.", "The county council is the one that runs the healthcare."]}
+{"id": "8s:4c75be1", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4c7f496", "verdict": "ok", "en": ["Many of the jobs required no education.", "Many of the jobs did not require any education.", "Many of the jobs required no training."]}
+{"id": "8s:db022bf", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:16bb684", "verdict": "ok", "en": ["Many houses, roads and bridges collapsed."]}
+{"id": "8s:4ca47f2", "verdict": "ok", "en": ["She is going to swim four different races.", "She will swim four different races."]}
+{"id": "lb:105f017a-10e62f85", "verdict": "ok", "en": ["That is why they have to hide.", "That is why they must hide."]}
+{"id": "8s:3ecdb2a", "verdict": "ok", "en": ["It is illegal to do so.", "It is illegal to do that."]}
+{"id": "8s:138599c", "verdict": "ok", "en": ["Al Jazeera has made a new documentary."]}
+{"id": "8s:f90c31f", "verdict": "ok", "en": ["Peter is a very good singer."]}
+{"id": "8s:8847bef", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:10f51783-10f52e16", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1fb1d17f-b1fe4ae22", "verdict": "reject", "reason": "unsuitable out of context"}
+{"id": "lb:8aefa8dbb-8abccb9b4", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:7b860ec", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4cb3b0b", "verdict": "ok", "en": ["They demand that he stop.", "They demand that he quit.", "They demand that he should stop.", "They demand that he resign."]}
+{"id": "8s:3ef2eb5", "verdict": "ok", "en": ["The roof collapsed in several places.", "The roof caved in in several places."]}
+{"id": "8s:06e0859", "verdict": "ok", "en": ["Now she is coming back to the big stage.", "Now she comes back to the big stage.", "Now she is returning to the big stage."]}
+{"id": "lb:b14d93576-b1efb5740", "verdict": "ok", "en": ["I look at him uncertainly.", "I am looking at him uncertainly.", "I look uncertainly at him."]}
+{"id": "8s:7227486", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10781108-10a69975", "verdict": "ok", "en": ["Now I have to hide.", "Now I must hide.", "I have to hide now."]}
+{"id": "8s:be3052c", "verdict": "reject", "reason": "political; unclear Swedish"}
+{"id": "lb:3203c8a08-32ede7202", "verdict": "ok", "en": ["The fights can be due to several things.", "The quarrels can be due to several things.", "The fights can depend on several things."]}
+{"id": "8s:3eedcd1", "verdict": "ok", "en": ["It is illegal to do that.", "It is illegal to do it."]}
+{"id": "8s:13ab981", "verdict": "ok", "en": ["The documentary has received a lot of criticism.", "The documentary has gotten a lot of criticism.", "The documentary has got a lot of criticism."]}
+{"id": "8s:16c68b0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1a59c7b4-b1437a905", "verdict": "ok", "en": ["Something completely incredible has happened.", "Something totally incredible has happened.", "Something completely unbelievable has happened."]}
+{"id": "8s:88578b4", "verdict": "ok", "en": ["Now the rebels seem to have changed their minds.", "The rebels now seem to have changed their minds."]}
+{"id": "8s:03dea97", "verdict": "ok", "en": ["Many thousands of people are fleeing from the war.", "Many thousands of people flee from the war.", "Many thousands of people are fleeing the war."]}
+{"id": "8s:06413eb", "verdict": "ok", "en": ["Which song by Abba is the best?", "Which song by Abba is best?", "Which Abba song is the best?"]}
+{"id": "lb:2a7cdd7a-2a32fa38", "verdict": "ok", "en": ["Call as soon as you arrive!", "Call as soon as you get there!", "Ring as soon as you arrive!", "Phone as soon as you arrive!"]}
+{"id": "lb:32b288447-32941fe5a", "verdict": "ok", "en": ["Look a little extra at that man.", "Take a little extra look at that man.", "Look a little more closely at that man."]}
+{"id": "lb:b1373cfb4-b1be6ef56", "verdict": "ok", "en": ["Bring a mirror here, and quickly!", "Fetch a mirror, and quickly!", "Bring a mirror here, and be quick!"]}
+{"id": "lb:b143a60b6-b1ad7343b", "verdict": "ok", "en": ["Look in another direction now!", "Look the other way now!", "Look in a different direction now!"]}
+{"id": "8s:06255c0", "verdict": "ok", "en": ["Thousands of people have to flee from the cities.", "Thousands of people must flee from the cities.", "Thousands of people have to flee the cities."]}
+{"id": "8s:0a05624", "verdict": "ok", "en": ["Many people are now fleeing from Ukraine.", "Many people now flee from Ukraine.", "Many people are now fleeing Ukraine."]}
+{"id": "lb:32302e028-3210dccbf", "verdict": "ok", "en": ["There was a lot of fighting about the tax.", "There was a lot of quarrelling about the tax.", "There was a lot of trouble about the tax."]}
+{"id": "lb:324475736-32989e310", "verdict": "ok", "en": ["Many people have fled from the city.", "Many people have fled the city.", "Many people have fled from the town."]}
+{"id": "8s:0ab748f", "verdict": "ok", "en": ["Even more people will flee.", "Even more people are going to flee."]}
+{"id": "8s:0acc9ac", "verdict": "ok", "en": ["We can help those who flee.", "We can help those who are fleeing."]}
+{"id": "8s:0aed5cc", "verdict": "ok", "en": ["There was trouble in many places.", "There were fights in many places.", "There was fighting in many places."]}
+{"id": "8s:13016e0", "verdict": "reject", "reason": "needs context"}

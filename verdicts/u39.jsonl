@@ -128,3 +128,65 @@
 {"id": "lb:323930070-323dc10d0", "verdict": "ok", "en": ["It has been expensive for the state.", "That has been expensive for the state."]}
 {"id": "lb:b1037bda9-b153b7985", "verdict": "ok", "en": ["He looks strong."]}
 {"id": "8s:7eaded5", "verdict": "ok", "en": ["Sarah Rashid wants to be strong."]}
+{"id": "lb:101daa92-10edafc5", "verdict": "ok", "en": ["He peeked a little cautiously toward Erik.", "He peeked a little cautiously towards Erik.", "He peeked a little carefully toward Erik."]}
+{"id": "lb:1062c65b-108b09b8", "verdict": "ok", "en": ["Erik followed slowly behind.", "Erik slowly followed.", "Erik slowly followed behind."]}
+{"id": "8s:dbc2093", "verdict": "reject", "reason": "grammar: passive (räknas)"}
+{"id": "8s:cc685e3", "verdict": "ok", "en": ["She pushed a towel in under the door.", "She pressed a towel in under the door.", "She pushed in a towel under the door."]}
+{"id": "8s:85506c4", "verdict": "ok", "en": ["The wall went around the area Gamla stan.", "The wall went round the area Gamla stan."]}
+{"id": "8s:859c05c", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:1303c14", "verdict": "ok", "en": ["Now you get three kronor for every bottle of glass.", "Now you get three kronor for each bottle of glass.", "Now you get three kronor for every glass bottle."]}
+{"id": "8s:064ea8e", "verdict": "ok", "en": ["Their reindeer live there."]}
+{"id": "8s:f065bfa", "verdict": "ok", "en": ["The banks have had low interest rates."]}
+{"id": "8s:4cb4772", "verdict": "ok", "en": ["That money comes from your workplace.", "That money is coming from your workplace."]}
+{"id": "8s:9605052", "verdict": "ok", "en": ["Twenty people had to go to hospital.", "Twenty people had to go to the hospital."]}
+{"id": "8s:1379434", "verdict": "ok", "en": ["It is the daughter who owns the farm.", "It is the daughter that owns the farm."]}
+{"id": "8s:96057fa", "verdict": "ok", "en": ["They found lots of plastic.", "They found a lot of plastic."]}
+{"id": "8s:033d17b", "verdict": "ok", "en": ["Two cars crashed there.", "Two cars collided there."]}
+{"id": "8s:f906966", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32fc7c451-32cf84c78", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "lb:b183b050e-b12b03202", "verdict": "ok", "en": ["I should have been in touch, of course.", "I should have got in touch, of course.", "I ought to have been in touch, of course."]}
+{"id": "8s:03e98ca", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:cc8fb72", "verdict": "ok", "en": ["In the morning when I woke up, I looked contentedly at the towel.", "In the morning when I woke up, I looked at the towel contentedly."]}
+{"id": "8s:a411a2f", "verdict": "ok", "en": ["The reindeer have had a hard winter.", "The reindeer have had a difficult winter."]}
+{"id": "8s:13a2646", "verdict": "ok", "en": ["The interest rates on the loans can be high.", "The interest on the loans can be high."]}
+{"id": "lb:b19f46310-b1721b862", "verdict": "ok", "en": ["The clothes were wet."]}
+{"id": "8s:7284f78", "verdict": "ok", "en": ["Seven of them were under twenty years old."]}
+{"id": "8s:4616f89", "verdict": "ok", "en": ["No animals have been allowed to leave the farm."]}
+{"id": "8s:0310928", "verdict": "ok", "en": ["The meeting is about plastic."]}
+{"id": "8s:1316e7c", "verdict": "reject", "reason": "political content"}
+{"id": "8s:06834d0", "verdict": "ok", "en": ["Two big boats collided.", "Two large boats collided.", "Two big boats crashed."]}
+{"id": "8s:0a4431e", "verdict": "ok", "en": ["Those votes do not usually have any great significance.", "Those votes usually do not have any great importance.", "Those votes do not usually have any big significance."]}
+{"id": "lb:b1ffc2fef-b1e00529a", "verdict": "ok", "en": ["Grandma was quite particular about that.", "Grandmother was quite particular about that.", "Grandma was quite careful about that."]}
+{"id": "8s:cc14f88", "verdict": "ok", "en": ["It has created big problems.", "That has created big problems.", "It has created major problems."]}
+{"id": "lb:b1b6ad3de-b15f459ba", "verdict": "ok", "en": ["Do you promise not to tease him then?"]}
+{"id": "lb:b1945cb3e-b11bd5ed1", "verdict": "ok", "en": ["Of course it is Kajsa who has sent him here.", "Naturally it is Kajsa who has sent him here."]}
+{"id": "8s:06ff8fe", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:32e326cfd-3289e4bba", "verdict": "ok", "en": ["It turned out as everyone thought.", "It turned out the way everyone thought.", "It turned out as everyone believed."]}
+{"id": "8s:132a266", "verdict": "ok", "en": ["Several hundred people lived there."]}
+{"id": "8s:7e49876", "verdict": "ok", "en": ["Many people believed in him.", "Many people believed him."]}
+{"id": "lb:b1676cc91-b1f2d0b4b", "verdict": "ok", "en": ["I felt sick anyway.", "I still felt sick.", "I felt ill anyway."]}
+{"id": "8s:be240cd", "verdict": "ok", "en": ["It turned out as many thought.", "It turned out the way many thought.", "It turned out as many people thought."]}
+{"id": "8s:7e828a0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:853b68c", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:85a07b3", "verdict": "ok", "en": ["The area has many rules of its own.", "The area has many own rules."]}
+{"id": "8s:85fa805", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8824dd4", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:962b2be", "verdict": "reject", "reason": "political content"}
+{"id": "8s:a42d4a1", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:c46a5c1", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:db14332", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:db6c7f6", "verdict": "ok", "en": ["Many of the areas are poor."]}
+{"id": "lb:154d599f-15d4e98d", "verdict": "ok", "en": ["He looked up at Frida's worried face.", "He looked up toward Frida's worried face.", "He looked up towards Frida's worried face."]}
+{"id": "8s:0316bf2", "verdict": "reject", "reason": "political content"}
+{"id": "8s:032d53a", "verdict": "ok", "en": ["He thought that it was right.", "He believed that it was right."]}
+{"id": "8s:039a7a8", "verdict": "ok", "en": ["Salomon did not feel well.", "Salomon was not feeling well."]}
+{"id": "8s:03a42d8", "verdict": "ok", "en": ["They talked about plastic.", "They were talking about plastic."]}
+{"id": "8s:03a58ba", "verdict": "reject", "reason": "political content"}
+{"id": "lb:8a9b40909-8ac40d49e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:060368f", "verdict": "ok", "en": ["Their area is called Sápmi."]}
+{"id": "lb:b108acbaa-b1dbb08bc", "verdict": "ok", "en": ["I thought that the girl was gone too.", "I thought that the girl was also gone.", "I believed that the girl was gone too."]}
+{"id": "8s:062586d", "verdict": "ok", "en": ["The mother did not feel well.", "The mother was not feeling well."]}
+{"id": "8s:062d71d", "verdict": "ok", "en": ["It was as everyone had thought.", "It was as everyone had believed.", "It was the way everyone had thought."]}
+{"id": "lb:b15c70c55-b177dffb5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a4d2b1", "verdict": "ok", "en": ["The areas are close to each other.", "The areas lie close to each other.", "The areas are near each other."]}
+{"id": "8s:0a9fae9", "verdict": "ok", "en": ["Nobody believed in us.", "No one believed in us.", "Nobody believed us."]}

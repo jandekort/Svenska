@@ -148,3 +148,86 @@
 {"id": "8s:47df3e5", "verdict": "ok", "en": ["This autumn's flu has come to Sweden.", "The autumn's flu has come to Sweden.", "This fall's flu has come to Sweden."]}
 {"id": "lb:b1f7dcc25-b1818a84c", "verdict": "ok", "en": ["I quickly push away the thoughts of Malte.", "Quickly I push the thoughts of Malte away.", "I quickly push the thoughts about Malte aside."]}
 {"id": "8s:4c02a24", "verdict": "ok", "en": ["They flee across the border to Syria.", "They are fleeing across the border to Syria.", "They are fleeing over the border to Syria."]}
+{"id": "8s:03a0825", "verdict": "ok", "en": ["Many who drown are old people.", "Many of those who drown are old people.", "Many who drown are elderly people."]}
+{"id": "8s:03327d4", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "lb:10d18ec9-1056335a", "verdict": "ok", "en": ["I was just going to say the same about you.", "I was just about to say the same about you."]}
+{"id": "lb:150c77d7-15b8d9c5", "verdict": "ok", "en": ["It is Hugo who has jumped!"]}
+{"id": "lb:b146a63a3-b170a7950", "verdict": "ok", "en": ["I will never forget this, she hisses."]}
+{"id": "8s:03f73e2", "verdict": "ok", "en": ["Several houses were damaged by the water.", "Several houses got damage from the water."]}
+{"id": "lb:32359a15f-32b2f8f5f", "verdict": "ok", "en": ["Several accidents with rockets also happened.", "Several accidents with rockets happened too."]}
+{"id": "lb:8a2a056d0-8a5cb7c63", "verdict": "ok", "en": ["Every winter the flu comes to Sweden.", "Every winter influenza comes to Sweden.", "The flu comes to Sweden every winter."]}
+{"id": "lb:8a459d424-8a923b42e", "verdict": "ok", "en": ["Disability is not the same as illness or injury.", "A disability is not the same as illness or injury.", "Disability is not the same as disease or injury."]}
+{"id": "8s:13b6690", "verdict": "ok", "en": ["We want security and peace.", "We want to have security and peace.", "We want safety and peace."]}
+{"id": "8s:9617b18", "verdict": "ok", "en": ["There are several things that have made chess popular.", "It is several things that have made chess popular."]}
+{"id": "8s:3eeee5d", "verdict": "ok", "en": ["Many boats sink and people drown.", "Many boats are sinking and people are drowning."]}
+{"id": "lb:8a0acf0b7-8a439fa02", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1ff2effe-b185b3f17", "verdict": "ok", "en": ["Move, stupid dog, I hiss.", "Move, you stupid dog, I hiss.", "Get out of the way, stupid dog, I hiss."]}
+{"id": "8s:723a13f", "verdict": "ok", "en": ["There is a small possibility left.", "There is a small chance left."]}
+{"id": "8s:7260886", "verdict": "reject", "reason": "unsuitable: violent, needs context"}
+{"id": "lb:32473cab1-32dabf74a", "verdict": "ok", "en": ["Fewer children than before drown.", "Fewer children drown than before.", "Fewer children than earlier drown."]}
+{"id": "8s:be445e9", "verdict": "ok", "en": ["It can be a religious group.", "It may be a religious group.", "It could be a religious group."]}
+{"id": "lb:b16de838f-b1fc1f0ab", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:8851b1c", "verdict": "ok", "en": ["Many hospitals are careless about cleaning.", "Many hospitals are careless with cleaning."]}
+{"id": "8s:0a5e0b9", "verdict": "ok", "en": ["More injections give better protection.", "More shots give better protection.", "More injections give a better protection."]}
+{"id": "lb:8a191ef01-8a7483cc9", "verdict": "ok", "en": ["How long will the trial last?", "How long is the trial going to last?", "How long will the trial be?"]}
+{"id": "lb:32e29d750-329687e19", "verdict": "ok", "en": ["The disease spreads quickly.", "The disease is spreading quickly.", "The illness spreads quickly.", "The disease spreads fast."]}
+{"id": "lb:8a3428f17-8ad280e40", "verdict": "ok", "en": ["You will get the opportunity to live where you want.", "You are going to get the opportunity to live where you want.", "You will get the possibility to live where you want."]}
+{"id": "8s:f9be5aa", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ad6c42", "verdict": "ok", "en": ["Every person was alone behind the screen.", "Each person was alone behind the screen."]}
+{"id": "8s:c45c5c3", "verdict": "ok", "en": ["They also prevented others from voting.", "They also stopped others from voting."]}
+{"id": "lb:2a28df92-2a1986b8", "verdict": "ok", "en": ["The poem can make impossible things become possible.", "The poem can make impossible things possible."]}
+{"id": "8s:c44e2f3", "verdict": "ok", "en": ["All health centres shall give good care.", "All health centres must give good care.", "All health centers shall give good care.", "All health centres are to give good care."]}
+{"id": "8s:0377363", "verdict": "ok", "en": ["They rule the country with harsh religious laws.", "They govern the country with harsh religious laws.", "They rule the country with hard religious laws."]}
+{"id": "8s:16e7924", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "8s:7b3f8ab", "verdict": "ok", "en": ["Others think that the injections hurt.", "Others think the injections hurt.", "Others think that the shots hurt."]}
+{"id": "8s:cc7fe5e", "verdict": "ok", "en": ["The diseases usually spread every winter.", "The illnesses usually spread every winter."]}
+{"id": "lb:b177a518d-b1ec80dca", "verdict": "ok", "en": ["Wait, Myran hissed back."]}
+{"id": "lb:8aedadaa5-8a6d46fc1", "verdict": "ok", "en": ["People with disabilities shall have the same opportunities as others.", "People with disabilities should have the same opportunities as others.", "People with disabilities shall have the same possibilities as others."]}
+{"id": "8s:0ae0d28", "verdict": "ok", "en": ["If the date has passed, they pour out the milk.", "If the date has passed, they pour the milk out."]}
+{"id": "8s:858ee1f", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "lb:8a441e7b2-8afe4b7e5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a409240", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:f9a73e6", "verdict": "ok", "en": ["All health centres have vaccine against influenza.", "All health centers have vaccine against influenza.", "All health centres have vaccine against the flu.", "All health centres have a vaccine against the flu."]}
+{"id": "8s:06ca0d9", "verdict": "ok", "en": ["Sweden leads its group ahead of Finland.", "Sweden is leading its group ahead of Finland."]}
+{"id": "8s:1672387", "verdict": "reject", "reason": "specific sports news, team a learner cannot place"}
+{"id": "lb:324183b0e-32ec8c815", "verdict": "ok", "en": ["He quit his job just before the election.", "He left his job just before the election.", "He quit his job shortly before the election."]}
+{"id": "8s:3e9272d", "verdict": "ok", "en": ["Before the match there was a lot of trouble.", "Before the match there were big fights.", "There were big fights before the match."]}
+{"id": "8s:46daf82", "verdict": "ok", "en": ["The days before the election have been violent."]}
+{"id": "8s:471fe99", "verdict": "ok", "en": ["Malmö now leads the league ahead of Helsingborg.", "Malmö is now leading the league ahead of Helsingborg."]}
+{"id": "8s:4c43c63", "verdict": "ok", "en": ["Sweden now leads the group ahead of France.", "Sweden is now leading the group ahead of France."]}
+{"id": "8s:72362e6", "verdict": "ok", "en": ["More snow will probably come before Christmas.", "More snow is probably coming before Christmas."]}
+{"id": "lb:b1a4ea1ca-b1ee9ff67", "verdict": "ok", "en": ["I simply let Majsan ride ahead.", "I simply let Majsan ride in front.", "I simply let Majsan ride first."]}
+{"id": "8s:7b227c6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1d90a367-b175e53e0", "verdict": "ok", "en": ["Everything looked exactly like before the accident.", "Everything looked just like before the accident.", "Everything looked exactly as before the accident."]}
+{"id": "8s:7b80e00", "verdict": "ok", "en": ["They have taken vaccine before others.", "They have taken the vaccine before others."]}
+{"id": "8s:7bf783c", "verdict": "ok", "en": ["Sweden had big problems before the World Cup.", "Sweden had major problems before the World Cup."]}
+{"id": "8s:9683058", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "8s:a479c8a", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "8s:be9b655", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:beef47f", "verdict": "ok", "en": ["Few had believed that before the match.", "Few had thought that before the match."]}
+{"id": "8s:cc03a9b", "verdict": "ok", "en": ["There has been trouble before the election.", "There have been fights before the election."]}
+{"id": "lb:32fab0816-320c9e7e3", "verdict": "ok", "en": ["He chose to quit his job just before the election.", "He chose to leave his job just before the election.", "He chose to quit his job shortly before the election."]}
+{"id": "8s:f0cb29d", "verdict": "ok", "en": ["It happened just before four o'clock.", "It happened shortly before four o'clock.", "That happened just before four o'clock."]}
+{"id": "8s:7e75d85", "verdict": "ok", "en": ["I have to take injections with medicine before I eat.", "I must take injections with medicine before I eat.", "I have to take shots with medicine before I eat."]}
+{"id": "8s:f9fab32", "verdict": "reject", "reason": "Swedish not to imitate (verkar inte haft), needs context"}
+{"id": "lb:10d77087-1090182b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:068ef1f", "verdict": "ok", "en": ["He had driven fastest the day before.", "He had driven the fastest the day before."]}
+{"id": "8s:06d5ade", "verdict": "ok", "en": ["I had not done that before.", "I had not done it before."]}
+{"id": "lb:10851f57-10118e91", "verdict": "ok", "en": ["Just one more thing before we finish.", "Only one more thing before we finish.", "Just one more thing before we stop."]}
+{"id": "lb:32f0faf27-32844c53f", "verdict": "ok", "en": ["There were many more than the year before.", "That was many more than the year before."]}
+{"id": "lb:b118926d1-b1b71e140", "verdict": "reject", "reason": "Swedish error (tänk for tänkt)"}
+{"id": "lb:b12ec997f-b140e4372", "verdict": "ok", "en": ["It is probably the last chance before winter.", "It is said to be the last chance before winter.", "It is probably the last chance before the winter."]}
+{"id": "lb:b1ff0b932-b195162c1", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7e024ca", "verdict": "ok", "en": ["Nobody had believed it before the match.", "No one had believed it before the match.", "Nobody had thought that before the match."]}
+{"id": "8s:7ecb3e6", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "lb:323836741-323f698fc", "verdict": "ok", "en": ["Before, Serbia was a part of the country Yugoslavia.", "Before that, Serbia was part of the country Yugoslavia.", "Previously, Serbia was a part of the country Yugoslavia."]}
+{"id": "8s:857b94c", "verdict": "ok", "en": ["It took a while before the family got help.", "It took time before the family got help."]}
+{"id": "lb:8a2eb78a8-8a7d2fbfe", "verdict": "ok", "en": ["Wash your hands before you eat or cook.", "Wash your hands before you eat or cook food.", "Wash your hands before you eat or make food."]}
+{"id": "lb:8a40cfca2-8a871947e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8ab45a563-8a10f6932", "verdict": "ok", "en": ["It must be finished before the year is over.", "It has to be finished before the year is over.", "It shall be done before the year is over.", "It must be ready before the year ends."]}
+{"id": "lb:b1db6d0ea-b1f1e3dff", "verdict": "ok", "en": ["Before I have time to answer, Majsan's mom takes over.", "Before I have time to answer, Majsan's mother takes over.", "Before I manage to answer, Majsan's mother takes over."]}
+{"id": "8s:0668f83", "verdict": "ok", "en": ["The other apartments have more damage.", "The other flats have more damage."]}
+{"id": "8s:0a7b448", "verdict": "ok", "en": ["Several people also have minor injuries.", "Several persons also have minor injuries.", "Several people have minor injuries too."]}
+{"id": "8s:0a838f8", "verdict": "ok", "en": ["Vaccines protect against many serious diseases.", "Vaccine protects against many serious diseases.", "Vaccines protect against many serious illnesses."]}
+{"id": "8s:137f61f", "verdict": "ok", "en": ["A rocket costs very much money.", "A rocket costs a lot of money.", "A rocket costs a great deal of money."]}
+{"id": "lb:15e019ac-159206e3", "verdict": "ok", "en": ["It was I who jumped!", "It was me who jumped!"]}

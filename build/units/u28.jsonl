@@ -1,15 +1,19 @@
 {"id": "8s:16379dd", "unit": 28, "sv": "Boken handlar om framtiden.", "en": ["The book is about the future."], "source": "8 Sidor", "targets": ["framtid/nn"]}
 {"id": "lb:b181ac9f0-b1c98e24e", "unit": 28, "sv": "Det börjar bli ljust.", "en": ["It is starting to get light.", "It is beginning to get light.", "It starts to get light."], "source": "LäSBarT", "targets": ["ljus/av"]}
+{"id": "8s:03afba0", "unit": 28, "sv": "Följer du många sporter?", "en": ["Do you follow many sports?"], "source": "8 Sidor", "targets": ["sport/nn"]}
 {"id": "lb:b1e8ea347-b10af027a", "unit": 28, "sv": "Han är verkligen ful.", "en": ["He is really ugly.", "He is truly ugly."], "source": "LäSBarT", "targets": ["ful/av"]}
 {"id": "8s:96ffeb6", "unit": 28, "sv": "Han var president förut.", "en": ["He was president before.", "He was previously president.", "He used to be president."], "source": "8 Sidor", "targets": ["förut/x"]}
 {"id": "lb:2a752882-2ac935e7", "unit": 28, "sv": "Dikten finns kvar.", "en": ["The poem remains.", "The poem is still there."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7b20e89", "unit": 28, "sv": "Konsten ska vara fri.", "en": ["Art should be free.", "Art must be free.", "Art shall be free."], "source": "8 Sidor", "targets": ["konst/nn"]}
 {"id": "lb:b1710d691-b108ed3df", "unit": 28, "sv": "Hur är läget?", "en": ["How are things?", "How is it going?", "How are you?"], "source": "LäSBarT", "targets": ["läge/nn"]}
+{"id": "lb:32d1a7e90-3293ac09c", "unit": 28, "sv": "Det var för få politiker som röstade.", "en": ["There were too few politicians who voted.", "Too few politicians voted."], "source": "LäSBarT", "targets": ["få/av", "politiker/nn"]}
 {"id": "8s:3e5fbaa", "unit": 28, "sv": "De har låga löner.", "en": ["They have low wages.", "They have low salaries.", "They have low pay."], "source": "8 Sidor", "targets": ["låg/av"]}
 {"id": "8s:1381b75", "unit": 28, "sv": "De pratar inte svenska.", "en": ["They do not speak Swedish.", "They are not speaking Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
+{"id": "8s:032cef8", "unit": 28, "sv": "Sommaren har många ljud.", "en": ["Summer has many sounds.", "The summer has many sounds."], "source": "8 Sidor", "targets": ["ljud/nn"]}
 {"id": "lb:108d3c7d-109a43d4", "unit": 28, "sv": "Är din pappa död?", "en": ["Is your dad dead?", "Is your father dead?"], "source": "LäSBarT", "targets": ["död/av"]}
 {"id": "8s:0aa25df", "unit": 28, "sv": "Vad är skillnaden nu?", "en": ["What is the difference now?"], "source": "8 Sidor", "targets": ["skillnad/nn"]}
 {"id": "8s:032797c", "unit": 28, "sv": "Han lämnade blommor där.", "en": ["He left flowers there."], "source": "8 Sidor", "targets": ["lämna/vb"]}
+{"id": "lb:b1904b9b4-b18ac2aba", "unit": 28, "sv": "Jag visade mamma lappen.", "en": ["I showed Mom the note.", "I showed Mum the note.", "I showed the note to Mom."], "source": "LäSBarT", "targets": ["lapp/nn"]}
 {"id": "8s:0631914", "unit": 28, "sv": "Den är bra för miljön.", "en": ["It is good for the environment."], "source": "8 Sidor", "targets": ["miljö/nn"]}
 {"id": "lb:8a40ceb89-8aedf279b", "unit": 28, "sv": "Du måste visa legitimation.", "en": ["You must show identification.", "You have to show identification.", "You must show ID."], "source": "LäSBarT", "targets": ["legitimation/nn"]}
 {"id": "8s:7bad7e1", "unit": 28, "sv": "De ser ingen framtid.", "en": ["They see no future.", "They do not see any future."], "source": "8 Sidor", "targets": ["framtid/nn"]}
@@ -29,9 +33,15 @@
 {"id": "lb:32a3ea468-320fee205", "unit": 28, "sv": "Anna Carin blev sexa.", "en": ["Anna Carin came sixth.", "Anna Carin finished sixth.", "Anna Carin was sixth."], "source": "LäSBarT", "targets": ["sexa/nn"]}
 {"id": "lb:2afddf6c-2a421480", "unit": 28, "sv": "Han har lämnat oss.", "en": ["He has left us."], "source": "LäSBarT", "targets": ["lämna/vb"]}
 {"id": "lb:2a7954f1-2a70dafc", "unit": 28, "sv": "Vi får sätta upp lappar.", "en": ["We may put up notes.", "We are allowed to put up notes.", "We get to put up notes."], "source": "LäSBarT", "targets": ["lapp/nn"]}
+{"id": "lb:8a52f788e-8a741a785", "unit": 28, "sv": "De som bygger hus ska tänka på miljön och naturen.", "en": ["Those who build houses should think about the environment and nature.", "Those who build houses must think about the environment and nature."], "source": "LäSBarT", "targets": ["miljö/nn"]}
+{"id": "lb:8a5fb321b-8aca2177e", "unit": 28, "sv": "Du behöver bara visa din legitimation.", "en": ["You only need to show your ID.", "You only need to show your identification.", "You just need to show your ID."], "source": "LäSBarT", "targets": ["legitimation/nn"]}
+{"id": "8s:0a1baf8", "unit": 28, "sv": "Många politiker är där.", "en": ["Many politicians are there."], "source": "8 Sidor", "targets": ["politiker/nn"]}
+{"id": "lb:8a30017fe-8a352e9ed", "unit": 28, "sv": "Eva är lite rädd för framtiden.", "en": ["Eva is a little afraid of the future.", "Eva is a bit afraid of the future.", "Eva is a little scared of the future."], "source": "LäSBarT", "targets": ["framtid/nn"]}
 {"id": "lb:15504386-152fbe60", "unit": 28, "sv": "Ute var det fortfarande ljust.", "en": ["Outside it was still light.", "It was still light outside."], "source": "LäSBarT", "targets": ["ljus/av"]}
+{"id": "lb:2a1c8b78-2a70261c", "unit": 28, "sv": "De måste vänta tills Martin kommer hem.", "en": ["They have to wait until Martin comes home.", "They must wait until Martin comes home."], "source": "LäSBarT", "targets": ["tills/x"]}
 {"id": "8s:0303d74", "unit": 28, "sv": "Programmet samlar in pengar till något viktigt.", "en": ["The program collects money for something important.", "The programme collects money for something important.", "The program raises money for something important."], "source": "8 Sidor", "targets": ["samla/vb"]}
 {"id": "8s:03f76da", "unit": 28, "sv": "Nyligen var det val där.", "en": ["Recently there was an election there.", "There was an election there recently."], "source": "8 Sidor", "targets": ["nyligen/x"]}
+{"id": "lb:2a597463-2ae822b7", "unit": 28, "sv": "Mamma är inte så mycket för dikter.", "en": ["Mom is not much for poems.", "Mum is not much for poems.", "Mom is not that into poems."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:968a0c0", "unit": 28, "sv": "Varför behöver vi konst?", "en": ["Why do we need art?"], "source": "8 Sidor", "targets": ["konst/nn"]}
 {"id": "lb:8a6533336-8a3736ca1", "unit": 28, "sv": "Riksdagen kontrollerar att regeringen sköter sitt arbete.", "en": ["The Riksdag checks that the government does its job.", "The parliament checks that the government does its job.", "The Riksdag checks that the government does its work."], "source": "LäSBarT", "targets": ["sköta/vb"]}
 {"id": "8s:f0cb68f", "unit": 28, "sv": "Ryanair har låga priser.", "en": ["Ryanair has low prices."], "source": "8 Sidor", "targets": ["låg/av"]}
@@ -45,41 +55,46 @@
 {"id": "8s:3e134f5", "unit": 28, "sv": "Det är dåligt för miljön.", "en": ["It is bad for the environment.", "That is bad for the environment."], "source": "8 Sidor", "targets": ["miljö/nn"]}
 {"id": "8s:9623978", "unit": 28, "sv": "Framtiden ser mörk ut.", "en": ["The future looks dark."], "source": "8 Sidor", "targets": ["framtid/nn"]}
 {"id": "lb:b15718d64-b1f701c0e", "unit": 28, "sv": "Allt var lugnt och ljust.", "en": ["Everything was calm and bright.", "Everything was calm and light."], "source": "LäSBarT", "targets": ["ljus/av"]}
+{"id": "lb:2a6f9d2f-2a33006e", "unit": 28, "sv": "Hon måste stanna här tills det blir mörkt.", "en": ["She has to stay here until it gets dark.", "She must stay here until it gets dark.", "She has to stay here until it becomes dark."], "source": "LäSBarT", "targets": ["tills/x"]}
+{"id": "8s:7e16f24", "unit": 28, "sv": "Unicef samlar in pengar för att hjälpa människor.", "en": ["Unicef collects money to help people.", "Unicef raises money to help people.", "Unicef is collecting money to help people."], "source": "8 Sidor", "targets": ["samla/vb"]}
 {"id": "8s:961f07d", "unit": 28, "sv": "Lacrosse är en sport från Amerika.", "en": ["Lacrosse is a sport from America."], "source": "8 Sidor", "targets": ["sport/nn"]}
 {"id": "lb:2af4cb4a-2a863b94", "unit": 28, "sv": "Hon var ju här igår.", "en": ["She was here yesterday, after all.", "She was here yesterday, you know.", "She was here yesterday."], "source": "LäSBarT", "targets": ["igår/x"]}
+{"id": "8s:7e4b6de", "unit": 28, "sv": "De har nyligen blivit mammor.", "en": ["They have recently become mothers.", "They have recently become moms."], "source": "8 Sidor", "targets": ["nyligen/x"]}
 {"id": "8s:c4a98ed", "unit": 28, "sv": "Han var förut landets premiärminister.", "en": ["He was previously the country's prime minister.", "He was the country's prime minister before."], "source": "8 Sidor", "targets": ["förut/x"]}
+{"id": "lb:32012a6d3-32a2df328", "unit": 28, "sv": "Hon skriver sina dikter på ryska först.", "en": ["She writes her poems in Russian first."], "source": "LäSBarT", "targets": ["dikt/nn"]}
+{"id": "8s:7b9aa01", "unit": 28, "sv": "Läget är allvarligt.", "en": ["The situation is serious."], "source": "8 Sidor", "targets": ["läge/nn"]}
+{"id": "lb:8a71afeb5-8ada1866b", "unit": 28, "sv": "Du kan bara få studiemedel en viss tid.", "en": ["You can only get student aid for a certain time.", "You can only get student aid for a certain period."], "source": "LäSBarT", "targets": ["få/av"]}
+{"id": "lb:8a8d6d71f-8a85023f4", "unit": 28, "sv": "Det handlar om hur landet sköter sin ekonomi.", "en": ["It is about how the country manages its economy.", "It is about how the country handles its economy."], "source": "LäSBarT", "targets": ["sköta/vb"]}
+{"id": "lb:3220ead8e-320036c7a", "unit": 28, "sv": "Hon har arbetat där och fått alldeles för låg lön.", "en": ["She has worked there and received far too low a salary.", "She has worked there and got far too low a salary.", "She has worked there and received much too low a salary."], "source": "LäSBarT", "targets": ["låg/av"]}
 {"id": "8s:4725ecf", "unit": 28, "sv": "De finns på svenska.", "en": ["They are available in Swedish.", "They exist in Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
 {"id": "8s:f3d9b0a", "unit": 28, "sv": "Regeringen försöker minska skillnaden.", "en": ["The government is trying to reduce the difference.", "The government tries to reduce the difference."], "source": "8 Sidor", "targets": ["minska/vb", "skillnad/nn"]}
+{"id": "lb:2a83a089-2ab9e3e3", "unit": 28, "sv": "Mamma läser alla lappar från fröken.", "en": ["Mom reads all the notes from the teacher.", "Mum reads all the notes from the teacher.", "Mom is reading all the notes from the teacher."], "source": "LäSBarT", "targets": ["lapp/nn"]}
 {"id": "8s:3edb22e", "unit": 28, "sv": "Den är dålig för miljön.", "en": ["It is bad for the environment."], "source": "8 Sidor", "targets": ["miljö/nn"]}
 {"id": "lb:8aa939b94-8ac5aa16a", "unit": 28, "sv": "Där kan du hämta det när du visar legitimation.", "en": ["You can pick it up there when you show identification.", "There you can pick it up when you show identification.", "You can collect it there when you show ID."], "source": "LäSBarT", "targets": ["legitimation/nn"]}
 {"id": "lb:3263b94ab-328239333", "unit": 28, "sv": "Flera av dem var politiker.", "en": ["Several of them were politicians."], "source": "LäSBarT", "targets": ["politiker/nn"]}
+{"id": "lb:2ad2e0a5-2ad538c5", "unit": 28, "sv": "Det är fortfarande ganska ljust ute.", "en": ["It is still quite light outside.", "It is still fairly light outside.", "It is still pretty light outside."], "source": "LäSBarT", "targets": ["ljus/av"]}
 {"id": "lb:b1628ba6d-b17f9fa12", "unit": 28, "sv": "Man får vänta tills det växer ut igen.", "en": ["You have to wait until it grows out again.", "One has to wait until it grows out again."], "source": "LäSBarT", "targets": ["tills/x"]}
+{"id": "8s:cc61737", "unit": 28, "sv": "Idén med programmet är att samla in pengar.", "en": ["The idea of the programme is to collect money.", "The idea of the program is to collect money.", "The idea of the program is to raise money."], "source": "8 Sidor", "targets": ["samla/vb"]}
+{"id": "8s:c4de1db", "unit": 28, "sv": "MMA är en mycket tuff sport.", "en": ["MMA is a very tough sport."], "source": "8 Sidor", "targets": ["sport/nn"]}
+{"id": "8s:96f4e31", "unit": 28, "sv": "Hon hade nyligen varit sjuk.", "en": ["She had recently been ill.", "She had recently been sick."], "source": "8 Sidor", "targets": ["nyligen/x"]}
+{"id": "8s:16f6531", "unit": 28, "sv": "De säger fula saker till oss.", "en": ["They say ugly things to us.", "They say nasty things to us."], "source": "8 Sidor", "targets": ["ful/av"]}
 {"id": "8s:f0f91a6", "unit": 28, "sv": "Hon skriver också dikter.", "en": ["She also writes poems.", "She writes poems too."], "source": "8 Sidor", "targets": ["dikt/nn"]}
+{"id": "lb:b14816048-b15f3cc31", "unit": 28, "sv": "Kan du inte visa oss lite konster?", "en": ["Can't you show us some tricks?", "Can you not show us some tricks?"], "source": "LäSBarT", "targets": ["konst/nn"]}
+{"id": "lb:8a661aa7e-8a080a9ee", "unit": 28, "sv": "Riksdagen ska se till att regeringen sköter sitt arbete.", "en": ["The Riksdag must make sure that the government does its job.", "The parliament must make sure that the government does its job.", "The Riksdag shall make sure that the government does its work."], "source": "LäSBarT", "targets": ["sköta/vb"]}
+{"id": "8s:f02801a", "unit": 28, "sv": "Priset var alldeles för lågt.", "en": ["The price was far too low.", "The price was much too low.", "The price was way too low."], "source": "8 Sidor", "targets": ["låg/av"]}
 {"id": "8s:889f781", "unit": 28, "sv": "Hon talar inte svenska.", "en": ["She does not speak Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
+{"id": "lb:10207288-1025d3ae", "unit": 28, "sv": "Det kommer ett ljud från mig.", "en": ["A sound comes from me.", "There comes a sound from me."], "source": "LäSBarT", "targets": ["ljud/nn"]}
 {"id": "lb:b16236ff2-b1dea076a", "unit": 28, "sv": "Hans mamma var död.", "en": ["His mum was dead.", "His mother was dead.", "His mom was dead."], "source": "LäSBarT", "targets": ["död/av"]}
 {"id": "8s:0622ef0", "unit": 28, "sv": "Regnet ska minska på fredagen.", "en": ["The rain will decrease on Friday.", "The rain will lessen on Friday.", "The rain is going to decrease on Friday."], "source": "8 Sidor", "targets": ["minska/vb"]}
 {"id": "8s:f9368a8", "unit": 28, "sv": "Det är stor skillnad.", "en": ["There is a big difference.", "It is a big difference."], "source": "8 Sidor", "targets": ["skillnad/nn"]}
 {"id": "lb:32eb86448-32a6aeddb", "unit": 28, "sv": "Vi måste lämna allting.", "en": ["We must leave everything.", "We have to leave everything."], "source": "LäSBarT", "targets": ["lämna/vb"]}
+{"id": "lb:2a783502-2a1827a8", "unit": 28, "sv": "Han undrar vad det står på Majas lapp.", "en": ["He wonders what it says on Maja's note.", "He wonders what is written on Maja's note."], "source": "LäSBarT", "targets": ["lapp/nn"]}
+{"id": "8s:4c35d00", "unit": 28, "sv": "Det är bra för miljön.", "en": ["It is good for the environment.", "That is good for the environment."], "source": "8 Sidor", "targets": ["miljö/nn"]}
 {"id": "lb:8a65e5308-8ae4f1044", "unit": 28, "sv": "De ska kunna visa dig sina legitimationer med foton på.", "en": ["They should be able to show you their ID cards with photos on them.", "They must be able to show you their ID cards with photos on them."], "source": "LäSBarT", "targets": ["legitimation/nn"]}
+{"id": "8s:4ce7877", "unit": 28, "sv": "Flera politiker har slutat.", "en": ["Several politicians have quit.", "Several politicians have stopped."], "source": "8 Sidor", "targets": ["politiker/nn"]}
 {"id": "8s:0a4dd19", "unit": 28, "sv": "De ska lämna Ukraina.", "en": ["They are going to leave Ukraine.", "They will leave Ukraine.", "They are to leave Ukraine."], "source": "8 Sidor", "targets": ["lämna/vb"]}
 {"id": "8s:133fcb9", "unit": 28, "sv": "Den mannen är död.", "en": ["That man is dead."], "source": "8 Sidor", "targets": ["död/av"]}
 {"id": "8s:3e245d8", "unit": 28, "sv": "Nu är han död.", "en": ["Now he is dead.", "He is dead now."], "source": "8 Sidor", "targets": ["död/av"]}
 {"id": "8s:3e286fd", "unit": 28, "sv": "Storbritannien ska lämna EU.", "en": ["Great Britain is going to leave the EU.", "Great Britain will leave the EU.", "Britain is going to leave the EU."], "source": "8 Sidor", "targets": ["lämna/vb"]}
 {"id": "lb:327c3e103-32f3c528d", "unit": 28, "sv": "Alla andra fick lämna huset.", "en": ["Everyone else had to leave the house.", "All the others had to leave the house."], "source": "LäSBarT", "targets": ["lämna/vb"]}
-{"id": "8s:3eaaff8", "unit": 28, "sv": "Nu är hon död.", "en": ["Now she is dead.", "She is dead now."], "source": "8 Sidor", "targets": ["död/av"]}
-{"id": "lb:b112ac24a-b18c4d130", "unit": 28, "sv": "Allt var tomt och dött.", "en": ["Everything was empty and dead."], "source": "LäSBarT", "targets": ["död/av"]}
-{"id": "8s:4c6ccc2", "unit": 28, "sv": "Han måste lämna Sverige.", "en": ["He must leave Sweden.", "He has to leave Sweden."], "source": "8 Sidor", "targets": ["lämna/vb"]}
-{"id": "lb:b122b524b-b1c2cc65f", "unit": 28, "sv": "Den döde talar!", "en": ["The dead man speaks!", "The dead man is speaking!"], "source": "LäSBarT", "targets": ["död/av"]}
-{"id": "lb:b13f35377-b18951974", "unit": 28, "sv": "Jag vill inte lämna Sally.", "en": ["I do not want to leave Sally."], "source": "LäSBarT", "targets": ["lämna/vb"]}
-{"id": "lb:b15f3f3c3-b1c962813", "unit": 28, "sv": "Jag vill inte vara död!", "en": ["I do not want to be dead!"], "source": "LäSBarT", "targets": ["död/av"]}
 {"id": "lb:b1ec14432-b173e6566", "unit": 28, "sv": "Igår fick jag en idé.", "en": ["Yesterday I got an idea.", "I got an idea yesterday.", "Yesterday I had an idea."], "source": "LäSBarT", "targets": ["igår/x"]}
-{"id": "lb:2a160db9-2a80b97b", "unit": 28, "sv": "Nu lämnar de kvar henne där.", "en": ["Now they leave her behind there.", "Now they are leaving her behind there."], "source": "LäSBarT", "targets": ["lämna/vb"]}
-{"id": "8s:7e6e1a4", "unit": 28, "sv": "Många vill lämna landet.", "en": ["Many want to leave the country.", "Many people want to leave the country."], "source": "8 Sidor", "targets": ["lämna/vb"]}
-{"id": "8s:8527987", "unit": 28, "sv": "Många lämnade blommor där.", "en": ["Many left flowers there.", "Many people left flowers there."], "source": "8 Sidor", "targets": ["lämna/vb"]}
-{"id": "lb:32a605c93-326eee2a9", "unit": 28, "sv": "De vill inte lämna sina hus.", "en": ["They do not want to leave their houses.", "They do not want to leave their homes."], "source": "LäSBarT", "targets": ["lämna/vb"]}
-{"id": "8s:8563988", "unit": 28, "sv": "Deras föräldrar lämnar dem.", "en": ["Their parents leave them.", "Their parents are leaving them."], "source": "8 Sidor", "targets": ["lämna/vb"]}
-{"id": "8s:968a12c", "unit": 28, "sv": "Han lämnade sin familj.", "en": ["He left his family."], "source": "8 Sidor", "targets": ["lämna/vb"]}
-{"id": "8s:be89437", "unit": 28, "sv": "Kanske är han död.", "en": ["Maybe he is dead.", "Perhaps he is dead."], "source": "8 Sidor", "targets": ["död/av"]}
-{"id": "8s:f0ef6b1", "unit": 28, "sv": "Kvinnan pratar inte svenska.", "en": ["The woman does not speak Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
-{"id": "8s:f0f443e", "unit": 28, "sv": "Kvinnan pratade inte svenska.", "en": ["The woman did not speak Swedish."], "source": "8 Sidor", "targets": ["svenska/nn"]}
-{"id": "8s:f92516f", "unit": 28, "sv": "Han är också död.", "en": ["He is also dead.", "He is dead too."], "source": "8 Sidor", "targets": ["död/av"]}

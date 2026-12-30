@@ -148,3 +148,54 @@
 {"id": "8s:0a8bfd9", "verdict": "ok", "en": ["It was an easy victory.", "It was an easy win."]}
 {"id": "8s:0a9c868", "verdict": "ok", "en": ["They want to own the songs themselves."]}
 {"id": "lb:b14e1877d-b1838c4d8", "verdict": "ok", "en": ["Mirran felt completely confused.", "Mirran felt totally confused."]}
+{"id": "8s:069b801", "verdict": "ok", "en": ["It is the military who decide.", "It is the military that decides.", "It is the soldiers who decide."]}
+{"id": "8s:03f61af", "verdict": "ok", "en": ["Several different organisations organised the protest.", "Several different organizations organized the protest.", "Several different organisations arranged the protest."]}
+{"id": "lb:2ab4e657-2a469efe", "verdict": "ok", "en": ["She feels a little disappointed.", "She feels a bit disappointed.", "She is feeling a little disappointed."]}
+{"id": "lb:321c16f12-321526bd8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:062d415", "verdict": "ok", "en": ["The UN has several different organisations.", "The UN has several different organizations."]}
+{"id": "lb:3205ce257-32665a8cb", "verdict": "ok", "en": ["Sweden has taken several medals.", "Sweden has won several medals."]}
+{"id": "lb:8aaf6bbe1-8a5bf1c6c", "verdict": "ok", "en": ["Being unhappily in love can be hard and heavy.", "To be unhappily in love can be hard and heavy.", "Being unhappily in love can be difficult and heavy."]}
+{"id": "lb:10bdb878-10d5855a", "verdict": "ok", "en": ["We get up and come along.", "We stand up and come along.", "We get up and go along."]}
+{"id": "8s:13aeb97", "verdict": "ok", "en": ["The games have become very popular."]}
+{"id": "8s:8514245", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:b1f3293ee-b15844387", "verdict": "ok", "en": ["Felix felt the tears coming.", "Felix felt the tears come."]}
+{"id": "8s:4ca5124", "verdict": "ok", "en": ["The audience was on its way out.", "The audience was on the way out."]}
+{"id": "8s:f9b309a", "verdict": "ok", "en": ["Do you want to read more stories?"]}
+{"id": "lb:10608926-1035336a", "verdict": "ok", "en": ["She always worries.", "She is always worrying."]}
+{"id": "8s:035b533", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ad44cd0-2a4a1c76", "verdict": "reject", "reason": "grammar: borde (unit 47)"}
+{"id": "8s:0aa7b5f", "verdict": "ok", "en": ["He is the leader of the Moderates.", "He is leader of the Moderates."]}
+{"id": "lb:b1a8d246d-b15ff9749", "verdict": "ok", "en": ["I forgot for a while how unhappy I was."]}
+{"id": "lb:10c22d6d-101f00b0", "verdict": "ok", "en": ["I get up and look down.", "I stand up and look down."]}
+{"id": "lb:10fa43c2-10d36529", "verdict": "ok", "en": ["He heard how disappointed everyone was.", "He heard how disappointed everybody was."]}
+{"id": "8s:13d22e3", "verdict": "ok", "en": ["Which games do you like?", "What games do you like?"]}
+{"id": "8s:06b915b", "verdict": "ok", "en": ["Those who protest are angry.", "Those who are protesting are angry.", "The people who are protesting are angry."]}
+{"id": "8s:85662ee", "verdict": "ok", "en": ["Now there will be an exhibition.", "Now there is going to be an exhibition."]}
+{"id": "lb:b116ed622-b103624da", "verdict": "ok", "en": ["I struggle to hold back the tears.", "I am struggling to hold back the tears.", "I fight to hold back the tears."]}
+{"id": "8s:7b6dfbd", "verdict": "ok", "en": ["Now the audience is back again.", "The audience is back again now."]}
+{"id": "lb:b173c4bde-b11d0bc2d", "verdict": "reject", "reason": "fragment: heading run together with a line of dialogue"}
+{"id": "8s:473068e", "verdict": "ok", "en": ["We can stop worrying."]}
+{"id": "8s:037d736", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:132f6c3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327f75458-325d42c42", "verdict": "ok", "en": ["The country's military took power.", "The country's soldiers took power."]}
+{"id": "lb:b14498686-b151b6ab6", "verdict": "ok", "en": ["He is ashamed of me."]}
+{"id": "8s:169481a", "verdict": "ok", "en": ["They are going to cooperate with the police officers.", "They will cooperate with the police officers.", "They are going to cooperate with the police."]}
+{"id": "8s:1363352", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0a1bab9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06f110a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ae681d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16b05da", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:2ac07f84-2aec59c7", "verdict": "ok", "en": ["The only one who knows is Filippa.", "The only person who knows is Filippa."]}
+{"id": "lb:b11682fe1-b1b7851b3", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10008a32-10a266bb", "verdict": "ok", "en": ["But Erik did not care.", "But Erik didn't mind."]}
+{"id": "lb:2a1686e2-2aa4cd6d", "verdict": "ok", "en": ["She stays close to Maria.", "She keeps close to Maria.", "She is staying close to Maria."]}
+{"id": "lb:2a31c842-2aa471fb", "verdict": "ok", "en": ["She feels a little sad.", "She feels a bit sad.", "She is feeling a little sad."]}
+{"id": "8s:06dfa04", "verdict": "ok", "en": ["There may be more attacks.", "There can be more attacks.", "There might be more attacks."]}
+{"id": "8s:06e6f04", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32c96ac3f-32938f100", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0a0d345", "verdict": "ok", "en": ["People protest against several things.", "People are protesting against several things."]}
+{"id": "lb:b1667ee0b-b17975042", "verdict": "ok", "en": ["I did not dare to do anything.", "I did not dare do anything."]}
+{"id": "lb:b19755966-b17798acf", "verdict": "ok", "en": ["Nothing is going to work out.", "Nothing will work out."]}
+{"id": "8s:0aa52e1", "verdict": "ok", "en": ["Many people can change their minds.", "Many people can change their mind."]}
+{"id": "lb:b19a7aa24-b1637d361", "verdict": "ok", "en": ["Confused, I look around.", "Confused, I look around me.", "I look around, confused."]}
+{"id": "lb:b1a78818e-b15114b2b", "verdict": "ok", "en": ["Felix felt like protesting.", "Felix wanted to protest."]}

@@ -148,3 +148,51 @@
 {"id": "lb:b1c5909a2-b1e8eb156", "verdict": "ok", "en": ["The boys are going to chase you.", "The boys will chase you.", "The guys are going to chase you."]}
 {"id": "lb:b1d118fab-b1bc5e459", "verdict": "ok", "en": ["Where is your little friend, then?", "Where do you have your little friend, then?", "So where is your little friend?"]}
 {"id": "8s:db56fca", "verdict": "ok", "en": ["Feel free to write a comment and tell us.", "Please write a comment and tell us.", "Feel free to write a comment and tell."]}
+{"id": "lb:2a18cbb1-2a8f1d73", "verdict": "ok", "en": ["You get them as thanks for the help.", "You are getting them as thanks for the help."]}
+{"id": "lb:10f48c74-10bb704f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a92fe9", "verdict": "ok", "en": ["There is a lot of violence and fighting.", "There is a lot of violence and trouble."]}
+{"id": "8s:061cac0", "verdict": "ok", "en": ["He reaches balls higher than others.", "He reaches balls higher up than others."]}
+{"id": "lb:b15734d52-b12532b82", "verdict": "reject", "reason": "needs context: object missing"}
+{"id": "8s:06f4daf", "verdict": "ok", "en": ["The school's principal has visited him.", "The principal of the school has visited him.", "The school's principal has greeted him."]}
+{"id": "8s:031bad8", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:32a0d17b5-32a3a1356", "verdict": "ok", "en": ["Many Swedes listen to the warnings.", "Many Swedes are listening to the warnings."]}
+{"id": "8s:0ac090c", "verdict": "reject", "reason": "news event, violent"}
+{"id": "lb:2aa0a071-2aba7b77", "verdict": "ok", "en": ["What a sturdy backpack you have!", "What a proper backpack you have!"]}
+{"id": "lb:8a370914d-8a135db15", "verdict": "ok", "en": ["What types of support can they need?", "What kinds of support can they need?", "What types of support may they need?"]}
+{"id": "lb:b1f577087-b154ab593", "verdict": "ok", "en": ["Majsan laughs and gives me a hug.", "Majsan is laughing and giving me a hug."]}
+{"id": "8s:7241a9c", "verdict": "ok", "en": ["It is the parents who invite them.", "It is the parents who are inviting them."]}
+{"id": "8s:47da1f1", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "8s:0a38ca5", "verdict": "reject", "reason": "needs context, ambiguous"}
+{"id": "8s:db6e1ba", "verdict": "ok", "en": ["Now many people start to buy Christmas presents.", "Now many start to buy Christmas presents.", "Now many people are starting to buy Christmas presents.", "Now many people start to buy Christmas gifts."]}
+{"id": "8s:96f9e47", "verdict": "ok", "en": ["The Commission has a lot of power.", "The Commission has much power."]}
+{"id": "8s:03263ae", "verdict": "ok", "en": ["Now the knee is healthy again.", "The knee is now healthy again.", "Now the knee is well again."]}
+{"id": "8s:855d3eb", "verdict": "reject", "reason": "needs context, political"}
+{"id": "8s:bec5b48", "verdict": "ok", "en": ["The doctors can get warnings as punishment.", "The doctors can receive warnings as punishment.", "The doctors may get warnings as punishment."]}
+{"id": "8s:7b18e75", "verdict": "ok", "en": ["She has said no several times.", "She has declined several times."]}
+{"id": "lb:32836d254-32c597dca", "verdict": "ok", "en": ["Many became happy when they saw that hug.", "Many were happy when they saw that hug.", "Many people became happy when they saw that hug."]}
+{"id": "8s:9635576", "verdict": "reject", "reason": "specific persons, needs context"}
+{"id": "lb:b1cd2e67e-b1ba513e4", "verdict": "ok", "en": ["Thank you for doing the job for me!", "Thanks for doing the job for me!"]}
+{"id": "8s:f947d67", "verdict": "ok", "en": ["We have stopped with Christmas presents too.", "We have stopped giving Christmas presents too.", "We have stopped with Christmas gifts too."]}
+{"id": "lb:b154c2b8e-b1e892332", "verdict": "ok", "en": ["By the way, he had received a letter in the mail!", "By the way, he had got a letter in the mail!", "By the way, he had received a letter in the post!"]}
+{"id": "lb:b1d8c40a2-b1d9a71e9", "verdict": "ok", "en": ["Every other minute I look at the clock.", "Every minute or so I look at the clock."]}
+{"id": "8s:c45fa7b", "verdict": "ok", "en": ["The Commission is roughly like a government for the EU.", "The Commission is about like a government for the EU.", "The Commission is more or less like a government for the EU."]}
+{"id": "lb:b1a407a32-b1dd31843", "verdict": "reject", "reason": "grammar: strong past (stack)"}
+{"id": "lb:32a1377cb-321ad9ccf", "verdict": "reject", "reason": "political, needs context"}
+{"id": "8s:13746e1", "verdict": "ok", "en": ["It is ten centimetres wide.", "It is ten centimeters wide."]}
+{"id": "lb:b190c000a-b1baf5efa", "verdict": "ok", "en": ["How nice that you are visiting!", "How nice that you are coming to visit!", "How fun that you are visiting!"]}
+{"id": "8s:16c61e8", "verdict": "reject", "reason": "news event, political"}
+{"id": "lb:109e03aa-107ab3dc", "verdict": "ok", "en": ["What a surprise it would be.", "What a surprise that would be."]}
+{"id": "8s:722b96f", "verdict": "ok", "en": ["The attack did not come as a surprise.", "The attack did not come as any surprise."]}
+{"id": "8s:72d2707", "verdict": "ok", "en": ["The attack did not come as a surprise.", "The attack did not come as any surprise."]}
+{"id": "8s:7bd7ec8", "verdict": "reject", "reason": "violent, news context"}
+{"id": "8s:7e05da2", "verdict": "ok", "en": ["It is land with a lot of water.", "It is ground with a lot of water."]}
+{"id": "8s:8587018", "verdict": "ok", "en": ["He thanks everyone who has helped him.", "He is thanking everyone who has helped him.", "He thanks all who have helped him."]}
+{"id": "8s:85d5925", "verdict": "ok", "en": ["Children have many questions about the violence.", "Children have a lot of questions about the violence."]}
+{"id": "8s:887d4b8", "verdict": "reject", "reason": "grammar: passive; violent"}
+{"id": "lb:8a457e1b7-8aaf7462b", "verdict": "ok", "en": ["Many municipalities have examined the ground.", "Many municipalities have investigated the land.", "Many municipalities have examined the land."]}
+{"id": "8s:9672985", "verdict": "ok", "en": ["He gave thanks for the years as leader.", "He said thank you for the years as leader.", "He expressed his thanks for the years as leader."]}
+{"id": "lb:b136ace42-b1a994da1", "verdict": "reject", "reason": "needs context, unsuitable"}
+{"id": "8s:96dc9a0", "verdict": "ok", "en": ["Mexico has a lot of problems with violence.", "Mexico has many problems with violence."]}
+{"id": "lb:b1aec871c-b1f0b69d5", "verdict": "ok", "en": ["Why have you not visited me?", "Why have you not greeted me?", "Why have you not said hello to me?"]}
+{"id": "8s:be8c78e", "verdict": "ok", "en": ["Several thousand people protested against the violence."]}
+{"id": "lb:b1cbb2f1e-b17dac7a1", "verdict": "reject", "reason": "needs context"}

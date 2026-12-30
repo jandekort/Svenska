@@ -2,6 +2,7 @@
 {"id": "8s:0a1251c", "unit": 27, "sv": "De tränar på sin fritid.", "en": ["They exercise in their free time.", "They train in their free time.", "They work out in their spare time."], "source": "8 Sidor", "targets": ["fritid/nn"]}
 {"id": "8s:0336b0b", "unit": 27, "sv": "Filmen handlar om kärlek.", "en": ["The film is about love.", "The movie is about love."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
 {"id": "lb:1079adbd-107bdd01", "unit": 27, "sv": "Mamma är inte nöjd.", "en": ["Mom is not satisfied.", "Mum is not satisfied.", "Mom is not pleased."], "source": "LäSBarT", "targets": ["nöjd/av"]}
+{"id": "lb:2aefbc02-2a83d559", "unit": 27, "sv": "Äntligen är filmen slut.", "en": ["Finally the film is over.", "The film is finally over.", "Finally the movie is over."], "source": "LäSBarT", "targets": ["slut/x"]}
 {"id": "lb:1033afb1-103df12b", "unit": 27, "sv": "Han tittar på oss medan han pratar.", "en": ["He looks at us while he talks.", "He is looking at us while he talks.", "He looks at us while he is talking."], "source": "LäSBarT", "targets": ["medan/x"]}
 {"id": "8s:03544ed", "unit": 27, "sv": "Nu är sommarlovet slut.", "en": ["Now the summer holidays are over.", "Now the summer holiday is over.", "Now the summer break is over."], "source": "8 Sidor", "targets": ["sommarlov/nn"]}
 {"id": "lb:32d844417-321b8165b", "unit": 27, "sv": "Anna var väldigt lycklig.", "en": ["Anna was very happy."], "source": "LäSBarT", "targets": ["lycklig/av"]}
@@ -15,12 +16,14 @@
 {"id": "8s:3e8e746", "unit": 27, "sv": "Sydkorea hade ledningen länge.", "en": ["South Korea had the lead for a long time.", "South Korea was in the lead for a long time."], "source": "8 Sidor", "targets": ["ledning/nn"]}
 {"id": "lb:10091e4b-106e37be", "unit": 27, "sv": "Nu ska vi iväg.", "en": ["Now we are leaving.", "Now we are off.", "Now we have to go."], "source": "LäSBarT", "targets": ["iväg/x"]}
 {"id": "lb:104c77ad-10a5c6fe", "unit": 27, "sv": "Jag har cyklat ifrån Emil!", "en": ["I have cycled away from Emil!", "I have biked away from Emil!"], "source": "LäSBarT", "targets": ["ifrån/x"]}
+{"id": "8s:063334f", "unit": 27, "sv": "Sverige missade många chanser.", "en": ["Sweden missed many chances.", "Sweden missed a lot of chances."], "source": "8 Sidor", "targets": ["missa/vb"]}
 {"id": "lb:10facd40-103f8f5b", "unit": 27, "sv": "Jag vänder mig om.", "en": ["I turn around.", "I am turning around."], "source": "LäSBarT", "targets": ["vända/vb"]}
 {"id": "lb:2a458c2c-2ad90a11", "unit": 27, "sv": "Skolgården är nästan tom.", "en": ["The schoolyard is almost empty."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
 {"id": "lb:10d3738f-1026837f", "unit": 27, "sv": "Jag har letat överallt.", "en": ["I have looked everywhere.", "I have searched everywhere."], "source": "LäSBarT", "targets": ["överallt/x"]}
 {"id": "lb:b1d67e748-b150d7caa", "unit": 27, "sv": "De verkar trivas tillsammans.", "en": ["They seem to be happy together.", "They seem to get on well together.", "They seem to like being together."], "source": "LäSBarT", "targets": ["trivas/vb"]}
 {"id": "8s:13c1309", "unit": 27, "sv": "Vad gör du på fritiden?", "en": ["What do you do in your free time?", "What do you do in your spare time?"], "source": "8 Sidor", "targets": ["fritid/nn"]}
 {"id": "8s:063c848", "unit": 27, "sv": "De söker efter kärleken.", "en": ["They are looking for love.", "They look for love.", "They are searching for love."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
+{"id": "lb:10ff0a75-10ed7353", "unit": 27, "sv": "Matchen var slut.", "en": ["The match was over.", "The game was over."], "source": "LäSBarT", "targets": ["slut/x"]}
 {"id": "lb:2af72b3e-2ab95d69", "unit": 27, "sv": "Medan de pratar tittar han på Alva.", "en": ["While they talk, he looks at Alva.", "While they are talking, he looks at Alva.", "While they are talking, he is looking at Alva."], "source": "LäSBarT", "targets": ["medan/x"]}
 {"id": "lb:1522044f-158d5c96", "unit": 27, "sv": "Det är snart sommarlov.", "en": ["It is soon the summer holidays.", "The summer holidays are soon.", "It will soon be the summer holidays."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "lb:15249729-155c42fc", "unit": 27, "sv": "Hon hatade det stället.", "en": ["She hated that place."], "source": "LäSBarT", "targets": ["hata/vb", "ställe/nn"]}
@@ -39,6 +42,7 @@
 {"id": "lb:b132fd0eb-b1e84e409", "unit": 27, "sv": "Hon ser ut att trivas.", "en": ["She seems to be happy.", "She looks happy.", "She seems to like it."], "source": "LäSBarT", "targets": ["trivas/vb"]}
 {"id": "8s:0a3d50f", "unit": 27, "sv": "Det är kärlekens dag.", "en": ["It is the day of love.", "It is love's day."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
 {"id": "lb:32b335121-325e7d986", "unit": 27, "sv": "Jag är nöjd ändå.", "en": ["I am satisfied anyway.", "I am pleased anyway.", "I am happy anyway."], "source": "LäSBarT", "targets": ["nöjd/av"]}
+{"id": "lb:15fcabaa-157174ad", "unit": 27, "sv": "Rasten var slut.", "en": ["The break was over.", "Recess was over."], "source": "LäSBarT", "targets": ["slut/x"]}
 {"id": "lb:15f8351f-1587ab50", "unit": 27, "sv": "Nu var sommarlovet här!", "en": ["Now the summer holidays were here!", "Now the summer holiday was here!", "Now the summer break was here!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "lb:b1c0418d8-b1cb638bc", "unit": 27, "sv": "Hatar du mig nu?", "en": ["Do you hate me now?"], "source": "LäSBarT", "targets": ["hata/vb"]}
 {"id": "8s:46d9fad", "unit": 27, "sv": "Stolt ska han vara.", "en": ["He should be proud.", "He ought to be proud."], "source": "8 Sidor", "targets": ["stolt/av"]}
@@ -52,31 +56,45 @@
 {"id": "lb:2aa3e8e8-2af99839", "unit": 27, "sv": "Nästa dag ser han Stina på skolgården.", "en": ["The next day he sees Stina in the schoolyard."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
 {"id": "lb:b115b5192-b1c12e99b", "unit": 27, "sv": "Deras ögon finns överallt.", "en": ["Their eyes are everywhere."], "source": "LäSBarT", "targets": ["överallt/x"]}
 {"id": "8s:7ee85d9", "unit": 27, "sv": "Den handlar om kärlek.", "en": ["It is about love."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
+{"id": "lb:2aed3a8d-2ab594e0", "unit": 27, "sv": "Nu kan du vara nöjd.", "en": ["Now you can be satisfied.", "Now you can be pleased.", "You can be satisfied now."], "source": "LäSBarT", "targets": ["nöjd/av"]}
+{"id": "8s:0a91016", "unit": 27, "sv": "Regeringen har slut på pengar.", "en": ["The government has run out of money.", "The government is out of money."], "source": "8 Sidor", "targets": ["slut/x"]}
+{"id": "lb:2a78846e-2a8aeadd", "unit": 27, "sv": "Inez och mamma pratar lite medan de äter.", "en": ["Inez and Mom talk a little while they eat.", "Inez and Mom are talking a little while they are eating.", "Inez and Mum talk a little while they eat."], "source": "LäSBarT", "targets": ["medan/x"]}
 {"id": "8s:7b620ab", "unit": 27, "sv": "Nu är det sommarlov.", "en": ["Now it is the summer holidays.", "Now it is the summer holiday.", "Now it is summer break."], "source": "8 Sidor", "targets": ["sommarlov/nn"]}
 {"id": "lb:1540a10f-15908d7a", "unit": 27, "sv": "Han var lycklig.", "en": ["He was happy."], "source": "LäSBarT", "targets": ["lycklig/av"]}
 {"id": "lb:10249076-10dff4a6", "unit": 27, "sv": "Han hatade Spanien.", "en": ["He hated Spain."], "source": "LäSBarT", "targets": ["hata/vb"]}
 {"id": "8s:7e0ed55", "unit": 27, "sv": "Det gör oss stolta!", "en": ["That makes us proud!", "It makes us proud!"], "source": "8 Sidor", "targets": ["stolt/av"]}
 {"id": "lb:b1352ff0b-b10ae0309", "unit": 27, "sv": "Jag såg ett ljus där.", "en": ["I saw a light there."], "source": "LäSBarT", "targets": ["ljus/nn"]}
+{"id": "8s:8587775", "unit": 27, "sv": "De som går syns dåligt.", "en": ["Those who walk are hard to see.", "People who walk are hard to see."], "source": "8 Sidor", "targets": ["synas/vb"]}
 {"id": "lb:2a241230-2ab327b5", "unit": 27, "sv": "Ruben hade inte gjort nånting.", "en": ["Ruben had not done anything.", "Ruben had done nothing."], "source": "LäSBarT", "targets": ["nånting/x"]}
 {"id": "lb:8a100690f-8ab08c9e3", "unit": 27, "sv": "Stockholm ligger på ett bra ställe.", "en": ["Stockholm is in a good place.", "Stockholm is located in a good place."], "source": "LäSBarT", "targets": ["ställe/nn"]}
+{"id": "8s:0675c7e", "unit": 27, "sv": "Det har varit en lång kamp.", "en": ["It has been a long struggle.", "It has been a long fight."], "source": "8 Sidor", "targets": ["kamp/nn"]}
+{"id": "8s:7e28ab2", "unit": 27, "sv": "Sverige hade ledningen.", "en": ["Sweden had the lead.", "Sweden was in the lead."], "source": "8 Sidor", "targets": ["ledning/nn"]}
+{"id": "8s:f9e963b", "unit": 27, "sv": "Kriget är långt ifrån slut.", "en": ["The war is far from over."], "source": "8 Sidor", "targets": ["ifrån/x"]}
+{"id": "8s:be52568", "unit": 27, "sv": "Sverige blev bara femma.", "en": ["Sweden only came fifth.", "Sweden only finished fifth.", "Sweden came only fifth."], "source": "8 Sidor", "targets": ["femma/nn"]}
+{"id": "lb:10703cca-109c623f", "unit": 27, "sv": "Det hjälper inte att vända tillbaka.", "en": ["It does not help to turn back.", "Turning back does not help."], "source": "LäSBarT", "targets": ["vända/vb"]}
+{"id": "lb:153a1774-155a5224", "unit": 27, "sv": "När vi kom fram var skolgården full av folk.", "en": ["When we arrived, the schoolyard was full of people.", "When we got there, the schoolyard was full of people."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
+{"id": "8s:7e4c134", "unit": 27, "sv": "Trivs du med ditt jobb?", "en": ["Do you like your job?", "Are you happy with your job?", "Do you enjoy your job?"], "source": "8 Sidor", "targets": ["trivas/vb"]}
+{"id": "8s:0653442", "unit": 27, "sv": "Kärleken är spännande.", "en": ["Love is exciting."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
+{"id": "lb:b12397dcd-b103d4893", "unit": 27, "sv": "Jag var nöjd.", "en": ["I was satisfied.", "I was pleased.", "I was content."], "source": "LäSBarT", "targets": ["nöjd/av"]}
+{"id": "8s:0ab0c37", "unit": 27, "sv": "De har slut på pengar.", "en": ["They have run out of money.", "They are out of money."], "source": "8 Sidor", "targets": ["slut/x"]}
+{"id": "lb:b14aabcfe-b1ea4fa13", "unit": 27, "sv": "Medan jag pratade kom jag på en sak.", "en": ["While I was talking, I thought of something.", "While I talked, I thought of something.", "While I was talking, I thought of one thing."], "source": "LäSBarT", "targets": ["medan/x"]}
 {"id": "lb:10262668-10002592", "unit": 27, "sv": "Det är sommarlov.", "en": ["It is the summer holidays.", "It is the summer holiday.", "It is summer break."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "lb:b135fad65-b15e36767", "unit": 27, "sv": "Det var en lycklig stund.", "en": ["It was a happy moment."], "source": "LäSBarT", "targets": ["lycklig/av"]}
 {"id": "lb:b120e4968-b1af94f74", "unit": 27, "sv": "Fru Berg var stolt.", "en": ["Mrs Berg was proud.", "Mrs. Berg was proud."], "source": "LäSBarT", "targets": ["stolt/av"]}
+{"id": "8s:0666f39", "unit": 27, "sv": "Vi önskar saker till jul.", "en": ["We wish for things for Christmas."], "source": "8 Sidor", "targets": ["önska/vb"]}
+{"id": "8s:cc496b2", "unit": 27, "sv": "Ljuset är på väg tillbaka.", "en": ["The light is on its way back.", "The light is coming back."], "source": "8 Sidor", "targets": ["ljus/nn"]}
+{"id": "8s:85dcb87", "unit": 27, "sv": "Det syns berg långt borta.", "en": ["Mountains can be seen far away.", "You can see mountains far away.", "Mountains are visible far away."], "source": "8 Sidor", "targets": ["synas/vb"]}
+{"id": "lb:2ae152eb-2a93a564", "unit": 27, "sv": "Är du orolig för nånting?", "en": ["Are you worried about something?", "Are you worried about anything?"], "source": "LäSBarT", "targets": ["nånting/x"]}
+{"id": "lb:b19f99b01-b13b74dcc", "unit": 27, "sv": "Du fick inte gå ifrån mig!", "en": ["You were not allowed to leave me!", "You were not allowed to walk away from me!"], "source": "LäSBarT", "targets": ["ifrån/x"]}
+{"id": "8s:8814870", "unit": 27, "sv": "Vi missar för mycket.", "en": ["We miss too much.", "We are missing too much."], "source": "8 Sidor", "targets": ["missa/vb"]}
+{"id": "lb:b1bd8fcca-b1aaeccae", "unit": 27, "sv": "Det har vi ju redan bestämt.", "en": ["We have already decided that.", "We have already decided that, you know."], "source": "LäSBarT", "targets": ["bestämd/av"]}
+{"id": "lb:2a934a2d-2ab26c84", "unit": 27, "sv": "Hon är på väg över skolgården tillsammans med Filippa.", "en": ["She is on her way across the schoolyard together with Filippa.", "She is on her way across the schoolyard with Filippa."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
 {"id": "lb:b174232f1-b1f7dec01", "unit": 27, "sv": "Han hade letat överallt.", "en": ["He had looked everywhere.", "He had searched everywhere."], "source": "LäSBarT", "targets": ["överallt/x"]}
 {"id": "lb:b1cdd7480-b1e93b3a3", "unit": 27, "sv": "Malte tillhör någon annan.", "en": ["Malte belongs to someone else.", "Malte belongs to somebody else."], "source": "LäSBarT", "targets": ["tillhöra/vb"]}
+{"id": "8s:dbc356f", "unit": 27, "sv": "Vad har jag missat?", "en": ["What have I missed?", "What did I miss?"], "source": "8 Sidor", "targets": ["missa/vb"]}
 {"id": "lb:1081d3af-10886179", "unit": 27, "sv": "Milo missade igen.", "en": ["Milo missed again."], "source": "LäSBarT", "targets": ["missa/vb"]}
-{"id": "lb:15245816-15354bd4", "unit": 27, "sv": "Det var sommarlov.", "en": ["It was the summer holidays.", "It was the summer holiday.", "It was summer break."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
-{"id": "lb:2a00cfd6-2a10c8f7", "unit": 27, "sv": "Jag letade överallt.", "en": ["I looked everywhere.", "I searched everywhere."], "source": "LäSBarT", "targets": ["överallt/x"]}
-{"id": "lb:2a14aa86-2ab71352", "unit": 27, "sv": "Hon hatar Marie-Louise.", "en": ["She hates Marie-Louise."], "source": "LäSBarT", "targets": ["hata/vb"]}
-{"id": "lb:2a39cd94-2acf4ab0", "unit": 27, "sv": "Nu börjar sommarlovet!", "en": ["Now the summer holidays begin!", "Now the summer holidays start!", "Now the summer holiday begins!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
-{"id": "lb:2a76e8e9-2a99c713", "unit": 27, "sv": "Nu är det äntligen sommarlov!", "en": ["Now it is finally the summer holidays!", "Now it is finally the summer holiday!", "Now it is finally summer break!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
-{"id": "lb:2aac9a92-2a9a5e15", "unit": 27, "sv": "Det vill han inte missa.", "en": ["He does not want to miss that.", "He does not want to miss it."], "source": "LäSBarT", "targets": ["missa/vb"]}
-{"id": "lb:2ab0ca8d-2af012bc", "unit": 27, "sv": "Är det kärlek?", "en": ["Is it love?", "Is that love?"], "source": "LäSBarT", "targets": ["kärlek/nn"]}
-{"id": "lb:325ada51e-320584166", "unit": 27, "sv": "Vi är glada och stolta.", "en": ["We are happy and proud.", "We are glad and proud."], "source": "LäSBarT", "targets": ["stolt/av"]}
-{"id": "lb:326088a4f-328f98ef0", "unit": 27, "sv": "De missade alla sina chanser.", "en": ["They missed all their chances."], "source": "LäSBarT", "targets": ["missa/vb"]}
-{"id": "lb:32bc04970-32181340b", "unit": 27, "sv": "Sverige kom femma.", "en": ["Sweden came fifth.", "Sweden finished fifth."], "source": "LäSBarT", "targets": ["femma/nn"]}
-{"id": "lb:32c49ce32-3272591d2", "unit": 27, "sv": "Vi är stolta över dig.", "en": ["We are proud of you."], "source": "LäSBarT", "targets": ["stolt/av"]}
-{"id": "lb:8a5a3cb10-8a5fa4ea8", "unit": 27, "sv": "Kärlek är mycket, kanske allt.", "en": ["Love is a lot, maybe everything.", "Love is a lot, perhaps everything."], "source": "LäSBarT", "targets": ["kärlek/nn"]}
-{"id": "lb:8a95d6cc2-8a7fba9de", "unit": 27, "sv": "Är inte detta också kärlek?", "en": ["Is this not love too?", "Isn't this also love?", "Is this not also love?"], "source": "LäSBarT", "targets": ["kärlek/nn"]}
-{"id": "lb:8ae21166e-8ab77e232", "unit": 27, "sv": "Vad betyder kärlek för dig?", "en": ["What does love mean to you?"], "source": "LäSBarT", "targets": ["kärlek/nn"]}
-{"id": "lb:b1399b85f-b1e9aa83c", "unit": 27, "sv": "Mamma gick iväg till arbetet.", "en": ["Mum went off to work.", "Mom went off to work.", "Mum left for work."], "source": "LäSBarT", "targets": ["iväg/x"]}
+{"id": "8s:f3d2419", "unit": 27, "sv": "Jag hatar många saker.", "en": ["I hate many things.", "I hate a lot of things."], "source": "8 Sidor", "targets": ["hata/vb"]}
+{"id": "8s:f944c3e", "unit": 27, "sv": "Hon missade tre gånger.", "en": ["She missed three times."], "source": "8 Sidor", "targets": ["missa/vb"]}
+{"id": "8s:13b7617", "unit": 27, "sv": "Han kom femma.", "en": ["He came fifth.", "He finished fifth.", "He came in fifth."], "source": "8 Sidor", "targets": ["femma/nn"]}
+{"id": "8s:13d77b0", "unit": 27, "sv": "Förra året blev Sverige femma.", "en": ["Last year Sweden came fifth.", "Last year Sweden finished fifth.", "Sweden came fifth last year."], "source": "8 Sidor", "targets": ["femma/nn"]}
+{"id": "8s:bed428f", "unit": 27, "sv": "Han tillhör inte regeringens parti.", "en": ["He does not belong to the government's party."], "source": "8 Sidor", "targets": ["tillhöra/vb"]}

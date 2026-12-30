@@ -128,3 +128,104 @@
 {"id": "8s:0ad6c1f", "verdict": "ok", "en": ["The police officers have locked up ten people.", "The police have locked up ten people."]}
 {"id": "lb:2a8bfb79-2a51d5b0", "verdict": "ok", "en": ["Martina unlocks the door with her special key.", "Martina is unlocking the door with her special key."]}
 {"id": "8s:130ab68", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:7bf5ec2", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:be4406d", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:882b565", "verdict": "ok", "en": ["The boat was close to sinking.", "The boat nearly sank.", "The boat almost sank."]}
+{"id": "lb:2a3c1b13-2a77a2ae", "verdict": "ok", "en": ["Do you want some cake?", "Would you like some cake?", "Do you want a little cake?"]}
+{"id": "8s:7eee029", "verdict": "ok", "en": ["Do you like to bake?", "Do you like baking?"]}
+{"id": "8s:47a1c8d", "verdict": "ok", "en": ["Sugar makes people fat."]}
+{"id": "8s:7ef7c15", "verdict": "ok", "en": ["He has become very good.", "He has become very skilled.", "He has become very capable."]}
+{"id": "8s:1658478", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:c4fdaf4", "verdict": "ok", "en": ["The boats were close to sinking.", "The boats nearly sank.", "The boats almost sank."]}
+{"id": "lb:1561e373-1543c517", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:2a1c4e30-2ab7be1c", "verdict": "ok", "en": ["The ice cream slides out of the paper.", "The ice cream is sliding out of the paper."]}
+{"id": "8s:4730a39", "verdict": "ok", "en": ["People get jobs and unemployment falls.", "People are getting jobs and unemployment is falling.", "People get jobs and unemployment goes down."]}
+{"id": "8s:4690ae7", "verdict": "ok", "en": ["The water does not recede.", "The water is not receding.", "The water does not go down."]}
+{"id": "8s:96ad57a", "verdict": "ok", "en": ["The cookies made the family ill.", "The cookies made the family sick.", "The biscuits made the family ill.", "The cakes made the family ill."]}
+{"id": "lb:1045e415-100bf3cb", "verdict": "ok", "en": ["Maybe she thinks that I have a carrot for her.", "Perhaps she thinks that I have a carrot for her.", "Maybe she thinks I have a carrot for her."]}
+{"id": "8s:4cd7c34", "verdict": "ok", "en": ["Girls eat more fruit and vegetables than boys.", "Girls eat more fruit and greens than boys."]}
+{"id": "8s:7ee6c4d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f0ff01f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aa4e5e1-2a4bd062", "verdict": "reject", "reason": "Swedish error or not to imitate: two sentences run together"}
+{"id": "8s:0683b41", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10fec7c1-10ef0aa1", "verdict": "ok", "en": ["You were so good last time.", "You were so clever last time.", "You were so good the last time."]}
+{"id": "lb:32650a7e5-32400e932", "verdict": "ok", "en": ["The rules are becoming stricter.", "The rules become stricter.", "The rules are getting stricter."]}
+{"id": "8s:13af37a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16ae0d4", "verdict": "ok", "en": ["It is environmentally friendly.", "It is eco-friendly."]}
+{"id": "8s:7e4cbb6", "verdict": "ok", "en": ["The water is now beginning to recede.", "The water now begins to recede.", "The water is now starting to go down."]}
+{"id": "8s:723782b", "verdict": "ok", "en": ["Fruit is healthy, we have been taught.", "Fruit is good for you, we have been taught."]}
+{"id": "8s:13b5da6", "verdict": "ok", "en": ["We do not want to be hungry and thirsty and without a home.", "We do not want to be hungry and thirsty and homeless."]}
+{"id": "8s:13ece0f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13764e8", "verdict": "ok", "en": ["He does research on smells at Stockholm University.", "He researches smells at Stockholm University.", "He is doing research on smells at Stockholm University."]}
+{"id": "8s:132ddd6", "verdict": "ok", "en": ["They were very good with computers.", "They were very good at computers."]}
+{"id": "lb:32e5cbc03-32bfe1557", "verdict": "ok", "en": ["In recent years the law has become stricter.", "In the last few years the law has become stricter.", "The law has become stricter in recent years."]}
+{"id": "8s:13537e6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327f18421-32211481b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1670ff9", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1549cfd5-b1a949b79", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32022cc20-32aa69e9c", "verdict": "ok", "en": ["The state thinks it is good that more Swedes drive in an environmentally friendly way.", "The state thinks that it is good that more Swedes drive in an environmentally friendly way."]}
+{"id": "lb:32f2317b8-32f7dcc41", "verdict": "ok", "en": ["Many schools have problems with the traffic.", "Many schools have problems with traffic."]}
+{"id": "8s:88275bc", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:a470943", "verdict": "reject", "reason": "needs context: unclear \"there\""}
+{"id": "8s:96335d2", "verdict": "ok", "en": ["The water can recede.", "The water may recede.", "The water can go down."]}
+{"id": "lb:8a05ace09-8ab0aafa2", "verdict": "ok", "en": ["The government will investigate it more closely.", "The government is going to investigate it more closely.", "The government will examine it more closely."]}
+{"id": "8s:1319b31", "verdict": "ok", "en": ["The government has previously done exactly the opposite.", "The government has done exactly the opposite before."]}
+{"id": "lb:2ade1d44-2a13c593", "verdict": "ok", "en": ["Inez goes closer.", "Inez is going closer.", "Inez walks closer."]}
+{"id": "lb:2aec33a1-2a2e88a6", "verdict": "ok", "en": ["The wolf comes closer.", "The wolf is coming closer.", "The wolf is coming nearer."]}
+{"id": "lb:32c462573-32f8a2f84", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:b1b72bf5f-b14b2154b", "verdict": "reject", "reason": "Swedish error or not to imitate: \"dom\""}
+{"id": "lb:2acd3f7e-2a081374", "verdict": "ok", "en": ["We sit down on the bench nearest the door.", "We sit down on the bench closest to the door.", "We are sitting down on the bench nearest the door."]}
+{"id": "lb:326bab8f5-325ee8010", "verdict": "reject", "reason": "Swedish error or not to imitate: \"EUs\""}
+{"id": "lb:153c9491-15e376e8", "verdict": "ok", "en": ["Now we got a chance to examine the plane a little more closely.", "Now we got the chance to examine the plane a little more closely.", "Now we got a chance to examine the plane a bit closer."]}
+{"id": "lb:322023fce-32cebd385", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:8add29e19-8a7c7d368", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:72d0507", "verdict": "ok", "en": ["Women eat more fruit and vegetables than men.", "Women eat more fruit and greens than men."]}
+{"id": "8s:8897aa7", "verdict": "ok", "en": ["The children are the very best at using a helmet.", "The children are the very best at wearing a helmet.", "Best of all at using a helmet are the children."]}
+{"id": "8s:c466064", "verdict": "reject", "reason": "Swedish error or not to imitate: plural \"gymnasium\""}
+{"id": "8s:f04b6b3", "verdict": "ok", "en": ["More than half of the USA has a drought right now.", "More than half of the USA has drought right now.", "More than half of the US has a drought right now."]}
+{"id": "8s:4c4ecd3", "verdict": "ok", "en": ["The researchers will work on making cars more environmentally friendly.", "The researchers are going to work on making cars more environmentally friendly.", "The scientists will work on making cars more environmentally friendly."]}
+{"id": "8s:f39c079", "verdict": "ok", "en": ["The money will go towards making the houses more environmentally friendly.", "The money will go to making the houses more environmentally friendly.", "The money is going to go towards making the houses more environmentally friendly."]}
+{"id": "8s:4cba0d3", "verdict": "ok", "en": ["Anyone who meets people who like fruit eats more themselves.", "A person who meets people who like fruit eats more himself.", "Someone who meets people who like fruit eats more themselves."]}
+{"id": "8s:7bba7e6", "verdict": "ok", "en": ["Some people can no longer smell very much at all.", "Some can no longer smell very much at all.", "Some people cannot smell very much at all any longer."]}
+{"id": "8s:887d82b", "verdict": "ok", "en": ["Next year unemployment will rise even more, the experts believe.", "Next year unemployment will rise even more, the experts think.", "Next year unemployment is going to rise even more, the experts believe."]}
+{"id": "8s:f0a05c7", "verdict": "ok", "en": ["Some experts say that the prices will fall more.", "Some experts say that prices will fall more.", "Some experts say that the prices are going to fall more."]}
+{"id": "8s:f9fb209", "verdict": "ok", "en": ["Later on, preschools and ordinary schools may also need to close.", "Further ahead, preschools and ordinary schools may also need to close.", "Later on, preschools and regular schools may also have to close."]}
+{"id": "8s:06c444e", "verdict": "ok", "en": ["The break got longer and longer.", "The break became longer and longer.", "The pause got longer and longer."]}
+{"id": "lb:32376202c-3250f81c6", "verdict": "ok", "en": ["It is becoming more and more clear.", "It is becoming increasingly clear.", "It is getting clearer and clearer."]}
+{"id": "lb:323a276df-321b8f162", "verdict": "ok", "en": ["Our world has become better.", "Our world has got better.", "Our world has gotten better."]}
+{"id": "8s:06ddf2f", "verdict": "ok", "en": ["They were previously without jobs.", "They were previously without a job.", "They were without jobs before."]}
+{"id": "8s:06e4283", "verdict": "ok", "en": ["Now the teacher feels a little better.", "Now the teacher is feeling a little better.", "The teacher feels a bit better now."]}
+{"id": "lb:329aa2177-320a70573", "verdict": "ok", "en": ["Several things must get better.", "Several things have to get better.", "Several things must become better."]}
+{"id": "lb:32b1edd7f-32f38f492", "verdict": "ok", "en": ["Now the laws no longer apply.", "Now the laws do not apply any longer.", "The laws no longer apply now."]}
+{"id": "lb:32c9b8e58-327dd638d", "verdict": "ok", "en": ["Now Stefan is the best again.", "Now Stefan is best again.", "Stefan is the best again now."]}
+{"id": "lb:32d1b03aa-325ed96bc", "verdict": "ok", "en": ["Now nobody needs to wonder any longer.", "Now no one needs to wonder any longer.", "Now nobody needs to wonder anymore."]}
+{"id": "lb:32d4df8c6-321831e01", "verdict": "ok", "en": ["The fathers usually earn more money.", "The fathers most often earn more money.", "The dads usually earn more money."]}
+{"id": "lb:8a55d6c8a-8a0f2f9db", "verdict": "ok", "en": ["Here you can read more.", "You can read more here."]}
+{"id": "lb:32839483d-328a9c058", "verdict": "ok", "en": ["He was not even close.", "He was not even near."]}
+{"id": "8s:c405cca", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:b123c7d34-b1eb650e8", "verdict": "reject", "reason": "Swedish error or not to imitate: stylistic repetition"}
+{"id": "lb:b1ea5d866-b1b9a5766", "verdict": "ok", "en": ["Can you fly a little closer?", "Can you fly a bit closer?"]}
+{"id": "lb:10ea5a0f-103345f1", "verdict": "ok", "en": ["Oskar was close to starting to cry.", "Oskar nearly started to cry.", "Oskar almost started crying."]}
+{"id": "8s:0674547", "verdict": "ok", "en": ["Many boats are bad and sink.", "Many boats are in bad condition and sink."]}
+{"id": "8s:16886c7", "verdict": "ok", "en": ["Now it will be the opposite.", "Now it is the other way around.", "Now it will be the other way around."]}
+{"id": "8s:3e45d77", "verdict": "reject", "reason": "unsuitable content: death"}
+{"id": "lb:3209fb621-32070610e", "verdict": "ok", "en": ["Previously they lived with a relative.", "Earlier they lived with a relative.", "They previously lived with a relative."]}
+{"id": "8s:4607924", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:32150fe75-32690fa1f", "verdict": "ok", "en": ["The school is near the border with Afghanistan.", "The school is close to the border with Afghanistan.", "The school is located near the border to Afghanistan."]}
+{"id": "lb:32188d6b1-32f4f8ec4", "verdict": "ok", "en": ["Where are the jobs in the next few years?", "Where are the jobs in the coming years?", "Where will the jobs be in the next few years?"]}
+{"id": "8s:472cd6e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:329070542-325ca19de", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:32a64e554-3266e2345", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:72b05a2", "verdict": "ok", "en": ["In upper secondary school many have high grades.", "At upper secondary school many people have high grades.", "In high school many have high grades."]}
+{"id": "8s:72db347", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "lb:8a2197c62-8a314a7c7", "verdict": "ok", "en": ["There are doctors who say the opposite.", "There are doctors that say the opposite."]}
+{"id": "8s:7b07aa6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b5fb9e", "verdict": "ok", "en": ["There will be less traffic on the roads.", "There is less traffic on the roads."]}
+{"id": "8s:7e07f81", "verdict": "ok", "en": ["She has graduated from upper secondary school.", "She has graduated from high school."]}
+{"id": "8s:7e34265", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:852be28", "verdict": "ok", "en": ["Alcohol is not healthy.", "Alcohol is not good for you."]}
+{"id": "lb:10ece35d-10670959", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:881cc6c", "verdict": "reject", "reason": "Swedish error or not to imitate: \"låtsats att vara\""}
+{"id": "8s:88c19f0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88d635e", "verdict": "reject", "reason": "specific person, organisation or news event"}
+{"id": "8s:9607367", "verdict": "ok", "en": ["In the autumn the schools and the preschools start.", "In the fall the schools and the preschools start.", "The schools and the preschools start in the autumn."]}

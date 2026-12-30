@@ -148,3 +148,108 @@
 {"id": "8s:4c4f8da", "verdict": "ok", "en": ["One of them got severe injuries.", "One of them received severe injuries."]}
 {"id": "lb:32bac3692-323cc8116", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:4c55670", "verdict": "ok", "en": ["The storm has caused great damage.", "The storm has caused major damage."]}
+{"id": "8s:169156c", "verdict": "ok", "en": ["Many houses have been destroyed by water."]}
+{"id": "lb:b1479e59d-b1491b5d9", "verdict": "ok", "en": ["Of course there is nobody who answers.", "Of course nobody answers.", "Of course no one answers."]}
+{"id": "8s:3e55783", "verdict": "reject", "reason": "awkward to translate (pratar svårast)"}
+{"id": "lb:32a7fd00f-32223074c", "verdict": "ok", "en": ["He also had several dangerous shots."]}
+{"id": "8s:46cc31a", "verdict": "ok", "en": ["Several thousand cars have also been destroyed."]}
+{"id": "8s:0ad5dfe", "verdict": "ok", "en": ["Many people have a shortage of food.", "Many people lack food."]}
+{"id": "8s:0661d1f", "verdict": "ok", "en": ["The Taliban are taking more and more power.", "Talibans are taking more and more power."]}
+{"id": "8s:16ade23", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a648c27-2a347799", "verdict": "ok", "en": ["It makes him feel safer.", "That makes him feel safer."]}
+{"id": "lb:10e0f17f-102bea2c", "verdict": "ok", "en": ["Maybe we are too old for that game.", "We are maybe too old for that game."]}
+{"id": "lb:32e535400-32f51405e", "verdict": "ok", "en": ["She does not want to become party leader.", "She does not want to become a party leader.", "She does not want to be party leader."]}
+{"id": "8s:7bb06ba", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a61d45a-2a24f387", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "8s:473dacf", "verdict": "ok", "en": ["More than a million people went on strike.", "More than one million people went on strike."]}
+{"id": "8s:85b9eaf", "verdict": "reject", "reason": "specific news person, crime"}
+{"id": "lb:b1eb18979-b14c5f20d", "verdict": "ok", "en": ["Come forward, everyone!", "Come out, everyone!", "Come forward, all of you!"]}
+{"id": "lb:10b4849a-10557f51", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a29cb45c-8ad7e8837", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "lb:15c3eeaa-1541799d", "verdict": "ok", "en": ["Samra showered quickly, ate breakfast and got ready."]}
+{"id": "lb:15d34cef-15876824", "verdict": "ok", "en": ["The sun warmed pleasantly even though it was early in the day.", "The sun was pleasantly warm even though it was early in the day.", "The sun warmed pleasantly although it was early in the day."]}
+{"id": "8s:850b406", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32059dfba-32f274329", "verdict": "ok", "en": ["Argentina hardly had a single attack during the whole match.", "Argentina hardly had a single attack during the entire match."]}
+{"id": "lb:10742161-108abdd8", "verdict": "ok", "en": ["Oh yes, she had plenty to do at home too.", "Oh yes, she had her hands full at home too."]}
+{"id": "lb:328a3b775-32120990b", "verdict": "ok", "en": ["That Anja Pärson would win was not obvious.", "It was not obvious that Anja Pärson would win."]}
+{"id": "8s:7b66f59", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32cd0dd44-3253fe5bb", "verdict": "ok", "en": ["If a new country gets nuclear weapons, the world becomes more dangerous.", "If a new country acquires nuclear weapons, the world becomes more dangerous.", "If a new country gets nuclear weapons, the world will become more dangerous."]}
+{"id": "8s:72372b6", "verdict": "ok", "en": ["Several other groups have gone on strike earlier.", "Several other groups have gone on strike before.", "Several other groups have been on strike before."]}
+{"id": "8s:a4402af", "verdict": "ok", "en": ["Things are going badly for the airline SAS.", "It is going badly for the airline SAS."]}
+{"id": "lb:32f284ba8-320744d88", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:8a525a24c-8a7b558bd", "verdict": "ok", "en": ["You should feel safe.", "You are supposed to feel safe.", "You shall feel safe."]}
+{"id": "8s:96962cc", "verdict": "ok", "en": ["It was a fight between gangs.", "There was a fight between gangs."]}
+{"id": "8s:16e380c", "verdict": "ok", "en": ["At first it is a game.", "First it is a game."]}
+{"id": "8s:7b10736", "verdict": "ok", "en": ["Many people need protection and help."]}
+{"id": "lb:10a0ae6d-1098397e", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:10b5a8a4-106c7744", "verdict": "ok", "en": ["We have decided to meet at the stable.", "We have decided to meet by the stable."]}
+{"id": "lb:8a3a4123e-8ac047e8c", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "lb:b16aaf244-b1e974ccb", "verdict": "reject", "reason": "grammar: supine without har"}
+{"id": "lb:b17ad8079-b1fb36f1e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32613ab76-32e0a08c7", "verdict": "ok", "en": ["The shortage of housing for young people is only getting worse.", "The shortage of homes for young people is only getting worse."]}
+{"id": "lb:32cce957e-32372eac9", "verdict": "ok", "en": ["No other coach has succeeded with that.", "No other coach has managed that.", "No other coach has succeeded with it."]}
+{"id": "lb:b18f86abb-b1f3c3db0", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "lb:3207e3a56-321fc88ee", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10a26c81-106c6b44", "verdict": "ok", "en": ["Oh yes, the Holm family has sat down to eat.", "Oh yes, the Holm family have sat down to eat."]}
+{"id": "lb:8a587d2d4-8a6beff02", "verdict": "ok", "en": ["The psychologist talks with you about what the tests show.", "The psychologist talks to you about what the tests show."]}
+{"id": "lb:b1e59d1a8-b18257644", "verdict": "ok", "en": ["Now you will get to see what I have got.", "Now you are going to see what I have got.", "Now you will get to see what I have acquired."]}
+{"id": "lb:322a24646-32cd281d9", "verdict": "ok", "en": ["Karimi Abdul is one of those who are on strike.", "Karimi Abdul is one of those who are striking."]}
+{"id": "8s:a483fef", "verdict": "ok", "en": ["There is a strike at the airline SAS."]}
+{"id": "8s:7b23e6a", "verdict": "ok", "en": ["Many regions have saved vaccine.", "Many regions have been saving vaccine."]}
+{"id": "8s:724d981", "verdict": "ok", "en": ["The winners of the election were the small parties.", "The election's winners were the small parties.", "The winner of the election was the small parties."]}
+{"id": "8s:0396e0e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dbe1b57", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cca637f", "verdict": "ok", "en": ["They hike together because they are safer then.", "They walk together because they are safer then."]}
+{"id": "lb:10211bb5-1071e439", "verdict": "ok", "en": ["What will happen with Joel, then?", "How will it be with Joel, then?", "What about Joel, then?"]}
+{"id": "lb:1042dd45-10f28e66", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:033539a", "verdict": "ok", "en": ["People then had to leave their homes.", "People had to leave their homes then."]}
+{"id": "lb:106e8a02-10202a0b", "verdict": "ok", "en": ["It became easier for Manuel then.", "It got easier for Manuel then."]}
+{"id": "lb:10bd965b-1073d360", "verdict": "ok", "en": ["We are going to be home alone then.", "We will be home alone then.", "We are going to be alone at home then."]}
+{"id": "8s:0369e95", "verdict": "ok", "en": ["A million people left Sweden then.", "One million people left Sweden then."]}
+{"id": "lb:10db87fa-10884000", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "lb:10de6e73-102f5e6c", "verdict": "ok", "en": ["Only then did they dare to stop running."]}
+{"id": "lb:10f808f7-1003d036", "verdict": "ok", "en": ["That is when he decides.", "It is then that he decides.", "That is when he makes up his mind."]}
+{"id": "lb:15b417df-15de52a1", "verdict": "ok", "en": ["That was when she saw him.", "It was then that she saw him."]}
+{"id": "lb:2a867a83-2afa8fc1", "verdict": "ok", "en": ["How much does he usually get, then?"]}
+{"id": "lb:2ab5596b-2aae05d4", "verdict": "ok", "en": ["What is she going to do now, then?", "What will she do now, then?"]}
+{"id": "lb:2adde5f5-2aed5171", "verdict": "ok", "en": ["Oh, what are you thinking about, then?", "Oh, so what are you thinking about?"]}
+{"id": "lb:8a73e4622-8ace3b00b", "verdict": "ok", "en": ["They can then get sick more easily.", "Then they can get sick more easily.", "They can then become ill more easily."]}
+{"id": "lb:8ae65c5c3-8a8caf215", "verdict": "ok", "en": ["What should one stop doing, then?", "What should you stop doing, then?"]}
+{"id": "8s:06fdc9c", "verdict": "ok", "en": ["Poland may have to leave the EU then.", "Poland might have to leave the EU then.", "Then Poland may have to leave the EU."]}
+{"id": "8s:032ec76", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03cfc80", "verdict": "ok", "en": ["It happened a few years ago.", "It happened some years ago."]}
+{"id": "lb:327ce31b7-3208f892f", "verdict": "ok", "en": ["It happened five years ago."]}
+{"id": "lb:32f0ec0ff-32de0962f", "verdict": "ok", "en": ["It happened four years ago."]}
+{"id": "8s:0ad5842", "verdict": "ok", "en": ["It was three years ago.", "That was three years ago."]}
+{"id": "8s:0ae34e8", "verdict": "ok", "en": ["It was a year ago.", "It was one year ago.", "That was a year ago."]}
+{"id": "8s:138f8d9", "verdict": "ok", "en": ["The police officers know of the men from before.", "The police officers know about the men from before.", "The police officers already know of the men."]}
+{"id": "8s:13e874d", "verdict": "ok", "en": ["It was two years ago.", "That was two years ago."]}
+{"id": "lb:15e771e6-15688ef3", "verdict": "ok", "en": ["Moa had called a while ago.", "Moa had phoned a while ago."]}
+{"id": "8s:3e73dcb", "verdict": "reject", "reason": "violent"}
+{"id": "lb:325318a4b-3202cda3b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4697ac9", "verdict": "ok", "en": ["They then filmed what happened.", "Then they filmed what happened."]}
+{"id": "lb:32d2c0b0b-3229a9749", "verdict": "ok", "en": ["This happened four years ago."]}
+{"id": "lb:32f56402b-32991793e", "verdict": "ok", "en": ["The girls knew the boys from before.", "The girls already knew the boys."]}
+{"id": "8s:4c52ef5", "verdict": "ok", "en": ["It happened two years ago."]}
+{"id": "8s:7b25c66", "verdict": "ok", "en": ["He then received care in hospital.", "He then got care at a hospital.", "He then received care at the hospital."]}
+{"id": "8s:7b445fd", "verdict": "ok", "en": ["It happened two weeks ago."]}
+{"id": "lb:b1efb96e4-b1abe92f3", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7b94cb8", "verdict": "ok", "en": ["It happened a few weeks ago.", "It happened some weeks ago."]}
+{"id": "8s:7b95905", "verdict": "ok", "en": ["The election was two weeks ago."]}
+{"id": "lb:10d89fee-10b8323c", "verdict": "ok", "en": ["No, I have to go to the stable.", "No, I must go to the stable."]}
+{"id": "lb:8a3f042ef-8af9a02d2", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "lb:8a928ea99-8a10f1f46", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "lb:8abb270e0-8adedcf64", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "lb:8ac0720a1-8a7f230a4", "verdict": "reject", "reason": "fragment, not a well-formed sentence"}
+{"id": "8s:4c31986", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8ad3ccb94-8aa9fc4f5", "verdict": "ok", "en": ["Some pupils are not safe.", "Some students are not safe."]}
+{"id": "lb:b10d4c8d1-b181b04bd", "verdict": "ok", "en": ["Now it is the stable's turn."]}
+{"id": "8s:4ca5f12", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1187a06f-b1923ea45", "verdict": "ok", "en": ["I am just on my way to the stable.", "I am on my way to the stable right now."]}
+{"id": "8s:4cbb7ea", "verdict": "ok", "en": ["Alf Westerberg takes over as coach.", "Alf Westerberg is taking over as coach."]}
+{"id": "8s:7205f9e", "verdict": "ok", "en": ["Now he becomes coach for Landskrona.", "Now he is becoming coach for Landskrona.", "Now he will be coach for Landskrona."]}
+{"id": "lb:b13885ba0-b1a1d4df6", "verdict": "ok", "en": ["It feels safer to stay with Malte.", "It feels safer to stay at Malte's."]}
+{"id": "8s:72188b8", "verdict": "ok", "en": ["He has never been a coach before."]}
+{"id": "lb:b1bd30ff8-b15aa18c7", "verdict": "ok", "en": ["Immediately I feel safer.", "I immediately feel safer.", "At once I feel safer."]}
+{"id": "lb:10256b25-102df876", "verdict": "ok", "en": ["We go to the stable.", "We are going to the stable.", "We walk to the stable."]}
+{"id": "lb:3205cc808-32717abd0", "verdict": "ok", "en": ["It is known that India already has nuclear weapons."]}

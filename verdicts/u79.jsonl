@@ -148,3 +148,107 @@
 {"id": "8s:7e087b8", "verdict": "ok", "en": ["Organizations and churches help people in different ways.", "Organisations and churches help people in different ways.", "Organizations and churches help people in various ways."]}
 {"id": "8s:7e623fc", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:7e672f2", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a7d1317-2acd96ca", "verdict": "ok", "en": ["Who was it that invented the telephone?", "Who invented the telephone?", "Who was it who invented the phone?"]}
+{"id": "8s:135f2b5", "verdict": "ok", "en": ["Now the volcano has had a new eruption.", "Now the volcano has erupted again."]}
+{"id": "8s:06579fb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c58557", "verdict": "ok", "en": ["A reader wrote a question to the politicians."]}
+{"id": "lb:2a230a61-2a3f8e14", "verdict": "reject", "reason": "non-standard spelling (dom) and needs context"}
+{"id": "lb:8ac5fa84b-8a4c21d6a", "verdict": "ok", "en": ["He has photographed people who work as sailors on boats.", "He has photographed people working as sailors on boats."]}
+{"id": "lb:2ad0e309-2a9cdc93", "verdict": "ok", "en": ["The librarian who is called Ove has a whole pile of books.", "The librarian named Ove has a whole pile of books.", "The librarian whose name is Ove has a whole stack of books."]}
+{"id": "8s:dbf1acb", "verdict": "ok", "en": ["It was two Americans who invented it.", "Two Americans invented it."]}
+{"id": "8s:a41d84d", "verdict": "ok", "en": ["Many students borrow money when they study.", "Many students borrow money while they are studying."]}
+{"id": "lb:329673a29-32996808f", "verdict": "ok", "en": ["The volcano Merapi will probably have an eruption.", "The volcano Merapi will probably erupt.", "The volcano Merapi is probably going to erupt."]}
+{"id": "8s:7b7b985", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3277ac641-32e11877c", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7e81e29", "verdict": "ok", "en": ["The devices hear sounds from a very long distance.", "The devices hear sound from very far away."]}
+{"id": "8s:f3939b4", "verdict": "ok", "en": ["Her dad stood photographing something.", "Her dad was photographing something.", "Her father stood and photographed something."]}
+{"id": "8s:ccd7a4f", "verdict": "ok", "en": ["The prize goes to the librarian Anette Holmqvist.", "The award goes to the librarian Anette Holmqvist."]}
+{"id": "lb:329bdd02e-322e35e24", "verdict": "ok", "en": ["North Korea has long negotiated with five other countries about nuclear weapons.", "North Korea has been negotiating with five other countries about nuclear weapons for a long time."]}
+{"id": "8s:f96bc9f", "verdict": "ok", "en": ["Mark Zuckerberg, who invented Facebook, has also been person of the year.", "Mark Zuckerberg, who invented Facebook, has also been the person of the year."]}
+{"id": "8s:7b59c8b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32fac5fe7-328cc458f", "verdict": "ok", "en": ["There may be worse eruptions.", "There can be worse eruptions.", "There could be worse eruptions."]}
+{"id": "lb:329967b14-32b7d450d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:8834727", "verdict": "ok", "en": ["We wish all readers a happy Easter!", "We wish all our readers a happy Easter!"]}
+{"id": "8s:4c6ebc9", "verdict": "ok", "en": ["The air is like a yellow fog.", "The air is like a yellow mist."]}
+{"id": "8s:9640156", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7b254e7", "verdict": "reject", "reason": "unsuitable: sexual violence"}
+{"id": "8s:03545dd", "verdict": "ok", "en": ["There are too few librarians."]}
+{"id": "8s:7eed96d", "verdict": "ok", "en": ["Two of the tools are from Sweden."]}
+{"id": "8s:47f703d", "verdict": "ok", "en": ["The lecture had to be interrupted.", "The lecture had to be stopped."]}
+{"id": "8s:a469b9d", "verdict": "reject", "reason": "political, specific person"}
+{"id": "8s:06cdb7a", "verdict": "ok", "en": ["On Sunday the volcano had an eruption.", "On Sunday the volcano erupted."]}
+{"id": "8s:96e8ba3", "verdict": "ok", "en": ["The British have been very dissatisfied with the government.", "The Brits have been very unhappy with the government."]}
+{"id": "8s:96a7d67", "verdict": "ok", "en": ["Our readers are both young and old."]}
+{"id": "8s:7e46dd2", "verdict": "ok", "en": ["The court says that the police used a hold that is forbidden.", "The court says that the police used a grip that is prohibited."]}
+{"id": "8s:966c73c", "verdict": "reject", "reason": "spelling: EUs"}
+{"id": "8s:7e44179", "verdict": "ok", "en": ["Before the match they were photographed.", "Before the game they were photographed."]}
+{"id": "8s:0a25039", "verdict": "ok", "en": ["The librarian was not seriously injured.", "The librarian was not badly hurt."]}
+{"id": "8s:1336df1", "verdict": "ok", "en": ["Previously Sweden has burned old clothes and fabrics.", "Earlier, Sweden has burned up old clothes and fabrics."]}
+{"id": "8s:a408879", "verdict": "ok", "en": ["The houses are built on a hill next to Norsälven.", "The houses are built on a height beside Norsälven."]}
+{"id": "8s:be9891b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:96e9c87", "verdict": "ok", "en": ["They want to be allowed to dig up metals.", "They want permission to dig up metals."]}
+{"id": "8s:4763d53", "verdict": "ok", "en": ["The tool can be used, among other things, to make new medicines.", "Among other things, the tool can be used to make new medicines."]}
+{"id": "8s:be8388f", "verdict": "ok", "en": ["The two victims did not know each other.", "The two victims did not know one another."]}
+{"id": "8s:4757f64", "verdict": "ok", "en": ["The lecture was stopped."]}
+{"id": "8s:7b8fc4d", "verdict": "ok", "en": ["The pupil Ida Haggren will miss studying with friends.", "The student Ida Haggren is going to miss studying with friends."]}
+{"id": "8s:06f6a96", "verdict": "ok", "en": ["Experts understood that the volcano would have an eruption.", "Experts understood that the volcano would erupt.", "Experts realised that the volcano was going to erupt."]}
+{"id": "8s:cc962f8", "verdict": "ok", "en": ["The British are going to leave the EU in two weeks.", "The Brits will leave the EU in two weeks."]}
+{"id": "lb:3236b4aa6-326fff182", "verdict": "ok", "en": ["It has too few readers and too few advertisements.", "It has too few readers and too few ads."]}
+{"id": "8s:7e73f29", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:f90f87e", "verdict": "ok", "en": ["There was fog and bad weather when it happened.", "It was foggy and the weather was bad when it happened."]}
+{"id": "lb:8ad09f574-8a0fb79f0", "verdict": "ok", "en": ["The device reads the card.", "The machine reads the card."]}
+{"id": "8s:f9fbd6e", "verdict": "ok", "en": ["It is common for pupils at schools to be photographed.", "It is common that students at schools are photographed."]}
+{"id": "8s:7e70c8b", "verdict": "ok", "en": ["The school also has a library where a librarian works.", "The school also has a library where there is a librarian working."]}
+{"id": "8s:c41b109", "verdict": "reject", "reason": "unsuitable and needs context"}
+{"id": "8s:4c48376", "verdict": "ok", "en": ["Some shops collect old clothes and fabrics.", "Some stores collect old clothes and fabrics."]}
+{"id": "8s:7e63254", "verdict": "ok", "en": ["The thefts of mobile phones and cards are increasing a lot.", "The thefts of mobiles and cards increase a lot."]}
+{"id": "8s:7ebefff", "verdict": "ok", "en": ["The thefts are mostly in the evenings and at night.", "The thefts most often happen in the evenings and at night."]}
+{"id": "8s:a427e5c", "verdict": "ok", "en": ["We wish all readers a lovely Midsummer!", "We wish all our readers a nice Midsummer!"]}
+{"id": "8s:a4acda4", "verdict": "ok", "en": ["We wish all readers a nice weekend!", "We wish all our readers a pleasant weekend!"]}
+{"id": "8s:cc2feb6", "verdict": "ok", "en": ["Several readers have sent questions about the election."]}
+{"id": "8s:ccd1b4d", "verdict": "ok", "en": ["The reader Suada has a question for the politicians.", "The reader Suada has a question to the politicians."]}
+{"id": "8s:cced86c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:326f741ea-32bef1b71", "verdict": "ok", "en": ["It is several organisations and companies that have started the website together.", "Several organisations and companies have started the website together."]}
+{"id": "8s:f301c95", "verdict": "ok", "en": ["The reader Saad sent a letter to the politicians."]}
+{"id": "lb:32c27ffce-32cade9ea", "verdict": "ok", "en": ["The police are going to investigate ten people who are suspected of the thefts.", "The police will investigate ten persons who are suspected of the thefts."]}
+{"id": "8s:f324f33", "verdict": "ok", "en": ["The reader Javeed sent that question to the politicians.", "That question was sent to the politicians by the reader Javeed."]}
+{"id": "lb:32e4735cf-32c31d434", "verdict": "ok", "en": ["Many Brits think differently.", "Many British people think differently."]}
+{"id": "8s:f36ad0b", "verdict": "ok", "en": ["The newspaper Dagbladet did not have enough readers.", "The newspaper Dagbladet did not have sufficiently many readers."]}
+{"id": "8s:f956680", "verdict": "ok", "en": ["It was the readers of the newspaper who voted.", "It was the newspaper's readers who voted."]}
+{"id": "8s:0302496", "verdict": "ok", "en": ["Many Brits are now protesting against the new law.", "Many British people now protest against the new law."]}
+{"id": "8s:3e16cfd", "verdict": "ok", "en": ["Many younger Brits think that the EU is good.", "Many younger British people think the EU is good."]}
+{"id": "8s:3e79e3f", "verdict": "ok", "en": ["Many Brits have long been dissatisfied with the EU.", "Many British people have been unhappy with the EU for a long time."]}
+{"id": "8s:3e7b613", "verdict": "ok", "en": ["Many Brits dislike the EU.", "Many British people do not like the EU."]}
+{"id": "8s:470b3db", "verdict": "ok", "en": ["It will be played on Monday evening.", "It is going to be played on Monday night."]}
+{"id": "8s:47c205c", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4c6fece", "verdict": "ok", "en": ["The thefts increase in the summer every year.", "The thefts increase in summer each year."]}
+{"id": "8s:72c4b0e", "verdict": "ok", "en": ["On Monday evening the police officers also arrested another man.", "On Monday night the police officers arrested another man as well."]}
+{"id": "8s:72e51fd", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7b457c3", "verdict": "ok", "en": ["The British are still not allowed to travel to other countries.", "The Brits still may not travel to other countries."]}
+{"id": "8s:7bf1c3f", "verdict": "ok", "en": ["The readers should be able to trust what we write.", "The readers must be able to rely on what we write."]}
+{"id": "8s:7e1932d", "verdict": "ok", "en": ["Devices that are not used can still use electricity.", "Appliances that are not being used can still draw electricity."]}
+{"id": "8s:7e8a38f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:850758e", "verdict": "ok", "en": ["The latest eruptions happened last week.", "The most recent eruptions happened last week."]}
+{"id": "8s:850eae5", "verdict": "ok", "en": ["A volcano in Iceland is erupting.", "A volcano on Iceland is having an eruption."]}
+{"id": "8s:857b814", "verdict": "ok", "en": ["Nobody knows how long the volcano will be erupting.", "No one knows how long the volcano will erupt."]}
+{"id": "8s:857f9dc", "verdict": "ok", "en": ["It is the newspaper's readers who vote for the winners.", "It is the readers of the newspaper who choose the winners by voting."]}
+{"id": "8s:8837abc", "verdict": "ok", "en": ["Many Brits are tired of the EU.", "Many British people are tired of the EU."]}
+{"id": "8s:8874df1", "verdict": "ok", "en": ["The government's finance minister and foreign minister have quit.", "The government's finance minister and foreign minister have resigned."]}
+{"id": "8s:8881e02", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:9622240", "verdict": "ok", "en": ["Now yet another eruption has started.", "Now one more eruption has begun."]}
+{"id": "8s:9683a9d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:96e337b", "verdict": "ok", "en": ["Nobody knows how long the eruption will last.", "No one knows how long the eruption is going to last."]}
+{"id": "8s:a4a5f2f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:be0a5f2", "verdict": "ok", "en": ["Most of them are Americans and Brits.", "Most of them are Americans and British."]}
+{"id": "8s:be4d3c2", "verdict": "reject", "reason": "spelling: EUs, and needs context"}
+{"id": "8s:be5796b", "verdict": "ok", "en": ["That is what the finance minister wants to change.", "It is that which the finance minister wants to change."]}
+{"id": "8s:be7e0b5", "verdict": "ok", "en": ["Right now the volcano is having an eruption.", "Right now the volcano is erupting."]}
+{"id": "8s:bea68d5", "verdict": "ok", "en": ["Finance Minister Bosse Ringholm wants to lower the tax on wages.", "Finance Minister Bosse Ringholm wants to reduce the tax on salaries."]}
+{"id": "8s:c437924", "verdict": "ok", "en": ["The government's finance minister Anders Borg is angry."]}
+{"id": "8s:c48a563", "verdict": "ok", "en": ["This year's prizes were handed out on Monday evening.", "This year's awards were presented on Monday night."]}
+{"id": "8s:c4998ea", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c4f0d8a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc98f56", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:ccd177f", "verdict": "ok", "en": ["A reader wonders what the politicians do during the days.", "A reader wonders what the politicians do in the daytime."]}
+{"id": "8s:dbaed5b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f00df3a", "verdict": "ok", "en": ["The volcano Grimsvötn in Iceland has had an eruption.", "The volcano Grimsvötn in Iceland has erupted."]}

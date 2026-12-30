@@ -1,6 +1,8 @@
 {"id": "lb:b135d344c-b1844c14b", "unit": 30, "sv": "Min bror blev blek.", "en": ["My brother turned pale.", "My brother became pale.", "My brother went pale."], "source": "LäSBarT", "targets": ["blek/av", "bror/nn"]}
 {"id": "8s:0617777", "unit": 30, "sv": "Det finns hopp.", "en": ["There is hope."], "source": "8 Sidor", "targets": ["hopp/nn"]}
 {"id": "8s:13d511c", "unit": 30, "sv": "Alla känner oro ibland.", "en": ["Everyone feels worry sometimes.", "Everybody feels worry sometimes.", "Everyone feels anxiety sometimes."], "source": "8 Sidor", "targets": ["oro/nn"]}
+{"id": "8s:ccff05e", "unit": 30, "sv": "De seglar båten tillsammans.", "en": ["They sail the boat together.", "They are sailing the boat together."], "source": "8 Sidor", "targets": ["båt/nn", "segla/vb"]}
+{"id": "8s:7e38bdc", "unit": 30, "sv": "Han spelar mycket tennis.", "en": ["He plays a lot of tennis.", "He plays much tennis."], "source": "8 Sidor", "targets": ["tennis/nn"]}
 {"id": "8s:7e30134", "unit": 30, "sv": "Nu är det mars.", "en": ["Now it is March.", "It is March now."], "source": "8 Sidor", "targets": ["mars/nn"]}
 {"id": "lb:8ab8fcc6f-8ad783abf", "unit": 30, "sv": "Färger är mycket viktiga för sjuka människor.", "en": ["Colours are very important for sick people.", "Colors are very important for sick people.", "Colours are very important to sick people."], "source": "LäSBarT", "targets": ["färg/nn"]}
 {"id": "lb:3277e99e4-322022efb", "unit": 30, "sv": "Han har varit deprimerad.", "en": ["He has been depressed."], "source": "LäSBarT", "targets": ["deprimerad/av"]}
@@ -29,10 +31,14 @@
 {"id": "lb:b13ad3036-b1df8b25c", "unit": 30, "sv": "Jag har ingen aning.", "en": ["I have no idea."], "source": "LäSBarT", "targets": ["aning/nn"]}
 {"id": "lb:2a842670-2a74084f", "unit": 30, "sv": "Vargen kommer fram mot bilen.", "en": ["The wolf comes up towards the car.", "The wolf is coming toward the car.", "The wolf comes toward the car."], "source": "LäSBarT", "targets": ["varg/nn"]}
 {"id": "8s:062a0ae", "unit": 30, "sv": "Mötet startar på onsdagen.", "en": ["The meeting starts on Wednesday.", "The meeting begins on Wednesday.", "The meeting starts on the Wednesday."], "source": "8 Sidor", "targets": ["möte/nn"]}
+{"id": "8s:132777a", "unit": 30, "sv": "Båten verkar vara tom.", "en": ["The boat seems to be empty.", "The boat appears to be empty."], "source": "8 Sidor", "targets": ["båt/nn"]}
+{"id": "8s:f97bcc4", "unit": 30, "sv": "De använder också gas.", "en": ["They also use gas.", "They use gas too.", "They are also using gas."], "source": "8 Sidor", "targets": ["gas/nn"]}
 {"id": "lb:10e9de32-10010944", "unit": 30, "sv": "Hon står alldeles stilla.", "en": ["She stands completely still.", "She is standing completely still.", "She stands perfectly still."], "source": "LäSBarT", "targets": ["stilla/x"]}
+{"id": "8s:f3c94b2", "unit": 30, "sv": "Han skickade en fråga.", "en": ["He sent a question."], "source": "8 Sidor", "targets": ["skicka/vb"]}
 {"id": "lb:15a85630-152cb9b7", "unit": 30, "sv": "Det gick bussar dit.", "en": ["Buses went there.", "There were buses going there."], "source": "LäSBarT", "targets": ["dit/x"]}
 {"id": "8s:16d844d", "unit": 30, "sv": "Det ger hopp.", "en": ["It gives hope.", "That gives hope."], "source": "8 Sidor", "targets": ["hopp/nn"]}
 {"id": "8s:47e3ce6", "unit": 30, "sv": "Oron var stor.", "en": ["The worry was great.", "The concern was great."], "source": "8 Sidor", "targets": ["oro/nn"]}
+{"id": "8s:0ae4a71", "unit": 30, "sv": "Hon är expert på tennis.", "en": ["She is an expert on tennis.", "She is an expert in tennis."], "source": "8 Sidor", "targets": ["expert/nn", "tennis/nn"]}
 {"id": "lb:8aca5b898-8a9f9e46c", "unit": 30, "sv": "Jag vill veta varför min farfar är deprimerad.", "en": ["I want to know why my grandfather is depressed.", "I want to know why my grandpa is depressed."], "source": "LäSBarT", "targets": ["deprimerad/av"]}
 {"id": "8s:c4fcb1c", "unit": 30, "sv": "Många försöker klättra upp på berget.", "en": ["Many try to climb up the mountain.", "Many people try to climb up the mountain.", "Many are trying to climb up the mountain."], "source": "8 Sidor", "targets": ["klättra/vb"]}
 {"id": "8s:f912d76", "unit": 30, "sv": "Min bror förstår mig.", "en": ["My brother understands me."], "source": "8 Sidor", "targets": ["bror/nn"]}
@@ -42,39 +48,53 @@
 {"id": "lb:2a8ead1c-2af18553", "unit": 30, "sv": "Är du rädd för vargar?", "en": ["Are you afraid of wolves?", "Are you scared of wolves?"], "source": "LäSBarT", "targets": ["varg/nn"]}
 {"id": "lb:102a3bc3-109fa69c", "unit": 30, "sv": "Vad kallar du det då?", "en": ["What do you call it then?", "What do you call that then?"], "source": "LäSBarT", "targets": ["kalla/vb"]}
 {"id": "8s:06d4914", "unit": 30, "sv": "Mötet slutade förra veckan.", "en": ["The meeting ended last week.", "The meeting finished last week."], "source": "8 Sidor", "targets": ["möte/nn"]}
+{"id": "8s:033fd00", "unit": 30, "sv": "Sveriges regering vill sänka flera skatter.", "en": ["Sweden's government wants to lower several taxes.", "The Swedish government wants to lower several taxes.", "Sweden's government wants to cut several taxes."], "source": "8 Sidor", "targets": ["sänka/vb"]}
 {"id": "lb:b119bf8a6-b1991fecc", "unit": 30, "sv": "Det är Dittes båt.", "en": ["It is Ditte's boat.", "That is Ditte's boat."], "source": "LäSBarT", "targets": ["båt/nn"]}
 {"id": "lb:b1369ea50-b11ea63f5", "unit": 30, "sv": "Tiden står stilla.", "en": ["Time stands still.", "Time is standing still."], "source": "LäSBarT", "targets": ["stilla/x"]}
 {"id": "lb:32c94dee4-32c0b473b", "unit": 30, "sv": "De skickade hem honom ensam.", "en": ["They sent him home alone."], "source": "LäSBarT", "targets": ["skicka/vb"]}
 {"id": "lb:158bfb86-15c9bffe", "unit": 30, "sv": "Det tog resten av natten.", "en": ["It took the rest of the night."], "source": "LäSBarT", "targets": ["rest/nn"]}
+{"id": "8s:0affb37", "unit": 30, "sv": "Många poliser kom dit.", "en": ["Many police officers came there.", "Many policemen came there."], "source": "8 Sidor", "targets": ["dit/x"]}
+{"id": "lb:2a36d6a3-2a752784", "unit": 30, "sv": "Morfar ser lite blek ut.", "en": ["Grandpa looks a little pale.", "Grandpa looks a bit pale.", "Grandfather looks a little pale."], "source": "LäSBarT", "targets": ["blek/av"]}
+{"id": "8s:066c601", "unit": 30, "sv": "Alla länder har med sin flagga.", "en": ["All countries bring their flag.", "All countries have their flag with them."], "source": "8 Sidor", "targets": ["flagga/nn"]}
+{"id": "8s:72f28a4", "unit": 30, "sv": "Oron är stor.", "en": ["The worry is great.", "The concern is great."], "source": "8 Sidor", "targets": ["oro/nn"]}
+{"id": "8s:f9df7c9", "unit": 30, "sv": "Båten ska segla från USA till Europa.", "en": ["The boat is going to sail from the USA to Europe.", "The boat will sail from the USA to Europe.", "The boat is going to sail from the US to Europe."], "source": "8 Sidor", "targets": ["båt/nn", "segla/vb"]}
+{"id": "8s:13cebcf", "unit": 30, "sv": "Jupiter och Mars går att se nästan hela natten.", "en": ["Jupiter and Mars can be seen almost all night.", "Jupiter and Mars can be seen almost the whole night."], "source": "8 Sidor", "targets": ["mars/nn"]}
+{"id": "8s:96230ae", "unit": 30, "sv": "Den har blommor som kan ha olika färger.", "en": ["It has flowers that can have different colours.", "It has flowers that can have different colors.", "It has flowers which can have different colours."], "source": "8 Sidor", "targets": ["färg/nn"]}
+{"id": "8s:8599b76", "unit": 30, "sv": "Det finns också en park där du kan klättra.", "en": ["There is also a park where you can climb."], "source": "8 Sidor", "targets": ["klättra/vb"]}
 {"id": "lb:1050ac87-1044759b", "unit": 30, "sv": "Mamma skyndar fram till dörren.", "en": ["Mom hurries up to the door.", "Mum hurries up to the door.", "Mom hurries to the door."], "source": "LäSBarT", "targets": ["skynda/vb"]}
 {"id": "lb:b143d59ff-b1fdf258a", "unit": 30, "sv": "Han hade inte en aning.", "en": ["He did not have a clue.", "He had no idea.", "He did not have any idea."], "source": "LäSBarT", "targets": ["aning/nn"]}
 {"id": "lb:2aad06a1-2a1906a1", "unit": 30, "sv": "Inez glömmer nästan bort vargen.", "en": ["Inez almost forgets the wolf.", "Inez almost forgets about the wolf."], "source": "LäSBarT", "targets": ["varg/nn"]}
 {"id": "lb:104c5072-10eccca7", "unit": 30, "sv": "Han kallade Elise för sin kompis.", "en": ["He called Elise his friend.", "He called Elise his buddy."], "source": "LäSBarT", "targets": ["kalla/vb"]}
 {"id": "8s:06fa8e5", "unit": 30, "sv": "Mötet var på torsdagen.", "en": ["The meeting was on Thursday.", "The meeting was on the Thursday."], "source": "8 Sidor", "targets": ["möte/nn"]}
+{"id": "8s:3e89ffe", "unit": 30, "sv": "Många experter håller med.", "en": ["Many experts agree."], "source": "8 Sidor", "targets": ["expert/nn"]}
+{"id": "lb:10a69e73-10097d1d", "unit": 30, "sv": "Elias verkar ha svårt att stå stilla.", "en": ["Elias seems to have difficulty standing still.", "Elias seems to find it hard to stand still.", "Elias seems to have trouble standing still."], "source": "LäSBarT", "targets": ["stilla/x"]}
+{"id": "8s:062b4fe", "unit": 30, "sv": "Flera länder har skickat hjälp.", "en": ["Several countries have sent help.", "Several countries have sent aid."], "source": "8 Sidor", "targets": ["skicka/vb"]}
 {"id": "lb:b128cd598-b14c7d129", "unit": 30, "sv": "Hur kommer Ditte dit?", "en": ["How does Ditte get there?", "How will Ditte get there?"], "source": "LäSBarT", "targets": ["dit/x"]}
+{"id": "lb:2aee809a-2a20c8a8", "unit": 30, "sv": "Han är inte ensam om sin oro.", "en": ["He is not alone in his worry.", "He is not alone in his concern."], "source": "LäSBarT", "targets": ["oro/nn"]}
 {"id": "8s:3e1bdfc", "unit": 30, "sv": "Hon får inte spela tennis på två år.", "en": ["She is not allowed to play tennis for two years.", "She may not play tennis for two years."], "source": "8 Sidor", "targets": ["tennis/nn"]}
+{"id": "8s:3e793a6", "unit": 30, "sv": "Det betyder att det kan finnas liv på Mars.", "en": ["That means that there can be life on Mars.", "It means that there can be life on Mars.", "That means that there may be life on Mars."], "source": "8 Sidor", "targets": ["mars/nn"]}
+{"id": "8s:16514dd", "unit": 30, "sv": "Det var som sommar fast det bara var maj.", "en": ["It was like summer although it was only May.", "It was like summer even though it was only May."], "source": "8 Sidor", "targets": ["maj/nn"]}
+{"id": "8s:85304d1", "unit": 30, "sv": "Det var Emil som hade målat Ida med blå färg.", "en": ["It was Emil who had painted Ida with blue paint."], "source": "8 Sidor", "targets": ["färg/nn"]}
+{"id": "lb:8a88085e2-8a544865a", "unit": 30, "sv": "Det är svårt att få tillstånd för det.", "en": ["It is difficult to get permission for that.", "It is hard to get permission for that.", "It is difficult to get a permit for that."], "source": "LäSBarT", "targets": ["tillstånd/nn"]}
 {"id": "lb:10ee3854-109e2705", "unit": 30, "sv": "Ni måste skynda er nu.", "en": ["You must hurry now.", "You have to hurry now."], "source": "LäSBarT", "targets": ["skynda/vb"]}
 {"id": "lb:b155fd37e-b16422b7a", "unit": 30, "sv": "Själv har jag ingen aning.", "en": ["I myself have no idea.", "I have no idea myself.", "Personally, I have no idea."], "source": "LäSBarT", "targets": ["aning/nn"]}
 {"id": "lb:2a04472c-2a2dccf6", "unit": 30, "sv": "Jag är inte rädd för vargar.", "en": ["I am not afraid of wolves.", "I am not scared of wolves."], "source": "LäSBarT", "targets": ["varg/nn"]}
 {"id": "lb:329015a86-32845f7bc", "unit": 30, "sv": "Mötet blir på fredag.", "en": ["The meeting will be on Friday.", "The meeting is on Friday."], "source": "LäSBarT", "targets": ["möte/nn"]}
+{"id": "lb:15a1845a-15d4cf00", "unit": 30, "sv": "De hade haft ett möte vid stora torget.", "en": ["They had had a meeting at the big square.", "They had had a meeting by the big square.", "They had had a meeting at the main square."], "source": "LäSBarT", "targets": ["möte/nn", "torg/nn"]}
+{"id": "8s:47ea388", "unit": 30, "sv": "De sänker också regeringens egna löner.", "en": ["They are also lowering the government's own salaries.", "They also lower the government's own salaries."], "source": "8 Sidor", "targets": ["sänka/vb"]}
+{"id": "8s:13cbd9c", "unit": 30, "sv": "Båten ligger utanför Karlskrona.", "en": ["The boat is outside Karlskrona.", "The boat lies outside Karlskrona.", "The boat is off Karlskrona."], "source": "8 Sidor", "targets": ["båt/nn"]}
+{"id": "8s:0a54922", "unit": 30, "sv": "Gasen är viktig för flera länder.", "en": ["The gas is important for several countries.", "The gas is important to several countries."], "source": "8 Sidor", "targets": ["gas/nn"]}
+{"id": "8s:0a58712", "unit": 30, "sv": "De skickar brev till folk.", "en": ["They send letters to people.", "They are sending letters to people."], "source": "8 Sidor", "targets": ["skicka/vb"]}
 {"id": "8s:036c236", "unit": 30, "sv": "Resten var män.", "en": ["The rest were men."], "source": "8 Sidor", "targets": ["rest/nn"]}
 {"id": "lb:b12faff3c-b1e3ff9bb", "unit": 30, "sv": "Jag måste dit nu.", "en": ["I have to go there now.", "I must go there now."], "source": "LäSBarT", "targets": ["dit/x"]}
+{"id": "lb:8af86b316-8a414b254", "unit": 30, "sv": "Mötet är varje torsdag.", "en": ["The meeting is every Thursday."], "source": "LäSBarT", "targets": ["möte/nn"]}
 {"id": "8s:139d968", "unit": 30, "sv": "Mötet gick inte bra.", "en": ["The meeting did not go well."], "source": "8 Sidor", "targets": ["möte/nn"]}
 {"id": "lb:b1789d608-b14070b25", "unit": 30, "sv": "Felix ska också dit.", "en": ["Felix is going there too.", "Felix is also going there."], "source": "LäSBarT", "targets": ["dit/x"]}
+{"id": "8s:7b9e27f", "unit": 30, "sv": "Båten blev för tung.", "en": ["The boat became too heavy.", "The boat got too heavy."], "source": "8 Sidor", "targets": ["båt/nn"]}
 {"id": "lb:b1e370be9-b13b27d6e", "unit": 30, "sv": "Dit går vi nu.", "en": ["We are going there now.", "That is where we are going now."], "source": "LäSBarT", "targets": ["dit/x"]}
 {"id": "8s:7bea223", "unit": 30, "sv": "Mötet var på internet.", "en": ["The meeting was on the internet.", "The meeting was online."], "source": "8 Sidor", "targets": ["möte/nn"]}
 {"id": "lb:10b78cac-105882f4", "unit": 30, "sv": "Jag hinner dit.", "en": ["I will make it there in time.", "I have time to get there.", "I will get there in time."], "source": "LäSBarT", "targets": ["dit/x"]}
 {"id": "lb:10eee0aa-10c48eb9", "unit": 30, "sv": "Vi cyklar dit och letar!", "en": ["We cycle there and look!", "We will cycle there and look!", "We bike there and search!"], "source": "LäSBarT", "targets": ["dit/x"]}
 {"id": "8s:7e6d654", "unit": 30, "sv": "Nu är mötet slut.", "en": ["Now the meeting is over.", "The meeting is over now."], "source": "8 Sidor", "targets": ["möte/nn"]}
-{"id": "8s:8518af5", "unit": 30, "sv": "De har ett möte.", "en": ["They have a meeting.", "They are having a meeting."], "source": "8 Sidor", "targets": ["möte/nn"]}
-{"id": "8s:85ba88e", "unit": 30, "sv": "Ingen fick gå dit.", "en": ["No one was allowed to go there.", "Nobody was allowed to go there."], "source": "8 Sidor", "targets": ["dit/x"]}
-{"id": "8s:be34188", "unit": 30, "sv": "Mötet blir inte av.", "en": ["The meeting is not happening.", "The meeting will not take place.", "The meeting is not going to happen."], "source": "8 Sidor", "targets": ["möte/nn"]}
-{"id": "lb:2a940463-2abb86ca", "unit": 30, "sv": "Nu får vi skynda oss.", "en": ["Now we have to hurry.", "We have to hurry now."], "source": "LäSBarT", "targets": ["skynda/vb"]}
-{"id": "lb:2aab906e-2a26253f", "unit": 30, "sv": "Felix går dit.", "en": ["Felix goes there.", "Felix is going there.", "Felix walks there."], "source": "LäSBarT", "targets": ["dit/x"]}
-{"id": "lb:32e2e60be-3272f44bb", "unit": 30, "sv": "Mötet är viktigt.", "en": ["The meeting is important."], "source": "LäSBarT", "targets": ["möte/nn"]}
-{"id": "lb:32f7e0f89-321d01a69", "unit": 30, "sv": "Han var med på båten.", "en": ["He was along on the boat.", "He was on the boat."], "source": "LäSBarT", "targets": ["båt/nn"]}
-{"id": "8s:f9491c0", "unit": 30, "sv": "Inga människor kommer dit.", "en": ["No people come there.", "No people are coming there."], "source": "8 Sidor", "targets": ["dit/x"]}
-{"id": "lb:b12fe3d55-b10145aac", "unit": 30, "sv": "Båten hade inget namn heller.", "en": ["The boat had no name either.", "The boat did not have a name either."], "source": "LäSBarT", "targets": ["båt/nn"]}
-{"id": "8s:06262ac", "unit": 30, "sv": "Inget blev klart på mötet.", "en": ["Nothing was settled at the meeting.", "Nothing got finished at the meeting.", "Nothing was decided at the meeting."], "source": "8 Sidor", "targets": ["möte/nn"]}
-{"id": "lb:b1745d0b2-b15c37e4c", "unit": 30, "sv": "Vad var det för båt?", "en": ["What kind of boat was it?", "What kind of boat was that?"], "source": "LäSBarT", "targets": ["båt/nn"]}
-{"id": "lb:2ac22502-2a7a349f", "unit": 30, "sv": "Det är en bok om vargar.", "en": ["It is a book about wolves."], "source": "LäSBarT", "targets": ["varg/nn"]}
+{"id": "8s:db61323", "unit": 30, "sv": "Där jobbar många experter.", "en": ["Many experts work there."], "source": "8 Sidor", "targets": ["expert/nn"]}
+{"id": "8s:16ae41a", "unit": 30, "sv": "Företaget betalar resten.", "en": ["The company pays the rest.", "The company is paying the rest."], "source": "8 Sidor", "targets": ["rest/nn"]}

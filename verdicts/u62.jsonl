@@ -148,3 +148,100 @@
 {"id": "8s:06b3b49", "verdict": "reject", "reason": "unsuitable: fall accident from a news event"}
 {"id": "lb:15aaf151-15590b38", "verdict": "reject", "reason": "fragment"}
 {"id": "8s:06becc3", "verdict": "ok", "en": ["The large ice sheets have begun to melt.", "The big ice sheets have started to melt.", "The great ice sheets have begun to melt."]}
+{"id": "8s:0a00308", "verdict": "ok", "en": ["They can eat up many plants.", "They can eat many plants."]}
+{"id": "lb:1038fef0-10ac07e6", "verdict": "ok", "en": ["The sea no longer lay smooth.", "The sea was no longer smooth.", "The sea no longer lay calm."]}
+{"id": "8s:475a3e1", "verdict": "ok", "en": ["More people rushed up to the stage.", "More people rushed to the stage."]}
+{"id": "lb:2ae680d0-2aafecd6", "verdict": "ok", "en": ["You have to be a little faster in the mornings, sweetie.", "You must be a bit quicker in the mornings, sweetie.", "You have to be a little faster in the mornings, honey."]}
+{"id": "8s:0306cd8", "verdict": "ok", "en": ["Several people at the workshops are not working.", "Several people at the workshops do not work."]}
+{"id": "lb:15e69a6b-15403e99", "verdict": "reject", "reason": "needs context: 'lyfta' ambiguous without context"}
+{"id": "lb:3213938fa-32ba4ec87", "verdict": "ok", "en": ["All four who were on board died.", "All four that were on board died."]}
+{"id": "lb:320cf2c94-3280dd025", "verdict": "ok", "en": ["All but one of them died.", "All except one of them died.", "Everyone except one of them died."]}
+{"id": "8s:ccb78ba", "verdict": "ok", "en": ["The mouse got as scared as I did.", "The mouse became as scared as me.", "The mouse was as scared as I was."]}
+{"id": "lb:159ded53-15320058", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:104b8089-10382f97", "verdict": "ok", "en": ["The water lay completely smooth.", "The water was completely smooth.", "The water lay completely calm."]}
+{"id": "lb:1073246a-1064ae39", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7ec6f51", "verdict": "ok", "en": ["The café is at their school.", "The cafe is in their school."]}
+{"id": "lb:b178b304c-b1e4ecadd", "verdict": "reject", "reason": "unsuitable: crude, and needs context"}
+{"id": "8s:c4ee55e", "verdict": "ok", "en": ["Now Sweden is getting a scolding from the UN.", "Now Sweden is being scolded by the UN.", "Now Sweden gets a scolding from the UN."]}
+{"id": "lb:b1ebc442b-b11052486", "verdict": "ok", "en": ["I am just giving the horse a little grass.", "I am only giving the horse some grass.", "I just give the horse a little grass."]}
+{"id": "8s:16e2d1b", "verdict": "ok", "en": ["That was probably why the plane crashed.", "Probably that was why the plane crashed.", "That is probably why the plane crashed."]}
+{"id": "8s:f3b4c4f", "verdict": "ok", "en": ["The men worked near the café where she worked.", "The men were working near the café where she worked."]}
+{"id": "lb:1055ee00-109fa632", "verdict": "ok", "en": ["Come, sweetie.", "Come on, sweetie.", "Come, honey."]}
+{"id": "8s:a498e74", "verdict": "ok", "en": ["Right now it is forty degrees.", "It is forty degrees right now.", "Right now it is forty degrees warm."]}
+{"id": "8s:7bdbc83", "verdict": "ok", "en": ["They were animals that usually eat mice.", "It was animals that usually eat mice."]}
+{"id": "8s:f3bcecb", "verdict": "reject", "reason": "specific person/news event"}
+{"id": "8s:f3791a5", "verdict": "ok", "en": ["The hot water ran out onto the street.", "The hot water flowed out onto the street.", "The hot water ran out into the street."]}
+{"id": "lb:107a3999-10b349fe", "verdict": "ok", "en": ["The only thing that can be seen is big spruces.", "The only thing visible is large spruces.", "The only thing you can see is big spruces."]}
+{"id": "8s:853a0a1", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "8s:462548b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:1336f10", "verdict": "ok", "en": ["Grass, trees and bushes collect water.", "Grass, trees and bushes gather up water."]}
+{"id": "lb:b100c1c4a-b197fcacb", "verdict": "reject", "reason": "opaque idiom, needs context"}
+{"id": "8s:bed2190", "verdict": "ok", "en": ["They demanded many billions of kronor in total.", "In total they demanded many billions of kronor.", "They demanded many billion kronor altogether."]}
+{"id": "lb:10d63ed0-10a6b515", "verdict": "reject", "reason": "needs context: 'rusar efter' without object"}
+{"id": "lb:b110b85a1-b14d3d59f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b178aef0e-b1dabe2c5", "verdict": "ok", "en": ["Next to the big bookshelf there was a desk.", "Beside the large bookcase there was a desk.", "There was a desk next to the big bookshelf."]}
+{"id": "8s:f98ac66", "verdict": "ok", "en": ["The Earth has also become one degree warmer.", "The Earth has also gotten a degree warmer."]}
+{"id": "8s:cc471e7", "verdict": "ok", "en": ["The mouse had not been alone."]}
+{"id": "8s:96334fe", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:2a16f5b3-2a179745", "verdict": "ok", "en": ["She walks farther and farther away from the path.", "She is walking further and further away from the path.", "She goes farther and farther away from the path."]}
+{"id": "lb:b16996209-b108d3722", "verdict": "ok", "en": ["He stood right by the sign.", "He was standing right by the sign.", "Right by the sign he stood."]}
+{"id": "lb:b1bf38f72-b18e27b25", "verdict": "ok", "en": ["He just wanted to be left alone.", "He only wanted to be left in peace."]}
+{"id": "8s:85e5c81", "verdict": "ok", "en": ["A newspaper in easy Swedish was missing.", "A newspaper in simple Swedish was missing.", "There was a newspaper in easy Swedish missing."]}
+{"id": "8s:3e7c177", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db34ad2", "verdict": "ok", "en": ["The rules are extra strict for restaurants and cafés.", "The rules are extra tough for restaurants and cafés.", "The rules are especially strict for restaurants and cafés."]}
+{"id": "lb:10779e68-109c1d04", "verdict": "ok", "en": ["It rolled across the field, away toward Erik and Sara.", "It rolled across the pitch, away towards Erik and Sara.", "It rolled over the field, toward Erik and Sara."]}
+{"id": "lb:b195680b9-b169089cc", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:cc14c80", "verdict": "ok", "en": ["The people on board came from several countries."]}
+{"id": "8s:0621b62", "verdict": "ok", "en": ["Many think that the spruce is not nice enough.", "Many people think that the Christmas tree is not nice enough.", "Many think the tree is not beautiful enough."]}
+{"id": "8s:7bdded7", "verdict": "ok", "en": ["Plants like it when we talk to them.", "Plants like when we talk to them."]}
+{"id": "8s:0338149", "verdict": "ok", "en": ["People think that the law is unfair.", "People think the law is unjust."]}
+{"id": "lb:106fa570-1018507f", "verdict": "ok", "en": ["He liked too many girls."]}
+{"id": "8s:033dfcd", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:037e195", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:039b192", "verdict": "ok", "en": ["They think that the attack was wrong.", "They think the attack was wrong."]}
+{"id": "lb:152cb631-15f1f598", "verdict": "ok", "en": ["Samra thought that it seemed good.", "Samra thought it seemed fine."]}
+{"id": "8s:03b207f", "verdict": "ok", "en": ["She thinks that it feels good.", "She thinks it feels good."]}
+{"id": "8s:03ba1c2", "verdict": "ok", "en": ["Children like the cute dolls.", "Kids like the cute dolls.", "Children like the sweet dolls."]}
+{"id": "8s:03d3aac", "verdict": "ok", "en": ["She thinks it is clear already.", "She thinks that it is already clear."]}
+{"id": "8s:03d6d34", "verdict": "ok", "en": ["He does not like the government's policies.", "He does not like the government's politics.", "He does not like the government's policy."]}
+{"id": "8s:03ef33c", "verdict": "reject", "reason": "specific organisation, needs context"}
+{"id": "lb:154ce439-15c5a70e", "verdict": "ok", "en": ["She wanted to be left alone and think about the guy from yesterday.", "She wanted to be left in peace and think about the boy from yesterday."]}
+{"id": "lb:1010249d-10c25249", "verdict": "ok", "en": ["They have other things to think about!", "They have other things to think of!"]}
+{"id": "lb:10231fc9-10e92740", "verdict": "ok", "en": ["I have to stop thinking so much.", "I must stop thinking so much."]}
+{"id": "lb:1045599c-101d48a5", "verdict": "ok", "en": ["Now I thought about her again.", "Now I was thinking about her again.", "Now I thought of her again."]}
+{"id": "lb:10587198-10575049", "verdict": "ok", "en": ["I had not thought of that.", "I had not thought about that.", "That I had not thought of."]}
+{"id": "lb:10746c6b-1004625a", "verdict": "ok", "en": ["I have not thought about it.", "I have not thought of that.", "I have not thought about that."]}
+{"id": "lb:10a74333-101b3bea", "verdict": "ok", "en": ["He does not intend to come out anyway.", "He is not going to come out anyway.", "He is not planning to come out anyway."]}
+{"id": "lb:10b55f50-1056cc0f", "verdict": "ok", "en": ["It is good now, I think.", "It is fine now, I think."]}
+{"id": "lb:10c7fac6-103af98d", "verdict": "ok", "en": ["Nobody is playing football today, he thought.", "No one plays football today, he thought.", "Nobody is playing soccer today, he thought."]}
+{"id": "lb:10df525d-107a8ae2", "verdict": "reject", "reason": "Swedish not to imitate: omitted 'har'; needs context"}
+{"id": "lb:15278fb3-1570d455", "verdict": "ok", "en": ["She had other things to think about.", "She had other things to think of."]}
+{"id": "lb:b1746f14d-b1a071899", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:9659a13", "verdict": "ok", "en": ["The researchers think that is why the spruces are getting taller.", "The researchers believe that this is why the spruces become taller.", "The scientists think that is why the spruces are getting taller."]}
+{"id": "8s:0307a97", "verdict": "ok", "en": ["They can also win, experts think.", "They can also win, experts believe.", "They can win too, experts think."]}
+{"id": "lb:102bf425-10bc16b2", "verdict": "ok", "en": ["I think that I am in love.", "I think I am in love.", "I believe I am in love."]}
+{"id": "lb:10d7dbed-104962c8", "verdict": "ok", "en": ["Do you not think I understand that?", "Do you not think I get that?", "Do you not think I get it?"]}
+{"id": "lb:10e97549-10a96ee5", "verdict": "ok", "en": ["Who does Jenny think she is?", "Who does Jenny think that she is?"]}
+{"id": "8s:03f4c51", "verdict": "reject", "reason": "needs context; omitted 'har'"}
+{"id": "lb:2a60bb60-2a48c682", "verdict": "ok", "en": ["Do you think that it would work?", "Do you think it would work?", "Do you think that would be possible?"]}
+{"id": "lb:2a689b82-2adb4052", "verdict": "ok", "en": ["I thought you would be happy.", "I thought that you would be glad."]}
+{"id": "lb:32a8f75c1-320656467", "verdict": "ok", "en": ["He thinks that Danielsson has lied.", "He believes that Danielsson has lied."]}
+{"id": "lb:32ac6412d-32bf44369", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06ce893", "verdict": "ok", "en": ["Do they think that it is true?", "Do they believe it is true?"]}
+{"id": "8s:06e53da", "verdict": "reject", "reason": "specific person, needs context"}
+{"id": "8s:46c4903", "verdict": "ok", "en": ["On Tuesday a Russian airplane crashed.", "A Russian plane crashed on Tuesday."]}
+{"id": "lb:32776716c-32105937b", "verdict": "ok", "en": ["Some people saw when the airplane crashed.", "Some people saw the airplane crash.", "A few people saw when the plane crashed."]}
+{"id": "lb:327effc63-320cbd859", "verdict": "ok", "en": ["Nobody knows yet why the airplane crashed.", "No one knows yet why the plane crashed.", "Nobody yet knows why the airplane crashed."]}
+{"id": "8s:7267272", "verdict": "ok", "en": ["Nobody knows yet why the airplane crashed.", "Why the airplane crashed, nobody knows yet.", "No one knows yet why the plane crashed."]}
+{"id": "lb:32a995f84-3272115a3", "verdict": "ok", "en": ["Nobody knows yet why the plane crashed.", "No one knows yet why the plane crashed.", "Nobody yet knows why the plane crashed."]}
+{"id": "lb:3216d98c9-3298bd95c", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:db13609", "verdict": "ok", "en": ["The forest has many different kinds of plants.", "The forest has many different sorts of plants.", "The forest has many different types of plants."]}
+{"id": "8s:f9139ff", "verdict": "ok", "en": ["Buy a spruce that feels heavy.", "Buy a Christmas tree that feels heavy."]}
+{"id": "8s:f9eb7e7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0314d86", "verdict": "ok", "en": ["Everyone except one person died.", "All but one person died.", "Everyone but one person died."]}
+{"id": "8s:0364015", "verdict": "ok", "en": ["The authorities do not yet know why the plane crashed.", "The authorities still do not know why the plane crashed."]}
+{"id": "8s:0371952", "verdict": "ok", "en": ["There is also a sign by the town of Lidköping.", "By the town of Lidköping there is also a sign.", "There is also a sign near the city of Lidköping."]}
+{"id": "8s:038b18e", "verdict": "ok", "en": ["She tried to get Hasse to stop barking.", "She tried to make Hasse stop barking."]}
+{"id": "lb:b1c762cad-b16939b66", "verdict": "ok", "en": ["Do you know how many were on board?", "Do you know how many people were on board?"]}
+{"id": "8s:0629f37", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06b62b3", "verdict": "ok", "en": ["She scolded the world's leaders.", "She told off the world's leaders.", "She scolded the leaders of the world."]}

@@ -128,3 +128,75 @@
 {"id": "lb:32739d8e7-327c7e4a0", "verdict": "reject", "reason": "unsuitable: arson"}
 {"id": "8s:06f8823", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:3275b2a87-3224f88cc", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32ee17a08-3260cb2af", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:b128464f6-b18d919d6", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:1344445", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:13610f6", "verdict": "ok", "en": ["There are many thousand pink flowers.", "There are many thousands of pink flowers."]}
+{"id": "lb:8aaac6238-8a897883d", "verdict": "ok", "en": ["Is it so dangerous to be a little round?", "Is it that bad to be a little round?", "Is it so bad to be a bit round?"]}
+{"id": "lb:2ab74158-2a23dabd", "verdict": "ok", "en": ["Martina blushes a little.", "Martina is blushing a little.", "Martina blushes a bit."]}
+{"id": "lb:b1e63401d-b18e0dc1e", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'va'"}
+{"id": "lb:327468325-32aaa7bd3", "verdict": "ok", "en": ["The police question sixteen people about what happened.", "The police are questioning sixteen people about what happened."]}
+{"id": "8s:1367dc9", "verdict": "ok", "en": ["He should have done that.", "He ought to have done that.", "He should have done it."]}
+{"id": "8s:f37c97a", "verdict": "ok", "en": ["The bags are bad for the environment."]}
+{"id": "8s:0abb7a0", "verdict": "ok", "en": ["Those boxes were about a hundred years old.", "Those boxes were about one hundred years old.", "Those boxes were approximately a hundred years old."]}
+{"id": "8s:7ef76ab", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2aecb415-2a9e44a2", "verdict": "ok", "en": ["It is her birthday, after all!", "She is having her birthday, after all!", "It is her birthday, you know!"]}
+{"id": "8s:f035b7d", "verdict": "reject", "reason": "Swedish error: missing comma"}
+{"id": "8s:9662601", "verdict": "ok", "en": ["A button can sit too high up.", "A button can be too high up.", "A button may sit too high up."]}
+{"id": "8s:f0a86fe", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32c8ed363-3281c804a", "verdict": "ok", "en": ["The country's leaders have decided to start doing research on nuclear power.", "The country's leaders have decided to begin researching nuclear power.", "The country's leader has decided to start doing research on nuclear power."]}
+{"id": "lb:b11b4fca6-b17bf3a57", "verdict": "ok", "en": ["Have you ridden a motorcycle?", "Have you ridden a motorbike?"]}
+{"id": "8s:96ffc69", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10d49f77-10e1fef5", "verdict": "ok", "en": ["I quickly threw myself down on the chair.", "I threw myself down on the chair quickly.", "I quickly threw myself down onto the chair."]}
+{"id": "lb:b159b71ad-b1c7467cb", "verdict": "reject", "reason": "not to imitate: colloquial spelling 'dej'"}
+{"id": "lb:321ba5223-32a124b37", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7eb686b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1368018", "verdict": "ok", "en": ["It should not be able to happen.", "That should not be able to happen.", "It ought not to be able to happen."]}
+{"id": "8s:7e8aa53", "verdict": "ok", "en": ["The company is now trying to get the bags out of the shops.", "The company is now trying to get the bags out of the stores.", "The company now tries to remove the bags from the shops."]}
+{"id": "8s:7b309a9", "verdict": "ok", "en": ["He got to put on the pink sweater.", "He was allowed to put on the pink sweater.", "He had to put on the pink sweater."]}
+{"id": "8s:f97efff", "verdict": "ok", "en": ["You can make such a box yourself.", "You can make a box like that yourself."]}
+{"id": "8s:854ae23", "verdict": "ok", "en": ["He himself looks at screens and plays computer games.", "He looks at screens himself and plays computer games."]}
+{"id": "lb:328e7d027-329d4497a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10f2c6a9-105e9f94", "verdict": "ok", "en": ["It will be lovely to have a birthday!", "It is going to be lovely to have a birthday!", "It will be wonderful to have a birthday!"]}
+{"id": "8s:06d3aa5", "verdict": "ok", "en": ["It happened in the middle of a lesson.", "It happened right in the middle of a lesson.", "It happened in the middle of a class."]}
+{"id": "8s:f3fa7a3", "verdict": "ok", "en": ["They need food, water, clothes, tents and blankets."]}
+{"id": "8s:969a673", "verdict": "ok", "en": ["She pressed a button that stopped a door.", "She pushed a button that stopped a door.", "She pressed a button which stopped a door."]}
+{"id": "8s:0344d18", "verdict": "ok", "en": ["Ordinary toys for children do not sell as well.", "Regular toys for children do not sell as well.", "Ordinary toys for children are not selling as well."]}
+{"id": "lb:3285decbf-324169b60", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e34c77", "verdict": "ok", "en": ["She does research on exercise.", "She does research on training.", "She researches exercise."]}
+{"id": "lb:2a68d96d-2a852120", "verdict": "ok", "en": ["Alva blushes.", "Alva is blushing."]}
+{"id": "lb:b1c632a49-b1a3f0186", "verdict": "ok", "en": ["Conny put the motorcycle out on the road.", "Conny parked the motorcycle out on the road.", "Conny put the motorbike out on the road."]}
+{"id": "8s:be6f6d0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a21c023-2a9d1038", "verdict": "reject", "reason": "not to imitate: adverb before verb in main clause"}
+{"id": "lb:b14e7c32a-b1a4eb238", "verdict": "ok", "en": ["I always row when I am sad or angry.", "I usually always row when I am sad or angry.", "I always go rowing when I am sad or angry."]}
+{"id": "lb:b19ca1045-b170d7b39", "verdict": "reject", "reason": "not to imitate: colloquial exclamation, needs context"}
+{"id": "8s:be072ae", "verdict": "ok", "en": ["There are sixteen countries competing.", "There are sixteen countries that compete.", "There are sixteen countries that are competing."]}
+{"id": "8s:8846896", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1017bac6-1052ab41", "verdict": "ok", "en": ["Erik did not have to wait long.", "Erik did not need to wait long.", "Erik did not have to wait for long."]}
+{"id": "8s:030504c", "verdict": "ok", "en": ["It happened in several places.", "It happened at several places."]}
+{"id": "8s:033f30c", "verdict": "ok", "en": ["The police officers are investigating what happened.", "The police officers investigate what happened.", "The police officers are examining what happened."]}
+{"id": "8s:0363f06", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0385056", "verdict": "reject", "reason": "grammar: supine without har"}
+{"id": "lb:1519747d-15f20a09", "verdict": "reject", "reason": "grammar: masculine adjective form in -e"}
+{"id": "lb:155f6725-150be6ef", "verdict": "ok", "en": ["Marko and Lukas followed.", "Marko and Lukas followed behind.", "Marko and Lukas came after."]}
+{"id": "lb:2a3840e6-2aac267d", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:064e74c", "verdict": "ok", "en": ["Several municipalities have decided that.", "Several municipalities have decided this."]}
+{"id": "lb:2af95851-2aa0f52d", "verdict": "ok", "en": ["It was Filippa who chose.", "It was Filippa that chose."]}
+{"id": "8s:06b0f7e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06c52ee", "verdict": "ok", "en": ["She has needed a lot of care.", "She has needed much care."]}
+{"id": "lb:32854ec8f-325c5fe41", "verdict": "ok", "en": ["It has not happened yet.", "That has not happened yet."]}
+{"id": "8s:06f8ad6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06ff2b9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:328ee89c5-327850ae5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:329936c48-32124efa6", "verdict": "ok", "en": ["Swedish police officers have noticed that.", "Swedish police officers have noticed this.", "Swedish police have noticed that."]}
+{"id": "8s:0a44fbe", "verdict": "ok", "en": ["He tried to run from the place.", "He tried to run away from the place.", "He tried to run from the scene."]}
+{"id": "lb:32b317651-32fcd5c72", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32b6b83bd-3255996a2", "verdict": "ok", "en": ["It is not decided yet.", "It has not been decided yet.", "That is not decided yet."]}
+{"id": "lb:32b782d74-32f75de71", "verdict": "ok", "en": ["Many have applied to the programme.", "Many people have applied to the programme.", "Many have applied for the course."]}
+{"id": "8s:0aa9dee", "verdict": "ok", "en": ["They tried to save the man's life."]}
+{"id": "lb:32c0371ea-32d77bd32", "verdict": "ok", "en": ["The police have examined his apartment.", "The police have searched his apartment.", "The police have examined his flat."]}
+{"id": "8s:0aaf2ad", "verdict": "ok", "en": ["They have gone to hospital.", "They have gone to the hospital.", "They have gone to a hospital."]}
+{"id": "lb:32c81144b-32affe679", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0ae2d3c", "verdict": "ok", "en": ["I did not think so much.", "I did not think that much."]}
+{"id": "lb:32cdcf7af-32777e1bc", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0af5450", "verdict": "ok", "en": ["They forgot their own language."]}

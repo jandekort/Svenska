@@ -128,3 +128,82 @@
 {"id": "8s:72e5068", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:7bea089", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:7e07e73", "verdict": "ok", "en": ["Light is important for people.", "Light is important to people.", "Light is important for humans."]}
+{"id": "8s:03afba0", "verdict": "ok", "en": ["Do you follow many sports?"]}
+{"id": "lb:32d1a7e90-3293ac09c", "verdict": "ok", "en": ["There were too few politicians who voted.", "Too few politicians voted."]}
+{"id": "8s:032cef8", "verdict": "ok", "en": ["Summer has many sounds.", "The summer has many sounds."]}
+{"id": "lb:b1904b9b4-b18ac2aba", "verdict": "ok", "en": ["I showed Mom the note.", "I showed Mum the note.", "I showed the note to Mom."]}
+{"id": "lb:8a52f788e-8a741a785", "verdict": "ok", "en": ["Those who build houses should think about the environment and nature.", "Those who build houses must think about the environment and nature."]}
+{"id": "lb:8a5fb321b-8aca2177e", "verdict": "ok", "en": ["You only need to show your ID.", "You only need to show your identification.", "You just need to show your ID."]}
+{"id": "8s:0a1baf8", "verdict": "ok", "en": ["Many politicians are there."]}
+{"id": "lb:8a30017fe-8a352e9ed", "verdict": "ok", "en": ["Eva is a little afraid of the future.", "Eva is a bit afraid of the future.", "Eva is a little scared of the future."]}
+{"id": "lb:2a1c8b78-2a70261c", "verdict": "ok", "en": ["They have to wait until Martin comes home.", "They must wait until Martin comes home."]}
+{"id": "8s:c46562b", "verdict": "reject", "reason": "needs context: unclear 'they'"}
+{"id": "lb:2a597463-2ae822b7", "verdict": "ok", "en": ["Mom is not much for poems.", "Mum is not much for poems.", "Mom is not that into poems."]}
+{"id": "lb:2a2c91bc-2a728aec", "verdict": "reject", "reason": "needs context; colloquial 'gröna tavlan' without article"}
+{"id": "lb:2a6f9d2f-2a33006e", "verdict": "ok", "en": ["She has to stay here until it gets dark.", "She must stay here until it gets dark.", "She has to stay here until it becomes dark."]}
+{"id": "8s:7e16f24", "verdict": "ok", "en": ["Unicef collects money to help people.", "Unicef raises money to help people.", "Unicef is collecting money to help people."]}
+{"id": "8s:7e4b6de", "verdict": "ok", "en": ["They have recently become mothers.", "They have recently become moms."]}
+{"id": "lb:32786fcaf-32da9768b", "verdict": "reject", "reason": "specific news event or person; crude"}
+{"id": "lb:32012a6d3-32a2df328", "verdict": "ok", "en": ["She writes her poems in Russian first."]}
+{"id": "8s:7b9aa01", "verdict": "ok", "en": ["The situation is serious."]}
+{"id": "lb:8a71afeb5-8ada1866b", "verdict": "ok", "en": ["You can only get student aid for a certain time.", "You can only get student aid for a certain period."]}
+{"id": "lb:8a8d6d71f-8a85023f4", "verdict": "ok", "en": ["It is about how the country manages its economy.", "It is about how the country handles its economy."]}
+{"id": "lb:3220ead8e-320036c7a", "verdict": "ok", "en": ["She has worked there and received far too low a salary.", "She has worked there and got far too low a salary.", "She has worked there and received much too low a salary."]}
+{"id": "lb:8abf49aec-8a619b388", "verdict": "reject", "reason": "needs context: 'också utanför'"}
+{"id": "lb:100ec184-10b0aa66", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:4cc818e", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:2a83a089-2ab9e3e3", "verdict": "ok", "en": ["Mom reads all the notes from the teacher.", "Mum reads all the notes from the teacher.", "Mom is reading all the notes from the teacher."]}
+{"id": "lb:32ab157ad-32f25553d", "verdict": "reject", "reason": "needs context: 'inte heller'"}
+{"id": "lb:2ad2e0a5-2ad538c5", "verdict": "ok", "en": ["It is still quite light outside.", "It is still fairly light outside.", "It is still pretty light outside."]}
+{"id": "8s:cc61737", "verdict": "ok", "en": ["The idea of the programme is to collect money.", "The idea of the program is to collect money.", "The idea of the program is to raise money."]}
+{"id": "8s:c4de1db", "verdict": "ok", "en": ["MMA is a very tough sport."]}
+{"id": "8s:96f4e31", "verdict": "ok", "en": ["She had recently been ill.", "She had recently been sick."]}
+{"id": "8s:16f6531", "verdict": "ok", "en": ["They say ugly things to us.", "They say nasty things to us."]}
+{"id": "8s:f927362", "verdict": "reject", "reason": "Swedish not to imitate: 'gjort brott'"}
+{"id": "lb:b14816048-b15f3cc31", "verdict": "ok", "en": ["Can't you show us some tricks?", "Can you not show us some tricks?"]}
+{"id": "8s:13f64d8", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:f0a36e5", "verdict": "reject", "reason": "needs context: sports jargon"}
+{"id": "lb:32150233f-32ecac531", "verdict": "reject", "reason": "needs context: 'på så sätt'"}
+{"id": "lb:8a661aa7e-8a080a9ee", "verdict": "ok", "en": ["The Riksdag must make sure that the government does its job.", "The parliament must make sure that the government does its job.", "The Riksdag shall make sure that the government does its work."]}
+{"id": "8s:f02801a", "verdict": "ok", "en": ["The price was far too low.", "The price was much too low.", "The price was way too low."]}
+{"id": "lb:10207288-1025d3ae", "verdict": "ok", "en": ["A sound comes from me.", "There comes a sound from me."]}
+{"id": "8s:cc88840", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:2a783502-2a1827a8", "verdict": "ok", "en": ["He wonders what it says on Maja's note.", "He wonders what is written on Maja's note."]}
+{"id": "8s:4c35d00", "verdict": "ok", "en": ["It is good for the environment.", "That is good for the environment."]}
+{"id": "8s:4ce7877", "verdict": "ok", "en": ["Several politicians have quit.", "Several politicians have stopped."]}
+{"id": "8s:4c3b79b", "verdict": "ok", "en": ["Thousands of people left Gambia.", "Thousands of people left the Gambia."]}
+{"id": "8s:7b1b775", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:1077327e-100a9acd", "verdict": "ok", "en": ["I cannot get a sound out.", "I cannot make a sound."]}
+{"id": "lb:2a1261b0-2a3d0cbf", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7e2e3a9", "verdict": "ok", "en": ["Politicians usually give speeches.", "Politicians usually hold speeches.", "Politicians tend to give speeches."]}
+{"id": "lb:32c7d3171-32f6553f3", "verdict": "reject", "reason": "unsuitable: death/violence"}
+{"id": "lb:32cbe42d1-32c47913d", "verdict": "ok", "en": ["Thousands of people have left their homes."]}
+{"id": "lb:32def8c00-32e8242ca", "verdict": "reject", "reason": "unsuitable: death/violence"}
+{"id": "lb:b1b177aa2-b1663fe32", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:96181b3", "verdict": "ok", "en": ["Several politicians got angry.", "Several politicians became angry."]}
+{"id": "lb:b1f664826-b1be45d91", "verdict": "ok", "en": ["How fun it was here yesterday.", "What fun it was here yesterday."]}
+{"id": "lb:158e8358-1530b28f", "verdict": "ok", "en": ["Everyone said that Hugo's mother was dead.", "Everybody said that Hugo's mother was dead."]}
+{"id": "lb:2a540f7d-2a98cb79", "verdict": "reject", "reason": "needs context: answer to unseen question"}
+{"id": "8s:a49c3e2", "verdict": "ok", "en": ["Many politicians agree."]}
+{"id": "lb:3207ba666-320326d9e", "verdict": "reject", "reason": "specific news event or person; political"}
+{"id": "8s:be2b998", "verdict": "ok", "en": ["Now he is a politician."]}
+{"id": "lb:8a022ad96-8ac02d21e", "verdict": "ok", "en": ["The government has submitted the plan to Sweden's parliament.", "The government has handed the plan to Sweden's parliament.", "The government has submitted the plan to the Swedish parliament."]}
+{"id": "lb:b149119c4-b1f754f57", "verdict": "reject", "reason": "Swedish not to imitate: colloquial 'dan', mild oath"}
+{"id": "8s:c419a38", "verdict": "ok", "en": ["How do I become a politician?"]}
+{"id": "lb:b14980fa2-b13175592", "verdict": "reject", "reason": "unsuitable: death/violence; odd comma"}
+{"id": "8s:c47a6e8", "verdict": "reject", "reason": "needs context: 'var med'"}
+{"id": "lb:b17a3e24d-b13fcd596", "verdict": "reject", "reason": "unsuitable: death/violence"}
+{"id": "8s:c486d08", "verdict": "reject", "reason": "needs context: 'så'"}
+{"id": "lb:b1ad2535b-b13b0c455", "verdict": "ok", "en": ["Do you think that the dead can speak?", "Do you believe that the dead can speak?", "Do you think that the dead can talk?"]}
+{"id": "lb:2a1c7da6-2ad23f77", "verdict": "ok", "en": ["He wakes up because he hears strange sounds.", "He wakes up from hearing strange sounds."]}
+{"id": "8s:cc33e3a", "verdict": "ok", "en": ["More and more politicians are quitting.", "More and more politicians quit."]}
+{"id": "lb:2a400176-2a25f066", "verdict": "ok", "en": ["Suddenly Love understands what kind of sound it is.", "Suddenly Love understands what sort of sound it is."]}
+{"id": "lb:32c64bb7d-320abbd82", "verdict": "reject", "reason": "grammar: passive; unsuitable: death/violence"}
+{"id": "lb:32ca0263d-328334f8a", "verdict": "reject", "reason": "unsuitable: death/violence"}
+{"id": "lb:32cbcfd21-325509244", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:32cfc8ea6-32ee1fa67", "verdict": "reject", "reason": "needs context: unclear 'they'"}
+{"id": "lb:32e472c8e-32a1b90a1", "verdict": "ok", "en": ["They left the hotel after eleven o'clock in the evening.", "They left the hotel after eleven in the evening."]}
+{"id": "lb:b15670563-b18405cab", "verdict": "ok", "en": ["We left him by the stone and went in.", "We left him at the stone and went inside."]}
+{"id": "lb:b1714decb-b1f77efe5", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b17645d66-b110259aa", "verdict": "reject", "reason": "needs context: answer to unseen question"}
+{"id": "lb:b1fbba9b1-b1ffe5d43", "verdict": "ok", "en": ["No one can believe that we bathed him yesterday.", "Nobody can believe that we bathed him yesterday."]}

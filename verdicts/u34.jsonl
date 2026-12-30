@@ -128,3 +128,72 @@
 {"id": "8s:16cfc65", "verdict": "ok", "en": ["People celebrated all over the country.", "People celebrated across the whole country."]}
 {"id": "lb:10caef0e-10425c6f", "verdict": "ok", "en": ["I look down at my clothes.", "I am looking down at my clothes."]}
 {"id": "8s:3e1b8ba", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:2a5b5952-2a79614c", "verdict": "ok", "en": ["It is a warm day."]}
+{"id": "8s:03f8419", "verdict": "ok", "en": ["Things do not work as usual.", "Things are not working as usual."]}
+{"id": "8s:7b9664e", "verdict": "ok", "en": ["Several shops have had to close.", "Several stores have had to close."]}
+{"id": "8s:0a46889", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:72b797b", "verdict": "ok", "en": ["After next season she quits.", "After next season she is quitting.", "She quits after next season."]}
+{"id": "8s:16ed328", "verdict": "ok", "en": ["Sweden got a fantastic start.", "Sweden got off to a fantastic start."]}
+{"id": "8s:13e91bb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db634b6", "verdict": "ok", "en": ["Every Christmas all cities usually have markets.", "Every Christmas all towns usually have markets."]}
+{"id": "lb:b167ca70f-b11ac623b", "verdict": "ok", "en": ["My new school is awful.", "My new school is terrible.", "My new school is horrible."]}
+{"id": "lb:8a87427c0-8ab32e4be", "verdict": "ok", "en": ["It is warm and nice.", "It is warm and lovely."]}
+{"id": "8s:85be040", "verdict": "ok", "en": ["Now a new season begins.", "Now a new season is beginning.", "Now a new season starts."]}
+{"id": "8s:4c92501", "verdict": "ok", "en": ["Sweden got a good start.", "Sweden got off to a good start."]}
+{"id": "lb:10af5dce-105b01fd", "verdict": "ok", "en": ["It went so well last time.", "It went so well last time, after all."]}
+{"id": "lb:b12fd62ee-b1a0a6504", "verdict": "ok", "en": ["After an hour or so a doctor came and said the same thing.", "After about an hour a doctor came and said the same thing."]}
+{"id": "lb:2ac9169f-2a423cd4", "verdict": "ok", "en": ["It was the poem that was her homework."]}
+{"id": "8s:dbe2d4e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dba419f", "verdict": "ok", "en": ["There is a sale.", "It is a sale.", "There is a sale on."]}
+{"id": "8s:0a797fd", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "8s:06245e8", "verdict": "ok", "en": ["There are people who collect stamps."]}
+{"id": "8s:c4e406e", "verdict": "ok", "en": ["Komvux is a school with many different subjects."]}
+{"id": "8s:ccfa198", "verdict": "ok", "en": ["He becomes the chairman of the municipality.", "He becomes the municipality's chairman.", "He will be the chairman of the municipality."]}
+{"id": "8s:03862b1", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "lb:b12b39379-b15418a40", "verdict": "ok", "en": ["Now they are different.", "They are different now."]}
+{"id": "lb:3248e9c91-32d129de2", "verdict": "reject", "reason": "unsuitable: political, celebrating a death"}
+{"id": "8s:db24672", "verdict": "ok", "en": ["The food is important at Midsummer."]}
+{"id": "lb:b1aa87faa-b1e27abbb", "verdict": "ok", "en": ["I am an awful person.", "I am a terrible person.", "I am a horrible person."]}
+{"id": "8s:0a76310", "verdict": "ok", "en": ["It was so warm!", "It was so warm, after all!", "It was so hot!"]}
+{"id": "8s:882413c", "verdict": "ok", "en": ["Sweden got a bad start.", "Sweden got off to a bad start."]}
+{"id": "lb:32db9af4b-3260be1f0", "verdict": "ok", "en": ["Many of the students quit before they have finished the course.", "Many of the pupils quit before they have finished the course."]}
+{"id": "8s:f39a2c4", "verdict": "ok", "en": ["Some get medicines from their doctor.", "Some people get medicines from their doctor."]}
+{"id": "8s:c4957ee", "verdict": "ok", "en": ["The children will also get free help with their homework.", "The children will also get free help with the homework."]}
+{"id": "8s:3e0d8eb", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "8s:f9f1828", "verdict": "ok", "en": ["They have a sale.", "They are having a sale."]}
+{"id": "8s:0a31322", "verdict": "ok", "en": ["They investigate how much shops sell.", "They are investigating how much shops sell.", "They are examining how much stores sell."]}
+{"id": "8s:96ba241", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "8s:06aed82", "verdict": "ok", "en": ["Special stamps can be worth a lot of money.", "Special stamps can be worth much money."]}
+{"id": "8s:f904ed5", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "8s:be1570c", "verdict": "ok", "en": ["He does not want to continue to be chairman.", "He does not want to continue being chairman."]}
+{"id": "8s:c4b979d", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "lb:b1b98917d-b18281a25", "verdict": "ok", "en": ["Everything was suddenly different.", "Suddenly everything was different."]}
+{"id": "8s:855c5fd", "verdict": "ok", "en": ["Swedes should be extra careful.", "Swedes are to be extra careful."]}
+{"id": "lb:8a46cf5a7-8a8d1b6c4", "verdict": "ok", "en": ["They celebrate many children's birthdays at the same time.", "They are celebrating many children's birthdays at the same time."]}
+{"id": "lb:8a2a548ca-8a6dc6b08", "verdict": "ok", "en": ["We are Swedish and celebrate Midsummer and all that.", "We are Swedish and celebrate Midsummer and all such things."]}
+{"id": "8s:c4957f2", "verdict": "ok", "en": ["It was an awful time.", "It was a terrible time.", "It was a horrible time."]}
+{"id": "lb:10101591-10c72ab9", "verdict": "ok", "en": ["I get all warm inside.", "I become all warm inside.", "I get completely warm inside."]}
+{"id": "8s:0ae904d", "verdict": "ok", "en": ["The students get grades after every course.", "The pupils get grades after every course.", "The students get grades after each course."]}
+{"id": "8s:068f360", "verdict": "ok", "en": ["Workers worked on building the house.", "Workers were working on building the house."]}
+{"id": "8s:cc346d4", "verdict": "ok", "en": ["The fourth came to the USA as a child.", "The fourth one came to the USA as a child."]}
+{"id": "8s:1356df1", "verdict": "reject", "reason": "specific news person or event"}
+{"id": "lb:10f078cc-10dc2877", "verdict": "ok", "en": ["It was simply too warm.", "It was quite simply too warm.", "It was simply too hot."]}
+{"id": "lb:2a19bff0-2aaaed91", "verdict": "ok", "en": ["He does not know how it works."]}
+{"id": "8s:4c203c9", "verdict": "ok", "en": ["The party was at Grand Hotel.", "The party was at the Grand Hotel."]}
+{"id": "lb:2a26ee65-2a448d10", "verdict": "ok", "en": ["Shall we have a party?", "Are we going to have a party?", "Should we have a party?"]}
+{"id": "8s:4c61b09", "verdict": "ok", "en": ["It became a big party.", "It turned into a big party.", "There was a big party."]}
+{"id": "8s:4c8070d", "verdict": "ok", "en": ["Many want to buy old clothes.", "Many people want to buy old clothes."]}
+{"id": "8s:7b7cc97", "verdict": "ok", "en": ["No one is to arrange any parties.", "Nobody is to arrange any parties.", "No one should organise any parties."]}
+{"id": "8s:7b92302", "verdict": "ok", "en": ["She had almost no clothes.", "She had hardly any clothes."]}
+{"id": "lb:3271d2418-3247490d8", "verdict": "ok", "en": ["Their clothes are dark."]}
+{"id": "8s:7bb725f", "verdict": "ok", "en": ["They can stop working.", "They may stop working."]}
+{"id": "lb:8a21897db-8ab8c989d", "verdict": "ok", "en": ["They work just as well.", "They work equally well."]}
+{"id": "8s:7bd6292", "verdict": "ok", "en": ["Some have worked well.", "Some of it has worked well."]}
+{"id": "8s:7e141ac", "verdict": "ok", "en": ["The food is important at the party."]}
+{"id": "lb:8a56e5759-8aa944978", "verdict": "ok", "en": ["It has worked well."]}
+{"id": "8s:7e5f4bd", "verdict": "ok", "en": ["Many want to buy such clothes.", "Many people want to buy such clothes.", "Many want to buy clothes like that."]}
+{"id": "lb:8ad0f132f-8ab07aa23", "verdict": "ok", "en": ["We shall celebrate that.", "We are going to celebrate that.", "We should celebrate that."]}
+{"id": "8s:7e67918", "verdict": "ok", "en": ["It was a big party."]}
+{"id": "8s:7e7c854", "verdict": "ok", "en": ["The election last year worked badly.", "The election last year worked poorly."]}
+{"id": "8s:7e8cab9", "verdict": "reject", "reason": "Swedish not to imitate: 'Där är' for existence; needs context"}
+{"id": "8s:7e971e0", "verdict": "reject", "reason": "needs context"}

@@ -128,3 +128,88 @@
 {"id": "8s:880a7b2", "verdict": "ok", "en": ["The government allows different political parties.", "The government permits different political parties."]}
 {"id": "lb:32c6923df-32f54a4e1", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:880d40d", "verdict": "ok", "en": ["Now the UN is going to investigate the matter.", "Now the UN will investigate the matter."]}
+{"id": "8s:46a8120", "verdict": "ok", "en": ["Both parties want to form a government.", "Both the parties want to form a government."]}
+{"id": "8s:0666c27", "verdict": "ok", "en": ["They are worth a lot of money.", "They are worth much money."]}
+{"id": "8s:03315d7", "verdict": "ok", "en": ["Not all the tests are ready yet.", "All the tests are not ready yet.", "Not all the samples are ready yet."]}
+{"id": "lb:10f67d2f-1057ad01", "verdict": "reject", "reason": "Swedish error or not to imitate: colloquial 'dom', needs context"}
+{"id": "8s:c47d19c", "verdict": "ok", "en": ["They have questions about the grades."]}
+{"id": "lb:2a4a10b7-2ad9356f", "verdict": "ok", "en": ["Alva raises her voice a little.", "Alva raises her voice a bit."]}
+{"id": "8s:969e78f", "verdict": "ok", "en": ["The fire is difficult to put out.", "The fire is hard to put out.", "The fire is difficult to extinguish."]}
+{"id": "8s:967ed11", "verdict": "ok", "en": ["The Swedes said no to the euro."]}
+{"id": "lb:b19345290-b1036fbb9", "verdict": "reject", "reason": "Swedish error or not to imitate: poetic word order"}
+{"id": "8s:065e407", "verdict": "ok", "en": ["They do not want to have lessons at home.", "They do not want lessons at home."]}
+{"id": "lb:8a8b7da27-8aae28fcb", "verdict": "ok", "en": ["Some people look for help and information on the internet.", "Some look for help and information on the internet.", "Some people are looking for help and information on the internet."]}
+{"id": "8s:06860de", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8a5227fe1-8a0f900ca", "verdict": "ok", "en": ["It is free to see their performances.", "It is free to see their shows."]}
+{"id": "8s:4c73716", "verdict": "reject", "reason": "political campaigning"}
+{"id": "8s:c412ff5", "verdict": "ok", "en": ["What is Folkpartiet doing for the environment?", "What does Folkpartiet do for the environment?"]}
+{"id": "8s:7be8071", "verdict": "ok", "en": ["The artist has a proposal.", "The artist has a suggestion."]}
+{"id": "8s:0a3ee0c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32a990165-32e91d0a6", "verdict": "ok", "en": ["None of the players showed any good form."]}
+{"id": "lb:8a10f6828-8afedf6e6", "verdict": "ok", "en": ["It is also fine to use both surnames.", "It is also fine to use both last names.", "It also works well to use both surnames."]}
+{"id": "8s:1626498", "verdict": "reject", "reason": "fragment or malformed"}
+{"id": "lb:b1e8019a9-b160db498", "verdict": "ok", "en": ["Jonathan and some other guys from Majsan's class are standing there.", "There stand Jonathan and some other guys from Majsan's class.", "Jonathan and some other boys from Majsan's class are standing there."]}
+{"id": "8s:03782eb", "verdict": "ok", "en": ["France has large debts.", "France has big debts."]}
+{"id": "8s:1696aee", "verdict": "reject", "reason": "fragment or malformed"}
+{"id": "8s:f0fee49", "verdict": "ok", "en": ["The priest also loses his job.", "The priest also loses her job.", "The priest is also losing his job."]}
+{"id": "lb:15f170cc-15fb4a73", "verdict": "ok", "en": ["It was as if he did not have the energy to explain.", "It was as if he did not have the strength to explain."]}
+{"id": "lb:b11a26c68-b1b4e069e", "verdict": "ok", "en": ["I will gladly come here and give you lessons.", "I am happy to come here and give you lessons."]}
+{"id": "lb:8afede9c9-8a0cfa6fc", "verdict": "ok", "en": ["You can also get information on your mobile phone.", "You can also get information to your mobile phone.", "You can also get information on your cell phone."]}
+{"id": "lb:8a96c6e0d-8a3ae27af", "verdict": "ok", "en": ["It is free.", "It is free of charge."]}
+{"id": "lb:8a8fddc22-8ae51a72d", "verdict": "ok", "en": ["When you are finished, you get grades.", "When you are done, you get grades.", "When you are finished, you get a grade."]}
+{"id": "8s:4c7c182", "verdict": "ok", "en": ["The government wants to raise many taxes.", "The government wants to increase many taxes."]}
+{"id": "8s:c414ccb", "verdict": "ok", "en": ["Folkpartiet also wants to change the law."]}
+{"id": "8s:7efcc41", "verdict": "ok", "en": ["The artist Claude Monet has made it.", "The artist Claude Monet made it."]}
+{"id": "lb:8ad43a84b-8a0a35328", "verdict": "ok", "en": ["Every party has a political programme.", "Each party has a political programme.", "Every party has a political program."]}
+{"id": "8s:16c2775", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:16bca39", "verdict": "ok", "en": ["The queues for healthcare are long today.", "The waiting lists for healthcare are long today."]}
+{"id": "8s:06edbfd", "verdict": "ok", "en": ["He gets to form a new government.", "He may form a new government.", "He is allowed to form a new government."]}
+{"id": "8s:f9f1277", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "lb:8a2f34888-8a5f2284d", "verdict": "ok", "en": ["If the parents have different surnames, different rules apply.", "If the parents have different last names, different rules apply."]}
+{"id": "lb:8ae440685-8a485822f", "verdict": "ok", "en": ["All companies that want to work with nuclear power need a permit.", "All companies that want to work with nuclear power need permission."]}
+{"id": "8s:f9147c4", "verdict": "ok", "en": ["The rich municipalities are going to pay.", "The rich municipalities will pay.", "The rich municipalities shall pay."]}
+{"id": "8s:061d570", "verdict": "ok", "en": ["The white moose are not sick.", "The white elk are not sick.", "The white moose are not ill."]}
+{"id": "lb:b14aa84c9-b15f6f13e", "verdict": "ok", "en": ["So you are the nice girl with the horses?", "You are the nice girl with the horses, then?"]}
+{"id": "8s:133f5bb", "verdict": "ok", "en": ["The police officers are now investigating both crimes.", "The police officers are now investigating the two crimes.", "The police are now investigating both crimes."]}
+{"id": "8s:dbdb0c5", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0af8364", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:3e430a0", "verdict": "ok", "en": ["The Danish parliament is going to vote on the proposal.", "The Danish parliament will vote on the proposal."]}
+{"id": "8s:ccb4e50", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:db49378", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:f35a9ed", "verdict": "ok", "en": ["Folkpartiet did not answer the other questions.", "Folkpartiet did not reply to the other questions."]}
+{"id": "8s:06466d6", "verdict": "ok", "en": ["The political parties have come with their own proposals.", "The political parties have presented their own proposals.", "The political parties have come up with their own proposals."]}
+{"id": "8s:475ecdf", "verdict": "ok", "en": ["The Danish government wants to reduce crime among young people.", "The Danish government wants to reduce the crimes among young people."]}
+{"id": "8s:4c6cebb", "verdict": "ok", "en": ["Do you recognise the leaders of the political parties?", "Do you recognize the leaders of the political parties?"]}
+{"id": "8s:7b63d9e", "verdict": "ok", "en": ["He has a question for the political parties."]}
+{"id": "8s:cc26665", "verdict": "reject", "reason": "Swedish error or not to imitate: 'som undersöka'"}
+{"id": "8s:0ad2f9c", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:4cd0092", "verdict": "ok", "en": ["Here you can read what the political parties answer.", "Here you can read what the political parties reply."]}
+{"id": "8s:963eb83", "verdict": "reject", "reason": "news crime event; 'en man och kvinna' not to imitate"}
+{"id": "8s:c40a3a5", "verdict": "ok", "en": ["They wonder what the different parties think about the grades.", "They wonder what the different parties think of the grades.", "They are wondering what the different parties think about the grades."]}
+{"id": "8s:c47ec40", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db72c6e", "verdict": "reject", "reason": "needs context; dropped 'har'"}
+{"id": "8s:f313661", "verdict": "reject", "reason": "Swedish error or not to imitate: missing 'om'"}
+{"id": "8s:f39a8b4", "verdict": "ok", "en": ["The French artist Claude Monet painted many beautiful paintings.", "The French artist Claude Monet painted many beautiful pictures."]}
+{"id": "8s:03f12f9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0618091", "verdict": "reject", "reason": "specific news person or organisation"}
+{"id": "8s:0635589", "verdict": "ok", "en": ["The Danish boat gets help to come in to land.", "The Danish boat gets help to get to shore.", "The Danish boat is getting help to come in to land."]}
+{"id": "8s:0a03c21", "verdict": "ok", "en": ["Many people get worried when they hear about the long queues.", "Many get worried when they hear about the long queues.", "Many people become worried when they hear about the long queues."]}
+{"id": "8s:960883a", "verdict": "reject", "reason": "needs context; crime news"}
+{"id": "8s:9697849", "verdict": "reject", "reason": "Swedish error or not to imitate: doubtful agreement 'någon ... arga'"}
+{"id": "8s:f3c3eeb", "verdict": "ok", "en": ["The new government will not remove nuclear power right away.", "The new government is not going to remove nuclear power immediately.", "The new government will not get rid of nuclear power right away."]}
+{"id": "8s:033f344", "verdict": "ok", "en": ["The Swedish team came sixth.", "The Swedish team finished sixth."]}
+{"id": "8s:06051f5", "verdict": "ok", "en": ["The new rules are important."]}
+{"id": "8s:06c73aa", "verdict": "ok", "en": ["The nice watch was gone.", "The fine watch was gone.", "The nice clock was gone."]}
+{"id": "lb:328b53030-329cce940", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a3318c", "verdict": "ok", "en": ["She plays the poor girl.", "She is playing the poor girl."]}
+{"id": "lb:b14c4fe9b-b147ebd9b", "verdict": "ok", "en": ["We saw the great oceans.", "We saw the big seas.", "We saw the big oceans."]}
+{"id": "lb:10a662fb-109fed41", "verdict": "ok", "en": ["Erik looked at the little guy.", "Erik looked at the little boy."]}
+{"id": "8s:06f6255", "verdict": "ok", "en": ["They are now investigating several crimes.", "They now investigate several crimes."]}
+{"id": "lb:b1783a448-b128650e7", "verdict": "ok", "en": ["I went up to the horse.", "I walked up to the horse."]}
+{"id": "lb:b1c15e379-b11be55fe", "verdict": "ok", "en": ["How is your horse, Majsan?", "How is your horse doing, Majsan?"]}
+{"id": "lb:10262971-103b622b", "verdict": "reject", "reason": "fragment or malformed: truncated"}
+{"id": "lb:102e87f0-1076d439", "verdict": "reject", "reason": "Swedish error or not to imitate: subjectless colloquial"}
+{"id": "lb:1059fb04-1062aa04", "verdict": "ok", "en": ["His dad buys and sells horses.", "His father buys and sells horses."]}
+{"id": "lb:10614fa6-10ae0c6a", "verdict": "ok", "en": ["We are standing and looking at the horses.", "We stand and look at the horses.", "We are standing looking at the horses."]}
+{"id": "lb:10bfacc8-102014e0", "verdict": "ok", "en": ["Is it the horse that it is about?", "Is it the horse this is about?", "Is this about the horse?"]}
+{"id": "lb:3214b5d2c-32aadda4f", "verdict": "ok", "en": ["You should not keep horses alone.", "One should not keep horses alone.", "Horses should not be kept alone."]}

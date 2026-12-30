@@ -148,3 +148,88 @@
 {"id": "8s:7b5f727", "verdict": "ok", "en": ["We have no limit for age.", "We have no age limit."]}
 {"id": "lb:2afa480d-2a4a6317", "verdict": "ok", "en": ["The heart is pounding.", "My heart is pounding.", "The heart pounds."]}
 {"id": "8s:7b702bc", "verdict": "ok", "en": ["Many are on holiday and relax.", "Many people are on vacation and relax.", "Many are on holiday and are relaxing."]}
+{"id": "8s:037afd5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:130333f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06e32bb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a7406daf-8addc2721", "verdict": "ok", "en": ["It becomes expensive and is often complicated.", "It gets expensive and is often complicated."]}
+{"id": "lb:8a8b28979-8ab503afe", "verdict": "reject", "reason": "odd Swedish, not to imitate"}
+{"id": "lb:10e01c7e-10986230", "verdict": "ok", "en": ["He used to tease as soon as he got the chance.", "He used to tease as soon as he got the opportunity."]}
+{"id": "8s:4cb611e", "verdict": "ok", "en": ["On Buddha's birthday, many people visit temples."]}
+{"id": "lb:320b283fd-32c5cd54a", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:1691043", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:b11602ce1-b14d515ca", "verdict": "ok", "en": ["The only thing that interests me is Malte."]}
+{"id": "8s:460619a", "verdict": "ok", "en": ["Many tunnels and passages are very narrow.", "Many tunnels and passages are very cramped."]}
+{"id": "lb:323c743ff-32ca31c2a", "verdict": "ok", "en": ["Those who cheat think that the rules for tax are complicated.", "The ones who cheat think that the rules for tax are complicated."]}
+{"id": "lb:8aef0dee4-8a763074b", "verdict": "ok", "en": ["There is juice with sugar and juice without sugar."]}
+{"id": "lb:15afbc85-15901bdb", "verdict": "ok", "en": ["They waited for the next opportunity.", "They waited for the next chance."]}
+{"id": "8s:3e0361f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7eb5351", "verdict": "ok", "en": ["The drivers and the companies still do not agree.", "The drivers and the companies are still not in agreement."]}
+{"id": "lb:3262c97f5-32e775e24", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:85e71d1", "verdict": "ok", "en": ["Afterwards they were congratulated by several people."]}
+{"id": "lb:b142e85eb-b19f12cb8", "verdict": "ok", "en": ["The girls around look at me with interest.", "The girls around are looking at me with interest."]}
+{"id": "lb:329a14856-32fbc55e6", "verdict": "reject", "reason": "sensitive topic, dated news claim"}
+{"id": "8s:72aa587", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:13b61cb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:326f4490d-326c56607", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:a449b64", "verdict": "ok", "en": ["Suddenly a wall collapsed at the temple.", "Suddenly a wall by the temple collapsed."]}
+{"id": "lb:8a5ef86f6-8a81da3a5", "verdict": "reject", "reason": "unsuitable: sexual content"}
+{"id": "8s:7ef3a75", "verdict": "ok", "en": ["He is one of the drivers who are striking.", "He is one of the drivers who are on strike."]}
+{"id": "lb:32cce1e08-320d522be", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:0a4105f", "verdict": "ok", "en": ["The runners who were leading the race ran the wrong way.", "The runners who led the race ran the wrong way."]}
+{"id": "lb:32ac71b1c-320cb1daf", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a709ec9b-8aa609cf5", "verdict": "ok", "en": ["He wants young people to go by bus, tram and train.", "He wants young people to take the bus, tram and train."]}
+{"id": "lb:b19c5ab8d-b187b0cf6", "verdict": "ok", "en": ["I can only congratulate.", "I can only say congratulations."]}
+{"id": "lb:b19cfef59-b15331f5e", "verdict": "ok", "en": ["The only thing that interests her is Ludde."]}
+{"id": "8s:0321285", "verdict": "ok", "en": ["He has worked as a performer, actor and director.", "He has worked as an artist, actor and director."]}
+{"id": "lb:8a9530b20-8abaa1e59", "verdict": "reject", "reason": "political campaigning"}
+{"id": "8s:f97f77f", "verdict": "ok", "en": ["The record for January is just over twelve degrees."]}
+{"id": "8s:7e0a07a", "verdict": "ok", "en": ["There the pupils sell grilled sandwiches, buns, juice and other things.", "There the students sell grilled sandwiches, buns, juice and other things."]}
+{"id": "lb:320918ed8-3206aa6f3", "verdict": "ok", "en": ["It is a good time for the government to hold an election.", "It is a good opportunity for the government to have an election."]}
+{"id": "8s:f925b26", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:b1af4fd66-b1235965d", "verdict": "reject", "reason": "colloquial spelling, not to imitate"}
+{"id": "8s:c4488f4", "verdict": "ok", "en": ["The boy who was burned had to go to hospital.", "The boy who got burned had to go to the hospital."]}
+{"id": "8s:f0302bf", "verdict": "ok", "en": ["Many buses, trams and flights stood still."]}
+{"id": "8s:962d1d7", "verdict": "ok", "en": ["They are really interested in Taylor Swift."]}
+{"id": "8s:88cbf4e", "verdict": "ok", "en": ["It is his age that saves him."]}
+{"id": "lb:8afffe587-8ab762c38", "verdict": "ok", "en": ["The youth leagues have also lost many members.", "The youth organisations have also lost many members."]}
+{"id": "lb:b1726684c-b1fc03ddc", "verdict": "ok", "en": ["Everything became so complicated.", "Everything got so complicated."]}
+{"id": "lb:b12518fa8-b1ac8f1cc", "verdict": "ok", "en": ["Why do you have a gun?", "Why do you have a pistol?"]}
+{"id": "8s:136094d", "verdict": "ok", "en": ["The experts did not think that January would be so warm.", "The experts did not believe that January would be so warm."]}
+{"id": "8s:7b9c1b3", "verdict": "ok", "en": ["A powerful storm has moved in over western India.", "A strong storm has moved in over western India."]}
+{"id": "lb:b1f278d32-b1949abfa", "verdict": "ok", "en": ["I will get more chances.", "I get more opportunities.", "I will get more opportunities."]}
+{"id": "8s:3ee5719", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "lb:2a1d2896-2a280597", "verdict": "ok", "en": ["We will have to try.", "We have to try."]}
+{"id": "8s:f3eeb91", "verdict": "ok", "en": ["The politicians got angry several times during the debate.", "The politicians became angry several times during the debate."]}
+{"id": "8s:f0b01c1", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0649048", "verdict": "ok", "en": ["There are many dangerous gangs of criminals there."]}
+{"id": "lb:32800f194-320d8cdba", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:13b2e7c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3248486f7-324b3edb9", "verdict": "ok", "en": ["It is criminals who are being interviewed.", "It is criminals who are interviewed."]}
+{"id": "8s:4c2f6c7", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4ce6105", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4cf86a1", "verdict": "ok", "en": ["The country of Mexico has many gangs of criminals.", "The country Mexico has many gangs of criminals."]}
+{"id": "8s:7e46469", "verdict": "ok", "en": ["There will be harsher punishments for criminals.", "There will be tougher punishments for criminals."]}
+{"id": "lb:b1b9ac465-b16200bfe", "verdict": "ok", "en": ["First I looked for the gun.", "First I looked for the pistol."]}
+{"id": "lb:b1e603afd-b10eda5eb", "verdict": "ok", "en": ["The gun was actually very nice-looking.", "The pistol was actually very good-looking."]}
+{"id": "lb:105012a8-10a747f4", "verdict": "ok", "en": ["The criminal must be caught.", "The criminal has to be caught."]}
+{"id": "8s:850c9b3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:852ddfe", "verdict": "ok", "en": ["Several police officers, an ambulance and the rescue service went there."]}
+{"id": "8s:8554979", "verdict": "ok", "en": ["The laws give harsher punishments for many criminals.", "The laws give tougher punishments for many criminals."]}
+{"id": "lb:321ef8dbe-32d4aa973", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "8s:8593c8c", "verdict": "ok", "en": ["The money came from a gang of criminals."]}
+{"id": "lb:3247e8f0e-32d05712f", "verdict": "ok", "en": ["It is the employer who must make sure that the tax is paid.", "It is the employer who has to make sure that the tax is paid."]}
+{"id": "8s:8839300", "verdict": "reject", "reason": "unsuitable: political, offensive claim"}
+{"id": "lb:3281a7455-32a7473ad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:9608049", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:9622630", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32c2d7bc7-32711169c", "verdict": "ok", "en": ["The companies that sell wine and spirits are big and powerful.", "The companies that sell wine and liquor are large and powerful."]}
+{"id": "8s:9689443", "verdict": "ok", "en": ["Several of the criminals are young people from Sweden."]}
+{"id": "8s:96f05d5", "verdict": "ok", "en": ["The Swedish people are very interested in news."]}
+{"id": "8s:a413119", "verdict": "ok", "en": ["Several other clubs are interested in him."]}
+{"id": "lb:b1c4420e1-b11a078b2", "verdict": "reject", "reason": "exclamation fragment, not to imitate"}
+{"id": "8s:be1354b", "verdict": "ok", "en": ["The dispute between North Korea and the USA is complicated.", "The conflict between North Korea and the USA is complicated."]}
+{"id": "lb:b1ec242f7-b13fea52d", "verdict": "reject", "reason": "truncated sentence"}
+{"id": "8s:be95c91", "verdict": "reject", "reason": "specific person/organisation/event"}
+{"id": "lb:b19b83968-b125d7f76", "verdict": "ok", "en": ["There lay the gun.", "The gun was lying there.", "There lay the pistol."]}
+{"id": "8s:bedc2db", "verdict": "ok", "en": ["The police continued the hunt for the two criminals.", "The police continued the hunt for both criminals."]}
+{"id": "8s:befa587", "verdict": "ok", "en": ["He is one of Serbia's most dangerous criminals."]}

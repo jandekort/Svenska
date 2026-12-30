@@ -128,3 +128,73 @@
 {"id": "lb:327eb6591-32cf72812", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:7e10bc5", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "lb:32b5686a8-3245d184f", "verdict": "ok", "en": ["We have a tough year ahead of us.", "We have a tough year in front of us."]}
+{"id": "8s:85b2dfe", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8842869", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:db03af1", "verdict": "ok", "en": ["The company is going to make spoons that can be eaten.", "The company will make spoons that can be eaten.", "The company is going to make spoons that you can eat."]}
+{"id": "8s:0aa9a0b", "verdict": "ok", "en": ["The hole is extra large.", "The hole is extra big."]}
+{"id": "lb:15fdf519-15aac7d2", "verdict": "ok", "en": ["He was crazy.", "He was mad."]}
+{"id": "lb:b13be3c54-b18283891", "verdict": "reject", "reason": "idiom, not suitable to imitate"}
+{"id": "lb:8a5bf6857-8a5826854", "verdict": "ok", "en": ["The doctor writes the prescription on the computer instead of on a piece of paper.", "The doctor writes the prescription on the computer instead of on a paper."]}
+{"id": "8s:7bb3c25", "verdict": "ok", "en": ["The camp has received a lot of criticism.", "The camp has got a lot of criticism."]}
+{"id": "8s:8575f53", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f910251", "verdict": "ok", "en": ["The hole is very large.", "The hole is very big."]}
+{"id": "8s:7ecf20a", "verdict": "ok", "en": ["He woke up from an alarm.", "He was woken by an alarm."]}
+{"id": "8s:7ec2ff6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:137a85b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b1502e826-b1be47852", "verdict": "ok", "en": ["Are you crazy!", "Are you mad!"]}
+{"id": "lb:151c97f1-15272b3b", "verdict": "ok", "en": ["It seems to be turning into nice weather today.", "It looks like it will be nice weather today.", "It seems the weather will be nice today."]}
+{"id": "8s:3e43569", "verdict": "ok", "en": ["Many people work with tourists.", "A lot of people work with tourists."]}
+{"id": "8s:cc21ef0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03a56cc", "verdict": "ok", "en": ["The people were on their way to the top of the mountain.", "The people were on their way to the mountain's top."]}
+{"id": "8s:03db31c", "verdict": "ok", "en": ["Associations use different systems on the internet.", "Associations use various systems on the internet."]}
+{"id": "8s:138697b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dbd028a", "verdict": "ok", "en": ["Many old people have alarms at home.", "Many old people have an alarm at home.", "Many elderly people have alarms at home."]}
+{"id": "8s:8845c2b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f348e83", "verdict": "ok", "en": ["Saudi Arabia's ambassador is coming back to Stockholm.", "Saudi Arabia's ambassador comes back to Stockholm.", "Saudi Arabia's ambassador is returning to Stockholm."]}
+{"id": "lb:b1c0d7909-b16a3649b", "verdict": "ok", "en": ["Kråkön is such a cozy place.", "Kråkön is such a cosy place."]}
+{"id": "8s:47ee760", "verdict": "ok", "en": ["It can depend on the weather.", "It may depend on the weather.", "It may be because of the weather."]}
+{"id": "lb:100dccb6-10ab0e96", "verdict": "ok", "en": ["The eyes shine white.", "The eyes are shining white.", "The eyes glow white."]}
+{"id": "8s:060815d", "verdict": "reject", "reason": "name used as a common word, needs context"}
+{"id": "8s:96379fa", "verdict": "ok", "en": ["Do you perhaps have tips for a good recipe?", "Do you maybe have tips for a good recipe?", "Do you perhaps have a tip for a good recipe?"]}
+{"id": "8s:0a2e427", "verdict": "ok", "en": ["I want to defend democracy.", "I want to defend the democracy."]}
+{"id": "8s:13b78d5", "verdict": "ok", "en": ["The system is too old."]}
+{"id": "8s:03729b3", "verdict": "ok", "en": ["Oh no, I thought."]}
+{"id": "lb:8a5d144bc-8a56c65f8", "verdict": "ok", "en": ["Here you can read about the Riksdag and democracy.", "Here you can read about the parliament and democracy."]}
+{"id": "8s:1653e37", "verdict": "ok", "en": ["Many people need help when it gets this cold.", "Many need help when it gets this cold.", "Many people need help when it becomes this cold."]}
+{"id": "8s:0a99be5", "verdict": "ok", "en": ["This new black hole is no ordinary black hole.", "This new black hole is not an ordinary black hole."]}
+{"id": "lb:10a28bc8-10f89c2d", "verdict": "ok", "en": ["Micke had two friends here."]}
+{"id": "8s:03badd4", "verdict": "ok", "en": ["Here are some of the texts."]}
+{"id": "lb:2ad2bab7-2aee34da", "verdict": "ok", "en": ["Why did it turn out like this?", "Why did it become like this?"]}
+{"id": "8s:06ef123", "verdict": "ok", "en": ["There is very much forest here.", "There is a great deal of forest here.", "There is a lot of forest here."]}
+{"id": "8s:889b854", "verdict": "ok", "en": ["The tourists use a lot of money when they come here.", "The tourists spend a lot of money when they come here."]}
+{"id": "lb:b11eb362d-b1f139a26", "verdict": "ok", "en": ["We have just moved here."]}
+{"id": "lb:b1cf43a2f-b1b17e10b", "verdict": "ok", "en": ["You must come here, Tess.", "You have to come here, Tess."]}
+{"id": "lb:b1e251764-b1b4af23f", "verdict": "ok", "en": ["Can you not come here?", "Can't you come here?"]}
+{"id": "lb:10101b8d-1056e945", "verdict": "ok", "en": ["I met Joel on the way here!"]}
+{"id": "lb:1505c067-1530a68e", "verdict": "ok", "en": ["Who have you come here with?", "Who did you come here with?"]}
+{"id": "lb:2a649508-2aa883cb", "verdict": "ok", "en": ["How did you find your way here?", "How did you find this place?"]}
+{"id": "lb:b1968e312-b1f954e2a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc481a7", "verdict": "reject", "reason": "'hit' is the noun here, misleading in a unit on the adverb; unclear 'den'"}
+{"id": "8s:13a9d20", "verdict": "ok", "en": ["It is still burning there.", "There is still a fire there."]}
+{"id": "8s:3efa46c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8567a61", "verdict": "ok", "en": ["There has been bad weather there.", "The weather has been bad there."]}
+{"id": "8s:858d9e7", "verdict": "ok", "en": ["It is cold there in the winter.", "It is cold there in winter.", "There it is cold in the winter."]}
+{"id": "lb:8a46ef9a1-8a6e2d8ec", "verdict": "ok", "en": ["Now there is a large garden where many tourists come.", "Now there is a big garden where many tourists come.", "Now there is a large garden that many tourists come to."]}
+{"id": "lb:b19235239-b11caaebb", "verdict": "reject", "reason": "colloquial spelling 'dom', not to imitate"}
+{"id": "lb:157b4112-1512f8a9", "verdict": "ok", "en": ["We take the parts with us there.", "We are taking the parts with us there.", "We bring the parts there."]}
+{"id": "lb:b152d3547-b19c29eb3", "verdict": "ok", "en": ["Now Klasse had come there too.", "Now Klasse had got there too.", "Now Klasse had also come there."]}
+{"id": "8s:852d333", "verdict": "ok", "en": ["She was not allowed to come there.", "She was not allowed to go there."]}
+{"id": "8s:85ccea7", "verdict": "ok", "en": ["The head of the library went there.", "The manager of the library went there.", "The boss of the library went there."]}
+{"id": "lb:106f73e5-104cbac7", "verdict": "ok", "en": ["We are going there to have a look, aren't we?", "We are going there to look, aren't we?", "We are going there to have a look, right?"]}
+{"id": "8s:9639874", "verdict": "ok", "en": ["Several hundred people came there."]}
+{"id": "lb:2ab8e1a3-2ad506ce", "verdict": "ok", "en": ["It was not difficult to find the way there.", "It was not hard to find the way there.", "It was not difficult to find it."]}
+{"id": "lb:8aab094df-8aabb70b6", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "8s:0a8aca7", "verdict": "ok", "en": ["Taiwan functions as a democracy.", "Taiwan works as a democracy."]}
+{"id": "8s:7b0902f", "verdict": "ok", "en": ["We often talk about the weather."]}
+{"id": "8s:7b202c6", "verdict": "ok", "en": ["It has become cold weather.", "The weather has become cold.", "The weather has turned cold."]}
+{"id": "lb:b12012e58-b1c00a12c", "verdict": "ok", "en": ["A strong little girl, Allan thought.", "A strong little girl, thought Allan.", "A strong little girl, Allan pondered."]}
+{"id": "8s:7b7d783", "verdict": "ok", "en": ["India often has warm weather.", "India often has hot weather."]}
+{"id": "8s:7b91c97", "verdict": "ok", "en": ["She is an expert on weather.", "She is an expert on the weather.", "She is a weather expert."]}
+{"id": "8s:7e79171", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a358c7e-2aa9d39d", "verdict": "ok", "en": ["I am strong."]}
+{"id": "lb:2a8b0ba2-2ad35387", "verdict": "ok", "en": ["It is getting cold outside.", "It is becoming cold outside."]}

@@ -148,3 +148,74 @@
 {"id": "8s:069614e", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:06a61c0", "verdict": "ok", "en": ["The work of art was supposed to remain forever.", "The artwork was going to stay forever."]}
 {"id": "8s:06b6fc0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0af916c", "verdict": "ok", "en": ["The cinemas often sell popcorn, soda and candy.", "The movie theaters often sell popcorn, soft drinks and sweets.", "The cinemas often sell popcorn, soft drinks and sweets."]}
+{"id": "lb:32b006569-323256711", "verdict": "reject", "reason": "specific political news event"}
+{"id": "lb:8a10eae46-8a58b585a", "verdict": "ok", "en": ["Nowadays many people buy goods on the Internet.", "Nowadays many people shop for goods on the Internet.", "These days many people buy goods on the Internet."]}
+{"id": "lb:2ab2ae57-2a4e4843", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3267621bc-3231fcb82", "verdict": "reject", "reason": "specific person/news event"}
+{"id": "lb:32957bc03-32efd6da8", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:10101c6d-10831537", "verdict": "ok", "en": ["It is Oliver who tries to comfort me.", "It is Oliver who is trying to comfort me."]}
+{"id": "8s:0303fa3", "verdict": "reject", "reason": "needs context: test what"}
+{"id": "8s:dbecf3c", "verdict": "ok", "en": ["The cinemas wonder if they can be open.", "The cinemas wonder whether they can be open.", "The movie theaters wonder if they can stay open."]}
+{"id": "lb:325041dd6-329675255", "verdict": "ok", "en": ["It is nothing that we are used to.", "It is not something that we are used to."]}
+{"id": "8s:4c1fa04", "verdict": "reject", "reason": "needs context: unclear who"}
+{"id": "8s:0644547", "verdict": "ok", "en": ["Several countries have decided to test pupils.", "Several countries have decided to test students."]}
+{"id": "lb:3296e1776-3219e854e", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:068eeb0", "verdict": "ok", "en": ["Cinemas and theaters will be closed.", "Cinemas and theaters are to be closed.", "Cinemas and theaters shall be closed."]}
+{"id": "8s:164a6c0", "verdict": "ok", "en": ["Many farmers have had their harvests destroyed.", "Many farmers have had their crops destroyed."]}
+{"id": "8s:1610aed", "verdict": "ok", "en": ["The two party leaders talked about welfare.", "Both party leaders talked about welfare.", "The two party leaders talked about the welfare system."]}
+{"id": "lb:8ac5efc90-8a4e3be14", "verdict": "ok", "en": ["Several preschools have changed their habits."]}
+{"id": "8s:7ef1a2a", "verdict": "ok", "en": ["People lit fires to scare the witches.", "People lit fires in order to scare the witches.", "People lit fires to frighten the witches."]}
+{"id": "8s:a47d415", "verdict": "reject", "reason": "specific news event (arrests)"}
+{"id": "8s:883d22a", "verdict": "ok", "en": ["Cars floated around on several streets.", "Cars were floating around on several streets."]}
+{"id": "8s:cc2a412", "verdict": "ok", "en": ["Summer is a quiet time for many cinemas.", "The summer is a calm time for many cinemas.", "Summer is a quiet time for many movie theaters."]}
+{"id": "8s:47288a4", "verdict": "ok", "en": ["Bengt had bought shares that did not exist.", "Bengt had bought stocks that did not exist."]}
+{"id": "8s:03c4a77", "verdict": "ok", "en": ["New habits can be different things."]}
+{"id": "8s:c494ffd", "verdict": "ok", "en": ["Sweden is the worst of the Nordic countries.", "Sweden is worst of the Nordic countries."]}
+{"id": "8s:bee5443", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13a3061", "verdict": "ok", "en": ["On the sailboat she got a blanket to warm herself with.", "On the sailboat she was given a blanket to warm herself with."]}
+{"id": "8s:3eb03a9", "verdict": "ok", "en": ["She has been injured and needs peace and quiet.", "She has been hurt and needs peace and quiet."]}
+{"id": "8s:c4e1ec0", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:88c02de", "verdict": "reject", "reason": "needs context: unclear 'de', 'också'"}
+{"id": "lb:326757206-3206507c9", "verdict": "reject", "reason": "unsuitable: political generalisation"}
+{"id": "lb:8a3afc0c2-8a44d3e5c", "verdict": "ok", "en": ["The government makes ten thousand decisions every year.", "The government makes ten thousand decisions each year.", "The government takes ten thousand decisions every year."]}
+{"id": "8s:8505728", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:13d3be0", "verdict": "ok", "en": ["French cinemas also often arrange meetings before the film starts.", "French cinemas also often organize meetings before the movie begins.", "French movie theaters also often arrange meetings before the film begins."]}
+{"id": "8s:a440086", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:f06f132", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:3225631fc-32e982654", "verdict": "ok", "en": ["The government thinks it is wrong that the companies lure with money.", "The government thinks it is wrong that the companies tempt people with money.", "The government thinks that it is wrong that the companies entice people with money."]}
+{"id": "lb:b1b68dde0-b1f43762b", "verdict": "ok", "en": ["Have you changed habits?", "Have you changed your habits?"]}
+{"id": "8s:724f493", "verdict": "ok", "en": ["All Nordic countries come far down on the list.", "All the Nordic countries come far down on the list.", "All Nordic countries come far down the list."]}
+{"id": "8s:db1d161", "verdict": "ok", "en": ["A sailboat followed him.", "A sailing boat followed him."]}
+{"id": "8s:3e7eaf1", "verdict": "reject", "reason": "Swedish error: 'ha fått'"}
+{"id": "8s:85b68d1", "verdict": "reject", "reason": "unsuitable: violent; specific news event"}
+{"id": "8s:f92d518", "verdict": "ok", "en": ["It is an important tradition for Chinese people.", "It is an important tradition for the Chinese."]}
+{"id": "8s:16aac8e", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:0ac9193", "verdict": "reject", "reason": "needs context: which decision"}
+{"id": "8s:473b04c", "verdict": "ok", "en": ["She agreed to be tested.", "She agreed to get tested."]}
+{"id": "8s:4c9bd6d", "verdict": "ok", "en": ["They will be tested to become soldiers.", "They are going to be tested in order to become soldiers.", "They are to be tested to become soldiers."]}
+{"id": "lb:32e3656d4-321fd9156", "verdict": "reject", "reason": "specific organisation/news event"}
+{"id": "8s:72b53d6", "verdict": "ok", "en": ["None of the tested Swedes were infected.", "None of the Swedes tested were infected.", "None of the tested Swedes was infected."]}
+{"id": "8s:7bb420f", "verdict": "ok", "en": ["Players and coaches have also been tested.", "Players and trainers have also been tested."]}
+{"id": "8s:7e0f8f0", "verdict": "reject", "reason": "needs context: test what"}
+{"id": "lb:b16517b15-b1be526f7", "verdict": "ok", "en": ["May I crawl in with you?", "Can I crawl in with you?", "May I crawl down next to you?"]}
+{"id": "lb:b19728d1d-b14206c87", "verdict": "ok", "en": ["Close together we stand and wait.", "We stand close together and wait.", "We are standing close together and waiting."]}
+{"id": "8s:8576f04", "verdict": "ok", "en": ["Those who have shares lose their money.", "The ones who have shares lose their money.", "Those who have stocks lose their money."]}
+{"id": "8s:85bae4a", "verdict": "ok", "en": ["The municipalities test the water again after a while.", "The municipalities test the water again after some time."]}
+{"id": "lb:b1d115f44-b137e9d84", "verdict": "ok", "en": ["Ditte held Sepp close to her.", "Ditte held Sepp tightly against her.", "Ditte held Sepp close to herself."]}
+{"id": "lb:b1d4a1448-b1b6bcbae", "verdict": "ok", "en": ["Felix sat down close beside her.", "Felix sat down close to her.", "Felix sat down right next to her."]}
+{"id": "8s:85f08f8", "verdict": "ok", "en": ["They will also try growing tomatoes.", "They are also going to try to grow tomatoes.", "They will also test growing tomatoes."]}
+{"id": "8s:88ec3ef", "verdict": "ok", "en": ["The UN has forbidden North Korea to test nuclear weapons.", "The UN has prohibited North Korea from testing nuclear weapons.", "The UN has banned North Korea from testing nuclear weapons."]}
+{"id": "lb:2a792c73-2a67ab0f", "verdict": "ok", "en": ["He wants to comfort her and make her happy again.", "He wants to console her and make her happy again."]}
+{"id": "lb:32696f9c3-328d5b71b", "verdict": "ok", "en": ["Several parties were against the decision.", "Several parties were opposed to the decision."]}
+{"id": "lb:327435b31-3297465eb", "verdict": "ok", "en": ["Experts believe that more and more people are doping.", "Experts think that more and more people dope themselves.", "Experts believe that more and more people use doping."]}
+{"id": "lb:328091110-322784c73", "verdict": "ok", "en": ["Some teachers at the school do not like the principal's decision.", "Some of the teachers at the school do not like the headmaster's decision.", "Some teachers at the school do not like the headteacher's decision."]}
+{"id": "lb:3282240dd-32d027e08", "verdict": "reject", "reason": "specific organisation"}
+{"id": "8s:c4e07a3", "verdict": "ok", "en": ["He has been allowed to test the new medicine.", "He has got to try the new medicine.", "He has been able to test the new medicine."]}
+{"id": "lb:329ffdc77-32bbf8598", "verdict": "reject", "reason": "needs context: 'då', which decision"}
+{"id": "lb:32aa32c88-321104a20", "verdict": "reject", "reason": "needs context: unclear 'det betyder'"}
+{"id": "8s:ccbd44d", "verdict": "ok", "en": ["We have tried walking on a tightrope.", "We have tried to walk on a tightrope.", "We have tried tightrope walking."]}
+{"id": "8s:db0f73a", "verdict": "ok", "en": ["The company will also issue more shares.", "The company is also going to issue more shares.", "The company will also issue more stocks."]}
+{"id": "lb:8a4bb3d05-8a4338b21", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
+{"id": "lb:8aaa46e75-8af2af8fd", "verdict": "ok", "en": ["They must be able to appeal decisions.", "They have to be able to appeal decisions."]}
+{"id": "lb:8af66a24b-8a88c66a4", "verdict": "ok", "en": ["The politicians want to wait with the decision.", "The politicians want to hold off on the decision.", "The politicians want to delay the decision."]}
