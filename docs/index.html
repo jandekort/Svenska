@@ -38,8 +38,10 @@
   .slot { min-height: 58px; background: var(--slot); border-radius: 12px; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
   .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; min-height: 48px; }
   .tile { box-shadow: 0 2px 0 var(--line); }
-  input[type=text] { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 1px solid var(--line);
+  input[type=text], textarea { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 1px solid var(--line);
     background: var(--tile); color: var(--ink); }
+  textarea { display: block; resize: none; overflow: hidden; line-height: 1.4; font-size: max(1em, 16px); }
+  textarea[readonly] { opacity: 0.65; }
   select { font: inherit; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--tile); color: var(--ink); }
   .fb { border-radius: 12px; padding: 12px 14px; margin-top: 16px; }
   .fb.good { background: var(--good-bg); color: var(--good); }
@@ -159,7 +161,8 @@
         <div class="bank" id="bank" aria-label="Word tiles"></div>
       </div>
       <div id="typing" hidden>
-        <input type="text" id="answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Your answer">
+        <textarea id="answer" name="translation" rows="1" enterkeyhint="done" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+                  data-1p-ignore data-lpignore="true" data-bwignore="true" data-form-type="other" aria-label="Your answer"></textarea>
         <div class="chars" id="chars" aria-label="Swedish letters"><button type="button">å</button><button type="button">ä</button><button type="button">ö</button></div>
       </div>
       <div id="fb" class="fb" role="status" hidden></div>
@@ -434,7 +437,7 @@ function show() {
   const { r, kind } = current, typed = TYPED.includes(kind);
   $("prog").style.width = (100 * pos / queue.length) + "%";
   $("fb").hidden = true; $("go").textContent = "Check"; $("flag").disabled = false; $("flag").textContent = "Flag sentence"; $("flagbox").hidden = true; $("flagwhy").value = "";
-  $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false;
+  $("slot").innerHTML = ""; $("bank").innerHTML = ""; $("answer").value = ""; $("answer").readOnly = false; fit();
   $("kind").textContent = KINDS[kind] + (current.tries ? " · once more" : "");
   current.gap = kind === "k4" ? gapOf(r) : null;
   const swedishPrompt = kind === "k1" || kind === "k3" || kind === "k4";
@@ -448,7 +451,7 @@ function show() {
     const lang = kind === "k2" ? "sv" : "en";
     const base = tileWords(lang === "sv" ? r.sv : r.en[0], lang);
     for (const w of shuffle(base.concat(distractors(r, lang, Math.min(8, Math.max(4, base.length + 1)))))) tile(w, $("bank"));
-  } else { $("answer").focus(); }
+  } else { fit(); $("answer").focus(); }
   $("meta").textContent = `${pos + 1} of ${queue.length} · source: ${r.source || "corpus"}, sentence ${r.id}`;
 }
 // A Swedish answer that differs only in å, ä, ö (or é) is a letter slip: unless "strict" is on
@@ -507,10 +510,21 @@ $("go").addEventListener("click", () => {
 for (const b of document.querySelectorAll("#chars button")) b.addEventListener("click", () => {
   const a = $("answer"); if (a.readOnly) return;
   const i = a.selectionStart ?? a.value.length, j = a.selectionEnd ?? i;
-  a.value = a.value.slice(0, i) + b.textContent + a.value.slice(j); a.focus(); a.setSelectionRange(i + 1, i + 1);
+  a.value = a.value.slice(0, i) + b.textContent + a.value.slice(j); a.focus(); a.setSelectionRange(i + 1, i + 1); fit();
 });
 // Enter checks, a second Enter continues. Focus stays in the field: moving it to the button
 // mid-keypress made the browser "click" the button again and skip the feedback.
+// The answer box is a text area kept to one logical line: phones offer login and contact
+// suggestions for one-line text fields, and not for text areas. It grows when a sentence wraps.
+function fit() { const a = $("answer"); a.style.height = "auto"; a.style.height = (a.scrollHeight + 2) + "px"; }
+$("answer").addEventListener("input", () => {
+  const a = $("answer"); if (/[\r\n]/.test(a.value)) a.value = a.value.replace(/\s*[\r\n]+\s*/g, " ");
+  fit();
+});
+// On a phone, a box that is still selected when you come back from another app does not bring
+// the keyboard back when tapped. Deselecting it on leaving makes the next tap a fresh one.
+document.addEventListener("visibilitychange", () => { if (document.hidden && document.activeElement === $("answer")) $("answer").blur(); });
+window.addEventListener("pagehide", () => $("answer").blur());
 $("answer").addEventListener("keydown", e => {
   if (e.key !== "Enter") return;
   e.preventDefault();
