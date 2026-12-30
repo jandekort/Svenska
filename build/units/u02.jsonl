@@ -30,6 +30,7 @@
 {"id": "lb:157834b2-153291b8", "unit": 2, "sv": "Kan han det?", "en": ["Can he do that?"], "source": "LäSBarT", "targets": ["kunna/vb", "question"]}
 {"id": "8s:0a76f65", "unit": 2, "sv": "Det är inte klart när det kommer.", "en": ["It is not clear when it is coming.", "It is not clear when it will come.", "It is not clear when it comes."], "source": "8 Sidor", "targets": ["klar/av", "när/x"]}
 {"id": "lb:2a03b641-2a469cd0", "unit": 2, "sv": "Inez får den.", "en": ["Inez gets it.", "Inez is getting it."], "source": "LäSBarT", "targets": ["få/vb"]}
+{"id": "8s:0a86028", "unit": 2, "sv": "Det är inte klart varför det är så.", "en": ["It is not clear why it is so.", "It is not clear why that is so.", "It is not clear why it is like that."], "source": "8 Sidor", "targets": ["klar/av", "så/x"]}
 {"id": "lb:2a2944d4-2aab17bf", "unit": 2, "sv": "Han står ju där!", "en": ["He is standing right there!", "He is standing there!", "But he is standing there!"], "source": "LäSBarT", "targets": ["ju/x"]}
 {"id": "8s:c4a01e6", "unit": 2, "sv": "Varför tycker du det?", "en": ["Why do you think that?", "Why do you think so?"], "source": "8 Sidor", "targets": ["question", "tycka/vb"]}
 {"id": "8s:f9366ef", "unit": 2, "sv": "Hon är på väg till USA.", "en": ["She is on her way to the USA.", "She is on the way to the USA.", "She is on her way to the US."], "source": "8 Sidor", "targets": ["väg/nn"]}
@@ -38,17 +39,21 @@
 {"id": "8s:be3e9fb", "unit": 2, "sv": "Han stannar.", "en": ["He is staying.", "He stays.", "He is stopping.", "He stops."], "source": "8 Sidor", "targets": ["stanna/vb"]}
 {"id": "lb:2a03bc5b-2a8b4530", "unit": 2, "sv": "Vill du det?", "en": ["Do you want that?", "Do you want to?"], "source": "LäSBarT", "targets": ["question", "vilja/vb"]}
 {"id": "8s:85e01c5", "unit": 2, "sv": "Det vet vi.", "en": ["We know that.", "That we know."], "source": "8 Sidor", "targets": ["vi/x"]}
+{"id": "8s:7b75103", "unit": 2, "sv": "Ingen vet vart de är på väg.", "en": ["Nobody knows where they are going.", "No one knows where they are going.", "Nobody knows where they are heading."], "source": "8 Sidor", "targets": ["de/x", "ingen/x", "vart/x", "väg/nn"]}
 {"id": "lb:2a0eb991-2a0dbcc8", "unit": 2, "sv": "Hon kan inte!", "en": ["She cannot!"], "source": "LäSBarT", "targets": ["kunna/vb"]}
 {"id": "8s:96dbf5b", "unit": 2, "sv": "Bara Banksy vet.", "en": ["Only Banksy knows."], "source": "8 Sidor", "targets": ["bara/x"]}
 {"id": "lb:2abd5382-2aace8c4", "unit": 2, "sv": "Varför gör hon så här?", "en": ["Why is she doing this?", "Why does she do this?", "Why is she doing it like this?"], "source": "LäSBarT", "targets": ["question", "så/x"]}
+{"id": "lb:b1662aebd-b168c94ba", "unit": 2, "sv": "Jag är ju här!", "en": ["I am here, you know!", "But I am here!", "I am here!"], "source": "LäSBarT", "targets": ["ju/x"]}
 {"id": "lb:2aaa90c1-2aafe136", "unit": 2, "sv": "Tycker du?", "en": ["Do you think so?"], "source": "LäSBarT", "targets": ["question", "tycka/vb"]}
 {"id": "lb:b10538588-b15ccefed", "unit": 2, "sv": "Du tänker på Pia.", "en": ["You are thinking about Pia.", "You think about Pia.", "You are thinking of Pia."], "source": "LäSBarT", "targets": ["tänka/vb"]}
 {"id": "lb:10b935e5-104668e8", "unit": 2, "sv": "Hon har allt.", "en": ["She has everything."], "source": "LäSBarT", "targets": ["all/x"]}
 {"id": "lb:b15f91628-b17dcabc6", "unit": 2, "sv": "Här finns inget.", "en": ["There is nothing here.", "Nothing is here."], "source": "LäSBarT", "targets": ["finnas/vb", "ingen/x"]}
+{"id": "lb:b10363cae-b1c1368d5", "unit": 2, "sv": "Jag vill att du stannar.", "en": ["I want you to stay."], "source": "LäSBarT", "targets": ["stanna/vb", "vilja/vb"]}
 {"id": "lb:2a9cfc5d-2a1985f3", "unit": 2, "sv": "Vi väntar här.", "en": ["We are waiting here.", "We wait here.", "We will wait here."], "source": "LäSBarT", "targets": ["vi/x"]}
 {"id": "lb:2a508005-2a75e621", "unit": 2, "sv": "Klart jag kan.", "en": ["Of course I can."], "source": "LäSBarT", "targets": ["klar/av", "kunna/vb"]}
 {"id": "lb:104e3934-108381c4", "unit": 2, "sv": "Jag bara vet det.", "en": ["I just know it.", "I just know that."], "source": "LäSBarT", "targets": ["bara/x"]}
 {"id": "8s:135d9fb", "unit": 2, "sv": "Det får jag inte.", "en": ["I am not allowed to do that.", "I am not allowed to.", "I may not do that."], "source": "8 Sidor", "targets": ["få/vb"]}
+{"id": "lb:b111f56f4-b11e3a927", "unit": 2, "sv": "Det är så det är.", "en": ["That is how it is.", "That is the way it is.", "That is just how it is."], "source": "LäSBarT", "targets": ["så/x"]}
 {"id": "lb:2abc3307-2acf6b75", "unit": 2, "sv": "Tycker du om den?", "en": ["Do you like it?"], "source": "LäSBarT", "targets": ["om/x", "question", "tycka/vb"]}
 {"id": "lb:b113489f7-b1f527e25", "unit": 2, "sv": "Jag tänker på Pia.", "en": ["I am thinking about Pia.", "I think about Pia.", "I am thinking of Pia."], "source": "LäSBarT", "targets": ["tänka/vb"]}
 {"id": "8s:7ed77bc", "unit": 2, "sv": "Jag gör allt.", "en": ["I do everything.", "I am doing everything."], "source": "8 Sidor", "targets": ["all/x"]}
@@ -56,6 +61,9 @@
 {"id": "lb:b1c210dfa-b17af9ff0", "unit": 2, "sv": "Hur kan han?", "en": ["How can he?"], "source": "LäSBarT", "targets": ["kunna/vb", "question"]}
 {"id": "lb:b1dee2591-b163c6e06", "unit": 2, "sv": "Kan du inte?", "en": ["Can you not?"], "source": "LäSBarT", "targets": ["kunna/vb", "question"]}
 {"id": "lb:2ad3e4dd-2a75ad3e", "unit": 2, "sv": "Vill hon?", "en": ["Does she want to?"], "source": "LäSBarT", "targets": ["question", "vilja/vb"]}
+{"id": "lb:b1a05efbd-b12f9a30a", "unit": 2, "sv": "Vet alla om det?", "en": ["Does everyone know about it?", "Does everybody know about it?", "Does everyone know about that?"], "source": "LäSBarT", "targets": ["all/x", "om/x", "question"]}
+{"id": "lb:b1aef71be-b122591bd", "unit": 2, "sv": "Hur tycker du att det går?", "en": ["How do you think it is going?", "How do you think it goes?"], "source": "LäSBarT", "targets": ["question", "tycka/vb"]}
+{"id": "lb:10b90c31-1084a65a", "unit": 2, "sv": "Är det Oliver?", "en": ["Is it Oliver?", "Is that Oliver?"], "source": "LäSBarT", "targets": ["question"]}
 {"id": "lb:2a25eade-2af23ad3", "unit": 2, "sv": "Det vill de.", "en": ["They want that.", "That is what they want."], "source": "LäSBarT", "targets": ["de/x", "vilja/vb"]}
 {"id": "lb:2a291659-2ac8e389", "unit": 2, "sv": "Inez vill inte.", "en": ["Inez does not want to."], "source": "LäSBarT", "targets": ["vilja/vb"]}
 {"id": "8s:0ac98d6", "unit": 2, "sv": "De ska till Stockholm.", "en": ["They are going to Stockholm."], "source": "8 Sidor", "targets": ["de/x"]}
@@ -83,3 +91,10 @@
 {"id": "lb:2af9a421-2ac0ee26", "unit": 2, "sv": "De går och går.", "en": ["They walk and walk.", "They are walking and walking."], "source": "LäSBarT", "targets": ["de/x"]}
 {"id": "lb:b1373f0b3-b1143fcaa", "unit": 2, "sv": "Klart att du får.", "en": ["Of course you may.", "Of course you are allowed to.", "Of course you can."], "source": "LäSBarT", "targets": ["få/vb", "klar/av"]}
 {"id": "lb:b13ed9735-b10327da6", "unit": 2, "sv": "Det kan jag inte.", "en": ["I cannot do that.", "I cannot."], "source": "LäSBarT", "targets": ["kunna/vb"]}
+{"id": "lb:b1467b8ef-b1ed961ca", "unit": 2, "sv": "Jag vet inget, Felix.", "en": ["I know nothing, Felix.", "I do not know anything, Felix."], "source": "LäSBarT", "targets": ["ingen/x"]}
+{"id": "lb:b15518cdb-b112cb522", "unit": 2, "sv": "Det får du inte!", "en": ["You are not allowed to do that!", "You may not do that!", "You must not do that!"], "source": "LäSBarT", "targets": ["få/vb"]}
+{"id": "lb:b181e5d33-b1de51d8e", "unit": 2, "sv": "Vi väntar.", "en": ["We wait.", "We are waiting."], "source": "LäSBarT", "targets": ["vi/x"]}
+{"id": "lb:b182b90b9-b1c73a24b", "unit": 2, "sv": "Det går bara inte.", "en": ["It just does not work.", "That just does not work.", "It is just not possible.", "It simply does not work."], "source": "LäSBarT", "targets": ["bara/x"]}
+{"id": "lb:b186481bc-b152e24f4", "unit": 2, "sv": "Klart att jag vill.", "en": ["Of course I want to.", "Of course I do."], "source": "LäSBarT", "targets": ["klar/av", "vilja/vb"]}
+{"id": "lb:b1d1de2de-b16866d50", "unit": 2, "sv": "Det vill jag inte.", "en": ["I do not want that.", "I do not want to.", "I do not want to do that."], "source": "LäSBarT", "targets": ["vilja/vb"]}
+{"id": "lb:b1d433173-b12960510", "unit": 2, "sv": "Mirran tänker och tänker.", "en": ["Mirran thinks and thinks.", "Mirran is thinking and thinking."], "source": "LäSBarT", "targets": ["tänka/vb"]}

@@ -7,6 +7,7 @@
 {"id": "lb:1043c911-10b1199f", "unit": 1, "sv": "Jag vet inte.", "en": ["I do not know."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "veta/vb"]}
 {"id": "lb:104b76b7-108c705c", "unit": 1, "sv": "Är du här?", "en": ["Are you here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "vara/vb"]}
 {"id": "lb:106c36dd-101d3f3b", "unit": 1, "sv": "Jag vet inte varför.", "en": ["I do not know why."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "varför/x", "veta/vb"]}
+{"id": "8s:0352b77", "unit": 1, "sv": "Polen ligger nära Ukraina.", "en": ["Poland is near Ukraine.", "Poland lies near Ukraine.", "Poland is close to Ukraine.", "Poland is located near Ukraine."], "source": "8 Sidor", "targets": ["ligga/vb", "nära/x"]}
 {"id": "8s:1607a2e", "unit": 1, "sv": "Sverige möter Sydkorea.", "en": ["Sweden meets South Korea.", "Sweden is meeting South Korea.", "Sweden faces South Korea.", "Sweden is playing South Korea."], "source": "8 Sidor", "targets": ["möta/vb"]}
 {"id": "8s:0670359", "unit": 1, "sv": "Abba är tillbaka.", "en": ["Abba is back.", "Abba are back."], "source": "8 Sidor", "targets": ["tillbaka/x", "vara/vb"]}
 {"id": "8s:0a76c31", "unit": 1, "sv": "Hon ska till Sydkorea och Japan.", "en": ["She is going to South Korea and Japan.", "She will go to South Korea and Japan."], "source": "8 Sidor", "targets": ["hon/x", "och/x", "skola/vb", "till/x"]}
@@ -17,6 +18,7 @@
 {"id": "lb:109dc078-10c32a8b", "unit": 1, "sv": "Varför ligger du här?", "en": ["Why are you lying here?", "Why do you lie here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "ligga/vb", "varför/x"]}
 {"id": "lb:105f7d48-1085f711", "unit": 1, "sv": "Milo väntar.", "en": ["Milo is waiting.", "Milo waits."], "source": "LäSBarT", "targets": ["vänta/vb"]}
 {"id": "8s:7297d5f", "unit": 1, "sv": "Guantanamo ligger på Kuba.", "en": ["Guantanamo is in Cuba.", "Guantanamo is located in Cuba.", "Guantanamo is on Cuba."], "source": "8 Sidor", "targets": ["ligga/vb", "på/x"]}
+{"id": "8s:0662baa", "unit": 1, "sv": "Det ligger nära Eskilstuna.", "en": ["It is near Eskilstuna.", "It lies near Eskilstuna.", "It is close to Eskilstuna.", "It is located near Eskilstuna."], "source": "8 Sidor", "targets": ["den/x", "ligga/vb", "nära/x"]}
 {"id": "8s:47678ac", "unit": 1, "sv": "Han är tillbaka.", "en": ["He is back."], "source": "8 Sidor", "targets": ["han/x", "tillbaka/x", "vara/vb"]}
 {"id": "lb:2a7e7994-2a1e421b", "unit": 1, "sv": "Jag vet att du vet.", "en": ["I know that you know.", "I know you know."], "source": "LäSBarT", "targets": ["att/x", "du/x", "jag/x", "veta/vb"]}
 {"id": "lb:b1bb9c084-b11345464", "unit": 1, "sv": "Han kommer!", "en": ["He is coming!", "He comes!"], "source": "LäSBarT", "targets": ["han/x", "komma/vb"]}
@@ -25,10 +27,12 @@
 {"id": "lb:158cc0f4-15bdb1c6", "unit": 1, "sv": "Varför är du här?", "en": ["Why are you here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "vara/vb", "varför/x"]}
 {"id": "lb:b1da1b07e-b1077f728", "unit": 1, "sv": "Där står Ludde och väntar.", "en": ["Ludde is standing there and waiting.", "Ludde is standing there waiting.", "There stands Ludde, waiting.", "Ludde stands there and waits."], "source": "LäSBarT", "targets": ["där/x", "och/x", "stå/vb", "vänta/vb"]}
 {"id": "8s:96e0e70", "unit": 1, "sv": "Den är på Öland.", "en": ["It is on Öland."], "source": "8 Sidor", "targets": ["den/x", "på/x", "vara/vb"]}
+{"id": "8s:0a9b287", "unit": 1, "sv": "Den ligger nära Sverige.", "en": ["It is near Sweden.", "It lies near Sweden.", "It is close to Sweden.", "It is located near Sweden."], "source": "8 Sidor", "targets": ["den/x", "ligga/vb", "nära/x"]}
 {"id": "lb:b15f0ad22-b19c814ef", "unit": 1, "sv": "Jag vet att det är han.", "en": ["I know that it is him.", "I know it is him.", "I know that it is he."], "source": "LäSBarT", "targets": ["att/x", "den/x", "han/x", "jag/x", "vara/vb", "veta/vb"]}
 {"id": "lb:b1bd1637c-b16691560", "unit": 1, "sv": "Jag kommer.", "en": ["I am coming.", "I come."], "source": "LäSBarT", "targets": ["jag/x", "komma/vb"]}
 {"id": "lb:2ac8acf0-2a312350", "unit": 1, "sv": "Jag har det!", "en": ["I have it!", "I have got it!"], "source": "LäSBarT", "targets": ["den/x", "ha/vb", "jag/x"]}
 {"id": "lb:b17fe27f3-b132b08b4", "unit": 1, "sv": "Varför ligger du där?", "en": ["Why are you lying there?", "Why do you lie there?"], "source": "LäSBarT", "targets": ["du/x", "där/x", "ligga/vb", "varför/x"]}
+{"id": "8s:0ab8ccc", "unit": 1, "sv": "Det är nära Sverige.", "en": ["It is near Sweden.", "It is close to Sweden."], "source": "8 Sidor", "targets": ["den/x", "nära/x", "vara/vb"]}
 {"id": "lb:1070fa00-10500042", "unit": 1, "sv": "Hur vet han det?", "en": ["How does he know that?", "How does he know it?"], "source": "LäSBarT", "targets": ["den/x", "han/x", "hur/x", "veta/vb"]}
 {"id": "lb:10e38fe0-107fa6ec", "unit": 1, "sv": "Det går!", "en": ["It works!", "It is possible!", "That works!"], "source": "LäSBarT", "targets": ["den/x", "gå/vb"]}
 {"id": "lb:2aa99c71-2ad5565e", "unit": 1, "sv": "Där står hon.", "en": ["She is standing there.", "There she stands.", "She stands there."], "source": "LäSBarT", "targets": ["där/x", "hon/x", "stå/vb"]}

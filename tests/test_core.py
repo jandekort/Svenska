@@ -116,6 +116,17 @@ class Choosing(unittest.TestCase):
         self.assertEqual(got[1]["targets"], ["ligga/vb"])
 
 
+class Verdicts(unittest.TestCase):
+    def test_first_verdict_counts_when_a_sentence_was_judged_twice(self):
+        import pathlib, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "u01.jsonl"
+            p.write_text('{"id": "a", "verdict": "ok", "en": ["One."]}\n{"id": "a", "verdict": "reject", "reason": "x"}\n', encoding="utf-8")
+            out, errors, repeats = {}, [], []
+            finalize.read_file(p, out, errors, repeats)
+            self.assertEqual((out["a"]["verdict"], errors, len(repeats), repeats[0][2]), ("ok", [], 1, False))
+
+
 class Extracting(unittest.TestCase):
     def test_relative_som_and_practised_features(self):
         toks = [("Mannen", "NN", "NN.UTR.SIN.DEF.NOM", "man"), ("som", "HP", "HP.-.-.-", "som"),

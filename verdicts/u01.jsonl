@@ -115,3 +115,10 @@
 {"id": "lb:b175d8692-b1fec011d", "verdict": "reject", "reason": "needs context: specific person and place a learner cannot place"}
 {"id": "lb:2af9477c-2adb5820", "verdict": "ok", "en": ["Here is Alva and here is Love."]}
 {"id": "lb:b1ad1f40e-b19b50730", "verdict": "ok", "en": ["I have Majsan and I have Staffan."]}
+{"id": "8s:0352b77", "verdict": "ok", "en": ["Poland is near Ukraine.", "Poland lies near Ukraine.", "Poland is close to Ukraine.", "Poland is located near Ukraine."]}
+{"id": "8s:0662baa", "verdict": "ok", "en": ["It is near Eskilstuna.", "It lies near Eskilstuna.", "It is close to Eskilstuna.", "It is located near Eskilstuna."]}
+{"id": "8s:0a9b287", "verdict": "ok", "en": ["It is near Sweden.", "It lies near Sweden.", "It is close to Sweden.", "It is located near Sweden."]}
+{"id": "8s:9643f43", "verdict": "reject", "reason": "needs context: unclear 'det', and a local sports ground with an unexplained abbreviation (Spånga IP)"}
+{"id": "8s:0ab8ccc", "verdict": "ok", "en": ["It is near Sweden.", "It is close to Sweden."]}
+{"id": "8s:db27a8f", "verdict": "reject", "reason": "specific TV programme a learner cannot place (Lotta på Liseberg)"}
+{"id": "8s:06c615f", "verdict": "reject", "reason": "needs context: unclear 'det', and obscure local places a learner cannot place (Mörkö, Södertälje)"}

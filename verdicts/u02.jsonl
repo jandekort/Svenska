@@ -128,3 +128,40 @@
 {"id": "lb:b1373f0b3-b1143fcaa", "verdict": "ok", "en": ["Of course you may.", "Of course you are allowed to.", "Of course you can."]}
 {"id": "8s:85c17f3", "verdict": "ok", "en": ["Nobody knows who she is.", "No one knows who she is."]}
 {"id": "lb:b13ed9735-b10327da6", "verdict": "ok", "en": ["I cannot do that.", "I cannot."]}
+{"id": "8s:0a86028", "verdict": "ok", "en": ["It is not clear why it is so.", "It is not clear why that is so.", "It is not clear why it is like that."]}
+{"id": "8s:7b75103", "verdict": "ok", "en": ["Nobody knows where they are going.", "No one knows where they are going.", "Nobody knows where they are heading."]}
+{"id": "lb:b1bbd8af6-b17ab4232", "verdict": "reject", "reason": "ambiguous without context: missing comma, address or 'with Klasse'"}
+{"id": "lb:b1662aebd-b168c94ba", "verdict": "ok", "en": ["I am here, you know!", "But I am here!", "I am here!"]}
+{"id": "lb:b10363cae-b1c1368d5", "verdict": "ok", "en": ["I want you to stay."]}
+{"id": "lb:b111f56f4-b11e3a927", "verdict": "ok", "en": ["That is how it is.", "That is the way it is.", "That is just how it is."]}
+{"id": "lb:b1cd46bfb-b1bfe8b0a", "verdict": "reject", "reason": "stacked particles ju + bara: no plain literal translation for a learner"}
+{"id": "lb:b1a05efbd-b12f9a30a", "verdict": "ok", "en": ["Does everyone know about it?", "Does everybody know about it?", "Does everyone know about that?"]}
+{"id": "lb:b167196cf-b11c1e81b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b1aef71be-b122591bd", "verdict": "ok", "en": ["How do you think it is going?", "How do you think it goes?"]}
+{"id": "lb:10b90c31-1084a65a", "verdict": "ok", "en": ["Is it Oliver?", "Is that Oliver?"]}
+{"id": "8s:7e48d4c", "verdict": "reject", "reason": "needs context: news item, unclear 'de'"}
+{"id": "8s:cc8d600", "verdict": "reject", "reason": "specific person from a news item, political; unclear 'det'"}
+{"id": "8s:dbf2128", "verdict": "reject", "reason": "needs context: news item, unclear 'det'"}
+{"id": "8s:f927cd3", "verdict": "reject", "reason": "specific event a learner cannot place (Almedalsveckan)"}
+{"id": "8s:c42af12", "verdict": "reject", "reason": "needs context: news item, unclear what they are not part of"}
+{"id": "8s:06c4df3", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b100a4", "verdict": "reject", "reason": "needs context: unclear 'de' and 'det'"}
+{"id": "lb:b1467b8ef-b1ed961ca", "verdict": "ok", "en": ["I know nothing, Felix.", "I do not know anything, Felix."]}
+{"id": "lb:b151b191a-b1acfc3a8", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b15388b6b-b1336e1d0", "verdict": "reject", "reason": "fragment without a subject; not something to imitate"}
+{"id": "lb:b15518cdb-b112cb522", "verdict": "ok", "en": ["You are not allowed to do that!", "You may not do that!", "You must not do that!"]}
+{"id": "lb:b181e5d33-b1de51d8e", "verdict": "ok", "en": ["We wait.", "We are waiting."]}
+{"id": "lb:b182b90b9-b1c73a24b", "verdict": "ok", "en": ["It just does not work.", "That just does not work.", "It is just not possible.", "It simply does not work."]}
+{"id": "lb:b186481bc-b152e24f4", "verdict": "ok", "en": ["Of course I want to.", "Of course I do."]}
+{"id": "lb:b1bd94eb3-b10b7bffe", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b1c03d4c0-b157c4459", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b1d1de2de-b16866d50", "verdict": "ok", "en": ["I do not want that.", "I do not want to.", "I do not want to do that."]}
+{"id": "lb:b1d433173-b12960510", "verdict": "ok", "en": ["Mirran thinks and thinks.", "Mirran is thinking and thinking."]}
+{"id": "lb:10590365-10fb876f", "verdict": "ok", "en": ["I know that I can.", "I know I can."]}
+{"id": "lb:2af043a9-2acb403e", "verdict": "ok", "en": ["They do not know, Felix thinks.", "They do not know, thinks Felix."]}
+{"id": "lb:b1cd44def-b1f5bd8cc", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:2a1ace5d-2ada4268", "verdict": "reject", "reason": "fragment: subordinate clause on its own"}
+{"id": "lb:b10416096-b1184a3c0", "verdict": "ok", "en": ["You know how Kajsa is.", "You know what Kajsa is like."]}
+{"id": "lb:2a7dfb8a-2adefcc2", "verdict": "reject", "reason": "needs context: unclear 'hon' and 'så'"}
+{"id": "lb:b13441aaf-b1a6a1aa5", "verdict": "ok", "en": ["Alice does not know that I exist.", "Alice does not know I exist."]}
+{"id": "lb:b17516508-b12e8935e", "verdict": "reject", "reason": "grammar: verb-first conditional clause"}

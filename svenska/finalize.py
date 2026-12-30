@@ -20,16 +20,18 @@ import collections, json, sys
 from . import common
 
 
-def read_verdicts(errors):
+def read_verdicts(errors, repeats=None):
     """Every verdict in verdicts/u*.jsonl, by sentence id. A verdict belongs to the sentence,
-    not to the unit whose file holds it: when the plan changes, sentences keep their verdicts."""
+    not to the unit whose file holds it: when the plan changes, sentences keep their verdicts.
+    If a sentence was judged twice, the first verdict counts (files in name order, lines in
+    file order); `repeats` collects the later ones."""
     out = {}
     for path in sorted(common.VERDICTS.glob("u*.jsonl")):
-        read_file(path, out, errors)
+        read_file(path, out, errors, repeats if repeats is not None else [])
     return out
 
 
-def read_file(path, out, errors):
+def read_file(path, out, errors, repeats):
     for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
             continue
@@ -46,7 +48,7 @@ def read_file(path, out, errors):
         if v["verdict"] == "reject" and not str(v.get("reason", "")).strip():
             errors.append(f"{where}: a rejected sentence needs a \"reason\""); continue
         if v["id"] in out:
-            errors.append(f"{where}: second verdict for {v['id']}"); continue
+            repeats.append((where, v["id"], v["verdict"] == out[v["id"]]["verdict"])); continue
         out[v["id"]] = v
 
 
@@ -86,7 +88,12 @@ def run():
                     by_hand[json.loads(line)["id"]] = True
                 except (json.JSONDecodeError, KeyError, TypeError):
                     errors.append(f"human.jsonl: cannot read line: {line[:60]}")
-    verdicts = read_verdicts(errors)
+    repeats = []
+    verdicts = read_verdicts(errors, repeats)
+    if repeats:
+        differ = [r for r in repeats if not r[2]]
+        warnings.append(f"{len(repeats)} sentence(s) were judged twice; the first verdict counts"
+                        + (f". {len(differ)} of the second verdicts disagree: " + ", ".join(f"{w} ({i})" for w, i, _ in differ[:10]) if differ else ""))
     for u in plan["units"]:
         n = u["unit"]
         cand_path = common.BUILD / "candidates" / f"u{n:02d}.jsonl"

@@ -128,3 +128,90 @@
 {"id": "lb:b172b52c2-b19f1e5d1", "verdict": "ok", "en": ["Where is she?"]}
 {"id": "lb:b1a09aaf4-b1770c315", "verdict": "ok", "en": ["Is Malte still there?", "Is Malte still here?"]}
 {"id": "lb:b1aaf8127-b157b712a", "verdict": "ok", "en": ["He understands nothing.", "He does not understand anything.", "He does not get anything."]}
+{"id": "lb:101c6e79-1060da33", "verdict": "ok", "en": ["Who is he?"]}
+{"id": "8s:03fd1ea", "verdict": "ok", "en": ["It is as it should be.", "It is the way it should be."]}
+{"id": "8s:f3056b6", "verdict": "reject", "reason": "needs context: unclear 'den', and 'håller' has several readings"}
+{"id": "lb:b1ddff603-b108c91ca", "verdict": "ok", "en": ["It is as it is.", "It is what it is."]}
+{"id": "lb:103777b6-10db5f5e", "verdict": "ok", "en": ["Who is it?", "Who is that?"]}
+{"id": "8s:03edf5a", "verdict": "reject", "reason": "needs context: unplaceable name, agrees with an unseen statement"}
+{"id": "lb:b1fb2abaa-b18a2c4cc", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "lb:b11091a3f-b1b780437", "verdict": "ok", "en": ["Are you out of your mind?", "Are you crazy?", "Are you not quite sane?"]}
+{"id": "8s:db6179d", "verdict": "ok", "en": ["There is no one like her.", "There is nobody like her."]}
+{"id": "8s:132619e", "verdict": "ok", "en": ["I do not agree.", "I disagree."]}
+{"id": "lb:2a00878e-2a0ca776", "verdict": "ok", "en": ["Some agree with Lina.", "Some people agree with Lina."]}
+{"id": "lb:b1c4e92fc-b15dbedd9", "verdict": "ok", "en": ["She has to go out.", "She must go out.", "She has to get out."]}
+{"id": "8s:c4030d3", "verdict": "reject", "reason": "specific news event; 'då' refers to unseen context"}
+{"id": "8s:0aa2fca", "verdict": "ok", "en": ["He is now in hospital.", "He is now in the hospital.", "He is in the hospital now."]}
+{"id": "lb:b1d1f9144-b19909622", "verdict": "ok", "en": ["No one else does it.", "Nobody else does it.", "No one else does that."]}
+{"id": "lb:b1236ad31-b13f25ec1", "verdict": "reject", "reason": "needs context: elliptical reply to unseen talk"}
+{"id": "8s:0633969", "verdict": "ok", "en": ["It is as if he is really there.", "It is as if he is there for real."]}
+{"id": "8s:be048f6", "verdict": "reject", "reason": "needs context: more of what is unclear"}
+{"id": "lb:b18a0b807-b1c075583", "verdict": "ok", "en": ["Where are you yourself?"]}
+{"id": "lb:b11aa1def-b1f68cde3", "verdict": "ok", "en": ["What are you actually doing here?", "What are you really doing here?"]}
+{"id": "lb:b1a483bfd-b12692a55", "verdict": "reject", "reason": "colloquial spelling 'nån' and modal 'visst'; not something to imitate this early"}
+{"id": "lb:b1f8eeeca-b16f6bbea", "verdict": "ok", "en": ["We have to go back!", "We must go back!", "We have to get back!"]}
+{"id": "lb:b1df0c344-b1ddef477", "verdict": "ok", "en": ["What do you think then?", "What are you thinking then?"]}
+{"id": "8s:db856fb", "verdict": "ok", "en": ["Now he is in hospital.", "Now he is in the hospital.", "He is in the hospital now."]}
+{"id": "8s:063c482", "verdict": "ok", "en": ["Reza is actually called something else.", "Reza's name is actually something else.", "Reza's real name is something else."]}
+{"id": "lb:b1a39b99d-b1788da92", "verdict": "ok", "en": ["He is crazy!", "He is out of his mind!", "He is mad!"]}
+{"id": "lb:10d38485-10453e60", "verdict": "ok", "en": ["Maybe you know who he is?", "Perhaps you know who he is?"]}
+{"id": "lb:b19a928ff-b15df0030", "verdict": "ok", "en": ["Why do you not do it yourself?", "Why do you not do that yourself?"]}
+{"id": "lb:b1b641360-b1b4c197e", "verdict": "reject", "reason": "needs context: unclear 'så'"}
+{"id": "lb:b12ce0ff6-b1f90f2af", "verdict": "ok", "en": ["Staffan is not at home.", "Staffan is not home."]}
+{"id": "lb:10d9804d-108ec571", "verdict": "ok", "en": ["Who are you?"]}
+{"id": "lb:10e559ac-108e345c", "verdict": "ok", "en": ["Who is she?"]}
+{"id": "lb:b1b2b23fc-b157897f5", "verdict": "ok", "en": ["Do you understand nothing?", "Do you not understand anything?", "Do you not get anything?"]}
+{"id": "lb:b1b7c45c2-b1edf0c12", "verdict": "ok", "en": ["Do you understand that?", "Do you get that?", "Do you understand it?", "Do you get it?"]}
+{"id": "lb:b1dfc360e-b1b8f1977", "verdict": "ok", "en": ["What is it called?"]}
+{"id": "lb:b1eda97c7-b105ad27b", "verdict": "ok", "en": ["You know nothing.", "You do not know anything."]}
+{"id": "lb:b1f948666-b1a55e437", "verdict": "ok", "en": ["Her name is Alice.", "She is called Alice."]}
+{"id": "lb:100a624c-104aaeb7", "verdict": "reject", "reason": "fragment: elliptical echo question"}
+{"id": "lb:1015ebae-10aed84b", "verdict": "ok", "en": ["What are you thinking about?", "What are you thinking of?"]}
+{"id": "lb:101ed414-105d06ee", "verdict": "ok", "en": ["What are you doing here?", "What do you do here?"]}
+{"id": "lb:10304f3b-10474f7f", "verdict": "reject", "reason": "needs context: unclear 'det', elliptical"}
+{"id": "8s:16ef27c", "verdict": "ok", "en": ["We do not agree.", "We disagree."]}
+{"id": "lb:1052077c-103f0bcc", "verdict": "ok", "en": ["What is he doing here?", "What does he do here?"]}
+{"id": "8s:3e18889", "verdict": "ok", "en": ["It is nothing.", "That is nothing.", "It is nothing, after all."]}
+{"id": "lb:105335a3-10b53d43", "verdict": "reject", "reason": "elliptical 'ska med' without a verb of motion; no clean translation this early"}
+{"id": "lb:10762500-10741447", "verdict": "ok", "en": ["Do you understand?", "Do you get it?"]}
+{"id": "8s:3ebdb15", "verdict": "ok", "en": ["Now it is done.", "Now it is finished.", "Now it is ready.", "It is done now."]}
+{"id": "lb:107d5239-10b9763b", "verdict": "ok", "en": ["What do I do now?", "What am I doing now?"]}
+{"id": "lb:10867c04-10c5e98e", "verdict": "ok", "en": ["He has to!", "He must!"]}
+{"id": "8s:47f974e", "verdict": "ok", "en": ["His name is Bo Metz.", "He is called Bo Metz."]}
+{"id": "8s:4c1032f", "verdict": "ok", "en": ["My name is Theresa Fidalgo.", "I am called Theresa Fidalgo."]}
+{"id": "lb:109ae50c-10a7f128", "verdict": "reject", "reason": "fragment: trailing-off utterance with irregular punctuation"}
+{"id": "8s:4c18785", "verdict": "ok", "en": ["Now it is Halloween.", "It is Halloween now."]}
+{"id": "lb:10e74b7a-1065027a", "verdict": "ok", "en": ["Now I am standing here.", "Now I stand here.", "I am standing here now."]}
+{"id": "lb:15680405-15b5036e", "verdict": "ok", "en": ["Do you not understand that?", "Do you not get that?", "Do you not understand it?", "Do you not get it?"]}
+{"id": "8s:4c9757d", "verdict": "ok", "en": ["Now he is back.", "He is back now."]}
+{"id": "lb:159684b6-158163f0", "verdict": "ok", "en": ["Do you understand?", "Do you get it?"]}
+{"id": "lb:159c80a8-154cf656", "verdict": "ok", "en": ["What is it called now?", "What is it called again?"]}
+{"id": "lb:2a0ad130-2add9515", "verdict": "ok", "en": ["How are you doing?", "How are you?", "How are things with you?"]}
+{"id": "8s:7b6309f", "verdict": "ok", "en": ["No one knows how many.", "Nobody knows how many."]}
+{"id": "lb:2a922064-2ab93fad", "verdict": "ok", "en": ["What is it, Alva?", "What is the matter, Alva?"]}
+{"id": "8s:7bba6c5", "verdict": "ok", "en": ["I understand why.", "I get why.", "I do understand why."]}
+{"id": "lb:2a9f2204-2a3f9ba0", "verdict": "reject", "reason": "fragment: elliptical echo question"}
+{"id": "lb:2aa38e2a-2aa6eba5", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:2aa6759e-2ab03273", "verdict": "ok", "en": ["What do you have there?", "What have you got there?"]}
+{"id": "lb:2ad63a90-2abc4449", "verdict": "ok", "en": ["What is it now?"]}
+{"id": "8s:7e5fbee", "verdict": "ok", "en": ["Now everything is ready.", "Now everything is done.", "Now everything is finished.", "Everything is ready now."]}
+{"id": "lb:2ae377ef-2a122d4e", "verdict": "reject", "reason": "needs context: elliptical 'med', unclear what is included"}
+{"id": "lb:2ae55e73-2aebba93", "verdict": "ok", "en": ["Now I am here!", "I am here now!"]}
+{"id": "lb:327931013-32d79ebef", "verdict": "reject", "reason": "needs context: unclear 'det', reply to unseen talk"}
+{"id": "lb:8a29849b2-8a14faf14", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7eee915", "verdict": "reject", "reason": "needs context: unclear 'den' and 'det'"}
+{"id": "lb:b115ead09-b1cae27b0", "verdict": "ok", "en": ["Where are you, Tess?"]}
+{"id": "lb:b11a7b1c4-b1950e572", "verdict": "ok", "en": ["It helps.", "That helps.", "It is helping."]}
+{"id": "lb:b11ad9dcb-b12313a5f", "verdict": "reject", "reason": "punctuation error: missing comma before the name"}
+{"id": "lb:b11c1e53e-b19abf578", "verdict": "ok", "en": ["Do I have to?", "Must I?"]}
+{"id": "lb:b1286df24-b1310bf0f", "verdict": "ok", "en": ["You have to!", "You must!"]}
+{"id": "8s:88526ca", "verdict": "reject", "reason": "needs context: unclear 'den', specific title, odd comma"}
+{"id": "lb:b12b418cc-b13a45113", "verdict": "ok", "en": ["You do want that, right?", "Surely you want that?", "You want that, don't you?"]}
+{"id": "8s:962412f", "verdict": "ok", "en": ["Now they are coming back.", "Now they come back.", "They are coming back now."]}
+{"id": "lb:b1357219f-b15aa2b38", "verdict": "ok", "en": ["Are you coming?"]}
+{"id": "lb:b15417dcb-b14e14c61", "verdict": "ok", "en": ["I understand.", "I get it."]}
+{"id": "lb:b15ce832e-b10cc8ccb", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:b1625b9d6-b188200e1", "verdict": "ok", "en": ["Who knows?"]}
+{"id": "lb:b17b58595-b1c8bf66e", "verdict": "reject", "reason": "needs context: unclear 'det', reply to unseen talk"}
+{"id": "lb:b19330bf3-b17d90d59", "verdict": "ok", "en": ["It is nothing, Alma."]}
+{"id": "lb:b19571c22-b177b398b", "verdict": "ok", "en": ["Nothing helps.", "Nothing is helping."]}
