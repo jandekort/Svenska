@@ -1,0 +1,150 @@
+{"id": "8s:06c534a", "verdict": "ok", "en": ["The storm is now blowing on across the USA.", "The storm is now blowing on over the USA."]}
+{"id": "lb:2ac7f8f9-2a18a7e7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:134d166", "verdict": "ok", "en": ["It has snowed, blown and rained.", "It has been snowing, blowing and raining."]}
+{"id": "8s:13deef2", "verdict": "ok", "en": ["It has snowed and rained a lot.", "It has been snowing and raining a lot."]}
+{"id": "8s:7b4aabb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:038ba70", "verdict": "ok", "en": ["Some people have died from the heat.", "A few people have died from the heat.", "Some people have died of the heat."]}
+{"id": "8s:0ab91b4", "verdict": "ok", "en": ["People can get sick from the heat.", "People can become ill from the heat."]}
+{"id": "8s:3ecd15e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0358557", "verdict": "ok", "en": ["There was a storm with strong winds.", "There was bad weather with strong winds."]}
+{"id": "lb:1538817a-151be31e", "verdict": "ok", "en": ["I felt the wind against my cheeks."]}
+{"id": "lb:3224428c3-32a3cac5d", "verdict": "ok", "en": ["The strong wind makes the work difficult.", "The strong wind makes the work hard."]}
+{"id": "lb:b149287c0-b1bef8494", "verdict": "ok", "en": ["It becomes a thick, soft carpet.", "It will be a thick, soft carpet."]}
+{"id": "lb:b1c2ae9bf-b13f7ddc4", "verdict": "ok", "en": ["His name is Herbert and he is fat.", "He is called Herbert and is fat."]}
+{"id": "lb:1092907c-10018203", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03ba36a", "verdict": "ok", "en": ["Trees have fallen down over roads.", "Trees have fallen down across roads."]}
+{"id": "8s:03f9ee4", "verdict": "ok", "en": ["Experts have tried to save the tree."]}
+{"id": "lb:2a21708b-2acc63a3", "verdict": "ok", "en": ["First she sees the bushes and the trees."]}
+{"id": "8s:133f256", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b10ba5264-b193908ef", "verdict": "ok", "en": ["A shadow passed over Joakim's face.", "A shadow passed across Joakim's face."]}
+{"id": "lb:b11bccc09-b17c10f22", "verdict": "ok", "en": ["Sally follows Ludde like a shadow.", "Sally is following Ludde like a shadow."]}
+{"id": "8s:166c186", "verdict": "ok", "en": ["They protested against the bad air."]}
+{"id": "8s:7bb8de8", "verdict": "ok", "en": ["Bad air can make people sick.", "Bad air can make people ill."]}
+{"id": "lb:10091f5a-10b1e9f1", "verdict": "ok", "en": ["I can hardly get air.", "I can hardly breathe.", "I can barely breathe."]}
+{"id": "8s:0630e83", "verdict": "ok", "en": ["The storms have destroyed houses and factories."]}
+{"id": "8s:06803e4", "verdict": "ok", "en": ["The storm destroyed hospitals, schools and houses."]}
+{"id": "8s:13978ea", "verdict": "ok", "en": ["The storm came to the country last week."]}
+{"id": "8s:03943e6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10ead7d7-1067abfe", "verdict": "ok", "en": ["Jake's gaze was colder than ice.", "Jake's look was colder than ice."]}
+{"id": "lb:32adef284-32dad7a7c", "verdict": "ok", "en": ["Nobody knew if the ice would hold.", "No one knew whether the ice would hold."]}
+{"id": "lb:2aef6edb-2a45dcb9", "verdict": "ok", "en": ["She is afraid of wild wolves.", "She is scared of wild wolves."]}
+{"id": "8s:47e157e", "verdict": "ok", "en": ["Göteborg's players and leaders protested wildly."]}
+{"id": "8s:4c03994", "verdict": "ok", "en": ["He is older, angrier and wilder."]}
+{"id": "lb:2a4fce95-2a1a72b8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a345e9f-2a548672", "verdict": "ok", "en": ["She herself only wants a rabbit.", "She herself just wants a rabbit.", "She herself only wants to have a rabbit."]}
+{"id": "lb:2a6f8ec9-2a285318", "verdict": "reject", "reason": "Swedish not to imitate: colloquial spelling (nåt)"}
+{"id": "lb:2a6bc815-2ae9d3e4", "verdict": "reject", "reason": "Swedish not to imitate: colloquial spelling (dom)"}
+{"id": "lb:2ad7e4ca-2a28a375", "verdict": "ok", "en": ["She casts a glance through the windows.", "She glances through the windows."]}
+{"id": "lb:b12d31086-b1685d3b3", "verdict": "ok", "en": ["Suddenly Sally throws herself to the side.", "Suddenly Sally throws herself aside."]}
+{"id": "8s:130540c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7ba97ab", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:7e1aea1", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:2a5a22df-2ae0c1d4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10db7483-104805f9", "verdict": "ok", "en": ["Jansson's dog got angry and bit the rooster to death.", "Jansson's dog became angry and bit the rooster to death."]}
+{"id": "lb:1034339f-1049e514", "verdict": "ok", "en": ["Erik gritted his teeth.", "Erik clenched his teeth."]}
+{"id": "8s:062102c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4760cc9", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:4c17c92", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:3ed2999", "verdict": "reject", "reason": "untaught word: frisim"}
+{"id": "lb:325e87964-3203d27d7", "verdict": "ok", "en": ["The Swedish women won almost all events on Sunday.", "The Swedish women won almost all the events on Sunday."]}
+{"id": "8s:8878df0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b1d47f415-b1dcd73df", "verdict": "ok", "en": ["When he came back, we were all silent.", "When he came back, we all kept quiet."]}
+{"id": "lb:2af6a50d-2a302893", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b15e44dab-b10784077", "verdict": "ok", "en": ["She was silent for a while.", "She kept quiet for a while."]}
+{"id": "8s:033a0b7", "verdict": "ok", "en": ["Have you seen a pink moon?"]}
+{"id": "lb:106e652a-10d8956e", "verdict": "ok", "en": ["Grandfather hung up the moon made of paper.", "Grandpa hung up the moon made of paper.", "Grandfather hung up the paper moon."]}
+{"id": "lb:b1593df4e-b18893cc5", "verdict": "ok", "en": ["I did not like to swear.", "I did not like swearing."]}
+{"id": "lb:1046778e-104e433a", "verdict": "ok", "en": ["Erik swore to himself."]}
+{"id": "lb:151f6938-15bc0c45", "verdict": "ok", "en": ["I heard how he swore and screamed.", "I heard him swearing and screaming.", "I heard how he swore and shouted."]}
+{"id": "8s:03a02d3", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32a6b73b6-32c4c6862", "verdict": "ok", "en": ["The earthquake happened just before winter came.", "The earthquake happened just before the winter came."]}
+{"id": "8s:3e95870", "verdict": "ok", "en": ["Earthquakes are common there.", "It is common with earthquakes there."]}
+{"id": "8s:0a6d36d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:3e84c1e", "verdict": "reject", "reason": "Swedish error: landet ledare"}
+{"id": "8s:4c7939c", "verdict": "ok", "en": ["Lots of people are demonstrating in the streets.", "Lots of people demonstrate in the streets.", "Masses of people are demonstrating in the streets."]}
+{"id": "8s:031076d", "verdict": "ok", "en": ["It says peace on the woman's sign.", "The woman's sign says peace."]}
+{"id": "8s:7b09d89", "verdict": "ok", "en": ["Signs tell about the shortage of eggs.", "Signs tell of the lack of eggs."]}
+{"id": "8s:7e81891", "verdict": "ok", "en": ["A sign above the stage shows the text.", "A sign over the stage shows the text."]}
+{"id": "lb:2a381735-2a519423", "verdict": "ok", "en": ["Two dogs are barking a bit away.", "Two dogs bark a bit away.", "Two dogs are barking a short distance away."]}
+{"id": "lb:321cb16f3-32d8b0710", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b19542a77-b10817d38", "verdict": "ok", "en": ["He barked all the way up to the house."]}
+{"id": "lb:1538651b-15a8cabd", "verdict": "ok", "en": ["To crash would mean death.", "Crashing would mean death.", "To fall down would mean death."]}
+{"id": "lb:15386b8c-155466a2", "verdict": "ok", "en": ["We must jump before we crash!", "We have to jump before we crash!"]}
+{"id": "lb:3203b6113-322c10046", "verdict": "ok", "en": ["Nobody knows yet why it crashed.", "No one knows yet why it crashed.", "Still nobody knows why it crashed."]}
+{"id": "8s:0a53384", "verdict": "ok", "en": ["It is the warmest temperature of the year so far.", "It is the year's warmest temperature so far."]}
+{"id": "8s:8589a37", "verdict": "ok", "en": ["The authorities warn of very high temperatures.", "The authorities are warning of very high temperatures.", "The authorities warn about very high temperatures."]}
+{"id": "8s:966a25b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a7b0a0e-2a89de8c", "verdict": "ok", "en": ["Inez feels how hot her cheeks get.", "Inez feels how hot she gets in the cheeks."]}
+{"id": "lb:2a008771-2ae93e8a", "verdict": "ok", "en": ["Love feels that he himself is getting hot in the cheeks.", "Love feels that his own cheeks are getting hot."]}
+{"id": "lb:2a1b1238-2a84c25e", "verdict": "ok", "en": ["It is hot."]}
+{"id": "8s:7ee0757", "verdict": "reject", "reason": "untaught word: rom"}
+{"id": "lb:8a0996ebe-8ae40bd53", "verdict": "reject", "reason": "unsuitable: drugs"}
+{"id": "lb:b1d805c49-b1b5bd851", "verdict": "ok", "en": ["Has she been drinking alcohol?", "Has she drunk alcohol?", "Has she been drinking liquor?"]}
+{"id": "lb:1000096e-100b32c0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:030523d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10004a17-101c9ea6", "verdict": "ok", "en": ["We have bought soda on the way.", "We bought soda on the way.", "We have bought soft drinks on the way."]}
+{"id": "8s:0308bd9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10094277-10a770a5", "verdict": "ok", "en": ["He stood hesitating for a while.", "He stood and hesitated for a while."]}
+{"id": "8s:030cff6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10145ee0-107765d2", "verdict": "ok", "en": ["Erik could hardly believe his eyes.", "Erik could barely believe his eyes."]}
+{"id": "8s:030ebb0", "verdict": "ok", "en": ["She was sad and the tears were flowing.", "She was sad and the tears ran."]}
+{"id": "lb:10167653-1067cd78", "verdict": "ok", "en": ["He wondered if it was still there.", "He wondered whether it was still there."]}
+{"id": "lb:1024e8c0-100e7123", "verdict": "ok", "en": ["It could have ended even worse."]}
+{"id": "8s:031e09c", "verdict": "ok", "en": ["It could continue later in the evening."]}
+{"id": "lb:10346c7c-105db72c", "verdict": "ok", "en": ["He had missed football so much!"]}
+{"id": "8s:031ea15", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1034ff56-1096a772", "verdict": "ok", "en": ["I knew that she would ask.", "I knew she was going to ask."]}
+{"id": "8s:0326e5b", "verdict": "ok", "en": ["He wanted to protest against the country's government.", "He wanted to protest against the government of the country."]}
+{"id": "lb:103ad8e7-10998fd0", "verdict": "ok", "en": ["The city had not yet had time to wake up.", "The town had not yet had time to wake up."]}
+{"id": "8s:032e234", "verdict": "ok", "en": ["Now she has written another one.", "Now she has written one more."]}
+{"id": "lb:103c3189-100bf809", "verdict": "ok", "en": ["If only they could hurry up!", "If only they could hurry!"]}
+{"id": "8s:0332fa4", "verdict": "ok", "en": ["It would be cheaper for the farmers.", "It would become cheaper for the farmers."]}
+{"id": "lb:10402e0a-109d92af", "verdict": "ok", "en": ["She carried it out to the car."]}
+{"id": "8s:0337ca6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:1045d5c2-10462b1c", "verdict": "ok", "en": ["Slowly Erik began to walk towards the boat.", "Slowly Erik started walking towards the boat."]}
+{"id": "lb:104a37c1-102488e2", "verdict": "ok", "en": ["What if he started to cry?", "What if he were to start crying?"]}
+{"id": "8s:0340bcf", "verdict": "ok", "en": ["That person escaped without injuries.", "That person came through without injuries."]}
+{"id": "lb:104e31e6-10a88204", "verdict": "ok", "en": ["The rooster ate up the bread and fell asleep.", "The rooster ate the bread and fell asleep."]}
+{"id": "8s:0342e1d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:1051eeee-10396cb2", "verdict": "ok", "en": ["He did not want to talk about it."]}
+{"id": "8s:034e017", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10616578-105d90c6", "verdict": "ok", "en": ["After all, he did not want to be here.", "He did not want to be here, you know."]}
+{"id": "8s:035139b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:1061ad9f-106d112f", "verdict": "ok", "en": ["They knew how it would be.", "They knew how it should be."]}
+{"id": "lb:1065b395-10e8149b", "verdict": "ok", "en": ["Erik understood what they were talking about.", "Erik understood what they talked about."]}
+{"id": "8s:035e9ef", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10662582-104d23eb", "verdict": "ok", "en": ["What was your name again?"]}
+{"id": "lb:106a35ed-1038d06b", "verdict": "ok", "en": ["Now the outhouse was starting to get really nice.", "Now the outhouse began to become really nice."]}
+{"id": "8s:03902b9", "verdict": "ok", "en": ["He wanted money from them.", "He wanted to have money from them."]}
+{"id": "lb:106bf389-10da4906", "verdict": "ok", "en": ["She shook her head and smiled."]}
+{"id": "8s:039fa89", "verdict": "ok", "en": ["Sweden has won two medals so far."]}
+{"id": "lb:106e794d-10b98ad9", "verdict": "ok", "en": ["He read quickly, and smiled broadly.", "He read fast, and smiled broadly."]}
+{"id": "lb:10743117-108065ff", "verdict": "ok", "en": ["He had not understood very much.", "He had not understood so much."]}
+{"id": "8s:03a169e", "verdict": "ok", "en": ["We would be able to help even more.", "We could help even more.", "We would be able to help even more people."]}
+{"id": "lb:107fc0db-104438db", "verdict": "ok", "en": ["Everyone began to walk or run inside.", "Everyone started walking or running in."]}
+{"id": "8s:03ab0c5", "verdict": "ok", "en": ["She won the competition Idol last year.", "She won the contest Idol last year."]}
+{"id": "lb:1081886c-1072692a", "verdict": "ok", "en": ["After all, Tessa has not broken anything.", "Tessa has not broken anything, you know."]}
+{"id": "8s:03aef7b", "verdict": "ok", "en": ["Some have drunk too little.", "Some people have drunk too little."]}
+{"id": "lb:10914d16-10f64eca", "verdict": "ok", "en": ["This could get really embarrassing.", "This could become really embarrassing."]}
+{"id": "8s:03b8ea2", "verdict": "ok", "en": ["The meeting was about peace between the countries."]}
+{"id": "lb:109550a2-1055ed8e", "verdict": "ok", "en": ["She asked her mom and dad.", "She asked her mother and father."]}
+{"id": "lb:1096a53a-10248dbd", "verdict": "ok", "en": ["Only Harry stood by himself."]}
+{"id": "8s:03bb8a2", "verdict": "ok", "en": ["On Tuesday Sweden played against Algeria.", "On Tuesday Sweden played Algeria."]}
+{"id": "lb:1099a6b2-1028726f", "verdict": "ok", "en": ["He could not write his name.", "He was not able to write his name."]}
+{"id": "8s:03c1b1a", "verdict": "ok", "en": ["They won their match against Linköping.", "They won their game against Linköping."]}
+{"id": "lb:109a064d-105ca11d", "verdict": "ok", "en": ["Erik pulled as hard as he could.", "Erik pulled with all his might."]}
+{"id": "8s:03d5170", "verdict": "ok", "en": ["He ate the most sausages of all.", "He ate the most sausages of everyone."]}
+{"id": "lb:10a47794-10954a29", "verdict": "ok", "en": ["He got up and took the ball.", "He stood up and took the ball."]}
+{"id": "8s:03d5f7e", "verdict": "ok", "en": ["Greece has asked the EU for help."]}
+{"id": "lb:10b1d06b-10b46e3e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03e0fbb", "verdict": "ok", "en": ["The singers walked in the streets and sang.", "The singers walked on the streets and sang."]}
+{"id": "lb:10baefe3-10386edb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03e61ef", "verdict": "ok", "en": ["It started ten years ago."]}
+{"id": "lb:10bb1082-107c1531", "verdict": "ok", "en": ["He has not wrapped the present!", "He has not wrapped the gift!"]}
+{"id": "8s:03e6a4e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10c28113-101ac7fc", "verdict": "ok", "en": ["There was nothing he could do."]}
+{"id": "8s:03eb33d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10c5c724-10d9a86c", "verdict": "ok", "en": ["Should I have waited for Ronja?"]}
+{"id": "8s:03ee0ab", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10c8d07d-103560ee", "verdict": "ok", "en": ["They started sitting together in the lessons.", "They began to sit together in the lessons.", "They started sitting together in class."]}
+{"id": "lb:10ca5f8b-10f1fe7d", "verdict": "ok", "en": ["Maja has lied to us again!"]}

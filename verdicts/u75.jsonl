@@ -1,0 +1,150 @@
+{"id": "8s:16b3764", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:722308d", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:be7d1d6", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:0649480", "verdict": "ok", "en": ["It was light and there was no fog.", "It was bright and there was no fog."]}
+{"id": "lb:b1bd12b87-b1549b95b", "verdict": "ok", "en": ["That meant that there could be fog after the day's rain.", "It meant that there could be fog after today's rain."]}
+{"id": "8s:f367d4b", "verdict": "ok", "en": ["It is not clear whether the accident was due to the fog.", "It is not clear if the accident was because of the fog."]}
+{"id": "lb:3219dce5c-32a35801d", "verdict": "ok", "en": ["The accident happened on the motorway near Arlanda.", "The accident happened on the highway near Arlanda."]}
+{"id": "lb:32f9c9f8e-320734e41", "verdict": "reject", "reason": "context: unclear 'det', obscure place"}
+{"id": "8s:9629bfe", "verdict": "ok", "en": ["Quite few accidents happen on big roads, motorways.", "Rather few accidents happen on big roads, highways."]}
+{"id": "lb:b187c228f-b16619c3a", "verdict": "ok", "en": ["The car pulls up in front of the stable and stops.", "The car turns up in front of the stable and stops."]}
+{"id": "lb:b13b8944f-b17d741bb", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "lb:2ad13a18-2abf4a68", "verdict": "ok", "en": ["She waves her hat.", "She is waving her hat."]}
+{"id": "lb:10b583dd-109941d7", "verdict": "ok", "en": ["One of the boats was full of sand."]}
+{"id": "8s:0ad3064", "verdict": "ok", "en": ["They play on a pitch of sand.", "They are playing on a pitch of sand.", "They play on a field of sand."]}
+{"id": "lb:2a71f822-2a4d8f75", "verdict": "reject", "reason": "context: unclear 'där'"}
+{"id": "8s:7eab8f0", "verdict": "ok", "en": ["The cousin was forced to leave Sweden."]}
+{"id": "8s:963fd5c", "verdict": "ok", "en": ["The other two men are cousins."]}
+{"id": "8s:3e80b65", "verdict": "ok", "en": ["The man's cousin also gave a speech."]}
+{"id": "lb:b1422cbce-b171108d8", "verdict": "reject", "reason": "fragment: no main clause verb"}
+{"id": "lb:2a86ff86-2a331a3d", "verdict": "ok", "en": ["When all the leaves have fallen from the trees, it is autumn break.", "When all the leaves have fallen from the trees, it is the autumn holiday."]}
+{"id": "8s:136722e", "verdict": "reject", "reason": "context: answer to an unseen question"}
+{"id": "lb:152dd600-159b0ade", "verdict": "ok", "en": ["We can take our horse and cart.", "We can take our horse and wagon."]}
+{"id": "8s:4754523", "verdict": "ok", "en": ["The workshops will be able to repair broken carriages faster.", "The workshops will be able to fix broken carriages more quickly."]}
+{"id": "lb:8a4752741-8a6a8780c", "verdict": "ok", "en": ["We had the boat on a trailer behind the car.", "We had the boat on a cart behind the car."]}
+{"id": "8s:f0324aa", "verdict": "ok", "en": ["Strong winds have blown on the west coast.", "On the west coast strong winds have been blowing."]}
+{"id": "8s:064501d", "verdict": "ok", "en": ["The storm also stopped trains between Skåne and the west coast."]}
+{"id": "lb:b1ac37458-b1d07ff62", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:c40bab9", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:72525c3", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:852ca27", "verdict": "ok", "en": ["They celebrate with firecrackers and fireworks.", "They are celebrating with firecrackers and fireworks."]}
+{"id": "8s:16bd286", "verdict": "reject", "reason": "news: specific book and person"}
+{"id": "lb:b1bff1308-b1200fc67", "verdict": "ok", "en": ["I had done what detectives usually do.", "I had done as detectives usually do."]}
+{"id": "lb:b1bfd21ca-b1f986cd5", "verdict": "ok", "en": ["I had read hundreds of crime novels.", "I had read hundreds of detective novels."]}
+{"id": "8s:137c8b3", "verdict": "ok", "en": ["She also owns parts of the company, shares."]}
+{"id": "8s:165b0f5", "verdict": "ok", "en": ["He was charged with illegal trading in shares.", "He was prosecuted for illegal trading in shares."]}
+{"id": "8s:46b93e9", "verdict": "ok", "en": ["The profits rise and the shares become worth more.", "The profits are rising and the shares are becoming worth more."]}
+{"id": "lb:b1b89b206-b134b9bdb", "verdict": "ok", "en": ["It must simply be a joke.", "It simply has to be a joke."]}
+{"id": "lb:32f9e05e1-32c4fdae9", "verdict": "ok", "en": ["It is like a stupid joke.", "It is like a silly joke."]}
+{"id": "lb:b1563d4a7-b1c169d18", "verdict": "ok", "en": ["This must be a joke.", "This has to be a joke."]}
+{"id": "8s:037f7b6", "verdict": "ok", "en": ["Several of the old people will get damages.", "Several of the old people are going to get damages."]}
+{"id": "8s:0a6d148", "verdict": "ok", "en": ["He still wants the municipality to pay damages."]}
+{"id": "lb:3246aff2e-3212f0f7e", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:060b32d", "verdict": "ok", "en": ["When I shook Emilio's hand, it felt familiar."]}
+{"id": "lb:105b722e-1077de4d", "verdict": "ok", "en": ["Suddenly a familiar voice was heard."]}
+{"id": "8s:721fbed", "verdict": "ok", "en": ["The man's acquaintances are shocked that he has been arrested."]}
+{"id": "lb:8a6bf2756-8a3f29d2e", "verdict": "reject", "reason": "news: specific person"}
+{"id": "lb:32136a2c1-32d12b7fb", "verdict": "reject", "reason": "context: unclear which disease"}
+{"id": "8s:85256af", "verdict": "reject", "reason": "context: needs its parliamentary context"}
+{"id": "lb:2a1bcda4-2ae3b029", "verdict": "ok", "en": ["She had painted her lips and smelled of perfume."]}
+{"id": "lb:10164458-10bbd317", "verdict": "ok", "en": ["Now a small smile could be seen on Manuel's lips.", "Now a little smile appeared on Manuel's lips."]}
+{"id": "8s:475aaa9", "verdict": "ok", "en": ["A ring through the lip can damage the teeth.", "A ring through the lip can harm the teeth."]}
+{"id": "lb:b1d2b18ed-b146982eb", "verdict": "ok", "en": ["Malte will get his oats.", "Malte is going to get his oats."]}
+{"id": "lb:b1e16a8c8-b132a29c8", "verdict": "ok", "en": ["What do you want oats for?", "What do you need oats for?"]}
+{"id": "lb:b11f60a5a-b1f304c5d", "verdict": "ok", "en": ["Now he will get oats, just like all other horses.", "Now he is going to get oats, just like all the other horses."]}
+{"id": "lb:8a5f42868-8a7e16361", "verdict": "ok", "en": ["Now almost all detergents are environmentally friendly."]}
+{"id": "lb:b1c70525b-b1ffbe6c6", "verdict": "ok", "en": ["She is standing and choosing between eleven environmentally friendly detergents.", "She stands choosing between eleven environmentally friendly detergents."]}
+{"id": "lb:b15bd440d-b1add6d02", "verdict": "ok", "en": ["All at once I get the rhythm.", "All at once I get into the rhythm.", "Suddenly I get the beat."]}
+{"id": "lb:b1509c874-b1ca9a924", "verdict": "ok", "en": ["She increased the pace.", "She picked up the pace."]}
+{"id": "8s:0a12560", "verdict": "ok", "en": ["I can enjoy a gentle rain.", "I can enjoy a quiet rain."]}
+{"id": "lb:10bf04dd-10f62d32", "verdict": "ok", "en": ["Luckily, Nick lay completely still.", "Fortunately, Nick was lying completely still."]}
+{"id": "lb:10fcfee1-10365bbc", "verdict": "reject", "reason": "context: incomplete thought"}
+{"id": "8s:13aa189", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "lb:32c7b71c5-32e9bb059", "verdict": "reject", "reason": "context: unclear whom it is about"}
+{"id": "8s:47ef5e5", "verdict": "ok", "en": ["He intends to continue skating.", "He intends to keep skating.", "He plans to continue ice skating."]}
+{"id": "lb:b168bdba8-b12c88cf6", "verdict": "ok", "en": ["I quickly pull on shorts and a sweater.", "Quickly I put on shorts and a sweater."]}
+{"id": "lb:155ff09c-158a5dcf", "verdict": "ok", "en": ["He was wearing yellow shorts and a green sweater.", "He had yellow shorts and a green sweater on."]}
+{"id": "8s:4603cc1", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:f9bacb4", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:06bcafa", "verdict": "reject", "reason": "context: answer to an unseen question"}
+{"id": "lb:107ab006-10b511fe", "verdict": "ok", "en": ["Today we are going to ride without a saddle again.", "Today we will ride without a saddle again."]}
+{"id": "lb:10799818-10d65f47", "verdict": "ok", "en": ["It is hard to sit right without a saddle.", "It is difficult to sit correctly without a saddle."]}
+{"id": "lb:1081b5cc-104bd42b", "verdict": "ok", "en": ["We rode without a saddle again today.", "We rode without a saddle today again."]}
+{"id": "lb:152db66b-1570f364", "verdict": "ok", "en": ["When they were done, they stopped with a jerk.", "When they were finished, they stopped with a jerk."]}
+{"id": "lb:2a3205fe-2a858ac8", "verdict": "ok", "en": ["She jerks forward and sets off at full speed.", "She makes a jerk forward and sets off at full speed."]}
+{"id": "lb:15ae5f73-15ba0784", "verdict": "ok", "en": ["Lukas saved them with a shout.", "Lukas saved them with a cry."]}
+{"id": "lb:15b71b7b-1513d844", "verdict": "ok", "en": ["Behind him he heard Lukas's and Marko's shouts.", "Behind him he heard Lukas and Marko's shouts."]}
+{"id": "lb:b1f37b009-b1a6a50d0", "verdict": "ok", "en": ["When we approach the stable, I hear shouts.", "When we get close to the stable, I hear shouting."]}
+{"id": "lb:2adc1149-2abd578a", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "lb:2accc57c-2a471bff", "verdict": "ok", "en": ["The next morning Märklin calls the reception when he wakes up.", "The next morning Märklin calls reception when he wakes up."]}
+{"id": "lb:32a960084-328014b5e", "verdict": "ok", "en": ["Now the parents will get damages from the state.", "Now the parents are going to get damages from the state."]}
+{"id": "8s:4c96b93", "verdict": "ok", "en": ["The strong sun had burned her lips.", "The strong sun had burnt her lips."]}
+{"id": "lb:109ab869-10baaccb", "verdict": "ok", "en": ["She wants us to ride without a saddle!"]}
+{"id": "8s:4cf58f9", "verdict": "ok", "en": ["Therese had a big wound on her lip.", "Therese had a large sore on her lip."]}
+{"id": "8s:7b96d43", "verdict": "ok", "en": ["That parents pay damages does not reduce the crimes.", "Parents paying damages does not reduce crime."]}
+{"id": "8s:7e628e2", "verdict": "ok", "en": ["The ground where we are standing is not still.", "The ground where we stand is not still."]}
+{"id": "lb:2a8cd22e-2a8ea617", "verdict": "ok", "en": ["I have sand all over my body.", "I have sand everywhere on my body."]}
+{"id": "8s:85e64e5", "verdict": "reject", "reason": "context: unclear 'där'"}
+{"id": "8s:96ecd1d", "verdict": "reject", "reason": "Swedish not to imitate: 'havet Stilla havet'"}
+{"id": "lb:324588df2-32d0bb8ca", "verdict": "ok", "en": ["He must also pay damages to eleven people.", "He also has to pay damages to eleven people."]}
+{"id": "8s:beea522", "verdict": "ok", "en": ["The shares are worth over two billion kronor.", "The shares are worth more than two billion kronor."]}
+{"id": "lb:328229ef6-32fa274b8", "verdict": "ok", "en": ["Now he wants damages from Sweden's government.", "Now he wants damages from the Swedish government."]}
+{"id": "lb:32c8a3b8e-32c7bfb90", "verdict": "ok", "en": ["Many wanted to sell their shares and the price fell.", "Many people wanted to sell their shares and the price dropped."]}
+{"id": "8s:cc36662", "verdict": "ok", "en": ["He will also pay damages to the woman.", "He is also to pay damages to the woman.", "He shall also pay damages to the woman."]}
+{"id": "8s:f0ab7dc", "verdict": "ok", "en": ["Is it calm and quiet at work?", "Is it calm and still at work?"]}
+{"id": "lb:8a0085326-8a8395712", "verdict": "reject", "reason": "news: specific organisation"}
+{"id": "8s:f0abfcf", "verdict": "ok", "en": ["He will also pay damages to the girl.", "He is also to pay damages to the girl.", "He shall also pay damages to the girl."]}
+{"id": "8s:f0b22c4", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:f0fca55", "verdict": "ok", "en": ["The USA has demanded that the president resign.", "The USA has demanded that the president should resign.", "The US has demanded that the president step down."]}
+{"id": "lb:b137d1ad0-b1ade56bd", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "8s:035f3dd", "verdict": "ok", "en": ["He also took over her house and shares."]}
+{"id": "8s:0378164", "verdict": "ok", "en": ["Shares are parts of a company."]}
+{"id": "8s:03bf642", "verdict": "ok", "en": ["He will also pay money, damages, to the boy.", "He is also to pay money, damages, to the boy."]}
+{"id": "8s:03eb07b", "verdict": "ok", "en": ["He will also pay money, damages, to the girl.", "He is also to pay money, damages, to the girl."]}
+{"id": "8s:0ae26b5", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:13d5b41", "verdict": "reject", "reason": "context: 'därför' refers to unseen text"}
+{"id": "8s:13e2c6f", "verdict": "ok", "en": ["Everyone should be able to laugh at the joke.", "Everybody should be able to laugh at the joke."]}
+{"id": "lb:105a17e2-10e4dae8", "verdict": "ok", "en": ["Jenny has her own saddle."]}
+{"id": "8s:16597f6", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:46507a6", "verdict": "ok", "en": ["They both resigned a couple of weeks ago.", "The two of them resigned a couple of weeks ago."]}
+{"id": "8s:47cd6ac", "verdict": "reject", "reason": "news: specific person"}
+{"id": "lb:15511f16-15b019e7", "verdict": "reject", "reason": "context: unclear who or what Selma is"}
+{"id": "8s:47e9347", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:47ecb88", "verdict": "ok", "en": ["On Tuesday four ministers resigned and left the government."]}
+{"id": "8s:4c39be9", "verdict": "reject", "reason": "news: specific person"}
+{"id": "lb:2ac9eaf8-2a38471f", "verdict": "ok", "en": ["His lips turn white.", "He turns white around the lips."]}
+{"id": "8s:4ca982b", "verdict": "ok", "en": ["He is suspected of illegal trading in shares."]}
+{"id": "8s:721786e", "verdict": "ok", "en": ["She had previously been together with the woman's partner.", "She had earlier been together with the woman's partner."]}
+{"id": "8s:72215e3", "verdict": "ok", "en": ["They demand that the government resign.", "They demand that the government should resign.", "They are demanding that the government step down."]}
+{"id": "lb:3214646c7-3250c667c", "verdict": "reject", "reason": "news: specific person"}
+{"id": "8s:7226e54", "verdict": "ok", "en": ["The teacher says that the whole thing was a joke."]}
+{"id": "lb:32281d8b8-3299ab817", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:724dd9d", "verdict": "reject", "reason": "news: specific organisation"}
+{"id": "lb:32775fa31-3233250be", "verdict": "reject", "reason": "context: unclear who is meant"}
+{"id": "lb:32bff3267-3278f6354", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:72ae50a", "verdict": "ok", "en": ["They want to force the government to resign.", "They want to force the government to step down."]}
+{"id": "lb:8af886213-8accd401d", "verdict": "ok", "en": ["Now there will be a law for all cohabiting partners.", "Now there is going to be a law for all cohabiting partners."]}
+{"id": "8s:7b93cf2", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:b11c3b96c-b11e18e3d", "verdict": "ok", "en": ["Soon the shouts can no longer be heard.", "Soon the shouts are no longer heard."]}
+{"id": "8s:7b958cf", "verdict": "ok", "en": ["The man will also pay damages to the woman's family.", "The man is also to pay damages to the woman's family."]}
+{"id": "lb:b18885885-b18423401", "verdict": "ok", "en": ["We have lots of old saddles at our home.", "We have lots of old saddles at our place."]}
+{"id": "8s:7ee9552", "verdict": "ok", "en": ["They will ride in a carriage through the town.", "They are going to ride in a carriage through the city."]}
+{"id": "lb:10081bfc-10f2382a", "verdict": "ok", "en": ["It is completely still.", "It is completely quiet."]}
+{"id": "lb:101d5c8f-1002287d", "verdict": "ok", "en": ["Now the saddles are going on.", "Now the saddles go on."]}
+{"id": "8s:8566f6d", "verdict": "reject", "reason": "context: needs its parliamentary context"}
+{"id": "lb:10e9a2a7-10e5f937", "verdict": "ok", "en": ["We turn off from the path and run in among the trees.", "We turn off the path and run in between the trees."]}
+{"id": "8s:8884f08", "verdict": "reject", "reason": "context: 'samtidigt' refers to unseen text"}
+{"id": "lb:10f74963-10808a68", "verdict": "ok", "en": ["Behind some bushes they found a quiet and good place.", "Behind some bushes they found a still and good spot."]}
+{"id": "8s:889c51d", "verdict": "ok", "en": ["A share is a part of a company.", "A share is part of a company."]}
+{"id": "lb:2a67c392-2aeb64b3", "verdict": "ok", "en": ["They run along the carriages.", "They are running along the carriages.", "They run along the wagons."]}
+{"id": "8s:889d42a", "verdict": "reject", "reason": "news: specific person"}
+{"id": "lb:3248df3c3-32d73523c", "verdict": "reject", "reason": "ambiguous: 'smällarna' may be 'smäll', not 'smällare'"}
+{"id": "lb:328938c38-321a376a0", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "lb:8aa7f164b-8a6e4a33e", "verdict": "reject", "reason": "context: 'också' refers to unseen text"}
+{"id": "8s:966df50", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:96889a1", "verdict": "ok", "en": ["The sand blows across the sea from Africa.", "The sand is blowing over the sea from Africa."]}
+{"id": "lb:b15ea10a1-b1a3cea97", "verdict": "ok", "en": ["It was a joke.", "That was a joke."]}
+{"id": "8s:a4256d7", "verdict": "ok", "en": ["There was a risk that the government would be forced to resign."]}
+{"id": "lb:b16f40802-b12aba78e", "verdict": "ok", "en": ["It is much harder to ride without a saddle than with one.", "It is much more difficult to ride without a saddle than with one."]}
+{"id": "8s:a454162", "verdict": "ok", "en": ["On Monday the prices of shares plummeted.", "On Monday share prices collapsed."]}
+{"id": "lb:b1793876e-b1df618b2", "verdict": "ok", "en": ["I recognise Kajsa from the time I bought oats.", "I recognize Kajsa from that time I bought oats."]}

@@ -1,0 +1,150 @@
+{"id": "lb:10faab42-109a16a8", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "lb:320279348-32958dfbc", "verdict": "ok", "en": ["He was suspected of having stolen.", "He was suspected of stealing."]}
+{"id": "lb:32fc2137e-32b86afce", "verdict": "ok", "en": ["In total they have stolen thirty million kronor.", "Altogether they have stolen thirty million kronor.", "In total they have stolen thirty million crowns."]}
+{"id": "lb:3265012dd-329b06948", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "8s:03d8cc0", "verdict": "ok", "en": ["They also protest against gangs of criminals.", "They are also protesting against gangs of criminals."]}
+{"id": "8s:062309a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:068176b", "verdict": "ok", "en": ["We wanted to try doing something crazy.", "We wanted to try to do something crazy."]}
+{"id": "8s:06990f7", "verdict": "ok", "en": ["Four times a year the alarm is tested.", "The alarm is tested four times a year."]}
+{"id": "lb:32640be13-32216191f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06aa54f", "verdict": "ok", "en": ["Many people experience violence and threats.", "Many experience violence and threats."]}
+{"id": "8s:0a216aa", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:328ed50a7-3264522d3", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a3540cbe-8ab4f39ec", "verdict": "ok", "en": ["Nowadays the king's eldest child becomes the new king or queen.", "Nowadays the king's oldest child becomes the new king or queen."]}
+{"id": "8s:4cdc18d", "verdict": "ok", "en": ["The king and the queen will be there.", "The king and queen will be there.", "The king and the queen are going to be there."]}
+{"id": "8s:7b9b3dd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:326135a34-329b19515", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0632e01", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b14c6486c-b14868396", "verdict": "reject", "reason": "fragment without a main clause"}
+{"id": "lb:8a4cdb39d-8a576fc76", "verdict": "ok", "en": ["If you click here, you see a map.", "If you click here, you will see a map."]}
+{"id": "lb:8a976f9cc-8a71dd766", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a9864957-8a48b763d", "verdict": "ok", "en": ["Click on that text and you will find out more.", "Click on that text and you will get to know more."]}
+{"id": "8s:068048d", "verdict": "ok", "en": ["Do you want to know how you get evidence?", "Do you want to know how to get evidence?", "Do you want to know how you get proof?"]}
+{"id": "8s:0696540", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "lb:3222e6896-3276b655a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0310353", "verdict": "ok", "en": ["A court has convicted the woman of murder.", "A court has sentenced the woman for murder."]}
+{"id": "8s:0353ca9", "verdict": "ok", "en": ["The court sentences the man to eight years in prison.", "The court is sentencing the man to eight years in prison.", "The court sentences the man to eight years' imprisonment."]}
+{"id": "8s:035c7b0", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:324bf9769-320d5977e", "verdict": "ok", "en": ["They think that he may be the murderer.", "They believe that he may be the murderer.", "They think that he could be the murderer."]}
+{"id": "8s:0ac74d7", "verdict": "ok", "en": ["They have not yet caught the murderer.", "They have not caught the murderer yet."]}
+{"id": "8s:1329a87", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10547b50-107cb8de", "verdict": "reject", "reason": "target word misanalysed: slogs is the passive of slå here, not slåss"}
+{"id": "lb:10f6690d-1059340e", "verdict": "reject", "reason": "unsuitable content: sexist stereotype"}
+{"id": "8s:0339b83", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0398e46", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32e4ff869-32776231d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0acff9d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:038b8b2", "verdict": "ok", "en": ["Experts have never measured such high temperatures.", "Experts have never measured temperatures this high."]}
+{"id": "lb:8afd7ce9d-8abb7c325", "verdict": "ok", "en": ["You cannot always measure such things.", "One cannot always measure such things.", "You cannot always measure that kind of thing."]}
+{"id": "lb:8aa99b1d4-8a90fb120", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a378128b-8a80a7aec", "verdict": "ok", "en": ["We want the number of jobs to increase.", "We want the number of jobs to go up."]}
+{"id": "lb:32848903a-32e180e79", "verdict": "ok", "en": ["The number of fat children has decreased in recent years.", "The number of fat children has decreased in the last few years.", "The number of fat children has gone down in recent years."]}
+{"id": "lb:32cfcb4ae-32d604215", "verdict": "ok", "en": ["The number of robberies has decreased sharply since last year.", "The number of robberies has gone down sharply since last year."]}
+{"id": "lb:2ab3c98a-2ae54ae7", "verdict": "ok", "en": ["My name is Victoria, the same as the princess.", "I am called Victoria, the same as the princess."]}
+{"id": "8s:0a326ca", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:138657e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:030bf1c", "verdict": "ok", "en": ["Vattenfall is the Swedish state's company for energy.", "Vattenfall is the Swedish state's energy company."]}
+{"id": "8s:03ba0ed", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:066b98e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8ab123a60-8aed6d1a3", "verdict": "ok", "en": ["Researchers cannot prove that it is true.", "Researchers cannot prove that it is correct.", "Scientists cannot prove that it is true."]}
+{"id": "8s:7b70bc4", "verdict": "ok", "en": ["It is not possible to prove any crime.", "It is impossible to prove any crime."]}
+{"id": "lb:8a6382d0b-8ab99ffa3", "verdict": "ok", "en": ["You do not need to prove that you can start working again.", "You do not have to prove that you can start working again.", "You do not need to prove that you can begin to work again."]}
+{"id": "lb:15aac22f-157fe69a", "verdict": "ok", "en": ["My brain was working at full speed.", "My brain worked at full speed."]}
+{"id": "lb:15e9a58b-15fe34c3", "verdict": "ok", "en": ["Anton's brain was working wildly.", "Anton's brain worked wildly."]}
+{"id": "8s:7e080e8", "verdict": "ok", "en": ["Strong light makes the brain more alert.", "Bright light makes the brain more alert."]}
+{"id": "lb:b18da00bf-b1c72b8cd", "verdict": "ok", "en": ["It must weigh over six kilos, right?", "It must weigh more than six kilos, right?"]}
+{"id": "lb:328d9d0bf-32d48caff", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a1aa255-2abe5a28", "verdict": "ok", "en": ["It weighs a hundred kilos.", "It weighs one hundred kilos."]}
+{"id": "lb:2ac4907f-2a59e69d", "verdict": "reject", "reason": "colloquial clause without a subject, not something to imitate"}
+{"id": "lb:1073f901-107c80b0", "verdict": "ok", "en": ["There are goals with nets on the beach."]}
+{"id": "lb:32aed58a6-32053f614", "verdict": "reject", "reason": "target word misanalysed: Hot is part of an English nickname; needs context"}
+{"id": "8s:85d6676", "verdict": "ok", "en": ["Last week a film was spread on the internet.", "Last week a video was spread on the internet.", "Last week a film was spread online."]}
+{"id": "8s:03bbc60", "verdict": "ok", "en": ["People have less freedom to go out."]}
+{"id": "8s:137cc6c", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "lb:32d2466bb-324ebfff1", "verdict": "ok", "en": ["They do not get any freedom.", "They get no freedom."]}
+{"id": "8s:03af789", "verdict": "ok", "en": ["It only exists in English right now.", "It is only available in English right now."]}
+{"id": "lb:b19734538-b1631da00", "verdict": "ok", "en": ["Actually, I should have English now.", "I am actually supposed to have English now."]}
+{"id": "lb:1075e2a9-10612daa", "verdict": "ok", "en": ["His English was too bad.", "His English was too poor."]}
+{"id": "8s:033be51", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03cfafb", "verdict": "ok", "en": ["The thieves leave almost no traces behind.", "The thieves leave almost no traces behind them.", "The thieves leave hardly any traces behind."]}
+{"id": "lb:105826dc-1061e9e9", "verdict": "ok", "en": ["Manuel was simply no thief.", "Manuel was simply not a thief."]}
+{"id": "lb:8a4f72168-8acd0878c", "verdict": "ok", "en": ["Education and studies affect all people's lives.", "Education and studies affect everyone's lives.", "Education and studies affect the lives of all people."]}
+{"id": "8s:06d96bf", "verdict": "ok", "en": ["He has taken part in doing the study.", "He has been involved in doing the study."]}
+{"id": "8s:c4e876a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32713a519-3281d353b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32eed1dfe-3277388b5", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a870d76a-8a3b9389f", "verdict": "ok", "en": ["Love is a strong force!", "Love is a powerful force!"]}
+{"id": "8s:7e139a5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:be40bf1", "verdict": "ok", "en": ["Two young men were going to rob a restaurant."]}
+{"id": "8s:7250d8c", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32626b86a-32254b374", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:130c26b", "verdict": "ok", "en": ["It can also be connected to the TV.", "It is also possible to connect it to the TV."]}
+{"id": "8s:f392149", "verdict": "ok", "en": ["It is on Friday that you relax.", "It is on Friday that one relaxes."]}
+{"id": "lb:322ea2514-32d55d487", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:324e2eb2f-32f366c5b", "verdict": "reject", "reason": "unsuitable content: violent news report"}
+{"id": "8s:062e0bc", "verdict": "ok", "en": ["He has worked on investigating criminals.", "He has worked with investigating criminals."]}
+{"id": "8s:0686246", "verdict": "ok", "en": ["They want harsher punishments for criminals.", "They want tougher punishments for criminals.", "They want harsher punishment for criminals."]}
+{"id": "lb:10a40c0f-105635de", "verdict": "ok", "en": ["You should not steal other people's things!", "One should not steal other people's things!", "You should not steal others' things!"]}
+{"id": "8s:068935a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:15818f75-15f467c6", "verdict": "ok", "en": ["She intended to fight and Lukas hesitated.", "She was planning to fight and Lukas hesitated."]}
+{"id": "8s:06ac3ba", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:326fef29f-32e463e49", "verdict": "reject", "reason": "unsuitable content: violent news report"}
+{"id": "lb:327f82e9a-323328af0", "verdict": "ok", "en": ["Everyone got proof that they had trained correctly.", "Everyone got proof that they had trained right.", "Everybody got proof that they had trained correctly."]}
+{"id": "8s:0a5a74a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:328aafe13-3289de632", "verdict": "ok", "en": ["The court said that they were guilty."]}
+{"id": "8s:0a606d0", "verdict": "ok", "en": ["They owe over three million kronor.", "They owe more than three million kronor.", "They owe over three million crowns."]}
+{"id": "lb:328f1645e-32ff15a6b", "verdict": "ok", "en": ["The police have not managed to arrest any suspected criminal.", "The police have not succeeded in arresting any suspected criminal."]}
+{"id": "8s:0af81cc", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "lb:32bd76ea0-3257c6b3b", "verdict": "ok", "en": ["Poor countries must start using more environmentally friendly energy.", "Poor countries have to start using more environmentally friendly energy.", "Poor countries must begin to use more environmentally friendly energy."]}
+{"id": "8s:130b5b9", "verdict": "ok", "en": ["Criminals cheat with taxes, benefits and pensions."]}
+{"id": "lb:32ccd2c70-328365add", "verdict": "ok", "en": ["These threats have become more common."]}
+{"id": "8s:1314cba", "verdict": "ok", "en": ["The plane seems to have had problems with the technology.", "The plane seems to have got problems with the technology."]}
+{"id": "lb:32e6595ff-32d489cc8", "verdict": "ok", "en": ["The prosecutor wants to sentence the man to seven years in prison.", "The prosecutor wants to sentence the man to seven years' imprisonment."]}
+{"id": "8s:1325dcb", "verdict": "ok", "en": ["The groups have also tested new technology together."]}
+{"id": "lb:32f0362c9-321a0e1d5", "verdict": "ok", "en": ["The prosecutor has had too poor evidence.", "The prosecutor has had too weak evidence.", "The prosecutor has had evidence that was too poor."]}
+{"id": "lb:32f32ae44-3210e262b", "verdict": "ok", "en": ["They suspect that he is the murderer."]}
+{"id": "8s:1335f79", "verdict": "reject", "reason": "unsuitable content: violent news report"}
+{"id": "lb:32f99fee3-3251a2865", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:133996c", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "lb:32fdcf061-32c0ca6a2", "verdict": "ok", "en": ["The emissions are a threat to the climate."]}
+{"id": "8s:136d212", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a48500d8-8a71a7110", "verdict": "ok", "en": ["It is a threat to democracy.", "That is a threat to democracy."]}
+{"id": "8s:137dbfe", "verdict": "ok", "en": ["He leads the work of finding the murderer.", "He is leading the work of finding the murderer.", "He leads the work to find the murderer."]}
+{"id": "lb:8a8355f81-8a9a66333", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "lb:8ac3a20ad-8a6d7fcc5", "verdict": "ok", "en": ["You can test how much you already know."]}
+{"id": "8s:138b38f", "verdict": "ok", "en": ["In total she stole almost three million kronor.", "Altogether she stole almost three million kronor.", "In total she stole nearly three million kronor."]}
+{"id": "8s:139a0c4", "verdict": "reject", "reason": "unidiomatic Swedish, not something to imitate"}
+{"id": "8s:13b0382", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13ce4e3", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:10fe5a6c-1000b1b7", "verdict": "ok", "en": ["All lessons were in English.", "All the lessons were in English."]}
+{"id": "8s:13df223", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:157e88bd-1561b1dd", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13f28eb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13f6acb", "verdict": "ok", "en": ["One of them was the suspected murderer."]}
+{"id": "lb:2a171c25-2a6604b3", "verdict": "ok", "en": ["Allan eats so much that he does not have the energy to fight.", "Allan eats so much that he cannot manage to fight."]}
+{"id": "8s:161caa4", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a32804a-2a5b3e00", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1669a18", "verdict": "ok", "en": ["Last year the number of refugees increased very much.", "Last year the number of refugees increased a great deal."]}
+{"id": "lb:2a36c64a-2a4d8610", "verdict": "ok", "en": ["Love does not like to fight.", "Love does not like fighting."]}
+{"id": "8s:166bbd6", "verdict": "ok", "en": ["The authorities have decided to reduce the number of visitors.", "The authorities have decided to decrease the number of visitors."]}
+{"id": "lb:321071bb2-322bfecb8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:1694a44", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:322e57108-32375ff12", "verdict": "ok", "en": ["The court of appeal sentenced them to ten years in prison for murder.", "The court of appeal sentenced them to ten years' imprisonment for murder."]}
+{"id": "8s:16a0763", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32381e1b6-327adc2d4", "verdict": "ok", "en": ["I do not know about the threats.", "I am not aware of the threats."]}
+{"id": "8s:16b969f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:323b26f52-3284971ce", "verdict": "ok", "en": ["They have tested the man's DNA."]}
+{"id": "8s:16c96a1", "verdict": "ok", "en": ["About ten people fought wildly with each other.", "Around ten people fought wildly with each other.", "About ten people were fighting wildly with each other."]}
+{"id": "lb:3257e33af-32c0c97e2", "verdict": "ok", "en": ["The threats against prosecutors have become more common in recent years.", "Threats against prosecutors have become more common in recent years.", "The threats against prosecutors have become more common in the last few years."]}
+{"id": "8s:16efcfd", "verdict": "ok", "en": ["Now the schools are going to test the pupils for drugs.", "Now the schools are going to test the students for drugs.", "Now the schools will test the pupils for drugs."]}
+{"id": "lb:32701b559-32236ada5", "verdict": "ok", "en": ["The evidence against him was good."]}
+{"id": "8s:3e10b29", "verdict": "ok", "en": ["The state is going to save a certain number of billions.", "The state will save a certain number of billions."]}
+{"id": "lb:328444a75-3249b40d4", "verdict": "ok", "en": ["The man was set free because there was no evidence.", "The man was released because there was no evidence.", "The man was set free since there was no evidence."]}
+{"id": "8s:3e2da60", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:3e4d75c", "verdict": "ok", "en": ["The suspected criminal got away without injuries.", "The suspected criminal escaped without injuries."]}
+{"id": "lb:329dba5cd-325fea8a5", "verdict": "ok", "en": ["The new government also wants to raise the tax on energy.", "The new government also wants to increase the tax on energy."]}
+{"id": "8s:3e535c8", "verdict": "ok", "en": ["Some of the works of art have been stolen.", "Some of the artworks have been stolen."]}
+{"id": "lb:32ce3a1ef-32a48207d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:3e80d5c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4603317", "verdict": "reject", "reason": "unsuitable content: violent news report"}
+{"id": "lb:32d7dba0f-32811dbba", "verdict": "ok", "en": ["She became so popular that she was called the people's princess."]}
