@@ -180,9 +180,9 @@ units = [
 title = "Glimpses of Sweden Today"
 themes = ["politics", "science", "business", "education"]
 units = [
-  { focus = "reading: economy", opens = [] },
-  { focus = "reading: government", opens = [] },
-  { focus = "reading: society", opens = [] },
-  { focus = "reading: school", opens = [] },
-  { focus = "reading", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
 ]
