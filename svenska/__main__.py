@@ -1,7 +1,7 @@
 """python3 -m svenska <step> [<step> ...]
 
   verify     raw/ matches raw/SHA256SUMS (raw data is never edited)
-  extract    raw corpora          -> build/cache/pool.jsonl.gz      (once; about 4 minutes)
+  extract    raw corpora          -> build/cache/pool.jsonl.gz      (once; about 8 minutes)
   plan       pool + config        -> build/plan.json, reports/plan.md        (seconds)
   choose     pool + plan          -> build/candidates/uNN.jsonl              (seconds)
   finalize   candidates + verdicts-> build/units/uNN.jsonl, reports/status.md (seconds)

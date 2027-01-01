@@ -1,100 +1,67 @@
-{"id": "8s:7bbac26", "unit": 4, "sv": "Många åker hit.", "en": ["Many people come here.", "Many come here.", "Many people travel here.", "Many people go here."], "source": "8 Sidor", "targets": ["hit/x"]}
-{"id": "8s:0a942b8", "unit": 4, "sv": "Ska du sluta?", "en": ["Are you going to stop?", "Are you going to quit?", "Will you stop?"], "source": "8 Sidor", "targets": ["inf", "sluta/vb"]}
-{"id": "8s:f905349", "unit": 4, "sv": "Det finns inte plats.", "en": ["There is no room.", "There is no space.", "There is not room."], "source": "8 Sidor", "targets": ["plats/nn"]}
-{"id": "lb:106a5506-10d5b312", "unit": 4, "sv": "Maja bara fortsätter.", "en": ["Maja just continues.", "Maja just keeps going.", "Maja just carries on."], "source": "LäSBarT", "targets": ["fortsätta/vb"]}
-{"id": "8s:03832f3", "unit": 4, "sv": "Han flyger nu tillbaka.", "en": ["He is now flying back.", "He now flies back.", "He is flying back now."], "source": "8 Sidor", "targets": ["flyga/vb"]}
-{"id": "8s:4c4f065", "unit": 4, "sv": "Det blir svårt.", "en": ["It will be difficult.", "It will be hard.", "It is going to be difficult.", "It gets difficult."], "source": "8 Sidor", "targets": ["bli/vb", "svår/av"]}
-{"id": "lb:1008c2fe-1017bad0", "unit": 4, "sv": "Alla ser det.", "en": ["Everyone sees it.", "Everybody sees it.", "Everyone sees that.", "Everyone can see it."], "source": "LäSBarT", "targets": ["se/vb"]}
-{"id": "8s:dbec7ec", "unit": 4, "sv": "Jag kör bil.", "en": ["I drive a car.", "I am driving a car.", "I drive."], "source": "8 Sidor", "targets": ["bil/nn", "köra/vb"]}
-{"id": "lb:106244ad-1083883f", "unit": 4, "sv": "Jag säger inget.", "en": ["I say nothing.", "I am saying nothing.", "I am not saying anything.", "I do not say anything."], "source": "LäSBarT", "targets": ["säga/vb"]}
-{"id": "lb:10007c00-10c3fe25", "unit": 4, "sv": "Är det sant?", "en": ["Is it true?", "Is that true?"], "source": "LäSBarT", "targets": ["sann/av"]}
-{"id": "lb:109cf28c-10cebe5b", "unit": 4, "sv": "Jag får hjälp av Jenny.", "en": ["I get help from Jenny.", "I am getting help from Jenny."], "source": "LäSBarT", "targets": ["av/x", "hjälp/nn"]}
-{"id": "lb:1074f5ee-108557ee", "unit": 4, "sv": "Sitter du här?", "en": ["Are you sitting here?", "Do you sit here?"], "source": "LäSBarT", "targets": ["sitta/vb"]}
-{"id": "lb:2a018c8a-2a17c398", "unit": 4, "sv": "Först kommer Jaff.", "en": ["First comes Jaff.", "Jaff comes first."], "source": "LäSBarT", "targets": ["först/x"]}
-{"id": "lb:103a4f7d-1053ecd1", "unit": 4, "sv": "Vi går in.", "en": ["We go in.", "We are going in."], "source": "LäSBarT", "targets": ["in/x"]}
-{"id": "lb:1042a690-10b6c056", "unit": 4, "sv": "Maria börjar om.", "en": ["Maria starts over.", "Maria starts again.", "Maria is starting over.", "Maria begins again."], "source": "LäSBarT", "targets": ["börja/vb"]}
-{"id": "8s:033e6c5", "unit": 4, "sv": "Det lovar han.", "en": ["He promises that.", "He promises it.", "That he promises."], "source": "8 Sidor", "targets": ["lova/vb"]}
-{"id": "8s:135d852", "unit": 4, "sv": "Hon ser dåligt.", "en": ["She sees poorly.", "She sees badly.", "She has poor eyesight."], "source": "8 Sidor", "targets": ["dålig/av", "se/vb"]}
-{"id": "8s:96c6a0a", "unit": 4, "sv": "En del slutar.", "en": ["Some quit.", "Some people quit.", "Some stop.", "Some people stop."], "source": "8 Sidor", "targets": ["del/nn", "sluta/vb"]}
-{"id": "lb:2a2f112b-2a6b6f3e", "unit": 4, "sv": "De åker buss.", "en": ["They go by bus.", "They take the bus.", "They ride the bus.", "They are going by bus."], "source": "LäSBarT", "targets": ["buss/nn"]}
-{"id": "8s:4cf7c88", "unit": 4, "sv": "Det är fel.", "en": ["It is wrong.", "That is wrong."], "source": "8 Sidor", "targets": ["fel/av"]}
-{"id": "lb:b12019537-b1a6e8a40", "unit": 4, "sv": "Ska Percy komma hit?", "en": ["Is Percy going to come here?", "Will Percy come here?", "Is Percy coming here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
-{"id": "8s:7e50300", "unit": 4, "sv": "Många behöver hjälp.", "en": ["Many people need help.", "Many need help."], "source": "8 Sidor", "targets": ["behöva/vb", "hjälp/nn"]}
-{"id": "8s:88a8cd1", "unit": 4, "sv": "Alla kan inte få plats.", "en": ["Not everyone can fit.", "Everyone cannot fit.", "There is not room for everyone."], "source": "8 Sidor", "targets": ["inf", "plats/nn"]}
-{"id": "8s:ccf0be7", "unit": 4, "sv": "De vill inte flyga.", "en": ["They do not want to fly."], "source": "8 Sidor", "targets": ["flyga/vb", "inf"]}
-{"id": "8s:7bfd5b8", "unit": 4, "sv": "Det är svårt.", "en": ["It is difficult.", "It is hard.", "That is difficult."], "source": "8 Sidor", "targets": ["svår/av"]}
-{"id": "8s:f9aeaab", "unit": 4, "sv": "Har du bil?", "en": ["Do you have a car?"], "source": "8 Sidor", "targets": ["bil/nn"]}
-{"id": "8s:f3cb6db", "unit": 4, "sv": "Nu kör vi!", "en": ["Now we go!", "Here we go!", "Let's go!", "Now we drive!"], "source": "8 Sidor", "targets": ["köra/vb"]}
-{"id": "lb:10e08a8f-10dd1c36", "unit": 4, "sv": "Hon säger inget.", "en": ["She says nothing.", "She is saying nothing.", "She is not saying anything.", "She does not say anything."], "source": "LäSBarT", "targets": ["säga/vb"]}
-{"id": "lb:b1c9f4ac8-b116c3936", "unit": 4, "sv": "Det är sant.", "en": ["It is true.", "That is true."], "source": "LäSBarT", "targets": ["sann/av"]}
-{"id": "lb:2a192225-2a7d1aae", "unit": 4, "sv": "Här sitter Alva.", "en": ["Alva is sitting here.", "Alva sits here.", "Here sits Alva."], "source": "LäSBarT", "targets": ["sitta/vb"]}
-{"id": "lb:10857843-106d7012", "unit": 4, "sv": "Jenny är först in.", "en": ["Jenny is first in.", "Jenny is the first one in.", "Jenny is the first in."], "source": "LäSBarT", "targets": ["först/x", "in/x"]}
-{"id": "lb:10a3830d-10d0aea5", "unit": 4, "sv": "Hon börjar gå.", "en": ["She starts to walk.", "She starts walking.", "She begins to walk.", "She starts to go."], "source": "LäSBarT", "targets": ["börja/vb", "inf"]}
-{"id": "lb:2a08602a-2a5b428e", "unit": 4, "sv": "Hur blir det?", "en": ["How will it be?", "How is it going to be?", "How will it turn out?"], "source": "LäSBarT", "targets": ["bli/vb"]}
-{"id": "8s:a4913de", "unit": 4, "sv": "Än är ingenting klart.", "en": ["Nothing is settled yet.", "Nothing is decided yet.", "Nothing is finished yet.", "Nothing is done yet.", "Nothing is ready yet."], "source": "8 Sidor", "targets": ["än/x"]}
-{"id": "8s:16534c8", "unit": 4, "sv": "Det är dåligt.", "en": ["It is bad.", "That is bad."], "source": "8 Sidor", "targets": ["dålig/av"]}
-{"id": "lb:3278e69e4-32b99dd5d", "unit": 4, "sv": "Nordirland är en del av Storbritannien.", "en": ["Northern Ireland is a part of Great Britain.", "Northern Ireland is part of Great Britain.", "Northern Ireland is a part of the United Kingdom.", "Northern Ireland is part of the United Kingdom."], "source": "LäSBarT", "targets": ["av/x", "del/nn"]}
-{"id": "8s:960738d", "unit": 4, "sv": "Hon åker buss själv.", "en": ["She goes by bus by herself.", "She takes the bus by herself.", "She takes the bus alone.", "She goes by bus alone."], "source": "8 Sidor", "targets": ["buss/nn"]}
-{"id": "lb:2a4e0d5f-2a849e51", "unit": 4, "sv": "Allt är fel.", "en": ["Everything is wrong."], "source": "LäSBarT", "targets": ["fel/av"]}
-{"id": "lb:b16975d91-b134481dc", "unit": 4, "sv": "Får Ludde komma hit?", "en": ["May Ludde come here?", "Can Ludde come here?", "Is Ludde allowed to come here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
-{"id": "8s:72eff10", "unit": 4, "sv": "De måste sluta.", "en": ["They must stop.", "They have to stop.", "They must quit.", "They have to quit."], "source": "8 Sidor", "targets": ["inf", "sluta/vb"]}
-{"id": "lb:109bbdcf-10e8912c", "unit": 4, "sv": "Det behöver ni inte.", "en": ["You do not need that.", "You do not need to."], "source": "LäSBarT", "targets": ["behöva/vb"]}
-{"id": "lb:10304cff-1068eb25", "unit": 4, "sv": "Vad ska vi ta då?", "en": ["What shall we take then?", "What should we take then?", "What are we going to take then?"], "source": "LäSBarT", "targets": ["inf", "ta/vb"]}
-{"id": "8s:85e1b8e", "unit": 4, "sv": "Hon ska fortsätta.", "en": ["She is going to continue.", "She will continue."], "source": "8 Sidor", "targets": ["fortsätta/vb", "inf"]}
-{"id": "8s:f98738e", "unit": 4, "sv": "Greta Thunberg vill inte flyga.", "en": ["Greta Thunberg does not want to fly."], "source": "8 Sidor", "targets": ["flyga/vb", "inf"]}
-{"id": "8s:0689763", "unit": 4, "sv": "Det kan vara svårt.", "en": ["It can be difficult.", "It can be hard.", "It may be difficult."], "source": "8 Sidor", "targets": ["inf", "svår/av"]}
 {"id": "lb:b1c56602c-b159f3d2b", "unit": 4, "sv": "Ska vi gå på bio?", "en": ["Shall we go to the cinema?", "Shall we go to the movies?", "Should we go to the cinema?", "Are we going to the cinema?"], "source": "LäSBarT", "targets": ["bio/nn", "inf"]}
-{"id": "lb:103deec2-10e2ca82", "unit": 4, "sv": "Där ser du!", "en": ["There, you see!", "You see!", "There you see!"], "source": "LäSBarT", "targets": ["se/vb"]}
-{"id": "8s:96860da", "unit": 4, "sv": "De får inte köra bil.", "en": ["They are not allowed to drive a car.", "They may not drive a car.", "They are not allowed to drive.", "They must not drive a car."], "source": "8 Sidor", "targets": ["bil/nn", "inf", "köra/vb"]}
-{"id": "lb:10768d98-1014fac6", "unit": 4, "sv": "Det är inte sant!", "en": ["It is not true!", "That is not true!"], "source": "LäSBarT", "targets": ["sann/av"]}
+{"id": "8s:0a094b9", "unit": 4, "sv": "De är på sjukhus.", "en": ["They are in hospital.", "They are in the hospital.", "They are at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "lb:1008102f-10722aef", "unit": 4, "sv": "Hjälper ni till?", "en": ["Are you helping out?", "Do you help out?", "Are you helping?"], "source": "LäSBarT", "targets": ["hjälpa/vb"]}
+{"id": "8s:960738d", "unit": 4, "sv": "Hon åker buss själv.", "en": ["She goes by bus by herself.", "She takes the bus by herself.", "She takes the bus alone.", "She goes by bus alone."], "source": "8 Sidor", "targets": ["själv/x"]}
+{"id": "8s:7bfd5b8", "unit": 4, "sv": "Det är svårt.", "en": ["It is difficult.", "It is hard.", "That is difficult."], "source": "8 Sidor", "targets": ["svår/av"]}
+{"id": "lb:1042a690-10b6c056", "unit": 4, "sv": "Maria börjar om.", "en": ["Maria starts over.", "Maria starts again.", "Maria is starting over.", "Maria begins again."], "source": "LäSBarT", "targets": ["börja/vb"]}
+{"id": "lb:1008c2fe-1017bad0", "unit": 4, "sv": "Alla ser det.", "en": ["Everyone sees it.", "Everybody sees it.", "Everyone sees that.", "Everyone can see it."], "source": "LäSBarT", "targets": ["se/vb"]}
+{"id": "lb:106a5506-10d5b312", "unit": 4, "sv": "Maja bara fortsätter.", "en": ["Maja just continues.", "Maja just keeps going.", "Maja just carries on."], "source": "LäSBarT", "targets": ["fortsätta/vb"]}
+{"id": "lb:1074f5ee-108557ee", "unit": 4, "sv": "Sitter du här?", "en": ["Are you sitting here?", "Do you sit here?"], "source": "LäSBarT", "targets": ["sitta/vb"]}
+{"id": "lb:103a4f7d-1053ecd1", "unit": 4, "sv": "Vi går in.", "en": ["We go in.", "We are going in."], "source": "LäSBarT", "targets": ["in/x"]}
+{"id": "lb:10007c00-10c3fe25", "unit": 4, "sv": "Är det sant?", "en": ["Is it true?", "Is that true?"], "source": "LäSBarT", "targets": ["sann/av"]}
+{"id": "8s:7bbac26", "unit": 4, "sv": "Många åker hit.", "en": ["Many people come here.", "Many come here.", "Many people travel here.", "Many people go here."], "source": "8 Sidor", "targets": ["hit/x", "mången/x"]}
+{"id": "lb:10a3830d-10d0aea5", "unit": 4, "sv": "Hon börjar gå.", "en": ["She starts to walk.", "She starts walking.", "She begins to walk.", "She starts to go."], "source": "LäSBarT", "targets": ["börja/vb", "inf"]}
+{"id": "lb:2a192225-2a7d1aae", "unit": 4, "sv": "Här sitter Alva.", "en": ["Alva is sitting here.", "Alva sits here.", "Here sits Alva."], "source": "LäSBarT", "targets": ["sitta/vb"]}
+{"id": "lb:109cf28c-10cebe5b", "unit": 4, "sv": "Jag får hjälp av Jenny.", "en": ["I get help from Jenny.", "I am getting help from Jenny."], "source": "LäSBarT", "targets": ["av/x", "hjälp/nn"]}
+{"id": "lb:157d19a1-15ddfdf2", "unit": 4, "sv": "Är du inte klok?", "en": ["Are you out of your mind?", "Are you crazy?"], "source": "LäSBarT", "targets": ["klok/av"]}
+{"id": "lb:b12019537-b1a6e8a40", "unit": 4, "sv": "Ska Percy komma hit?", "en": ["Is Percy going to come here?", "Will Percy come here?", "Is Percy coming here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
+{"id": "8s:0a942b8", "unit": 4, "sv": "Ska du sluta?", "en": ["Are you going to stop?", "Are you going to quit?", "Will you stop?"], "source": "8 Sidor", "targets": ["inf", "sluta/vb"]}
+{"id": "8s:3ead66f", "unit": 4, "sv": "Många är där på semester.", "en": ["Many people are there on holiday.", "Many are there on holiday.", "Many people are there on vacation."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "lb:1590d5ff-1558156e", "unit": 4, "sv": "Den kanske hjälper.", "en": ["Maybe it helps.", "It might help.", "Perhaps it helps."], "source": "LäSBarT", "targets": ["hjälpa/vb"]}
+{"id": "lb:2a566e2d-2abac271", "unit": 4, "sv": "Du ser själv!", "en": ["You see for yourself!", "You can see for yourself!", "You see yourself!"], "source": "LäSBarT", "targets": ["se/vb", "själv/x"]}
+{"id": "8s:0689763", "unit": 4, "sv": "Det kan vara svårt.", "en": ["It can be difficult.", "It can be hard.", "It may be difficult."], "source": "8 Sidor", "targets": ["inf", "svår/av"]}
 {"id": "lb:2a64cb31-2aa8b203", "unit": 4, "sv": "Där sitter Stina.", "en": ["Stina is sitting there.", "Stina sits there.", "There sits Stina."], "source": "LäSBarT", "targets": ["sitta/vb"]}
-{"id": "8s:1691773", "unit": 4, "sv": "Ingen får komma in.", "en": ["No one is allowed to come in.", "Nobody is allowed to come in.", "No one may come in.", "No one can come in."], "source": "8 Sidor", "targets": ["in/x", "inf"]}
-{"id": "8s:85ca95d", "unit": 4, "sv": "Vi börjar nu!", "en": ["We start now!", "We are starting now!", "We begin now!"], "source": "8 Sidor", "targets": ["börja/vb"]}
-{"id": "lb:2ab25222-2a5b7f16", "unit": 4, "sv": "Det lovar jag.", "en": ["I promise that.", "I promise.", "I promise it."], "source": "LäSBarT", "targets": ["lova/vb"]}
-{"id": "8s:4c3d925", "unit": 4, "sv": "Allt är dåligt.", "en": ["Everything is bad."], "source": "8 Sidor", "targets": ["dålig/av"]}
-{"id": "8s:06911e7", "unit": 4, "sv": "En del vill komma till Sverige.", "en": ["Some want to come to Sweden.", "Some people want to come to Sweden."], "source": "8 Sidor", "targets": ["del/nn", "inf"]}
-{"id": "lb:b17ccd800-b121b4100", "unit": 4, "sv": "Ska nån komma hit?", "en": ["Is someone going to come here?", "Is anyone going to come here?", "Will someone come here?", "Will anyone come here?", "Is someone coming here?", "Is anyone coming here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
-{"id": "8s:856e249", "unit": 4, "sv": "Nu slutar de.", "en": ["Now they are stopping.", "Now they stop.", "Now they are quitting.", "Now they quit."], "source": "8 Sidor", "targets": ["sluta/vb"]}
-{"id": "lb:2a6008a0-2a0143f5", "unit": 4, "sv": "Nu behöver Inez Lina.", "en": ["Now Inez needs Lina.", "Inez needs Lina now."], "source": "LäSBarT", "targets": ["behöva/vb"]}
-{"id": "lb:102f5a65-1094bf98", "unit": 4, "sv": "Jag är så klart först på plats.", "en": ["Of course I am the first one there.", "I am of course the first one there.", "Of course I am the first to arrive.", "Of course I am first on the scene."], "source": "LäSBarT", "targets": ["först/x", "plats/nn"]}
-{"id": "8s:06a6c5a", "unit": 4, "sv": "De har det svårt.", "en": ["They have a hard time.", "They are having a hard time.", "They have it hard."], "source": "8 Sidor", "targets": ["svår/av"]}
+{"id": "lb:10768d98-1014fac6", "unit": 4, "sv": "Det är inte sant!", "en": ["It is not true!", "That is not true!"], "source": "LäSBarT", "targets": ["sann/av"]}
+{"id": "8s:72eff10", "unit": 4, "sv": "De måste sluta.", "en": ["They must stop.", "They have to stop.", "They must quit.", "They have to quit."], "source": "8 Sidor", "targets": ["inf", "sluta/vb"]}
 {"id": "8s:137e0f1", "unit": 4, "sv": "Bridget Jones är tillbaka på bio.", "en": ["Bridget Jones is back at the cinema.", "Bridget Jones is back in cinemas.", "Bridget Jones is back at the movies.", "Bridget Jones is back in theaters."], "source": "8 Sidor", "targets": ["bio/nn"]}
-{"id": "lb:15936250-1540bc1f", "unit": 4, "sv": "Ser du något?", "en": ["Do you see anything?", "Do you see something?", "Can you see anything?"], "source": "LäSBarT", "targets": ["se/vb"]}
-{"id": "8s:4c8721e", "unit": 4, "sv": "Rosberg kör en Mercedes.", "en": ["Rosberg drives a Mercedes.", "Rosberg is driving a Mercedes."], "source": "8 Sidor", "targets": ["köra/vb"]}
-{"id": "lb:2a3d0c16-2a6c2ea0", "unit": 4, "sv": "Vad säger du?", "en": ["What do you say?", "What are you saying?"], "source": "LäSBarT", "targets": ["säga/vb"]}
-{"id": "lb:b1900cf6b-b1ad36b5d", "unit": 4, "sv": "Det kan inte vara sant.", "en": ["It cannot be true.", "That cannot be true."], "source": "LäSBarT", "targets": ["inf", "sann/av"]}
-{"id": "lb:8a9d9980f-8ad1dda34", "unit": 4, "sv": "Han behöver hjälp av andra.", "en": ["He needs help from others.", "He needs help from other people."], "source": "LäSBarT", "targets": ["av/x", "behöva/vb", "hjälp/nn"]}
-{"id": "8s:dbcaee0", "unit": 4, "sv": "Alla måste sitta.", "en": ["Everyone must sit.", "Everyone has to sit.", "Everybody must sit.", "Everyone must sit down."], "source": "8 Sidor", "targets": ["inf", "sitta/vb"]}
-{"id": "lb:2a341a3d-2a081117", "unit": 4, "sv": "Får jag komma in?", "en": ["May I come in?", "Can I come in?", "Am I allowed to come in?"], "source": "LäSBarT", "targets": ["in/x", "inf"]}
+{"id": "8s:7b1eb83", "unit": 4, "sv": "Många vill inte åka taxi nu.", "en": ["Many people do not want to take a taxi now.", "Many do not want to take a taxi now.", "Many people do not want to go by taxi now."], "source": "8 Sidor", "targets": ["inf", "mången/x"]}
+{"id": "8s:06a6c5a", "unit": 4, "sv": "De har det svårt.", "en": ["They have a hard time.", "They are having a hard time.", "They have it hard."], "source": "8 Sidor", "targets": ["svår/av"]}
+{"id": "lb:103deec2-10e2ca82", "unit": 4, "sv": "Där ser du!", "en": ["There, you see!", "You see!", "There you see!"], "source": "LäSBarT", "targets": ["se/vb"]}
+{"id": "8s:85e1b8e", "unit": 4, "sv": "Hon ska fortsätta.", "en": ["She is going to continue.", "She will continue."], "source": "8 Sidor", "targets": ["fortsätta/vb", "inf"]}
+{"id": "8s:7ea3ffe", "unit": 4, "sv": "De är kvar.", "en": ["They are still there.", "They are still here.", "They remain."], "source": "8 Sidor", "targets": ["kvar/x"]}
+{"id": "8s:cc7d9b4", "unit": 4, "sv": "Jag undrar varför.", "en": ["I wonder why.", "I am wondering why."], "source": "8 Sidor", "targets": ["undra/vb"]}
+{"id": "lb:32d576d23-328bfa52b", "unit": 4, "sv": "Det är inte klokt.", "en": ["That is crazy.", "It is crazy.", "That is not wise.", "It is not wise."], "source": "LäSBarT", "targets": ["klok/av"]}
+{"id": "lb:b16975d91-b134481dc", "unit": 4, "sv": "Får Ludde komma hit?", "en": ["May Ludde come here?", "Can Ludde come here?", "Is Ludde allowed to come here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
+{"id": "8s:7bdaaad", "unit": 4, "sv": "Han är på sjukhus.", "en": ["He is in hospital.", "He is in the hospital.", "He is at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "lb:b12c088b4-b1e2dc54f", "unit": 4, "sv": "Det hjälper inte.", "en": ["It does not help.", "That does not help.", "It is not helping."], "source": "LäSBarT", "targets": ["hjälpa/vb"]}
 {"id": "lb:2a5cb0db-2a6b5178", "unit": 4, "sv": "De börjar gå.", "en": ["They start to walk.", "They start walking.", "They begin to walk.", "They start to go."], "source": "LäSBarT", "targets": ["börja/vb", "inf"]}
-{"id": "lb:10ef58a6-108e7633", "unit": 4, "sv": "Jag lovar!", "en": ["I promise!"], "source": "LäSBarT", "targets": ["lova/vb"]}
-{"id": "8s:dbbbedd", "unit": 4, "sv": "Det vet ingen än.", "en": ["Nobody knows that yet.", "No one knows that yet.", "Nobody knows yet.", "No one knows yet."], "source": "8 Sidor", "targets": ["än/x"]}
-{"id": "8s:16b26ac", "unit": 4, "sv": "De får dålig hjälp.", "en": ["They get poor help.", "They get bad help.", "They receive poor help.", "They are getting poor help.", "They are getting bad help."], "source": "8 Sidor", "targets": ["dålig/av", "hjälp/nn"]}
-{"id": "lb:b12f7ea5b-b1450cb1a", "unit": 4, "sv": "Kan ni komma över hit?", "en": ["Can you come over here?"], "source": "LäSBarT", "targets": ["hit/x", "inf"]}
-{"id": "8s:dbcc152", "unit": 4, "sv": "Nu slutar han.", "en": ["Now he is quitting.", "Now he quits.", "Now he is stopping.", "Now he stops."], "source": "8 Sidor", "targets": ["sluta/vb"]}
-{"id": "8s:db0b5e0", "unit": 4, "sv": "Han ska fortsätta.", "en": ["He is going to continue.", "He will continue."], "source": "8 Sidor", "targets": ["fortsätta/vb", "inf"]}
-{"id": "8s:f9b07a7", "unit": 4, "sv": "De flyger inte och åker inte bil.", "en": ["They do not fly and do not go by car.", "They do not fly and they do not go by car.", "They do not fly and do not travel by car.", "They do not fly and they do not travel by car."], "source": "8 Sidor", "targets": ["bil/nn", "flyga/vb"]}
-{"id": "8s:165bb08", "unit": 4, "sv": "Det är inte svårt.", "en": ["It is not difficult.", "It is not hard.", "That is not difficult.", "That is not hard."], "source": "8 Sidor", "targets": ["svår/av"]}
-{"id": "8s:7b1d471", "unit": 4, "sv": "Den kan köra själv.", "en": ["It can drive by itself.", "It can drive itself.", "It can drive on its own."], "source": "8 Sidor", "targets": ["inf", "köra/vb"]}
-{"id": "lb:2afc9ba5-2adc82b8", "unit": 4, "sv": "Vad säger ni?", "en": ["What do you say?", "What are you saying?"], "source": "LäSBarT", "targets": ["säga/vb"]}
-{"id": "8s:cc937f3", "unit": 4, "sv": "Inget av det är sant.", "en": ["None of it is true.", "None of that is true."], "source": "8 Sidor", "targets": ["av/x", "sann/av"]}
-{"id": "lb:10433ed4-10af45f9", "unit": 4, "sv": "Får jag sitta här?", "en": ["May I sit here?", "Can I sit here?"], "source": "LäSBarT", "targets": ["inf", "sitta/vb"]}
-{"id": "8s:0a6d506", "unit": 4, "sv": "De vill vara först.", "en": ["They want to be first."], "source": "8 Sidor", "targets": ["först/x", "inf"]}
-{"id": "lb:2a661167-2ae73196", "unit": 4, "sv": "Vill du komma in?", "en": ["Do you want to come in?", "Would you like to come in?"], "source": "LäSBarT", "targets": ["in/x", "inf"]}
-{"id": "8s:7b612b4", "unit": 4, "sv": "Vi är inte där än.", "en": ["We are not there yet."], "source": "8 Sidor", "targets": ["än/x"]}
-{"id": "8s:13ff9d8", "unit": 4, "sv": "En del tycker att det är fel.", "en": ["Some people think that it is wrong.", "Some think that it is wrong.", "Some people think that is wrong.", "Some think that is wrong."], "source": "8 Sidor", "targets": ["del/nn", "fel/av"]}
-{"id": "8s:7b6bd12", "unit": 4, "sv": "De måste vänta.", "en": ["They must wait.", "They have to wait."], "source": "8 Sidor", "targets": ["inf"]}
-{"id": "8s:96c4d97", "unit": 4, "sv": "Vi får se!", "en": ["We will see!", "We shall see!"], "source": "8 Sidor", "targets": ["inf", "se/vb"]}
+{"id": "lb:b15c45a76-b1af658b7", "unit": 4, "sv": "Är du kvar?", "en": ["Are you still there?", "Are you still here?"], "source": "LäSBarT", "targets": ["kvar/x"]}
+{"id": "8s:dbcaee0", "unit": 4, "sv": "Alla måste sitta.", "en": ["Everyone must sit.", "Everyone has to sit.", "Everybody must sit.", "Everyone must sit down."], "source": "8 Sidor", "targets": ["inf", "sitta/vb"]}
+{"id": "lb:2a1c0b39-2a13bbde", "unit": 4, "sv": "Där brukar Love sitta.", "en": ["Love usually sits there.", "That is where Love usually sits."], "source": "LäSBarT", "targets": ["bruka/vb", "inf", "sitta/vb"]}
+{"id": "8s:16ea76d", "unit": 4, "sv": "Nu tar jag semester!", "en": ["Now I am taking a holiday!", "Now I am taking a vacation!", "Now I am going on holiday!"], "source": "8 Sidor", "targets": ["ta/vb"]}
+{"id": "8s:7ef0adb", "unit": 4, "sv": "Hon är på sjukhus.", "en": ["She is in hospital.", "She is in the hospital.", "She is at the hospital."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "8s:f905349", "unit": 4, "sv": "Det finns inte plats.", "en": ["There is no room.", "There is no space.", "There is not room."], "source": "8 Sidor", "targets": ["plats/nn"]}
+{"id": "8s:0aa2fca", "unit": 4, "sv": "Han är nu på sjukhus.", "en": ["He is now in hospital.", "He is now in the hospital.", "He is in the hospital now."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "8s:88a8cd1", "unit": 4, "sv": "Alla kan inte få plats.", "en": ["Not everyone can fit.", "Everyone cannot fit.", "There is not room for everyone."], "source": "8 Sidor", "targets": ["inf", "plats/nn"]}
+{"id": "8s:96860da", "unit": 4, "sv": "De får inte köra bil.", "en": ["They are not allowed to drive a car.", "They may not drive a car.", "They are not allowed to drive.", "They must not drive a car."], "source": "8 Sidor", "targets": ["inf"]}
+{"id": "8s:db856fb", "unit": 4, "sv": "Nu är han på sjukhus.", "en": ["Now he is in hospital.", "Now he is in the hospital.", "He is in the hospital now."], "source": "8 Sidor", "targets": ["sjukhus/nn"]}
+{"id": "8s:7e29fa5", "unit": 4, "sv": "Han håller på att ta körkort.", "en": ["He is getting his driving licence.", "He is in the process of getting a driving licence.", "He is getting his driver's license."], "source": "8 Sidor", "targets": ["inf", "ta/vb"]}
+{"id": "lb:106244ad-1083883f", "unit": 4, "sv": "Jag säger inget.", "en": ["I say nothing.", "I am saying nothing.", "I am not saying anything.", "I do not say anything."], "source": "LäSBarT", "targets": ["säga/vb"]}
+{"id": "lb:10e08a8f-10dd1c36", "unit": 4, "sv": "Hon säger inget.", "en": ["She says nothing.", "She is saying nothing.", "She is not saying anything.", "She does not say anything."], "source": "LäSBarT", "targets": ["säga/vb"]}
+{"id": "lb:15936250-1540bc1f", "unit": 4, "sv": "Ser du något?", "en": ["Do you see anything?", "Do you see something?", "Can you see anything?"], "source": "LäSBarT", "targets": ["se/vb"]}
+{"id": "lb:2a3d0c16-2a6c2ea0", "unit": 4, "sv": "Vad säger du?", "en": ["What do you say?", "What are you saying?"], "source": "LäSBarT", "targets": ["säga/vb"]}
+{"id": "lb:2a76874f-2a75f0c7", "unit": 4, "sv": "Hon ser ingenting.", "en": ["She sees nothing.", "She does not see anything.", "She cannot see anything."], "source": "LäSBarT", "targets": ["se/vb"]}
 {"id": "lb:2a7c418d-2a6bea7e", "unit": 4, "sv": "Vill ni ha?", "en": ["Do you want some?", "Do you want any?", "Would you like some?"], "source": "LäSBarT", "targets": ["inf"]}
 {"id": "lb:2abbe698-2a34a664", "unit": 4, "sv": "Hon vill veta.", "en": ["She wants to know."], "source": "LäSBarT", "targets": ["inf"]}
+{"id": "8s:7b0a8c9", "unit": 4, "sv": "Många gör det.", "en": ["Many do that.", "Many people do that.", "Many do it."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "8s:7b47fdf", "unit": 4, "sv": "Många är med.", "en": ["Many are taking part.", "Many people are taking part.", "Many are joining in."], "source": "8 Sidor", "targets": ["mången/x"]}
+{"id": "lb:2ad0d680-2a05f96f", "unit": 4, "sv": "Tror du det?", "en": ["Do you think so?", "Do you believe that?", "Do you think that?"], "source": "LäSBarT", "targets": ["tro/vb"]}
+{"id": "8s:7b6bd12", "unit": 4, "sv": "De måste vänta.", "en": ["They must wait.", "They have to wait."], "source": "8 Sidor", "targets": ["inf"]}
 {"id": "lb:2ad56494-2a4c43ce", "unit": 4, "sv": "Får jag se?", "en": ["May I see?", "Can I see?"], "source": "LäSBarT", "targets": ["inf", "se/vb"]}
-{"id": "lb:2a566e2d-2abac271", "unit": 4, "sv": "Du ser själv!", "en": ["You see for yourself!", "You can see for yourself!", "You see yourself!"], "source": "LäSBarT", "targets": ["se/vb"]}
-{"id": "lb:2a76874f-2a75f0c7", "unit": 4, "sv": "Hon ser ingenting.", "en": ["She sees nothing.", "She does not see anything.", "She cannot see anything."], "source": "LäSBarT", "targets": ["se/vb"]}
-{"id": "lb:2ad0c697-2a2f20de", "unit": 4, "sv": "Ser du inte?", "en": ["Do you not see?", "Can you not see?"], "source": "LäSBarT", "targets": ["se/vb"]}
 {"id": "lb:2aebc56e-2ab12ae5", "unit": 4, "sv": "Vad ser du?", "en": ["What do you see?", "What can you see?"], "source": "LäSBarT", "targets": ["se/vb"]}
 {"id": "lb:2af844d0-2aa715fd", "unit": 4, "sv": "Ser du nu?", "en": ["Do you see now?", "Can you see now?"], "source": "LäSBarT", "targets": ["se/vb"]}
+{"id": "8s:7e50300", "unit": 4, "sv": "Många behöver hjälp.", "en": ["Many people need help.", "Many need help."], "source": "8 Sidor", "targets": ["hjälp/nn", "mången/x"]}
+{"id": "lb:2afc9ba5-2adc82b8", "unit": 4, "sv": "Vad säger ni?", "en": ["What do you say?", "What are you saying?"], "source": "LäSBarT", "targets": ["säga/vb"]}
 {"id": "lb:8a3d619bc-8a5128afc", "unit": 4, "sv": "Nu slutar hon.", "en": ["Now she is quitting.", "Now she quits.", "Now she is stopping.", "Now she stops."], "source": "LäSBarT", "targets": ["sluta/vb"]}
+{"id": "8s:7e90aa1", "unit": 4, "sv": "Det tror många.", "en": ["Many people think so.", "Many think so.", "Many people believe that."], "source": "8 Sidor", "targets": ["mången/x", "tro/vb"]}
 {"id": "lb:b12154e7c-b1677a25b", "unit": 4, "sv": "Ska vi gå?", "en": ["Shall we go?", "Should we go?", "Are we going to go?"], "source": "LäSBarT", "targets": ["inf"]}
-{"id": "8s:030d1c9", "unit": 4, "sv": "De slutar.", "en": ["They quit.", "They stop.", "They are quitting.", "They are stopping."], "source": "8 Sidor", "targets": ["sluta/vb"]}
-{"id": "lb:b1479ebd2-b1bc62365", "unit": 4, "sv": "Jag vill veta!", "en": ["I want to know!"], "source": "LäSBarT", "targets": ["inf"]}
-{"id": "8s:0a037eb", "unit": 4, "sv": "Kanske blir vi kvar.", "en": ["Maybe we will stay.", "Perhaps we will stay.", "Maybe we are staying.", "Maybe we will remain."], "source": "8 Sidor", "targets": ["bli/vb"]}

@@ -1,100 +1,58 @@
-{"id": "8s:3e4319d", "unit": 5, "sv": "Han bestämmer allt.", "en": ["He decides everything."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
-{"id": "8s:061f067", "unit": 5, "sv": "Det låter mycket.", "en": ["That sounds like a lot.", "It sounds like a lot."], "source": "8 Sidor", "targets": ["låta/vb", "mycket/x"]}
-{"id": "8s:f9149a2", "unit": 5, "sv": "Nästan ingen flyger.", "en": ["Almost no one flies.", "Almost nobody flies.", "Almost no one is flying."], "source": "8 Sidor", "targets": ["nästan/x"]}
-{"id": "8s:72d9e57", "unit": 5, "sv": "Allt kan hända.", "en": ["Anything can happen.", "Everything can happen."], "source": "8 Sidor", "targets": ["hända/vb"]}
-{"id": "lb:b1463c114-b17d58b4f", "unit": 5, "sv": "Stella kommer också.", "en": ["Stella is coming too.", "Stella is also coming.", "Stella comes too.", "Stella also comes."], "source": "LäSBarT", "targets": ["också/x"]}
-{"id": "8s:cc7d9b4", "unit": 5, "sv": "Jag undrar varför.", "en": ["I wonder why.", "I am wondering why."], "source": "8 Sidor", "targets": ["undra/vb"]}
-{"id": "lb:2a2cf0af-2ace39d4", "unit": 5, "sv": "Han är borta.", "en": ["He is gone.", "He is away."], "source": "LäSBarT", "targets": ["borta/x"]}
-{"id": "lb:2a6a1cd7-2a2951e6", "unit": 5, "sv": "Är det stort?", "en": ["Is it big?", "Is it large?", "Is that big?"], "source": "LäSBarT", "targets": ["stor/av"]}
-{"id": "8s:4cb650a", "unit": 5, "sv": "Det blir bra.", "en": ["It will be good.", "It will be fine.", "That will be good."], "source": "8 Sidor", "targets": ["bra/av"]}
-{"id": "lb:15a5184f-15dd199e", "unit": 5, "sv": "Vi måste försöka!", "en": ["We have to try!", "We must try!"], "source": "LäSBarT", "targets": ["försöka/vb"]}
-{"id": "lb:105f026c-10114967", "unit": 5, "sv": "Det hjälper lite.", "en": ["It helps a little.", "That helps a little.", "It helps a bit."], "source": "LäSBarT", "targets": ["lite/x"]}
-{"id": "lb:1025cea7-108b71fe", "unit": 5, "sv": "Lisa har rätt.", "en": ["Lisa is right."], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "lb:2a3b923e-2a03acdd", "unit": 5, "sv": "Jag är fri.", "en": ["I am free."], "source": "LäSBarT", "targets": ["fri/av"]}
-{"id": "8s:16349bb", "unit": 5, "sv": "De måste stå upp.", "en": ["They have to stand up.", "They must stand up."], "source": "8 Sidor", "targets": ["upp/x"]}
-{"id": "8s:7ba623a", "unit": 5, "sv": "Den ändrar ingenting.", "en": ["It changes nothing.", "It does not change anything.", "That changes nothing."], "source": "8 Sidor", "targets": ["ändra/vb"]}
-{"id": "lb:106cbc4b-10ca993a", "unit": 5, "sv": "Det behövs inte!", "en": ["It is not needed!", "That is not needed!", "That is not necessary!"], "source": "LäSBarT", "targets": ["behövas/vb"]}
-{"id": "8s:8567fc2", "unit": 5, "sv": "Det ligger mellan Kiruna och Gällivare.", "en": ["It lies between Kiruna and Gällivare.", "It is between Kiruna and Gällivare.", "It is located between Kiruna and Gällivare."], "source": "8 Sidor", "targets": ["mellan/x"]}
-{"id": "8s:03476db", "unit": 5, "sv": "Nu har jag semester.", "en": ["Now I am on holiday.", "Now I am on vacation.", "Now I have a holiday."], "source": "8 Sidor", "targets": ["semester/nn"]}
 {"id": "8s:066a710", "unit": 5, "sv": "Många åker tåg.", "en": ["Many people go by train.", "Many go by train.", "Many people take the train."], "source": "8 Sidor", "targets": ["tåg/nn"]}
-{"id": "lb:b18c6d711-b1ba23cdb", "unit": 5, "sv": "Det är Staffan förstås.", "en": ["It is Staffan, of course.", "That is Staffan, of course."], "source": "LäSBarT", "targets": ["förstås/x"]}
-{"id": "8s:46fcddf", "unit": 5, "sv": "De är fortfarande fria.", "en": ["They are still free."], "source": "8 Sidor", "targets": ["fortfarande/x", "fri/av"]}
-{"id": "8s:9647c62", "unit": 5, "sv": "Hon bestämmer själv.", "en": ["She decides herself.", "She decides for herself."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
-{"id": "lb:2a2e0bd2-2a1daae9", "unit": 5, "sv": "Hon kan nästan allt.", "en": ["She knows almost everything.", "She can do almost everything."], "source": "LäSBarT", "targets": ["nästan/x"]}
+{"id": "lb:10519421-109244a6", "unit": 5, "sv": "Vad gör man?", "en": ["What does one do?", "What do you do?"], "source": "LäSBarT", "targets": ["man/x"]}
+{"id": "lb:102f5a65-1094bf98", "unit": 5, "sv": "Jag är så klart först på plats.", "en": ["Of course I am the first one there.", "I am of course the first one there.", "Of course I am the first to arrive.", "Of course I am first on the scene."], "source": "LäSBarT", "targets": ["först/x"]}
+{"id": "lb:2a08602a-2a5b428e", "unit": 5, "sv": "Hur blir det?", "en": ["How will it be?", "How is it going to be?", "How will it turn out?"], "source": "LäSBarT", "targets": ["bli/vb"]}
+{"id": "lb:15a5184f-15dd199e", "unit": 5, "sv": "Vi måste försöka!", "en": ["We have to try!", "We must try!"], "source": "LäSBarT", "targets": ["försöka/vb"]}
+{"id": "lb:8a0f3af10-8a7375489", "unit": 5, "sv": "Du kan också ta buss hit.", "en": ["You can also take a bus here.", "You can also take the bus here.", "You can take a bus here too."], "source": "LäSBarT", "targets": ["också/x"]}
+{"id": "lb:105f026c-10114967", "unit": 5, "sv": "Det hjälper lite.", "en": ["It helps a little.", "That helps a little.", "It helps a bit."], "source": "LäSBarT", "targets": ["lite/x"]}
+{"id": "8s:4ca6b59", "unit": 5, "sv": "Grekland ligger vid Medelhavet.", "en": ["Greece is on the Mediterranean.", "Greece lies on the Mediterranean.", "Greece is by the Mediterranean."], "source": "8 Sidor", "targets": ["vid/x"]}
+{"id": "8s:033e6c5", "unit": 5, "sv": "Det lovar han.", "en": ["He promises that.", "He promises it.", "That he promises."], "source": "8 Sidor", "targets": ["lova/vb"]}
+{"id": "lb:2ac36564-2a35f8d9", "unit": 5, "sv": "Jo, jag vet!", "en": ["Yes, I know!"], "source": "LäSBarT", "targets": ["jo/x"]}
 {"id": "lb:2a75c318-2a99ffb1", "unit": 5, "sv": "Vad händer här?", "en": ["What is happening here?", "What happens here?", "What is going on here?"], "source": "LäSBarT", "targets": ["hända/vb"]}
-{"id": "8s:0602f2c", "unit": 5, "sv": "Det gör Assar också.", "en": ["Assar does that too.", "Assar does too.", "So does Assar.", "Assar also does that."], "source": "8 Sidor", "targets": ["också/x"]}
-{"id": "8s:7e90aa1", "unit": 5, "sv": "Det tror många.", "en": ["Many people think so.", "Many think so.", "Many people believe that."], "source": "8 Sidor", "targets": ["tro/vb"]}
-{"id": "lb:b1b961d53-b1623fcf2", "unit": 5, "sv": "Varför undrar du det?", "en": ["Why do you wonder that?", "Why are you wondering that?", "Why do you wonder about that?"], "source": "LäSBarT", "targets": ["undra/vb"]}
-{"id": "lb:2aa116be-2a6bc095", "unit": 5, "sv": "Det är borta!", "en": ["It is gone!", "That is gone!"], "source": "LäSBarT", "targets": ["borta/x"]}
-{"id": "8s:ccf9354", "unit": 5, "sv": "Det är stort.", "en": ["It is big.", "It is large.", "That is big."], "source": "8 Sidor", "targets": ["stor/av"]}
-{"id": "lb:2a4c69a8-2a3f5388", "unit": 5, "sv": "Det går bra.", "en": ["It is going well.", "It goes well.", "That is fine."], "source": "LäSBarT", "targets": ["bra/av"]}
-{"id": "lb:2a1c0b39-2a13bbde", "unit": 5, "sv": "Där brukar Love sitta.", "en": ["Love usually sits there.", "That is where Love usually sits."], "source": "LäSBarT", "targets": ["bruka/vb"]}
-{"id": "8s:7e24d0e", "unit": 5, "sv": "Elliott försöker hjälpa till.", "en": ["Elliott tries to help.", "Elliott is trying to help.", "Elliott tries to help out."], "source": "8 Sidor", "targets": ["försöka/vb"]}
-{"id": "lb:2a29b539-2af79f83", "unit": 5, "sv": "Hon har rätt.", "en": ["She is right."], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "lb:2a7d3251-2a962d73", "unit": 5, "sv": "Han tar upp den.", "en": ["He picks it up.", "He is picking it up.", "He takes it up."], "source": "LäSBarT", "targets": ["upp/x"]}
-{"id": "8s:0a69241", "unit": 5, "sv": "Vi vill ändra på det.", "en": ["We want to change that.", "We want to change it."], "source": "8 Sidor", "targets": ["ändra/vb"]}
-{"id": "8s:4c0145f", "unit": 5, "sv": "Han är inte sådan.", "en": ["He is not like that."], "source": "8 Sidor", "targets": ["sån/x"]}
-{"id": "lb:32f5b884f-327d7ecee", "unit": 5, "sv": "Hon kan mycket.", "en": ["She knows a lot.", "She can do a lot."], "source": "LäSBarT", "targets": ["mycket/x"]}
-{"id": "8s:16ea76d", "unit": 5, "sv": "Nu tar jag semester!", "en": ["Now I am taking a holiday!", "Now I am taking a vacation!", "Now I am going on holiday!"], "source": "8 Sidor", "targets": ["semester/nn"]}
-{"id": "8s:cc1066c", "unit": 5, "sv": "Vi vill att fler ska åka tåg.", "en": ["We want more people to go by train.", "We want more people to take the train."], "source": "8 Sidor", "targets": ["tåg/nn"]}
-{"id": "8s:be09f33", "unit": 5, "sv": "Det går förstås inte.", "en": ["That is not possible, of course.", "Of course that is not possible.", "That does not work, of course."], "source": "8 Sidor", "targets": ["förstås/x"]}
-{"id": "lb:103e2876-10c4f6f5", "unit": 5, "sv": "Jag måste sticka.", "en": ["I have to go.", "I have to leave.", "I must go."], "source": "LäSBarT", "targets": ["sticka/vb"]}
-{"id": "lb:32d3f6a7f-324277cdc", "unit": 5, "sv": "Han är fortfarande fri.", "en": ["He is still free."], "source": "LäSBarT", "targets": ["fortfarande/x", "fri/av"]}
-{"id": "8s:96fa801", "unit": 5, "sv": "EU bestämmer mycket.", "en": ["The EU decides a lot.", "EU decides a lot."], "source": "8 Sidor", "targets": ["bestämma/vb", "mycket/x"]}
-{"id": "lb:108ca251-10641baa", "unit": 5, "sv": "Det låter som Cissi.", "en": ["It sounds like Cissi.", "That sounds like Cissi."], "source": "LäSBarT", "targets": ["låta/vb"]}
-{"id": "lb:32a202e83-3292099d6", "unit": 5, "sv": "Han bestämmer nästan allt.", "en": ["He decides almost everything."], "source": "LäSBarT", "targets": ["bestämma/vb", "nästan/x"]}
-{"id": "8s:7e81da3", "unit": 5, "sv": "Det händer ingenting.", "en": ["Nothing happens.", "Nothing is happening."], "source": "8 Sidor", "targets": ["hända/vb"]}
-{"id": "lb:2ad0d680-2a05f96f", "unit": 5, "sv": "Tror du det?", "en": ["Do you think so?", "Do you believe that?", "Do you think that?"], "source": "LäSBarT", "targets": ["tro/vb"]}
-{"id": "8s:f3f6e2d", "unit": 5, "sv": "Vi undrar också varför.", "en": ["We also wonder why.", "We wonder why too.", "We are also wondering why."], "source": "8 Sidor", "targets": ["också/x", "undra/vb"]}
-{"id": "lb:b1167d9e0-b1d5570f2", "unit": 5, "sv": "Det är för stort.", "en": ["It is too big.", "It is too large.", "That is too big."], "source": "LäSBarT", "targets": ["stor/av"]}
-{"id": "lb:32b24a7c1-3281f704c", "unit": 5, "sv": "Det är bra.", "en": ["It is good.", "That is good."], "source": "LäSBarT", "targets": ["bra/av"]}
-{"id": "8s:3e86db7", "unit": 5, "sv": "Det brukar vi säga.", "en": ["We usually say that.", "That is what we usually say."], "source": "8 Sidor", "targets": ["bruka/vb"]}
-{"id": "lb:b1548fa46-b1e5b2971", "unit": 5, "sv": "Mirran försöker.", "en": ["Mirran tries.", "Mirran is trying."], "source": "LäSBarT", "targets": ["försöka/vb"]}
-{"id": "lb:2ac57383-2a1b79e3", "unit": 5, "sv": "Kan Lina ha rätt?", "en": ["Can Lina be right?", "Could Lina be right?"], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "8s:1320aca", "unit": 5, "sv": "Han vill ändra på mycket.", "en": ["He wants to change a lot.", "He wants to change many things."], "source": "8 Sidor", "targets": ["mycket/x", "ändra/vb"]}
-{"id": "8s:4cea057", "unit": 5, "sv": "Sådant fortsätter att hända.", "en": ["Such things continue to happen.", "Such things keep happening.", "Things like that keep happening."], "source": "8 Sidor", "targets": ["hända/vb", "sån/x"]}
-{"id": "8s:7b3e54a", "unit": 5, "sv": "De behövs nu.", "en": ["They are needed now."], "source": "8 Sidor", "targets": ["behövas/vb"]}
-{"id": "8s:3ead66f", "unit": 5, "sv": "Många är där på semester.", "en": ["Many people are there on holiday.", "Many are there on holiday.", "Many people are there on vacation."], "source": "8 Sidor", "targets": ["semester/nn"]}
-{"id": "lb:10455373-1003237a", "unit": 5, "sv": "Får jag eller får jag inte?", "en": ["May I or may I not?", "Am I allowed or am I not?", "Can I or can I not?"], "source": "LäSBarT", "targets": ["eller/x"]}
+{"id": "lb:2a018c8a-2a17c398", "unit": 5, "sv": "Först kommer Jaff.", "en": ["First comes Jaff.", "Jaff comes first."], "source": "LäSBarT", "targets": ["först/x"]}
+{"id": "lb:2a6a1cd7-2a2951e6", "unit": 5, "sv": "Är det stort?", "en": ["Is it big?", "Is it large?", "Is that big?"], "source": "LäSBarT", "targets": ["stor/av"]}
+{"id": "lb:2a51454a-2a00409d", "unit": 5, "sv": "De säger ja!", "en": ["They say yes!", "They are saying yes!"], "source": "LäSBarT", "targets": ["ja/x"]}
 {"id": "8s:dbae6fb", "unit": 5, "sv": "Många vill inte åka buss eller tåg.", "en": ["Many people do not want to go by bus or train.", "Many do not want to go by bus or train.", "Many people do not want to take the bus or the train."], "source": "8 Sidor", "targets": ["eller/x", "tåg/nn"]}
-{"id": "lb:b1f5bd857-b105b76db", "unit": 5, "sv": "Ska vi sticka?", "en": ["Shall we go?", "Shall we leave?", "Should we go?"], "source": "LäSBarT", "targets": ["sticka/vb"]}
-{"id": "8s:7e2d48b", "unit": 5, "sv": "Det gör jag fortfarande.", "en": ["I still do that.", "I still do.", "I still do it."], "source": "8 Sidor", "targets": ["fortfarande/x"]}
-{"id": "lb:b155b5eb6-b13620fe2", "unit": 5, "sv": "Kan vi inte låta bli det?", "en": ["Can we not leave it alone?", "Can we not let it be?", "Can we not refrain from that?"], "source": "LäSBarT", "targets": ["låta/vb"]}
-{"id": "8s:852ab8f", "unit": 5, "sv": "Nästan alla tror det.", "en": ["Almost everyone thinks so.", "Almost everybody thinks so.", "Almost everyone believes that."], "source": "8 Sidor", "targets": ["nästan/x", "tro/vb"]}
-{"id": "lb:10da3804-107a99c2", "unit": 5, "sv": "Jag ser att han undrar.", "en": ["I see that he is wondering.", "I see that he wonders.", "I can see that he is wondering."], "source": "LäSBarT", "targets": ["undra/vb"]}
-{"id": "lb:b13ebb610-b1284fdf4", "unit": 5, "sv": "Staffan är borta.", "en": ["Staffan is gone.", "Staffan is away."], "source": "LäSBarT", "targets": ["borta/x"]}
-{"id": "lb:2a24c3c1-2aa72fe9", "unit": 5, "sv": "Den är stor och bra.", "en": ["It is big and good."], "source": "LäSBarT", "targets": ["bra/av", "stor/av"]}
-{"id": "8s:7208f7f", "unit": 5, "sv": "Det brukar han göra.", "en": ["He usually does that.", "He usually does."], "source": "8 Sidor", "targets": ["bruka/vb"]}
-{"id": "lb:2a254aa0-2a1ae521", "unit": 5, "sv": "Hon måste försöka, hon måste!", "en": ["She has to try, she has to!", "She must try, she must!"], "source": "LäSBarT", "targets": ["försöka/vb"]}
+{"id": "8s:16349bb", "unit": 5, "sv": "De måste stå upp.", "en": ["They have to stand up.", "They must stand up."], "source": "8 Sidor", "targets": ["upp/x"]}
+{"id": "lb:b12f4c4b5-b1a9f8acf", "unit": 5, "sv": "Röker du själv?", "en": ["Do you smoke yourself?"], "source": "LäSBarT", "targets": ["röka/vb"]}
+{"id": "8s:0a6f3c9", "unit": 5, "sv": "Det är gammalt.", "en": ["It is old.", "That is old."], "source": "8 Sidor", "targets": ["gammal/av"]}
+{"id": "lb:2ab25222-2a5b7f16", "unit": 5, "sv": "Det lovar jag.", "en": ["I promise that.", "I promise.", "I promise it."], "source": "LäSBarT", "targets": ["lova/vb"]}
+{"id": "lb:1012171d-10b95916", "unit": 5, "sv": "Jo, det är sant.", "en": ["Yes, it is true.", "Yes, that is true."], "source": "LäSBarT", "targets": ["jo/x"]}
+{"id": "lb:8a83d9192-8a573f8ee", "unit": 5, "sv": "Vad betyder det?", "en": ["What does that mean?", "What does it mean?"], "source": "LäSBarT", "targets": ["betyda/vb"]}
+{"id": "lb:10857843-106d7012", "unit": 5, "sv": "Jenny är först in.", "en": ["Jenny is first in.", "Jenny is the first one in.", "Jenny is the first in."], "source": "LäSBarT", "targets": ["först/x"]}
+{"id": "8s:ccf9354", "unit": 5, "sv": "Det är stort.", "en": ["It is big.", "It is large.", "That is big."], "source": "8 Sidor", "targets": ["stor/av"]}
+{"id": "8s:0a98a78", "unit": 5, "sv": "Alla är gamla.", "en": ["Everyone is old.", "All are old.", "Everybody is old."], "source": "8 Sidor", "targets": ["gammal/av"]}
+{"id": "8s:a4913de", "unit": 5, "sv": "Än är ingenting klart.", "en": ["Nothing is settled yet.", "Nothing is decided yet.", "Nothing is finished yet.", "Nothing is done yet.", "Nothing is ready yet."], "source": "8 Sidor", "targets": ["än/x"]}
 {"id": "8s:0a0d7c7", "unit": 5, "sv": "Det är för lite.", "en": ["It is too little.", "That is too little."], "source": "8 Sidor", "targets": ["lite/x"]}
-{"id": "lb:b18987c8e-b1e46a5fa", "unit": 5, "sv": "Du har rätt, Tess.", "en": ["You are right, Tess."], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "lb:1047b1b1-10edbc63", "unit": 5, "sv": "Bara att komma upp är svårt.", "en": ["Just getting up is hard.", "Just getting up is difficult.", "Just to get up is hard."], "source": "LäSBarT", "targets": ["upp/x"]}
-{"id": "lb:327b64bb6-32d2ab3b5", "unit": 5, "sv": "Det vill han ändra på.", "en": ["He wants to change that.", "He wants to change it."], "source": "LäSBarT", "targets": ["ändra/vb"]}
-{"id": "lb:2acd6597-2a1cc5ae", "unit": 5, "sv": "Det behövs ingenting.", "en": ["Nothing is needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
-{"id": "lb:1030ecdb-10ba5632", "unit": 5, "sv": "Vi sticker.", "en": ["We are leaving.", "We leave.", "We are off."], "source": "LäSBarT", "targets": ["sticka/vb"]}
-{"id": "8s:f312463", "unit": 5, "sv": "Det gör många fortfarande.", "en": ["Many people still do that.", "Many still do that.", "Many people still do."], "source": "8 Sidor", "targets": ["fortfarande/x"]}
-{"id": "8s:0a8e426", "unit": 5, "sv": "Vem bestämmer?", "en": ["Who decides?", "Who is in charge?"], "source": "8 Sidor", "targets": ["bestämma/vb"]}
-{"id": "lb:b1ceed184-b1559e5c3", "unit": 5, "sv": "Det låter som om hon menar det.", "en": ["It sounds as if she means it.", "It sounds like she means it.", "It sounds as though she means it."], "source": "LäSBarT", "targets": ["låta/vb"]}
-{"id": "lb:b1695b77a-b113349bc", "unit": 5, "sv": "Det går nästan inte.", "en": ["It is almost not possible.", "It is almost impossible.", "It almost does not work."], "source": "LäSBarT", "targets": ["nästan/x"]}
+{"id": "lb:10455373-1003237a", "unit": 5, "sv": "Får jag eller får jag inte?", "en": ["May I or may I not?", "Am I allowed or am I not?", "Can I or can I not?"], "source": "LäSBarT", "targets": ["eller/x"]}
+{"id": "8s:cc1066c", "unit": 5, "sv": "Vi vill att fler ska åka tåg.", "en": ["We want more people to go by train.", "We want more people to take the train."], "source": "8 Sidor", "targets": ["tåg/nn"]}
+{"id": "8s:72d9e57", "unit": 5, "sv": "Allt kan hända.", "en": ["Anything can happen.", "Everything can happen."], "source": "8 Sidor", "targets": ["hända/vb"]}
+{"id": "lb:10656f04-10357301", "unit": 5, "sv": "Ja, det låter bra.", "en": ["Yes, that sounds good.", "Yes, it sounds good."], "source": "LäSBarT", "targets": ["bra/av", "ja/x", "låta/vb"]}
+{"id": "lb:2a24c3c1-2aa72fe9", "unit": 5, "sv": "Den är stor och bra.", "en": ["It is big and good."], "source": "LäSBarT", "targets": ["bra/av", "stor/av"]}
+{"id": "8s:7e24d0e", "unit": 5, "sv": "Elliott försöker hjälpa till.", "en": ["Elliott tries to help.", "Elliott is trying to help.", "Elliott tries to help out."], "source": "8 Sidor", "targets": ["försöka/vb"]}
+{"id": "8s:7b6dc05", "unit": 5, "sv": "Många är gamla.", "en": ["Many are old.", "Many people are old."], "source": "8 Sidor", "targets": ["gammal/av"]}
+{"id": "8s:dbbbedd", "unit": 5, "sv": "Det vet ingen än.", "en": ["Nobody knows that yet.", "No one knows that yet.", "Nobody knows yet.", "No one knows yet."], "source": "8 Sidor", "targets": ["än/x"]}
+{"id": "8s:7e2d48b", "unit": 5, "sv": "Det gör jag fortfarande.", "en": ["I still do that.", "I still do.", "I still do it."], "source": "8 Sidor", "targets": ["fortfarande/x"]}
+{"id": "lb:2a4c69a8-2a3f5388", "unit": 5, "sv": "Det går bra.", "en": ["It is going well.", "It goes well.", "That is fine."], "source": "LäSBarT", "targets": ["bra/av"]}
+{"id": "8s:4c4f065", "unit": 5, "sv": "Det blir svårt.", "en": ["It will be difficult.", "It will be hard.", "It is going to be difficult.", "It gets difficult."], "source": "8 Sidor", "targets": ["bli/vb"]}
+{"id": "8s:4cb650a", "unit": 5, "sv": "Det blir bra.", "en": ["It will be good.", "It will be fine.", "That will be good."], "source": "8 Sidor", "targets": ["bli/vb", "bra/av"]}
+{"id": "8s:4cfe972", "unit": 5, "sv": "Ja, vi kan.", "en": ["Yes, we can."], "source": "8 Sidor", "targets": ["ja/x"]}
+{"id": "8s:7b94719", "unit": 5, "sv": "Sam säger ja.", "en": ["Sam says yes.", "Sam is saying yes."], "source": "8 Sidor", "targets": ["ja/x"]}
+{"id": "8s:7e81da3", "unit": 5, "sv": "Det händer ingenting.", "en": ["Nothing happens.", "Nothing is happening."], "source": "8 Sidor", "targets": ["hända/vb"]}
 {"id": "8s:be5f2cc", "unit": 5, "sv": "Vad händer nu?", "en": ["What happens now?", "What is happening now?"], "source": "8 Sidor", "targets": ["hända/vb"]}
-{"id": "lb:2a76386a-2a275f87", "unit": 5, "sv": "Inez undrar vart den ska.", "en": ["Inez wonders where it is going.", "Inez is wondering where it is going."], "source": "LäSBarT", "targets": ["undra/vb"]}
-{"id": "lb:10bcddcc-10800ba2", "unit": 5, "sv": "Han är bara borta.", "en": ["He is just gone.", "He is simply gone."], "source": "LäSBarT", "targets": ["borta/x"]}
-{"id": "lb:109bb911-10c90824", "unit": 5, "sv": "Tessa är ju inte så stor.", "en": ["Tessa is not that big, after all.", "Tessa is not so big, after all.", "Tessa is not that big, you know."], "source": "LäSBarT", "targets": ["stor/av"]}
-{"id": "lb:b145681d1-b156ab88a", "unit": 5, "sv": "Det brukar de göra.", "en": ["They usually do that.", "They usually do."], "source": "LäSBarT", "targets": ["bruka/vb"]}
-{"id": "8s:132e04f", "unit": 5, "sv": "Nu kommer lite hjälp in.", "en": ["Now a little help is coming in.", "Now some help is coming in.", "Now a little help comes in."], "source": "8 Sidor", "targets": ["lite/x"]}
-{"id": "lb:2a99c144-2a99b4fb", "unit": 5, "sv": "Alva vet att Filippa har rätt.", "en": ["Alva knows that Filippa is right."], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "8s:7ec0e75", "unit": 5, "sv": "De är inte fria.", "en": ["They are not free."], "source": "8 Sidor", "targets": ["fri/av"]}
-{"id": "8s:7b7f97b", "unit": 5, "sv": "Jag behöver stanna upp och tänka till.", "en": ["I need to stop and think.", "I need to pause and think."], "source": "8 Sidor", "targets": ["upp/x"]}
-{"id": "8s:1659366", "unit": 5, "sv": "Vi ska ändra på det.", "en": ["We are going to change that.", "We will change that.", "We are going to change it."], "source": "8 Sidor", "targets": ["ändra/vb"]}
-{"id": "lb:329881f6f-328c3debd", "unit": 5, "sv": "Det kan behövas.", "en": ["It may be needed.", "It can be needed.", "That may be needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
-{"id": "lb:3204cf9fa-3276a52c5", "unit": 5, "sv": "Det blir mycket svårt.", "en": ["It will be very difficult.", "It will be very hard.", "It is going to be very difficult."], "source": "LäSBarT", "targets": ["mycket/x"]}
-{"id": "lb:2ac98f21-2ad62c80", "unit": 5, "sv": "Elin är förstås också där.", "en": ["Elin is of course also there.", "Of course Elin is there too.", "Elin is there too, of course."], "source": "LäSBarT", "targets": ["förstås/x", "också/x"]}
-{"id": "lb:b1a472758-b14396341", "unit": 5, "sv": "Nu måste jag sticka.", "en": ["Now I have to go.", "I have to go now.", "Now I have to leave."], "source": "LäSBarT", "targets": ["sticka/vb"]}
+{"id": "lb:105a6593-1030ee2f", "unit": 5, "sv": "Ja, nu kommer han.", "en": ["Yes, now he is coming.", "Yes, now he comes.", "Yes, he is coming now."], "source": "LäSBarT", "targets": ["ja/x"]}
 {"id": "8s:db656fe", "unit": 5, "sv": "Vad är bra?", "en": ["What is good?"], "source": "8 Sidor", "targets": ["bra/av"]}
-{"id": "lb:b1a46d6c5-b135606b7", "unit": 5, "sv": "Jag tror det.", "en": ["I think so.", "I believe so.", "I believe that."], "source": "LäSBarT", "targets": ["tro/vb"]}
-{"id": "lb:b1c4b669c-b1025fdf7", "unit": 5, "sv": "Vad tror du?", "en": ["What do you think?", "What do you believe?"], "source": "LäSBarT", "targets": ["tro/vb"]}
-{"id": "8s:064e15e", "unit": 5, "sv": "Det vill jag tro.", "en": ["I want to believe that.", "I want to think so."], "source": "8 Sidor", "targets": ["tro/vb"]}
-{"id": "lb:108cd198-109009db", "unit": 5, "sv": "Tror du?", "en": ["Do you think so?", "Do you think?"], "source": "LäSBarT", "targets": ["tro/vb"]}
+{"id": "lb:108ca251-10641baa", "unit": 5, "sv": "Det låter som Cissi.", "en": ["It sounds like Cissi.", "That sounds like Cissi."], "source": "LäSBarT", "targets": ["låta/vb"]}
+{"id": "lb:10b25a53-10909191", "unit": 5, "sv": "Ja, han heter Emil.", "en": ["Yes, his name is Emil.", "Yes, he is called Emil."], "source": "LäSBarT", "targets": ["ja/x"]}
+{"id": "lb:10c08a43-10c1092e", "unit": 5, "sv": "Jo, det vet vi.", "en": ["Yes, we know that.", "Yes, we know."], "source": "LäSBarT", "targets": ["jo/x"]}
+{"id": "lb:10c84f44-10d0b19f", "unit": 5, "sv": "Hur gammal är du?", "en": ["How old are you?"], "source": "LäSBarT", "targets": ["gammal/av"]}
+{"id": "8s:0602f2c", "unit": 5, "sv": "Det gör Assar också.", "en": ["Assar does that too.", "Assar does too.", "So does Assar.", "Assar also does that."], "source": "8 Sidor", "targets": ["också/x"]}
+{"id": "8s:06ff254", "unit": 5, "sv": "Ska du sluta röka?", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"], "source": "8 Sidor", "targets": ["röka/vb"]}
+{"id": "lb:10ee79b8-106045af", "unit": 5, "sv": "Ja, jag tror det.", "en": ["Yes, I think so.", "Yes, I believe so."], "source": "LäSBarT", "targets": ["ja/x"]}
+{"id": "8s:0a037eb", "unit": 5, "sv": "Kanske blir vi kvar.", "en": ["Maybe we will stay.", "Perhaps we will stay.", "Maybe we are staying.", "Maybe we will remain."], "source": "8 Sidor", "targets": ["bli/vb"]}
+{"id": "lb:10ef58a6-108e7633", "unit": 5, "sv": "Jag lovar!", "en": ["I promise!"], "source": "LäSBarT", "targets": ["lova/vb"]}
 {"id": "lb:15864793-15ff6595", "unit": 5, "sv": "Det ser bra ut.", "en": ["It looks good.", "That looks good."], "source": "LäSBarT", "targets": ["bra/av"]}
-{"id": "8s:16ac6c7", "unit": 5, "sv": "Vi kan bestämma själva.", "en": ["We can decide ourselves.", "We can decide for ourselves."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
-{"id": "lb:2a352a7f-2a18427a", "unit": 5, "sv": "Det tror jag inte.", "en": ["I do not think so.", "I do not believe that."], "source": "LäSBarT", "targets": ["tro/vb"]}
+{"id": "8s:0a6d506", "unit": 5, "sv": "De vill vara först.", "en": ["They want to be first."], "source": "8 Sidor", "targets": ["först/x"]}
+{"id": "lb:2a5cfa22-2a37db00", "unit": 5, "sv": "Först ser Inez ingenting.", "en": ["At first Inez sees nothing.", "At first Inez does not see anything.", "First Inez sees nothing.", "First Inez does not see anything."], "source": "LäSBarT", "targets": ["först/x"]}
+{"id": "8s:3e0b2ca", "unit": 5, "sv": "Det gör vi också.", "en": ["We do that too.", "We also do that.", "So do we."], "source": "8 Sidor", "targets": ["också/x"]}
+{"id": "lb:2a7d3251-2a962d73", "unit": 5, "sv": "Han tar upp den.", "en": ["He picks it up.", "He is picking it up.", "He takes it up."], "source": "LäSBarT", "targets": ["upp/x"]}

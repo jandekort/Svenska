@@ -1,4 +1,4 @@
-"""Tests of the pure logic. Need no data:  python -m unittest -v"""
+"""Tests of the pure logic. Need no data:  python3 -m unittest -v"""
 import re, unittest
 from svenska import common, extract, choose, finalize
 
@@ -140,6 +140,25 @@ class GrammarNotes(unittest.TestCase):
         notes = finalize.grammar_notes({u["unit"] for u in common.outline()[0]}, errors)
         self.assertEqual(errors, [])
         self.assertGreater(len(notes), 40)
+
+
+class Themes(unittest.TestCase):
+    CFG = dict(candidates_per_unit=4, min_per_word=1, min_per_grammar=1, max_same_opening=9, theme_first=True, min_theme=2)
+
+    def s(self, i, keys, nw=4):
+        return dict(id=f"lb:{i}", src="lb", sv=str(i), nw=nw, keys=keys, feats=[], pat=str(i), targets=keys[:1])
+
+    def test_only_nouns_of_the_theme_lists_count(self):
+        theme = frozenset({"skola", "hatt"})
+        self.assertTrue(choose.on_theme(self.s(1, ["hatt/nn"]), theme))
+        self.assertFalse(choose.on_theme(self.s(2, ["skola/vb"]), theme))      # the auxiliary ska is not "school"
+
+    def test_a_sentence_on_theme_goes_first_and_spare_ones_fill_up(self):
+        unit = dict(unit=20, words=[dict(key="ren/av")], opens=[], practise=[])
+        own = [self.s(1, ["ren/av"]), self.s(2, ["ren/av", "hatt/nn"]), self.s(3, ["ren/av"])]
+        spare = [self.s(4, ["sko/nn"]), self.s(5, ["bil/nn"])]
+        got = choose.pick(unit, own, spare, self.CFG, frozenset({"hatt", "sko"}))
+        self.assertEqual([c["id"] for c in got], ["lb:2", "lb:4", "lb:1", "lb:3"])
 
 
 class Extracting(unittest.TestCase):

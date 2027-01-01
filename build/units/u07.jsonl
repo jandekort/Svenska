@@ -1,100 +1,56 @@
-{"id": "8s:13bd3a0", "unit": 7, "sv": "Jag saknar honom.", "en": ["I miss him."], "source": "8 Sidor", "targets": ["objpron", "sakna/vb"]}
-{"id": "8s:7e4e90f", "unit": 7, "sv": "Många gör redan det.", "en": ["Many already do that.", "Many people already do that.", "Many already do it."], "source": "8 Sidor", "targets": ["redan/x"]}
-{"id": "8s:036af3e", "unit": 7, "sv": "Det är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
-{"id": "lb:b1cb2cc16-b1b0cbdfa", "unit": 7, "sv": "Jag träffar ingen.", "en": ["I meet no one.", "I do not meet anyone.", "I meet nobody.", "I am not meeting anyone."], "source": "LäSBarT", "targets": ["träffa/vb"]}
-{"id": "lb:10eae1d3-10392758", "unit": 7, "sv": "Är du okej?", "en": ["Are you okay?", "Are you OK?"], "source": "LäSBarT", "targets": ["okej/av"]}
-{"id": "8s:853e399", "unit": 7, "sv": "De är kära.", "en": ["They are in love."], "source": "8 Sidor", "targets": ["kär/av"]}
-{"id": "lb:10519421-109244a6", "unit": 7, "sv": "Vad gör man?", "en": ["What does one do?", "What do you do?"], "source": "LäSBarT", "targets": ["man/x"]}
-{"id": "8s:138909a", "unit": 7, "sv": "Hon älskar Sverige.", "en": ["She loves Sweden."], "source": "8 Sidor", "targets": ["älska/vb"]}
-{"id": "8s:13ace11", "unit": 7, "sv": "Jag är lika kär nu.", "en": ["I am just as in love now.", "I am equally in love now."], "source": "8 Sidor", "targets": ["kär/av", "lika/x"]}
-{"id": "lb:b1407088c-b1354da94", "unit": 7, "sv": "Är ni ihop nu?", "en": ["Are you together now?", "Are you a couple now?"], "source": "LäSBarT", "targets": ["ihop/x"]}
-{"id": "8s:7b2e916", "unit": 7, "sv": "Många vill titta.", "en": ["Many want to watch.", "Many people want to watch.", "Many want to look."], "source": "8 Sidor", "targets": ["titta/vb"]}
-{"id": "8s:857177c", "unit": 7, "sv": "Det räcker inte.", "en": ["That is not enough.", "It is not enough."], "source": "8 Sidor", "targets": ["räcka/vb"]}
-{"id": "lb:10b7f73d-1057ad48", "unit": 7, "sv": "Tiden går fort.", "en": ["Time goes fast.", "Time goes quickly.", "Time passes quickly.", "Time passes fast."], "source": "LäSBarT", "targets": ["fort/x"]}
-{"id": "8s:03a8797", "unit": 7, "sv": "Den handlar om Zara.", "en": ["It is about Zara."], "source": "8 Sidor", "targets": ["handla/vb"]}
-{"id": "8s:47ef804", "unit": 7, "sv": "Det är mycket vanligt.", "en": ["It is very common.", "That is very common."], "source": "8 Sidor", "targets": ["vanlig/av"]}
-{"id": "lb:b120deaa4-b14b47837", "unit": 7, "sv": "Hon är helt borta.", "en": ["She is completely gone."], "source": "LäSBarT", "targets": ["helt/x"]}
 {"id": "lb:15bc69be-15a848a6", "unit": 7, "sv": "Saknar du henne?", "en": ["Do you miss her?"], "source": "LäSBarT", "targets": ["objpron", "sakna/vb"]}
-{"id": "8s:13fe836", "unit": 7, "sv": "Ibland går det fort.", "en": ["Sometimes it goes fast.", "Sometimes it goes quickly."], "source": "8 Sidor", "targets": ["fort/x", "ibland/x"]}
-{"id": "8s:8518737", "unit": 7, "sv": "Det händer redan nu.", "en": ["It is already happening now.", "It already happens now.", "That is already happening now."], "source": "8 Sidor", "targets": ["redan/x"]}
-{"id": "lb:10fa67a1-10dd958f", "unit": 7, "sv": "Det är sent.", "en": ["It is late."], "source": "LäSBarT", "targets": ["sen/av"]}
-{"id": "8s:3e7eb0c", "unit": 7, "sv": "Den kommer på fredag.", "en": ["It comes on Friday.", "It is coming on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
-{"id": "8s:7b59d28", "unit": 7, "sv": "Den är på lördag.", "en": ["It is on Saturday."], "source": "8 Sidor", "targets": ["lördag/nn"]}
-{"id": "8s:be5f863", "unit": 7, "sv": "Det är på måndag.", "en": ["It is on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
-{"id": "lb:10037ec7-1039f7de", "unit": 7, "sv": "Det är en kille!", "en": ["It is a guy!", "It is a boy!"], "source": "LäSBarT", "targets": ["kille/nn"]}
-{"id": "8s:06901b3", "unit": 7, "sv": "Nu är det okej.", "en": ["Now it is okay.", "It is okay now.", "Now it is OK."], "source": "8 Sidor", "targets": ["okej/av"]}
-{"id": "8s:855da1f", "unit": 7, "sv": "Lars älskar Frankrike.", "en": ["Lars loves France."], "source": "8 Sidor", "targets": ["älska/vb"]}
-{"id": "lb:2a4df1f7-2a8f69d3", "unit": 7, "sv": "Danne är där, men inte Love.", "en": ["Danne is there, but not Love."], "source": "LäSBarT", "targets": ["men/x"]}
-{"id": "8s:85ddc94", "unit": 7, "sv": "Fredrik är ihop med Nina.", "en": ["Fredrik is together with Nina.", "Fredrik is going out with Nina."], "source": "8 Sidor", "targets": ["ihop/x"]}
-{"id": "lb:b1821b8f7-b1b6d33c4", "unit": 7, "sv": "Jag vet faktiskt inte.", "en": ["I actually do not know.", "I really do not know."], "source": "LäSBarT", "targets": ["faktisk/av"]}
-{"id": "lb:2a4b8151-2a1d52f4", "unit": 7, "sv": "Love tittar upp.", "en": ["Love looks up.", "Love is looking up."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:b14af95d2-b1d0fb33d", "unit": 7, "sv": "Jag kommer på en gång!", "en": ["I am coming at once!", "I am coming right away!", "I will come at once!"], "source": "LäSBarT", "targets": ["gång/nn"]}
-{"id": "lb:104e6476-109f4f2d", "unit": 7, "sv": "Hon har heller ingen kille.", "en": ["She does not have a boyfriend either.", "She has no boyfriend either.", "She has no guy either."], "source": "LäSBarT", "targets": ["heller/x", "kille/nn"]}
-{"id": "8s:7b8a71f", "unit": 7, "sv": "Det kommer bli som vanligt.", "en": ["It will be as usual.", "It is going to be as usual.", "It will be like usual."], "source": "8 Sidor", "targets": ["vanlig/av"]}
+{"id": "lb:2a2dd912-2a41ddc8", "unit": 7, "sv": "Klockan är mycket.", "en": ["It is late.", "It is getting late."], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "lb:b109c4e77-b127582c2", "unit": 7, "sv": "Majsan är snäll.", "en": ["Majsan is kind.", "Majsan is nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
+{"id": "lb:2af2deae-2aeccdf2", "unit": 7, "sv": "Jag kommer snart.", "en": ["I am coming soon.", "I will come soon.", "I will be there soon."], "source": "LäSBarT", "targets": ["snart/x"]}
+{"id": "8s:f9149a2", "unit": 7, "sv": "Nästan ingen flyger.", "en": ["Almost no one flies.", "Almost nobody flies.", "Almost no one is flying."], "source": "8 Sidor", "targets": ["nästan/x"]}
+{"id": "8s:cc60dd7", "unit": 7, "sv": "Hon minns mycket av språket.", "en": ["She remembers a lot of the language.", "She remembers much of the language."], "source": "8 Sidor", "targets": ["minnas/vb"]}
+{"id": "lb:2a4e0d5f-2a849e51", "unit": 7, "sv": "Allt är fel.", "en": ["Everything is wrong."], "source": "LäSBarT", "targets": ["fel/av"]}
+{"id": "8s:7ba623a", "unit": 7, "sv": "Den ändrar ingenting.", "en": ["It changes nothing.", "It does not change anything.", "That changes nothing."], "source": "8 Sidor", "targets": ["ändra/vb"]}
+{"id": "8s:474bdd2", "unit": 7, "sv": "Det låter förstås bra.", "en": ["That sounds good, of course.", "It sounds good, of course.", "Of course that sounds good.", "Of course it sounds good."], "source": "8 Sidor", "targets": ["förstås/x"]}
+{"id": "lb:102dfbd9-107a20f3", "unit": 7, "sv": "Jag ger upp.", "en": ["I give up.", "I am giving up."], "source": "LäSBarT", "targets": ["ge/vb"]}
 {"id": "lb:2a479c3d-2a49ee31", "unit": 7, "sv": "Hon saknar Filippa.", "en": ["She misses Filippa."], "source": "LäSBarT", "targets": ["sakna/vb"]}
-{"id": "8s:4c99b11", "unit": 7, "sv": "Ibland blir det fel.", "en": ["Sometimes it goes wrong.", "Sometimes things go wrong."], "source": "8 Sidor", "targets": ["ibland/x"]}
-{"id": "lb:2af50468-2a264771", "unit": 7, "sv": "Är hon redan hemma?", "en": ["Is she already home?", "Is she already at home?", "Is she home already?"], "source": "LäSBarT", "targets": ["redan/x"]}
-{"id": "lb:2a6ccda0-2a33021d", "unit": 7, "sv": "Nu är det för sent.", "en": ["Now it is too late.", "It is too late now."], "source": "LäSBarT", "targets": ["sen/av"]}
-{"id": "8s:96e7c66", "unit": 7, "sv": "Där träffar hon andra.", "en": ["There she meets others.", "She meets others there."], "source": "8 Sidor", "targets": ["träffa/vb"]}
-{"id": "8s:4c0846f", "unit": 7, "sv": "På måndag möter Sverige Kroatien.", "en": ["On Monday Sweden meets Croatia.", "On Monday Sweden is meeting Croatia.", "On Monday Sweden faces Croatia.", "On Monday Sweden plays Croatia."], "source": "8 Sidor", "targets": ["måndag/nn"]}
-{"id": "8s:1642bd6", "unit": 7, "sv": "Det är inte okej.", "en": ["It is not okay.", "That is not okay.", "It is not OK."], "source": "8 Sidor", "targets": ["okej/av"]}
-{"id": "lb:b106ba8bd-b11f7d7ab", "unit": 7, "sv": "Är du kär?", "en": ["Are you in love?"], "source": "LäSBarT", "targets": ["kär/av"]}
+{"id": "lb:2aeca5fd-2a3100ed", "unit": 7, "sv": "Vad är klockan?", "en": ["What time is it?", "What is the time?"], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "8s:13f4dab", "unit": 7, "sv": "Är det dags nu?", "en": ["Is it time now?"], "source": "8 Sidor", "targets": ["dag/nn"]}
+{"id": "lb:b19c1696c-b1dd62e56", "unit": 7, "sv": "Han är snäll.", "en": ["He is kind.", "He is nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
+{"id": "lb:10fa67a1-10dd958f", "unit": 7, "sv": "Det är sent.", "en": ["It is late."], "source": "LäSBarT", "targets": ["sen/av"]}
+{"id": "8s:036af3e", "unit": 7, "sv": "Det är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "8s:3e4319d", "unit": 7, "sv": "Han bestämmer allt.", "en": ["He decides everything."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
 {"id": "lb:2a9d8bcf-2ae8004b", "unit": 7, "sv": "Det går lika bra.", "en": ["It works just as well.", "It goes just as well.", "That works just as well."], "source": "LäSBarT", "targets": ["lika/x"]}
-{"id": "lb:b1ff036b8-b1103941c", "unit": 7, "sv": "Det är faktiskt sant.", "en": ["It is actually true.", "That is actually true."], "source": "LäSBarT", "targets": ["faktisk/av"]}
-{"id": "8s:13bf564", "unit": 7, "sv": "Många kommer att titta.", "en": ["Many will watch.", "Many are going to watch.", "Many people will watch."], "source": "8 Sidor", "targets": ["titta/vb"]}
-{"id": "lb:b1ca99235-b125e9587", "unit": 7, "sv": "Nu räcker det.", "en": ["That is enough now.", "Now that is enough.", "It is enough now."], "source": "LäSBarT", "targets": ["räcka/vb"]}
-{"id": "lb:2a65025d-2a984503", "unit": 7, "sv": "Det går fort.", "en": ["It goes fast.", "It is going fast.", "It goes quickly."], "source": "LäSBarT", "targets": ["fort/x"]}
-{"id": "lb:10277505-10ab344a", "unit": 7, "sv": "Kanske en annan gång, tänker jag.", "en": ["Maybe another time, I think.", "Perhaps another time, I think."], "source": "LäSBarT", "targets": ["gång/nn"]}
-{"id": "8s:85b4ce6", "unit": 7, "sv": "Det handlar om Ryssland.", "en": ["It is about Russia."], "source": "8 Sidor", "targets": ["handla/vb"]}
+{"id": "lb:2a2cf0af-2ace39d4", "unit": 7, "sv": "Han är borta.", "en": ["He is gone.", "He is away."], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "8s:be09f33", "unit": 7, "sv": "Det går förstås inte.", "en": ["That is not possible, of course.", "Of course that is not possible.", "That does not work, of course."], "source": "8 Sidor", "targets": ["förstås/x"]}
+{"id": "lb:10d53fee-103d3184", "unit": 7, "sv": "Jag kommer snart ut.", "en": ["I am coming out soon.", "I will come out soon."], "source": "LäSBarT", "targets": ["snart/x"]}
+{"id": "lb:2a2e0bd2-2a1daae9", "unit": 7, "sv": "Hon kan nästan allt.", "en": ["She knows almost everything.", "She can do almost everything."], "source": "LäSBarT", "targets": ["nästan/x"]}
+{"id": "8s:9647c62", "unit": 7, "sv": "Hon bestämmer själv.", "en": ["She decides herself.", "She decides for herself."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
+{"id": "lb:b1c56d566-b1a2f5193", "unit": 7, "sv": "Klarar du dig?", "en": ["Will you manage?", "Are you managing?", "Do you manage?", "Will you be okay?"], "source": "LäSBarT", "targets": ["klara/vb", "objpron"]}
+{"id": "lb:2a64ce60-2afa6297", "unit": 7, "sv": "Minns du ingenting?", "en": ["Do you remember nothing?", "Do you not remember anything?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
+{"id": "lb:2a821ba2-2a75d5c2", "unit": 7, "sv": "Det tar lång tid.", "en": ["It takes a long time.", "That takes a long time."], "source": "LäSBarT", "targets": ["lång/av"]}
+{"id": "lb:b1407088c-b1354da94", "unit": 7, "sv": "Är ni ihop nu?", "en": ["Are you together now?", "Are you a couple now?"], "source": "LäSBarT", "targets": ["ihop/x"]}
+{"id": "8s:06ab2c6", "unit": 7, "sv": "Grekland går alltid först.", "en": ["Greece always goes first."], "source": "8 Sidor", "targets": ["alltid/x"]}
+{"id": "lb:2a77eb1d-2a3d7ea1", "unit": 7, "sv": "Vad snäll du är!", "en": ["How kind you are!", "How nice you are!"], "source": "LäSBarT", "targets": ["snäll/av"]}
+{"id": "8s:3e7eb0c", "unit": 7, "sv": "Den kommer på fredag.", "en": ["It comes on Friday.", "It is coming on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "8s:852ab8f", "unit": 7, "sv": "Nästan alla tror det.", "en": ["Almost everyone thinks so.", "Almost everybody thinks so.", "Almost everyone believes that."], "source": "8 Sidor", "targets": ["nästan/x"]}
+{"id": "8s:96fa801", "unit": 7, "sv": "EU bestämmer mycket.", "en": ["The EU decides a lot.", "EU decides a lot."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
+{"id": "lb:b1f965da0-b124fb04c", "unit": 7, "sv": "Du klarar det.", "en": ["You can do it.", "You will manage it.", "You can manage it."], "source": "LäSBarT", "targets": ["klara/vb"]}
+{"id": "lb:b13ebb610-b1284fdf4", "unit": 7, "sv": "Staffan är borta.", "en": ["Staffan is gone.", "Staffan is away."], "source": "LäSBarT", "targets": ["borta/x"]}
 {"id": "lb:b104a1dd3-b13782f84", "unit": 7, "sv": "Kajsa gillar inte mig heller.", "en": ["Kajsa does not like me either."], "source": "LäSBarT", "targets": ["heller/x", "objpron"]}
-{"id": "lb:8a556d0d2-8a1b1ef66", "unit": 7, "sv": "Hur vanligt är det?", "en": ["How common is it?", "How common is that?"], "source": "LäSBarT", "targets": ["vanlig/av"]}
-{"id": "lb:b1a0a6e5b-b1949d1d8", "unit": 7, "sv": "Saknar han mig?", "en": ["Does he miss me?"], "source": "LäSBarT", "targets": ["objpron", "sakna/vb"]}
-{"id": "8s:7bcaac1", "unit": 7, "sv": "Det är okej ibland.", "en": ["It is okay sometimes.", "It is OK sometimes.", "That is okay sometimes."], "source": "8 Sidor", "targets": ["ibland/x", "okej/av"]}
-{"id": "lb:153c815e-156daeee", "unit": 7, "sv": "Vad ska vi göra idag?", "en": ["What shall we do today?", "What are we going to do today?", "What will we do today?"], "source": "LäSBarT", "targets": ["idag/x"]}
-{"id": "lb:b1254e10c-b1c8ee52d", "unit": 7, "sv": "Är du redan här?", "en": ["Are you already here?", "Are you here already?"], "source": "LäSBarT", "targets": ["redan/x"]}
-{"id": "lb:b166c5fbc-b1bd39051", "unit": 7, "sv": "Snart är det för sent.", "en": ["Soon it is too late.", "Soon it will be too late."], "source": "LäSBarT", "targets": ["sen/av"]}
-{"id": "8s:3e89546", "unit": 7, "sv": "Sverige möter Schweiz på lördag.", "en": ["Sweden meets Switzerland on Saturday.", "Sweden is meeting Switzerland on Saturday.", "Sweden faces Switzerland on Saturday.", "Sweden plays Switzerland on Saturday."], "source": "8 Sidor", "targets": ["lördag/nn"]}
-{"id": "8s:ccf17af", "unit": 7, "sv": "Sverige möter Kanada på måndag.", "en": ["Sweden meets Canada on Monday.", "Sweden is meeting Canada on Monday.", "Sweden faces Canada on Monday.", "Sweden plays Canada on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
-{"id": "lb:2af37443-2ad0ac3b", "unit": 7, "sv": "Killen tittar på henne.", "en": ["The guy looks at her.", "The guy is looking at her.", "The boy looks at her.", "The boy is looking at her."], "source": "LäSBarT", "targets": ["kille/nn", "objpron", "titta/vb"]}
-{"id": "lb:b1ed9b853-b156bcd66", "unit": 7, "sv": "Felix är kär!", "en": ["Felix is in love!"], "source": "LäSBarT", "targets": ["kär/av"]}
-{"id": "8s:be4a7f9", "unit": 7, "sv": "Det kan man förstå.", "en": ["One can understand that.", "You can understand that.", "That is understandable."], "source": "8 Sidor", "targets": ["man/x"]}
-{"id": "lb:155802a7-15b63e1c", "unit": 7, "sv": "Vi håller ihop, det vet du.", "en": ["We stick together, you know that.", "We are sticking together, you know that."], "source": "LäSBarT", "targets": ["ihop/x"]}
-{"id": "lb:10441b81-10669e55", "unit": 7, "sv": "Det kan ju faktiskt hända.", "en": ["It can actually happen.", "That can actually happen."], "source": "LäSBarT", "targets": ["faktisk/av"]}
-{"id": "8s:a497386", "unit": 7, "sv": "Det räcker inte nu.", "en": ["That is not enough now.", "It is not enough now."], "source": "8 Sidor", "targets": ["räcka/vb"]}
-{"id": "lb:2a960390-2a339c87", "unit": 7, "sv": "Han gör det på en gång.", "en": ["He does it at once.", "He does it right away.", "He does it immediately.", "He is doing it at once."], "source": "LäSBarT", "targets": ["gång/nn"]}
-{"id": "8s:f0fe076", "unit": 7, "sv": "De får inte heller köra bil.", "en": ["They are not allowed to drive a car either.", "They may not drive a car either.", "They are not allowed to drive either."], "source": "8 Sidor", "targets": ["heller/x"]}
-{"id": "8s:7e5a5e6", "unit": 7, "sv": "Mycket är som vanligt igen.", "en": ["Much is as usual again.", "A lot is as usual again."], "source": "8 Sidor", "targets": ["vanlig/av"]}
-{"id": "lb:10b78239-10794b06", "unit": 7, "sv": "Jag saknar honom fortfarande.", "en": ["I still miss him."], "source": "LäSBarT", "targets": ["objpron", "sakna/vb"]}
-{"id": "8s:7e161eb", "unit": 7, "sv": "Ibland tror jag det.", "en": ["Sometimes I think so.", "Sometimes I believe so.", "Sometimes I think that."], "source": "8 Sidor", "targets": ["ibland/x"]}
-{"id": "8s:c4793f3", "unit": 7, "sv": "Det går redan dåligt för dem.", "en": ["It is already going badly for them.", "Things are already going badly for them."], "source": "8 Sidor", "targets": ["objpron", "redan/x"]}
-{"id": "8s:857027d", "unit": 7, "sv": "Den är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
-{"id": "lb:2aff66db-2abb54bb", "unit": 7, "sv": "Killen ser på Inez.", "en": ["The guy looks at Inez.", "The guy is looking at Inez.", "The boy looks at Inez."], "source": "LäSBarT", "targets": ["kille/nn"]}
-{"id": "lb:b1c598488-b1bd8eade", "unit": 7, "sv": "Är det okej?", "en": ["Is it okay?", "Is that okay?", "Is it OK?"], "source": "LäSBarT", "targets": ["okej/av"]}
-{"id": "lb:b113d7441-b1878945a", "unit": 7, "sv": "Vi älskar varandra.", "en": ["We love each other.", "We love one another."], "source": "LäSBarT", "targets": ["älska/vb"]}
-{"id": "8s:03206d1", "unit": 7, "sv": "Vi är lika bra som Tyskland.", "en": ["We are as good as Germany.", "We are just as good as Germany."], "source": "8 Sidor", "targets": ["lika/x"]}
-{"id": "lb:1014320c-108425a9", "unit": 7, "sv": "Lisa är också ledsen, men jag förstår inte varför.", "en": ["Lisa is also sad, but I do not understand why.", "Lisa is sad too, but I do not understand why."], "source": "LäSBarT", "targets": ["men/x"]}
-{"id": "lb:2a9c62a4-2a63a1d0", "unit": 7, "sv": "Hur kan du vara ihop med honom?", "en": ["How can you be together with him?", "How can you be going out with him?", "How can you be with him?"], "source": "LäSBarT", "targets": ["ihop/x", "objpron"]}
-{"id": "lb:101fcbde-1068f257", "unit": 7, "sv": "Han tittar på mig.", "en": ["He looks at me.", "He is looking at me."], "source": "LäSBarT", "targets": ["objpron", "titta/vb"]}
-{"id": "8s:03ee3b9", "unit": 7, "sv": "Det hjälper oss.", "en": ["It helps us.", "That helps us."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "8s:72dea95", "unit": 7, "sv": "Vi förstår dem.", "en": ["We understand them."], "source": "8 Sidor", "targets": ["objpron"]}
+{"id": "8s:4cdb4c8", "unit": 7, "sv": "Han ger inte upp.", "en": ["He does not give up.", "He is not giving up."], "source": "8 Sidor", "targets": ["ge/vb"]}
+{"id": "lb:2a06d8bf-2a0c8767", "unit": 7, "sv": "Det får alltid Uffe.", "en": ["Uffe always gets that.", "Uffe always gets it."], "source": "LäSBarT", "targets": ["alltid/x"]}
+{"id": "lb:b14147b1a-b15d203ed", "unit": 7, "sv": "Han är snart här!", "en": ["He is here soon!", "He will be here soon!"], "source": "LäSBarT", "targets": ["snart/x"]}
+{"id": "lb:32a202e83-3292099d6", "unit": 7, "sv": "Han bestämmer nästan allt.", "en": ["He decides almost everything."], "source": "LäSBarT", "targets": ["bestämma/vb", "nästan/x"]}
+{"id": "lb:10423df8-1088beb1", "unit": 7, "sv": "Jag klarar det inte.", "en": ["I cannot manage it.", "I cannot do it.", "I cannot handle it."], "source": "LäSBarT", "targets": ["klara/vb"]}
+{"id": "lb:b1821b8f7-b1b6d33c4", "unit": 7, "sv": "Jag vet faktiskt inte.", "en": ["I actually do not know.", "I really do not know."], "source": "LäSBarT", "targets": ["faktisk/av"]}
+{"id": "8s:4c99b11", "unit": 7, "sv": "Ibland blir det fel.", "en": ["Sometimes it goes wrong.", "Sometimes things go wrong."], "source": "8 Sidor", "targets": ["fel/av"]}
+{"id": "lb:2a44d38d-2a46a55e", "unit": 7, "sv": "Love tycker inte heller om Marie-Louise.", "en": ["Love does not like Marie-Louise either."], "source": "LäSBarT", "targets": ["heller/x"]}
+{"id": "8s:0a69241", "unit": 7, "sv": "Vi vill ändra på det.", "en": ["We want to change that.", "We want to change it."], "source": "8 Sidor", "targets": ["ändra/vb"]}
+{"id": "8s:3e2a864", "unit": 7, "sv": "Det gäller alla.", "en": ["It applies to everyone.", "That applies to everyone.", "It applies to all."], "source": "8 Sidor", "targets": ["gälla/vb"]}
+{"id": "8s:85ddc94", "unit": 7, "sv": "Fredrik är ihop med Nina.", "en": ["Fredrik is together with Nina.", "Fredrik is going out with Nina."], "source": "8 Sidor", "targets": ["ihop/x"]}
 {"id": "lb:1532a804-15bf2b80", "unit": 7, "sv": "Känner du honom?", "en": ["Do you know him?"], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "8s:96be444", "unit": 7, "sv": "Vi behöver dem.", "en": ["We need them."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "8s:f94d145", "unit": 7, "sv": "Ingen förstår mig!", "en": ["No one understands me!", "Nobody understands me!"], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "8s:f9b210c", "unit": 7, "sv": "Jag förstår dem.", "en": ["I understand them."], "source": "8 Sidor", "targets": ["objpron"]}
 {"id": "lb:2a2318a0-2a7aadd1", "unit": 7, "sv": "Gillar du henne?", "en": ["Do you like her?"], "source": "LäSBarT", "targets": ["objpron"]}
 {"id": "lb:2a4a73d1-2a6ec04d", "unit": 7, "sv": "Hon ser honom.", "en": ["She sees him."], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "8s:03b57f1", "unit": 7, "sv": "Det gör oss glada.", "en": ["It makes us happy.", "That makes us happy."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "8s:03db65d", "unit": 7, "sv": "Amigo kan hjälpa dem.", "en": ["Amigo can help them."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "8s:06496f8", "unit": 7, "sv": "Det gör mig inget.", "en": ["I do not mind.", "It does not matter to me.", "It does not bother me."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "lb:2a925cba-2ac851bc", "unit": 7, "sv": "Du har mig!", "en": ["You have me!"], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b108fe0b6-b1602059a", "unit": 7, "sv": "Jag lovar dig.", "en": ["I promise you."], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b14c5d883-b166eaf91", "unit": 7, "sv": "Jag förstår dig.", "en": ["I understand you."], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b174bafa8-b10b99f2b", "unit": 7, "sv": "Älskar du henne?", "en": ["Do you love her?"], "source": "LäSBarT", "targets": ["objpron", "älska/vb"]}
-{"id": "lb:b1769e549-b18967dd2", "unit": 7, "sv": "Han gillar dig.", "en": ["He likes you."], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b1939d446-b1de39a04", "unit": 7, "sv": "Menar du mig?", "en": ["Do you mean me?"], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b19da23e9-b18341997", "unit": 7, "sv": "Känner du henne?", "en": ["Do you know her?"], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "8s:7b13df0", "unit": 7, "sv": "Han pratar med dem.", "en": ["He talks with them.", "He is talking with them.", "He talks to them.", "He is talking to them."], "source": "8 Sidor", "targets": ["objpron"]}
-{"id": "lb:b1c40cc0e-b12226dc7", "unit": 7, "sv": "Har ni dem?", "en": ["Do you have them?"], "source": "LäSBarT", "targets": ["objpron"]}
-{"id": "lb:b1c56d566-b1a2f5193", "unit": 7, "sv": "Klarar du dig?", "en": ["Will you manage?", "Are you managing?", "Do you manage?", "Will you be okay?"], "source": "LäSBarT", "targets": ["klara/vb", "objpron"]}
-{"id": "lb:b1f965da0-b124fb04c", "unit": 7, "sv": "Du klarar det.", "en": ["You can do it.", "You will manage it.", "You can manage it."], "source": "LäSBarT", "targets": ["klara/vb"]}
-{"id": "lb:10423df8-1088beb1", "unit": 7, "sv": "Jag klarar det inte.", "en": ["I cannot manage it.", "I cannot do it.", "I cannot handle it."], "source": "LäSBarT", "targets": ["klara/vb"]}
+{"id": "lb:b154aab67-b1d9b65f0", "unit": 7, "sv": "En dag händer det.", "en": ["One day it happens.", "One day it will happen."], "source": "LäSBarT", "targets": ["dag/nn"]}
+{"id": "lb:b1c7caf31-b15160814", "unit": 7, "sv": "Jag ser på klockan.", "en": ["I look at the clock.", "I am looking at the clock.", "I look at the watch."], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "8s:857027d", "unit": 7, "sv": "Den är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "lb:2a11a220-2a6e11bc", "unit": 7, "sv": "Vet du vad klockan är?", "en": ["Do you know what time it is?"], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "lb:32a6f745c-32f849371", "unit": 7, "sv": "Jag tar det dag för dag.", "en": ["I take it day by day.", "I am taking it day by day.", "I take it one day at a time."], "source": "LäSBarT", "targets": ["dag/nn"]}
+{"id": "8s:ccf040f", "unit": 7, "sv": "De väntar till kvällen.", "en": ["They wait until the evening.", "They are waiting until the evening.", "They wait until evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
+{"id": "8s:476c6f2", "unit": 7, "sv": "Kanske är det dags nu?", "en": ["Maybe it is time now?", "Perhaps it is time now?"], "source": "8 Sidor", "targets": ["dag/nn"]}

@@ -21,15 +21,18 @@ max_theme_words = 12       # theme words per unit that get the bonus, so a theme
 later_theme_weight = 0.2   # weight of a word that is only on a LATER chapter's theme list: it waits
 frequency_weight = 0.002   # credit per pool sentence containing the word; decides when nothing is unlocked yet
 min_support = 5            # a word needs this many pool sentences to be considered at all
-# One LäSBarT sentence counts as four 8 Sidor sentences when scoring words: 8 Sidor is four
-# times larger, and without this the newspaper's vocabulary would decide the course.
-source_weight = { lb = 4.0, "8s" = 1.0 }
+# How much a sentence of each corpus counts when scoring words. One LäSBarT or coursebook
+# sentence counts as four sentences of 8 Sidor or of the novels: those two are far larger,
+# and without this their vocabulary would decide the course.
+source_weight = { lb = 4.0, "8s" = 1.0, ct = 4.0, r1 = 1.0 }
 
 [choose]
 candidates_per_unit = 200  # proposed to the judge
 sentences_per_unit = 100   # kept after judging
 keep_per_word = 3          # sentences per new word that the final unit keeps before anything else
 keep_per_grammar = 30      # the same for each grammar point the unit opens or practises
+theme_first = true         # among sentences that serve the same purpose, prefer those with a word of the chapter's themes
+min_theme = 100            # candidates per unit on the chapter's theme; filled up from unused earlier sentences
 min_per_word = 5           # candidates covering each new word, where the pool allows
 min_per_grammar = 40       # candidates showing a grammar feature in the unit that opens it
 max_same_opening = 8       # candidates per unit that start with the same two words

@@ -6,7 +6,7 @@ each with about 28 new words and 100 example sentences written by Swedish author
 **Try the course: https://jandekort.github.io/Svenska/**
 
 It is deliberately small: five steps, plain Python with no dependencies, a full course
-build in about five seconds, and one agent role.
+build in under a minute, and one agent role.
 
 ## The rule
 
@@ -23,12 +23,12 @@ a doubtful sentence is dropped and the next one is used.
 
 Python 3.11 or newer. Nothing to install.
 
-1. Put the four raw files in `raw/` (names and links in `raw/README.md`).
+1. Put the six raw files in `raw/` (names and download links in `raw/README.md`).
 2. `python3 -m svenska verify` confirms they are the files this was built against.
 3. `python3 -m unittest` runs the tests.
 
-The archive ships with `build/` already made, so `extract` (the one slow step) need not be
-run unless you change `[sentences]` in the settings, `svenska/extract.py`, or the raw files.
+`extract` is the one slow step. It need only be run again when you change `[sentences]` in
+the settings, `svenska/extract.py`, or the raw files.
 
 ## Commands
 
@@ -37,9 +37,9 @@ run unless you change `[sentences]` in the settings, `svenska/extract.py`, or th
 | Step | Reads | Writes | Time |
 |---|---|---|---|
 | `verify` | `raw/SHA256SUMS` | nothing; fails if a raw file is missing or changed | 5 s |
-| `extract` | the two corpora, Sen*Lex | `build/cache/` (sentence pool), `reports/extract.md` | 4 min |
-| `plan` | pool, `config/` | `build/plan.json`, `build/vocabulary.tsv`, `reports/plan.md` | 4 s |
-| `choose` | pool, plan | `build/candidates/uNN.jsonl` | 1 s |
+| `extract` | the four corpora, Sen*Lex | `build/cache/` (sentence pool), `reports/extract.md` | 8 min |
+| `plan` | pool, `config/` | `build/plan.json`, `build/vocabulary.tsv`, `reports/plan.md` | 8 s |
+| `choose` | pool, plan | `build/candidates/uNN.jsonl` | 35 s |
 | `finalize` | candidates, `verdicts/` | `build/units/uNN.jsonl`, `docs/course.js`, `reports/status.md`; exit 1 on errors | 1 s |
 
 `course` runs `plan choose finalize`. `all` runs everything.
@@ -68,19 +68,27 @@ so *hundarna* counts as `hund/nn` and the noun *skola* is not the verb *skola* (
 Names are free.
 
 **3. Choose.** A sentence belongs to the first unit where all its words are known and all
-its grammar is open. Each unit proposes 200 candidates in a fixed order: sentences covering
-each new word (one for every word, then a second for every word, up to five), then
-sentences showing what the unit opens or practises, then the rest, alternating between the
-two corpora. For what a unit practises, sentences that became usable in an earlier unit
-and were never proposed may be used too. No sentence is a candidate in two units.
+its grammar is open. Each unit proposes 200 candidates in a fixed order:
+
+1. sentences covering each new word (one for every word, then a second for every word, up
+   to five);
+2. sentences showing what the unit opens or practises;
+3. sentences on the chapter's theme, until 100 of the candidates are on theme;
+4. the rest.
+
+Within each of these, sentences on the chapter's theme come first, then sentences of the
+preferred length, and the corpora alternate. A sentence is on theme when it contains a noun
+from the chapter's theme lists. For steps 2 and 3, sentences that became usable in an
+earlier unit and were never proposed may be used too; they contain only words the learner
+already knows. No sentence is a candidate in two units.
 
 **4. Judge** (the only step that is not a script). One agent pass per unit accepts or
 rejects each candidate and translates the accepted ones. See "Judging" below.
 
 **5. Finalize.** Of the accepted candidates a unit keeps 100: first the sentences that a new
 word still needs (three per word) or that a grammar point still needs (30, shared between
-the unit's points), then the rest in candidate order. The same step checks everything and
-writes `reports/status.md`.
+the unit's points); then the rest, those on the chapter's theme before the others, each in
+candidate order. The same step checks everything and writes `reports/status.md`.
 
 ## The curriculum is in config/
 
@@ -92,8 +100,11 @@ held back for it; candidates for it may also come from sentences that became usa
 earlier unit and were never proposed. A listed word that is not yet taught is taught in
 that unit.
 
-`config/themes.toml`: word lists per theme. A preference: a listed word is favoured in
-chapters with that theme, but only planned if its level and sentence support allow. The
+`config/themes.toml`: word lists per theme. They are used twice. In planning, a listed word
+is favoured in chapters with that theme, but only planned if its level and sentence support
+allow. In choosing sentences, a sentence containing a listed noun counts as on theme
+(`theme_first` and `min_theme` in the settings; set them to `false` and `0` to switch the
+theme preference off). The
 lists are a draft; edit them freely.
 
 `config/settings.toml`: every number. Sentence length, level windows, words per unit,
@@ -232,7 +243,7 @@ a source, update `CREDITS.md` and the credits section in `docs/index.html` toget
 
 | What | Source | Licence |
 |---|---|---|
-| Sentences | LäSBarT and 8 Sidor corpora, Språkbanken Text, University of Gothenburg | CC BY 4.0 |
+| Sentences | LäSBarT, 8 Sidor, COCTAILL and Bonnier novels I corpora, Språkbanken Text, University of Gothenburg | CC BY 4.0 |
 | Word levels, inflection classes | Sen*Lex (Lindström Tiedemann, Alfter, Volodina), Språkbanken Text | CC BY 4.0 |
 | Word levels, fallback | Swedish Kelly list (Volodina, Johansson Kokkinakis), Språkbanken Text | See `CREDITS.md` |
 | Chapter themes and order of grammar | Swedish Basic Course, Foreign Service Institute, U.S. Department of State, 1982 | Public domain |
@@ -245,6 +256,11 @@ English translations are made in step 4 with an AI model and are not part of the
   can slip into a unit before its grammar is taught. The judge is told to reject these.
 - 8 Sidor is a newspaper: even filtered, many sentences are about events and people. Expect
   the judge to reject a fair share of them, more in later units.
+- COCTAILL is a corpus of coursebooks: some of its sentences are exercise material
+  (instructions, gap texts, scrambled words). The Bonnier novels are from 1976-77: some
+  sentences are dated, colloquially spelt or unsuitable. The judge is told to reject both.
+- A chapter's theme shows in a good half of its sentences, not in all: every unit must also
+  practise its 28 new words, and many of those are not theme words.
 - The planner optimises for usable sentences, so within a chapter the themed words tend to
   come in the first units and general words after them.
 - Words above B1 are never taught, so about half of the pool is unused.

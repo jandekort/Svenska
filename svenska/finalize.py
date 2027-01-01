@@ -97,7 +97,7 @@ def todo(unit):
     path = common.BUILD / "candidates" / f"u{unit:02d}.jsonl"
     left = [c for c in common.read_jsonl(path) if c["id"] not in verdicts] if path.exists() else []
     for c in left:
-        print(json.dumps(dict(id=c["id"], sv=c["sv"], grammar=c["grammar"]), ensure_ascii=False))
+        print(json.dumps(dict(id=c["id"], sv=c["sv"], source=c["source"], grammar=c["grammar"]), ensure_ascii=False))
     print(f"todo: {len(left)} candidates of unit {unit} without a verdict", file=sys.stderr)
     return 0
 
@@ -140,7 +140,8 @@ def run():
         cands = list(common.read_jsonl(cand_path)) if cand_path.exists() else []
         accepted = [c for c in cands if verdicts.get(c["id"], {}).get("verdict") == "ok" and c["id"] not in by_hand]
         # Which accepted sentences to keep: first those a new word or a grammar point still
-        # needs, in candidate order; then the rest, in candidate order, up to the target.
+        # needs, in candidate order; then the rest up to the target, those on the chapter's
+        # theme before the others, each in candidate order.
         focus = set(u["opens"]) | set(u.get("practise", []))
         share = -(-cfg["keep_per_grammar"] // max(1, len(focus)))    # shared between the unit's grammar points
         need, keep = collections.Counter(), set()
@@ -148,9 +149,10 @@ def run():
             wanted = [t for t in c["targets"] if need[t] < (share if t in focus else cfg["keep_per_word"])]
             if wanted and len(keep) < cfg["sentences_per_unit"]:
                 keep.add(c["id"]); need.update(c["targets"])
-        for c in accepted:
-            if len(keep) < cfg["sentences_per_unit"]:
-                keep.add(c["id"])
+        for themed in (True, False):                 # fill up: sentences on the chapter's theme first
+            for c in accepted:
+                if len(keep) < cfg["sentences_per_unit"] and bool(c.get("theme")) == themed:
+                    keep.add(c["id"])
         final, cover = [], collections.Counter()
         for c in accepted:
             v = verdicts[c["id"]]

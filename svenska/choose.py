@@ -2,15 +2,16 @@
 
 A sentence belongs to the first unit in which all its words are known and all its grammar
 is open. From each unit's sentences a fixed number of candidates is proposed, in a fixed
-order: first enough to cover every new word, then enough to show newly opened grammar,
-then the rest, alternating between the two corpora and preferring a length that grows
-slowly through the course. Near-duplicates and repeated openings are skipped.
-The order matters: the final unit keeps the first accepted candidates.
+order: first enough to cover every new word, then enough to show what the unit opens or
+practises, then enough on the chapter's theme, then the rest. Within each of these,
+sentences on the chapter's theme come first, then those whose length is nearest to a
+length that grows slowly through the course; the corpora alternate. Near-duplicates and
+repeated openings are skipped.
 """
 import collections, json
 from . import common
 
-SOURCE = {"lb": "LäSBarT", "8s": "8 Sidor"}
+SOURCE = common.SOURCE
 
 
 def assign(plan):
@@ -26,9 +27,18 @@ def assign(plan):
     return by_unit
 
 
-def order(sentences, ideal):
-    """Deterministic preference order: corpora alternate, lengths near `ideal` first."""
-    lists = {src: sorted((s for s in sentences if s["src"] == src), key=lambda s: (abs(s["nw"] - ideal), s["id"]))
+def on_theme(s, theme):
+    """Is the sentence about the chapter's themes: does it contain a noun from their lists?
+    Only nouns count. The lists also hold very common verbs and function words (gå, komma,
+    till), and a lemma such as skola is both "school" and the auxiliary ska."""
+    return any(k.endswith("/nn") and k[:-3] in theme for k in s["keys"])
+
+
+def order(sentences, ideal, theme=()):
+    """Deterministic preference order: sentences on the chapter's theme first (when `theme`
+    is given), then lengths near `ideal`; corpora alternate."""
+    lists = {src: sorted((s for s in sentences if s["src"] == src),
+                         key=lambda s: (bool(theme) and not on_theme(s, theme), abs(s["nw"] - ideal), s["id"]))
              for src in SOURCE}
     merged = [(i, n, s) for n, src in enumerate(SOURCE) for i, s in enumerate(lists[src])]
     return [s for _, _, s in sorted(merged, key=lambda x: (x[0], x[1]))]
@@ -39,11 +49,19 @@ def shows(s, item):
     return item in s["feats"] or item in s["keys"]
 
 
-def pick(unit, sentences, spare, cfg):
+def pick(unit, sentences, spare, cfg, theme=frozenset()):
     """Candidates for one unit. `sentences` became usable in this unit; `spare` became usable
-    earlier and was never proposed (used only for what the unit must practise)."""
+    earlier and was never proposed (used for what the unit must practise and for the theme
+    fill). `theme`: the words of the chapter's themes."""
     ideal = 3 + unit["unit"] // 16
-    ranked = order(sentences, ideal)
+    first = theme if cfg.get("theme_first") else ()
+    ranked = order(sentences, ideal, first)
+    spare_ranked = []
+
+    def spares():                                             # ranked once, and only when needed
+        if not spare_ranked:
+            spare_ranked.extend(order(spare, ideal, first))
+        return spare_ranked
     focus = unit["opens"] + [p for p in unit["practise"] if p not in unit["opens"]]
     chosen, ids, patterns, openings = [], set(), set(), collections.Counter()
     cover, own = collections.Counter(), {s["id"] for s in sentences}
@@ -64,12 +82,19 @@ def pick(unit, sentences, spare, cfg):
                 next((s for s in ranked if w["key"] in s["keys"] and take(s)), None)
     share = -(-cfg["min_per_grammar"] // max(1, len(focus)))     # the grammar budget is shared between the unit's points
     for f in focus:                                           # 2. what the unit opens or practises
-        for s in ranked + (order(spare, ideal) if cover[f] < share else []):
+        for s in ranked + (spares() if cover[f] < share else []):
             if cover[f] >= share or full():
                 break
             if shows(s, f):
                 take(s)
-    for s in ranked:                                          # 3. fill
+    want = cfg.get("min_theme", 0) if theme else 0            # 3. theme fill: sentences on the chapter's theme
+    have = sum(1 for s in chosen if on_theme(s, theme))
+    for s in (ranked + spares()) if have < want else []:
+        if have >= want or full():
+            break
+        if on_theme(s, theme) and take(s):
+            have += 1
+    for s in ranked:                                          # 4. fill
         if full():
             break
         take(s)
@@ -79,6 +104,7 @@ def pick(unit, sentences, spare, cfg):
 def run():
     cfg = common.settings()["choose"]
     plan = json.load(open(common.PLAN, encoding="utf-8"))
+    themes = common.themes()
     by_unit = assign(plan)
     out = common.BUILD / "candidates"
     out.mkdir(parents=True, exist_ok=True)
@@ -86,10 +112,13 @@ def run():
         old.unlink()
     total, spare = 0, []
     for u in plan["units"]:
-        chosen = pick(u, by_unit[u["unit"]], spare, cfg)
+        theme = frozenset(w for t in u["themes"] for w in themes[t])
+        chosen = pick(u, by_unit[u["unit"]], spare, cfg, theme)
+        for s in chosen:
+            s["theme"] = on_theme(s, theme)
         used = {s["id"] for s in chosen}
         spare = [s for s in spare if s["id"] not in used] + [s for s in by_unit[u["unit"]] if s["id"] not in used]
         total += common.write_jsonl(out / f"u{u['unit']:02d}.jsonl", (
             dict(id=s["id"], unit=u["unit"], sv=s["sv"], source=SOURCE[s["src"]], nw=s["nw"],
-                 targets=s["targets"], keys=s["keys"], grammar=s["feats"]) for s in chosen))
+                 targets=s["targets"], keys=s["keys"], grammar=s["feats"], theme=s["theme"]) for s in chosen))
     print(f"choose: {total} candidates in {len(plan['units'])} units")

@@ -18,6 +18,21 @@ University of Gothenburg. Resource page: https://sprakbanken.se/en/resources/att
 The articles were written and published by the newspaper 8 Sidor, https://8sidor.se
 Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
+**COCTAILL: coursebooks for Swedish as a second language**
+Volodina, Elena, and Pilán, Ildikó (2014). COCTAILL [Data set]. Enriched and distributed
+by Språkbanken. https://doi.org/10.23695/v8xs-p564
+Resource page: https://sprakbanken.se/en/resources/coctaill
+Reference: Volodina, E., Pilán, I., Rødven-Eide, S. and Heidarsson, H. (2014). You get what
+you annotate: a pedagogically annotated corpus of coursebooks for Swedish as a Second
+Language. NEALT Proceedings Series 22, 128-144.
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+**Bonnier novels I (1976-77): 69 novels published by Bonniers**
+Språkbanken (2017). Bonnier novels I (1976-77) (updated: 2017-10-04). [Data set]. Enriched
+and distributed by Språkbanken. https://doi.org/10.23695/xgmh-y377
+Resource page: https://sprakbanken.se/en/resources/romi
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
 **Changes made.** Individual sentences were selected from these corpora and are shown out
 of their original context; nothing in their wording was changed. The English translations
 are not part of the corpora: they were produced for this course with an AI model and are

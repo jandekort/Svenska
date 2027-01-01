@@ -1,100 +1,54 @@
-{"id": "lb:32ad66a2e-32cbd0d4a", "unit": 14, "sv": "Markus träffar kunder.", "en": ["Markus meets customers.", "Markus is meeting customers."], "source": "LäSBarT", "targets": ["kund/nn"]}
+{"id": "8s:8593ea0", "unit": 14, "sv": "Hon är sjuksköterska.", "en": ["She is a nurse."], "source": "8 Sidor", "targets": ["sjuksköterska/nn"]}
+{"id": "lb:15edb759-1554c6f6", "unit": 14, "sv": "Vi ska till en gammal fabrik.", "en": ["We are going to an old factory."], "source": "LäSBarT", "targets": ["fabrik/nn"]}
+{"id": "8s:7e45c02", "unit": 14, "sv": "De tar studenten.", "en": ["They are graduating from upper secondary school.", "They graduate from upper secondary school.", "They are graduating from high school."], "source": "8 Sidor", "targets": ["student/nn"]}
 {"id": "lb:10c69c54-10105f24", "unit": 14, "sv": "Det ser ut som ett kontor.", "en": ["It looks like an office.", "That looks like an office."], "source": "LäSBarT", "targets": ["kontor/nn"]}
 {"id": "lb:10feeb87-10db599b", "unit": 14, "sv": "Jag kan inte sluta krama henne.", "en": ["I cannot stop hugging her."], "source": "LäSBarT", "targets": ["krama/vb"]}
-{"id": "lb:b1088bd66-b189b1a11", "unit": 14, "sv": "Vi måste säga till farmor.", "en": ["We must tell Grandma.", "We have to tell Grandma.", "We must tell Grandmother."], "source": "LäSBarT", "targets": ["farmor/nn"]}
-{"id": "lb:8ae340695-8a44f8ce9", "unit": 14, "sv": "De kanske har släkt här.", "en": ["They may have relatives here.", "Maybe they have relatives here.", "Perhaps they have relatives here."], "source": "LäSBarT", "targets": ["släkt/nn"]}
-{"id": "lb:10a1f178-10e9368e", "unit": 14, "sv": "Nu lägger han på.", "en": ["Now he hangs up.", "Now he is hanging up."], "source": "LäSBarT", "targets": ["lägga/vb"]}
-{"id": "lb:15a1e61b-1510280b", "unit": 14, "sv": "Det låter spännande.", "en": ["It sounds exciting.", "That sounds exciting."], "source": "LäSBarT", "targets": ["spännande/av"]}
-{"id": "lb:102b7859-108eb907", "unit": 14, "sv": "Det är fantastiskt!", "en": ["It is fantastic!", "That is fantastic!"], "source": "LäSBarT", "targets": ["fantastisk/av"]}
-{"id": "lb:2a6ae5d5-2a77ad3f", "unit": 14, "sv": "Love står kvar utanför.", "en": ["Love stays outside.", "Love remains outside.", "Love is still standing outside."], "source": "LäSBarT", "targets": ["utanför/x"]}
-{"id": "8s:0609952", "unit": 14, "sv": "Där jobbar forskare.", "en": ["Researchers work there."], "source": "8 Sidor", "targets": ["forskare/nn"]}
-{"id": "lb:2a64ce60-2afa6297", "unit": 14, "sv": "Minns du ingenting?", "en": ["Do you remember nothing?", "Do you not remember anything?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "lb:10a0ddcd-107c3eda", "unit": 14, "sv": "Vi kan ta en paus.", "en": ["We can take a break."], "source": "LäSBarT", "targets": ["paus/nn"]}
-{"id": "lb:2a9da64c-2a86a436", "unit": 14, "sv": "Inez släpper ut henne.", "en": ["Inez lets her out.", "Inez is letting her out."], "source": "LäSBarT", "targets": ["släppa/vb"]}
-{"id": "8s:06c7507", "unit": 14, "sv": "Många saknar mat.", "en": ["Many lack food.", "Many people lack food."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "8s:166d5ae", "unit": 14, "sv": "Två spelare saknas.", "en": ["Two players are missing."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "8s:06b701b", "unit": 14, "sv": "Det är mycket.", "en": ["It is a lot.", "That is a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "lb:101578d8-102627c9", "unit": 14, "sv": "Milo svarar inte.", "en": ["Milo does not answer.", "Milo is not answering.", "Milo does not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:7bf1c37", "unit": 14, "sv": "Olyckor är vanliga.", "en": ["Accidents are common."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:f9c0e41", "unit": 14, "sv": "Fanny Ponce är frisör.", "en": ["Fanny Ponce is a hairdresser."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "8s:db45d71", "unit": 14, "sv": "Det finns nio grupper.", "en": ["There are nine groups."], "source": "8 Sidor", "targets": ["nio/nl"]}
-{"id": "8s:be2eeb9", "unit": 14, "sv": "Det blir val.", "en": ["There will be an election.", "There is going to be an election."], "source": "8 Sidor", "targets": ["val/nn"]}
-{"id": "lb:10fdde90-10362159", "unit": 14, "sv": "De får duga.", "en": ["They will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "lb:8a2516740-8a1af9704", "unit": 14, "sv": "Eva är chef på ett kontor.", "en": ["Eva is a manager at an office.", "Eva is a boss at an office."], "source": "LäSBarT", "targets": ["kontor/nn"]}
-{"id": "lb:b1da1b247-b13f25ecf", "unit": 14, "sv": "Först kramar jag om Malte och sen Majsan.", "en": ["First I hug Malte and then Majsan."], "source": "LäSBarT", "targets": ["krama/vb"]}
-{"id": "lb:8a60493ad-8ae8b978c", "unit": 14, "sv": "Ibland är också farfar och farmor med.", "en": ["Sometimes Grandpa and Grandma are there too.", "Sometimes Grandfather and Grandmother come along too."], "source": "LäSBarT", "targets": ["farmor/nn"]}
-{"id": "lb:b19388ac0-b178fbf08", "unit": 14, "sv": "Du måste tänka på att pappa är tandläkare.", "en": ["You must keep in mind that Dad is a dentist.", "You have to remember that Dad is a dentist.", "You must remember that Dad is a dentist."], "source": "LäSBarT", "targets": ["tandläkare/nn"]}
-{"id": "8s:7efc521", "unit": 14, "sv": "Många träffar släkt och familj.", "en": ["Many meet relatives and family.", "Many people meet relatives and family."], "source": "8 Sidor", "targets": ["släkt/nn"]}
-{"id": "lb:10378734-10aa10f7", "unit": 14, "sv": "Nu går vi och lägger oss.", "en": ["Now we are going to bed.", "Now we go to bed."], "source": "LäSBarT", "targets": ["lägga/vb"]}
-{"id": "8s:968efeb", "unit": 14, "sv": "Den är spännande.", "en": ["It is exciting."], "source": "8 Sidor", "targets": ["spännande/av"]}
-{"id": "8s:03d74f1", "unit": 14, "sv": "Sverige har fantastiska spelare.", "en": ["Sweden has fantastic players."], "source": "8 Sidor", "targets": ["fantastisk/av", "spelare/nn"]}
-{"id": "8s:f348b66", "unit": 14, "sv": "De behöver träffa samma personal.", "en": ["They need to meet the same staff.", "They need to see the same staff."], "source": "8 Sidor", "targets": ["personal/nn"]}
-{"id": "8s:7ba3639", "unit": 14, "sv": "Det är en pappa och två söner.", "en": ["It is a dad and two sons.", "It is a father and two sons."], "source": "8 Sidor", "targets": ["son/nn"]}
-{"id": "lb:b1ba35c2e-b18a3d10a", "unit": 14, "sv": "Minns du det?", "en": ["Do you remember that?", "Do you remember it?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "8s:85c652e", "unit": 14, "sv": "Det blir en paus.", "en": ["There will be a break.", "There is going to be a break."], "source": "8 Sidor", "targets": ["paus/nn"]}
-{"id": "8s:031306c", "unit": 14, "sv": "De släpper inte in någon.", "en": ["They do not let anyone in.", "They are not letting anyone in."], "source": "8 Sidor", "targets": ["släppa/vb"]}
-{"id": "8s:0a0eff9", "unit": 14, "sv": "Någon kan göra fel.", "en": ["Someone can make a mistake.", "Somebody can make a mistake."], "source": "8 Sidor", "targets": ["fel/x"]}
-{"id": "8s:03fd398", "unit": 14, "sv": "Det är inte mycket.", "en": ["It is not much.", "That is not much.", "It is not a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "lb:2a775d5c-2af9b046", "unit": 14, "sv": "Han svarar inte.", "en": ["He does not answer.", "He is not answering.", "He does not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:7e124aa", "unit": 14, "sv": "Ibland händer olyckor.", "en": ["Sometimes accidents happen.", "Accidents sometimes happen."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:f95d547", "unit": 14, "sv": "Nio personer saknas fortfarande.", "en": ["Nine people are still missing."], "source": "8 Sidor", "targets": ["nio/nl"]}
-{"id": "8s:c4a5c41", "unit": 14, "sv": "Valet är klart.", "en": ["The election is finished.", "The election is done."], "source": "8 Sidor", "targets": ["val/nn"]}
-{"id": "lb:2acb5104-2a8fbb1e", "unit": 14, "sv": "Kan det duga?", "en": ["Will it do?", "Can it do?", "Will that do?"], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "8s:0a68d56", "unit": 14, "sv": "Nu måste de tillbaka till kontoret.", "en": ["Now they must go back to the office.", "Now they have to go back to the office."], "source": "8 Sidor", "targets": ["kontor/nn"]}
-{"id": "lb:b112183d8-b1bc20d26", "unit": 14, "sv": "Är det spännande?", "en": ["Is it exciting?", "Is that exciting?"], "source": "LäSBarT", "targets": ["spännande/av"]}
-{"id": "lb:2ad11592-2aa18bbb", "unit": 14, "sv": "Det är ju fantastiskt!", "en": ["It really is fantastic!", "That really is fantastic!", "That is fantastic, of course!"], "source": "LäSBarT", "targets": ["fantastisk/av"]}
-{"id": "8s:0603cdc", "unit": 14, "sv": "De vill kunna ge personalen ledigt.", "en": ["They want to be able to give the staff time off."], "source": "8 Sidor", "targets": ["personal/nn"]}
-{"id": "lb:b1f1fcd91-b1c62c2b8", "unit": 14, "sv": "Jag minns inte.", "en": ["I do not remember."], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "8s:0313bde", "unit": 14, "sv": "Många är glada över pausen.", "en": ["Many are happy about the break.", "Many are glad about the break.", "Many people are happy about the break."], "source": "8 Sidor", "targets": ["paus/nn"]}
-{"id": "8s:0a82775", "unit": 14, "sv": "Maten är klar!", "en": ["The food is ready!"], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "8s:7b2c760", "unit": 14, "sv": "Inga spelare är sjuka.", "en": ["No players are ill.", "No players are sick."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "8s:0a62078", "unit": 14, "sv": "Allt tillsammans blir mycket.", "en": ["Everything together becomes a lot.", "All together it becomes a lot."], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "lb:b189d4c25-b1c540523", "unit": 14, "sv": "Jag svarar inte.", "en": ["I do not answer.", "I am not answering.", "I do not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:0a83aab", "unit": 14, "sv": "Det händer fler olyckor.", "en": ["More accidents happen.", "More accidents are happening."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:7b5c4ef", "unit": 14, "sv": "Frisörer får ha öppet igen.", "en": ["Hairdressers are allowed to be open again.", "Hairdressers may be open again."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "lb:2a2ee376-2a19de5d", "unit": 14, "sv": "Hon är ju bara nio år.", "en": ["She is only nine years old, after all.", "She is only nine years old."], "source": "LäSBarT", "targets": ["nio/nl"]}
-{"id": "8s:cce3558", "unit": 14, "sv": "Valet är över.", "en": ["The election is over."], "source": "8 Sidor", "targets": ["val/nn"]}
-{"id": "lb:108993c4-1099eabe", "unit": 14, "sv": "Ja, det får duga.", "en": ["Yes, it will have to do.", "Yes, that will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "8s:964e0f2", "unit": 14, "sv": "Många som jobbar på kontor ska jobba hemma.", "en": ["Many who work in offices are going to work at home.", "Many who work in an office will work at home.", "Many who work in offices will work from home."], "source": "8 Sidor", "targets": ["kontor/nn"]}
-{"id": "8s:dbfd735", "unit": 14, "sv": "Det är spännande.", "en": ["It is exciting.", "That is exciting."], "source": "8 Sidor", "targets": ["spännande/av"]}
-{"id": "8s:3e69f1e", "unit": 14, "sv": "Det är fantastiskt bra.", "en": ["It is fantastically good.", "It is incredibly good.", "That is fantastically good."], "source": "8 Sidor", "targets": ["fantastisk/av"]}
-{"id": "8s:7b7cd91", "unit": 14, "sv": "Där får de hjälp av personal.", "en": ["There they get help from staff.", "They get help from staff there."], "source": "8 Sidor", "targets": ["personal/nn"]}
-{"id": "8s:061a89b", "unit": 14, "sv": "Jag minns dem alla.", "en": ["I remember them all.", "I remember all of them."], "source": "8 Sidor", "targets": ["minnas/vb"]}
-{"id": "8s:134dda2", "unit": 14, "sv": "Maten är slut.", "en": ["The food has run out.", "The food is gone.", "There is no food left."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "8s:7b7f920", "unit": 14, "sv": "Många spelare är sjuka.", "en": ["Many players are sick.", "Many players are ill."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "lb:2aa7c788-2a635aed", "unit": 14, "sv": "Det måste vara fel på den.", "en": ["There must be something wrong with it."], "source": "LäSBarT", "targets": ["fel/x"]}
-{"id": "lb:10ef4949-10de1637", "unit": 14, "sv": "Ingen av oss svarar.", "en": ["None of us answers.", "None of us answer.", "None of us is answering."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:0a863d5", "unit": 14, "sv": "Det kan hända olyckor.", "en": ["Accidents can happen."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:7b8e0ec", "unit": 14, "sv": "De kan också gå till frisören.", "en": ["They can also go to the hairdresser.", "They can go to the hairdresser too."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "8s:0a9b9ec", "unit": 14, "sv": "Bara nio personer jobbar där.", "en": ["Only nine people work there."], "source": "8 Sidor", "targets": ["nio/nl"]}
-{"id": "8s:1681b4b", "unit": 14, "sv": "Valet är på söndag.", "en": ["The election is on Sunday."], "source": "8 Sidor", "targets": ["val/nn"]}
-{"id": "lb:b1de84502-b1acb4df8", "unit": 14, "sv": "Ingenting jag gör duger.", "en": ["Nothing I do is good enough."], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "lb:105f204d-10262263", "unit": 14, "sv": "Jag går och lägger mig efter maten.", "en": ["I go to bed after the meal.", "I am going to bed after the meal.", "I go to bed after the food."], "source": "LäSBarT", "targets": ["lägga/vb", "mat/nn"]}
-{"id": "8s:03c6b13", "unit": 14, "sv": "Det ska bli spännande.", "en": ["It is going to be exciting.", "It will be exciting."], "source": "8 Sidor", "targets": ["spännande/av"]}
-{"id": "8s:cc9642c", "unit": 14, "sv": "Hon kör fantastiskt bra.", "en": ["She drives fantastically well."], "source": "8 Sidor", "targets": ["fantastisk/av"]}
-{"id": "8s:f9b7d20", "unit": 14, "sv": "Fabriken ligger utanför Stockholm.", "en": ["The factory is outside Stockholm.", "The factory is located outside Stockholm.", "The factory lies outside Stockholm."], "source": "8 Sidor", "targets": ["utanför/x"]}
-{"id": "8s:c41f305", "unit": 14, "sv": "Personalen måste hinna med alla barn.", "en": ["The staff must have time for all the children.", "The staff have to have time for all the children."], "source": "8 Sidor", "targets": ["personal/nn"]}
-{"id": "lb:2aebbffb-2a4bada8", "unit": 14, "sv": "Minns du inte det?", "en": ["Do you not remember that?", "Do you not remember it?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
-{"id": "8s:0360d01", "unit": 14, "sv": "Många andra spelare är nya.", "en": ["Many other players are new."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "8s:c4811c3", "unit": 14, "sv": "Är det för mycket?", "en": ["Is it too much?", "Is that too much?"], "source": "8 Sidor", "targets": ["mycken/x"]}
-{"id": "lb:2a431c30-2a001980", "unit": 14, "sv": "Ingen svarar.", "en": ["Nobody answers.", "No one answers.", "Nobody is answering."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:8865edc", "unit": 14, "sv": "Det händer ofta olyckor.", "en": ["Accidents often happen.", "Accidents happen often."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "8s:7e99aae", "unit": 14, "sv": "Valet är nästan klart.", "en": ["The election is almost finished.", "The election is nearly done."], "source": "8 Sidor", "targets": ["val/nn"]}
-{"id": "lb:b1249c5b4-b1a3d2225", "unit": 14, "sv": "Han duger som han är.", "en": ["He is good enough as he is."], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "lb:2a46a620-2a628740", "unit": 14, "sv": "Jag måste ha mat.", "en": ["I must have food.", "I have to have food.", "I need food."], "source": "LäSBarT", "targets": ["mat/nn"]}
-{"id": "lb:2aa1681d-2a960685", "unit": 14, "sv": "Alva kan inte svara.", "en": ["Alva cannot answer.", "Alva cannot reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:1389a4d", "unit": 14, "sv": "Folk får ingen mat.", "en": ["People get no food.", "People do not get any food."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "8s:13b91d5", "unit": 14, "sv": "Många människor saknar mat.", "en": ["Many people lack food."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "lb:2aefa9cf-2a0a97b7", "unit": 14, "sv": "Pappa svarar.", "en": ["Dad answers.", "Dad is answering.", "Dad replies."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:b196a110e-b165020a4", "unit": 14, "sv": "När blir maten klar?", "en": ["When will the food be ready?", "When is the food going to be ready?"], "source": "LäSBarT", "targets": ["mat/nn"]}
-{"id": "8s:4692ee6", "unit": 14, "sv": "Det finns ingen mat.", "en": ["There is no food."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "8s:7b00aa6", "unit": 14, "sv": "Många är utan mat.", "en": ["Many are without food.", "Many people are without food."], "source": "8 Sidor", "targets": ["mat/nn"]}
-{"id": "lb:b1e893c0e-b1c64e0cf", "unit": 14, "sv": "Du behöver inte svara.", "en": ["You do not need to answer.", "You do not have to answer.", "You need not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:b1ff5d242-b13edaabe", "unit": 14, "sv": "Varför svarar du inte?", "en": ["Why do you not answer?", "Why are you not answering?"], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:15bc304f-15354c83", "unit": 14, "sv": "Vad blir det för mat?", "en": ["What kind of food will it be?", "What food will there be?", "What are we having to eat?"], "source": "LäSBarT", "targets": ["mat/nn"]}
-{"id": "lb:2a2f275e-2abfd6d6", "unit": 14, "sv": "Love svarar inte på det.", "en": ["Love does not answer that.", "Love is not answering that.", "Love does not reply to that."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "8s:036b62b", "unit": 14, "sv": "De ger pengar till forskare.", "en": ["They give money to researchers.", "They are giving money to researchers."], "source": "8 Sidor", "targets": ["forskare/nn"]}
-{"id": "8s:06caab8", "unit": 14, "sv": "Han är läkare och forskare.", "en": ["He is a doctor and a researcher.", "He is a doctor and researcher."], "source": "8 Sidor", "targets": ["forskare/nn"]}
-{"id": "8s:1317229", "unit": 14, "sv": "Chat GPT kan svara fel.", "en": ["Chat GPT can answer wrong.", "Chat GPT can answer incorrectly.", "Chat GPT can give the wrong answer."], "source": "8 Sidor", "targets": ["fel/x", "svara/vb"]}
 {"id": "lb:8a9f29c83-8a4a1e2af", "unit": 14, "sv": "Skolan ligger på landet lite utanför Borås.", "en": ["The school is in the countryside a little outside Borås.", "The school is located in the countryside a little outside Borås.", "The school is in the country a bit outside Borås."], "source": "LäSBarT", "targets": ["utanför/x"]}
-{"id": "8s:7e4d605", "unit": 14, "sv": "Jag kan inte släppa det.", "en": ["I cannot let it go.", "I cannot let go of it."], "source": "8 Sidor", "targets": ["släppa/vb"]}
+{"id": "8s:c4be7cd", "unit": 14, "sv": "Vi vill ordna fler jobb.", "en": ["We want to arrange more jobs.", "We want to create more jobs."], "source": "8 Sidor", "targets": ["ordna/vb"]}
+{"id": "lb:102b7859-108eb907", "unit": 14, "sv": "Det är fantastiskt!", "en": ["It is fantastic!", "That is fantastic!"], "source": "LäSBarT", "targets": ["fantastisk/av"]}
+{"id": "lb:b17162b47-b137d0c23", "unit": 14, "sv": "Det är Malte, va?", "en": ["It is Malte, right?", "That is Malte, right?", "It is Malte, isn't it?"], "source": "LäSBarT", "targets": ["va/x"]}
+{"id": "8s:4cde5f5", "unit": 14, "sv": "Flera hela familjer saknas.", "en": ["Several whole families are missing.", "Several entire families are missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
+{"id": "8s:1385439", "unit": 14, "sv": "Mannen är ungefär hundra år.", "en": ["The man is about a hundred years old.", "The man is about one hundred years old."], "source": "8 Sidor", "targets": ["hundra/nl", "ungefär/x"]}
+{"id": "lb:1033401a-10469b5b", "unit": 14, "sv": "Där under ligger det.", "en": ["It is under there.", "It is lying under there.", "It lies under there."], "source": "LäSBarT", "targets": ["under/x"]}
+{"id": "lb:b18a20c84-b1223f0b9", "unit": 14, "sv": "Spelar du match?", "en": ["Are you playing a match?", "Are you playing a game?"], "source": "LäSBarT", "targets": ["match/nn"]}
+{"id": "lb:15a1e61b-1510280b", "unit": 14, "sv": "Det låter spännande.", "en": ["It sounds exciting.", "That sounds exciting."], "source": "LäSBarT", "targets": ["spännande/av"]}
+{"id": "lb:b12dea391-b12abd879", "unit": 14, "sv": "Pappa ropar.", "en": ["Dad shouts.", "Dad is shouting.", "Dad calls."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "8s:f9b7d20", "unit": 14, "sv": "Fabriken ligger utanför Stockholm.", "en": ["The factory is outside Stockholm.", "The factory is located outside Stockholm.", "The factory lies outside Stockholm."], "source": "8 Sidor", "targets": ["fabrik/nn", "utanför/x"]}
+{"id": "8s:960038f", "unit": 14, "sv": "Hon ska ta studenten.", "en": ["She is going to graduate from upper secondary school.", "She will graduate from upper secondary school.", "She is going to graduate from high school."], "source": "8 Sidor", "targets": ["student/nn"]}
+{"id": "lb:8a2516740-8a1af9704", "unit": 14, "sv": "Eva är chef på ett kontor.", "en": ["Eva is a manager at an office.", "Eva is a boss at an office."], "source": "LäSBarT", "targets": ["kontor/nn"]}
+{"id": "8s:96d5ba5", "unit": 14, "sv": "De är syskon.", "en": ["They are siblings."], "source": "8 Sidor", "targets": ["syskon/nn"]}
+{"id": "lb:b1da1b247-b13f25ecf", "unit": 14, "sv": "Först kramar jag om Malte och sen Majsan.", "en": ["First I hug Malte and then Majsan."], "source": "LäSBarT", "targets": ["krama/vb"]}
+{"id": "lb:2ad11592-2aa18bbb", "unit": 14, "sv": "Det är ju fantastiskt!", "en": ["It really is fantastic!", "That really is fantastic!", "That is fantastic, of course!"], "source": "LäSBarT", "targets": ["fantastisk/av"]}
+{"id": "lb:32de63022-32d4636f7", "unit": 14, "sv": "Det blir en svår match.", "en": ["It will be a difficult match.", "It is going to be a hard match.", "It will be a hard game."], "source": "LäSBarT", "targets": ["match/nn"]}
+{"id": "lb:b112183d8-b1bc20d26", "unit": 14, "sv": "Är det spännande?", "en": ["Is it exciting?", "Is that exciting?"], "source": "LäSBarT", "targets": ["spännande/av"]}
+{"id": "lb:1007f538-1008ec45", "unit": 14, "sv": "Någon ropar på honom.", "en": ["Someone is calling for him.", "Someone calls for him.", "Somebody is calling for him."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "lb:2ac776bb-2a8bad60", "unit": 14, "sv": "Vad ska jag skriva?", "en": ["What should I write?", "What shall I write?", "What am I going to write?"], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "8s:7ba4a40", "unit": 14, "sv": "Många vill bli sjuksköterska.", "en": ["Many people want to become nurses.", "Many want to become nurses.", "Many people want to become a nurse."], "source": "8 Sidor", "targets": ["sjuksköterska/nn"]}
+{"id": "8s:0644a0f", "unit": 14, "sv": "Nästa år tar de studenten.", "en": ["Next year they graduate from upper secondary school.", "Next year they will graduate from upper secondary school.", "Next year they graduate from high school."], "source": "8 Sidor", "targets": ["student/nn"]}
+{"id": "8s:72cd9d0", "unit": 14, "sv": "Prästen kan bestämma det själv.", "en": ["The priest can decide that himself.", "The priest can decide it himself.", "The priest can decide that herself."], "source": "8 Sidor", "targets": ["präst/nn"]}
+{"id": "8s:880d59a", "unit": 14, "sv": "De har två små döttrar.", "en": ["They have two small daughters.", "They have two little daughters."], "source": "8 Sidor", "targets": ["dotter/nn"]}
+{"id": "lb:2a6ae5d5-2a77ad3f", "unit": 14, "sv": "Love står kvar utanför.", "en": ["Love stays outside.", "Love remains outside.", "Love is still standing outside."], "source": "LäSBarT", "targets": ["utanför/x"]}
+{"id": "lb:b18a5b756-b1d29edd7", "unit": 14, "sv": "Det vet du, va?", "en": ["You know that, right?", "You know that, don't you?"], "source": "LäSBarT", "targets": ["va/x"]}
+{"id": "lb:2a720e95-2a68e3a2", "unit": 14, "sv": "Under tiden går tiden.", "en": ["Meanwhile, time passes.", "In the meantime, time passes.", "Meanwhile, time goes by."], "source": "LäSBarT", "targets": ["under/x"]}
+{"id": "lb:3254717b5-323da8d8d", "unit": 14, "sv": "Det blir en mycket svår match.", "en": ["It will be a very difficult match.", "It is going to be a very hard match.", "It will be a very hard game."], "source": "LäSBarT", "targets": ["match/nn"]}
+{"id": "lb:2a270a7f-2a679aeb", "unit": 14, "sv": "Han ropar två gånger.", "en": ["He shouts twice.", "He calls twice.", "He shouts two times."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "8s:06612a1", "unit": 14, "sv": "Studenter har ofta lite pengar.", "en": ["Students often have little money.", "Students often have a little money."], "source": "8 Sidor", "targets": ["student/nn"]}
+{"id": "8s:f9183c0", "unit": 14, "sv": "De blir som syskon.", "en": ["They become like siblings.", "They are becoming like siblings."], "source": "8 Sidor", "targets": ["syskon/nn"]}
+{"id": "lb:2a599307-2a110d0b", "unit": 14, "sv": "Martina ropar på henne.", "en": ["Martina is calling for her.", "Martina calls for her."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "8s:0a68d56", "unit": 14, "sv": "Nu måste de tillbaka till kontoret.", "en": ["Now they must go back to the office.", "Now they have to go back to the office."], "source": "8 Sidor", "targets": ["kontor/nn"]}
+{"id": "8s:069769a", "unit": 14, "sv": "Hon har en dotter som är två år.", "en": ["She has a daughter who is two years old.", "She has a daughter who is two."], "source": "8 Sidor", "targets": ["dotter/nn"]}
+{"id": "lb:3290a57d2-3216b11eb", "unit": 14, "sv": "På lördag spelar Sverige nästa match.", "en": ["On Saturday Sweden plays the next match.", "On Saturday Sweden is playing the next match.", "On Saturday Sweden plays the next game."], "source": "LäSBarT", "targets": ["match/nn"]}
+{"id": "8s:13b2242", "unit": 14, "sv": "Vilket yrke vill du jobba med?", "en": ["Which profession do you want to work in?", "What profession do you want to work in?"], "source": "8 Sidor", "targets": ["yrke/nn"]}
+{"id": "8s:a4a8efe", "unit": 14, "sv": "Affärer och fabriker håller öppet som vanligt.", "en": ["Shops and factories are staying open as usual.", "Shops and factories stay open as usual.", "Stores and factories are staying open as usual."], "source": "8 Sidor", "targets": ["fabrik/nn"]}
+{"id": "lb:8aa98fd27-8a1ad6132", "unit": 14, "sv": "Du kan också skriva.", "en": ["You can also write.", "You can write too."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:b110d315e-b12b7759f", "unit": 14, "sv": "Vem skriver du till?", "en": ["Who are you writing to?", "Whom are you writing to?"], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:b160de18a-b1f430b04", "unit": 14, "sv": "Alla skriver.", "en": ["Everyone writes.", "Everyone is writing.", "Everybody writes."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:2a38eab1-2a674424", "unit": 14, "sv": "Han skriver det till Alva.", "en": ["He writes it to Alva.", "He is writing it to Alva."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:2a682e37-2aa65418", "unit": 14, "sv": "Det kan du skriva upp.", "en": ["You can write that down."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:b10255016-b18fdc098", "unit": 14, "sv": "Jag måste skriva till Annika.", "en": ["I must write to Annika.", "I have to write to Annika."], "source": "LäSBarT", "targets": ["skriva/vb"]}
+{"id": "lb:b1a1a74d3-b19994813", "unit": 14, "sv": "Du ska till Staffan, va?", "en": ["You are going to Staffan's, right?", "You are going to Staffan, right?", "You are going to Staffan's, aren't you?"], "source": "LäSBarT", "targets": ["va/x"]}
+{"id": "lb:109ad689-10b7e670", "unit": 14, "sv": "Vi ropar om och om igen.", "en": ["We shout again and again.", "We shout over and over again.", "We are shouting again and again."], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "lb:2a2ee376-2a19de5d", "unit": 14, "sv": "Hon är ju bara nio år.", "en": ["She is only nine years old, after all.", "She is only nine years old."], "source": "LäSBarT", "targets": ["nio/nl"]}
+{"id": "lb:32b1b2315-32547abdb", "unit": 14, "sv": "Fem matcher är kvar att spela.", "en": ["Five matches are left to play.", "Five games are left to play."], "source": "LäSBarT", "targets": ["match/nn"]}
+{"id": "lb:2a3fd77b-2a38662f", "unit": 14, "sv": "Victoria, hör du inte att jag ropar?", "en": ["Victoria, do you not hear that I am calling?", "Victoria, can you not hear that I am calling?"], "source": "LäSBarT", "targets": ["ropa/vb"]}
+{"id": "lb:2af355e8-2a6232b4", "unit": 14, "sv": "De låter som om de är hundra!", "en": ["They sound as if they are a hundred!", "They sound as though they are a hundred!"], "source": "LäSBarT", "targets": ["hundra/nl"]}

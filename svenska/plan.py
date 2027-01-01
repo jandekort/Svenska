@@ -16,7 +16,7 @@ which it opens. Grammar is respected throughout: a sentence only counts for a un
 every grammar feature in it has been opened (config/outline.toml). Sentences are weighted
 by source so that the larger corpus does not decide the vocabulary alone.
 """
-import collections, csv, json, re, tomllib
+import collections, csv, json, re
 from . import common
 
 LEVELS = ("A1", "A2", "B1")
@@ -57,10 +57,6 @@ def excluded():
     return {x.strip() for x in lines if x.strip() and not x.startswith("#")}
 
 
-def themes():
-    return tomllib.loads((common.CONFIG / "themes.toml").read_text(encoding="utf-8"))
-
-
 def lemma_of(k):
     return k.rsplit("/", 1)[0]
 
@@ -69,7 +65,7 @@ def run():
     cfg = common.settings()
     P, L = cfg["plan"], cfg["levels"]
     units, gates = common.outline()
-    level, skip, theme_words = word_levels(L["min_count"], cfg["extra_levels"]), excluded(), themes()
+    level, skip, theme_words = word_levels(L["min_count"], cfg["extra_levels"]), excluded(), common.themes()
     for u in units:
         for t in u["themes"]:
             if t not in theme_words:

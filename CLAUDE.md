@@ -19,7 +19,7 @@ Read `README.md` first. The project is small on purpose. Keep it that way.
 
 Commands
 
-    python3 -m svenska course        # plan, choose, finalize: about 5 seconds
+    python3 -m svenska course        # plan, choose, finalize: under a minute
     python3 -m svenska todo 12       # the candidates of unit 12 without a verdict
     python3 -m svenska finalize      # after writing verdicts
     python3 -m unittest

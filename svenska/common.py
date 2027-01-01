@@ -8,7 +8,11 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW, CONFIG, BUILD, VERDICTS = ROOT / "raw", ROOT / "config", ROOT / "build", ROOT / "verdicts"
-CORPORA = {"lb": RAW / "lasbart.xml.bz2", "8s": RAW / "attasidor.xml.bz2"}
+# Sentence corpora, by the short code that starts every sentence id. The order matters in one
+# place: when two corpora contain the same sentence, the first one listed keeps it.
+CORPORA = {"lb": RAW / "lasbart.xml.bz2", "8s": RAW / "attasidor.xml.bz2",
+           "ct": RAW / "coctaill.xml.bz2", "r1": RAW / "romi.xml.bz2"}
+SOURCE = {"lb": "LäSBarT", "8s": "8 Sidor", "ct": "COCTAILL", "r1": "Bonnier novels"}
 SENLEX = RAW / "sen-lex.csv"
 KELLY = RAW / "kelly.xml"
 POOL = BUILD / "cache" / "pool.jsonl.gz"
@@ -21,6 +25,11 @@ OPEN_CLASSES = ("nn", "vb", "av", "nl")
 
 def settings():
     return tomllib.loads((CONFIG / "settings.toml").read_text(encoding="utf-8"))
+
+
+def themes():
+    """config/themes.toml: {theme name: [lemma, ...]}."""
+    return tomllib.loads((CONFIG / "themes.toml").read_text(encoding="utf-8"))
 
 
 def outline():
