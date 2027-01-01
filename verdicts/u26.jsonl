@@ -344,3 +344,58 @@
 {"id": "8s:47e73b3", "verdict": "ok", "en": ["It can take several months.", "It may take several months."]}
 {"id": "8s:47f794b", "verdict": "ok", "en": ["The work can take several months.", "The work may take several months."]}
 {"id": "8s:4c31174", "verdict": "ok", "en": ["It can take six months.", "It may take six months."]}
+{"id": "8s:032eb2c", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:066bb0f", "verdict": "ok", "en": ["The storm started last week.", "The storm began last week.", "The bad weather started last week."]}
+{"id": "8s:7b27be1", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:7b73483", "verdict": "ok", "en": ["The fire began last week.", "The fire started last week."]}
+{"id": "8s:85a8ba0", "verdict": "ok", "en": ["The fire started last week.", "The fire began last week."]}
+{"id": "8s:db194e5", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:f9173ed", "verdict": "ok", "en": ["Last week the trial began.", "Last week the trial started.", "The trial began last week."]}
+{"id": "r1:ed6583de0-ed6878c3a", "verdict": "ok", "en": ["Finally he spoke.", "In the end he spoke.", "At last he spoke."]}
+{"id": "8s:06c244a", "verdict": "ok", "en": ["They played last year too.", "They played last year as well.", "They also played last year."]}
+{"id": "8s:131d59f", "verdict": "ok", "en": ["The law began to apply last week.", "The law started to apply last week.", "The law came into force last week."]}
+{"id": "lb:10074d2f-104ebeb5", "verdict": "ok", "en": ["I cry for two hours.", "I am crying for two hours."]}
+{"id": "r1:56c911890-56ca3a319", "verdict": "ok", "en": ["Is Fredrik enjoying himself tonight?", "Is Fredrik enjoying himself this evening?", "Is Fredrik having a good time tonight?"]}
+{"id": "ct:f0b7d0fa-f0fe6473", "verdict": "ok", "en": ["He has washed his hair."]}
+{"id": "lb:32a8e78db-328866082", "verdict": "reject", "reason": "needs context: unclear \"så\""}
+{"id": "ct:2c8a0a1d-2c65cbfa", "verdict": "ok", "en": ["Why do Swedes exercise today?", "Why do Swedes work out today?", "Why do Swedes train today?"]}
+{"id": "lb:b1fac3e99-b163e3417", "verdict": "ok", "en": ["I run towards the bicycle.", "I am running towards the bicycle.", "I run towards the bike."]}
+{"id": "lb:10ce9972-10be4e00", "verdict": "ok", "en": ["Hi, it was fun at the weekend.", "Hi, it was fun this weekend.", "Hello, it was fun at the weekend."]}
+{"id": "ct:fafc1b36-fae2519c", "verdict": "reject", "reason": "exercise material: question about an unseen picture"}
+{"id": "ct:fa03e529-fac68853", "verdict": "ok", "en": ["Ellen washes Klara's hair.", "Ellen is washing Klara's hair."]}
+{"id": "lb:b1ddd0d4a-b19bb94dd", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:2c99b13a-2cb54855", "verdict": "ok", "en": ["I run twice a week.", "I run two times a week."]}
+{"id": "8s:96483f9", "verdict": "ok", "en": ["The lupin is a beautiful flower.", "Lupin is a beautiful flower."]}
+{"id": "8s:0aa2e9e", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:5119eccb-51dd5f93", "verdict": "ok", "en": ["We are getting up early tomorrow.", "We have to get up early tomorrow.", "We are going to get up early tomorrow."]}
+{"id": "ct:f0eddf2e-f042809c", "verdict": "ok", "en": ["How was it in the beginning?", "What was it like in the beginning?", "How was it at the start?"]}
+{"id": "r1:a59f0e9cc-a59b41376", "verdict": "ok", "en": ["She had red hair."]}
+{"id": "r1:a095c2429-a09b0a3db", "verdict": "ok", "en": ["It was like in the old days.", "It was like in the past."]}
+{"id": "lb:b18d751ed-b1bda286a", "verdict": "ok", "en": ["I have to wash my hair.", "I must wash my hair."]}
+{"id": "ct:fa6cfda6-faf7ad6f", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "ct:a2e6263-a282cdd", "verdict": "ok", "en": ["When Ellen comes, Klara starts to cry.", "When Ellen comes, Klara begins to cry.", "When Ellen comes, Klara starts crying."]}
+{"id": "8s:85feb79", "verdict": "ok", "en": ["It was night and dark."]}
+{"id": "8s:f9ef63f", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "8s:06dd04c", "verdict": "ok", "en": ["I cycle to work every day.", "I bike to work every day.", "I ride my bike to work every day."]}
+{"id": "ct:a281ed4-a2b7853", "verdict": "ok", "en": ["Tomorrow we are getting up early.", "Tomorrow we have to get up early.", "We are getting up early tomorrow."]}
+{"id": "ct:a235abb-a2852c6", "verdict": "ok", "en": ["It was difficult with the language in the beginning.", "The language was difficult in the beginning.", "It was hard with the language at the start."]}
+{"id": "ct:faadbc6f-fa167278", "verdict": "ok", "en": ["Ellen washes her hair.", "Ellen is washing her hair."]}
+{"id": "8s:031d858", "verdict": "ok", "en": ["In football anything can happen.", "In football everything can happen.", "Anything can happen in football."]}
+{"id": "ct:fae0a66a-fa9c4a3f", "verdict": "reject", "reason": "needs context: unclear whose hair \"hennes\" refers to; sin/hennes exercise contrast"}
+{"id": "r1:6e5b75c4b-6e5b3c90c", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:166ec4e", "verdict": "ok", "en": ["At the end it got exciting.", "At the end it became exciting.", "It got exciting at the end."]}
+{"id": "8s:720fa6f", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:7b06f37", "verdict": "ok", "en": ["She loves football."]}
+{"id": "8s:7b70369", "verdict": "ok", "en": ["It was exciting at the end.", "It was exciting in the end."]}
+{"id": "8s:7bb370f", "verdict": "ok", "en": ["The end was exciting.", "The ending was exciting.", "The end became exciting."]}
+{"id": "8s:7bc7470", "verdict": "ok", "en": ["She plays football.", "She is playing football."]}
+{"id": "lb:2a022835-2a8adcec", "verdict": "reject", "reason": "needs context: what she knows is not stated"}
+{"id": "8s:7bfa264", "verdict": "ok", "en": ["She is a leader in football.", "She is a football leader.", "She is a football coach."]}
+{"id": "8s:7e9afe4", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "r1:d273c52b4-d2781a253", "verdict": "ok", "en": ["Why did he wash his hair?"]}
+{"id": "r1:d39e9e269-d3992fe2e", "verdict": "reject", "reason": "needs context: fragment-like repetition from a novel"}
+{"id": "lb:2a9c62de-2a750177", "verdict": "reject", "reason": "needs context: what he knows is not stated"}
+{"id": "ct:a2bab79-a25a30c", "verdict": "ok", "en": ["No, I am just going to wash my hair.", "No, I am only going to wash my hair.", "No, I will just wash my hair."]}
+{"id": "8s:96997b7", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:1ac8992b-1a257506", "verdict": "ok", "en": ["He is tall and has dark hair."]}
+{"id": "8s:a415e0f", "verdict": "ok", "en": ["Italian football is in crisis.", "Italian football is in a crisis."]}

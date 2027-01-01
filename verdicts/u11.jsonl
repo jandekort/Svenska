@@ -324,3 +324,26 @@
 {"id": "r1:375516e8d-375e6cccf", "verdict": "reject", "reason": "needs context"}
 {"id": "ct:faca7fbe-fa33f095", "verdict": "ok", "en": ["Do you have no money?", "Do you not have any money?"]}
 {"id": "r1:375dd9dfd-3751c2889", "verdict": "reject", "reason": "colloquial spelling: säjer"}
+{"id": "lb:b12419bd8-b140f5d2c", "verdict": "ok", "en": ["I know, at least.", "I know anyway.", "At least I know."]}
+{"id": "lb:10fc78ec-1011e605", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:2ac07557-2a775a11", "verdict": "ok", "en": ["I think so, at least.", "I think so, anyway.", "At least I think so."]}
+{"id": "ct:f06e7521-f08ea5fb", "verdict": "ok", "en": ["There are more jobs in Stockholm than in Gothenburg.", "There are more jobs in Stockholm than in Göteborg."]}
+{"id": "lb:3243dbd5f-328f8e3a4", "verdict": "ok", "en": ["They go to school only four days a week.", "They only go to school four days a week."]}
+{"id": "lb:2a453f47-2a82da95", "verdict": "ok", "en": ["Martina grabs hold of her.", "Martina takes hold of her.", "Martina grabs her."]}
+{"id": "lb:b111a79cf-b1485e705", "verdict": "ok", "en": ["It is not enough anyway.", "That is not enough anyway.", "It is not enough in any case."]}
+{"id": "ct:a4f3427-a45d857", "verdict": "ok", "en": ["How is it in other countries?", "What is it like in other countries?"]}
+{"id": "lb:108d6b08-10c29ee1", "verdict": "ok", "en": ["We are six groups with five in each."]}
+{"id": "8s:0a3c24b", "verdict": "ok", "en": ["The job is in Uppsala."]}
+{"id": "ct:29c37a4-293f758", "verdict": "ok", "en": ["Andreas comes to work too late several times a week.", "Andreas is late for work several times a week.", "Andreas arrives late for work several times a week."]}
+{"id": "lb:b17b478e8-b1e7b5cc7", "verdict": "ok", "en": ["I have Sally, at least.", "At least I have Sally.", "I have Sally anyway."]}
+{"id": "ct:2c3bf86f-2cb19ac7", "verdict": "reject", "reason": "needs context: unclear 'några'"}
+{"id": "lb:8adca49ea-8a36270fb", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:7e4f7ac28-7e41fdd25", "verdict": "reject", "reason": "not to imitate: missing punctuation before 'tänker hon'"}
+{"id": "8s:88ab43b", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:ae844929d-ae83faefe", "verdict": "ok", "en": ["It is Dad!", "That is Dad!", "It is Father!"]}
+{"id": "lb:2a3a1ddb-2adab81a", "verdict": "ok", "en": ["Mom is at home today.", "Mom is home today.", "Mum is at home today."]}
+{"id": "lb:32c892976-32e5e88a5", "verdict": "ok", "en": ["There are five police officers in the group.", "In the group there are five police officers."]}
+{"id": "ct:fa135780-fa93439b", "verdict": "ok", "en": ["The police officer is sitting in the car.", "The police officer sits in the car.", "The policeman is sitting in the car."]}
+{"id": "8s:13d4f2c", "verdict": "ok", "en": ["The company Tesla makes cars."]}
+{"id": "r1:4b76f4fe4-4b76a8c3f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:13f45be", "verdict": "reject", "reason": "specific news person"}

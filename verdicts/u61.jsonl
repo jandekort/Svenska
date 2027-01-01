@@ -349,3 +349,78 @@
 {"id": "ct:a2d7acf-a2d267f", "verdict": "ok", "en": ["Have you bought milk?", "Did you buy milk?"]}
 {"id": "r1:56c252fe1-56c033a74", "verdict": "reject", "reason": "needs context"}
 {"id": "ct:a486c53-a433224", "verdict": "ok", "en": ["Which languages did Kristina speak?", "What languages did Kristina speak?"]}
+{"id": "r1:61fd50d2f-61fd0a4a1", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:fa84d518-fa750bee", "verdict": "ok", "en": ["It began to blow cold, and the sky was no longer blue.", "It started to blow cold, and the sky was no longer blue."]}
+{"id": "8s:88c9a70", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "r1:7499ee80a-7494b3f67", "verdict": "ok", "en": ["She follows him like a shadow.", "She is following him like a shadow."]}
+{"id": "r1:ebc173a5b-ebc023092", "verdict": "ok", "en": ["The bear moved a little further away.", "The bear withdrew a little further away.", "The bear moved a little farther away."]}
+{"id": "ct:fa6aeb2b-fab80952", "verdict": "ok", "en": ["After the meal Helena wanted to go down to the lake.", "After the food Helena wanted to go down to the lake."]}
+{"id": "ct:fa73b71d-fa63acbb", "verdict": "ok", "en": ["The horse is standing in front of the tree.", "The horse stands in front of the tree."]}
+{"id": "8s:1311fae", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "ct:4cd8f450-4c0a7679", "verdict": "reject", "reason": "unsuitable: violence against an animal"}
+{"id": "8s:1312fba", "verdict": "ok", "en": ["The forests have not had time to grow up.", "The forests have not had time to grow."]}
+{"id": "8s:135674b", "verdict": "reject", "reason": "specific news event, violent, headline-like"}
+{"id": "ct:fae23d20-fa39c988", "verdict": "ok", "en": ["The tree is big.", "The tree is large."]}
+{"id": "8s:13568c8", "verdict": "ok", "en": ["The man died in the hospital during the night.", "The man died at the hospital during the night."]}
+{"id": "lb:32e73a817-32e0c9281", "verdict": "ok", "en": ["The company could not finish building the school.", "The company was not able to finish building the school."]}
+{"id": "8s:1381b66", "verdict": "ok", "en": ["The crisis spread to other countries."]}
+{"id": "ct:4c52d113-4c5372bf", "verdict": "reject", "reason": "dated literary phrasing, not to imitate"}
+{"id": "ct:4c539fa6-4cd2085f", "verdict": "reject", "reason": "poetic line, needs context"}
+{"id": "r1:5e3a97314-5e3e7d704", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:139ac3f", "verdict": "reject", "reason": "needs context: unclear 'där', specific event"}
+{"id": "ct:f000431a-f06300f8", "verdict": "ok", "en": ["How can they drink when there is ice on the water?"]}
+{"id": "r1:5e3b42a67-5e3973fa0", "verdict": "reject", "reason": "unusual phrasing, doubtful to imitate"}
+{"id": "8s:13a7583", "verdict": "ok", "en": ["Many houses collapsed when the ground shook.", "Many houses fell down when the ground shook."]}
+{"id": "r1:5e3ebc180-5e3f910d5", "verdict": "ok", "en": ["They wanted him out of the way.", "They wanted to have him out of the way."]}
+{"id": "r1:61f2052fc-61f847e2d", "verdict": "ok", "en": ["Where did they stay in the summers?", "Where did they spend their time in the summers?"]}
+{"id": "8s:13bf901", "verdict": "ok", "en": ["Many people stood outside on the street.", "Many people were standing outside on the street.", "Many people stood out on the street."]}
+{"id": "ct:29b2f56-299a808", "verdict": "reject", "reason": "exercise question about an unseen text"}
+{"id": "r1:0e981df14-0e9ef8812", "verdict": "ok", "en": ["The first birds had started to sing.", "The first birds had begun to sing.", "The first birds had started singing."]}
+{"id": "lb:1069af61-10903f54", "verdict": "ok", "en": ["He held the ball up in the air.", "He held up the ball in the air."]}
+{"id": "8s:037877b", "verdict": "ok", "en": ["They often feel worse in the heat."]}
+{"id": "r1:0774c8c69-077b8aca4", "verdict": "ok", "en": ["Anna walked in the shade under the trees.", "Anna was walking in the shade under the trees.", "Anna strolled in the shade under the trees."]}
+{"id": "lb:10b9595b-10a0c576", "verdict": "ok", "en": ["He gritted his teeth and stared down at the ground.", "He clenched his teeth and stared down at the ground."]}
+{"id": "8s:03d1e7c", "verdict": "ok", "en": ["Branches can fly around in the air."]}
+{"id": "r1:a090f3489-a094f4e57", "verdict": "ok", "en": ["We were now in the forest.", "We were in the forest now.", "We found ourselves in the forest now."]}
+{"id": "r1:4e0da760a-4e0110360", "verdict": "reject", "reason": "fragment: no main clause"}
+{"id": "ct:a4414e9-a4d41ac", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "lb:b1601726b-b150104fe", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:03e2964", "verdict": "ok", "en": ["There are often earthquakes in Afghanistan."]}
+{"id": "r1:8397c41cf-839ce1555", "verdict": "ok", "en": ["He is at our embassy in Rome."]}
+{"id": "ct:fa333a77-fa14de51", "verdict": "ok", "en": ["It never snows in Brazil, does it?", "It never snows in Brazil, right?"]}
+{"id": "8s:46f1cbc", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "r1:8e80b73d1-8e8242630", "verdict": "ok", "en": ["Last time she had wild dogs in the garden.", "The last time she had wild dogs in the garden."]}
+{"id": "8s:96be69c", "verdict": "ok", "en": ["The lightning struck the tree.", "Lightning struck the tree."]}
+{"id": "8s:c4127b2", "verdict": "ok", "en": ["He chased the boy down into the subway.", "He chased the boy down into the underground."]}
+{"id": "8s:7bf331b", "verdict": "ok", "en": ["On the island of Crete it is still snowing.", "It is still snowing on the island of Crete.", "On the island of Crete it still snows."]}
+{"id": "ct:fa093ee8-fa7b8ca9", "verdict": "ok", "en": ["It was a little windy, but the air was quite warm.", "It was blowing a little, but it was quite warm in the air.", "It was a bit windy, but the air was quite warm."]}
+{"id": "r1:0e97d45b8-0e93d2fb5", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:067619e", "verdict": "ok", "en": ["On the island of Sicily it is very hot.", "It is very hot on the island of Sicily."]}
+{"id": "r1:67261ae6d-6721e5501", "verdict": "ok", "en": ["She spread the pieces out on the ground.", "She spread out the pieces on the ground."]}
+{"id": "r1:49c9b6c18-49c3b692b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:2afefdba-2a0f0dfe", "verdict": "ok", "en": ["He holds on tightly to the branches.", "He is holding on tightly to the branches.", "He holds the branches tightly."]}
+{"id": "r1:a0eb2b109-a0ee90cb0", "verdict": "reject", "reason": "needs context: subordinate clause without main clause"}
+{"id": "r1:694602567-69421fabc", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "8s:06cf716", "verdict": "ok", "en": ["Earthquakes in Sweden are not dangerous."]}
+{"id": "r1:49cb29a08-49cd1d8cf", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:326d31b67-32b052d03", "verdict": "reject", "reason": "needs context: unclear which team and sport"}
+{"id": "8s:887b52e", "verdict": "ok", "en": ["In Vaxholm, lightning struck a boat.", "In Vaxholm the lightning struck a boat."]}
+{"id": "8s:0344368", "verdict": "ok", "en": ["Soldiers from the UN were in the city.", "There were soldiers from the UN in the city.", "Soldiers from the UN were in the town."]}
+{"id": "lb:10d7847a-107939a9", "verdict": "ok", "en": ["A big box stood in the boat.", "A large box stood in the boat.", "There was a big box in the boat."]}
+{"id": "8s:034f6e7", "verdict": "reject", "reason": "needs context: unclear 'they' and 'also'"}
+{"id": "r1:289d2dc69-2894aef0b", "verdict": "ok", "en": ["They sat in Monte Carlo's park.", "They were sitting in Monte Carlo's park."]}
+{"id": "r1:353186511-353df0f40", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "r1:3531f2e20-3536fad8c", "verdict": "reject", "reason": "needs context: meaning unclear on its own"}
+{"id": "8s:0395b33", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "ct:4c4e1be5-4c055534", "verdict": "ok", "en": ["They sat on a bench in the park.", "They were sitting on a bench in the park."]}
+{"id": "lb:15ad1637-157d1137", "verdict": "reject", "reason": "error: heading run together with sentence"}
+{"id": "ct:4cda5476-4c0f0561", "verdict": "ok", "en": ["There is snow in the air."]}
+{"id": "lb:2a0bb57c-2a8a72f1", "verdict": "reject", "reason": "needs context: stranded 'i' refers to unseen object"}
+{"id": "lb:2a4134eb-2acf4795", "verdict": "ok", "en": ["Alva has never slept in a tent."]}
+{"id": "lb:2ad98ade-2ae4e83b", "verdict": "ok", "en": ["There were six stones in the hole.", "Six stones lay in the hole."]}
+{"id": "8s:061e327", "verdict": "ok", "en": ["A car fell into the water.", "A car fell down into the water."]}
+{"id": "8s:0654eb1", "verdict": "ok", "en": ["Many fires also start in the heat."]}
+{"id": "8s:068f6af", "verdict": "ok", "en": ["The air in the city is so bad.", "The air in the town is so bad."]}
+{"id": "8s:06ad2da", "verdict": "reject", "reason": "specific news event: fatal plane crash"}
+{"id": "lb:8adb395fa-8a0122ad6", "verdict": "ok", "en": ["The animals drank the water in the same river."]}
+{"id": "8s:06bbe91", "verdict": "reject", "reason": "needs context: unclear 'it'"}

@@ -356,3 +356,68 @@
 {"id": "8s:16ad40d", "verdict": "ok", "en": ["The Centre Party also wants to lower the tax for pensioners.", "The Centre Party also wants to lower taxes for pensioners.", "The Center Party also wants to lower the tax for pensioners."]}
 {"id": "8s:c4567d8", "verdict": "reject", "reason": "headline-like fragment: party name run together with a quoted statement"}
 {"id": "8s:cc57456", "verdict": "reject", "reason": "specific news event and person; unclear which meeting"}
+{"id": "8s:3e9dc82", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:0a7d879", "verdict": "ok", "en": ["People have voted on the internet.", "People have voted online."]}
+{"id": "r1:4b7e78961-4b7c0b6d6", "verdict": "ok", "en": ["I must be at work in fifteen minutes.", "I have to be at work in fifteen minutes."]}
+{"id": "ct:f03800a7-f0f9234c", "verdict": "ok", "en": ["I did not pass the test.", "I did not pass the exam."]}
+{"id": "lb:8a321c596-8ad864bd2", "verdict": "reject", "reason": "needs context: unclear 'sådana regler'"}
+{"id": "8s:befe8cb", "verdict": "reject", "reason": "needs context: news fragment, unclear 'de andra partierna'"}
+{"id": "8s:f9584c3", "verdict": "reject", "reason": "needs context: news fragment, unclear 'de andra partierna'"}
+{"id": "r1:fbc3d015f-fbc749db3", "verdict": "reject", "reason": "needs context: unclear 'skulden', ambiguous 'tala om'"}
+{"id": "r1:375cc0448-375c06c9c", "verdict": "ok", "en": ["The whole class started to look.", "The whole class began to look.", "The whole class started to watch."]}
+{"id": "lb:155a4814-157031f1", "verdict": "ok", "en": ["It was quiet in the classroom.", "It was silent in the classroom."]}
+{"id": "8s:06ad348", "verdict": "ok", "en": ["He is a politician in the Liberals.", "He is a politician in the Liberal Party."]}
+{"id": "8s:065e9fc", "verdict": "ok", "en": ["People who build can lose their jobs.", "People who build can lose the jobs.", "People who build may lose their jobs."]}
+{"id": "r1:149001ab5-149dd6c88", "verdict": "ok", "en": ["Doctor Kennedy stared at him."]}
+{"id": "lb:b1a4b1599-b10874474", "verdict": "ok", "en": ["We have a test tomorrow.", "We have an exam tomorrow."]}
+{"id": "8s:1306199", "verdict": "ok", "en": ["The hospitals cannot be used.", "It is not possible to use the hospitals."]}
+{"id": "8s:138967a", "verdict": "reject", "reason": "needs context: unclear 'de', 'frågorna', 'programmen'"}
+{"id": "lb:32a21f31c-32031b06a", "verdict": "ok", "en": ["Many schools in the country break the law.", "Many schools in the country are breaking the law."]}
+{"id": "r1:8da83ad70-8da90fe8f", "verdict": "reject", "reason": "needs context: fragment, subordinate clause only"}
+{"id": "8s:13f02b6", "verdict": "ok", "en": ["The company Serneke builds houses in Sweden.", "The company Serneke is building houses in Sweden."]}
+{"id": "r1:8e83f213a-8e85b72ba", "verdict": "reject", "reason": "needs context: unclear 'det', ambiguous 'fick lära dig'"}
+{"id": "r1:14992f72d-1496260f6", "verdict": "ok", "en": ["Doctor Haydock packed his bag.", "Doctor Haydock packed her bag."]}
+{"id": "8s:db4529b", "verdict": "ok", "en": ["The pupils do not meet in classrooms.", "The students do not meet in classrooms."]}
+{"id": "8s:132b689", "verdict": "ok", "en": ["He is a politician in the Christian Democrats party.", "He is a politician in the party Kristdemokraterna.", "He is a politician in the Christian Democrats."]}
+{"id": "lb:10434bb6-10278f76", "verdict": "reject", "reason": "needs context: unclear 'lite'"}
+{"id": "lb:3293997c2-324d5a143", "verdict": "ok", "en": ["She works with issues that have to do with immigrants.", "She works with questions that have to do with immigrants.", "She works on issues that have to do with immigrants."]}
+{"id": "8s:a429915", "verdict": "reject", "reason": "needs context: news fragment, unclear 'resten av jobben'"}
+{"id": "r1:49c721b1a-49c48fffe", "verdict": "ok", "en": ["Doctor Kendall looked at me."]}
+{"id": "lb:32c7518b3-32918d1ad", "verdict": "reject", "reason": "needs context: unclear what he explained"}
+{"id": "8s:06cef49", "verdict": "ok", "en": ["They were not worth much money.", "They were not worth a lot of money."]}
+{"id": "ct:1aa2baa6-1a6ccfc4", "verdict": "ok", "en": ["What is one not allowed to do in the classroom?", "What are you not allowed to do in the classroom?", "What may you not do in the classroom?"]}
+{"id": "r1:8e8f655af-8e86906e9", "verdict": "ok", "en": ["I will give you my card with address and telephone number.", "I am going to give you my card with address and telephone number.", "I will give you my card with address and phone number."]}
+{"id": "ct:2928aeb-299ed8c", "verdict": "ok", "en": ["Niklas is going to try to put the garden in order.", "Niklas will try to put the garden in order.", "Niklas is going to try to tidy up the garden."]}
+{"id": "r1:d27202cac-d2765ffc3", "verdict": "ok", "en": ["A woman in the queue stares at him.", "A woman in the queue is staring at him.", "A woman in the line stares at him."]}
+{"id": "lb:8a5d8c8f5-8aeef1506", "verdict": "ok", "en": ["They also have ordinary lessons in the classroom.", "They also have regular lessons in the classroom."]}
+{"id": "8s:7b9ce1f", "verdict": "ok", "en": ["She is quitting as a politician in the Liberals.", "She quits as a politician in the Liberals.", "She is stopping as a politician in the Liberals."]}
+{"id": "8s:1327f99", "verdict": "reject", "reason": "specific news event: hospital in Sollefteå, unclear 'de'"}
+{"id": "r1:a595d7445-a59b803e5", "verdict": "reject", "reason": "needs context: unclear 'kortet' and 'Buzza'"}
+{"id": "r1:d272d29a9-d273468f6", "verdict": "ok", "en": ["There is a queue.", "There is a line."]}
+{"id": "ct:d046bbb-d06e299", "verdict": "ok", "en": ["Are there many immigrants in your country?"]}
+{"id": "ct:a489732-a4b1e50", "verdict": "ok", "en": ["It is expensive to build up a home.", "It is expensive to set up a home."]}
+{"id": "8s:0648a5c", "verdict": "reject", "reason": "needs context: news fragment, unclear 'resten av priserna'"}
+{"id": "8s:96e92ac", "verdict": "reject", "reason": "specific news event; plural adjective with singular 'Israel' not to imitate"}
+{"id": "lb:3250e5036-3296be198", "verdict": "ok", "en": ["The new rules can start to apply already this year.", "The new rules can begin to apply already this year.", "The new rules may start to apply as early as this year."]}
+{"id": "lb:2a93e6f8-2af12548", "verdict": "reject", "reason": "doubtful Swedish: 'få henne glad'; needs context"}
+{"id": "lb:32e392cbc-322581d62", "verdict": "ok", "en": ["The new rules will start to apply in July next year.", "The new rules are going to start to apply in July next year.", "The new rules will begin to apply in July next year."]}
+{"id": "8s:168136a", "verdict": "ok", "en": ["The politicians in the EU are angry about the new rules.", "The politicians in the EU are angry over the new rules."]}
+{"id": "8s:4cc5216", "verdict": "ok", "en": ["Different groups also use the new words in different ways."]}
+{"id": "8s:7b55439", "verdict": "reject", "reason": "specific organisation a learner cannot place: IHE"}
+{"id": "8s:1642add", "verdict": "ok", "en": ["The new rules start to apply this autumn.", "The new rules begin to apply this autumn.", "The new rules start to apply this fall."]}
+{"id": "8s:72e6afc", "verdict": "ok", "en": ["The new rules start to apply this summer.", "The new rules begin to apply this summer."]}
+{"id": "8s:f9a6978", "verdict": "ok", "en": ["The new rules apply in the whole EU.", "The new rules apply in the entire EU.", "The new rules apply throughout the EU."]}
+{"id": "8s:4c2de16", "verdict": "reject", "reason": "error in Swedish: duplicated word 'Centerpartiet Centerpartiet'"}
+{"id": "8s:4cae46e", "verdict": "ok", "en": ["Many people are angry at the new rules.", "Many people are angry about the new rules."]}
+{"id": "8s:7ed6447", "verdict": "ok", "en": ["The things ended up in museums in the rich countries."]}
+{"id": "8s:c4d4110", "verdict": "ok", "en": ["Many people are angry at the hard rules.", "Many people are angry about the hard rules.", "Many people are angry at the tough rules."]}
+{"id": "8s:dbd5d99", "verdict": "ok", "en": ["They think that the new rules are bad."]}
+{"id": "r1:694b52575-694fbf165", "verdict": "ok", "en": ["I will go and fetch the doctor!", "I am going to fetch the doctor!", "I will go and get the doctor!"]}
+{"id": "r1:7c3292b0-7c3f2109", "verdict": "ok", "en": ["I spoke with his doctor.", "I talked to his doctor.", "I spoke to his doctor."]}
+{"id": "r1:a5940b50c-a59ac2bd9", "verdict": "ok", "en": ["I like your doctor."]}
+{"id": "r1:cb4aae067-cb4e29524", "verdict": "ok", "en": ["The doctor hesitated, almost too long.", "The doctor hesitated, almost for too long."]}
+{"id": "ct:fac8a735-faabd61f", "verdict": "ok", "en": ["Had she been to the doctor?", "Had she been at the doctor's?"]}
+{"id": "ct:4ca2e6d2-4c887ff7", "verdict": "reject", "reason": "needs context: coursebook text fragment, 'Doktor L.'"}
+{"id": "8s:85a8570", "verdict": "ok", "en": ["People in healthcare took samples.", "People in health care took tests."]}
+{"id": "r1:d27618de9-d2710dab5", "verdict": "reject", "reason": "needs context: fragment, subordinate clause only"}
+{"id": "8s:c4e1d83", "verdict": "ok", "en": ["Politicians often use difficult words.", "Politicians often use hard words."]}

@@ -368,3 +368,84 @@
 {"id": "r1:4b2f98f8d-4b2192a5d", "verdict": "ok", "en": ["It was late morning and the sun began to burn.", "It was morning and the sun started to burn."]}
 {"id": "8s:bedae49", "verdict": "reject", "reason": "specific news person, needs context"}
 {"id": "8s:f3d612b", "verdict": "reject", "reason": "needs context: unseen list"}
+{"id": "ct:4c4f7a1f-4c1963bb", "verdict": "reject", "reason": "colloquial spelling (nåt); answer to an unseen question"}
+{"id": "r1:56c2d86c2-56c0a4e4e", "verdict": "ok", "en": ["Gustaf's thin lips closed even more tightly.", "Gustaf's thin lips closed even tighter.", "Gustaf's thin lips closed even more firmly."]}
+{"id": "ct:2c851b5b-2c697f0b", "verdict": "ok", "en": ["Sometimes, however, it happens that a wolf comes close to people.", "However, it sometimes happens that a wolf comes close to people.", "Sometimes it happens, though, that a wolf comes near people."]}
+{"id": "lb:10d6ec3e-10570f09", "verdict": "ok", "en": ["There is a small window in the carriage.", "There is a little window in the carriage.", "There is a small window in the wagon."]}
+{"id": "lb:8ae09115a-8a819b400", "verdict": "ok", "en": ["You are allowed to vote in the general elections.", "One may vote in the general elections.", "You may vote in the general elections."]}
+{"id": "ct:9d59df99-9d8a75cb", "verdict": "ok", "en": ["The peace prize can go to an organisation.", "The peace prize can go to an organization."]}
+{"id": "ct:f0fec9b5-f02f402c", "verdict": "ok", "en": ["She has eyes in the back of her head."]}
+{"id": "ct:1ab9db11-1aad9421", "verdict": "ok", "en": ["In ninth grade you choose a programme for upper secondary school.", "In ninth grade you choose a program for upper secondary school.", "In the ninth grade one chooses a programme for upper secondary school."]}
+{"id": "8s:16822e4", "verdict": "ok", "en": ["Their pizzas are extra thin and tasty.", "Their pizzas are extra thin and good."]}
+{"id": "r1:4e0cdde41-4e040cf20", "verdict": "ok", "en": ["She takes the cup with her and returns to the bed.", "She takes the cup with her and returns to bed."]}
+{"id": "8s:8598c2c", "verdict": "ok", "en": ["Rice is important food for billions of people.", "Rice is an important food for billions of people."]}
+{"id": "ct:9d177f1d-9d1ed2b8", "verdict": "ok", "en": ["In Stockholm, half of the inhabitants spoke German.", "In Stockholm, half of the residents spoke German."]}
+{"id": "r1:ce2e39486-ce2deaa14", "verdict": "reject", "reason": "odd content, needs context"}
+{"id": "lb:10e6b696-1032ee77", "verdict": "reject", "reason": "needs context (emphatic fronted negation, odd content)"}
+{"id": "ct:4c1b5bed-4c9d8d31", "verdict": "ok", "en": ["The county council is governed by politicians who are elected in general elections.", "The county council is run by politicians who are elected in general elections."]}
+{"id": "ct:a2a4066-a2b2e84", "verdict": "ok", "en": ["A fifth prize, the peace prize, is awarded in Oslo.", "A fifth prize, the peace prize, is handed out in Oslo."]}
+{"id": "r1:a0e6f39b2-a0e6a7fe5", "verdict": "ok", "en": ["The boat floats on the water and the girls climb on board again.", "The boat is floating on the water and the girls are climbing on board again.", "The boat floats on the water and the girls climb aboard again."]}
+{"id": "lb:2a107475-2ace9301", "verdict": "ok", "en": ["Strange things are happening in her room.", "Strange things happen in her room."]}
+{"id": "ct:4c7d4f06-4c1cf7ec", "verdict": "reject", "reason": "nonsensical content, not a sentence to learn from"}
+{"id": "lb:3206fd227-3289f956a", "verdict": "ok", "en": ["Anna Ottosson came in ninth place.", "Anna Ottosson came ninth."]}
+{"id": "lb:328b99dd6-3264b9f75", "verdict": "ok", "en": ["The water threatens to destroy the houses.", "The water is threatening to destroy the houses."]}
+{"id": "r1:e1c0241aa-e1c960170", "verdict": "ok", "en": ["The thin smoke and the smell drifted here and there.", "The thin smoke and the smell drifted back and forth."]}
+{"id": "8s:0aeabd8", "verdict": "ok", "en": ["The first meeting was yesterday, Thursday."]}
+{"id": "8s:9637296", "verdict": "ok", "en": ["Every day a billion meals end up in the rubbish.", "Every day a billion meals end up in the trash.", "Every day a billion meals end up in the garbage."]}
+{"id": "lb:b135f7b59-b17462377", "verdict": "ok", "en": ["Her heart began to pound hard in her chest.", "Her heart started to pound hard in her chest.", "Her heart began pounding hard in her chest."]}
+{"id": "ct:4c6c4f79-4c24ed3f", "verdict": "reject", "reason": "content does not make sense on its own (likely error in source)"}
+{"id": "r1:4b2101692-4b2d79220", "verdict": "ok", "en": ["He turned off the light on the stairs and sneaked down.", "He switched off the light on the stairs and crept down.", "He turned off the light on the stairs and snuck down."]}
+{"id": "lb:3231eb27d-3207688eb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:327537c0a-3277f48ff", "verdict": "ok", "en": ["The first prize that is awarded is the peace prize.", "The first prize that is handed out is the peace prize."]}
+{"id": "lb:32197fd4d-32ad6176f", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:0a22583", "verdict": "ok", "en": ["The new record is her ninth record.", "The new album is her ninth album."]}
+{"id": "8s:c419859", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "r1:4e0e31f8d-4e08a3f54", "verdict": "ok", "en": ["Her hair was thin and completely grey.", "Her hair was thin and completely gray.", "Her hair was thin and entirely grey."]}
+{"id": "r1:ed6a68617-ed66795cd", "verdict": "ok", "en": ["The priest returned alone.", "The priest came back alone."]}
+{"id": "8s:470bdab", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:37549a585-375b88609", "verdict": "ok", "en": ["He went and stood next to her.", "He went and stood beside her."]}
+{"id": "lb:32a6e475c-32e2d82f3", "verdict": "ok", "en": ["In Oslo, the Nobel Peace Prize was awarded.", "The Nobel Peace Prize was awarded in Oslo.", "In Oslo, the Nobel Peace Prize was handed out."]}
+{"id": "r1:a0920b4da-a09187f6c", "verdict": "ok", "en": ["The women worked eighty hours a week.", "The women worked eighty hours per week."]}
+{"id": "lb:32e2a6ee7-323adbc61", "verdict": "ok", "en": ["She has pain in her legs, shoulders and neck.", "Her legs, shoulders and neck hurt."]}
+{"id": "r1:cb4f91b6c-cb4612982", "verdict": "reject", "reason": "needs context (fragment of dialogue)"}
+{"id": "r1:a592bf58e-a593b2bd0", "verdict": "reject", "reason": "fragment (subordinate clause only)"}
+{"id": "lb:b1914ea69-b14263b3f", "verdict": "ok", "en": ["It was at the autumn's first disco that it happened.", "It was at the first disco of the autumn that it happened.", "It was at the first disco of the fall that it happened."]}
+{"id": "r1:7e454b472-7e4e417c0", "verdict": "reject", "reason": "unsuitable: disturbing content"}
+{"id": "r1:ddc5003b0-ddcbebf3d", "verdict": "reject", "reason": "needs context (unclear 'det')"}
+{"id": "r1:0e94ffeb9-0e9cc8d43", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "lb:32a8c7e0e-32766f33c", "verdict": "ok", "en": ["The first prize that was awarded was the peace prize.", "The first prize that was handed out was the peace prize."]}
+{"id": "lb:b1eb7902c-b16b47ae4", "verdict": "ok", "en": ["He had a strange expression on his face.", "He had an odd expression on his face."]}
+{"id": "lb:b12103d81-b1bcd4f5c", "verdict": "ok", "en": ["We looked until our necks hurt.", "We watched until our necks hurt.", "We looked until we got a pain in the neck."]}
+{"id": "8s:16a8d23", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:ddce61b2d-ddc7c2bef", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "lb:b17760001-b13fa6337", "verdict": "ok", "en": ["I am cold in my thin jacket.", "I am freezing in my thin jacket."]}
+{"id": "r1:375df5d94-375694c4a", "verdict": "reject", "reason": "needs context (unexplained 'Bolaget', 'platsen')"}
+{"id": "8s:4c6c601", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:be7508f", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:bef0bde", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c426302", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:f39162c", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:0a87d80", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:13053d9", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:3e0585f", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:4738f56", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:7b67d6d", "verdict": "reject", "reason": "needs context, unsuitable content"}
+{"id": "8s:8811e80", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:883c67c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88c643b", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:88db688", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:a43ef66", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:ccbb36e", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:0adc6a5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:3e4fa12", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:7205adf", "verdict": "reject", "reason": "unsuitable: violence or threats"}
+{"id": "8s:f0453f8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f9b3922", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:102045d4-105bbf38", "verdict": "reject", "reason": "needs context (unclear 'den')"}
+{"id": "8s:0304e9b", "verdict": "ok", "en": ["Always have someone with you in the water."]}
+{"id": "8s:0314611", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:1accd314-1a44dbe8", "verdict": "ok", "en": ["Are you going to eat at a restaurant this weekend?", "Will you eat at a restaurant this weekend?"]}
+{"id": "8s:033a0ec", "verdict": "ok", "en": ["Only buy eggs from countries in the Nordic region.", "Buy only eggs from countries in the Nordic region.", "Only buy eggs from Nordic countries."]}
+{"id": "8s:033e14a", "verdict": "reject", "reason": "needs context (unclear 'det')"}
+{"id": "8s:0342e4a", "verdict": "ok", "en": ["Sausage with bread exists in many countries.", "Sausage with bread is found in many countries.", "There is sausage with bread in many countries."]}
+{"id": "ct:29ba54c-2901199", "verdict": "ok", "en": ["What is for dinner tonight?", "What are we having for dinner tonight?", "What is for dinner this evening?"]}

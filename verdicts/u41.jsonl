@@ -330,3 +330,38 @@
 {"id": "r1:d27ef8557-d27970678", "verdict": "ok", "en": ["Laura likes to cook.", "Laura likes cooking."]}
 {"id": "lb:329b3b20a-32811ca7d", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:1345c62", "verdict": "ok", "en": ["Food is going to become even more expensive.", "The food will become even more expensive.", "Food is going to get even more expensive."]}
+{"id": "r1:694cd43fd-694b2229c", "verdict": "ok", "en": ["The weather is beautiful and we will probably get fish.", "It is beautiful weather and we will probably get fish.", "The weather is beautiful and we will probably catch fish."]}
+{"id": "r1:139e2ad20-1394cb30c", "verdict": "ok", "en": ["The weather was not the best."]}
+{"id": "lb:10ce7c42-1083d81c", "verdict": "reject", "reason": "supine without auxiliary (samlat ihop without hade); not a pattern to imitate yet"}
+{"id": "ct:9df5b970-9de4c9fd", "verdict": "ok", "en": ["The weather seems to be getting better.", "It seems to be getting better weather.", "It looks like the weather is getting better."]}
+{"id": "r1:519d6f9b-51974d19", "verdict": "ok", "en": ["Then I started to drink wine again.", "Then I started drinking wine again.", "Then I began to drink wine again."]}
+{"id": "r1:61f04ff90-61f55963a", "verdict": "ok", "en": ["I have promised to buy meat."]}
+{"id": "ct:fa9d78b5-fa60be64", "verdict": "ok", "en": ["I did not buy any red wine.", "I bought no red wine."]}
+{"id": "r1:077df25f5-07763f277", "verdict": "reject", "reason": "fragment without a subject"}
+{"id": "lb:2a32bd83-2a268f2d", "verdict": "ok", "en": ["You have milk in your hair."]}
+{"id": "ct:1a38f781-1a1e0370", "verdict": "ok", "en": ["Swedish apples come in August.", "Swedish apples arrive in August."]}
+{"id": "8s:cc02180", "verdict": "ok", "en": ["The food was cheapest of all in Värmland.", "Cheapest of all was the food in Värmland."]}
+{"id": "lb:321e70037-32581f53d", "verdict": "ok", "en": ["Alcohol became cheaper in Denmark.", "Alcohol got cheaper in Denmark."]}
+{"id": "8s:f9f78b7", "verdict": "ok", "en": ["Much of the plastic ends up in the water.", "A lot of the plastic ends up in the water."]}
+{"id": "8s:06a1d5b", "verdict": "ok", "en": ["Which ice cream is your favourite?", "Which ice cream is your favorite?"]}
+{"id": "lb:b1da0936a-b112d5594", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:32307adaf-3285454c9", "verdict": "ok", "en": ["Three teams go through in the European Championship.", "Three teams advance in the European Championship."]}
+{"id": "lb:32c913c09-324d56110", "verdict": "ok", "en": ["We have had some problems in the research.", "We have had a few problems in the research."]}
+{"id": "8s:160a3a9", "verdict": "reject", "reason": "needs context: ranking from an unseen list"}
+{"id": "lb:32eac4df4-3222847f7", "verdict": "reject", "reason": "specific political party a learner cannot place"}
+{"id": "8s:4c811bc", "verdict": "ok", "en": ["The Swedish people eat more and more meat.", "The Swedish people are eating more and more meat."]}
+{"id": "r1:353d2dbcf-3536f83a7", "verdict": "ok", "en": ["She had started to live on.", "She had begun to live on.", "She had started to go on living."]}
+{"id": "lb:32b5cc657-322117600", "verdict": "reject", "reason": "needs context: ranking from an unseen list"}
+{"id": "ct:a22792b-a2c0721", "verdict": "ok", "en": ["Is she allowed to drink alcohol?", "May she drink alcohol?", "Can she drink alcohol?"]}
+{"id": "8s:7ef38d7", "verdict": "ok", "en": ["The government wants more nuclear power.", "The government wants to have more nuclear power."]}
+{"id": "8s:064b020", "verdict": "ok", "en": ["The food is cheapest in Halland.", "Food is cheapest in Halland."]}
+{"id": "8s:06a6494", "verdict": "reject", "reason": "needs context: comparison from an unseen text, ambiguous on its own"}
+{"id": "r1:839036811-839323bb0", "verdict": "ok", "en": ["The water began to get deeper now.", "The water started to get deeper now.", "The water began to become deeper now."]}
+{"id": "8s:f0d3f7f", "verdict": "ok", "en": ["The food is most expensive in Stockholm.", "Food is most expensive in Stockholm."]}
+{"id": "ct:a265530-a2811cd", "verdict": "ok", "en": ["In the kitchen I eat breakfast.", "I eat breakfast in the kitchen."]}
+{"id": "8s:9693f44", "verdict": "ok", "en": ["Many in Sweden love coffee.", "Many people in Sweden love coffee."]}
+{"id": "ct:a2dac20-a250748", "verdict": "ok", "en": ["I eat breakfast in the kitchen.", "I am eating breakfast in the kitchen."]}
+{"id": "lb:10cd30f0-10271259", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "r1:07761637a-07795d19c", "verdict": "reject", "reason": "fragment without a subject"}
+{"id": "8s:036308f", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:03c40b3", "verdict": "ok", "en": ["Four people got sick from the lunch.", "Four people became ill from the lunch."]}

@@ -385,3 +385,59 @@
 {"id": "r1:c4d0149c5-c4da75ca8", "verdict": "ok", "en": ["It was a strange situation but she got used to it.", "It was an odd situation but she got used to it."]}
 {"id": "r1:c4daee858-c4da4eeaa", "verdict": "ok", "en": ["Konrad looked so strange.", "Konrad looked so odd."]}
 {"id": "r1:9a75478bd-9a73395b0", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "lb:15f370e8-1569fe7d", "verdict": "ok", "en": ["When we came back to the workshop, it was already evening.", "When we got back to the workshop, it was already evening."]}
+{"id": "lb:b1cbc0208-b180f350d", "verdict": "reject", "reason": "colloquial form: verkstan"}
+{"id": "r1:d27047856-d27ed7a79", "verdict": "ok", "en": ["The blind man does not move.", "The blind man is not moving."]}
+{"id": "r1:d2731202b-d278e9202", "verdict": "ok", "en": ["The blind man is never wrong.", "The blind man never makes a mistake."]}
+{"id": "r1:d39c6fc2c-d39eb6c44", "verdict": "ok", "en": ["So Barbara went up to the bedroom.", "Barbara therefore went up to the bedroom."]}
+{"id": "r1:7072691ef-707f73661", "verdict": "reject", "reason": "needs context (Bonaparte); question without question mark"}
+{"id": "r1:c4d4d2f64-c4d606263", "verdict": "reject", "reason": "poetic word order and punctuation, not something to imitate"}
+{"id": "r1:ddc6b9168-ddc82081e", "verdict": "ok", "en": ["The young people say nothing during the meal.", "The young people do not say anything during the meal."]}
+{"id": "r1:00ed32d6-00e4e52d", "verdict": "ok", "en": ["They are the salt of the earth."]}
+{"id": "8s:88d84dd", "verdict": "ok", "en": ["The Catholic Church has gained more members in recent years.", "The Catholic Church has got more members in recent years."]}
+{"id": "r1:7070829a6-707d64b6f", "verdict": "reject", "reason": "needs context: unclear 'han'; colloquial tag 'tro'"}
+{"id": "r1:7dc0656b1-7dc5c5e9e", "verdict": "ok", "en": ["The streets lay almost deserted.", "The streets were almost deserted."]}
+{"id": "8s:03bc6b2", "verdict": "ok", "en": ["Zara seeks shelter in an abandoned house.", "Zara is seeking shelter in a deserted house.", "Zara looks for shelter in an abandoned house."]}
+{"id": "ct:f0214b1c-f026609a", "verdict": "ok", "en": ["Have you written to Aunt Agnes recently?", "Have you written to Aunt Agnes lately?"]}
+{"id": "r1:0e948b007-0e97bdb33", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "ct:fa437e72-fa5dc938", "verdict": "ok", "en": ["The postal service has no future in this society.", "The post office has no future in this society."]}
+{"id": "r1:c4d876677-c4defbf0f", "verdict": "ok", "en": ["In the kitchen Alma made coffee for the staff.", "In the kitchen Alma was making coffee for the staff."]}
+{"id": "lb:2a876909-2a9955b6", "verdict": "ok", "en": ["Inez takes a little bite of a pancake.", "Inez bites a little into a pancake."]}
+{"id": "r1:acb77e200-acb635913", "verdict": "ok", "en": ["Everyone laughed in the belief that he was joking.", "Everybody laughed, believing that he was joking."]}
+{"id": "r1:00e2a284-00ec78d6", "verdict": "ok", "en": ["It is our common fate.", "It is our shared fate.", "That is our common fate."]}
+{"id": "r1:6945712ed-6941bb0e3", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:321bb41ac-32f95e7a9", "verdict": "reject", "reason": "specific sports event (Modo)"}
+{"id": "lb:3228c108c-32cf404f5", "verdict": "ok", "en": ["They work at the university college in Gävle.", "They are working at the university college in Gävle.", "They work at the college in Gävle."]}
+{"id": "8s:f9a5866", "verdict": "ok", "en": ["Besides, hugs are free, after all.", "Hugs are also free, after all."]}
+{"id": "r1:69458b0b7-6942ad7ca", "verdict": "ok", "en": ["My aunt Maria made no secret of these gifts.", "My aunt Maria did not make a secret of these gifts."]}
+{"id": "lb:8a12a65eb-8aed7d007", "verdict": "ok", "en": ["I was on sick leave for a year.", "I was on sick leave for one year."]}
+{"id": "ct:d075839-d0a359b", "verdict": "ok", "en": ["We enjoyed ourselves in Spain.", "We had fun in Spain."]}
+{"id": "r1:6e590d690-6e503c30b", "verdict": "ok", "en": ["He was as funny as Aunt Mary.", "He was just as funny as Aunt Mary."]}
+{"id": "lb:100b3e3f-10749c13", "verdict": "ok", "en": ["I am taking everything with me in the suitcase.", "I take everything with me in the suitcase.", "I am bringing all of it in the suitcase."]}
+{"id": "lb:32d5fbfea-321f0edb1", "verdict": "reject", "reason": "specific sports event"}
+{"id": "8s:7ece717", "verdict": "reject", "reason": "specific news/politics; unclear 'henne'"}
+{"id": "lb:b17458608-b1eb11eda", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:850b9a4", "verdict": "ok", "en": ["Now we also buy less fruit and vegetables than before.", "Moreover, we now buy less fruit and vegetables than before.", "Now we are also buying less fruit and vegetables than earlier."]}
+{"id": "r1:0e96ccfbf-0e98e4ac3", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "lb:326f2a0b5-328dcc90c", "verdict": "ok", "en": ["They were hard to discover in the dark.", "They were difficult to detect in the dark.", "They were hard to spot in the darkness."]}
+{"id": "lb:b1830f5e7-b1caa78b8", "verdict": "ok", "en": ["Tomorrow you will meet Pia very briefly.", "Tomorrow you are going to see Pia just briefly."]}
+{"id": "lb:32287c4ca-328c1238b", "verdict": "ok", "en": ["The government wants more people on sick leave to start working again earlier.", "The government wants more people on sick leave to begin working again sooner."]}
+{"id": "lb:32d7dce67-329df334c", "verdict": "ok", "en": ["No team scored in overtime.", "No team scored a goal in extra time.", "Neither team scored in overtime."]}
+{"id": "8s:857dcf7", "verdict": "ok", "en": ["This year the trolls are coming back.", "This year the trolls come back.", "This year the trolls are returning."]}
+{"id": "r1:b9de6e306-b9d9de619", "verdict": "ok", "en": ["I opened my eyes again and looked down at the water below.", "I opened my eyes again and looked down on the water below."]}
+{"id": "lb:8a69008b0-8ac687273", "verdict": "ok", "en": ["People should be able to feel safe in society.", "People must be able to feel secure in society."]}
+{"id": "lb:b18a15b0e-b18c5c34c", "verdict": "reject", "reason": "needs context: unclear 'den', 'då'"}
+{"id": "r1:8e81a55e5-8e826dd99", "verdict": "ok", "en": ["Moreover, he began to feel a little ridiculous.", "He also started to feel a bit ridiculous.", "Besides, he began to feel a little silly."]}
+{"id": "r1:a0e1b8974-a0e8a805a", "verdict": "ok", "en": ["It was as if he amused you.", "It was as though he amused you."]}
+{"id": "lb:2ab5c7b9-2af94862", "verdict": "ok", "en": ["Then she turns around quickly and walks away.", "Then she quickly turns around and leaves.", "Then she turns around hastily and walks away from there."]}
+{"id": "r1:ae8055c40-ae88f7515", "verdict": "ok", "en": ["Amalia quickly turned away from the mirror.", "Amalia hastily turned away from the mirror."]}
+{"id": "r1:ae86d451a-ae8a54088", "verdict": "ok", "en": ["Eva blushed and quickly shook her head.", "Eva blushed and hastily shook her head."]}
+{"id": "r1:b9de0a059-b9db4fc9e", "verdict": "ok", "en": ["Emory made a quick movement beside me.", "Emory made a sudden movement next to me.", "Emory made a hasty movement beside me."]}
+{"id": "8s:cc5954a", "verdict": "reject", "reason": "specific person and film a learner cannot place"}
+{"id": "r1:d27d09906-d27f1c4bb", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:96d7639", "verdict": "ok", "en": ["People in Sweden eat far too much salt.", "People in Sweden eat much too much salt."]}
+{"id": "8s:c44a0d6", "verdict": "ok", "en": ["Until Tuesday the water in Örebro must be boiled.", "Until Tuesday the water in Örebro has to be boiled."]}
+{"id": "8s:c46cc02", "verdict": "ok", "en": ["There have been many scandals in the Catholic Church.", "There have been a lot of scandals in the Catholic Church."]}
+{"id": "ct:2c565985-2ca5ad58", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "8s:f08c731", "verdict": "reject", "reason": "needs context: 'under tiden'; specific news event"}
+{"id": "lb:327573662-32f82cb36", "verdict": "reject", "reason": "specific news event (Forsmark)"}

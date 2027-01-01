@@ -335,3 +335,119 @@
 {"id": "8s:06e6299", "verdict": "ok", "en": ["It was a crime.", "That was a crime."]}
 {"id": "r1:7dc277fca-7dc2d5269", "verdict": "ok", "en": ["I packed the bag, took a shower and went to bed.", "I packed my bag, took a shower and went to bed."]}
 {"id": "r1:13916e9c4-1397ed372", "verdict": "ok", "en": ["He took out the note.", "He took the note out."]}
+{"id": "r1:b9d064e21-b9de461b3", "verdict": "ok", "en": ["He spoke to the ceiling.", "He talked to the ceiling."]}
+{"id": "r1:4e05796ef-4e07f575f", "verdict": "ok", "en": ["People have started to gather.", "People have begun to gather.", "People have started gathering."]}
+{"id": "lb:b152ea1ed-b1b8782ca", "verdict": "ok", "en": ["Ditte fetched the bottle and shook it.", "Ditte got the bottle and shook it."]}
+{"id": "8s:c4a0451", "verdict": "ok", "en": ["Their house is too close to the fire.", "Their houses are too close to the fire.", "Their house is too near the fire."]}
+{"id": "8s:1351fb2", "verdict": "ok", "en": ["The house then started to burn.", "Then the house started to burn.", "The house then began to burn."]}
+{"id": "8s:dbe3eb6", "verdict": "reject", "reason": "specific institution (Folkets hus) a learner cannot place"}
+{"id": "lb:32201c97f-3280bb98c", "verdict": "ok", "en": ["There was a war.", "War broke out."]}
+{"id": "8s:13b6a0f", "verdict": "reject", "reason": "needs context: news fragment, unclear which home"}
+{"id": "r1:d0265193-d02d842c", "verdict": "reject", "reason": "fragment, poetic word order"}
+{"id": "8s:139d5b8", "verdict": "reject", "reason": "needs context: unclear who writes and where"}
+{"id": "r1:01d7c0b86-01dffd11b", "verdict": "ok", "en": ["There will be no war.", "There will not be any war.", "There is not going to be a war."]}
+{"id": "8s:88c2ad3", "verdict": "ok", "en": ["The fire started at one o'clock on the night before Monday.", "The fire began at one o'clock on the night before Monday.", "The fire started at one o'clock in the night leading into Monday."]}
+{"id": "8s:13919af", "verdict": "ok", "en": ["Several houses started to burn.", "Several houses began to burn.", "Several houses caught fire."]}
+{"id": "r1:83948ee27-8399c280d", "verdict": "ok", "en": ["He sighed and started the engine.", "He sighed and started the motor."]}
+{"id": "r1:7e44b5fb9-7e4214f63", "verdict": "reject", "reason": "name looks misspelled (Getrud)"}
+{"id": "lb:320f9710a-32393086b", "verdict": "ok", "en": ["It is a very serious crime.", "That is a very serious crime."]}
+{"id": "r1:01da1c4c1-01d20b377", "verdict": "ok", "en": ["The war is not over!", "The war has not ended!"]}
+{"id": "lb:3204e4bcf-32088544c", "verdict": "ok", "en": ["The police do not know why the fire started.", "The police do not know why the fire began."]}
+{"id": "8s:7e4ecd8", "verdict": "ok", "en": ["Their apartment started to burn.", "Their flat started to burn.", "Their apartment caught fire."]}
+{"id": "r1:707b2e872-707736cf6", "verdict": "reject", "reason": "needs context: reaction to unseen speech, idiomatic"}
+{"id": "lb:3257abfd3-326b240ec", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "lb:32890810e-32dc207ce", "verdict": "reject", "reason": "specific news person; 'gjort brott' not idiomatic"}
+{"id": "8s:858bb51", "verdict": "reject", "reason": "needs context: vague"}
+{"id": "8s:7bb4384", "verdict": "ok", "en": ["He started working right away.", "He began to work immediately.", "He started to work directly."]}
+{"id": "8s:137da21", "verdict": "ok", "en": ["The fire started at around eight o'clock in the morning on Tuesday.", "The fire began at about eight o'clock on Tuesday morning."]}
+{"id": "8s:85321bb", "verdict": "ok", "en": ["A house started to burn.", "A house began to burn.", "A house caught fire."]}
+{"id": "8s:0667d92", "verdict": "ok", "en": ["The car started to burn.", "The car began to burn.", "The car caught fire."]}
+{"id": "8s:06f1d2d", "verdict": "ok", "en": ["The house started to burn.", "The house began to burn.", "The house caught fire."]}
+{"id": "r1:a595ce762-a597f843c", "verdict": "ok", "en": ["I started the engine.", "I started the motor."]}
+{"id": "8s:85197d5", "verdict": "ok", "en": ["Two houses have started to burn.", "Two houses have begun to burn.", "Two houses have caught fire."]}
+{"id": "8s:85211fa", "verdict": "reject", "reason": "needs context: which 'ordinary car'"}
+{"id": "lb:15bff6bf-153eea82", "verdict": "ok", "en": ["It took a while before the second engine started.", "It took a while before the other engine started."]}
+{"id": "8s:859cb7f", "verdict": "ok", "en": ["Houses started to burn.", "Houses began to burn.", "Houses caught fire."]}
+{"id": "8s:a4bf152", "verdict": "ok", "en": ["Many houses are burning.", "Many houses burn.", "Many houses are on fire."]}
+{"id": "lb:329a84853-328d86bcb", "verdict": "reject", "reason": "needs context: unclear 'there' and 'they'"}
+{"id": "r1:e1c6f951d-e1ca851b1", "verdict": "ok", "en": ["The roof is burning!", "The roof is on fire!", "The ceiling is burning!"]}
+{"id": "lb:32dad7ddd-32ce5ce11", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "r1:ac5ee628-ac5d5a4b", "verdict": "ok", "en": ["I have promised to meet Tanja here on the stairs.", "I have promised to meet Tanja here on the steps."]}
+{"id": "8s:034dbf0", "verdict": "ok", "en": ["Hasse also saved the house from burning down.", "Hasse saved the house from burning down too."]}
+{"id": "8s:0394d92", "verdict": "ok", "en": ["Several buildings with many thousands of apartments started to burn.", "Several houses with many thousand apartments began to burn.", "Several buildings with many thousands of flats caught fire."]}
+{"id": "8s:a4b081d", "verdict": "ok", "en": ["Nobody knows yet why the plane's engine started to burn.", "No one knows yet why the plane's engine caught fire.", "Why the plane's engine started to burn, nobody knows yet."]}
+{"id": "r1:0f98883fa-0f9fc1f0e", "verdict": "ok", "en": ["Yes, war is war."]}
+{"id": "r1:3752ec386-3754f6282", "verdict": "ok", "en": ["Why is there war?", "Why does war break out?", "Why do wars happen?"]}
+{"id": "lb:2afbfa32-2aa44f04", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "8s:165f3bc", "verdict": "ok", "en": ["The fire started at around two o'clock on the night before Tuesday.", "The fire began at about two o'clock on the night before Tuesday.", "The fire started at around two o'clock in the night leading into Tuesday."]}
+{"id": "r1:4e024740d-4e0020f11", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "lb:3296431dc-328947caa", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "r1:51914dde-51966db5", "verdict": "ok", "en": ["I looked at myself in the mirror."]}
+{"id": "ct:a42fcf6-a405630", "verdict": "ok", "en": ["We cannot afford it!"]}
+{"id": "8s:7b403c0", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:c4dc59741-c4df786de", "verdict": "reject", "reason": "colloquial spelling: såna"}
+{"id": "r1:4e0c6cb4d-4e05a51b2", "verdict": "ok", "en": ["The room is warm."]}
+{"id": "ct:9d515c35-9d838bd0", "verdict": "ok", "en": ["Karin has the same kind of bicycle as I do.", "Karin has the same kind of bike as I do.", "Karin has the same kind of bicycle as me."]}
+{"id": "8s:3e3a408", "verdict": "ok", "en": ["Many people can afford to buy a new car.", "Many can afford to buy a new car."]}
+{"id": "8s:060cae1", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:035a674", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:707c7377e-7073931d6", "verdict": "ok", "en": ["Is it warm in the room?"]}
+{"id": "r1:4fed3f7e6-4fe2a2b26", "verdict": "reject", "reason": "doubtful: unclear meaning without context"}
+{"id": "lb:2afcc9f3-2a4cb745", "verdict": "ok", "en": ["He is looking in the shower.", "He looks in the shower.", "He is searching in the shower."]}
+{"id": "lb:109619e5-107d2239", "verdict": "ok", "en": ["Lisa has the desk next to Anton this year."]}
+{"id": "8s:0adee00", "verdict": "ok", "en": ["I looked at myself in the mirror."]}
+{"id": "ct:9dfae91c-9dca7e38", "verdict": "ok", "en": ["The Andersson family lives in the same kind of house as we do.", "The Andersson family lives in the same kind of house as us."]}
+{"id": "ct:f021e645-f049da26", "verdict": "ok", "en": ["Do you have any advice?", "Do you have any tips?"]}
+{"id": "ct:4ca38347-4c080e3a", "verdict": "ok", "en": ["I am your friend."]}
+{"id": "8s:030d701", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:a45787a", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7b4e939", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96a09de", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d0b4bab-d0e757b", "verdict": "ok", "en": ["One evening we saw large tracks in the snow.", "One evening we saw big tracks in the snow."]}
+{"id": "8s:7eeb592", "verdict": "ok", "en": ["It is warm in his apartment.", "It is warm in his flat."]}
+{"id": "lb:b1dcd058c-b184d7c6f", "verdict": "ok", "en": ["There are four beds in the room, two by each wall.", "There are four beds in the room, two along each wall."]}
+{"id": "lb:2a378ee1-2a724157", "verdict": "ok", "en": ["It looks exactly the same as in the picture in the book."]}
+{"id": "ct:f02bb043-f0d77a4f", "verdict": "ok", "en": ["Is it good advice?"]}
+{"id": "8s:0aab448", "verdict": "ok", "en": ["He was the host of several programmes on TV.", "He was the host of several programs on TV.", "He was the presenter of several programmes on TV."]}
+{"id": "8s:7ed95e2", "verdict": "ok", "en": ["The book is about Joar and his friends."]}
+{"id": "8s:0374fd2", "verdict": "ok", "en": ["There is a new series on TV."]}
+{"id": "8s:03e34ba", "verdict": "ok", "en": ["It is a book of comics for children and young people.", "It is a book with comics for children and young people."]}
+{"id": "ct:d08626f-d08a1de", "verdict": "ok", "en": ["The guy from Germany had food in the backpack.", "The guy from Germany had food in his backpack."]}
+{"id": "8s:4c9ee3b", "verdict": "ok", "en": ["In many places in Sweden there is no newspaper."]}
+{"id": "ct:a417fa8-a4a2cbb", "verdict": "ok", "en": ["That was a good question.", "It was a good question."]}
+{"id": "ct:9da2d206-9d31d7a8", "verdict": "ok", "en": ["It is quiet and warm in the kitchen."]}
+{"id": "8s:db25438", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aa21d1f-2a72ee5c", "verdict": "ok", "en": ["We children got to sit down at our new desks.", "We children were allowed to sit down at our new desks."]}
+{"id": "8s:96f0687", "verdict": "ok", "en": ["On the ceiling there can be a nice lamp.", "There can be a nice lamp on the ceiling."]}
+{"id": "r1:c4d35c23e-c4d0ab1a9", "verdict": "ok", "en": ["She has to check in the mirror.", "She must check in the mirror."]}
+{"id": "lb:15b93135-15518c1a", "verdict": "reject", "reason": "colloquial spelling: sån"}
+{"id": "lb:2a54716d-2a9af7a2", "verdict": "ok", "en": ["He continues to walk around the room.", "He continues walking around the room.", "He keeps walking around the room."]}
+{"id": "ct:29c5b11-29e8342", "verdict": "ok", "en": ["All our friends were there.", "All of our friends were there."]}
+{"id": "8s:7e21ead", "verdict": "ok", "en": ["In some places people do not get out of their houses.", "In some places people cannot get out of their houses."]}
+{"id": "8s:cc37ecc", "verdict": "ok", "en": ["The car's engine had become too hot.", "The car's engine had gotten too hot."]}
+{"id": "r1:d271f9a81-d27918e18", "verdict": "ok", "en": ["Sam is standing in the shower.", "Sam stands in the shower."]}
+{"id": "r1:6cca0c53-6ccf194f", "verdict": "ok", "en": ["Has your bed broken?", "Did your bed break?"]}
+{"id": "8s:85a54bf", "verdict": "ok", "en": ["Many things in the church broke.", "Many things in the church were broken."]}
+{"id": "r1:ae835f800-ae827d7d5", "verdict": "ok", "en": ["The kitchen was warm."]}
+{"id": "r1:c4d20df26-c4d11f277", "verdict": "ok", "en": ["The bed was warm."]}
+{"id": "lb:8a33e298f-8a064d843", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b1badb13d-b192baa6e", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "8s:06856ad", "verdict": "ok", "en": ["Now a new series is coming on TV.", "Now comes a new series on TV."]}
+{"id": "r1:e1c9dd025-e1c34ca7a", "verdict": "ok", "en": ["The stone was warm in the sun.", "The rock was warm in the sun."]}
+{"id": "lb:8ad7d4fe1-8a52a0b60", "verdict": "ok", "en": ["They travel around Bohuslän in their car.", "They are travelling around Bohuslän in their car.", "They drive around Bohuslän in their car."]}
+{"id": "r1:0f9fac94b-0f9ca78e6", "verdict": "ok", "en": ["It was just someone on the stairs.", "It was only someone on the stairs."]}
+{"id": "8s:7e62ac7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:6e59bf505-6e522be49", "verdict": "ok", "en": ["In any case they had the key!", "At least they had the key!"]}
+{"id": "r1:7e4e440be-7e4c14947", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c8b5e1c-2ce4f4f8", "verdict": "ok", "en": ["My friends are so funny.", "My friends are so fun."]}
+{"id": "8s:0a3d06f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1358fd7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13ae8b5", "verdict": "ok", "en": ["Many people cannot afford to pay the rent."]}
+{"id": "8s:13ff132", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:fbc58519e-fbc33e0aa", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "8s:7be2387", "verdict": "ok", "en": ["There are also companies that rent out furniture."]}
+{"id": "lb:2af005f3-2a049587", "verdict": "reject", "reason": "doubtful: odd without context"}
+{"id": "ct:fa920621-fa85244e", "verdict": "ok", "en": ["Why does he have no friends?", "Why does he not have any friends?"]}
+{"id": "lb:32d5b23e4-324b741d6", "verdict": "ok", "en": ["They cannot afford it."]}
+{"id": "8s:854b6d3", "verdict": "ok", "en": ["We arrange presents and meet relatives and friends.", "We arrange gifts and meet relatives and friends."]}
+{"id": "8s:8580f4c", "verdict": "reject", "reason": "specific news event or person"}

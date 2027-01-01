@@ -380,3 +380,117 @@
 {"id": "r1:5e30cc2fb-5e3609087", "verdict": "reject", "reason": "context: fragment, colloquial \"om ifall\""}
 {"id": "8s:ccced7d", "verdict": "reject", "reason": "specific news event: unnamed team, Vittsjö"}
 {"id": "r1:ed630e5f3-ed6cad287", "verdict": "ok", "en": ["Now the time was ripe to leave.", "Now the time was ripe to set off."]}
+{"id": "r1:6e50ca900-6e5574762", "verdict": "ok", "en": ["A mist came before her eyes.", "A fog came before her eyes."]}
+{"id": "lb:b1aaa06e8-b1ee038ac", "verdict": "ok", "en": ["The meat is soon ready, have some chips while you wait.", "The meat will soon be ready, have some chips while you wait.", "The meat is almost ready, take some chips while you wait."]}
+{"id": "lb:32b793f40-32ca2dbc1", "verdict": "ok", "en": ["Italy has long had big problems with violence at the matches.", "Italy has had big problems with violence at the matches for a long time."]}
+{"id": "r1:694e78fcf-6940ce4ce", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:ebca8fdb2-ebc73e985", "verdict": "ok", "en": ["The wind should blow away the fog.", "The wind ought to blow away the fog.", "The wind should blow the mist away."]}
+{"id": "r1:56caf2ed3-56cc98034", "verdict": "reject", "reason": "needs context: literary fragment with dislocated subject"}
+{"id": "lb:b12c5cf6c-b1ff8ef04", "verdict": "ok", "en": ["He checked the beach but could not discover anyone else.", "He checked the beach but could not spot anyone else."]}
+{"id": "lb:3256c5401-320d708b5", "verdict": "ok", "en": ["They gathered to protest against the violence.", "They gathered in order to protest against the violence."]}
+{"id": "r1:7492b0d8f-749891845", "verdict": "ok", "en": ["He let her discover the sea herself.", "The sea he let her discover herself.", "He let her discover the sea by herself."]}
+{"id": "lb:32ca85d49-325058ff7", "verdict": "reject", "reason": "specific person and event a learner cannot place"}
+{"id": "8s:a477780", "verdict": "ok", "en": ["The sick animals were discovered during an inspection.", "The sick animals were discovered at an inspection.", "The sick animals were discovered during a check."]}
+{"id": "r1:7c368362-7c3ae7ca", "verdict": "ok", "en": ["Nature is difficult to discover.", "Nature is hard to discover."]}
+{"id": "8s:13c7152", "verdict": "ok", "en": ["Now the hospital has discovered more errors.", "Now the hospital has discovered more mistakes."]}
+{"id": "r1:4fe3ee642-4fe5c8f32", "verdict": "reject", "reason": "needs context: elliptical sentence with unclear 'here' and missing object"}
+{"id": "8s:7bd4124", "verdict": "ok", "en": ["Other countries have said that the violence must stop.", "Other countries have said that the violence has to stop.", "Other countries have said that the violence must end."]}
+{"id": "lb:32c16bda3-321eda64f", "verdict": "reject", "reason": "needs context: unclear 'they'"}
+{"id": "r1:a0ec6455a-a0effc285", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:88f11b9", "verdict": "reject", "reason": "needs context: unclear whose people; political violence"}
+{"id": "lb:2a948095-2a3c5628", "verdict": "ok", "en": ["He climbs to the very top of a spruce.", "He is climbing to the very top of a spruce."]}
+{"id": "8s:964100f", "verdict": "ok", "en": ["He is a citizen of another country."]}
+{"id": "r1:ebc19a5de-ebca6f576", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2cb5cd33-2c2f900f", "verdict": "ok", "en": ["Along the coast there is a wonderful archipelago, and Öland is close.", "Along the coast there is a wonderful archipelago, and Öland is nearby."]}
+{"id": "8s:03431ef", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:7dc9354c3-7dc82dad8", "verdict": "ok", "en": ["Sleep is pure medicine for me."]}
+{"id": "r1:4e0ddbfa8-4e0deb19b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e2aba1", "verdict": "ok", "en": ["Millions of people in the world are fleeing.", "Millions of people are fleeing in the world.", "Millions of people in the world are on the run."]}
+{"id": "lb:2a910718-2abb7256", "verdict": "reject", "reason": "not to imitate: marked word order (att inte jag)"}
+{"id": "ct:9da4f163-9d70e200", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "lb:1585cc2f-15621c00", "verdict": "reject", "reason": "doubtful: unclear phrasing without context"}
+{"id": "ct:4c6a2c4d-4c25bec5", "verdict": "ok", "en": ["The novel is about life on an island in the Stockholm archipelago.", "The novel is about life on an island in Stockholm's archipelago."]}
+{"id": "8s:47b424d", "verdict": "ok", "en": ["For a while he was actually first in the competition.", "For a while he was actually in first place in the competition."]}
+{"id": "r1:7e659718e-7e63a1357", "verdict": "ok", "en": ["Carter twitched in his sleep and lifted his arm.", "Carter twitched in his sleep and raised his arm."]}
+{"id": "r1:6720314e0-672c0eb1c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:149830269-149351d86", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1314ad9", "verdict": "ok", "en": ["Others give away flowers or treat people to coffee.", "Others give away flowers or offer coffee."]}
+{"id": "8s:4cf7a43", "verdict": "ok", "en": ["There will be a wolf hunt this winter.", "There will be hunting of wolves this winter."]}
+{"id": "r1:61fc1a96e-61fc585d9", "verdict": "ok", "en": ["Can we have it on the balcony this winter?", "Can we keep it on the balcony this winter?"]}
+{"id": "lb:328028816-3210ccae8", "verdict": "ok", "en": ["They are fleeing from the war in the country.", "They are fleeing the war in the country."]}
+{"id": "ct:4c257795-4cf37882", "verdict": "ok", "en": ["Is there a national day in your home country?", "Is there a national day in your native country?"]}
+{"id": "ct:d0c5ac4-d0f5e17", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "lb:8a8ac34c4-8a20c87c2", "verdict": "ok", "en": ["Are you a citizen of another country than Sweden?", "Are you a citizen of a country other than Sweden?"]}
+{"id": "ct:1a99cd1e-1a194340", "verdict": "ok", "en": ["John wants to go to Utö in the archipelago."]}
+{"id": "r1:ae88550fc-ae8da020c", "verdict": "reject", "reason": "unsuitable content: crude"}
+{"id": "8s:4c06777", "verdict": "ok", "en": ["It is the country's largest accommodation for people who are fleeing.", "It is the country's largest housing for people who are fleeing."]}
+{"id": "r1:cb4970247-cb4061c7b", "verdict": "ok", "en": ["Metcalfe did not need to answer, his eyes revealed everything.", "Metcalfe did not have to answer, his eyes revealed everything."]}
+{"id": "lb:32fa8cf3e-3288c5e8e", "verdict": "ok", "en": ["The young drivers in Sweden's team drove very well.", "The young drivers on Sweden's team drove very well."]}
+{"id": "lb:8a4c61251-8ad0530b1", "verdict": "ok", "en": ["That means that the people choose who will govern the country.", "It means that the people choose who will govern the country.", "That means that the people choose who will rule the country."]}
+{"id": "r1:29ef628c1-29efdab18", "verdict": "ok", "en": ["On a few occasions I looked at her.", "On some occasions I looked at her."]}
+{"id": "r1:0e9b99062-0e923abdc", "verdict": "reject", "reason": "doubtful: distressing content, auxiliary omitted (som förlorat)"}
+{"id": "lb:1079137f-107e7711", "verdict": "ok", "en": ["The hens were fond of the rooster.", "The hens liked the rooster."]}
+{"id": "ct:d0f690b-d07a57d", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "lb:327f65f8f-32ca4d579", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e0bc3e", "verdict": "ok", "en": ["They were citizens of the country Poland.", "They were citizens of the country of Poland."]}
+{"id": "r1:61fb38853-61f494572", "verdict": "ok", "en": ["Barnens Ö was in the archipelago.", "Barnens Ö lay in the archipelago."]}
+{"id": "r1:0775d7c5b-077130567", "verdict": "ok", "en": ["Gloria says that Gabriel walks in his sleep.", "Gloria says that Gabriel sleepwalks."]}
+{"id": "8s:16a9b23", "verdict": "ok", "en": ["The driver of the car fled into the forest.", "The car's driver fled into the forest.", "The driver of the car fled out into the forest."]}
+{"id": "8s:16a76ff", "verdict": "ok", "en": ["There will be no wolf hunt next winter.", "There will be no hunting of wolves next winter."]}
+{"id": "ct:a4fbe9c-a4e51c7", "verdict": "ok", "en": ["His most beloved book at the moment was Mio, min Mio.", "His most loved book at the moment was Mio, min Mio."]}
+{"id": "r1:8e82cf392-8e885b6f7", "verdict": "ok", "en": ["The balcony was in the shade now and was the coolest place.", "The balcony lay in the shade now and was the coolest place."]}
+{"id": "8s:16024f1", "verdict": "ok", "en": ["Several million people are fleeing within the country.", "Several million people are fleeing in the country.", "Several million people are on the run in the country."]}
+{"id": "lb:b15fb9b89-b145dedd9", "verdict": "ok", "en": ["Of course I feel sorry for Majsan, who has broken her leg.", "Certainly I feel sorry for Majsan, who has broken her leg."]}
+{"id": "8s:034d36b", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "r1:56cc27190-56c0f39d4", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ed621403e-ed60b4251", "verdict": "ok", "en": ["Douglas pressed the receiver against his ear.", "Douglas pressed the receiver to his ear."]}
+{"id": "8s:88a7e2e", "verdict": "ok", "en": ["She became a Swedish citizen last summer."]}
+{"id": "lb:8abfeae77-8ae7b6f63", "verdict": "ok", "en": ["The municipality of Lidköping has long beaches and a beautiful archipelago.", "Lidköping municipality has long beaches and a beautiful archipelago."]}
+{"id": "r1:077c36e1d-077f8c2ff", "verdict": "ok", "en": ["In the end I slipped into sleep.", "Finally I slipped into sleep.", "In the end I drifted off to sleep."]}
+{"id": "8s:3e0fbf1", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "8s:7b82a12", "verdict": "ok", "en": ["Wikileaks has revealed several countries' secrets on the internet.", "Wikileaks has exposed several countries' secrets on the internet."]}
+{"id": "8s:85299eb", "verdict": "ok", "en": ["Drivers from many countries competed for four days."]}
+{"id": "r1:ae8a3f770-ae83e2f32", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3268e4225-3291cfe88", "verdict": "ok", "en": ["Half a million people are fleeing within the country.", "Half a million people are fleeing in the country.", "Half a million people are on the run in the country."]}
+{"id": "r1:7c37aeb0-7c32dc97", "verdict": "ok", "en": ["It was a pity that Sara no longer had any animals.", "It was a shame that Sara no longer had any animals.", "It was a pity that Sara did not have any animals anymore."]}
+{"id": "lb:103ffb18-1024a66f", "verdict": "ok", "en": ["They put the rooster in a box."]}
+{"id": "r1:f78061bf-f78ba399", "verdict": "ok", "en": ["A tied-up dog tugged and barked.", "A tied-up dog jerked and barked."]}
+{"id": "r1:cb455709f-cb40ca00d", "verdict": "ok", "en": ["We want to invest money abroad, in England.", "We want to place money abroad, in England."]}
+{"id": "r1:01dbb5ca1-01de43ce4", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "r1:61fd8e242-61fc1f436", "verdict": "reject", "reason": "doubtful content, needs context"}
+{"id": "8s:3efa30e", "verdict": "ok", "en": ["At the end Portugal pressed hard for a goal.", "In the end Portugal pressed hard for a goal."]}
+{"id": "lb:326677e39-32812f722", "verdict": "ok", "en": ["Liverpool played well and pressed hard at the end of the match.", "Liverpool played well and pressed hard at the end of the game."]}
+{"id": "8s:4745e1f", "verdict": "ok", "en": ["Many countries are completely against the hunting of whales.", "Many countries are completely against whale hunting.", "Many countries are entirely against whaling."]}
+{"id": "lb:32d589488-326aa4a30", "verdict": "ok", "en": ["In the whole country almost a million people are fleeing.", "In the whole country nearly a million people are on the run."]}
+{"id": "8s:47c8d89", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4c703f7", "verdict": "ok", "en": ["Many millions of people in the world are fleeing.", "Many millions of people are fleeing in the world.", "Many millions of people in the world are on the run."]}
+{"id": "8s:7b21c70", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "8s:7b87542", "verdict": "ok", "en": ["She lives on the island of Saltkråkan in the Stockholm archipelago.", "She lives on the island Saltkråkan in Stockholm's archipelago."]}
+{"id": "8s:7efa81e", "verdict": "ok", "en": ["They want to stop the hunt in parts of the country.", "They want to stop the hunting in parts of the country."]}
+{"id": "8s:9635a41", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "8s:bebf4b2", "verdict": "ok", "en": ["The national day was also celebrated in other places in the country.", "In other places in the country, too, the national day was celebrated."]}
+{"id": "8s:cc9c9c0", "verdict": "ok", "en": ["The group has revealed many countries' secrets.", "The group has exposed many countries' secrets."]}
+{"id": "8s:0a1b752", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a3084c", "verdict": "ok", "en": ["Press your back against the back of the chair.", "Press your back against the chair's back."]}
+{"id": "ct:1a952226-1ab57996", "verdict": "ok", "en": ["It is lovely in the archipelago.", "It is wonderful in the archipelago."]}
+{"id": "lb:10eab2b6-107f1173", "verdict": "ok", "en": ["At school everyone felt sorry for him.", "In school everyone felt sorry for him."]}
+{"id": "ct:faaec393-fac7d855", "verdict": "ok", "en": ["It is a pity that we cannot help you.", "It is a shame that we cannot help you."]}
+{"id": "r1:0e9942af1-0e9e5624b", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:0e9b70ede-0e975a82c", "verdict": "ok", "en": ["Has he been under a lot of pressure lately?", "Has he been very stressed lately?", "Has he been under a lot of pressure recently?"]}
+{"id": "r1:28976c4e5-289ae2cd0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:37541be66-37587b3cb", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:375a9f4e8-375ea4a36", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f02da9ee-f028ce40", "verdict": "ok", "en": ["Do you talk in your sleep?"]}
+{"id": "r1:4fe6c04bd-4fe8b0c14", "verdict": "ok", "en": ["They went and stood at the window by the balcony.", "They stood at the window by the balcony.", "They placed themselves in the window by the balcony."]}
+{"id": "lb:32fce1af7-32c581b64", "verdict": "ok", "en": ["The driver of the other car was a police officer.", "The driver in the other car was a police officer."]}
+{"id": "r1:4fef1d1f2-4fec3f6fb", "verdict": "reject", "reason": "not to imitate: unusual construction (låter inte binda sig)"}
+{"id": "r1:56c5d078c-56c6dcaf2", "verdict": "ok", "en": ["Sara pressed her lips together but said nothing.", "Sara pressed her lips together but did not say anything."]}
+{"id": "ct:9d6bf541-9dc4dad3", "verdict": "ok", "en": ["What does that mean?", "What does it mean?", "What does that involve?"]}
+{"id": "r1:61f3e044f-61f161142", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:61f6205d9-61fb60cad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a3dff7", "verdict": "ok", "en": ["Six million are fleeing within their own country.", "Six million are fleeing in their own country.", "Six million are on the run in their own country."]}
+{"id": "r1:6e57db7d1-6e5e564bb", "verdict": "ok", "en": ["She saw him as if through a fog.", "She saw him as though through a mist."]}
+{"id": "8s:0a673ab", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "r1:7063a1bfa-706f0fc83", "verdict": "ok", "en": ["Nothing shows, because he reveals nothing.", "Nothing is visible, because he reveals nothing."]}
+{"id": "8s:0a7161f", "verdict": "ok", "en": ["In total there are about one million dogs in Sweden.", "Altogether there are approximately one million dogs in Sweden.", "In total there are about a million dogs in Sweden."]}
+{"id": "r1:7499238e8-74900b5d7", "verdict": "reject", "reason": "literary word order, needs context"}

@@ -337,3 +337,52 @@
 {"id": "lb:b1299e8fd-b1b4ba9da", "verdict": "ok", "en": ["I want to cry, but no tears come.", "I want to cry, but there are no tears coming."]}
 {"id": "8s:46c4ee1", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:b13d7c195-b1ecdd448", "verdict": "ok", "en": ["Suddenly I cannot hold back the tears any longer.", "Suddenly I can no longer hold back the tears."]}
+{"id": "lb:b19d67db3-b184127ba", "verdict": "ok", "en": ["Ditte turned around smiling.", "Ditte turned round smiling.", "Ditte turned around with a smile."]}
+{"id": "8s:dbde2c5", "verdict": "reject", "reason": "specific news event: unclear which protests"}
+{"id": "lb:8afed0814-8aea9a475", "verdict": "ok", "en": ["A new authority started to work.", "A new authority began to work.", "A new authority started working."]}
+{"id": "8s:0af850b", "verdict": "reject", "reason": "specific news event: sports team and matches a learner cannot place"}
+{"id": "lb:1538ce4c-1516c923", "verdict": "ok", "en": ["I stood up and went up to the board.", "I got up and walked up to the board.", "I stood up and walked up to the blackboard."]}
+{"id": "lb:8a8c1e371-8a40ee0c6", "verdict": "ok", "en": ["A new authority has started to work.", "A new authority has begun to work.", "A new authority has started working."]}
+{"id": "8s:db747ba", "verdict": "ok", "en": ["Soon there is a match again.", "Soon there will be a match again.", "Soon there is a game again."]}
+{"id": "ct:9d64e6ca-9d401175", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "r1:2dfcb991f-2df7f014d", "verdict": "ok", "en": ["He turned to the actors.", "He turned towards the actors."]}
+{"id": "lb:327c31e67-32389a40e", "verdict": "reject", "reason": "needs context: \"de låtarna\" refers to songs mentioned earlier"}
+{"id": "r1:61fb04395-61f9cec85", "verdict": "ok", "en": ["It is the audience that is afraid.", "It is the audience that is scared.", "It is the audience who is afraid."]}
+{"id": "8s:4cfe1fe", "verdict": "ok", "en": ["She also writes her own songs.", "She is also writing her own songs.", "She writes her own songs too."]}
+{"id": "r1:672087ce2-672ced311", "verdict": "ok", "en": ["Her eyes were full of tears.", "Her eyes were filled with tears."]}
+{"id": "8s:72c708b", "verdict": "reject", "reason": "needs context: unclear whether \"spelet\" is a game or a team's play"}
+{"id": "lb:104f7b49-1065f4dc", "verdict": "ok", "en": ["I got tears in my eyes.", "Tears came to my eyes."]}
+{"id": "8s:13fba8c", "verdict": "reject", "reason": "not to imitate: plural 'museum' instead of 'museer'; 'också' needs context"}
+{"id": "r1:01db652c9-01d143ba1", "verdict": "ok", "en": ["She had tears in her eyes."]}
+{"id": "r1:4fe0c9987-4fe45c042", "verdict": "ok", "en": ["The game was under way again.", "The game was going again.", "The game was on again."]}
+{"id": "lb:32ec6bef9-329b0f247", "verdict": "ok", "en": ["Sweden did not manage to win the match against Jordan last Monday.", "Sweden did not succeed in winning the match against Jordan on Monday.", "Sweden did not manage to win the game against Jordan last Monday."]}
+{"id": "lb:10bb425c-109eaf45", "verdict": "ok", "en": ["I have tears in my eyes."]}
+{"id": "8s:47dd725", "verdict": "ok", "en": ["The worry in the country is great.", "The unrest in the country is great.", "The anxiety in the country is great."]}
+{"id": "8s:0ad7de7", "verdict": "reject", "reason": "needs context: awkward, unclear on its own"}
+{"id": "8s:7ec1dda", "verdict": "ok", "en": ["The song is about the protests in Iran."]}
+{"id": "8s:139c4e6", "verdict": "reject", "reason": "needs context: 'de spelen'"}
+{"id": "lb:1012e8f3-101bcba8", "verdict": "ok", "en": ["They also have tears in their eyes.", "They have tears in their eyes too."]}
+{"id": "r1:f78b88d1-f7885c91", "verdict": "reject", "reason": "grammar: borde (auxiliary of unit 47)"}
+{"id": "ct:4cebb8d0-4cfc7a0c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:3253a7f-3213d1a", "verdict": "ok", "en": ["She liked to dress daringly.", "She liked dressing daringly."]}
+{"id": "r1:353fb1e0e-353a46bcb", "verdict": "ok", "en": ["I still believe that education is the only hope.", "I still think that education is the only hope."]}
+{"id": "lb:32e6eb70a-32fd737df", "verdict": "reject", "reason": "needs context: 'det målet'"}
+{"id": "ct:2c8347c9-2c810107", "verdict": "reject", "reason": "exercise material: instruction for a group activity"}
+{"id": "r1:49ca9fd9d-49c27ce29", "verdict": "ok", "en": ["They got up on the bikes.", "They got on the bikes.", "They got up on the bicycles."]}
+{"id": "ct:fade4eb9-fa9d5d51", "verdict": "ok", "en": ["What are they wearing?", "What do they have on?"]}
+{"id": "ct:fafdc039-fab277ec", "verdict": "ok", "en": ["Does she have the backpack on?", "Is she wearing the backpack?"]}
+{"id": "ct:2907f95-29353e4", "verdict": "ok", "en": ["How come?", "Why is that?", "How does that come about?"]}
+{"id": "ct:296b03c-296f887", "verdict": "ok", "en": ["He decides to wait."]}
+{"id": "ct:2c94ccb0-2c2b8205", "verdict": "ok", "en": ["There is a lot to learn.", "There is much to learn.", "It is a lot to learn."]}
+{"id": "r1:56c744276-56c68043e", "verdict": "ok", "en": ["Julia got tears in her eyes.", "Tears came to Julia's eyes."]}
+{"id": "r1:5e3157443-5e35e74dc", "verdict": "ok", "en": ["Mom got tears in her eyes.", "Mum got tears in her eyes.", "Mother got tears in her eyes."]}
+{"id": "lb:1058a781-104f616b", "verdict": "ok", "en": ["We still have tears in our eyes."]}
+{"id": "lb:10b74f5c-10d2dd63", "verdict": "ok", "en": ["Pablo was in the game again.", "Pablo was back in the game."]}
+{"id": "r1:6940c8984-694de40aa", "verdict": "ok", "en": ["Everyone had tears in their eyes.", "Everybody had tears in their eyes.", "All had tears in their eyes."]}
+{"id": "r1:7065a92ae-70609c265", "verdict": "ok", "en": ["He had tears in his eyes."]}
+{"id": "r1:7e6929b93-7e66abdf1", "verdict": "ok", "en": ["Angie had tears in her eyes."]}
+{"id": "r1:839837d6e-839f5d307", "verdict": "ok", "en": ["I had tears in my eyes."]}
+{"id": "lb:32a6734e7-32f67a605", "verdict": "ok", "en": ["Mathias Svensson had tears in his eyes."]}
+{"id": "8s:1396409", "verdict": "reject", "reason": "specific person/product a learner cannot place"}
+{"id": "lb:b1afcd93c-b120c6ed8", "verdict": "reject", "reason": "poetic impersonal construction, no plain literal translation"}
+{"id": "lb:3259e9283-3257048bd", "verdict": "ok", "en": ["It is his highest jump this year.", "That is his highest jump this year."]}

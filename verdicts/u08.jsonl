@@ -366,3 +366,54 @@
 {"id": "ct:f087639c-f0ccaa9f", "verdict": "ok", "en": ["How many correct answers do you have?", "How many right answers do you have?", "How many do you have right?"]}
 {"id": "r1:22c817c8f-22cedc08b", "verdict": "ok", "en": ["Where is he, by the way?", "Where is he, incidentally?"]}
 {"id": "r1:5d9c7d4de-5d9524b7a", "verdict": "ok", "en": ["He is free."]}
+{"id": "8s:88a89b8", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "8s:be10479", "verdict": "reject", "reason": "needs context: two of what"}
+{"id": "8s:c45e601", "verdict": "ok", "en": ["He is quitting already this summer.", "He quits already this summer.", "He is already leaving this summer."]}
+{"id": "lb:10219cbe-10ec9774", "verdict": "ok", "en": ["Are you in love with him?"]}
+{"id": "r1:7070bb913-70713741a", "verdict": "ok", "en": ["It is autumn.", "It is fall."]}
+{"id": "lb:b1f4cd7df-b188fa9d8", "verdict": "ok", "en": ["I am sad, of course.", "Of course I am sad."]}
+{"id": "r1:4e0a23db5-4e036dd91", "verdict": "ok", "en": ["There is almost an hour left.", "There is nearly an hour left."]}
+{"id": "8s:7bad93b", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "r1:01df1bed5-01d27c422", "verdict": "reject", "reason": "needs context: unclear statement"}
+{"id": "r1:8daa3b6df-8da1490ee", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "lb:2a7adb0f-2a3999f3", "verdict": "ok", "en": ["Is he in love with her?"]}
+{"id": "r1:4b2768e2d-4b2e5a8c3", "verdict": "reject", "reason": "needs context: unclear den"}
+{"id": "r1:8d965986f-8d925cfed", "verdict": "ok", "en": ["Autumn is coming.", "The autumn is coming.", "Fall is coming."]}
+{"id": "8s:4c09b8f", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "r1:457b4b77-457c466f", "verdict": "ok", "en": ["Everything we do is wrong.", "All we do is wrong."]}
+{"id": "ct:9d068d95-9dae068b", "verdict": "ok", "en": ["Can we not change that?", "Can we not change it?"]}
+{"id": "ct:1a51b749-1aec517c", "verdict": "ok", "en": ["I live with her.", "I am living with her.", "I live at her place."]}
+{"id": "ct:a23a8e9-a2412f9", "verdict": "ok", "en": ["He lives together with Linda.", "He lives with Linda.", "He is living together with Linda."]}
+{"id": "ct:a4b1005-a4c86e3", "verdict": "ok", "en": ["She is in Sweden right now.", "She is in Sweden just now."]}
+{"id": "8s:cc7d21e", "verdict": "reject", "reason": "needs context: more of what"}
+{"id": "8s:4c5dfe2", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:a265b09-a21f31e", "verdict": "ok", "en": ["Today they are playing.", "Today they play.", "They are playing today."]}
+{"id": "lb:3237de371-3255d224e", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "8s:cc9aac5", "verdict": "ok", "en": ["He is quitting this autumn.", "He quits this autumn.", "He is quitting this fall."]}
+{"id": "ct:4ccab3d7-4c6bc381", "verdict": "ok", "en": ["When does autumn end in Visby?", "When does the autumn end in Visby?", "When does fall end in Visby?"]}
+{"id": "lb:32fb0b486-32a495062", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "8s:4691a31", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:d0662c3-d09e17c", "verdict": "ok", "en": ["Today it is Monday.", "It is Monday today.", "Today is Monday."]}
+{"id": "r1:ac52cac2-ac5bf3eb", "verdict": "ok", "en": ["Now it is not autumn.", "It is not autumn now.", "It is not fall now."]}
+{"id": "r1:acbbb32c2-acb1f4600", "verdict": "ok", "en": ["Today it is Tuesday.", "It is Tuesday today.", "Today is Tuesday."]}
+{"id": "ct:d08aee0-d0a6f43", "verdict": "ok", "en": ["Tomorrow it is Tuesday.", "It is Tuesday tomorrow.", "Tomorrow is Tuesday."]}
+{"id": "r1:ae826c26d-ae8673ce1", "verdict": "ok", "en": ["We are back this autumn.", "We will be back this autumn.", "We are back this fall."]}
+{"id": "lb:8a790d003-8ab60dfd1", "verdict": "ok", "en": ["It comes once a week.", "It comes one time a week."]}
+{"id": "r1:139700f18-139fd5506", "verdict": "reject", "reason": "needs context: idiomatic, hard to translate on its own"}
+{"id": "lb:32e091a56-3222416ad", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "8s:7ed88da", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "ct:1a6cdb26-1a3f7fb2", "verdict": "ok", "en": ["He has only one week in Stockholm.", "He only has a week in Stockholm.", "He has just one week in Stockholm."]}
+{"id": "ct:f0bb391b-f0ce9e02", "verdict": "ok", "en": ["She is going to be away for a week.", "She will be away for a week.", "She will be gone for a week."]}
+{"id": "r1:4fef8ba74-4fea5069f", "verdict": "ok", "en": ["This autumn he must do something!", "This autumn he has to do something!", "This fall he has to do something!"]}
+{"id": "ct:fadd3bae-fa403643", "verdict": "ok", "en": ["He starts school this autumn, doesn't he?", "He is starting school this autumn, isn't he?", "He starts school this fall, right?"]}
+{"id": "8s:db1b64f", "verdict": "ok", "en": ["He is going to quit this autumn.", "He will quit this autumn.", "He is going to quit this fall."]}
+{"id": "r1:7c3ee1ee-7c37e877", "verdict": "ok", "en": ["Then the summer comes and then the autumn comes.", "Then summer comes and then autumn comes.", "Then comes the summer and then comes the autumn."]}
+{"id": "8s:dbf1757", "verdict": "reject", "reason": "needs context: unclear där"}
+{"id": "r1:4e0e9643a-4e00a1d79", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "8s:03f7f16", "verdict": "ok", "en": ["Today Sweden plays against Denmark.", "Today Sweden is playing against Denmark.", "Sweden plays against Denmark today."]}
+{"id": "r1:d2761bf51-d274a83cf", "verdict": "ok", "en": ["I have to do it once a week.", "I must do it once a week."]}
+{"id": "8s:064f365", "verdict": "ok", "en": ["Today he lives in the USA.", "He lives in the USA today.", "Today he lives in the US."]}
+{"id": "8s:0a3dc55", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:0aa9e18", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:163555f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:16a459b", "verdict": "reject", "reason": "needs context: unclear det"}

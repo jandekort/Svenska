@@ -342,3 +342,66 @@
 {"id": "lb:b12e33d79-b19fbb30b", "verdict": "ok", "en": ["What kind of book was he reading?", "What book was it he was reading?", "What kind of book did he read?"]}
 {"id": "ct:2c2cdd88-2c2cf11c", "verdict": "ok", "en": ["Why did you choose that profession?", "Why did you choose that occupation?"]}
 {"id": "lb:b17c37a97-b107a16b5", "verdict": "ok", "en": ["Ditte turned off the lamp.", "Ditte switched off the lamp.", "Ditte put out the lamp."]}
+{"id": "lb:104ffc42-10b08368", "verdict": "ok", "en": ["The sun shone in through the window.", "The sun was shining in through the window."]}
+{"id": "ct:1a36a14f-1a62f8ca", "verdict": "ok", "en": ["The owners had bought the painting from Zorn's grandchild.", "The owners had bought the painting from Zorn's grandchildren."]}
+{"id": "r1:28927d789-289bc64b8", "verdict": "ok", "en": ["His eyes shone with a faint green light.", "His eyes were shining with a faint green light.", "His eyes shone with a weak green light."]}
+{"id": "r1:8e8fcf515-8e82473ce", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "ct:1a6dbfc2-1a7d445e", "verdict": "ok", "en": ["What should you do?", "What ought you to do?"]}
+{"id": "r1:d2792e0cf-d2710ec7f", "verdict": "ok", "en": ["When no more oranges came, he did not ask why.", "When there came no more oranges, he did not ask why."]}
+{"id": "r1:289d6f72d-289f1cae9", "verdict": "ok", "en": ["He opened several drawers and cupboards.", "He opened several drawers and cabinets."]}
+{"id": "r1:de0639ee1-de080a95d", "verdict": "ok", "en": ["She had bought a whole pack of cigarettes.", "She had bought a whole packet of cigarettes.", "She had bought an entire pack of cigarettes."]}
+{"id": "lb:b1e9d9d90-b10f039d0", "verdict": "reject", "reason": "needs context: unclear 'det', fragment-like"}
+{"id": "ct:fab8dcfe-fa3a3a97", "verdict": "ok", "en": ["Has Lisa bought a white TV?", "Has Lisa bought a white television?"]}
+{"id": "ct:2c34b488-2c1e6166", "verdict": "ok", "en": ["Where have you bought your nice sweater?", "Where did you buy your nice sweater?", "Where did you buy your good-looking sweater?"]}
+{"id": "8s:85995e7", "verdict": "ok", "en": ["They have also bought things.", "They have bought things too."]}
+{"id": "r1:a0912ca73-a09dbd3d5", "verdict": "ok", "en": ["I bought a camera, of course.", "Of course I bought a camera.", "Naturally I bought a camera."]}
+{"id": "ct:f0b82ed8-f0179d70", "verdict": "ok", "en": ["What was the book called?", "What was the name of the book?"]}
+{"id": "r1:acbefba12-acb77c42e", "verdict": "ok", "en": ["Someone handed Jack his glass.", "Somebody handed Jack his glass.", "Someone passed Jack his glass."]}
+{"id": "8s:96be0f8", "verdict": "ok", "en": ["The police officers continue to investigate the letters.", "The police officers are continuing to investigate the letters.", "The police officers continue to examine the letters."]}
+{"id": "r1:7070baa9a-70715a254", "verdict": "ok", "en": ["The hair should be very long.", "The hair ought to be very long."]}
+{"id": "lb:10e9dd39-103f6877", "verdict": "ok", "en": ["Manuel shrugged his shoulders and pointed towards the family's things.", "Manuel shrugged and pointed at the family's things."]}
+{"id": "ct:d0e7dd6-d010eba", "verdict": "ok", "en": ["Do all Swedish girls have blond hair and blue eyes?"]}
+{"id": "lb:15c21b5a-1571f132", "verdict": "ok", "en": ["He also set off after them.", "He too set off after them."]}
+{"id": "8s:85a91d6", "verdict": "reject", "reason": "needs context: which price; specific news event"}
+{"id": "8s:850c01b", "verdict": "ok", "en": ["The snow causes problems in traffic.", "The snow is causing problems in traffic."]}
+{"id": "ct:fad79767-fa57ebe9", "verdict": "ok", "en": ["They drove a few miles.", "They drove some miles."]}
+{"id": "ct:2c780915-2c2b5ee1", "verdict": "ok", "en": ["Afterwards she felt great guilt.", "Afterwards she felt very guilty."]}
+{"id": "lb:10a7e4f9-10ec03db", "verdict": "ok", "en": ["I can hardly wait until I get to lie in the sun.", "I can barely wait until I get to lie in the sun."]}
+{"id": "ct:2c49bc87-2c6919a6", "verdict": "ok", "en": ["Nobody knows exactly how many wolves there are in Sweden.", "No one knows exactly how many wolves there are in Sweden."]}
+{"id": "ct:f0eff594-f08a03c0", "verdict": "ok", "en": ["Do you look good in blue?", "Does blue suit you?"]}
+{"id": "r1:4e017b5e4-4e006d168", "verdict": "reject", "reason": "fragment without subject; needs context"}
+{"id": "lb:15ff5a62-15052060", "verdict": "ok", "en": ["He had fair hair down to his shoulders and was quite thin.", "He had blond hair down to his shoulders and was quite thin.", "He had fair hair down to his shoulders and was rather slim."]}
+{"id": "8s:7ec4ab4", "verdict": "ok", "en": ["A factory in Poland sews the trousers.", "A factory in Poland sews the pants.", "A factory in Poland is sewing the trousers."]}
+{"id": "8s:13b409c", "verdict": "ok", "en": ["In western Norrland a lot of snow will come during Tuesday.", "In western Norrland there will be a lot of snow on Tuesday."]}
+{"id": "lb:10bf68b9-10188996", "verdict": "reject", "reason": "fragment; needs context"}
+{"id": "ct:fae513be-fa7872f1", "verdict": "ok", "en": ["They drove a few miles outside the city.", "They drove a few miles outside the town."]}
+{"id": "lb:2ac7db20-2a1616e3", "verdict": "ok", "en": ["During the last lesson Alva can hardly sit still at her desk.", "In the last lesson Alva can barely sit still at her desk."]}
+{"id": "r1:56c3bff71-56c7561c0", "verdict": "reject", "reason": "fragment; needs context"}
+{"id": "lb:10eebea8-108f89df", "verdict": "ok", "en": ["You are red as a tomato in the face.", "Your face is as red as a tomato."]}
+{"id": "8s:7b2d859", "verdict": "reject", "reason": "specific news event; unclear 'det'"}
+{"id": "lb:32fef20e1-324e6d796", "verdict": "ok", "en": ["The snow has caused problems in traffic.", "The snow has caused problems on the roads."]}
+{"id": "r1:4fe2da8ed-4fef20c87", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8580091", "verdict": "ok", "en": ["They work in factories sewing clothes.", "They work in factories, sewing clothes."]}
+{"id": "lb:b17deb86e-b123a037c", "verdict": "ok", "en": ["Dad strokes my hair softly with his hand.", "Dad gently strokes my hair with his hand.", "Dad is stroking my hair softly with his hand."]}
+{"id": "r1:289af8dcc-289ef565c", "verdict": "reject", "reason": "grammar: s-form verb (tycktes)"}
+{"id": "8s:0687d4a", "verdict": "ok", "en": ["He drove at high speed.", "He was driving at high speed."]}
+{"id": "8s:f93f019", "verdict": "ok", "en": ["Snow is also coming in western Norrland and in Jämtland.", "There will also be snow in western Norrland and in Jämtland."]}
+{"id": "8s:f369147", "verdict": "ok", "en": ["The snow caused problems in traffic.", "The snow caused problems on the roads."]}
+{"id": "ct:faaddfee-fabb1990", "verdict": "ok", "en": ["I just went past.", "I was just passing by.", "I only drove past."]}
+{"id": "lb:3244b82c2-32904b4ec", "verdict": "reject", "reason": "specific person and news event a learner cannot place"}
+{"id": "lb:10f89199-10c52847", "verdict": "ok", "en": ["We stand in a ring around the man.", "We place ourselves in a circle around the man.", "We stand in a circle around the man."]}
+{"id": "lb:108fa57d-1046fb3d", "verdict": "ok", "en": ["Lisa prepared a box for them.", "Lisa got a box ready for them."]}
+{"id": "lb:102745c9-10154a44", "verdict": "ok", "en": ["He shrugged his shoulders.", "He shrugged."]}
+{"id": "8s:4cae88f", "verdict": "reject", "reason": "grammar: s-passive (behövdes)"}
+{"id": "r1:22c8ac986-22c504e67", "verdict": "ok", "en": ["He put down the glass and lit a cigarette.", "He put the glass down and lit a cigarette."]}
+{"id": "8s:4c2b36a", "verdict": "ok", "en": ["The snow caused big problems in traffic.", "The snow caused major problems in traffic."]}
+{"id": "8s:03e6ebb", "verdict": "reject", "reason": "needs context: news item, unclear who and 'också'"}
+{"id": "lb:322f0c9b9-322d13308", "verdict": "ok", "en": ["It happened last Friday night.", "It happened on Friday night."]}
+{"id": "lb:328ba6a33-3281230fa", "verdict": "ok", "en": ["The same thing happened last Friday.", "The same thing happened on Friday."]}
+{"id": "r1:375d8d88e-375ddbc58", "verdict": "reject", "reason": "unclear meaning without context; not something to imitate"}
+{"id": "ct:1aeab783-1a460cea", "verdict": "ok", "en": ["I bought a dictionary yesterday."]}
+{"id": "lb:b192f47ba-b1ba446b5", "verdict": "ok", "en": ["I read it in the book."]}
+{"id": "8s:3ebe5d3", "verdict": "ok", "en": ["It happened in the middle of the night."]}
+{"id": "r1:7c339699-7c3a6c43", "verdict": "ok", "en": ["I did not recognize the bicycle.", "I did not recognise the bike."]}
+{"id": "lb:b18229771-b1a2e2744", "verdict": "ok", "en": ["I read in the book.", "I was reading in the book."]}
+{"id": "lb:101dcccc-10eafaca", "verdict": "ok", "en": ["I have not put the bicycle down.", "I have not put my bike away."]}

@@ -338,3 +338,75 @@
 {"id": "8s:f9f775d", "verdict": "reject", "reason": "needs context: 'sådana spisar' and 'tåget' refer to an unseen news story"}
 {"id": "8s:038cb79", "verdict": "ok", "en": ["A common accident is that people forget something on the stove.", "A common accident is that people forget something on the cooker."]}
 {"id": "8s:be909aa", "verdict": "reject", "reason": "specific news person the learner cannot place (Sörenstam); needs context"}
+{"id": "lb:32f9f48af-32af55e08", "verdict": "ok", "en": ["Another preschool had started to burn.", "Another preschool had begun to burn.", "Another preschool had started burning."]}
+{"id": "lb:8a8ab646b-8a7445e2e", "verdict": "ok", "en": ["We are a group that swims every day all year.", "We are a gang that swims every day all year.", "We are a group that swims every day the whole year."]}
+{"id": "r1:ae879a055-ae821ca97", "verdict": "ok", "en": ["Aunt Gizi did not talk about anything other than the wedding.", "Aunt Gizi did not talk about anything else than the wedding.", "Aunt Gizi talked about nothing other than the wedding."]}
+{"id": "lb:b14c4d0a6-b183d0b16", "verdict": "ok", "en": ["In the mornings I swam with Percy at our jetty.", "In the mornings I swam with Percy by our jetty.", "In the mornings I swam with Percy at our dock."]}
+{"id": "r1:8e8f043f2-8e88477c3", "verdict": "ok", "en": ["Kent cast a quick glance to the right.", "Kent threw a quick glance to the right."]}
+{"id": "r1:56c2ffee1-56cba756d", "verdict": "ok", "en": ["She remembered the stranger now.", "Now she remembered the stranger."]}
+{"id": "ct:1a4149f7-1ad0ba8b", "verdict": "ok", "en": ["What is the landscape like in the south?", "How is the landscape in the south?"]}
+{"id": "lb:32f9d46bf-3243549df", "verdict": "ok", "en": ["In Gothenburg they sing in Spanish.", "In Göteborg they sing in Spanish.", "In Gothenburg they are singing in Spanish."]}
+{"id": "r1:2dff89faf-2df22e5f2", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:3204cb8d9-322b34a04", "verdict": "ok", "en": ["They also get money in grants from the state.", "They also receive money in grants from the state."]}
+{"id": "r1:4b7f70a4a-4b7262970", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:4cc3161f-4cfee7a3", "verdict": "ok", "en": ["Easter is the first holiday of spring.", "Easter is spring's first holiday."]}
+{"id": "8s:060c282", "verdict": "ok", "en": ["Sweden is best in the world at floorball.", "Sweden is the best in the world at floorball."]}
+{"id": "lb:320b555f0-32c36d2f8", "verdict": "ok", "en": ["He spoke in Gnesta south of Stockholm.", "He talked in Gnesta south of Stockholm."]}
+{"id": "ct:4c8f6df5-4c6db407", "verdict": "reject", "reason": "exercise material: refers to a picture the learner cannot see"}
+{"id": "lb:3279f081f-320431f8c", "verdict": "ok", "en": ["Few foreigners are allowed to come into the country.", "Few foreigners are allowed to enter the country.", "Few foreigners may enter the country."]}
+{"id": "ct:1ae385d2-1a887e65", "verdict": "ok", "en": ["What is the landscape like in the north?", "How is the landscape in the north?"]}
+{"id": "lb:3234f359f-32a1a72b5", "verdict": "ok", "en": ["Many municipalities also get less money in grants from the state.", "Many municipalities also receive less money in grants from the state."]}
+{"id": "r1:61f2e2487-61f87cea6", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "lb:328d4e79b-32c4c58f6", "verdict": "ok", "en": ["They think that the rules are strict enough.", "They think the rules are sufficiently strict."]}
+{"id": "lb:32cdaec01-32bea9f26", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b0d955", "verdict": "reject", "reason": "needs context: 'nu' and place depend on preceding text"}
+{"id": "8s:cc17aad", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:3293c882f-327d63113", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:2c903401-2c523766", "verdict": "ok", "en": ["What do foreigners think is different in your countries?"]}
+{"id": "8s:bec675f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:8d96291e8-8d983d5cc", "verdict": "ok", "en": ["In his hand he has a small suitcase.", "He has a small suitcase in his hand."]}
+{"id": "lb:32525e565-32b63af59", "verdict": "reject", "reason": "needs context: unclear who and what"}
+{"id": "ct:1a614cdb-1ab3901f", "verdict": "reject", "reason": "exercise material: question about a box the learner cannot see"}
+{"id": "lb:32dd1c6ad-32435bbbd", "verdict": "reject", "reason": "needs context: 'i så fall' refers to unseen condition"}
+{"id": "8s:7b91f84", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4c8b897", "verdict": "ok", "en": ["Many hospitals also have a shortage of staff.", "Many hospitals also have a lack of staff.", "Many hospitals also have a shortage of personnel."]}
+{"id": "r1:ebc484d57-ebcf2a62a", "verdict": "ok", "en": ["Uglik turned around and looked towards the south.", "Uglik turned around and looked south."]}
+{"id": "8s:7bb8ec5", "verdict": "reject", "reason": "needs context: place depends on preceding text"}
+{"id": "ct:f0744772-f0e8084e", "verdict": "ok", "en": ["Liquor is cheap in Sweden.", "Spirits are cheap in Sweden.", "The liquor is cheap in Sweden."]}
+{"id": "r1:4b20d4400-4b2af7f59", "verdict": "ok", "en": ["Do you see her, that strict lady in black clothes?", "Do you see her, that stern lady in black clothes?"]}
+{"id": "8s:857f4ab", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:88fa4e0", "verdict": "ok", "en": ["There is a shortage of food in the world.", "There is a lack of food in the world."]}
+{"id": "r1:ebc97c4f4-ebc94244b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:8590566", "verdict": "reject", "reason": "needs context: unclear which north"}
+{"id": "lb:15765639-155e2db7", "verdict": "ok", "en": ["It became incredibly quiet in the room.", "It got incredibly quiet in the room.", "It became incredibly silent in the room."]}
+{"id": "8s:47e2755", "verdict": "ok", "en": ["There will be no strike in the shops at Easter.", "There will be no strike in the stores at Easter."]}
+{"id": "ct:a4d8c37-a4bc795", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:1636fd5", "verdict": "ok", "en": ["Sweden's women are best in the world at floorball.", "Sweden's women are the best in the world at floorball.", "Sweden's ladies are the best in the world at floorball."]}
+{"id": "8s:a4107ac", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:8561b19", "verdict": "ok", "en": ["Many Russians live in Ukraine.", "In Ukraine there live many Russians."]}
+{"id": "8s:16fda6e", "verdict": "reject", "reason": "needs context: unclear which persons"}
+{"id": "r1:ce2d61918-ce2fd1276", "verdict": "reject", "reason": "needs context: unclear 'sådana'"}
+{"id": "8s:72f6f41", "verdict": "ok", "en": ["Madagascar is an island off the coast of Africa.", "Madagascar is an island off Africa's coast.", "Madagaskar is an island off the coast of Africa."]}
+{"id": "r1:22c33e741-22c60264c", "verdict": "ok", "en": ["He had every chance of getting out to the coast.", "He had every chance to get out to the coast.", "He had all the chances to make his way out to the coast."]}
+{"id": "lb:32852da5b-32a8cba04", "verdict": "ok", "en": ["That is incredibly well done.", "It is incredibly well done."]}
+{"id": "lb:32a956177-322191551", "verdict": "ok", "en": ["It has been a completely incredible day.", "It has been an absolutely incredible day.", "It has been a totally incredible day."]}
+{"id": "lb:32c103924-32d5e76e6", "verdict": "ok", "en": ["That is an incredible amount of money.", "It is an incredible amount of money.", "That is incredibly much money."]}
+{"id": "r1:2dfb3a59d-2df590e5a", "verdict": "ok", "en": ["Does Dane have to talk to them as if they were idiots?", "Must Dane talk to them as if they were idiots?", "Does Dane have to speak to them as if they were idiots?"]}
+{"id": "r1:4b77dfeae-4b735f7af", "verdict": "ok", "en": ["When you did not come, I felt like an idiot."]}
+{"id": "ct:2c668ab1-2c3f9809", "verdict": "ok", "en": ["It is completely incredible.", "That is completely incredible.", "It is absolutely incredible."]}
+{"id": "ct:9d1d99eb-9d150a42", "verdict": "ok", "en": ["He sings incredibly beautifully.", "He is singing incredibly beautifully."]}
+{"id": "r1:8d9cecdb8-8d99e0a9a", "verdict": "reject", "reason": "doubtful: idiomatic 'det gällde ju att' has no plain literal translation and leans on context"}
+{"id": "lb:b10eaaac6-b1cd4b810", "verdict": "ok", "en": ["You get stupid in the head from liquor.", "You become stupid in the head from liquor.", "One gets stupid in the head from spirits."]}
+{"id": "ct:9dc86649-9d819502", "verdict": "ok", "en": ["They are incredibly beautiful."]}
+{"id": "8s:88eae0a", "verdict": "ok", "en": ["The schools have received double grants.", "The schools have gotten double grants.", "The schools have got double grants."]}
+{"id": "ct:9decace5-9d4fefe1", "verdict": "ok", "en": ["She is incredibly beautiful."]}
+{"id": "ct:a28caab-a23faaa", "verdict": "ok", "en": ["Can you buy wine and liquor at Konsum?", "Can you buy wine and spirits at Konsum?", "Can one buy wine and liquor at Konsum?"]}
+{"id": "r1:42d963bcf-42d9bc114", "verdict": "ok", "en": ["Many surely consider my life unhappy.", "Many people surely consider my life unhappy.", "Many probably consider my life unhappy."]}
+{"id": "r1:56c5550ce-56ce22333", "verdict": "ok", "en": ["Suddenly Harriet felt incredibly tired."]}
+{"id": "lb:b1d4c6e3f-b1ee41c7b", "verdict": "ok", "en": ["Isn't he completely incredible?", "Isn't he absolutely incredible?"]}
+{"id": "r1:6721562b1-672d6b6dd", "verdict": "ok", "en": ["I only risk losing you.", "I just risk losing you.", "I am only risking losing you."]}
+{"id": "lb:b1da6d54a-b1b72a1be", "verdict": "ok", "en": ["Actually, it is completely incredible.", "Really, it is completely incredible.", "Actually, it is absolutely incredible."]}
+{"id": "8s:be019b6", "verdict": "ok", "en": ["Many Russians live in eastern Ukraine.", "In eastern Ukraine there live many Russians."]}
+{"id": "r1:694dd6451-69449fdec", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:d394f77ea-d39c26a4d", "verdict": "ok", "en": ["He had been stupid, incredibly stupid."]}
+{"id": "8s:c479afe", "verdict": "ok", "en": ["Rich Russians can no longer travel abroad.", "Rich Russians can no longer go abroad."]}

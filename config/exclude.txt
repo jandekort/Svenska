@@ -1,6 +1,6 @@
 # Words excluded, one lemma per line. 
 # Listed: words that coursebooks use to talk about grammar, and words unwanted for their subject.
-# Single letters are excluded automatically.
+# Single letters are excluded automatically, except the words i and ö (see svenska/plan.py).
 verb
 substantiv
 adjektiv
@@ -42,3 +42,19 @@ narkotika
 drog
 fan
 icke
+# Words for which the course has no accepted sentence (review of 2027-01-01), and nånting (colloquial spelling).
+mötas
+nånting
+motivera
+rubrik
+artikel
+markera
+redovisa
+pool
+helvete
+para
+borgerlig
+statistik
+grundlag
+citat
+inrikesminister

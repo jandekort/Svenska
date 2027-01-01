@@ -358,3 +358,65 @@
 {"id": "r1:375c4c8ef-375d49fc9", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
 {"id": "r1:502e2ba42-50222b324", "verdict": "ok", "en": ["I walked as if on clouds.", "I walked as though on clouds."]}
 {"id": "r1:5e3bd6bf9-5e3c67876", "verdict": "ok", "en": ["The white clouds flew low.", "The white clouds were flying low."]}
+{"id": "ct:fac02b11-fab1392e", "verdict": "ok", "en": ["After that they go back and stop at the pharmacy.", "Then they go back and stop at the pharmacy.", "After that they drive back and stop at the pharmacy."]}
+{"id": "ct:2978cd4-29b3fb1", "verdict": "reject", "reason": "needs context: unclear what 'det' refers to"}
+{"id": "r1:ae8ab1800-ae86fd85d", "verdict": "ok", "en": ["A movement could be seen between two trees.", "A movement was visible between two trees."]}
+{"id": "r1:5e3136966-5e3bd352d", "verdict": "ok", "en": ["Some small bushes grew there too.", "A few small bushes grew there too.", "Some small bushes were growing there too."]}
+{"id": "r1:bb9676713-bb927b88c", "verdict": "reject", "reason": "needs context: unclear 'dit' and 'de'"}
+{"id": "8s:f9a953f", "verdict": "reject", "reason": "needs context: unclear 'där'; nonstandard spelling FNs"}
+{"id": "r1:0f98493b7-0f9ae8607", "verdict": "ok", "en": ["For five years Trokhim looked after the pigs.", "For five years Trokhim took care of the pigs."]}
+{"id": "ct:2ca925af-2cb3cdb2", "verdict": "ok", "en": ["I saw a snake in the garden."]}
+{"id": "lb:3286196d5-321201a6c", "verdict": "ok", "en": ["The quarrel has been going on for several years.", "The quarrel has gone on for several years."]}
+{"id": "ct:d017491-d00727a", "verdict": "ok", "en": ["In almost every town in Sweden there is a library.", "There is a library in almost every town in Sweden."]}
+{"id": "lb:32b8579ec-328474357", "verdict": "ok", "en": ["Fredrik's second run was worse."]}
+{"id": "r1:ac5ff543-ac50341b", "verdict": "ok", "en": ["The farmer's wife looks out into the kitchen.", "The farmer's wife is looking out into the kitchen."]}
+{"id": "8s:0ae2685", "verdict": "ok", "en": ["The water in lakes can contain bacteria.", "Water in lakes can contain bacteria."]}
+{"id": "lb:323f4c7c4-32ecd5ec2", "verdict": "ok", "en": ["Harriet died at a zoo in Australia.", "Harriet died in a zoo in Australia."]}
+{"id": "lb:32d20c01e-32a8f639d", "verdict": "ok", "en": ["In the area there were many wild lions.", "There were many wild lions in the area."]}
+{"id": "lb:3277564f0-32c3e5f7c", "verdict": "ok", "en": ["Markus was the fastest of all in the second run.", "Markus was fastest of all in the second run."]}
+{"id": "r1:ac5fce1f-ac54cc6c", "verdict": "ok", "en": ["The farmer looks at his wife.", "The farmer is looking at his wife."]}
+{"id": "r1:d27113e43-d270b62e9", "verdict": "ok", "en": ["They walk in silence to his car.", "They are walking in silence to his car.", "They go in silence to his car."]}
+{"id": "lb:b16ec84e2-b158e461d", "verdict": "ok", "en": ["On the third floor there were bedrooms and bathrooms.", "There were bedrooms and bathrooms on the third floor."]}
+{"id": "r1:7dc88a671-7dccf1992", "verdict": "ok", "en": ["There were not many people in the zoo.", "There were not many people at the zoo."]}
+{"id": "lb:2a177738-2a23c2dc", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:2affc497-2a37b2f2", "verdict": "ok", "en": ["In the classroom it was full of flies.", "The classroom was full of flies."]}
+{"id": "lb:32d85fa9a-32fa96234", "verdict": "reject", "reason": "needs context: unclear which trial"}
+{"id": "r1:22c60889d-22c47372a", "verdict": "ok", "en": ["He put his finger against the map.", "He put his finger on the map."]}
+{"id": "lb:32bee5cd9-3273e4d36", "verdict": "ok", "en": ["After the second run she ended up in sixth place."]}
+{"id": "r1:0f9997446-0f99ee635", "verdict": "ok", "en": ["They now stepped into the pub.", "They now stepped into the tavern."]}
+{"id": "r1:0f9a086a8-0f96d9fe2", "verdict": "ok", "en": ["In the car sat Macomber's wife, completely white in the face.", "Macomber's wife sat in the car, completely white in the face."]}
+{"id": "8s:724dc34", "verdict": "ok", "en": ["Every fifth pig has serious injuries.", "One in five pigs has serious injuries."]}
+{"id": "8s:1389ce9", "verdict": "reject", "reason": "needs context: unclear 'they', political"}
+{"id": "lb:323cd3e36-32f2a420b", "verdict": "ok", "en": ["Marta won the vote by a wide margin.", "Marta won the vote easily."]}
+{"id": "r1:83263348d-832fdfc0a", "verdict": "ok", "en": ["This has been going on for several years.", "This has gone on for several years."]}
+{"id": "lb:3281441cc-3296f80e2", "verdict": "ok", "en": ["Anna Ottosson was in fourth place after the first run.", "Anna Ottosson lay in fourth place after the first run."]}
+{"id": "8s:f32195a", "verdict": "ok", "en": ["When he was going home from the pub, he took his car."]}
+{"id": "r1:4fede794d-4fe726934", "verdict": "ok", "en": ["I have it up in the bedroom."]}
+{"id": "ct:fa7e02f8-faca195b", "verdict": "ok", "en": ["I found this little lion in Dar-es-Salaam.", "This little lion I found in Dar-es-Salaam."]}
+{"id": "lb:3252a634b-322bbae4b", "verdict": "ok", "en": ["The government lost an important vote in Italy's parliament.", "The government lost an important vote in the Italian parliament."]}
+{"id": "lb:3208fdc80-32f0fcec2", "verdict": "ok", "en": ["The quarrel in the family is said to have gone on for several years.", "The quarrel in the family is said to have been going on for several years."]}
+{"id": "8s:f3f2257", "verdict": "ok", "en": ["The girl held three fingers up in the air.", "The girl stretched three fingers into the air."]}
+{"id": "lb:32d1b4157-32798e3ed", "verdict": "ok", "en": ["After a worse second run she finished in sixth place.", "After a worse second run she ended in sixth place."]}
+{"id": "8s:f9d39fe", "verdict": "ok", "en": ["They are going to play at pubs in twenty cities in Sweden.", "They will play at pubs in twenty cities in Sweden.", "They are going to play in pubs in twenty towns in Sweden."]}
+{"id": "8s:7be0d47", "verdict": "ok", "en": ["There was no damage to the car.", "There were no damages to the car."]}
+{"id": "r1:d02b77d3-d02c7e8a", "verdict": "reject", "reason": "fragment without a main clause"}
+{"id": "r1:d27872bd9-d27ac4a10", "verdict": "ok", "en": ["He walks slowly back to the bedroom.", "He is walking slowly back to the bedroom.", "He goes slowly back to the bedroom."]}
+{"id": "8s:7e69c0f", "verdict": "ok", "en": ["She gets heat by lighting a fire in the stove.", "She gets warmth by making a fire in the stove."]}
+{"id": "8s:0a35a8a", "verdict": "reject", "reason": "fragment without a main clause"}
+{"id": "r1:5d9767843-5d97bba1b", "verdict": "reject", "reason": "needs context, unsuitable content"}
+{"id": "8s:f0c2277", "verdict": "reject", "reason": "specific news event, violent background (Breivik trial)"}
+{"id": "r1:61f87c515-61fdc3095", "verdict": "ok", "en": ["The bicycle was still lying where he had thrown it.", "The bike was still lying where he had thrown it."]}
+{"id": "r1:8e81fa38b-8e8a23e91", "verdict": "ok", "en": ["The place where she lay had come into shade.", "The place where she was lying had come into shade."]}
+{"id": "r1:7498e4e89-749a80163", "verdict": "reject", "reason": "not to imitate: unusual 'ner i gatan'"}
+{"id": "r1:5e3bbfa7a-5e326b101", "verdict": "ok", "en": ["He looked into the room from the bridge where he stood.", "He looked into the room from the bridge where he was standing."]}
+{"id": "ct:2cb4fc12-2cea2d98", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:8d9337f25-8d9d99e9e", "verdict": "reject", "reason": "needs context: unclear 'it' and 'there'; colloquial 'la'"}
+{"id": "8s:7ed9ef4", "verdict": "ok", "en": ["The restaurant and the house suffered major damage.", "The restaurant and the house were badly damaged."]}
+{"id": "r1:5e32dbd94-5e344696b", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "r1:5e37c8e71-5e35454e0", "verdict": "ok", "en": ["Martin lay in the grass for a good long time.", "Martin lay in the grass for a long time."]}
+{"id": "lb:b125f3bc9-b145d0f1e", "verdict": "reject", "reason": "needs context: 'bredvid' without a reference"}
+{"id": "8s:85a16f5", "verdict": "ok", "en": ["There was new damage to the boat.", "The boat got new damage."]}
+{"id": "r1:5e3db980c-5e31898b1", "verdict": "ok", "en": ["There were birds sitting in the trees and the grass.", "Birds sat in the trees and the grass."]}
+{"id": "r1:5e3f1835a-5e37e95bb", "verdict": "ok", "en": ["There are such dark clouds.", "They are such dark clouds."]}
+{"id": "r1:6945d3fb3-694018843", "verdict": "reject", "reason": "needs context: unclear what 'everything else' refers to"}
+{"id": "lb:2aa9a6ae-2a0c9ce7", "verdict": "reject", "reason": "confusing name: 'Hoppsan' reads as the interjection"}

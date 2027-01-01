@@ -336,3 +336,49 @@
 {"id": "ct:2c51597a-2c5f866c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
 {"id": "r1:c4dedcd69-c4d9c8ec2", "verdict": "ok", "en": ["Konrad used to buy a bottle for her now and then.", "Konrad used to buy her a bottle now and then.", "Konrad used to buy a bottle for her from time to time."]}
 {"id": "r1:22c0d8c7d-22cc2a54b", "verdict": "reject", "reason": "needs context: counterfactual pluperfect (would have been), unclear who they are"}
+{"id": "lb:329d80019-3250fb89d", "verdict": "ok", "en": ["The police have paid the rent for an apartment and a car.", "The police have paid the rent for a flat and a car."]}
+{"id": "r1:9a73cb2b9-9a70c4aa3", "verdict": "ok", "en": ["He probably meant the desk at home."]}
+{"id": "r1:839f216bb-83955e045", "verdict": "ok", "en": ["I opened the door with my own key."]}
+{"id": "8s:03b5b47", "verdict": "reject", "reason": "needs context: unclear which prize; specific news organisation"}
+{"id": "lb:101ecad3-1004d009", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:f03d3205-f08352e5", "verdict": "ok", "en": ["Do you sing in the bathroom?", "Are you singing in the bathroom?"]}
+{"id": "lb:b14154b3b-b153a9166", "verdict": "ok", "en": ["I looked at the ceiling.", "I looked up at the ceiling."]}
+{"id": "8s:3e5f8d2", "verdict": "ok", "en": ["In the last Olympics she took silver.", "At the last Olympics she won silver.", "In the last Olympics she won silver."]}
+{"id": "r1:4e0fd8a03-4e09814d8", "verdict": "ok", "en": ["The living room was almost empty.", "The living room was nearly empty."]}
+{"id": "r1:35383eaeb-35348ad03", "verdict": "ok", "en": ["Rebecca was in the bathroom."]}
+{"id": "lb:321ab8051-32622ec6d", "verdict": "reject", "reason": "specific news organisation; political content"}
+{"id": "8s:7eaf3e1", "verdict": "reject", "reason": "needs context: specific news event"}
+{"id": "8s:cc86fcb", "verdict": "reject", "reason": "needs context: specific news event"}
+{"id": "lb:106663aa-103b5628", "verdict": "ok", "en": ["We went into the living room.", "We walked into the living room."]}
+{"id": "lb:b1142ff6f-b10f57445", "verdict": "ok", "en": ["I went into the bathroom.", "I walked into the bathroom."]}
+{"id": "lb:2ad75f5c-2a5d91ab", "verdict": "ok", "en": ["There he lies, looking up at the ceiling.", "He is lying there looking up at the ceiling.", "There he lies and looks up at the ceiling."]}
+{"id": "lb:2abf4a26-2af5fa72", "verdict": "ok", "en": ["It is still on the desk in his room.", "It is still lying on the desk in his room."]}
+{"id": "lb:8aad3476c-8ad4726f1", "verdict": "ok", "en": ["In some places you are not allowed to talk on a mobile phone.", "In certain places you are not allowed to talk on a mobile phone.", "In some places you may not talk on a cell phone."]}
+{"id": "lb:329f40048-32a1a5855", "verdict": "reject", "reason": "needs context: unclear they and country"}
+{"id": "8s:0aff209", "verdict": "reject", "reason": "specific news person; needs context"}
+{"id": "8s:96cc347", "verdict": "ok", "en": ["They are going to rent out apartments in the building.", "They will rent out apartments in the building.", "They are going to rent out flats in the house."]}
+{"id": "r1:4b750fb76-4b78adf85", "verdict": "ok", "en": ["Malena came into the living room."]}
+{"id": "8s:1304b3c", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:4ce714f", "verdict": "ok", "en": ["Last year the team took silver in the Olympics.", "Last year the team won silver at the Olympics."]}
+{"id": "8s:f98f2bc", "verdict": "ok", "en": ["The concert is in her living room."]}
+{"id": "r1:28901188d-2897c90d7", "verdict": "ok", "en": ["Poirot looked up at the ceiling."]}
+{"id": "8s:cc149d4", "verdict": "ok", "en": ["She talked about many different things in her speech.", "She spoke about many different things in her speech."]}
+{"id": "ct:faa12286-fac4f4c3", "verdict": "ok", "en": ["Last week Hassan was in Göteborg.", "Last week Hassan was in Gothenburg."]}
+{"id": "ct:fafcbc4c-fa57ca99", "verdict": "ok", "en": ["What is in the package?", "What is there in the package?", "What is in the parcel?"]}
+{"id": "ct:f0b569bd-f05df553", "verdict": "ok", "en": ["I do not want a dictionary.", "I do not want any dictionary."]}
+{"id": "ct:4cec4825-4c65a72d", "verdict": "ok", "en": ["A dictionary is a book with words.", "A dictionary is a book of words."]}
+{"id": "ct:faa15cf8-fad1f592", "verdict": "reject", "reason": "needs context: unclear what 'en' refers to"}
+{"id": "r1:749102ec6-749f6d1ee", "verdict": "ok", "en": ["The bottle is still in the living room.", "The bottle is still standing in the living room."]}
+{"id": "r1:a5981f2c4-a599c018a", "verdict": "ok", "en": ["Nadia was still staring at the ceiling.", "Nadia still stared at the ceiling."]}
+{"id": "r1:d02d7e99-d02d993d", "verdict": "ok", "en": ["The desk is mine."]}
+{"id": "r1:d27b60d18-d278f1854", "verdict": "ok", "en": ["Charles goes out into the bathroom.", "Charles is going out into the bathroom."]}
+{"id": "8s:7b34c87", "verdict": "reject", "reason": "sentence about a word; needs context"}
+{"id": "r1:d27c9fe04-d27b6d46a", "verdict": "ok", "en": ["He goes out into the bathroom.", "He is going out into the bathroom."]}
+{"id": "r1:d27e66aca-d27c10108", "verdict": "ok", "en": ["Sam comes into the living room.", "Sam is coming into the living room."]}
+{"id": "r1:dd09bc38e-dd087bd0c", "verdict": "ok", "en": ["We sit down in the living room.", "We are sitting down in the living room."]}
+{"id": "r1:ed6de4d61-ed634f989", "verdict": "ok", "en": ["She went into the living room.", "She walked into the living room."]}
+{"id": "r1:4b7990ddd-4b7242546", "verdict": "ok", "en": ["She showed Dan into the living room."]}
+{"id": "r1:4feaee176-4feb808ba", "verdict": "ok", "en": ["Together they went into the living room.", "They went into the living room together."]}
+{"id": "8s:47b78fb", "verdict": "ok", "en": ["He also said something about a knife."]}
+{"id": "ct:f0f56922-f0409eae", "verdict": "ok", "en": ["The teacher points.", "The teacher is pointing."]}
+{"id": "lb:15234f2a-153c7274", "verdict": "ok", "en": ["He pointed up towards the bridge.", "He pointed up toward the bridge.", "He pointed up at the bridge."]}

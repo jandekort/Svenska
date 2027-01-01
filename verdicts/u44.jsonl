@@ -350,3 +350,69 @@
 {"id": "ct:2c4cd751-2cec7321", "verdict": "ok", "en": ["Siri said that we can of course stay at her place.", "Siri said that of course we can stay at her home."]}
 {"id": "ct:a20334c-a232f33", "verdict": "ok", "en": ["It only takes a couple of minutes to walk to Konsum.", "It takes just a few minutes to walk to Konsum."]}
 {"id": "ct:a43b50f-a4ee3ad", "verdict": "ok", "en": ["Luckily, a younger couple came by just then.", "Fortunately, a younger couple passed by just then."]}
+{"id": "r1:353cab80f-353be0e7e", "verdict": "ok", "en": ["He started to mix new drinks.", "He began to mix new drinks.", "He started mixing new drinks."]}
+{"id": "lb:32f8b5f1e-3272d3089", "verdict": "ok", "en": ["She did not pay for sixteen years.", "She did not pay in sixteen years."]}
+{"id": "r1:a59f804b6-a594a5ac1", "verdict": "reject", "reason": "needs context: unclear what hole and who Laurie is"}
+{"id": "8s:47768e3", "verdict": "ok", "en": ["They need somewhere to live, food, medicines and clean water.", "They need somewhere to live, food, medicine and clean water."]}
+{"id": "ct:a466168-a4d067c", "verdict": "ok", "en": ["When people spoke Swedish, they liked to mix in French words.", "When one spoke Swedish, one liked to mix in French words.", "When you spoke Swedish, you liked to mix in French words."]}
+{"id": "r1:2df1b23dc-2dfc7d56f", "verdict": "ok", "en": ["I cannot create an actor."]}
+{"id": "r1:56c2af155-56caf8fd4", "verdict": "ok", "en": ["That is the hard truth.", "It is the hard truth.", "That is the harsh truth."]}
+{"id": "8s:72f8c19", "verdict": "ok", "en": ["There is a shortage of clean water and the healthcare does not work.", "Clean water is scarce and the healthcare does not work.", "There is a shortage of clean water and healthcare is not working."]}
+{"id": "ct:a27702f-a2bd60e", "verdict": "ok", "en": ["The family has a cat."]}
+{"id": "ct:a2ea241-a2b4e9b", "verdict": "ok", "en": ["Do they have a cat?", "Have they got a cat?"]}
+{"id": "ct:d00918e-d0634da", "verdict": "ok", "en": ["She bathed her cat.", "She gave her cat a bath."]}
+{"id": "ct:296575a-29f7c9f", "verdict": "ok", "en": ["I am happy with my five cats.", "I get on well with my five cats."]}
+{"id": "ct:2c3b0d71-2caa515a", "verdict": "ok", "en": ["The dog was white and the cat was black."]}
+{"id": "ct:2c8059ed-2c1bd2a2", "verdict": "ok", "en": ["He could not get the cat up from the floor.", "He did not get the cat up from the floor.", "He could not get the cat up off the floor."]}
+{"id": "ct:a206ca1-a2b8add", "verdict": "ok", "en": ["Is the cat called Ellen?", "Is the cat named Ellen?", "Is the cat's name Ellen?"]}
+{"id": "8s:0a9ad0f", "verdict": "ok", "en": ["I cooked the potatoes in the oven.", "I made the potatoes in the oven."]}
+{"id": "lb:b19187bf9-b17913453", "verdict": "ok", "en": ["They were surely in seventh grade.", "They were probably in seventh grade.", "They were surely in the seventh grade."]}
+{"id": "r1:d277ddcfa-d27fe87ea", "verdict": "ok", "en": ["An apple hits the floor.", "An apple is hitting the floor."]}
+{"id": "ct:fa3377b7-fa29a675", "verdict": "ok", "en": ["Linda makes a good salad from the fresh vegetables.", "Linda is making a good salad from the fresh vegetables.", "Linda makes a tasty salad from the fresh vegetables."]}
+{"id": "ct:f0c47b89-f03b98f0", "verdict": "reject", "reason": "needs context: 'sjuan' ambiguous (grade, flat or number seven)"}
+{"id": "ct:294d364-29361d6", "verdict": "ok", "en": ["What drives people to do what they do?"]}
+{"id": "lb:8a3ff3fe6-8a00c35ca", "verdict": "reject", "reason": "specific organisation (ARN) a learner cannot place"}
+{"id": "8s:7e9a465", "verdict": "ok", "en": ["I put the tins in the oven.", "I put the moulds in the oven.", "I put the molds in the oven."]}
+{"id": "r1:d02d6d6a-d02f7c4f", "verdict": "ok", "en": ["This is a workplace."]}
+{"id": "ct:9daadad4-9dc7c71c", "verdict": "ok", "en": ["Now it is the language itself that drives him."]}
+{"id": "lb:8a42ef453-8aaebf83e", "verdict": "ok", "en": ["You do not have to report a crime."]}
+{"id": "8s:c4d4b55", "verdict": "ok", "en": ["The company that owns the preschools tried to save money on the food."]}
+{"id": "lb:b1fbe2b4a-b1f945ccc", "verdict": "reject", "reason": "needs context: unclear 'den', colloquial dialogue"}
+{"id": "lb:2ade867d-2a4a236b", "verdict": "ok", "en": ["When she is full, she starts walking around the room.", "When she is full, she starts to walk around in the room."]}
+{"id": "lb:3255aa7e0-323fbc18f", "verdict": "ok", "en": ["He celebrated the birthday for several days.", "He celebrated his birthday for several days."]}
+{"id": "lb:8af67088b-8ae64e14d", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:b135697fb-b154b7b7d", "verdict": "ok", "en": ["Was she going to make fun of him again?", "Was she planning to make fun of him again?"]}
+{"id": "8s:f399ca0", "verdict": "reject", "reason": "needs context: unclear 'det gäller'"}
+{"id": "8s:887ad23", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:db92f3a", "verdict": "ok", "en": ["The fire started in an oven.", "The fire began in an oven."]}
+{"id": "r1:ac5e5b8b-ac595816", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "r1:d02bef72-d024405e", "verdict": "ok", "en": ["This is my workplace, after all.", "This is my workplace, you know."]}
+{"id": "8s:4c4d401", "verdict": "ok", "en": ["The association exists in many countries.", "The association is found in many countries."]}
+{"id": "ct:2c7974c2-2ca344b3", "verdict": "ok", "en": ["The party that gets the most votes gets to form a government.", "The party that receives the most votes gets to form a government."]}
+{"id": "r1:375197cf3-375b9ce47", "verdict": "ok", "en": ["Martin obeyed again."]}
+{"id": "ct:fa6c281c-fa162df6", "verdict": "ok", "en": ["It is in the oven.", "It is standing in the oven."]}
+{"id": "8s:a4de4cc", "verdict": "ok", "en": ["Now the year's first strawberries are ready.", "Now the first strawberries of the year are ready."]}
+{"id": "8s:db01ab1", "verdict": "reject", "reason": "needs context: news statement unclear on its own"}
+{"id": "8s:85d0a3b", "verdict": "ok", "en": ["It is a popular pizza in Sweden."]}
+{"id": "8s:85e97b6", "verdict": "ok", "en": ["Pizza comes from the city of Naples in Italy."]}
+{"id": "r1:353448d93-35343deeb", "verdict": "ok", "en": ["Bray started carrying drinks and glasses out into the garden.", "Bray began to carry drinks and glasses out into the garden."]}
+{"id": "8s:f9a20f1", "verdict": "ok", "en": ["Many people want to have a drink in the sun.", "Many want to have a drink in the sun."]}
+{"id": "8s:039de82", "verdict": "ok", "en": ["The food for Midsummer has become more expensive this year."]}
+{"id": "8s:7287e8e", "verdict": "ok", "en": ["In Sweden, most people want Swedish strawberries.", "In Sweden, most people want to have Swedish strawberries."]}
+{"id": "8s:8577440", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "r1:d278cdc22-d270e942d", "verdict": "ok", "en": ["She pours a little of Pete's beer into her glass.", "She is pouring a little of Pete's beer into her glass."]}
+{"id": "r1:d27e38f18-d2755c36e", "verdict": "ok", "en": ["Charles pours the last of the beer into his glass.", "Charles pours the last beer into his glass.", "Charles is pouring the last of the beer into his glass."]}
+{"id": "8s:0afc9ce", "verdict": "ok", "en": ["He celebrated by drinking milk from a bottle.", "He celebrated by drinking milk out of a bottle."]}
+{"id": "8s:881bc22", "verdict": "reject", "reason": "specific news event and organisation"}
+{"id": "8s:7eda584", "verdict": "reject", "reason": "specific person and programme a learner cannot place"}
+{"id": "8s:9648726", "verdict": "reject", "reason": "needs context: which food is unclear"}
+{"id": "8s:f38d6d3", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:29d402c-2962def", "verdict": "ok", "en": ["How is the food in the restaurant?", "How is the food at the restaurant?"]}
+{"id": "ct:a4a73da-a4fd663", "verdict": "ok", "en": ["It is dangerous to be a police officer!"]}
+{"id": "ct:2c13b67a-2c0c6cf2", "verdict": "ok", "en": ["In what way can they be dangerous?"]}
+{"id": "ct:f09dd3c1-f0beec3a", "verdict": "ok", "en": ["They live dangerously."]}
+{"id": "r1:37517f0d7-3750bc05c", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "r1:37577dac2-37502c0c5", "verdict": "reject", "reason": "needs context: statement punctuated as question"}
+{"id": "r1:4fee1b48c-4fe4703d7", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "ct:2c48b786-2cd469ed", "verdict": "reject", "reason": "coursebook instruction to the learner"}
+{"id": "ct:2ca712c9-2cb5705f", "verdict": "reject", "reason": "unsuitable content: violence"}

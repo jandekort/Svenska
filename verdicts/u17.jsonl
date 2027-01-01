@@ -304,3 +304,50 @@
 {"id": "r1:9a7f84d13-9a747c75a", "verdict": "ok", "en": ["Here you have money for the subway.", "Here is money for the subway.", "Here is money for the underground."]}
 {"id": "r1:a0e8f2991-a0e7f0104", "verdict": "ok", "en": ["There are only boys on the street.", "There are only boys in the street."]}
 {"id": "r1:bb95e6e58-bb9614aa3", "verdict": "ok", "en": ["Are you finished with the university now?", "Are you done with university now?", "Are you finished with university now?"]}
+{"id": "lb:2a916703-2a429fba", "verdict": "ok", "en": ["The man looks first at the flower and then at Berra.", "The man first looks at the flower and then at Berra.", "The uncle looks first at the flower and then at Berra."]}
+{"id": "lb:b160183bf-b1288c64c", "verdict": "ok", "en": ["We stay the night on the island.", "We are staying the night on the island.", "We sleep over on the island."]}
+{"id": "ct:f0d4c534-f0735f28", "verdict": "reject", "reason": "exercise material: sentence about a text the learner cannot see"}
+{"id": "8s:0635168", "verdict": "ok", "en": ["The museum is in Norway.", "The museum is located in Norway."]}
+{"id": "8s:963a914", "verdict": "ok", "en": ["Many accidents happen in cities.", "A lot of accidents happen in cities."]}
+{"id": "ct:1a9b4260-1a2be04d", "verdict": "reject", "reason": "exercise material: refers to an unseen text"}
+{"id": "8s:0ae31fd", "verdict": "ok", "en": ["The island is near Sweden.", "The island lies near Sweden.", "The island is close to Sweden."]}
+{"id": "8s:f38d78f", "verdict": "ok", "en": ["Accidents at factories in China are common.", "Accidents in factories in China are common."]}
+{"id": "8s:7e59fe0", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:9d971bff-9dbf072c", "verdict": "ok", "en": ["Is there anything special going on in town today?", "Is anything special going on in town today?"]}
+{"id": "8s:f3816dd", "verdict": "ok", "en": ["There will be more storms in the world.", "There are going to be more storms in the world."]}
+{"id": "ct:f0397e92-f00d9e85", "verdict": "ok", "en": ["There is an island in the middle of Vättern.", "An island lies in the middle of Vättern."]}
+{"id": "lb:8add85447-8a1463705", "verdict": "reject", "reason": "needs context: unclear 'detta'"}
+{"id": "ct:f0c41088-f0a3115a", "verdict": "ok", "en": ["What do you answer her?", "What are you answering her?", "What do you reply to her?"]}
+{"id": "r1:2df99491f-2dfcc10f7", "verdict": "ok", "en": ["Is he good enough for us?", "Will he do for us?"]}
+{"id": "8s:f9e106e", "verdict": "ok", "en": ["Nobody lives on the island.", "No one lives on the island."]}
+{"id": "lb:32107160a-32116d2c5", "verdict": "ok", "en": ["The hotel is in the town of Belek outside Antalya.", "The hotel is located in the town of Belek outside Antalya.", "The hotel is in the city of Belek outside Antalya."]}
+{"id": "r1:35363b86a-353f89aba", "verdict": "reject", "reason": "error: question without question mark"}
+{"id": "r1:c4dd124ad-c4d7f6af0", "verdict": "ok", "en": ["Now it is finished.", "Now it is done.", "It is finished now."]}
+{"id": "r1:35358ac8e-353bdd4ba", "verdict": "ok", "en": ["It is wonderful, wonderful!"]}
+{"id": "8s:f3abea4", "verdict": "ok", "en": ["He is a researcher at the university in Boston in the USA.", "He is a researcher at the university in Boston in the US."]}
+{"id": "8s:0633551", "verdict": "ok", "en": ["There are storms in several places in the USA.", "There is stormy weather in several places in the USA.", "There is bad weather in several places in the USA."]}
+{"id": "8s:0615c45", "verdict": "ok", "en": ["New Caledonia is some islands.", "New Caledonia is a few islands."]}
+{"id": "8s:f38bbd5", "verdict": "ok", "en": ["The museum is in Stockholm.", "The museum is located in Stockholm."]}
+{"id": "8s:beb62ef", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "r1:03581d838-035e1ae0c", "verdict": "ok", "en": ["I am already completely finished.", "I am already completely done.", "I am already quite finished."]}
+{"id": "lb:32ad1649f-32ccddd33", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "8s:4c73def", "verdict": "ok", "en": ["About a hundred thousand ordinary people also live in the city.", "Around a hundred thousand ordinary people also live in the city.", "There are also about a hundred thousand ordinary people living in the city."]}
+{"id": "8s:851129c", "verdict": "ok", "en": ["Venice is a special city in Italy.", "Venice is a special town in Italy."]}
+{"id": "lb:2a817734-2a471416", "verdict": "ok", "en": ["I do not want to be in this forest.", "I do not want to be in this wood."]}
+{"id": "r1:7060d8ba7-7067997cb", "verdict": "ok", "en": ["This is a small island.", "This is a little island."]}
+{"id": "r1:acb01dac2-acb58573f", "verdict": "ok", "en": ["I am very lonely in this town.", "I am very lonely in this city.", "I am very alone in this town."]}
+{"id": "ct:9d241e26-9daf07ad", "verdict": "ok", "en": ["What does this mean?"]}
+{"id": "ct:9d45490f-9de27f17", "verdict": "ok", "en": ["How does this work?", "How is this done?", "How does this happen?"]}
+{"id": "r1:4b75a182c-4b7a156b0", "verdict": "ok", "en": ["I love this woman."]}
+{"id": "r1:7073b964f-707e7009b", "verdict": "ok", "en": ["Does this never end?", "Will this never end?"]}
+{"id": "lb:8a7a3ce3b-8acb89990", "verdict": "ok", "en": ["We meet friends on an island and we swim.", "We are meeting friends on an island and we are swimming.", "We meet friends on an island and we bathe."]}
+{"id": "r1:8e88f7c14-8e8691288", "verdict": "ok", "en": ["Do you know how big the island is?", "Do you know how large the island is?"]}
+{"id": "8s:13b673c", "verdict": "ok", "en": ["The hotel is in northern Sweden.", "The hotel is located in northern Sweden.", "The hotel is in the north of Sweden."]}
+{"id": "8s:4ce06cd", "verdict": "ok", "en": ["The country has over a thousand islands.", "The country has more than a thousand islands."]}
+{"id": "r1:de05c58c1-de0c8785a", "verdict": "ok", "en": ["She is going to end up on the street!", "She will end up on the street!"]}
+{"id": "r1:ebc48ae32-ebcee7361", "verdict": "ok", "en": ["Maybe we can walk to the island.", "Perhaps we can walk to the island.", "Maybe we can go to the island."]}
+{"id": "8s:7b465fd", "verdict": "ok", "en": ["The island is called Sulawesi.", "The island's name is Sulawesi."]}
+{"id": "8s:7b84690", "verdict": "ok", "en": ["Öland is in the Baltic Sea.", "Öland lies in the Baltic Sea."]}
+{"id": "r1:749ca5ccf-7497a6e71", "verdict": "ok", "en": ["That afternoon they go to the sea together.", "That afternoon they walk to the sea together."]}
+{"id": "8s:beba777", "verdict": "ok", "en": ["The island of Cyprus is in the Mediterranean.", "The island of Cyprus is in the Mediterranean Sea.", "The island of Cyprus lies in the Mediterranean."]}
+{"id": "r1:4e0d18098-4e02a7579", "verdict": "ok", "en": ["What kind of people are there inside the hotel?", "What sort of people are in the hotel?", "What kind of people are in the hotel?"]}

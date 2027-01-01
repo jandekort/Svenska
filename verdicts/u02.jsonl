@@ -269,3 +269,18 @@
 {"id": "8s:038737a", "verdict": "reject", "reason": "error in the Swedish: name fused with the sentence"}
 {"id": "r1:749c6b55d-749c8c56b", "verdict": "ok", "en": ["What do I know?"]}
 {"id": "ct:9d5467d5-9de950c6", "verdict": "ok", "en": ["We do not do that.", "We are not doing that."]}
+{"id": "8s:7e326ab", "verdict": "ok", "en": ["Yemen is a country in the Middle East."]}
+{"id": "ct:4c501c04-4c6efbb7", "verdict": "reject", "reason": "needs context: religious assertion from a text, not a neutral textbook sentence"}
+{"id": "r1:0e9e68421-0e9e78547", "verdict": "ok", "en": ["Is it not so?", "Is that not so?", "Is it not like that?"]}
+{"id": "ct:9da10469-9d1cf0c0", "verdict": "reject", "reason": "exercise material: question about a person in a text the learner cannot see"}
+{"id": "ct:a2307e2-a2d8017", "verdict": "ok", "en": ["He drives.", "He is driving."]}
+{"id": "r1:7e43d9fbb-7e4d7d1f9", "verdict": "ok", "en": ["She does not want to."]}
+{"id": "8s:03a15c5", "verdict": "ok", "en": ["Poland is in NATO.", "Poland is a member of NATO."]}
+{"id": "r1:7e452217b-7e4161cac", "verdict": "ok", "en": ["It is us.", "It is we."]}
+{"id": "ct:a2a3c5d-a2d7fb8", "verdict": "ok", "en": ["I am not done.", "I am not finished.", "I am not ready."]}
+{"id": "r1:7e4663e1a-7e428cd49", "verdict": "reject", "reason": "needs context: answer to an unseen question, unclear 'det'"}
+{"id": "r1:7e4ac5999-7e4472912", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:f04ad9f6-f04dd6ee", "verdict": "ok", "en": ["I am waiting for Cecilia.", "I wait for Cecilia."]}
+{"id": "r1:7e4c9b2bf-7e4e5e93d", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:f08cca58-f0475e59", "verdict": "reject", "reason": "exercise material: incomplete sentence with a gap"}
+{"id": "r1:8d9e88c7a-8d94fcb8a", "verdict": "reject", "reason": "Swedish error or dialect spelling: Höss"}

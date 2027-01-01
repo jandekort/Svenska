@@ -383,3 +383,115 @@
 {"id": "ct:1afae77e-1ab07466", "verdict": "ok", "en": ["Sometimes I go to the library and read newspapers.", "I sometimes go to the library and read newspapers."]}
 {"id": "r1:7dc84a5ce-7dccfca92", "verdict": "reject", "reason": "colloquial spelling: såna; needs context"}
 {"id": "ct:9d384e78-9dd86da1", "verdict": "reject", "reason": "exercise material: instruction about alternatives"}
+{"id": "lb:32a9a2f02-32090df09", "verdict": "ok", "en": ["A hundred thousand people demonstrated against Burma's leaders.", "One hundred thousand people demonstrated against Burma's leaders.", "A hundred thousand people demonstrated against the leaders of Burma."]}
+{"id": "ct:2cb60e7f-2c4b2bea", "verdict": "ok", "en": ["He had dreamed of exactly such a car!", "He had dreamed of exactly that kind of car!", "He had dreamt of exactly such a car!"]}
+{"id": "lb:32370f393-321d73f64", "verdict": "reject", "reason": "needs context: unclear 'dit' and 'bråket'"}
+{"id": "r1:3755fe76f-3758d1825", "verdict": "reject", "reason": "not to imitate: dated punctuation, omitted 'hade', question mark on indirect question"}
+{"id": "r1:01d85460a-01de08a40", "verdict": "ok", "en": ["Man will never settle down.", "Humans will never settle down.", "Mankind will never settle down."]}
+{"id": "lb:32e930f7a-3277e5a20", "verdict": "ok", "en": ["In the last few weeks, thousands of people have demonstrated.", "In recent weeks, thousands of people have demonstrated.", "In the last few weeks, thousands of people have been demonstrating."]}
+{"id": "lb:b19cf9870-b14c254f6", "verdict": "ok", "en": ["Felix felt that Ditte was serious.", "Felix felt that Ditte meant it seriously."]}
+{"id": "ct:1ad46da4-1a898edb", "verdict": "reject", "reason": "exercise material: instruction for a classroom activity"}
+{"id": "8s:becd9eb", "verdict": "reject", "reason": "violent content and a specific news event"}
+{"id": "r1:42d28d83b-42db9bada", "verdict": "ok", "en": ["He meant every word seriously.", "He seriously meant every word."]}
+{"id": "ct:fa727752-faad4cce", "verdict": "ok", "en": ["Linda wants to know what he dreams.", "Linda wants to know what he is dreaming."]}
+{"id": "ct:fa90306f-fa4932a0", "verdict": "ok", "en": ["Linda asks if he is dreaming.", "Linda asks whether he is dreaming.", "Linda asks if he dreams."]}
+{"id": "r1:0357058ba-0356ba8f6", "verdict": "ok", "en": ["People only listen to news to feel calmed.", "People only listen to news to feel reassured.", "People only listen to news in order to feel calmed."]}
+{"id": "ct:2cef80c5-2caf22e0", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "r1:49caf0c76-49c4edf85", "verdict": "ok", "en": ["I thought Mandy would explode again.", "I thought that Mandy would explode again.", "I thought Mandy was going to explode again."]}
+{"id": "8s:4c47d7c", "verdict": "ok", "en": ["The refugees' boats are often very bad and many sink.", "The refugees' boats are often very poor and many sink."]}
+{"id": "8s:4c8bf26", "verdict": "ok", "en": ["There has often been trouble between them.", "There have often been fights between them."]}
+{"id": "8s:ccf77be", "verdict": "reject", "reason": "unsuitable content: political, about Nazi demonstrations"}
+{"id": "8s:f316a64", "verdict": "ok", "en": ["Most often there is not trouble between the parties but discussions.", "Usually there is not trouble between the parties but discussions.", "Most often there are not fights between the parties but discussions."]}
+{"id": "8s:46660dd", "verdict": "reject", "reason": "needs context: refers to a specific trial in a news story"}
+{"id": "8s:16ddef8", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:8d9df3cc2-8d93eea2c", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "r1:ddcfbb1c5-ddcbdab77", "verdict": "reject", "reason": "needs context: unclear 'de' and 'dem'"}
+{"id": "r1:4b7960dc8-4b766cc71", "verdict": "ok", "en": ["Bibi does things you or I would never dream of.", "Bibi does things that you or I would never dream of."]}
+{"id": "r1:ddcc8d2fe-ddc2042e9", "verdict": "ok", "en": ["I would never dream of saying that to her.", "I would never dream of saying it to her.", "I would never dream of telling her that."]}
+{"id": "8s:c499f98", "verdict": "ok", "en": ["It sometimes happens that there is trouble between older people.", "It sometimes happens that there are fights between older people.", "Sometimes it happens that there is trouble between older people."]}
+{"id": "8s:beadab8", "verdict": "ok", "en": ["Sometimes there is trouble between young people.", "Sometimes there are fights between young people."]}
+{"id": "8s:0395e65", "verdict": "ok", "en": ["Sometimes there has been trouble when the king has said something.", "Sometimes there have been rows when the king has said something."]}
+{"id": "8s:7b80d3d", "verdict": "ok", "en": ["Sometimes there has been trouble when the king has said something strange.", "Sometimes there has been trouble when the king has said something odd.", "Sometimes there have been rows when the king has said something strange."]}
+{"id": "lb:322a0bfba-326eb8b1f", "verdict": "ok", "en": ["In the last few days, people have demonstrated against the king.", "In recent days, people have demonstrated against the king.", "In the last few days, people have been demonstrating against the king."]}
+{"id": "lb:322be73a8-32056a133", "verdict": "reject", "reason": "specific news event: 'på torsdagen' needs context"}
+{"id": "lb:328b981bf-32b59d65d", "verdict": "ok", "en": ["Outside the trial, people have gathered to demonstrate.", "People have gathered outside the trial to demonstrate."]}
+{"id": "8s:7e3e453", "verdict": "ok", "en": ["Many people are out demonstrating.", "A lot of people are out demonstrating."]}
+{"id": "8s:88a747a", "verdict": "ok", "en": ["Lots of women are demonstrating in the streets.", "Lots of women demonstrate in the streets.", "Masses of women are demonstrating in the streets."]}
+{"id": "lb:10819f6d-1034544f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a85bc47-2a8add06", "verdict": "ok", "en": ["Tomorrow he takes the flight home.", "Tomorrow he is taking the flight home.", "Tomorrow he takes the plane home."]}
+{"id": "ct:9d738b7d-9da98ada", "verdict": "reject", "reason": "sentence about words"}
+{"id": "8s:03a5696", "verdict": "ok", "en": ["Sweden's women have played the European Championship in basketball.", "Sweden's ladies have played the European Championship in basketball."]}
+{"id": "8s:0a49168", "verdict": "ok", "en": ["The country's leaders have ignored the people.", "The country's leader has ignored the people."]}
+{"id": "8s:0644e42", "verdict": "ok", "en": ["Two cars collided with a truck.", "Two cars crashed into a truck.", "Two cars collided with a lorry."]}
+{"id": "lb:32f2b2bf7-328a43a55", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:0ac1cab", "verdict": "ok", "en": ["It is Ukraine's sixth largest city.", "It is Ukraine's sixth biggest city."]}
+{"id": "ct:2985f11-2980763", "verdict": "ok", "en": ["Now I am saving for a bicycle for my oldest grandchild.", "Now I am saving for a bike for my eldest grandchild.", "Now I save for a bicycle for my oldest grandchild."]}
+{"id": "ct:f01ece8d-f0136cdf", "verdict": "ok", "en": ["The flower is in the corner.", "The flower stands in the corner.", "The flower is standing in the corner."]}
+{"id": "ct:2c1dd812-2c628b53", "verdict": "ok", "en": ["Emma has a boyfriend in the USA.", "Emma has a boyfriend in the US."]}
+{"id": "8s:467dd0a", "verdict": "ok", "en": ["Solna's women are Swedish champions in basketball.", "Solna's ladies are Swedish champions in basketball."]}
+{"id": "8s:1383d49", "verdict": "ok", "en": ["It lives deep down in the sea.", "It lives deep down in the ocean."]}
+{"id": "ct:9d8b9c99-9dbf8ef8", "verdict": "reject", "reason": "exercise material: answer alternative with list letter"}
+{"id": "8s:0688504", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:137d338", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:32b8dc018-3234c4428", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:dd0de0cbc-dd06063ee", "verdict": "ok", "en": ["What do people demand in order to be happy?", "What do people require in order to become happy?", "What do the people demand in order to be happy?"]}
+{"id": "lb:32abd57b7-32e5be341", "verdict": "ok", "en": ["The Swedish women came in sixth place.", "The Swedish ladies came in sixth place.", "The Swedish women came sixth."]}
+{"id": "r1:077724ef6-077f7dd3c", "verdict": "ok", "en": ["She stands in a corner the whole time.", "She is standing in a corner the whole time.", "She stands in a corner all the time."]}
+{"id": "r1:bb969cd7e-bb99024c5", "verdict": "ok", "en": ["He had three police officers with him.", "He had three police officers in his company.", "He had three policemen with him."]}
+{"id": "lb:32d8c1041-3241bdcd8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a6ecce", "verdict": "ok", "en": ["There are many rivers in Bangladesh."]}
+{"id": "lb:320f22f45-32cded830", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:7baaf07", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b15e55ead-b1cad379c", "verdict": "ok", "en": ["You talked a lot down in the village."]}
+{"id": "r1:1504c796b-150436012", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1ca195d9-b1125b69e", "verdict": "ok", "en": ["We do not care what people think.", "We ignore what people think."]}
+{"id": "lb:32c2ca751-32e66b8fa", "verdict": "ok", "en": ["Chelsea is one of the best clubs in the world."]}
+{"id": "8s:c40d097", "verdict": "ok", "en": ["They demand that the country's government resign.", "They demand that the country's government quit.", "They are demanding that the country's government resign."]}
+{"id": "lb:32474780a-32a189493", "verdict": "ok", "en": ["On the sixth of October Sweden meets Spain.", "On the sixth of October Sweden plays Spain.", "On October sixth Sweden meets Spain."]}
+{"id": "ct:1ae91795-1a7c4408", "verdict": "ok", "en": ["My grandchild is also called Oscar!", "My grandchild is also named Oscar!", "My grandchild's name is also Oscar!"]}
+{"id": "lb:2a3891cf-2aef4f42", "verdict": "ok", "en": ["Alva sits down in the other corner.", "Alva is sitting down in the other corner.", "Alva sits down in the second corner."]}
+{"id": "lb:b1498a1c9-b1c3873b9", "verdict": "ok", "en": ["Do you want company tonight?", "Do you want to have company tonight?"]}
+{"id": "8s:88be882", "verdict": "ok", "en": ["People in the Turkish city of Akcakale are worried.", "People in the Turkish town of Akcakale are worried."]}
+{"id": "8s:cc03f4e", "verdict": "ok", "en": ["Now the women's European Championship in basketball has begun.", "Now the women's European Championship in basketball has started."]}
+{"id": "lb:32cb448d8-320e0e3b5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96b4db4", "verdict": "ok", "en": ["The posters are in many cities.", "The posters are in many towns."]}
+{"id": "lb:323ff27b9-3234283e0", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:4639f2b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:4e064e1a2-4e0ad29bb", "verdict": "reject", "reason": "not something to imitate: colloquial, unclear"}
+{"id": "lb:322fd99c1-32c7ab3b6", "verdict": "reject", "reason": "specific person"}
+{"id": "lb:323359e85-32aeefa4f", "verdict": "ok", "en": ["Many have demanded that he resign as the country's leader.", "Many have demanded that he quit as the country's leader.", "Many people have demanded that he resign as the country's leader."]}
+{"id": "r1:0e968bc6c-0e941d012", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:61f726be4-61f90fdc3", "verdict": "ok", "en": ["He parked the bicycle and locked it.", "He parked the bike and locked it.", "He parked the bicycle and locked up."]}
+{"id": "r1:2df860123-2dfca6d3f", "verdict": "ok", "en": ["They sat down in the darkest corner."]}
+{"id": "8s:13f808e", "verdict": "ok", "en": ["People write mean things on their pages.", "People are writing mean things on their pages.", "People write nasty things on their pages."]}
+{"id": "lb:8af5dca4f-8ab89b147", "verdict": "ok", "en": ["The number is valid in Sweden and abroad.", "The number applies in Sweden and abroad."]}
+{"id": "r1:ebc14fcec-ebc907867", "verdict": "ok", "en": ["A part of the right cheek suddenly felt cold.", "A bit of the right cheek suddenly felt cold."]}
+{"id": "8s:138deb3", "verdict": "ok", "en": ["They want to bathe in the river Ganges.", "They want to swim in the river Ganges."]}
+{"id": "8s:0a31e04", "verdict": "ok", "en": ["Norrköping are Swedish champions in basketball for men.", "Norrköping is the Swedish champion in basketball for men.", "Norrköping are Swedish champions in men's basketball."]}
+{"id": "r1:4b7d75851-4b7503fb6", "verdict": "reject", "reason": "colloquial spelling (sånt), fragment"}
+{"id": "lb:32838010a-32cf8c832", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:4c6b42c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:ab8b2461-ab8d4810", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f028199", "verdict": "reject", "reason": "Swedish error: incomplete sentence"}
+{"id": "8s:163cb59", "verdict": "ok", "en": ["Sweden is the sixth best country in the Olympics.", "Sweden is the sixth best country at the Olympics."]}
+{"id": "ct:d09e037-d02c2c8", "verdict": "ok", "en": ["They love their grandchildren."]}
+{"id": "r1:ae8bf8234-ae80b038d", "verdict": "ok", "en": ["There is water in the river and the weather is warmer now."]}
+{"id": "lb:32a507081-32edb5877", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:4ce82cc", "verdict": "ok", "en": ["Many in Sweden often travel to other countries by plane.", "Many people in Sweden often travel to other countries by plane.", "Many in Sweden often travel to other countries by air."]}
+{"id": "r1:5e357efba-5e355f284", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ae81f69f6-ae884ca2f", "verdict": "ok", "en": ["Felix usually always has fun in mum's company.", "Felix always has fun in mum's company.", "Felix usually always has fun in mom's company."]}
+{"id": "8s:cc88586", "verdict": "ok", "en": ["Bicycles and cars must always drive on the right side.", "Bicycles and cars should always drive on the right side.", "Bikes and cars must always go on the right side."]}
+{"id": "ct:fadfc2ed-fa832757", "verdict": "ok", "en": ["The girl always comes too late to school.", "The girl is always late for school.", "The girl always arrives late to school."]}
+{"id": "r1:0e9c30c4d-0e95e8b03", "verdict": "ok", "en": ["He was never sad and down like me.", "He was never sad and down like I was."]}
+{"id": "r1:832ab1acc-832d7f2cf", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e94fb082-0e94493bf", "verdict": "ok", "en": ["They would never want to be my friends.", "They would never want to become my friends."]}
+{"id": "r1:ae8a1c0f9-ae8cb2e66", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "8s:969b2df", "verdict": "reject", "reason": "specific organisation, needs context"}
+{"id": "ct:292d8db-293742e", "verdict": "ok", "en": ["Viveca takes her bicycle and we go there together.", "Viveca takes her bike and we go there together.", "Viveca is taking her bicycle and we are going there together."]}
+{"id": "8s:3ea2bcd", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:a45944a-a4c7495", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:61f991509-61f5b2da9", "verdict": "ok", "en": ["He parked the bicycle, locked it and went up.", "He parked the bike, locked it and went up.", "He parked the bicycle, locked up and went up."]}
+{"id": "r1:7dcdb70b7-7dcd419bf", "verdict": "ok", "en": ["She had a young man with her.", "She had a young man in her company."]}
+{"id": "8s:4782f89", "verdict": "ok", "en": ["The water is still rising in several rivers.", "The water still rises in several rivers."]}
+{"id": "r1:83976fd81-839096a88", "verdict": "ok", "en": ["There he parked the car and stopped the engine.", "He parked the car there and stopped the engine."]}
+{"id": "8s:4c70243", "verdict": "reject", "reason": "unsuitable: violent"}

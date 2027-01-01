@@ -14,13 +14,13 @@ from . import common
 
 TOKEN = re.compile(r"^\s*<(?:w|token)\s(.*?)>([^<]*)</(?:w|token)>")
 SENT_ID = re.compile(r'<sentence[^>]*\sid="([^"]+)"')
-ATTR = {a: re.compile(r'\b' + a + r'="([^"]*)"') for a in ("pos", "msd", "lex", "_tail", "compwf")}
+ATTR = {a: re.compile(r'\b' + a + r'="([^"]*)"') for a in ("pos", "msd", "lex", "_tail", "complemgram")}
 PUNCT = ("MAD", "MID", "PAD")
 PERSONAL = {"jag", "du", "han", "hon", "vi", "ni", "de", "den"}
 # The corpora give no dictionary entry to some of the commonest words (the relative pronoun
 # som, många, varje, vilken). A word of one of these classes without an entry is kept under
 # its own written form; nouns, verbs and participles without an entry still drop the sentence.
-NO_ENTRY_OK = {"HP", "HD", "HA", "HS", "DT", "PN", "PS", "SN", "KN", "PP", "PL", "IE", "IN", "AB", "JJ"}
+NO_ENTRY_OK = {"HP", "HD", "HA", "HS", "DT", "PN", "PS", "SN", "KN", "PP", "PL", "IE", "IN", "AB", "JJ", "RO"}
 SENTENCE_ADVERBS = {"inte", "aldrig", "alltid", "ofta", "bara", "också", "kanske", "gärna", "redan", "sällan", "ännu", "nog"}
 CLAUSE_OPENERS = {"SN", "HP", "HA", "HD"}
 ENTITIES = (("&amp;", "&"), ("&lt;", "<"), ("&gt;", ">"), ("&quot;", '"'), ("&apos;", "'"))
@@ -38,6 +38,18 @@ def verb_classes():
     classes = {lemma: v.most_common(1)[0][0] for lemma, v in votes.items()}
     classes.update(common.settings()["verb_class_override"])
     return classes
+
+
+def is_compound(lex, splits):
+    """The corpus proposes a split for almost every word (skolan as sko+lan). A word counts
+    as a compound when its dictionary form has at least eight letters and ends with the last
+    part of the most probable split, and all parts are nouns, verbs or adjectives of at
+    least four letters: arbetskamrat = arbete + kamrat. Roughly one in six is still not a
+    compound (undervisning)."""
+    lemma = lex.strip("|").split("|")[0].split("..")[0]
+    parts = [x.split("..") for x in splits.strip("|").split("|")[0].split(":")[0].split("+")]
+    return (len(parts) >= 2 and len(lemma) >= 8 and lemma.endswith(parts[-1][0])
+            and all(len(x) == 2 and len(x[0]) >= 4 and x[1][:2] in ("nn", "vb", "av") for x in parts))
 
 
 def finite(tok):
@@ -153,7 +165,7 @@ def sentences(path):
                         text = text.replace(old, new)
                     g = {k: (r.search(a).group(1) if r.search(a) else None) for k, r in ATTR.items()}
                     toks.append((text, g["pos"] or "", g["msd"] or "", g["lex"] or "", g["_tail"],
-                                 bool((g["compwf"] or "").strip("|"))))
+                                 is_compound(g["lex"] or "", g["complemgram"] or "")))
 
 
 def rebuild_text(toks):

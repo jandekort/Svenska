@@ -329,3 +329,56 @@
 {"id": "r1:a0ec06a18-a0efe61e0", "verdict": "ok", "en": ["Others repaint their houses.", "Others are repainting their houses."]}
 {"id": "8s:85a9b6f", "verdict": "ok", "en": ["They help others with computers.", "They are helping others with computers.", "They help other people with computers."]}
 {"id": "ct:fa292f4e-fa110766", "verdict": "ok", "en": ["He does not read any newspapers.", "He reads no newspapers.", "He is not reading any newspapers."]}
+{"id": "lb:10121a1d-101682f8", "verdict": "ok", "en": ["I open it in the car.", "I am opening it in the car.", "I will open it in the car."]}
+{"id": "ct:1a3b8379-1a97347c", "verdict": "ok", "en": ["She is on the phone.", "She is sitting on the phone."]}
+{"id": "lb:2a2e4f7a-2afa2960", "verdict": "ok", "en": ["But I am on the phone.", "Though I am on the phone."]}
+{"id": "ct:1a3e1748-1a2c3469", "verdict": "ok", "en": ["They are looking in the newspaper.", "They look in the newspaper."]}
+{"id": "8s:db16e07", "verdict": "reject", "reason": "needs context: unclear 'de', news fragment"}
+{"id": "r1:7490b99a2-749735691", "verdict": "ok", "en": ["We go to bed.", "We are going to bed."]}
+{"id": "lb:b1bfdd8f1-b18e8c2b7", "verdict": "ok", "en": ["We will surely be in the newspaper too.", "We will probably be in the newspaper too.", "We will surely be in the paper as well."]}
+{"id": "lb:32ac952fb-32bfbddc8", "verdict": "ok", "en": ["The trial begins soon.", "The trial starts soon.", "Soon the trial begins."]}
+{"id": "8s:06ff665", "verdict": "reject", "reason": "needs context: misleading without the news text (riksdag in Washington)"}
+{"id": "8s:064d245", "verdict": "ok", "en": ["Anna Beck competes in cycling."]}
+{"id": "8s:c4df229", "verdict": "reject", "reason": "error: garbled sentence"}
+{"id": "8s:3e92e9d", "verdict": "reject", "reason": "specific news person"}
+{"id": "ct:d0698f1-d058c11", "verdict": "reject", "reason": "needs context: odd on its own"}
+{"id": "r1:749980ad4-7498b83a0", "verdict": "ok", "en": ["My bed is big.", "My bed is large."]}
+{"id": "lb:32ad227ef-3257c7612", "verdict": "ok", "en": ["Now they are waiting for trial.", "Now they wait for trial.", "Now they are waiting for a trial."]}
+{"id": "8s:039ecce", "verdict": "ok", "en": ["The parliament's building is in the middle of Stockholm.", "The parliament building is in the middle of Stockholm.", "The parliament's building lies in the middle of Stockholm."]}
+{"id": "8s:f001e70", "verdict": "ok", "en": ["There are vacant apartments in many municipalities.", "There are available apartments in many municipalities.", "There are vacant flats in many municipalities."]}
+{"id": "8s:cc07fe9", "verdict": "ok", "en": ["In the autumn we move the clock back one hour.", "In the fall we move the clock back one hour.", "In the autumn we move the clock back an hour."]}
+{"id": "r1:7e4d0ae9f-7e4daf410", "verdict": "ok", "en": ["He is lying on the bed.", "He lies on the bed."]}
+{"id": "8s:0ace231", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:b10528e13-b1c6f44f5", "verdict": "ok", "en": ["You do not have a chance.", "You do not stand a chance."]}
+{"id": "lb:8a22c06ca-8afbec43c", "verdict": "ok", "en": ["Who decides in the municipality?"]}
+{"id": "8s:dba9384", "verdict": "ok", "en": ["They get to move into a house together.", "They are allowed to move into a house together.", "They may move into a house together."]}
+{"id": "lb:2a8b02a9-2a5f5022", "verdict": "reject", "reason": "needs context: 'kommer i dörren' has no clear translation on its own"}
+{"id": "lb:32e7e7a1d-32a7b8c1c", "verdict": "ok", "en": ["The trial begins in a few weeks.", "The trial starts in a few weeks.", "In a few weeks the trial begins."]}
+{"id": "lb:323c342a4-3224542ee", "verdict": "reject", "reason": "specific news person and organisation"}
+{"id": "lb:8a4b0d435-8a9981df3", "verdict": "ok", "en": ["It is very different.", "It varies a lot."]}
+{"id": "lb:b17e367ca-b1b094b15", "verdict": "ok", "en": ["Is it really you?", "Is that really you?"]}
+{"id": "lb:1064031b-109c4eb5", "verdict": "ok", "en": ["He walks to his bicycle.", "He goes to his bicycle.", "He walks to his bike."]}
+{"id": "8s:06aa5e4", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "r1:1395be374-139ada269", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "lb:32b68671f-32811d9ef", "verdict": "reject", "reason": "error: misspelling 'lraks'"}
+{"id": "r1:69440b0f4-694e83afe", "verdict": "ok", "en": ["She has to stay in bed.", "She must stay in bed.", "She has to lie in bed."]}
+{"id": "lb:b175b77f0-b1b1eebcf", "verdict": "ok", "en": ["You can sleep in Jonathan's room.", "You may sleep in Jonathan's room.", "You get to sleep in Jonathan's room."]}
+{"id": "r1:7c366cbc-7c3a74f4", "verdict": "ok", "en": ["There are telephones, after all.", "There are telephones, you know."]}
+{"id": "ct:a22e05b-a249747", "verdict": "ok", "en": ["She is talking on the phone.", "She talks on the phone.", "She is speaking on the phone."]}
+{"id": "r1:8d9d2c7d3-8d9e5260b", "verdict": "ok", "en": ["He lives in an apartment.", "He lives in a flat."]}
+{"id": "r1:8e8e2dde0-8e8b05a75", "verdict": "ok", "en": ["I am waiting on the phone.", "I will wait on the phone.", "I will hold."]}
+{"id": "8s:061a35c", "verdict": "ok", "en": ["There are several apartments in the house.", "In the house there are several apartments.", "There are several flats in the building."]}
+{"id": "ct:a283e09-a2760f0", "verdict": "ok", "en": ["He is talking on the phone.", "He talks on the phone.", "He is speaking on the phone."]}
+{"id": "8s:068ac33", "verdict": "ok", "en": ["There are many apartments in the house.", "In the house there are many apartments.", "There are many flats in the building."]}
+{"id": "lb:2a99d2ab-2a120e1e", "verdict": "ok", "en": ["Love stays in bed.", "Love is staying in bed.", "Love remains in bed."]}
+{"id": "r1:d276a37f7-d27f5970b", "verdict": "ok", "en": ["He looks at the telephone.", "He is looking at the telephone.", "He looks at the phone."]}
+{"id": "ct:a2ffd19-a2082f7", "verdict": "ok", "en": ["Jonas is talking on the phone.", "Jonas talks on the phone.", "Jonas is speaking on the phone."]}
+{"id": "r1:d279192c3-d273a5ab4", "verdict": "ok", "en": ["He is standing in front of the door.", "He stands in front of the door."]}
+{"id": "r1:d27e9d3ae-d27c757f4", "verdict": "ok", "en": ["Sam is sitting on the bed.", "Sam sits on the bed."]}
+{"id": "lb:b1cd19e44-b15d35dc1", "verdict": "ok", "en": ["Now we are going to bed!", "Now we go to bed!", "Let us go to bed now!"]}
+{"id": "r1:0775cd703-0778f040f", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:4b76a1c8f-4b75a74c2", "verdict": "ok", "en": ["Edi, you have to go to bed.", "Edi, you must go to bed."]}
+{"id": "lb:2a31371a-2acf4f2f", "verdict": "ok", "en": ["People are standing in windows and screaming.", "People stand in windows and scream.", "People are standing in windows and shouting."]}
+{"id": "8s:9669225", "verdict": "ok", "en": ["It is in my window.", "It stands in my window.", "It is standing in my window."]}
+{"id": "8s:96e7d70", "verdict": "ok", "en": ["Their parents tell the same thing.", "Their parents say the same thing."]}
+{"id": "lb:2aca1d9d-2a5ad47d", "verdict": "ok", "en": ["Inez goes into her room.", "Inez walks into her room.", "Inez is going into her room."]}

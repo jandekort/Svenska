@@ -324,3 +324,76 @@
 {"id": "r1:e1cb59340-e1c1f4848", "verdict": "ok", "en": ["I intend to do you a favor.", "I am going to do you a favor.", "I am planning to do you a favor."]}
 {"id": "r1:7e4e0624d-7e46553e1", "verdict": "ok", "en": ["This is politics, after all.", "This is politics, you know."]}
 {"id": "r1:6e55545a9-6e5980cfb", "verdict": "ok", "en": ["We all need food.", "All of us need food."]}
+{"id": "r1:56c28afc4-56cfb7c6f", "verdict": "ok", "en": ["It should be the other way around!", "It ought to be the other way around!", "It should be the opposite!"]}
+{"id": "r1:01d3411c9-01dd77284", "verdict": "ok", "en": ["Now he returned home.", "Now he went back home."]}
+{"id": "r1:14967c726-14946bc56", "verdict": "reject", "reason": "fragment without subject, needs context"}
+{"id": "r1:61f3425c6-61f10fd2f", "verdict": "ok", "en": ["He was not sleepy, on the contrary.", "He was not sleepy, quite the opposite."]}
+{"id": "r1:01da1310f-01dec9664", "verdict": "ok", "en": ["He was among friends again.", "He was again among friends."]}
+{"id": "8s:169b713", "verdict": "ok", "en": ["On Thursday he ran away from home."]}
+{"id": "8s:4c1584f", "verdict": "ok", "en": ["All parties except two answered.", "All parties except two replied.", "All the parties except two answered."]}
+{"id": "r1:6e5062cb2-6e5c7dc8b", "verdict": "ok", "en": ["She looked at him again.", "She again looked at him."]}
+{"id": "8s:16db74a", "verdict": "reject", "reason": "specific news person and event"}
+{"id": "8s:7216d2e", "verdict": "ok", "en": ["All were girls except one.", "All of them were girls except one.", "Everyone was a girl except one."]}
+{"id": "r1:9a7371420-9a7f882a0", "verdict": "ok", "en": ["The waiter obeyed a little sourly.", "The waiter obeyed a bit sourly."]}
+{"id": "ct:f01e22d9-f01e3d00", "verdict": "ok", "en": ["Lina is looking for something.", "Lina looks for something."]}
+{"id": "r1:ac510a06-ac5bff9b", "verdict": "ok", "en": ["She may keep the boots on.", "She gets to keep the boots on.", "She is allowed to keep the boots on."]}
+{"id": "r1:ebcccf71a-ebca68599", "verdict": "ok", "en": ["Again he thought about the course.", "He thought about the course again.", "Again he thought of the course."]}
+{"id": "r1:694a26930-694869232", "verdict": "ok", "en": ["Everyone got sick except Josefina.", "Everyone became ill except Josefina.", "All got sick except Josefina."]}
+{"id": "r1:375bffab4-375a41d1b", "verdict": "ok", "en": ["She wiped her face on the dress.", "She dried her face on the dress.", "She wiped her face on her dress."]}
+{"id": "r1:d27666624-d27978f10", "verdict": "ok", "en": ["The black boots are back."]}
+{"id": "r1:d392ff489-d39f2f912", "verdict": "ok", "en": ["Harry's voice was stern now.", "Harry's voice was strict now.", "Harry's voice was severe now."]}
+{"id": "r1:fbcce8607-fbca9af3c", "verdict": "ok", "en": ["He shook his head again.", "He again shook his head."]}
+{"id": "r1:7dcacf37f-7dca89df3", "verdict": "ok", "en": ["I did not run away, you see.", "I did not run away, you understand."]}
+{"id": "r1:c4df8f2f9-c4deffb73", "verdict": "ok", "en": ["Everyone watched except Fanny.", "Everyone looked on except Fanny.", "All watched except Fanny."]}
+{"id": "8s:859114e", "verdict": "ok", "en": ["A lot of water is still left.", "Much water is still left.", "A lot of water still remains."]}
+{"id": "r1:707f0cc04-707fcf001", "verdict": "ok", "en": ["Where is my water?"]}
+{"id": "r1:56cc26429-56ce15c15", "verdict": "ok", "en": ["Georg turned forty today."]}
+{"id": "lb:10f002a5-101b1242", "verdict": "ok", "en": ["It went quiet on the phone.", "It went silent on the phone.", "The line went quiet."]}
+{"id": "8s:039d33b", "verdict": "ok", "en": ["They brought food and water to the prison.", "They took food and water to the prison."]}
+{"id": "ct:d084839-d04c837", "verdict": "ok", "en": ["Daniel thinks that it is quiet in the mountains.", "Daniel thinks it is quiet in the mountains."]}
+{"id": "ct:4c9fc4fd-4cf67c30", "verdict": "ok", "en": ["There was peace in the country."]}
+{"id": "8s:3e4d51c", "verdict": "ok", "en": ["Unemployment is high in Sweden.", "The unemployment is high in Sweden."]}
+{"id": "8s:0623435", "verdict": "ok", "en": ["They can end up in prison.", "They can end up in jail.", "They may end up in prison."]}
+{"id": "r1:69487c260-69489fc85", "verdict": "ok", "en": ["He pointed at an advertisement.", "He pointed at an ad.", "He pointed to an advertisement."]}
+{"id": "8s:7eabe52", "verdict": "ok", "en": ["There is a lot of sugar in soda.", "There is a lot of sugar in soft drinks.", "There is much sugar in soda."]}
+{"id": "8s:9665e2b", "verdict": "ok", "en": ["Sometimes accidents happen in the mountains.", "Accidents sometimes happen in the mountains."]}
+{"id": "8s:9696a5a", "verdict": "ok", "en": ["Cars, trucks and motorcycles ended up in the water.", "Cars, lorries and motorcycles ended up in the water."]}
+{"id": "lb:324fe7296-320e4584c", "verdict": "ok", "en": ["It is the fifth year with such high unemployment.", "This is the fifth year with such high unemployment."]}
+{"id": "8s:06453fa", "verdict": "ok", "en": ["There is a prison in the town.", "There is a prison in the city.", "In the town there is a prison."]}
+{"id": "r1:139755498-1399162ca", "verdict": "ok", "en": ["I am wet enough anyway.", "I am wet enough as it is."]}
+{"id": "r1:5e3470958-5e3ab1c90", "verdict": "ok", "en": ["It got a little lighter.", "It became a little lighter.", "It got a bit brighter."]}
+{"id": "r1:a0e159403-a0e5aeef1", "verdict": "ok", "en": ["I was eighteen years old then.", "I was then eighteen years old.", "I was eighteen then."]}
+{"id": "r1:7c3a9014-7c370c2b", "verdict": "ok", "en": ["I have to talk to her.", "I will have to talk to her.", "I get to talk to her."]}
+{"id": "ct:f04a1ec9-f0ff22d0", "verdict": "ok", "en": ["There is no price in the advertisement.", "There is no price in the ad."]}
+{"id": "ct:fa4de699-fab4629d", "verdict": "ok", "en": ["Hassan is standing by the stove with a cup of coffee in his hand.", "Hassan stands by the stove with a cup of coffee in his hand."]}
+{"id": "r1:4b270f5e3-4b231b903", "verdict": "reject", "reason": "odd literary comparison, not to imitate"}
+{"id": "r1:502f156e5-502b31638", "verdict": "reject", "reason": "colloquial spelling (la, sen)"}
+{"id": "8s:065b3ad", "verdict": "ok", "en": ["He got one year in prison.", "He received one year in prison.", "He got a year in prison."]}
+{"id": "ct:1aa8dff7-1a8271c7", "verdict": "ok", "en": ["Here in Umeå many young people are vegetarians."]}
+{"id": "8s:068a2b8", "verdict": "ok", "en": ["Many people hike in the mountains.", "Many hike in the mountains.", "Many people are hiking in the mountains."]}
+{"id": "r1:7c34a231-7c31c3c5", "verdict": "ok", "en": ["He is going to get well.", "He will get well.", "He is going to be healthy."]}
+{"id": "r1:dd019c4c5-dd0e1c6aa", "verdict": "ok", "en": ["He was only forty years old.", "He was only forty."]}
+{"id": "ct:4cbc4270-4ca279a7", "verdict": "reject", "reason": "unusual idiom, unclear without context"}
+{"id": "8s:06c730d", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:06717f7", "verdict": "reject", "reason": "needs context (unclear 'de', unseen study)"}
+{"id": "8s:16f4c60", "verdict": "reject", "reason": "needs context (unseen survey)"}
+{"id": "r1:ac5ee4c5-ac5850e0", "verdict": "reject", "reason": "needs context (unclear 'den andra')"}
+{"id": "8s:0614a86", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:0e9ab15d7-0e9de3907", "verdict": "ok", "en": ["You can talk to her, after all.", "One can talk to her, after all.", "You can always talk to her."]}
+{"id": "lb:32c57d047-32ea30699", "verdict": "ok", "en": ["The child is at daycare or at school.", "The child is at preschool or at school.", "The child is at nursery or at school."]}
+{"id": "r1:8d996b225-8d9f83dc4", "verdict": "ok", "en": ["Grandma makes a fire in the stove and prepares sandwiches.", "Grandmother makes a fire in the stove and prepares sandwiches.", "Grandma is making a fire in the stove and preparing sandwiches."]}
+{"id": "r1:01d289ecc-01d899ee7", "verdict": "reject", "reason": "dated language (skall)"}
+{"id": "r1:b9d2c3e76-b9de4b693", "verdict": "ok", "en": ["I left you alone.", "I left you in peace."]}
+{"id": "8s:13be30e", "verdict": "reject", "reason": "needs context (unclear 'de')"}
+{"id": "r1:d021c5fe-d02c573c", "verdict": "reject", "reason": "unsuitable content (degrading)"}
+{"id": "8s:06e7da0", "verdict": "ok", "en": ["Many people like to eat food that comes from animals.", "Many like eating food that comes from animals.", "Many people like to eat food that comes from the animals."]}
+{"id": "8s:03681a7", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:03735b6", "verdict": "ok", "en": ["He works in a restaurant.", "He is working in a restaurant.", "He works at a restaurant."]}
+{"id": "r1:7492f82d4-74973c735", "verdict": "ok", "en": ["It was cold in the water.", "The water was cold."]}
+{"id": "8s:066531a", "verdict": "ok", "en": ["Two people ended up in the water.", "Two persons ended up in the water."]}
+{"id": "lb:b1b2638fd-b1d53b047", "verdict": "reject", "reason": "unsuitable content (violent), needs context"}
+{"id": "8s:130e2ab", "verdict": "ok", "en": ["The food in Sweden is expensive.", "Food in Sweden is expensive."]}
+{"id": "r1:3759474a9-375e7c00b", "verdict": "ok", "en": ["Today there was good food.", "Today the food was good."]}
+{"id": "ct:f0d757f8-f0d40224", "verdict": "reject", "reason": "coursebook exercise question"}
+{"id": "lb:8a1088661-8adb7c535", "verdict": "ok", "en": ["Water is important in my life."]}
+{"id": "8s:13946d8", "verdict": "reject", "reason": "specific news event"}

@@ -330,3 +330,68 @@
 {"id": "r1:149a57a6c-1496ebc92", "verdict": "ok", "en": ["Giles looked curiously at the old lady."]}
 {"id": "ct:a403cab-a415cb2", "verdict": "ok", "en": ["Maybe you have a party with your friends on the beach.", "Perhaps you have a party with your friends on the beach.", "Maybe one has a party with one's friends on the beach."]}
 {"id": "ct:a47557a-a4a214e", "verdict": "ok", "en": ["The most important thing is still what you are like as a person.", "The most important thing is still how you are as a person.", "The most important thing is still what one is like as a person."]}
+{"id": "lb:15ad5be9-155abe48", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "r1:ab82c97d-ab895617", "verdict": "ok", "en": ["I saw the poster but I have forgotten what it is called."]}
+{"id": "ct:a21835b-a20b924", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:faffeeaa-fa5e820e", "verdict": "ok", "en": ["We wonder if Lisa visited her mother.", "We wonder whether Lisa visited her mother.", "We wonder if Lisa visited her mom."]}
+{"id": "lb:32fb3731f-328245d46", "verdict": "ok", "en": ["The shops had not opened when the roof collapsed.", "The stores had not opened when the roof collapsed."]}
+{"id": "ct:a4036c1-a46ae34", "verdict": "reject", "reason": "exercise question about unseen material"}
+{"id": "8s:1639245", "verdict": "ok", "en": ["Sweden's women also played really well.", "Sweden's ladies also played really well."]}
+{"id": "r1:353fd6f7b-353c4d7a5", "verdict": "ok", "en": ["I have a ticket, but the plane is not flying.", "I have a ticket, but the plane does not fly."]}
+{"id": "8s:0318098", "verdict": "reject", "reason": "news: specific person a learner cannot place"}
+{"id": "lb:109147ae-10cad53e", "verdict": "ok", "en": ["I put the bicycle behind the stable.", "I put the bike behind the stable.", "I am putting the bicycle behind the stable."]}
+{"id": "8s:03050de", "verdict": "reject", "reason": "needs context: unclear which pictures"}
+{"id": "ct:f09b4458-f0d06f61", "verdict": "ok", "en": ["He works at the embassy in London.", "He is working at the embassy in London."]}
+{"id": "r1:139714dc0-139afaf66", "verdict": "ok", "en": ["The people in Bodafors trust me.", "The people of Bodafors trust me."]}
+{"id": "ct:a267a0a-a2f3ca6", "verdict": "ok", "en": ["Go away from here and leave me alone!", "Get out of here and leave me alone!", "Go away and leave me in peace!"]}
+{"id": "8s:03cecb3", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:06c6aae", "verdict": "ok", "en": ["The King is the head of the Swedish state.", "The King is head of the Swedish state."]}
+{"id": "8s:033e4b6", "verdict": "ok", "en": ["Sweden's women also played in the European Championship.", "Sweden's women played in the European Championship too."]}
+{"id": "r1:4e08755f9-4e08a52a2", "verdict": "ok", "en": ["The old man is not right about everything."]}
+{"id": "lb:323b1be00-32002a1aa", "verdict": "reject", "reason": "news: specific event"}
+{"id": "r1:0e9b67fdf-0e96f74f9", "verdict": "ok", "en": ["She still lives in the village, doesn't she?", "I suppose she still lives in the village?"]}
+{"id": "lb:324555ade-32d40d95f", "verdict": "reject", "reason": "needs context: unclear which area"}
+{"id": "8s:03e7ded", "verdict": "ok", "en": ["She is on the left in politics.", "She is to the left in politics."]}
+{"id": "8s:03cb16d", "verdict": "ok", "en": ["The poison PFAS is found in many things.", "The poison PFAS is in many things."]}
+{"id": "r1:d27c07e08-d278839df", "verdict": "reject", "reason": "fragment; colloquial form 'närmre'"}
+{"id": "lb:3231c82e6-3232ab444", "verdict": "reject", "reason": "news: specific event, unclear 'han'"}
+{"id": "8s:0a99dac", "verdict": "ok", "en": ["The match is in the Norwegian capital Oslo.", "The game is in the Norwegian capital Oslo."]}
+{"id": "ct:1a986b7f-1a876fe6", "verdict": "ok", "en": ["Akinori and his girlfriend live together."]}
+{"id": "r1:4e0facde6-4e0b14f01", "verdict": "ok", "en": ["In the afternoon the first guests came.", "In the afternoon the first guests arrived."]}
+{"id": "ct:d038b74-d0be732", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:4e00f3aef-4e0d2c380", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "lb:3235a0fe6-32750550f", "verdict": "ok", "en": ["A young guy was close to succeeding.", "A young guy nearly succeeded."]}
+{"id": "ct:f0051b7e-f0875d19", "verdict": "ok", "en": ["The climate is a little warmer than in Sweden.", "The climate is a bit warmer than in Sweden."]}
+{"id": "ct:4c4341d7-4ca51981", "verdict": "reject", "reason": "needs context: unclear 'de' and which market"}
+{"id": "lb:32739af49-32e759346", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:0a741f2", "verdict": "ok", "en": ["Ukraine wants to become a member of the EU.", "Ukraine wants to be a member of the EU."]}
+{"id": "ct:fa2b7b62-fa08718d", "verdict": "ok", "en": ["Is she not his girlfriend anymore?", "Is she no longer his girlfriend?"]}
+{"id": "ct:d0d1c86-d045e6c", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:4e049bf06-4e0a2e2c3", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:3247d6c36-32eb4d1c1", "verdict": "ok", "en": ["The city of Ahvaz is located near the border with Iraq.", "The city of Ahvaz is near the border with Iraq.", "The city of Ahvaz lies close to the border with Iraq."]}
+{"id": "r1:ddcecbd53-ddc5a8ed4", "verdict": "ok", "en": ["In the States this would never happen.", "This would never happen in the States."]}
+{"id": "8s:0aa6f7b", "verdict": "reject", "reason": "needs context: unclear 'vi'"}
+{"id": "lb:8a26d01c1-8a7fe51b3", "verdict": "ok", "en": ["In Strömstad most of the boats are Norwegian.", "Most of the boats in Strömstad are Norwegian."]}
+{"id": "r1:4e029b0cb-4e038df34", "verdict": "ok", "en": ["How late is it?"]}
+{"id": "ct:1a5011c0-1aa33344", "verdict": "ok", "en": ["At exactly half past six the first guests rang the doorbell.", "At half past six on the dot the first guests rang the doorbell."]}
+{"id": "8s:069e9d0", "verdict": "ok", "en": ["They are on the left in politics.", "They are to the left in politics."]}
+{"id": "lb:8a665f053-8a48533a0", "verdict": "reject", "reason": "error: stray heading word fused into the sentence"}
+{"id": "8s:9689486", "verdict": "reject", "reason": "needs context: unclear which party"}
+{"id": "8s:9690dda", "verdict": "ok", "en": ["He is one of the members of Abba."]}
+{"id": "8s:3e86a36", "verdict": "reject", "reason": "news: specific event"}
+{"id": "8s:c47e8e9", "verdict": "ok", "en": ["You do not have to pay tax on the money from the state.", "One does not have to pay tax on the money from the state.", "You do not need to pay tax on the money from the state."]}
+{"id": "8s:3ee9978", "verdict": "ok", "en": ["Today you can get as many passports as you like.", "Today one can get any number of passports.", "Nowadays you can get as many passports as you want."]}
+{"id": "8s:7b40461", "verdict": "ok", "en": ["Greta Thunberg started one of the organisations that work for the climate.", "Greta Thunberg started one of the organizations that work for the climate."]}
+{"id": "8s:855b00a", "verdict": "reject", "reason": "needs context: owners of what"}
+{"id": "8s:ccae939", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:beec3ae", "verdict": "ok", "en": ["The Swedish team was never even close to a medal."]}
+{"id": "ct:1a25cded-1a027949", "verdict": "ok", "en": ["What do people eat in different countries?", "What do you eat in different countries?", "What does one eat in different countries?"]}
+{"id": "ct:a2ee617-a214840", "verdict": "ok", "en": ["Can you drink coffee at school?", "Can one drink coffee at school?", "Can you drink coffee in school?"]}
+{"id": "ct:f0466490-f0bab6a9", "verdict": "ok", "en": ["How do you greet people in your country?", "How do people greet each other in your country?", "How does one greet in your country?"]}
+{"id": "ct:d01edb8-d09529c", "verdict": "ok", "en": ["A tourist asks for the way to the station.", "A tourist is asking for the way to the station.", "A tourist asks the way to the station."]}
+{"id": "8s:06d4e9f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1acc5d22-1a118847", "verdict": "ok", "en": ["My girlfriend is a doctor."]}
+{"id": "r1:8391d132c-839cc6e62", "verdict": "ok", "en": ["You leave the lady in the car.", "The lady you leave in the car."]}
+{"id": "r1:ab8f7877-ab86f4d7", "verdict": "ok", "en": ["More tourists come every year.", "More tourists are coming every year."]}
+{"id": "8s:0a27876", "verdict": "ok", "en": ["He is on the left in politics.", "He is to the left in politics."]}
+{"id": "8s:0a3dd1b", "verdict": "ok", "en": ["Sweden's men missed the football World Cup.", "Sweden's men missed the World Cup in football.", "Sweden's men missed the soccer World Cup."]}

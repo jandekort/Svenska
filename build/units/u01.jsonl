@@ -1,100 +1,100 @@
-{"id": "r1:4e0b24d97-4e0236e86", "unit": 1, "sv": "Där är en bil.", "en": ["There is a car.", "A car is there."], "source": "Bonnier novels", "targets": ["bil/nn", "där/x", "en/x", "vara/vb"]}
-{"id": "lb:1004e82c-102ef0d1", "unit": 1, "sv": "Det går inte.", "en": ["It does not work.", "That does not work.", "It is not possible."], "source": "LäSBarT", "targets": ["den/x", "gå/vb", "inte/x"]}
+{"id": "lb:100ee287-10a7711a", "unit": 1, "sv": "Det är Kalle!", "en": ["It is Kalle!", "That is Kalle!"], "source": "LäSBarT", "targets": ["den/x", "vara/vb"]}
 {"id": "ct:a20af1e-a29b0c6", "unit": 1, "sv": "Hon kommer inte.", "en": ["She is not coming.", "She does not come."], "source": "COCTAILL", "targets": ["hon/x", "inte/x", "komma/vb"]}
-{"id": "8s:0ac98d6", "unit": 1, "sv": "De ska till Stockholm.", "en": ["They are going to Stockholm."], "source": "8 Sidor", "targets": ["de/x", "skola/vb", "till/x"]}
-{"id": "ct:f09a4ca1-f0a855e4", "unit": 1, "sv": "Jag har en bil.", "en": ["I have a car."], "source": "COCTAILL", "targets": ["bil/nn", "en/x", "ha/vb", "jag/x"]}
-{"id": "8s:47678ac", "unit": 1, "sv": "Han är tillbaka.", "en": ["He is back."], "source": "8 Sidor", "targets": ["han/x", "tillbaka/x", "vara/vb"]}
-{"id": "ct:1aa0e786-1a4dc436", "unit": 1, "sv": "När är det?", "en": ["When is it?", "When is that?"], "source": "COCTAILL", "targets": ["den/x", "när/x", "vara/vb"]}
-{"id": "ct:a2a7947-a222a81", "unit": 1, "sv": "Vet du varför?", "en": ["Do you know why?"], "source": "COCTAILL", "targets": ["du/x", "varför/x", "veta/vb"]}
-{"id": "ct:1a833193-1a43f7d8", "unit": 1, "sv": "Det ligger här.", "en": ["It is here.", "It lies here.", "It is lying here."], "source": "COCTAILL", "targets": ["den/x", "här/x", "ligga/vb"]}
-{"id": "r1:29ee4d1ed-29ebdee62", "unit": 1, "sv": "Gör du det?", "en": ["Do you do it?", "Are you doing it?", "Do you do that?", "Are you doing that?"], "source": "Bonnier novels", "targets": ["den/x", "du/x", "göra/vb"]}
-{"id": "ct:fa214f10-fab7243f", "unit": 1, "sv": "Hon kommer och går.", "en": ["She comes and goes."], "source": "COCTAILL", "targets": ["gå/vb", "hon/x", "komma/vb", "och/x"]}
-{"id": "ct:fa7441f8-fa89e9cb", "unit": 1, "sv": "Jag vet att hon kommer.", "en": ["I know that she is coming.", "I know that she comes.", "I know she is coming."], "source": "COCTAILL", "targets": ["att/x", "hon/x", "jag/x", "komma/vb", "veta/vb"]}
-{"id": "lb:10707a3a-104cccff", "unit": 1, "sv": "Hur är han?", "en": ["How is he?", "What is he like?"], "source": "LäSBarT", "targets": ["han/x", "hur/x", "vara/vb"]}
+{"id": "lb:1004e82c-102ef0d1", "unit": 1, "sv": "Det går inte.", "en": ["It does not work.", "That does not work.", "It is not possible."], "source": "LäSBarT", "targets": ["den/x", "gå/vb", "inte/x"]}
 {"id": "ct:f06bd7aa-f040983c", "unit": 1, "sv": "Hur står det till?", "en": ["How are you?", "How are things?", "How are you doing?"], "source": "COCTAILL", "targets": ["den/x", "hur/x", "stå/vb", "till/x"]}
-{"id": "ct:a24642a-a280468", "unit": 1, "sv": "När kommer hon?", "en": ["When is she coming?", "When does she come?"], "source": "COCTAILL", "targets": ["hon/x", "komma/vb", "när/x"]}
-{"id": "ct:fa0fe487-fa7145af", "unit": 1, "sv": "Varför är inte han här?", "en": ["Why is he not here?"], "source": "COCTAILL", "targets": ["han/x", "här/x", "inte/x", "vara/vb", "varför/x"]}
-{"id": "8s:0670359", "unit": 1, "sv": "Abba är tillbaka.", "en": ["Abba is back.", "Abba are back."], "source": "8 Sidor", "targets": ["tillbaka/x", "vara/vb"]}
-{"id": "8s:f9aeaab", "unit": 1, "sv": "Har du bil?", "en": ["Do you have a car?"], "source": "8 Sidor", "targets": ["bil/nn", "du/x", "ha/vb"]}
-{"id": "r1:4e03a104b-4e04b5a55", "unit": 1, "sv": "Han ligger där.", "en": ["He is lying there.", "He lies there."], "source": "Bonnier novels", "targets": ["där/x", "han/x", "ligga/vb"]}
+{"id": "8s:47678ac", "unit": 1, "sv": "Han är tillbaka.", "en": ["He is back."], "source": "8 Sidor", "targets": ["han/x", "tillbaka/x", "vara/vb"]}
+{"id": "ct:1a833193-1a43f7d8", "unit": 1, "sv": "Det ligger här.", "en": ["It is here.", "It lies here.", "It is lying here."], "source": "COCTAILL", "targets": ["den/x", "här/x", "ligga/vb"]}
+{"id": "ct:a2a7947-a222a81", "unit": 1, "sv": "Vet du varför?", "en": ["Do you know why?"], "source": "COCTAILL", "targets": ["du/x", "varför/x", "veta/vb"]}
+{"id": "ct:1aa0e786-1a4dc436", "unit": 1, "sv": "När är det?", "en": ["When is it?", "When is that?"], "source": "COCTAILL", "targets": ["den/x", "när/x", "vara/vb"]}
+{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "r1:0f9dc7a12-0f944383d", "unit": 1, "sv": "Där är de.", "en": ["There they are."], "source": "Bonnier novels", "targets": ["de/x", "där/x", "vara/vb"]}
-{"id": "8s:7297d5f", "unit": 1, "sv": "Guantanamo ligger på Kuba.", "en": ["Guantanamo is in Cuba.", "Guantanamo is located in Cuba.", "Guantanamo is on Cuba."], "source": "8 Sidor", "targets": ["ligga/vb", "på/x"]}
+{"id": "ct:fa214f10-fab7243f", "unit": 1, "sv": "Hon kommer och går.", "en": ["She comes and goes."], "source": "COCTAILL", "targets": ["gå/vb", "hon/x", "komma/vb", "och/x"]}
+{"id": "8s:0ac98d6", "unit": 1, "sv": "De ska till Stockholm.", "en": ["They are going to Stockholm."], "source": "8 Sidor", "targets": ["de/x", "skola/vb", "till/x"]}
+{"id": "ct:1aae6e2c-1ac62a3f", "unit": 1, "sv": "Är du i Stockholm?", "en": ["Are you in Stockholm?"], "source": "COCTAILL", "targets": ["du/x", "i/x", "vara/vb"]}
+{"id": "r1:4e03a104b-4e04b5a55", "unit": 1, "sv": "Han ligger där.", "en": ["He is lying there.", "He lies there."], "source": "Bonnier novels", "targets": ["där/x", "han/x", "ligga/vb"]}
+{"id": "ct:a24642a-a280468", "unit": 1, "sv": "När kommer hon?", "en": ["When is she coming?", "When does she come?"], "source": "COCTAILL", "targets": ["hon/x", "komma/vb", "när/x"]}
+{"id": "8s:0670359", "unit": 1, "sv": "Abba är tillbaka.", "en": ["Abba is back.", "Abba are back."], "source": "8 Sidor", "targets": ["tillbaka/x", "vara/vb"]}
+{"id": "lb:1062a025-10b6cada", "unit": 1, "sv": "Här har du.", "en": ["Here you are.", "Here you go."], "source": "LäSBarT", "targets": ["du/x", "ha/vb", "här/x"]}
+{"id": "lb:1043c911-10b1199f", "unit": 1, "sv": "Jag vet inte.", "en": ["I do not know."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "veta/vb"]}
+{"id": "ct:fa2ed1c8-fa92566c", "unit": 1, "sv": "Systembolaget ligger på Storgatan.", "en": ["Systembolaget is on Storgatan.", "Systembolaget is located on Storgatan."], "source": "COCTAILL", "targets": ["ligga/vb", "på/x"]}
+{"id": "lb:2af9a421-2ac0ee26", "unit": 1, "sv": "De går och går.", "en": ["They walk and walk.", "They are walking and walking."], "source": "LäSBarT", "targets": ["de/x", "gå/vb", "och/x"]}
+{"id": "lb:10707a3a-104cccff", "unit": 1, "sv": "Hur är han?", "en": ["How is he?", "What is he like?"], "source": "LäSBarT", "targets": ["han/x", "hur/x", "vara/vb"]}
+{"id": "ct:fa0fe487-fa7145af", "unit": 1, "sv": "Varför är inte han här?", "en": ["Why is he not here?"], "source": "COCTAILL", "targets": ["han/x", "här/x", "inte/x", "vara/vb", "varför/x"]}
 {"id": "ct:a24656d-a2e1bc5", "unit": 1, "sv": "När kommer du?", "en": ["When are you coming?", "When do you come?"], "source": "COCTAILL", "targets": ["du/x", "komma/vb", "när/x"]}
-{"id": "ct:9d83c38a-9dcb14d6", "unit": 1, "sv": "Jag vet inte varför jag gör det.", "en": ["I do not know why I do it.", "I do not know why I am doing it.", "I do not know why I do that."], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "inte/x", "jag/x", "varför/x", "veta/vb"]}
 {"id": "ct:a21ca2a-a2a9fd6", "unit": 1, "sv": "Jag kommer tillbaka.", "en": ["I am coming back.", "I will come back.", "I come back."], "source": "COCTAILL", "targets": ["jag/x", "komma/vb", "tillbaka/x"]}
 {"id": "lb:2a6c9981-2a87f81f", "unit": 1, "sv": "Här står Inez.", "en": ["Inez is standing here.", "Here stands Inez.", "Inez stands here."], "source": "LäSBarT", "targets": ["här/x", "stå/vb"]}
-{"id": "8s:0a76c31", "unit": 1, "sv": "Hon ska till Sydkorea och Japan.", "en": ["She is going to South Korea and Japan.", "She will go to South Korea and Japan."], "source": "8 Sidor", "targets": ["hon/x", "och/x", "skola/vb", "till/x"]}
-{"id": "ct:a2f9b6c-a2a2436", "unit": 1, "sv": "När kommer de?", "en": ["When are they coming?", "When do they come?"], "source": "COCTAILL", "targets": ["de/x", "komma/vb", "när/x"]}
-{"id": "8s:96e0e70", "unit": 1, "sv": "Den är på Öland.", "en": ["It is on Öland."], "source": "8 Sidor", "targets": ["den/x", "på/x", "vara/vb"]}
-{"id": "lb:2a7e7994-2a1e421b", "unit": 1, "sv": "Jag vet att du vet.", "en": ["I know that you know.", "I know you know."], "source": "LäSBarT", "targets": ["att/x", "du/x", "jag/x", "veta/vb"]}
+{"id": "r1:0e9339886-0e95eda1c", "unit": 1, "sv": "Vet du det?", "en": ["Do you know that?", "Do you know it?"], "source": "Bonnier novels", "targets": ["den/x", "du/x", "veta/vb"]}
+{"id": "8s:7bae75e", "unit": 1, "sv": "Den finns på Youtube.", "en": ["It is on Youtube.", "It is available on Youtube.", "It exists on Youtube."], "source": "8 Sidor", "targets": ["den/x", "finnas/vb", "på/x"]}
+{"id": "r1:29ee4d1ed-29ebdee62", "unit": 1, "sv": "Gör du det?", "en": ["Do you do it?", "Are you doing it?", "Do you do that?", "Are you doing that?"], "source": "Bonnier novels", "targets": ["den/x", "du/x", "göra/vb"]}
+{"id": "lb:10dba0c3-10e2b858", "unit": 1, "sv": "Det är Raja och Melody.", "en": ["It is Raja and Melody.", "That is Raja and Melody."], "source": "LäSBarT", "targets": ["den/x", "och/x", "vara/vb"]}
 {"id": "lb:108ab020-10b9dc94", "unit": 1, "sv": "Hur är det?", "en": ["How is it?", "How are things?"], "source": "LäSBarT", "targets": ["den/x", "hur/x", "vara/vb"]}
-{"id": "r1:bb9a3a3b4-bb942708b", "unit": 1, "sv": "Jag vet varför.", "en": ["I know why."], "source": "Bonnier novels", "targets": ["jag/x", "varför/x", "veta/vb"]}
-{"id": "r1:3536ace25-3539b0ec9", "unit": 1, "sv": "Han kommer tillbaka.", "en": ["He is coming back.", "He will come back.", "He comes back."], "source": "Bonnier novels", "targets": ["han/x", "komma/vb", "tillbaka/x"]}
-{"id": "ct:a2d258e-a26b0f5", "unit": 1, "sv": "Har Jonas bil?", "en": ["Does Jonas have a car?"], "source": "COCTAILL", "targets": ["bil/nn", "ha/vb"]}
-{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "han/x"]}
-{"id": "lb:2af9a421-2ac0ee26", "unit": 1, "sv": "De går och går.", "en": ["They walk and walk.", "They are walking and walking."], "source": "LäSBarT", "targets": ["de/x", "gå/vb", "och/x"]}
-{"id": "lb:b15f0ad22-b19c814ef", "unit": 1, "sv": "Jag vet att det är han.", "en": ["I know that it is him.", "I know it is him.", "I know that it is he."], "source": "LäSBarT", "targets": ["att/x", "den/x", "han/x", "jag/x", "vara/vb", "veta/vb"]}
-{"id": "lb:15351a92-15a5f54d", "unit": 1, "sv": "Hur går det?", "en": ["How is it going?", "How are things going?"], "source": "LäSBarT", "targets": ["den/x", "gå/vb", "hur/x"]}
 {"id": "r1:69481a202-694384c9f", "unit": 1, "sv": "Ska du till Amerika?", "en": ["Are you going to America?"], "source": "Bonnier novels", "targets": ["du/x", "skola/vb", "till/x"]}
-{"id": "lb:1043c911-10b1199f", "unit": 1, "sv": "Jag vet inte.", "en": ["I do not know."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "veta/vb"]}
+{"id": "ct:f0ee9357-f0c37da3", "unit": 1, "sv": "Ligger Stockholm i Danmark?", "en": ["Is Stockholm in Denmark?", "Is Stockholm located in Denmark?"], "source": "COCTAILL", "targets": ["i/x", "ligga/vb"]}
+{"id": "ct:9d83c38a-9dcb14d6", "unit": 1, "sv": "Jag vet inte varför jag gör det.", "en": ["I do not know why I do it.", "I do not know why I am doing it.", "I do not know why I do that."], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "inte/x", "jag/x", "varför/x", "veta/vb"]}
 {"id": "ct:a2f7493-a2c5df9", "unit": 1, "sv": "När går du?", "en": ["When are you going?", "When are you leaving?", "When do you go?", "When do you leave?"], "source": "COCTAILL", "targets": ["du/x", "gå/vb", "när/x"]}
-{"id": "lb:106c36dd-101d3f3b", "unit": 1, "sv": "Jag vet inte varför.", "en": ["I do not know why."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "varför/x", "veta/vb"]}
+{"id": "r1:3536ace25-3539b0ec9", "unit": 1, "sv": "Han kommer tillbaka.", "en": ["He is coming back.", "He will come back.", "He comes back."], "source": "Bonnier novels", "targets": ["han/x", "komma/vb", "tillbaka/x"]}
+{"id": "ct:a2f9b6c-a2a2436", "unit": 1, "sv": "När kommer de?", "en": ["When are they coming?", "When do they come?"], "source": "COCTAILL", "targets": ["de/x", "komma/vb", "när/x"]}
+{"id": "lb:2a9d0580-2a568b1c", "unit": 1, "sv": "Här är Alva och Love.", "en": ["Here are Alva and Love."], "source": "LäSBarT", "targets": ["här/x", "och/x", "vara/vb"]}
+{"id": "lb:15351a92-15a5f54d", "unit": 1, "sv": "Hur går det?", "en": ["How is it going?", "How are things going?"], "source": "LäSBarT", "targets": ["den/x", "gå/vb", "hur/x"]}
+{"id": "8s:138bbc4", "unit": 1, "sv": "Sudan ligger i Afrika.", "en": ["Sudan is in Africa.", "Sudan lies in Africa.", "Sudan is located in Africa."], "source": "8 Sidor", "targets": ["i/x", "ligga/vb"]}
+{"id": "r1:bb9a3a3b4-bb942708b", "unit": 1, "sv": "Jag vet varför.", "en": ["I know why."], "source": "Bonnier novels", "targets": ["jag/x", "varför/x", "veta/vb"]}
 {"id": "ct:a2f604c-a2869a1", "unit": 1, "sv": "När kommer du tillbaka?", "en": ["When are you coming back?", "When do you come back?", "When will you come back?"], "source": "COCTAILL", "targets": ["du/x", "komma/vb", "när/x", "tillbaka/x"]}
 {"id": "lb:2aa99c71-2ad5565e", "unit": 1, "sv": "Där står hon.", "en": ["She is standing there.", "There she stands.", "She stands there."], "source": "LäSBarT", "targets": ["där/x", "hon/x", "stå/vb"]}
-{"id": "lb:109dc078-10c32a8b", "unit": 1, "sv": "Varför ligger du här?", "en": ["Why are you lying here?", "Why do you lie here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "ligga/vb", "varför/x"]}
-{"id": "ct:fab8169c-faebceac", "unit": 1, "sv": "Jonas har bil.", "en": ["Jonas has a car."], "source": "COCTAILL", "targets": ["bil/nn", "ha/vb"]}
-{"id": "lb:2a9d0580-2a568b1c", "unit": 1, "sv": "Här är Alva och Love.", "en": ["Here are Alva and Love."], "source": "LäSBarT", "targets": ["här/x", "och/x", "vara/vb"]}
-{"id": "r1:a0e9328bb-a0e15ad64", "unit": 1, "sv": "Han vet att hon vet.", "en": ["He knows that she knows.", "He knows she knows."], "source": "Bonnier novels", "targets": ["att/x", "han/x", "hon/x", "veta/vb"]}
-{"id": "lb:100ee287-10a7711a", "unit": 1, "sv": "Det är Kalle!", "en": ["It is Kalle!", "That is Kalle!"], "source": "LäSBarT", "targets": ["den/x", "vara/vb"]}
+{"id": "8s:96e0e70", "unit": 1, "sv": "Den är på Öland.", "en": ["It is on Öland."], "source": "8 Sidor", "targets": ["den/x", "på/x", "vara/vb"]}
+{"id": "lb:10711edc-1023057b", "unit": 1, "sv": "Det är Lisa, Maja och jag.", "en": ["It is Lisa, Maja and I.", "It is Lisa, Maja and me."], "source": "LäSBarT", "targets": ["den/x", "jag/x", "och/x", "vara/vb"]}
 {"id": "r1:00e3bc90-00ebcced", "unit": 1, "sv": "Det är där.", "en": ["It is there.", "That is there."], "source": "Bonnier novels", "targets": ["den/x", "där/x", "vara/vb"]}
-{"id": "r1:0e9339886-0e95eda1c", "unit": 1, "sv": "Vet du det?", "en": ["Do you know that?", "Do you know it?"], "source": "Bonnier novels", "targets": ["den/x", "du/x", "veta/vb"]}
-{"id": "lb:104b76b7-108c705c", "unit": 1, "sv": "Är du här?", "en": ["Are you here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "vara/vb"]}
 {"id": "ct:2c5c271a-2c452bbc", "unit": 1, "sv": "Här är det.", "en": ["Here it is."], "source": "COCTAILL", "targets": ["den/x", "här/x", "vara/vb"]}
+{"id": "lb:104b76b7-108c705c", "unit": 1, "sv": "Är du här?", "en": ["Are you here?"], "source": "LäSBarT", "targets": ["du/x", "här/x", "vara/vb"]}
+{"id": "8s:0adf64a", "unit": 1, "sv": "Är det Europa?", "en": ["Is it Europe?", "Is that Europe?"], "source": "8 Sidor", "targets": ["den/x", "vara/vb"]}
 {"id": "r1:0e9a01832-0e9f617e7", "unit": 1, "sv": "Jag vet det!", "en": ["I know that!", "I know it!"], "source": "Bonnier novels", "targets": ["den/x", "jag/x", "veta/vb"]}
 {"id": "lb:10578d7b-10c0c15b", "unit": 1, "sv": "Det vet jag.", "en": ["I know that.", "That I know.", "I know it."], "source": "LäSBarT", "targets": ["den/x", "jag/x", "veta/vb"]}
-{"id": "8s:0adf64a", "unit": 1, "sv": "Är det Europa?", "en": ["Is it Europe?", "Is that Europe?"], "source": "8 Sidor", "targets": ["den/x", "vara/vb"]}
 {"id": "r1:0f902d326-0f94a425f", "unit": 1, "sv": "Gud vet det.", "en": ["God knows that.", "God knows it."], "source": "Bonnier novels", "targets": ["den/x", "veta/vb"]}
-{"id": "lb:1062a025-10b6cada", "unit": 1, "sv": "Här har du.", "en": ["Here you are.", "Here you go."], "source": "LäSBarT", "targets": ["du/x", "ha/vb", "här/x"]}
+{"id": "ct:a2802d1-a24ce05", "unit": 1, "sv": "Han kommer inte.", "en": ["He is not coming.", "He does not come."], "source": "COCTAILL", "targets": ["han/x", "inte/x", "komma/vb"]}
 {"id": "lb:10975b8b-109243e4", "unit": 1, "sv": "Är det han?", "en": ["Is it him?", "Is that him?", "Is it he?"], "source": "LäSBarT", "targets": ["den/x", "han/x", "vara/vb"]}
 {"id": "r1:149ba4ce5-14984c415", "unit": 1, "sv": "Det är du!", "en": ["It is you!"], "source": "Bonnier novels", "targets": ["den/x", "du/x", "vara/vb"]}
 {"id": "lb:10a90655-1071df62", "unit": 1, "sv": "Jag är här.", "en": ["I am here."], "source": "LäSBarT", "targets": ["här/x", "jag/x", "vara/vb"]}
-{"id": "ct:a2802d1-a24ce05", "unit": 1, "sv": "Han kommer inte.", "en": ["He is not coming.", "He does not come."], "source": "COCTAILL", "targets": ["han/x", "inte/x", "komma/vb"]}
 {"id": "lb:10c350ec-101fb41f", "unit": 1, "sv": "Där är Joel.", "en": ["There is Joel.", "Joel is there."], "source": "LäSBarT", "targets": ["där/x", "vara/vb"]}
 {"id": "r1:4b74ec131-4b7ccc4c8", "unit": 1, "sv": "Där är du.", "en": ["There you are."], "source": "Bonnier novels", "targets": ["du/x", "där/x", "vara/vb"]}
 {"id": "lb:10daab8d-106cc9e8", "unit": 1, "sv": "Hon är här.", "en": ["She is here."], "source": "LäSBarT", "targets": ["hon/x", "här/x", "vara/vb"]}
 {"id": "lb:10e29a2d-10d7b0e1", "unit": 1, "sv": "Där är hon!", "en": ["There she is!"], "source": "LäSBarT", "targets": ["där/x", "hon/x", "vara/vb"]}
-{"id": "r1:4e0a0b04c-4e0077613", "unit": 1, "sv": "Här kommer han.", "en": ["Here he comes."], "source": "Bonnier novels", "targets": ["han/x", "här/x", "komma/vb"]}
 {"id": "ct:f07c4127-f0626153", "unit": 1, "sv": "När går hon?", "en": ["When is she going?", "When is she leaving?", "When does she go?", "When does she leave?"], "source": "COCTAILL", "targets": ["gå/vb", "hon/x", "när/x"]}
-{"id": "r1:4e0c1133c-4e05c7a49", "unit": 1, "sv": "Här kommer Dónal.", "en": ["Here comes Dónal."], "source": "Bonnier novels", "targets": ["här/x", "komma/vb"]}
-{"id": "lb:1568ca71-15fd60ca", "unit": 1, "sv": "Är det du?", "en": ["Is it you?", "Is that you?"], "source": "LäSBarT", "targets": ["den/x", "du/x", "vara/vb"]}
 {"id": "ct:f0bc475f-f03c2a2a", "unit": 1, "sv": "Hon vet inte.", "en": ["She does not know."], "source": "COCTAILL", "targets": ["hon/x", "inte/x", "veta/vb"]}
+{"id": "8s:0382161", "unit": 1, "sv": "Jag finns.", "en": ["I exist."], "source": "8 Sidor", "targets": ["finnas/vb", "jag/x"]}
+{"id": "r1:4e0a0b04c-4e0077613", "unit": 1, "sv": "Här kommer han.", "en": ["Here he comes."], "source": "Bonnier novels", "targets": ["han/x", "här/x", "komma/vb"]}
+{"id": "lb:1568ca71-15fd60ca", "unit": 1, "sv": "Är det du?", "en": ["Is it you?", "Is that you?"], "source": "LäSBarT", "targets": ["den/x", "du/x", "vara/vb"]}
+{"id": "r1:4e0c1133c-4e05c7a49", "unit": 1, "sv": "Här kommer Dónal.", "en": ["Here comes Dónal."], "source": "Bonnier novels", "targets": ["här/x", "komma/vb"]}
+{"id": "8s:066d4af", "unit": 1, "sv": "Det är i Kanada.", "en": ["It is in Canada.", "That is in Canada."], "source": "8 Sidor", "targets": ["den/x", "i/x", "vara/vb"]}
+{"id": "8s:06a950f", "unit": 1, "sv": "Den är i Stockholm.", "en": ["It is in Stockholm."], "source": "8 Sidor", "targets": ["den/x", "i/x", "vara/vb"]}
 {"id": "r1:56cf16f35-56cb12d94", "unit": 1, "sv": "Är hon här?", "en": ["Is she here?"], "source": "Bonnier novels", "targets": ["hon/x", "här/x", "vara/vb"]}
-{"id": "8s:1611b2d", "unit": 1, "sv": "Det vet jag inte.", "en": ["I do not know that.", "That I do not know.", "I do not know."], "source": "8 Sidor", "targets": ["den/x", "inte/x", "jag/x", "veta/vb"]}
-{"id": "r1:56cf2a8ed-56c24557e", "unit": 1, "sv": "Här kommer hon.", "en": ["Here she comes."], "source": "Bonnier novels", "targets": ["hon/x", "här/x", "komma/vb"]}
-{"id": "r1:6cccfdaa-6ccf962a", "unit": 1, "sv": "Jag är Elsa.", "en": ["I am Elsa."], "source": "Bonnier novels", "targets": ["jag/x", "vara/vb"]}
 {"id": "ct:a2de976-a2d4734", "unit": 1, "sv": "Han är inte här.", "en": ["He is not here."], "source": "COCTAILL", "targets": ["han/x", "här/x", "inte/x", "vara/vb"]}
+{"id": "r1:56cf2a8ed-56c24557e", "unit": 1, "sv": "Här kommer hon.", "en": ["Here she comes."], "source": "Bonnier novels", "targets": ["hon/x", "här/x", "komma/vb"]}
+{"id": "8s:0a2d957", "unit": 1, "sv": "Den finns i Stockholm.", "en": ["It is in Stockholm.", "It exists in Stockholm."], "source": "8 Sidor", "targets": ["den/x", "finnas/vb", "i/x"]}
+{"id": "r1:6cccfdaa-6ccf962a", "unit": 1, "sv": "Jag är Elsa.", "en": ["I am Elsa."], "source": "Bonnier novels", "targets": ["jag/x", "vara/vb"]}
 {"id": "lb:2a3e1e0a-2a3cc349", "unit": 1, "sv": "Där är det!", "en": ["There it is!"], "source": "LäSBarT", "targets": ["den/x", "där/x", "vara/vb"]}
 {"id": "ct:a2f6d29-a29cbfc", "unit": 1, "sv": "Han kommer inte tillbaka.", "en": ["He is not coming back.", "He will not come back.", "He does not come back."], "source": "COCTAILL", "targets": ["han/x", "inte/x", "komma/vb", "tillbaka/x"]}
 {"id": "ct:d0ca9a3-d0328f7", "unit": 1, "sv": "Jag går.", "en": ["I am going.", "I am leaving.", "I go.", "I walk."], "source": "COCTAILL", "targets": ["gå/vb", "jag/x"]}
-{"id": "8s:7b84aa5", "unit": 1, "sv": "Han är inte Kim.", "en": ["He is not Kim."], "source": "8 Sidor", "targets": ["han/x", "inte/x", "vara/vb"]}
 {"id": "r1:74907e590-749616aa6", "unit": 1, "sv": "Jag går inte.", "en": ["I am not going.", "I am not leaving.", "I do not go.", "I do not walk."], "source": "Bonnier novels", "targets": ["gå/vb", "inte/x", "jag/x"]}
+{"id": "ct:d0e511c-d0d459c", "unit": 1, "sv": "Hur är det i Sverige?", "en": ["How is it in Sweden?", "What is it like in Sweden?"], "source": "COCTAILL", "targets": ["den/x", "hur/x", "i/x", "vara/vb"]}
+{"id": "ct:f0f40ce6-f0988d4e", "unit": 1, "sv": "Ligger inte Stockholm i Sverige?", "en": ["Is Stockholm not in Sweden?", "Is Stockholm not located in Sweden?"], "source": "COCTAILL", "targets": ["i/x", "inte/x", "ligga/vb"]}
+{"id": "8s:1611b2d", "unit": 1, "sv": "Det vet jag inte.", "en": ["I do not know that.", "That I do not know.", "I do not know."], "source": "8 Sidor", "targets": ["den/x", "inte/x", "jag/x", "veta/vb"]}
 {"id": "lb:2ab3d2e1-2a7b28dc", "unit": 1, "sv": "Där står han.", "en": ["He is standing there.", "There he stands.", "He stands there."], "source": "LäSBarT", "targets": ["där/x", "han/x", "stå/vb"]}
 {"id": "r1:a0ec7f955-a0e59465a", "unit": 1, "sv": "Hon vet det.", "en": ["She knows that.", "She knows it."], "source": "Bonnier novels", "targets": ["den/x", "hon/x", "veta/vb"]}
 {"id": "r1:a5900c7f6-a59274acc", "unit": 1, "sv": "Hon gör det.", "en": ["She does it.", "She is doing it.", "She does that."], "source": "Bonnier novels", "targets": ["den/x", "göra/vb", "hon/x"]}
 {"id": "lb:2ac8acf0-2a312350", "unit": 1, "sv": "Jag har det!", "en": ["I have it!", "I have got it!"], "source": "LäSBarT", "targets": ["den/x", "ha/vb", "jag/x"]}
 {"id": "r1:a598dadaa-a5938d45d", "unit": 1, "sv": "Det vet hon.", "en": ["She knows that.", "That she knows.", "She knows it."], "source": "Bonnier novels", "targets": ["den/x", "hon/x", "veta/vb"]}
+{"id": "8s:7b84aa5", "unit": 1, "sv": "Han är inte Kim.", "en": ["He is not Kim."], "source": "8 Sidor", "targets": ["han/x", "inte/x", "vara/vb"]}
 {"id": "lb:b162001ad-b1fa85042", "unit": 1, "sv": "Jonathan är här.", "en": ["Jonathan is here."], "source": "LäSBarT", "targets": ["här/x", "vara/vb"]}
 {"id": "r1:c4d4cfca6-c4d5055e1", "unit": 1, "sv": "Det vet du.", "en": ["You know that.", "That you know.", "You know it."], "source": "Bonnier novels", "targets": ["den/x", "du/x", "veta/vb"]}
 {"id": "lb:b1bad8f41-b162ad6ab", "unit": 1, "sv": "Är du där?", "en": ["Are you there?"], "source": "LäSBarT", "targets": ["du/x", "där/x", "vara/vb"]}
-{"id": "r1:d2737ec01-d278cd187", "unit": 1, "sv": "Han gör det.", "en": ["He does it.", "He is doing it.", "He does that."], "source": "Bonnier novels", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "lb:b1d3d1b81-b1d07d2b0", "unit": 1, "sv": "Har du det?", "en": ["Do you have it?", "Do you have that?", "Have you got it?"], "source": "LäSBarT", "targets": ["den/x", "du/x", "ha/vb"]}
+{"id": "r1:d2737ec01-d278cd187", "unit": 1, "sv": "Han gör det.", "en": ["He does it.", "He is doing it.", "He does that."], "source": "Bonnier novels", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "r1:d2781aff9-d2700196f", "unit": 1, "sv": "När kommer han?", "en": ["When is he coming?", "When does he come?"], "source": "Bonnier novels", "targets": ["han/x", "komma/vb", "när/x"]}
-{"id": "r1:d27b84957-d2714b9c0", "unit": 1, "sv": "Jag gör det.", "en": ["I do it.", "I am doing it.", "I will do it.", "I do that."], "source": "Bonnier novels", "targets": ["den/x", "göra/vb", "jag/x"]}
 {"id": "lb:b1e3fb8e4-b17c567d9", "unit": 1, "sv": "Där är han!", "en": ["There he is!"], "source": "LäSBarT", "targets": ["där/x", "han/x", "vara/vb"]}
+{"id": "r1:d27b84957-d2714b9c0", "unit": 1, "sv": "Jag gör det.", "en": ["I do it.", "I am doing it.", "I will do it.", "I do that."], "source": "Bonnier novels", "targets": ["den/x", "göra/vb", "jag/x"]}
 {"id": "lb:b1ed0d820-b121b75ce", "unit": 1, "sv": "Jag har den!", "en": ["I have it!", "I have got it!"], "source": "LäSBarT", "targets": ["den/x", "ha/vb", "jag/x"]}
+{"id": "lb:10296db3-1071c13c", "unit": 1, "sv": "Jag vet!", "en": ["I know!"], "source": "LäSBarT", "targets": ["jag/x", "veta/vb"]}
 {"id": "r1:dd091a4e0-dd0f56207", "unit": 1, "sv": "Kommer hon tillbaka?", "en": ["Is she coming back?", "Does she come back?", "Will she come back?"], "source": "Bonnier novels", "targets": ["hon/x", "komma/vb", "tillbaka/x"]}
 {"id": "lb:106073f0-10b093b2", "unit": 1, "sv": "Det har de inte.", "en": ["They do not have that.", "They do not have it."], "source": "LäSBarT", "targets": ["de/x", "den/x", "ha/vb", "inte/x"]}
+{"id": "8s:855d440", "unit": 1, "sv": "Det ligger i Azerbajdzjan.", "en": ["It is in Azerbaijan.", "It lies in Azerbaijan.", "It is located in Azerbaijan."], "source": "8 Sidor", "targets": ["den/x", "i/x", "ligga/vb"]}
 {"id": "r1:de0ef7f1a-de0460e67", "unit": 1, "sv": "Här kommer den!", "en": ["Here it comes!"], "source": "Bonnier novels", "targets": ["den/x", "här/x", "komma/vb"]}
-{"id": "lb:1070fa00-10500042", "unit": 1, "sv": "Hur vet han det?", "en": ["How does he know that?", "How does he know it?"], "source": "LäSBarT", "targets": ["den/x", "han/x", "hur/x", "veta/vb"]}
-{"id": "lb:10d618a5-1044378f", "unit": 1, "sv": "Är han inte där?", "en": ["Is he not there?"], "source": "LäSBarT", "targets": ["där/x", "han/x", "inte/x", "vara/vb"]}
-{"id": "r1:077cac4cd-077d7af76", "unit": 1, "sv": "Dan kommer.", "en": ["Dan is coming.", "Dan comes."], "source": "Bonnier novels", "targets": ["komma/vb"]}
+{"id": "lb:106c36dd-101d3f3b", "unit": 1, "sv": "Jag vet inte varför.", "en": ["I do not know why."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "varför/x", "veta/vb"]}

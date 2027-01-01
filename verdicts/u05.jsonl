@@ -346,3 +346,20 @@
 {"id": "8s:0a9a5d8", "verdict": "ok", "en": ["If that happens, they will get help.", "If it happens, they will get help."]}
 {"id": "r1:56c2409f1-56c2812d9", "verdict": "ok", "en": ["How will it be now?", "How is it going to be now?", "What is going to happen now?"]}
 {"id": "8s:7ec1fb0", "verdict": "reject", "reason": "colloquial spelling: sånt"}
+{"id": "r1:01dc35771-01d2d5dac", "verdict": "reject", "reason": "needs context: unclear what Sehnsucht refers to"}
+{"id": "r1:0e9879276-0e91c8110", "verdict": "reject", "reason": "needs context: exclamation in question form"}
+{"id": "8s:ccb8301", "verdict": "ok", "en": ["Congo-Kinshasa is a big country.", "Congo-Kinshasa is a large country."]}
+{"id": "ct:a2d986b-a22e2c8", "verdict": "ok", "en": ["He has an old bicycle.", "He has an old bike."]}
+{"id": "lb:32201374f-3219dffd0", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "ct:f06bb2e0-f0dfd1f6", "verdict": "ok", "en": ["Do you have a bicycle?", "Do you have a bike?", "Have you got a bicycle?"]}
+{"id": "lb:b1d2c370b-b12001c36", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:03b7421", "verdict": "reject", "reason": "needs context: \"en sådan plats\" refers to unseen text"}
+{"id": "ct:a24e7c3-a2517e3", "verdict": "reject", "reason": "not to imitate: statement word order with question mark, depends on context"}
+{"id": "ct:f00f07ae-f0a3de6f", "verdict": "ok", "en": ["Who gets up first?", "Who is getting up first?"]}
+{"id": "r1:8da155502-8dab92e3c", "verdict": "reject", "reason": "needs context: unclear \"de\", exclamation in question form"}
+{"id": "lb:b1d3ff0cb-b1e17f7e9", "verdict": "ok", "en": ["How will it go, do you think?", "How is it going to go, do you think?"]}
+{"id": "lb:b1120e5b8-b132d73f3", "verdict": "ok", "en": ["I do not know what I should believe.", "I do not know what to believe.", "I do not know what to think."]}
+{"id": "lb:2a60deef-2a302c31", "verdict": "ok", "en": ["Siri and Lova do not know what they should believe.", "Siri and Lova do not know what to believe.", "Siri and Lova do not know what to think."]}
+{"id": "lb:b106b0104-b16aa9fb5", "verdict": "ok", "en": ["I do not really know what I should believe myself.", "I do not really know what to believe myself.", "I myself do not really know what to believe."]}
+{"id": "ct:f039210b-f009730d", "verdict": "reject", "reason": "needs context: ambiguous fragment-like question"}
+{"id": "r1:7c3a5fe8-7c344290", "verdict": "reject", "reason": "needs context: answer to an unseen question"}

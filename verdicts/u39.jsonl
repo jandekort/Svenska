@@ -317,3 +317,53 @@
 {"id": "r1:d026929c-d024b6b4", "verdict": "ok", "en": ["Grandfather shuts the book.", "Grandpa shuts the book.", "Grandfather closes the book."]}
 {"id": "r1:d278efff4-d27c5971c", "verdict": "ok", "en": ["He puts the blanket over Pamela Smith.", "He lays the blanket over Pamela Smith.", "He is putting the blanket over Pamela Smith."]}
 {"id": "8s:060c45f", "verdict": "ok", "en": ["The books about Alfons also exist as films and TV series.", "The books about Alfons are also available as films and TV series.", "The books about Alfons also exist as movies and TV series."]}
+{"id": "8s:16493ce", "verdict": "ok", "en": ["He promised not to wear a tie until the crisis was over.", "He promised not to have a tie until the crisis was over."]}
+{"id": "r1:61fa2787a-61f08216b", "verdict": "reject", "reason": "fragment: exclamatory subordinate clause, needs context"}
+{"id": "lb:b11ef279d-b12176fed", "verdict": "ok", "en": ["Besides, she was starting to get sleepy herself.", "Besides, she began to get sleepy herself.", "By the way, she was starting to get sleepy herself."]}
+{"id": "lb:8ab29dabf-8a3f7a0ed", "verdict": "ok", "en": ["He bought many records by Elvis.", "He bought a lot of records by Elvis.", "He bought many Elvis records."]}
+{"id": "r1:00e1d7d2-00e09fc0", "verdict": "ok", "en": ["Oh, what is it?", "Oh, what is that?"]}
+{"id": "8s:0680800", "verdict": "reject", "reason": "unsuitable content: people stripping someone, news context"}
+{"id": "r1:0e9a6a3a4-0e96fa00b", "verdict": "ok", "en": ["The dress was old and did not suit her."]}
+{"id": "r1:61f8eea9a-61f562ce8", "verdict": "reject", "reason": "needs context; colloquial 'han som' as object and unplaceable reference"}
+{"id": "8s:85763e7", "verdict": "ok", "en": ["The film is about the dolls Barbie and Ken.", "The movie is about the dolls Barbie and Ken."]}
+{"id": "r1:cb439923e-cb4430cad", "verdict": "ok", "en": ["She handed him the towel.", "She passed him the towel."]}
+{"id": "r1:d2796f8cf-d27965949", "verdict": "ok", "en": ["He turns on the radio.", "He is turning on the radio.", "He switches on the radio."]}
+{"id": "r1:49cb2e32e-49c617605", "verdict": "ok", "en": ["She stared down into the plate.", "She stared down at the plate.", "She stared down at her plate."]}
+{"id": "lb:2a5ee773-2ab8d530", "verdict": "reject", "reason": "needs context: Hoppsan is an unexplained pet name"}
+{"id": "ct:a2a5317-a20dbf2", "verdict": "ok", "en": ["Who cuts Bosse's hair?", "Who is cutting Bosse's hair?"]}
+{"id": "lb:8a6ad5b30-8a076ab46", "verdict": "ok", "en": ["They eat at nice restaurants and swim naked in the sea.", "They eat at fancy restaurants and bathe naked in the sea."]}
+{"id": "r1:ae83c51a0-ae8c5895a", "verdict": "ok", "en": ["We put the basket here, Amalia.", "We'll put the basket here, Amalia.", "We are putting the basket here, Amalia."]}
+{"id": "r1:b9d34584b-b9de16ea6", "verdict": "ok", "en": ["Robert put the basket down next to the blanket.", "Robert set the basket down beside the blanket."]}
+{"id": "ct:f05e16a6-f09eed99", "verdict": "ok", "en": ["How often do you cut your hair?", "How often do you get your hair cut?"]}
+{"id": "8s:dbc9bf3", "verdict": "ok", "en": ["Bicycles are also good for the environment.", "Bikes are also good for the environment."]}
+{"id": "ct:1a58b182-1aea2a85", "verdict": "ok", "en": ["How is the weather at home in Canada?", "What is the weather like at home in Canada?"]}
+{"id": "ct:9daddae5-9df5c589", "verdict": "ok", "en": ["I thought a lot about the importance of language when I was little.", "I thought a lot about the meaning of language when I was little."]}
+{"id": "ct:a2e854c-a2d87ab", "verdict": "ok", "en": ["Are you going to cut your hair?", "Are you going to get your hair cut?"]}
+{"id": "8s:f913f5b", "verdict": "ok", "en": ["New clothes are bad for the environment."]}
+{"id": "lb:2a956d5c-2a44eec4", "verdict": "reject", "reason": "needs context: Hoppsan is an unexplained pet name"}
+{"id": "r1:e1c01b234-e1c933ca9", "verdict": "ok", "en": ["She put it back on the blanket.", "She laid it back on the blanket."]}
+{"id": "8s:064148e", "verdict": "ok", "en": ["The hairdresser cut off his long hair."]}
+{"id": "8s:858fdc6", "verdict": "ok", "en": ["The EU decides on many things, from food to the environment.", "The EU decides about many things, from food to the environment."]}
+{"id": "ct:a2784ba-a2be410", "verdict": "ok", "en": ["It is nice weather.", "The weather is nice."]}
+{"id": "8s:85b5148", "verdict": "ok", "en": ["He worked for a long time presenting the weather on TV.", "He worked for a long time with presenting weather on TV."]}
+{"id": "8s:88873cf", "verdict": "reject", "reason": "needs context: specific news item, unknown book"}
+{"id": "r1:0e98d4601-0e9102537", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "lb:b12b10718-b13eaf355", "verdict": "reject", "reason": "colloquial spelling: Dom; unclear reference"}
+{"id": "lb:2a9e3bde-2a3430ff", "verdict": "reject", "reason": "needs context: Hoppsan is an unexplained pet name"}
+{"id": "r1:56c696578-56c31a593", "verdict": "ok", "en": ["I am just going to put on a hat and gloves.", "I will just put on a hat and gloves."]}
+{"id": "ct:4c4c9c79-4c1789d9", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:28933ff74-289337ebf", "verdict": "reject", "reason": "needs context: unclear who and which stones"}
+{"id": "ct:1a0b0fc9-1a787f60", "verdict": "ok", "en": ["Maryam has lived in Sweden for a long time."]}
+{"id": "r1:42d753e44-42d6398b6", "verdict": "reject", "reason": "fragment: relative clause without a main clause"}
+{"id": "ct:a298d28-a2b1c53", "verdict": "ok", "en": ["First I lived in Gävle for two years.", "At first I lived in Gävle for two years."]}
+{"id": "lb:2a787d63-2a2d65e7", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1a58d1b3-1a6b5a5d", "verdict": "ok", "en": ["Fatoush has lived in Sweden for eight years."]}
+{"id": "lb:b154c06dc-b1d53ab5a", "verdict": "ok", "en": ["His eyes shine.", "His eyes are shining."]}
+{"id": "r1:139ff99a8-139dd4447", "verdict": "reject", "reason": "needs context: ambiguous 'plockade ut ... i köket'"}
+{"id": "lb:b17c86618-b149c0e7d", "verdict": "ok", "en": ["His eyes shone.", "His eyes were shining."]}
+{"id": "r1:2dfa7711b-2df6d590e", "verdict": "ok", "en": ["Someone had turned off the light.", "Somebody had put out the light.", "Someone had switched off the light."]}
+{"id": "lb:2ae5712e-2a82a50f", "verdict": "ok", "en": ["Something blue is shining on Melissa's light sweater.", "Something blue shines on Melissa's light sweater."]}
+{"id": "lb:b16299f10-b1774a346", "verdict": "reject", "reason": "not a construction to imitate: awkward 'det lyste av ... ifrån'"}
+{"id": "r1:7c3a0e2e-7c32077a", "verdict": "ok", "en": ["I turned off all the lights.", "I put out all the lights.", "I switched off all the lights."]}
+{"id": "r1:9a719037a-9a7fe112e", "verdict": "ok", "en": ["Do you want to carry the bag?"]}
+{"id": "ct:f09fb32b-f0b8e645", "verdict": "ok", "en": ["How is the weather today?", "What is the weather like today?"]}

@@ -384,3 +384,81 @@
 {"id": "lb:32b5b8302-3202b4b85", "verdict": "ok", "en": ["It was an earthquake."]}
 {"id": "8s:7e98215", "verdict": "ok", "en": ["Several earthquakes shook the ground in the meantime.", "Several earthquakes shook the ground meanwhile."]}
 {"id": "r1:ac531c21-ac503940", "verdict": "ok", "en": ["I scared the fox when I stood up.", "I frightened the fox when I got up."]}
+{"id": "lb:327b02034-32fb53422", "verdict": "ok", "en": ["She has not won a single competition all winter.", "She has not won a single competition the whole winter.", "She has not won a single contest all winter."]}
+{"id": "r1:a090208ae-a094b999b", "verdict": "ok", "en": ["Her work involves quite a lot of trips.", "Her work involves a good deal of travel.", "Her job involves quite a lot of trips."]}
+{"id": "lb:32d45d723-325f5b760", "verdict": "reject", "reason": "needs context: unspecified military regime, political content"}
+{"id": "8s:161815b", "verdict": "ok", "en": ["They think that the competition is too close to the World Championships.", "They think the competition is too close to the World Cup."]}
+{"id": "8s:7bf5f58", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8e85da63e-8e8547820", "verdict": "ok", "en": ["Think about what it would mean.", "Think of what it would mean.", "Think about what it would involve."]}
+{"id": "8s:13aa451", "verdict": "ok", "en": ["Many believed that Sweden would win the competition.", "Many thought that Sweden would win the competition.", "Many people thought that Sweden would win the competition."]}
+{"id": "8s:0a491e0", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:1340bf7", "verdict": "ok", "en": ["Many believe that Kaj can win the whole competition.", "Many think that Kaj can win the whole competition.", "Many people think that Kaj can win the entire competition."]}
+{"id": "8s:130d95a", "verdict": "ok", "en": ["Many believe that Kaj will win the whole competition.", "Many think that Kaj is going to win the whole competition.", "Many people think that Kaj will win the entire competition."]}
+{"id": "8s:0a63dfd", "verdict": "ok", "en": ["He thinks that he will jump high at the competition.", "He believes that he is going to jump high at the competition."]}
+{"id": "8s:46e86fd", "verdict": "ok", "en": ["Many probably thought that Kajsa had jumped her last competition.", "Many people probably believed that Kajsa had jumped her last competition."]}
+{"id": "8s:7b15f5c", "verdict": "reject", "reason": "needs context: specific news event (a fire)"}
+{"id": "8s:bef8da1", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:7ea7851", "verdict": "ok", "en": ["Many people lack homes after the earthquake.", "Many people are without homes after the earthquake.", "Many people are homeless after the earthquake."]}
+{"id": "8s:851393f", "verdict": "ok", "en": ["It was like a small earthquake.", "It was like a little earthquake."]}
+{"id": "r1:0e9c022a7-0e9ba2b34", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:038f6ff", "verdict": "ok", "en": ["The temperature in the water is getting warmer and warmer.", "The temperature of the water is getting warmer and warmer."]}
+{"id": "lb:3235d06ca-32099ae43", "verdict": "ok", "en": ["At full speed the bus slid a hundred metres.", "At full speed the bus slid a hundred meters.", "The bus slid a hundred metres at full speed."]}
+{"id": "ct:293c85d-2904086", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "lb:32319d99e-3248bd81a", "verdict": "ok", "en": ["They took bronze in the relay.", "They won bronze in the relay."]}
+{"id": "8s:88f18f5", "verdict": "ok", "en": ["About sixty women drove cars in protest.", "Around sixty women drove cars in protest.", "About sixty women drove in protest."]}
+{"id": "8s:062f731", "verdict": "ok", "en": ["WHO works with diseases in the world.", "The WHO works with diseases in the world."]}
+{"id": "lb:102cda2f-102a6645", "verdict": "ok", "en": ["Now something happened out in the corridor.", "Now something was happening out in the corridor."]}
+{"id": "ct:a206807-a28d312", "verdict": "ok", "en": ["Last night it was twenty degrees below zero outside.", "Yesterday evening it was twenty degrees below zero outside.", "Last night it was minus twenty degrees outside."]}
+{"id": "lb:3237a5ccf-32fc7e375", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "r1:ebc7266c6-ebc24a41c", "verdict": "ok", "en": ["He had snow on his lips.", "He had snow on the lips."]}
+{"id": "8s:16a619c", "verdict": "reject", "reason": "needs context: unclear 'också' and 'landet'"}
+{"id": "8s:16e2c47", "verdict": "ok", "en": ["She sings in operas all over the world.", "She sings in operas across the whole world."]}
+{"id": "8s:f974887", "verdict": "ok", "en": ["The sofa was in the way in a corridor.", "The sofa stood in the way in a corridor.", "The couch was in the way in a corridor."]}
+{"id": "lb:32cb2f8b8-321193ca3", "verdict": "reject", "reason": "specific news event/person a learner cannot place"}
+{"id": "r1:035b7f60d-0355be51c", "verdict": "reject", "reason": "needs context: answer to an unseen remark"}
+{"id": "r1:8e897068d-8e89d9038", "verdict": "ok", "en": ["It lay in the shade under the spruces.", "It was lying in the shade under the spruces.", "It lay in the shadow under the spruces."]}
+{"id": "lb:32b4fe67b-32a126f0e", "verdict": "ok", "en": ["Sweden took gold in the relay.", "Sweden won gold in the relay."]}
+{"id": "ct:f01f0d88-f013a705", "verdict": "ok", "en": ["I started to get pain in one arm.", "I began to get pain in one arm.", "One of my arms started to hurt."]}
+{"id": "lb:32e611927-3294717ff", "verdict": "ok", "en": ["For forty years she sang operas in many countries."]}
+{"id": "lb:2a43cdeb-2af9a822", "verdict": "ok", "en": ["Here there are many corridors and many doors.", "There are many corridors and many doors here."]}
+{"id": "lb:2a0d1d43-2a131c21", "verdict": "ok", "en": ["He hears her talking with Pricken and the other rabbits.", "He hears her talk to Pricken and the other rabbits.", "He hears her talking to Pricken and the other rabbits."]}
+{"id": "lb:b1ec7285c-b10870cb6", "verdict": "ok", "en": ["I went out alone into the darkness.", "I walked out alone into the darkness.", "I went out alone into the dark."]}
+{"id": "r1:5e366f612-5e3f43f5e", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "8s:4cf566b", "verdict": "ok", "en": ["Poor people have died in the cold."]}
+{"id": "r1:4b26ec33f-4b221e22a", "verdict": "ok", "en": ["The window was barely a metre above the ground.", "The window was barely a meter above the ground.", "The window was just under a metre above the ground."]}
+{"id": "lb:b10725c20-b1e6cb173", "verdict": "ok", "en": ["Let's go and sit in the car, she suggested.", "We will go and sit down in the car, she suggested."]}
+{"id": "8s:85e1ba9", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:0608e6c", "verdict": "reject", "reason": "needs context: refers to a specific opera"}
+{"id": "lb:1024ecd3-106ee16b", "verdict": "ok", "en": ["Outside in the corridor Jake turned towards Erik.", "Outside in the corridor Jake turned to Erik."]}
+{"id": "r1:ec84967c5-ec8055b9d", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "8s:cc31dea", "verdict": "ok", "en": ["Many municipalities have cameras indoors in their schools."]}
+{"id": "ct:32499ad-3237f3b", "verdict": "ok", "en": ["My forehead is warm and I am freezing.", "My forehead is hot and I am cold.", "I am warm on the forehead and I am freezing."]}
+{"id": "8s:f9f70bc", "verdict": "ok", "en": ["The mice in Malmö are doing well.", "The mice in Malmö have it good."]}
+{"id": "ct:f0116ba3-f0268f08", "verdict": "ok", "en": ["The hair is still wet because he has just showered.", "His hair is still wet because he has just showered.", "His hair is still wet because he has just taken a shower."]}
+{"id": "lb:15a61946-1506bc2a", "verdict": "ok", "en": ["It flew maybe three or four metres above the ground.", "It flew maybe three, four metres above the ground.", "It flew perhaps three or four meters above the ground."]}
+{"id": "r1:2df696c0c-2dfb88946", "verdict": "ok", "en": ["Aubrey Dane bit his lip.", "Aubrey Dane bit her lip."]}
+{"id": "lb:b138d4ace-b15e7b12e", "verdict": "ok", "en": ["Victor blushed and looked down at the ground.", "Victor blushed and looked down into the ground."]}
+{"id": "8s:cc2ed4d", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:01d7d4e97-01d1c4d4f", "verdict": "ok", "en": ["At the end of the corridor stood Smiles.", "Smiles stood at the end of the corridor.", "Smiles was standing at the end of the corridor."]}
+{"id": "8s:db1eff0", "verdict": "ok", "en": ["In several big cities people must stay indoors.", "In several large cities people have to be indoors.", "In several big cities people must be indoors."]}
+{"id": "r1:7c3bdb11-7c3dab99", "verdict": "ok", "en": ["I like the darkness.", "I like the dark."]}
+{"id": "8s:7b528e5", "verdict": "ok", "en": ["Many think that opera is hard to listen to.", "Many people think that opera is tiresome to listen to.", "Many people think that opera is hard to listen to."]}
+{"id": "8s:7b5ce53", "verdict": "ok", "en": ["Now he is going to get more people to like opera.", "Now he will get more people to like opera."]}
+{"id": "ct:f06f083e-f0b0b704", "verdict": "ok", "en": ["I do not like bicycles!", "I do not like bikes!"]}
+{"id": "r1:5d953e062-5d9f7cf2d", "verdict": "ok", "en": ["He intends to offer you to come along.", "He is planning to offer you to come along.", "He intends to invite you to come along."]}
+{"id": "r1:4fec2621c-4feb1f009", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:7dcf46935-7dc5f52eb", "verdict": "ok", "en": ["I was going to offer him a drink, but changed my mind.", "I intended to offer him a drink, but changed my mind.", "I thought of offering him a drink, but changed my mind."]}
+{"id": "8s:f9fe0d4", "verdict": "ok", "en": ["They think that the disease comes from animals.", "They believe that the disease comes from animals."]}
+{"id": "r1:fbc185d18-fbcb08985", "verdict": "ok", "en": ["I think that this is a different kind of darkness.", "I believe that this is another kind of darkness.", "I think that this is another kind of darkness."]}
+{"id": "8s:f37a712", "verdict": "ok", "en": ["The experts think that the disease can be under control by the summer.", "The experts believe that the disease may be under control by the summer.", "The experts think that the disease may be under control by summer."]}
+{"id": "ct:fa77d6db-fa5f292b", "verdict": "ok", "en": ["Do you think that the weather will be beautiful tomorrow?", "Do you think that it will be beautiful weather tomorrow?", "Do you think that the weather will be nice tomorrow?"]}
+{"id": "r1:7492e6897-7495ffb63", "verdict": "ok", "en": ["He seeks her gaze in the darkness.", "He is seeking her gaze in the darkness.", "He looks for her gaze in the dark."]}
+{"id": "lb:1086469d-10eedb8b", "verdict": "ok", "en": ["I lie in my bed in the darkness.", "I am lying in my bed in the darkness.", "I am lying in my bed in the dark."]}
+{"id": "8s:13e973c", "verdict": "ok", "en": ["The darkness in November certainly is hard.", "The darkness in November is certainly difficult.", "The darkness in November sure is hard."]}
+{"id": "lb:155f6f29-15d95913", "verdict": "ok", "en": ["We must try to hide in the darkness!", "We have to try to hide in the darkness!", "We must try to hide in the dark!"]}
+{"id": "r1:cb473a9b4-cb41bf517", "verdict": "ok", "en": ["He shouted it out into the darkness.", "He called it out into the darkness.", "He shouted it out into the dark."]}
+{"id": "lb:2afd639a-2a37baf1", "verdict": "ok", "en": ["There are many kinds of rabbits.", "There are many sorts of rabbits."]}
+{"id": "r1:0e9ff6df9-0e9e2e385", "verdict": "reject", "reason": "needs context: obscure remark"}
+{"id": "8s:8545182", "verdict": "ok", "en": ["Last year was the year of the rabbit.", "Last year it was the year of the rabbit."]}
+{"id": "lb:b107c6987-b1279ff3c", "verdict": "ok", "en": ["The buttons shone like green eyes in the darkness.", "The buttons glowed like green eyes in the darkness.", "The buttons shone like green eyes in the dark."]}
+{"id": "r1:139e8afc7-139b9a941", "verdict": "ok", "en": ["Dahlberg seemed to be far away in the darkness.", "Dahlberg seemed to be far away in the dark."]}

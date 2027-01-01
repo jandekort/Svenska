@@ -1,100 +1,100 @@
 {"id": "lb:2a9cfc5d-2a1985f3", "unit": 2, "sv": "Vi väntar här.", "en": ["We are waiting here.", "We wait here.", "We will wait here."], "source": "LäSBarT", "targets": ["vi/x", "vänta/vb"]}
-{"id": "8s:dbec7ec", "unit": 2, "sv": "Jag kör bil.", "en": ["I drive a car.", "I am driving a car.", "I drive."], "source": "8 Sidor", "targets": ["köra/vb"]}
+{"id": "8s:dbec7ec", "unit": 2, "sv": "Jag kör bil.", "en": ["I drive a car.", "I am driving a car.", "I drive."], "source": "8 Sidor", "targets": ["bil/nn", "köra/vb"]}
 {"id": "ct:a2156e0-a2a8339", "unit": 2, "sv": "De åker båt.", "en": ["They go by boat.", "They are going by boat.", "They travel by boat."], "source": "COCTAILL", "targets": ["båt/nn", "åka/vb"]}
+{"id": "8s:7e808fb", "unit": 2, "sv": "Vi är ett land.", "en": ["We are a country.", "We are one country."], "source": "8 Sidor", "targets": ["land/nn", "vi/x"]}
 {"id": "lb:1078b206-10dd6b8b", "unit": 2, "sv": "Jag stannar här.", "en": ["I am staying here.", "I stay here.", "I will stay here."], "source": "LäSBarT", "targets": ["stanna/vb"]}
 {"id": "r1:13947782a-139651ba2", "unit": 2, "sv": "Vart är jag på väg?", "en": ["Where am I going?", "Where am I headed?", "Where am I on my way to?"], "source": "Bonnier novels", "targets": ["question", "vart/x", "väg/nn"]}
-{"id": "lb:104bc15a-101770f9", "unit": 2, "sv": "Vad vill du?", "en": ["What do you want?"], "source": "LäSBarT", "targets": ["question", "vad/x", "vilja/vb"]}
+{"id": "ct:fa7441f8-fa89e9cb", "unit": 2, "sv": "Jag vet att hon kommer.", "en": ["I know that she is coming.", "I know that she comes.", "I know she is coming."], "source": "COCTAILL", "targets": ["att/x"]}
+{"id": "lb:15fe4f11-15608793", "unit": 2, "sv": "Jag följer med.", "en": ["I am coming along.", "I am coming with you.", "I will come along."], "source": "LäSBarT", "targets": ["följa/vb", "med/x"]}
+{"id": "r1:01d2d8710-01dc1285c", "unit": 2, "sv": "Vill du inte?", "en": ["Do you not want to?"], "source": "Bonnier novels", "targets": ["question", "vilja/vb"]}
 {"id": "lb:157834b2-153291b8", "unit": 2, "sv": "Kan han det?", "en": ["Can he do that?"], "source": "LäSBarT", "targets": ["kunna/vb", "question"]}
 {"id": "8s:7b75103", "unit": 2, "sv": "Ingen vet vart de är på väg.", "en": ["Nobody knows where they are going.", "No one knows where they are going.", "Nobody knows where they are heading."], "source": "8 Sidor", "targets": ["ingen/x", "vart/x", "väg/nn"]}
-{"id": "r1:0e9a0144b-0e9dc6065", "unit": 2, "sv": "Var är Andro?", "en": ["Where is Andro?"], "source": "Bonnier novels", "targets": ["question", "var/x"]}
-{"id": "r1:4b7752a2c-4b7917e9d", "unit": 2, "sv": "Följer ni med?", "en": ["Are you coming along?", "Are you coming with us?", "Are you coming?"], "source": "Bonnier novels", "targets": ["följa/vb", "med/x", "ni/x", "question"]}
 {"id": "8s:0352b77", "unit": 2, "sv": "Polen ligger nära Ukraina.", "en": ["Poland is near Ukraine.", "Poland lies near Ukraine.", "Poland is close to Ukraine.", "Poland is located near Ukraine."], "source": "8 Sidor", "targets": ["nära/x"]}
+{"id": "lb:10dcbd5a-10463671", "unit": 2, "sv": "Var är du?", "en": ["Where are you?"], "source": "LäSBarT", "targets": ["question", "var/x"]}
+{"id": "lb:1025223b-100a55ee", "unit": 2, "sv": "Det vet du ju!", "en": ["You know that!", "But you know that!", "You know that, after all!"], "source": "LäSBarT", "targets": ["ju/x"]}
+{"id": "r1:2df8ed708-2dfc8b25f", "unit": 2, "sv": "Vet ni varför?", "en": ["Do you know why?"], "source": "Bonnier novels", "targets": ["ni/x", "question"]}
+{"id": "r1:37549604a-3755eb027", "unit": 2, "sv": "Tycker du inte?", "en": ["Do you not think so?", "Do you not think?"], "source": "Bonnier novels", "targets": ["question", "tycka/vb"]}
 {"id": "lb:101c6e79-1060da33", "unit": 2, "sv": "Vem är han?", "en": ["Who is he?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
 {"id": "lb:102845c5-10f89210", "unit": 2, "sv": "Det är klart.", "en": ["It is done.", "It is ready.", "It is clear.", "It is finished."], "source": "LäSBarT", "targets": ["klar/av"]}
-{"id": "ct:a248cce-a2d5dbf", "unit": 2, "sv": "Han kör bil.", "en": ["He drives a car.", "He is driving a car.", "He drives."], "source": "COCTAILL", "targets": ["köra/vb"]}
-{"id": "ct:a27b80b-a2d95d3", "unit": 2, "sv": "Hon åker bil.", "en": ["She goes by car.", "She is going by car.", "She travels by car."], "source": "COCTAILL", "targets": ["åka/vb"]}
-{"id": "r1:0f904b8df-0f9cc8fd5", "unit": 2, "sv": "Var finns Francis?", "en": ["Where is Francis?"], "source": "Bonnier novels", "targets": ["finnas/vb", "question", "var/x"]}
+{"id": "8s:f9aeaab", "unit": 2, "sv": "Har du bil?", "en": ["Do you have a car?"], "source": "8 Sidor", "targets": ["bil/nn", "question"]}
+{"id": "ct:a248cce-a2d5dbf", "unit": 2, "sv": "Han kör bil.", "en": ["He drives a car.", "He is driving a car.", "He drives."], "source": "COCTAILL", "targets": ["bil/nn", "köra/vb"]}
+{"id": "ct:a27b80b-a2d95d3", "unit": 2, "sv": "Hon åker bil.", "en": ["She goes by car.", "She is going by car.", "She travels by car."], "source": "COCTAILL", "targets": ["bil/nn", "åka/vb"]}
 {"id": "ct:2c6b525a-2c8c42d8", "unit": 2, "sv": "De har båt.", "en": ["They have a boat."], "source": "COCTAILL", "targets": ["båt/nn"]}
-{"id": "ct:a20c9cb-a22a4dd", "unit": 2, "sv": "Vi har bil.", "en": ["We have a car."], "source": "COCTAILL", "targets": ["vi/x"]}
+{"id": "8s:7e326ab", "unit": 2, "sv": "Jemen är ett land i Mellanöstern.", "en": ["Yemen is a country in the Middle East."], "source": "8 Sidor", "targets": ["land/nn"]}
+{"id": "r1:0e95ea98b-0e9f39acf", "unit": 2, "sv": "Han stannar här.", "en": ["He stays here.", "He is staying here.", "He stops here."], "source": "Bonnier novels", "targets": ["stanna/vb"]}
+{"id": "r1:4b7752a2c-4b7917e9d", "unit": 2, "sv": "Följer ni med?", "en": ["Are you coming along?", "Are you coming with us?", "Are you coming?"], "source": "Bonnier novels", "targets": ["följa/vb", "med/x", "ni/x", "question"]}
 {"id": "lb:2a0eb991-2a0dbcc8", "unit": 2, "sv": "Hon kan inte!", "en": ["She cannot!"], "source": "LäSBarT", "targets": ["kunna/vb"]}
 {"id": "8s:f9bcf74", "unit": 2, "sv": "Ingen vet varför.", "en": ["Nobody knows why.", "No one knows why."], "source": "8 Sidor", "targets": ["ingen/x"]}
-{"id": "lb:15fe4f11-15608793", "unit": 2, "sv": "Jag följer med.", "en": ["I am coming along.", "I am coming with you.", "I will come along."], "source": "LäSBarT", "targets": ["följa/vb", "med/x"]}
-{"id": "8s:7bd1f79", "unit": 2, "sv": "Varför är det så?", "en": ["Why is it like that?", "Why is that so?", "Why is it so?"], "source": "8 Sidor", "targets": ["question", "så/x"]}
-{"id": "r1:37549604a-3755eb027", "unit": 2, "sv": "Tycker du inte?", "en": ["Do you not think so?", "Do you not think?"], "source": "Bonnier novels", "targets": ["question", "tycka/vb"]}
-{"id": "lb:1025223b-100a55ee", "unit": 2, "sv": "Det vet du ju!", "en": ["You know that!", "But you know that!", "You know that, after all!"], "source": "LäSBarT", "targets": ["ju/x"]}
 {"id": "8s:0662baa", "unit": 2, "sv": "Det ligger nära Eskilstuna.", "en": ["It is near Eskilstuna.", "It lies near Eskilstuna.", "It is close to Eskilstuna.", "It is located near Eskilstuna."], "source": "8 Sidor", "targets": ["nära/x"]}
-{"id": "lb:103777b6-10db5f5e", "unit": 2, "sv": "Vem är det?", "en": ["Who is it?", "Who is that?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
-{"id": "ct:a273072-a2d18ee", "unit": 2, "sv": "Hon kör bil.", "en": ["She drives a car.", "She is driving a car.", "She drives."], "source": "COCTAILL", "targets": ["köra/vb"]}
-{"id": "ct:d0a8eec-d06b8d2", "unit": 2, "sv": "Jag åker båt.", "en": ["I go by boat.", "I am going by boat.", "I travel by boat."], "source": "COCTAILL", "targets": ["båt/nn", "åka/vb"]}
-{"id": "r1:0e95ea98b-0e9f39acf", "unit": 2, "sv": "Han stannar här.", "en": ["He stays here.", "He is staying here.", "He stops here."], "source": "Bonnier novels", "targets": ["stanna/vb"]}
-{"id": "r1:4b7a1c8c8-4b723b37f", "unit": 2, "sv": "Vart är vi på väg?", "en": ["Where are we going?", "Where are we headed?", "Where are we on our way to?"], "source": "Bonnier novels", "targets": ["question", "vart/x", "vi/x", "väg/nn"]}
-{"id": "ct:a2561a5-a2b095b", "unit": 2, "sv": "Jag kan inte.", "en": ["I cannot.", "I am not able to."], "source": "COCTAILL", "targets": ["kunna/vb"]}
-{"id": "lb:100a52eb-10beee3e", "unit": 2, "sv": "Jag hittar inte Ronja.", "en": ["I cannot find Ronja.", "I do not find Ronja."], "source": "LäSBarT", "targets": ["hitta/vb"]}
-{"id": "ct:a4248b2-a488bba", "unit": 2, "sv": "Ingen vet det.", "en": ["Nobody knows that.", "No one knows that.", "Nobody knows it.", "No one knows it."], "source": "COCTAILL", "targets": ["ingen/x"]}
-{"id": "r1:2df8ed708-2dfc8b25f", "unit": 2, "sv": "Vet ni varför?", "en": ["Do you know why?"], "source": "Bonnier novels", "targets": ["ni/x", "question"]}
+{"id": "8s:7bd1f79", "unit": 2, "sv": "Varför är det så?", "en": ["Why is it like that?", "Why is that so?", "Why is it so?"], "source": "8 Sidor", "targets": ["question", "så/x"]}
 {"id": "8s:0a4cc96", "unit": 2, "sv": "Varför tycker ni det?", "en": ["Why do you think that?", "Why do you think so?"], "source": "8 Sidor", "targets": ["ni/x", "question", "tycka/vb"]}
-{"id": "lb:32b16d80b-329552d9d", "unit": 2, "sv": "Hon tycker inte att den är för hög.", "en": ["She does not think that it is too high.", "She does not think it is too high."], "source": "LäSBarT", "targets": ["för/x", "hög/av", "tycka/vb"]}
-{"id": "8s:96dbf5b", "unit": 2, "sv": "Bara Banksy vet.", "en": ["Only Banksy knows."], "source": "8 Sidor", "targets": ["bara/x"]}
-{"id": "8s:0a9b287", "unit": 2, "sv": "Den ligger nära Sverige.", "en": ["It is near Sweden.", "It lies near Sweden.", "It is close to Sweden.", "It is located near Sweden."], "source": "8 Sidor", "targets": ["nära/x"]}
-{"id": "8s:0a6a76b", "unit": 2, "sv": "Vem gör vad?", "en": ["Who does what?", "Who is doing what?"], "source": "8 Sidor", "targets": ["question", "vad/x", "vem/x"]}
-{"id": "ct:a283121-a2bb56e", "unit": 2, "sv": "Vem väntar du på?", "en": ["Who are you waiting for?", "Whom are you waiting for?"], "source": "COCTAILL", "targets": ["question", "vem/x", "vänta/vb"]}
-{"id": "ct:a299a3b-a2b5ecc", "unit": 2, "sv": "Ellen kör bil.", "en": ["Ellen drives a car.", "Ellen is driving a car.", "Ellen drives."], "source": "COCTAILL", "targets": ["köra/vb"]}
-{"id": "ct:a2f894d-a2e9cc6", "unit": 2, "sv": "Han åker inte båt.", "en": ["He does not go by boat.", "He is not going by boat.", "He does not travel by boat."], "source": "COCTAILL", "targets": ["båt/nn", "åka/vb"]}
-{"id": "8s:0382161", "unit": 2, "sv": "Jag finns.", "en": ["I exist."], "source": "8 Sidor", "targets": ["finnas/vb"]}
-{"id": "r1:0e9d76a4c-0e9d87cfd", "unit": 2, "sv": "Bill stannar här.", "en": ["Bill stays here.", "Bill is staying here.", "Bill stops here."], "source": "Bonnier novels", "targets": ["stanna/vb"]}
+{"id": "lb:103777b6-10db5f5e", "unit": 2, "sv": "Vem är det?", "en": ["Who is it?", "Who is that?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
+{"id": "ct:a273072-a2d18ee", "unit": 2, "sv": "Hon kör bil.", "en": ["She drives a car.", "She is driving a car.", "She drives."], "source": "COCTAILL", "targets": ["bil/nn", "köra/vb"]}
+{"id": "ct:d0a8eec-d06b8d2", "unit": 2, "sv": "Jag åker båt.", "en": ["I go by boat.", "I am going by boat.", "I travel by boat."], "source": "COCTAILL", "targets": ["båt/nn", "åka/vb"]}
 {"id": "lb:1087a85a-1084898c", "unit": 2, "sv": "Vart ska vi?", "en": ["Where are we going?"], "source": "LäSBarT", "targets": ["question", "vart/x", "vi/x"]}
 {"id": "lb:2a508005-2a75e621", "unit": 2, "sv": "Klart jag kan.", "en": ["Of course I can."], "source": "LäSBarT", "targets": ["klar/av", "kunna/vb"]}
-{"id": "lb:15233ea1-15d0128a", "unit": 2, "sv": "Jag hittar den inte!", "en": ["I cannot find it!", "I do not find it!"], "source": "LäSBarT", "targets": ["hitta/vb"]}
+{"id": "lb:100a52eb-10beee3e", "unit": 2, "sv": "Jag hittar inte Ronja.", "en": ["I cannot find Ronja.", "I do not find Ronja."], "source": "LäSBarT", "targets": ["hitta/vb"]}
 {"id": "r1:4e0415b70-4e067dc10", "unit": 2, "sv": "Det gör inget.", "en": ["It does not matter.", "That does not matter."], "source": "Bonnier novels", "targets": ["ingen/x"]}
-{"id": "lb:10dcbd5a-10463671", "unit": 2, "sv": "Var är du?", "en": ["Where are you?"], "source": "LäSBarT", "targets": ["question", "var/x"]}
+{"id": "8s:0a9b287", "unit": 2, "sv": "Den ligger nära Sverige.", "en": ["It is near Sweden.", "It lies near Sweden.", "It is close to Sweden.", "It is located near Sweden."], "source": "8 Sidor", "targets": ["nära/x"]}
+{"id": "r1:0e9a0144b-0e9dc6065", "unit": 2, "sv": "Var är Andro?", "en": ["Where is Andro?"], "source": "Bonnier novels", "targets": ["question", "var/x"]}
+{"id": "8s:96dbf5b", "unit": 2, "sv": "Bara Banksy vet.", "en": ["Only Banksy knows."], "source": "8 Sidor", "targets": ["bara/x"]}
+{"id": "8s:857a31c", "unit": 2, "sv": "Hon tycker om Barbie.", "en": ["She likes Barbie."], "source": "8 Sidor", "targets": ["om/x", "tycka/vb"]}
+{"id": "lb:10d9804d-108ec571", "unit": 2, "sv": "Vem är du?", "en": ["Who are you?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
+{"id": "lb:2a03b641-2a469cd0", "unit": 2, "sv": "Inez får den.", "en": ["Inez gets it.", "Inez is getting it."], "source": "LäSBarT", "targets": ["få/vb"]}
+{"id": "ct:a283121-a2bb56e", "unit": 2, "sv": "Vem väntar du på?", "en": ["Who are you waiting for?", "Whom are you waiting for?"], "source": "COCTAILL", "targets": ["question", "vem/x", "vänta/vb"]}
+{"id": "ct:a299a3b-a2b5ecc", "unit": 2, "sv": "Ellen kör bil.", "en": ["Ellen drives a car.", "Ellen is driving a car.", "Ellen drives."], "source": "COCTAILL", "targets": ["bil/nn", "köra/vb"]}
+{"id": "ct:a2f894d-a2e9cc6", "unit": 2, "sv": "Han åker inte båt.", "en": ["He does not go by boat.", "He is not going by boat.", "He does not travel by boat."], "source": "COCTAILL", "targets": ["båt/nn", "åka/vb"]}
+{"id": "r1:0e9d76a4c-0e9d87cfd", "unit": 2, "sv": "Bill stannar här.", "en": ["Bill stays here.", "Bill is staying here.", "Bill stops here."], "source": "Bonnier novels", "targets": ["stanna/vb"]}
+{"id": "r1:4b7a1c8c8-4b723b37f", "unit": 2, "sv": "Vart är vi på väg?", "en": ["Where are we going?", "Where are we headed?", "Where are we on our way to?"], "source": "Bonnier novels", "targets": ["question", "vart/x", "vi/x", "väg/nn"]}
+{"id": "lb:b1373f0b3-b1143fcaa", "unit": 2, "sv": "Klart att du får.", "en": ["Of course you may.", "Of course you are allowed to.", "Of course you can."], "source": "LäSBarT", "targets": ["att/x", "få/vb", "klar/av"]}
 {"id": "lb:2ae9001a-2acd624c", "unit": 2, "sv": "Inez följer den.", "en": ["Inez follows it.", "Inez is following it."], "source": "LäSBarT", "targets": ["följa/vb"]}
+{"id": "ct:a2561a5-a2b095b", "unit": 2, "sv": "Jag kan inte.", "en": ["I cannot.", "I am not able to."], "source": "COCTAILL", "targets": ["kunna/vb"]}
+{"id": "lb:15233ea1-15d0128a", "unit": 2, "sv": "Jag hittar den inte!", "en": ["I cannot find it!", "I do not find it!"], "source": "LäSBarT", "targets": ["hitta/vb"]}
+{"id": "ct:a4248b2-a488bba", "unit": 2, "sv": "Ingen vet det.", "en": ["Nobody knows that.", "No one knows that.", "Nobody knows it.", "No one knows it."], "source": "COCTAILL", "targets": ["ingen/x"]}
+{"id": "8s:0ab8ccc", "unit": 2, "sv": "Det är nära Sverige.", "en": ["It is near Sweden.", "It is close to Sweden."], "source": "8 Sidor", "targets": ["nära/x"]}
+{"id": "r1:0f904b8df-0f9cc8fd5", "unit": 2, "sv": "Var finns Francis?", "en": ["Where is Francis?"], "source": "Bonnier novels", "targets": ["question", "var/x"]}
 {"id": "r1:ac5855c2-ac5671da", "unit": 2, "sv": "Är det så?", "en": ["Is that so?", "Is it so?"], "source": "Bonnier novels", "targets": ["question", "så/x"]}
 {"id": "lb:10b3d48d-106b891f", "unit": 2, "sv": "Det går ju inte!", "en": ["That is not possible!", "That does not work!", "It does not work!", "But that is not possible!"], "source": "LäSBarT", "targets": ["ju/x"]}
-{"id": "8s:0ab8ccc", "unit": 2, "sv": "Det är nära Sverige.", "en": ["It is near Sweden.", "It is close to Sweden."], "source": "8 Sidor", "targets": ["nära/x"]}
+{"id": "r1:4b74a40d6-4b77fc3ef", "unit": 2, "sv": "Vem är ni?", "en": ["Who are you?"], "source": "Bonnier novels", "targets": ["ni/x", "question", "vem/x"]}
 {"id": "ct:a2b9e6c-a2be19d", "unit": 2, "sv": "Väntar hon?", "en": ["Is she waiting?", "Does she wait?"], "source": "COCTAILL", "targets": ["question", "vänta/vb"]}
-{"id": "ct:a275984-a205531", "unit": 2, "sv": "Han kör inte bil.", "en": ["He does not drive a car.", "He is not driving a car.", "He does not drive."], "source": "COCTAILL", "targets": ["köra/vb"]}
-{"id": "ct:a2cea31-a2f69a6", "unit": 2, "sv": "De åker inte bil till Spanien.", "en": ["They do not go to Spain by car.", "They are not going to Spain by car.", "They do not travel to Spain by car."], "source": "COCTAILL", "targets": ["åka/vb"]}
+{"id": "ct:a275984-a205531", "unit": 2, "sv": "Han kör inte bil.", "en": ["He does not drive a car.", "He is not driving a car.", "He does not drive."], "source": "COCTAILL", "targets": ["bil/nn", "köra/vb"]}
+{"id": "ct:a2cea31-a2f69a6", "unit": 2, "sv": "De åker inte bil till Spanien.", "en": ["They do not go to Spain by car.", "They are not going to Spain by car.", "They do not travel to Spain by car."], "source": "COCTAILL", "targets": ["bil/nn", "åka/vb"]}
 {"id": "ct:a2088f6-a21b2e2", "unit": 2, "sv": "Har han båt?", "en": ["Does he have a boat?"], "source": "COCTAILL", "targets": ["båt/nn", "question"]}
 {"id": "ct:a284b76-a221e92", "unit": 2, "sv": "Vi stannar här.", "en": ["We stay here.", "We are staying here.", "We stop here."], "source": "COCTAILL", "targets": ["stanna/vb", "vi/x"]}
-{"id": "ct:f0ad6222-f0550716", "unit": 2, "sv": "Vart är du på väg?", "en": ["Where are you going?", "Where are you headed?", "Where are you on your way to?"], "source": "COCTAILL", "targets": ["question", "vart/x", "väg/nn"]}
+{"id": "ct:f04d3a89-f0f22afa", "unit": 2, "sv": "Kommer du med?", "en": ["Are you coming along?", "Are you coming with us?", "Are you coming?"], "source": "COCTAILL", "targets": ["med/x", "question"]}
+{"id": "lb:b109f2b7c-b1dbbd361", "unit": 2, "sv": "Följer du med?", "en": ["Are you coming along?", "Are you coming with me?", "Are you coming with us?", "Are you coming?"], "source": "LäSBarT", "targets": ["följa/vb", "med/x", "question"]}
+{"id": "r1:b9d8a394e-b9dee9901", "unit": 2, "sv": "Jag är på väg.", "en": ["I am on my way.", "I am on the way."], "source": "Bonnier novels", "targets": ["väg/nn"]}
 {"id": "r1:d27651aae-d27be4e7c", "unit": 2, "sv": "Sam hittar den inte.", "en": ["Sam does not find it.", "Sam cannot find it."], "source": "Bonnier novels", "targets": ["hitta/vb"]}
 {"id": "8s:7ba694e", "unit": 2, "sv": "Ingen vet.", "en": ["Nobody knows.", "No one knows."], "source": "8 Sidor", "targets": ["ingen/x"]}
 {"id": "ct:1acbd59a-1a78dbe1", "unit": 2, "sv": "Var är de?", "en": ["Where are they?"], "source": "COCTAILL", "targets": ["question", "var/x"]}
-{"id": "lb:b109f2b7c-b1dbbd361", "unit": 2, "sv": "Följer du med?", "en": ["Are you coming along?", "Are you coming with me?", "Are you coming with us?", "Are you coming?"], "source": "LäSBarT", "targets": ["följa/vb", "med/x", "question"]}
-{"id": "8s:16bc393", "unit": 2, "sv": "Varför det är så vet ingen.", "en": ["Nobody knows why it is like that.", "No one knows why it is like that.", "Nobody knows why it is so.", "Nobody knows why that is so."], "source": "8 Sidor", "targets": ["ingen/x", "så/x"]}
-{"id": "r1:4b74a40d6-4b77fc3ef", "unit": 2, "sv": "Vem är ni?", "en": ["Who are you?"], "source": "Bonnier novels", "targets": ["ni/x", "question", "vem/x"]}
-{"id": "lb:2a8fd4d3-2abe755d", "unit": 2, "sv": "Vad tycker ni?", "en": ["What do you think?"], "source": "LäSBarT", "targets": ["ni/x", "question", "tycka/vb", "vad/x"]}
-{"id": "lb:2a2944d4-2aab17bf", "unit": 2, "sv": "Han står ju där!", "en": ["He is standing right there!", "He is standing there!", "But he is standing there!"], "source": "LäSBarT", "targets": ["ju/x"]}
-{"id": "r1:4e03ae499-4e0473c1d", "unit": 2, "sv": "Jag är klar.", "en": ["I am done.", "I am finished.", "I am ready."], "source": "Bonnier novels", "targets": ["klar/av"]}
-{"id": "r1:56c2b91f9-56c5990c3", "unit": 2, "sv": "Hur går det för Pierre?", "en": ["How is it going for Pierre?", "How is Pierre doing?"], "source": "Bonnier novels", "targets": ["för/x", "question"]}
-{"id": "lb:1021e21e-10ec05fe", "unit": 2, "sv": "Vad står på?", "en": ["What is going on?", "What is happening?"], "source": "LäSBarT", "targets": ["question", "vad/x"]}
-{"id": "lb:102ed7df-10099498", "unit": 2, "sv": "Vad gör hon?", "en": ["What is she doing?", "What does she do?"], "source": "LäSBarT", "targets": ["question", "vad/x"]}
-{"id": "lb:1049601b-10deeccd", "unit": 2, "sv": "Vad är det?", "en": ["What is it?", "What is that?"], "source": "LäSBarT", "targets": ["question", "vad/x"]}
+{"id": "r1:0e9e68421-0e9e78547", "unit": 2, "sv": "Är det inte så?", "en": ["Is it not so?", "Is that not so?", "Is it not like that?"], "source": "Bonnier novels", "targets": ["question", "så/x"]}
+{"id": "8s:c4a01e6", "unit": 2, "sv": "Varför tycker du det?", "en": ["Why do you think that?", "Why do you think so?"], "source": "8 Sidor", "targets": ["question", "tycka/vb"]}
+{"id": "8s:135d9fb", "unit": 2, "sv": "Det får jag inte.", "en": ["I am not allowed to do that.", "I am not allowed to.", "I may not do that."], "source": "8 Sidor", "targets": ["få/vb"]}
+{"id": "ct:a2d258e-a26b0f5", "unit": 2, "sv": "Har Jonas bil?", "en": ["Does Jonas have a car?"], "source": "COCTAILL", "targets": ["bil/nn", "question"]}
+{"id": "lb:10e559ac-108e345c", "unit": 2, "sv": "Vem är hon?", "en": ["Who is she?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
+{"id": "lb:159478cb-15f823e6", "unit": 2, "sv": "Vart ska du?", "en": ["Where are you going?"], "source": "LäSBarT", "targets": ["question", "vart/x"]}
+{"id": "ct:f0ad6222-f0550716", "unit": 2, "sv": "Vart är du på väg?", "en": ["Where are you going?", "Where are you headed?", "Where are you on your way to?"], "source": "COCTAILL", "targets": ["question", "vart/x", "väg/nn"]}
+{"id": "r1:49caa71e6-49c1d9ef7", "unit": 2, "sv": "Vem är jag?", "en": ["Who am I?"], "source": "Bonnier novels", "targets": ["question", "vem/x"]}
+{"id": "lb:2a03bc5b-2a8b4530", "unit": 2, "sv": "Vill du det?", "en": ["Do you want that?", "Do you want to?"], "source": "LäSBarT", "targets": ["question", "vilja/vb"]}
+{"id": "r1:4e0b24d97-4e0236e86", "unit": 2, "sv": "Där är en bil.", "en": ["There is a car.", "A car is there."], "source": "Bonnier novels", "targets": ["bil/nn"]}
+{"id": "ct:a20c9cb-a22a4dd", "unit": 2, "sv": "Vi har bil.", "en": ["We have a car."], "source": "COCTAILL", "targets": ["bil/nn", "vi/x"]}
 {"id": "8s:0609d2b", "unit": 2, "sv": "Han är på väg tillbaka.", "en": ["He is on his way back.", "He is on the way back."], "source": "8 Sidor", "targets": ["väg/nn"]}
-{"id": "r1:b9d8a394e-b9dee9901", "unit": 2, "sv": "Jag är på väg.", "en": ["I am on my way.", "I am on the way."], "source": "Bonnier novels", "targets": ["väg/nn"]}
 {"id": "8s:3ec7f17", "unit": 2, "sv": "De är på väg till Tyskland.", "en": ["They are on their way to Germany.", "They are on the way to Germany."], "source": "8 Sidor", "targets": ["väg/nn"]}
 {"id": "8s:f9366ef", "unit": 2, "sv": "Hon är på väg till USA.", "en": ["She is on her way to the USA.", "She is on the way to the USA.", "She is on her way to the US."], "source": "8 Sidor", "targets": ["väg/nn"]}
+{"id": "ct:fab8169c-faebceac", "unit": 2, "sv": "Jonas har bil.", "en": ["Jonas has a car."], "source": "COCTAILL", "targets": ["bil/nn"]}
 {"id": "ct:a2b65c3-a2f483f", "unit": 2, "sv": "De har en båt.", "en": ["They have a boat."], "source": "COCTAILL", "targets": ["båt/nn"]}
-{"id": "ct:a2fb2e2-a2aa9c4", "unit": 2, "sv": "Jonas har en bil och en båt.", "en": ["Jonas has a car and a boat."], "source": "COCTAILL", "targets": ["båt/nn"]}
-{"id": "8s:034ae1b", "unit": 2, "sv": "Vad är EU?", "en": ["What is the EU?", "What is EU?"], "source": "8 Sidor", "targets": ["question", "vad/x"]}
-{"id": "r1:01d2d8710-01dc1285c", "unit": 2, "sv": "Vill du inte?", "en": ["Do you not want to?"], "source": "Bonnier novels", "targets": ["question", "vilja/vb"]}
+{"id": "ct:f09a4ca1-f0a855e4", "unit": 2, "sv": "Jag har en bil.", "en": ["I have a car."], "source": "COCTAILL", "targets": ["bil/nn"]}
+{"id": "ct:a2fb2e2-a2aa9c4", "unit": 2, "sv": "Jonas har en bil och en båt.", "en": ["Jonas has a car and a boat."], "source": "COCTAILL", "targets": ["bil/nn", "båt/nn"]}
 {"id": "lb:10d1d93e-108bf9fc", "unit": 2, "sv": "Jag vill inte!", "en": ["I do not want to!"], "source": "LäSBarT", "targets": ["vilja/vb"]}
-{"id": "lb:10d9804d-108ec571", "unit": 2, "sv": "Vem är du?", "en": ["Who are you?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
-{"id": "lb:10e559ac-108e345c", "unit": 2, "sv": "Vem är hon?", "en": ["Who is she?"], "source": "LäSBarT", "targets": ["question", "vem/x"]}
 {"id": "8s:85e01c5", "unit": 2, "sv": "Det vet vi.", "en": ["We know that.", "That we know."], "source": "8 Sidor", "targets": ["vi/x"]}
-{"id": "r1:0f9600f05-0f94ce1bc", "unit": 2, "sv": "Vad är de?", "en": ["What are they?"], "source": "Bonnier novels", "targets": ["question", "vad/x"]}
-{"id": "lb:10e8acad-108ce3a5", "unit": 2, "sv": "Vad vill han?", "en": ["What does he want?"], "source": "LäSBarT", "targets": ["question", "vad/x", "vilja/vb"]}
-{"id": "lb:154b777c-15e6225d", "unit": 2, "sv": "Vet du vad!", "en": ["You know what!", "Do you know what!"], "source": "LäSBarT", "targets": ["vad/x"]}
-{"id": "lb:159478cb-15f823e6", "unit": 2, "sv": "Vart ska du?", "en": ["Where are you going?"], "source": "LäSBarT", "targets": ["question", "vart/x"]}
-{"id": "ct:2922691-298583e", "unit": 2, "sv": "Vem är Frida?", "en": ["Who is Frida?"], "source": "COCTAILL", "targets": ["question", "vem/x"]}
-{"id": "r1:49caa71e6-49c1d9ef7", "unit": 2, "sv": "Vem är jag?", "en": ["Who am I?"], "source": "Bonnier novels", "targets": ["question", "vem/x"]}
-{"id": "ct:2c1d4a49-2c7f1a58", "unit": 2, "sv": "Vad gör vi?", "en": ["What do we do?", "What are we doing?"], "source": "COCTAILL", "targets": ["question", "vad/x", "vi/x"]}
-{"id": "lb:15e03525-15a3789e", "unit": 2, "sv": "Vad gör du?", "en": ["What are you doing?", "What do you do?"], "source": "LäSBarT", "targets": ["question", "vad/x"]}
-{"id": "ct:9d0f9f6f-9da5b00b", "unit": 2, "sv": "Vad gör han?", "en": ["What is he doing?", "What does he do?"], "source": "COCTAILL", "targets": ["question", "vad/x"]}
-{"id": "lb:15f63844-1532cfb9", "unit": 2, "sv": "Vad gör ni?", "en": ["What are you doing?", "What do you do?"], "source": "LäSBarT", "targets": ["ni/x", "question", "vad/x"]}
+{"id": "lb:2a25eade-2af23ad3", "unit": 2, "sv": "Det vill de.", "en": ["They want that.", "That is what they want."], "source": "LäSBarT", "targets": ["vilja/vb"]}
+{"id": "lb:2a291659-2ac8e389", "unit": 2, "sv": "Inez vill inte.", "en": ["Inez does not want to."], "source": "LäSBarT", "targets": ["vilja/vb"]}
 {"id": "8s:06205b2", "unit": 2, "sv": "De åker till USA.", "en": ["They are going to the USA.", "They go to the USA.", "They are going to the US.", "They are travelling to the USA."], "source": "8 Sidor", "targets": ["åka/vb"]}
+{"id": "ct:2922691-298583e", "unit": 2, "sv": "Vem är Frida?", "en": ["Who is Frida?"], "source": "COCTAILL", "targets": ["question", "vem/x"]}
 {"id": "ct:9de5baa9-9d2aa9b8", "unit": 2, "sv": "Vart går hon?", "en": ["Where is she going?", "Where does she go?"], "source": "COCTAILL", "targets": ["question", "vart/x"]}
-{"id": "ct:a22de4b-a271425", "unit": 2, "sv": "Vad gör Emil?", "en": ["What is Emil doing?", "What does Emil do?"], "source": "COCTAILL", "targets": ["question", "vad/x"]}
-{"id": "lb:2a03bc5b-2a8b4530", "unit": 2, "sv": "Vill du det?", "en": ["Do you want that?", "Do you want to?"], "source": "LäSBarT", "targets": ["question", "vilja/vb"]}
-{"id": "8s:7bae75e", "unit": 2, "sv": "Den finns på Youtube.", "en": ["It is on Youtube.", "It is available on Youtube.", "It exists on Youtube."], "source": "8 Sidor", "targets": ["finnas/vb"]}
-{"id": "8s:857a31c", "unit": 2, "sv": "Hon tycker om Barbie.", "en": ["She likes Barbie."], "source": "8 Sidor", "targets": ["om/x", "tycka/vb"]}
+{"id": "lb:2a6f7037-2a61b593", "unit": 2, "sv": "När åker du?", "en": ["When are you leaving?", "When do you leave?", "When are you going?", "When do you go?"], "source": "LäSBarT", "targets": ["question", "åka/vb"]}
+{"id": "r1:4e031dfa5-4e0c1b281", "unit": 2, "sv": "Det är ni.", "en": ["It is you."], "source": "Bonnier novels", "targets": ["ni/x"]}
+{"id": "r1:4e03ae499-4e0473c1d", "unit": 2, "sv": "Jag är klar.", "en": ["I am done.", "I am finished.", "I am ready."], "source": "Bonnier novels", "targets": ["klar/av"]}
+{"id": "ct:a292da0-a20ca75", "unit": 2, "sv": "Han kör inte.", "en": ["He does not drive.", "He is not driving."], "source": "COCTAILL", "targets": ["köra/vb"]}
+{"id": "8s:4c8721e", "unit": 2, "sv": "Rosberg kör en Mercedes.", "en": ["Rosberg drives a Mercedes.", "Rosberg is driving a Mercedes."], "source": "8 Sidor", "targets": ["köra/vb"]}
+{"id": "lb:104e3934-108381c4", "unit": 2, "sv": "Jag bara vet det.", "en": ["I just know it.", "I just know that."], "source": "LäSBarT", "targets": ["bara/x"]}

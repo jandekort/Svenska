@@ -341,3 +341,10 @@
 {"id": "r1:c4d52cc3b-c4d62e341", "verdict": "ok", "en": ["Are you going now?", "Are you leaving now?"]}
 {"id": "ct:f0e8c14f-f0b29347", "verdict": "ok", "en": ["My name is Pia Bodin.", "I am called Pia Bodin."]}
 {"id": "r1:c4d9c5aaa-c4d32b209", "verdict": "ok", "en": ["I mean Gunhild."]}
+{"id": "r1:01d84ab5f-01de98ba1", "verdict": "ok", "en": ["My name is Otto.", "I am called Otto."]}
+{"id": "lb:10859b1a-10e6e415", "verdict": "reject", "reason": "specific name a learner cannot place (Bernabeu); needs context"}
+{"id": "8s:03600b2", "verdict": "ok", "en": ["He rides in a bus.", "He is riding in a bus.", "He travels in a bus.", "He is travelling in a bus."]}
+{"id": "ct:1a131dc2-1a13e0dc", "verdict": "ok", "en": ["How many are you?", "How many of you are there?"]}
+{"id": "8s:85a5b54", "verdict": "ok", "en": ["They are on holiday in Stockholm.", "They are on vacation in Stockholm."]}
+{"id": "8s:0a80360", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "ct:fa57c26d-fac676cf", "verdict": "ok", "en": ["Greece is a country in Europe."]}

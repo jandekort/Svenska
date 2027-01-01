@@ -350,3 +350,35 @@
 {"id": "8s:4c15b8f", "verdict": "ok", "en": ["Lots of people are without jobs.", "Lots of people are without a job.", "Many people are without jobs."]}
 {"id": "8s:c4a9a22", "verdict": "ok", "en": ["Lots of people are without work.", "Many people are without work."]}
 {"id": "lb:325f7bf5e-325f5f026", "verdict": "ok", "en": ["The teams have four matches left to play.", "The teams have four games left to play."]}
+{"id": "8s:135b56b", "verdict": "ok", "en": ["Today, Thursday, the school is open again."]}
+{"id": "8s:7b72049", "verdict": "reject", "reason": "needs context: court news, unclear which woman"}
+{"id": "lb:10a56f3e-10ef6c87", "verdict": "ok", "en": ["I sit down on the bike.", "I get on the bike.", "I sit down on the bicycle."]}
+{"id": "ct:fa05b548-fa287acb", "verdict": "ok", "en": ["The dentist only takes a holiday for two weeks.", "The dentist only takes a vacation for two weeks.", "The dentist only takes two weeks of holiday."]}
+{"id": "8s:1335bda", "verdict": "ok", "en": ["Today, Friday, the school is open as usual."]}
+{"id": "8s:db941ef", "verdict": "ok", "en": ["In some jobs there is a lack of people who can work.", "In some jobs there are not enough people who can work."]}
+{"id": "8s:c4d3e38", "verdict": "reject", "reason": "needs context: court news, unclear which woman"}
+{"id": "ct:4c3688ce-4c15ba99", "verdict": "ok", "en": ["Do you feel like coming along?", "Would you like to come along?", "Do you want to come along?"]}
+{"id": "8s:13604c4", "verdict": "reject", "reason": "needs context: 'studenten' means the school-leaving graduation here, misleading next to the new word student"}
+{"id": "8s:4c882f2", "verdict": "ok", "en": ["They are not allowed to go to school for a few months.", "They may not go to school for a few months."]}
+{"id": "8s:06f256f", "verdict": "reject", "reason": "not to imitate: statement ending in a question mark"}
+{"id": "r1:01d594a5c-01d441399", "verdict": "reject", "reason": "needs context: unclear which name"}
+{"id": "lb:108aa305-1042fcf8", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:13a0b7f", "verdict": "reject", "reason": "needs context: idiom 'ta studenten' (graduate), misleading next to the new word student"}
+{"id": "r1:d021f092-d02bf234", "verdict": "reject", "reason": "error: name misspelt (Getrud)"}
+{"id": "r1:d0244d36-d02bac85", "verdict": "ok", "en": ["Dad laughs.", "Dad is laughing."]}
+{"id": "r1:d0289b00-d027602f", "verdict": "ok", "en": ["Mum laughs.", "Mum is laughing.", "Mom laughs.", "Mom is laughing."]}
+{"id": "8s:7b34d97", "verdict": "ok", "en": ["She works as a nurse in Malmö.", "She is working as a nurse in Malmö."]}
+{"id": "ct:f083ec1f-f0ac5035", "verdict": "ok", "en": ["What do they eat?", "What are they eating?"]}
+{"id": "ct:f0a80717-f002fda4", "verdict": "ok", "en": ["Why are you laughing?", "Why do you laugh?"]}
+{"id": "8s:13b87fc", "verdict": "ok", "en": ["They have a big office in Gothenburg.", "They have a large office in Gothenburg.", "They have a big office in Göteborg."]}
+{"id": "ct:f0bdb105-f0a2ebd4", "verdict": "ok", "en": ["How do you eat?", "How are you eating?"]}
+{"id": "ct:f0dce142-f02742ca", "verdict": "ok", "en": ["How do you sleep?", "How are you sleeping?"]}
+{"id": "ct:1a19d450-1a5ef6fb", "verdict": "ok", "en": ["We eat.", "We are eating."]}
+{"id": "ct:1a20359c-1a93f05e", "verdict": "ok", "en": ["I want to eat now."]}
+{"id": "r1:707d00c11-707ccc75e", "verdict": "reject", "reason": "needs context: unknown person and situation"}
+{"id": "lb:10eb6373-10ce645d", "verdict": "ok", "en": ["Jenny laughs.", "Jenny is laughing."]}
+{"id": "ct:1a2664b5-1ae9ec92", "verdict": "ok", "en": ["Are you going to eat at home?", "Will you eat at home?"]}
+{"id": "8s:c4c3452", "verdict": "ok", "en": ["Many students are without a job this summer.", "Many students are without jobs this summer."]}
+{"id": "8s:c4f1a59", "verdict": "ok", "en": ["That is a lot of money for many students.", "It is a lot of money for many students."]}
+{"id": "r1:13964d449-139fd9d98", "verdict": "ok", "en": ["Do you sleep well?", "Are you sleeping well?"]}
+{"id": "ct:a201dde-a2e3130", "verdict": "ok", "en": ["Is he sleeping?", "Does he sleep?"]}

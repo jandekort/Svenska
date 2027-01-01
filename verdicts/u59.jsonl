@@ -382,3 +382,89 @@
 {"id": "r1:a0e67435e-a0eba5710", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
 {"id": "r1:a0eb1dc2c-a0e51c70c", "verdict": "ok", "en": ["It is about fifty meters long.", "It is about fifty metres long.", "It is approximately fifty meters long."]}
 {"id": "r1:b9dba56a8-b9d1d113a", "verdict": "ok", "en": ["So I had managed to reach him.", "I had thus managed to reach him.", "So I had succeeded in reaching him."]}
+{"id": "r1:4e0382089-4e034b932", "verdict": "ok", "en": ["They continue across the fields.", "They continue over the fields.", "They are continuing across the fields."]}
+{"id": "8s:0318f0e", "verdict": "reject", "reason": "needs context: unclear which group and which information"}
+{"id": "r1:a59cfedcc-a59ddf82a", "verdict": "ok", "en": ["He leaned back to reach his drink.", "He leaned back in order to reach his drink."]}
+{"id": "8s:f92eb3b", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "8s:f93aba4", "verdict": "ok", "en": ["Serious diseases have killed many people throughout history.", "Severe diseases have killed many people throughout history.", "Serious illnesses have killed many people through history."]}
+{"id": "8s:f9c08e4", "verdict": "ok", "en": ["Many people have injuries.", "Many people are injured."]}
+{"id": "8s:06439b4", "verdict": "reject", "reason": "Swedish error: 'De två andra personer' should be 'personerna'"}
+{"id": "8s:13b3c35", "verdict": "reject", "reason": "specific news event and organisation"}
+{"id": "8s:165e527", "verdict": "ok", "en": ["People with serious diseases also live longer than before.", "People with serious illnesses also live longer than before.", "People with severe diseases also live longer than earlier."]}
+{"id": "8s:727cc7e", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "8s:7b08f9d", "verdict": "reject", "reason": "needs context: 'sedan' continues an unseen explanation"}
+{"id": "8s:851337a", "verdict": "ok", "en": ["The experts do not think that the disease is dangerous to people.", "The experts do not believe that the disease is dangerous for humans.", "The experts do not think the disease is dangerous to humans."]}
+{"id": "r1:7498f2565-7492684a8", "verdict": "ok", "en": ["She swam fifty metres under water.", "She swam fifty meters underwater."]}
+{"id": "r1:61ff38f22-61f963b89", "verdict": "ok", "en": ["It was dark as a wardrobe.", "It was as dark as a closet."]}
+{"id": "ct:a291c65-a28e9e9", "verdict": "ok", "en": ["After nine years you finish compulsory school.", "After nine years one finishes compulsory school."]}
+{"id": "8s:0aaa2e8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16f1a46", "verdict": "ok", "en": ["Several hundred thousand people gathered in the centre.", "Several hundred thousand people gathered downtown."]}
+{"id": "r1:5e30a3f41-5e3715dd0", "verdict": "ok", "en": ["He got tears in his eyes from smoke."]}
+{"id": "ct:4ceba4b8-4c0d7475", "verdict": "ok", "en": ["The Swedes do not like rowdy people.", "Swedes do not like noisy people."]}
+{"id": "lb:32d373d5e-32954a78b", "verdict": "ok", "en": ["The women came in eighth place and the men seventh.", "The ladies came in eighth place and the men seventh."]}
+{"id": "ct:a2898da-a28d2b1", "verdict": "ok", "en": ["There is a cupboard and a wardrobe in the room.", "There is a cabinet and a closet in the room."]}
+{"id": "ct:4c530682-4cd6551c", "verdict": "ok", "en": ["Sara goes to compulsory school.", "Sara is in compulsory school."]}
+{"id": "r1:61fdb8cc4-61fe459f4", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:28928ca80-2898b8407", "verdict": "ok", "en": ["He immediately turned towards her with a broad smile.", "He turned to her at once with a wide smile."]}
+{"id": "ct:f0d16aed-f039983d", "verdict": "ok", "en": ["I do not want any noisy neighbours.", "I do not want to have any rowdy neighbours."]}
+{"id": "lb:3220f8c03-32dd8c642", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:ddcea226e-ddcfc33a9", "verdict": "ok", "en": ["He loves French literature."]}
+{"id": "r1:8d9cd266e-8d9f943fc", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:fbc4d2dbb-fbc6b2bf3", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "ct:a2203cd-a2497e9", "verdict": "ok", "en": ["All children in Sweden must go to compulsory school.", "All children in Sweden have to attend compulsory school."]}
+{"id": "ct:2cf50ea1-2c8eb9c1", "verdict": "ok", "en": ["Sometimes you find big holes in cliffs and mountains.", "Sometimes one finds large holes in rocks and mountains."]}
+{"id": "r1:ebc021625-ebcb36ce8", "verdict": "ok", "en": ["Joe laughed deep down in his chest."]}
+{"id": "8s:3ea436f", "verdict": "ok", "en": ["It was rowdy in Uppsala this weekend.", "There was trouble in Uppsala at the weekend."]}
+{"id": "8s:7e11b63", "verdict": "ok", "en": ["He came in eighth place among the men."]}
+{"id": "8s:4c4d7a7", "verdict": "ok", "en": ["Bob Dylan got the Nobel Prize in Literature.", "Bob Dylan received the Nobel Prize in Literature."]}
+{"id": "ct:4cc88c16-4c06a86c", "verdict": "ok", "en": ["It is cosy in the blanket."]}
+{"id": "8s:134d515", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:f01513d0-f0969154", "verdict": "ok", "en": ["He puts one of the armchairs between the bed and the wardrobe.", "He is putting one of the armchairs between the bed and the closet."]}
+{"id": "ct:f0377a49-f01a724f", "verdict": "ok", "en": ["All Swedish children go to compulsory school for nine years.", "All Swedish children attend compulsory school for nine years."]}
+{"id": "r1:d274e6059-d274f593c", "verdict": "ok", "en": ["He steps into the rocket again.", "He is stepping into the rocket again."]}
+{"id": "8s:cc926ff", "verdict": "ok", "en": ["Ten thousand people gathered in the city centre.", "Ten thousand people gathered in the centre of the city."]}
+{"id": "r1:b9df5bb8a-b9d85ea72", "verdict": "ok", "en": ["It is such an obvious solution."]}
+{"id": "r1:ed6637106-ed6a9d1d5", "verdict": "ok", "en": ["She leaned against his chest."]}
+{"id": "r1:ebc7be8bb-ebcf86d66", "verdict": "ok", "en": ["The shoulders would become broad in a few years.", "The shoulders would get broad in a few years."]}
+{"id": "8s:72a1b7a", "verdict": "ok", "en": ["It may get rowdy in Thailand this weekend.", "There may be trouble in Thailand this weekend."]}
+{"id": "ct:a2a0d96-a290baa", "verdict": "ok", "en": ["What is the eighth month of the year called?"]}
+{"id": "8s:4c512b2", "verdict": "ok", "en": ["He gave thanks for the Nobel Prize in Literature.", "He said thank you for the Nobel Prize in Literature."]}
+{"id": "r1:4fe2ea7cc-4fe6baf9c", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "lb:8a82ec553-8a1de2b74", "verdict": "ok", "en": ["All children are to go to compulsory school.", "All children shall attend compulsory school."]}
+{"id": "8s:0617cc5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be8d7c8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:077ce8f8d-0774125ca", "verdict": "ok", "en": ["Miranda gives her a bath and washes her hair.", "Miranda is giving her a bath and washing her hair."]}
+{"id": "8s:a44b2b2", "verdict": "ok", "en": ["The leaders must arrive at a solution soon.", "The leaders have to reach a solution soon."]}
+{"id": "8s:f079134", "verdict": "ok", "en": ["It has been rowdy in Egypt this weekend.", "There has been trouble in Egypt this weekend."]}
+{"id": "lb:322d2abda-3238ef479", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:5d9a00307-5d9de9a35", "verdict": "reject", "reason": "fragment without a main clause"}
+{"id": "lb:32f684c12-32fe58f10", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a47e830", "verdict": "ok", "en": ["All of Sweden's opponents in the group are ahead.", "All Sweden's opponents in the group are ahead."]}
+{"id": "8s:4c4f3e6", "verdict": "ok", "en": ["Last weekend the eighth film in the series came out.", "Last weekend the eighth movie in the series came."]}
+{"id": "8s:4c6ff7b", "verdict": "ok", "en": ["Thousands of people gathered on Friday in the centre of Barcelona.", "Thousands of people gathered in Barcelona's centre on Friday."]}
+{"id": "8s:888259a", "verdict": "ok", "en": ["Girls get better grades in compulsory school than boys."]}
+{"id": "8s:a4c6bb8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f38293f", "verdict": "ok", "en": ["Russia is the most difficult opponent in Sweden's group.", "Russia is the toughest opponent in Sweden's group."]}
+{"id": "8s:168c060", "verdict": "ok", "en": ["Many thousands of people gathered in the centre of Gothenburg last Saturday.", "Many thousand people gathered in Gothenburg's centre on Saturday."]}
+{"id": "8s:3efa267", "verdict": "ok", "en": ["It was rowdy in Gislaved in Småland this weekend.", "There was trouble in Gislaved in Småland at the weekend."]}
+{"id": "8s:46123e2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c09d16", "verdict": "ok", "en": ["Spain is probably the most difficult opponent in Sweden's group.", "Spain is probably the toughest opponent in Sweden's group."]}
+{"id": "8s:72539af", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bbf216", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bcbf79", "verdict": "ok", "en": ["It is the eighth time that Norway's women win the European Championship.", "It is the eighth time that Norway's women have won the European Championship."]}
+{"id": "8s:7e516d7", "verdict": "ok", "en": ["People use only half of the clothes in their wardrobe.", "People only use half of the clothes in their closet."]}
+{"id": "8s:850df89", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:852be8a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:be5e5a9", "verdict": "ok", "en": ["For many years Israelis and Palestinians have been enemies.", "Israelis and Palestinians have been enemies for many years."]}
+{"id": "8s:c49c657", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dbf68fb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0627ef4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0adb010", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47fae48", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7ef0c59", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96492a5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:a4e3c0a", "verdict": "ok", "en": ["Israeli and Palestinian leaders say that they hope for peace.", "Israeli and Palestinian leaders say that they are hoping for peace."]}
+{"id": "lb:3220f286c-3255d33dd", "verdict": "ok", "en": ["In the match against the USA he rested.", "He rested in the game against the USA."]}
+{"id": "lb:32378c72c-32aa71811", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a595ccd3e-a59c1183d", "verdict": "ok", "en": ["Darling, let us try to rest now."]}
+{"id": "ct:299a387-29f77c1", "verdict": "reject", "reason": "exercise instruction"}

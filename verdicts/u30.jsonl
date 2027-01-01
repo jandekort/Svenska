@@ -347,3 +347,95 @@
 {"id": "r1:7c3b6cef-7c3ed3d2", "verdict": "reject", "reason": "grammar: supine of irregular verb (gått), not reached"}
 {"id": "8s:0670df8", "verdict": "reject", "reason": "needs context: unclear 'där'"}
 {"id": "r1:0e9b9de5e-0e93b91d5", "verdict": "reject", "reason": "colloquial spelling: nån, mej"}
+{"id": "ct:f04fe056-f0b012e6", "verdict": "ok", "en": ["In my free time I played chess and football.", "In my spare time I played chess and football.", "In my free time I played chess and soccer."]}
+{"id": "r1:b9dadcf59-b9daca459", "verdict": "reject", "reason": "needs context: unclear which picture, idiomatic"}
+{"id": "r1:d2765b7e7-d270f9572", "verdict": "ok", "en": ["He wants it immediately, this very second.", "He wants it at once, this very second."]}
+{"id": "8s:cc36654", "verdict": "reject", "reason": "needs context: 'trots det', unclear which journey"}
+{"id": "8s:13a9b2e", "verdict": "ok", "en": ["He started practising tennis again.", "He began to practise tennis again.", "He started training tennis again."]}
+{"id": "r1:035b9d955-035830012", "verdict": "ok", "en": ["I immediately pretend to sleep.", "I immediately pretend to be asleep.", "I pretend to sleep at once."]}
+{"id": "8s:96b6750", "verdict": "reject", "reason": "needs context: unclear 'där' and 'hennes'"}
+{"id": "r1:2890c43c2-2892c89aa", "verdict": "ok", "en": ["When he spoke, his voice was very calm.", "When he talked, his voice was very calm."]}
+{"id": "r1:4b754120d-4b7892c3d", "verdict": "ok", "en": ["She has played tennis with Björn Borg."]}
+{"id": "r1:035ea10c9-035483bb9", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "lb:103f2faa-10ef3a63", "verdict": "ok", "en": ["Lisa got to sleep at Grandpa's for the rest of the night.", "Lisa was allowed to sleep at Grandpa's for the rest of the night.", "Lisa got to sleep at her grandfather's for the rest of the night."]}
+{"id": "8s:16cab4d", "verdict": "ok", "en": ["The fire started after an accident.", "The fire began after an accident."]}
+{"id": "lb:32e0a83e3-327b73a96", "verdict": "ok", "en": ["The planes can fly as usual for the rest of the day.", "The planes can fly as usual during the rest of the day."]}
+{"id": "lb:b1c10ab62-b1efca47b", "verdict": "ok", "en": ["The rest of the day continues the same way as it has begun.", "The rest of the day continues the same way as it has started."]}
+{"id": "8s:db04f4e", "verdict": "ok", "en": ["Many people loved her poems.", "A lot of people loved her poems."]}
+{"id": "8s:f0dec2c", "verdict": "ok", "en": ["The rest of the match was even.", "The rest of the game was even."]}
+{"id": "8s:f0ec984", "verdict": "ok", "en": ["She managed the jump quite well.", "She handled the jump quite well.", "She managed the jump pretty well."]}
+{"id": "8s:16b1515", "verdict": "ok", "en": ["They are staying for the rest of the year.", "They stay for the rest of the year.", "They remain for the rest of the year."]}
+{"id": "8s:3e474eb", "verdict": "ok", "en": ["He has played very good tennis.", "He has been playing very good tennis."]}
+{"id": "r1:8e8422b37-8e8083e22", "verdict": "ok", "en": ["For the rest of the evening he had been quiet.", "The rest of the evening he had been silent.", "He had been quiet for the rest of the evening."]}
+{"id": "8s:4c1fa60", "verdict": "ok", "en": ["It is a book of poems.", "It is a book with poems."]}
+{"id": "8s:7b11822", "verdict": "ok", "en": ["The fire will burn during the whole Olympics.", "The fire will burn throughout the Olympics.", "The fire is going to burn during the entire Olympics."]}
+{"id": "r1:cb43e02af-cb49ea7ab", "verdict": "reject", "reason": "needs context: unclear 'det gjorde hon'"}
+{"id": "8s:db5f2b5", "verdict": "ok", "en": ["July was unusually cold."]}
+{"id": "8s:72fa2bd", "verdict": "ok", "en": ["She regrets that today.", "She regrets it today."]}
+{"id": "r1:00efd6ed-00e72ba9", "verdict": "ok", "en": ["It goes with the age.", "It comes with age.", "It is part of the age."]}
+{"id": "ct:a21b4d4-a225f13", "verdict": "ok", "en": ["We joked and laughed a lot."]}
+{"id": "8s:ccaff25", "verdict": "ok", "en": ["Millions of people love their music."]}
+{"id": "8s:72647d8", "verdict": "reject", "reason": "needs context: unclear 'det' that turns"}
+{"id": "lb:32216dadb-32f0fe4c5", "verdict": "ok", "en": ["They say that they have found secret papers.", "They say they have found secret documents."]}
+{"id": "lb:32e6762e7-320594bfc", "verdict": "reject", "reason": "specific news: football club and league season"}
+{"id": "r1:74987c935-7492bba19", "verdict": "reject", "reason": "needs context: fragment-like reply"}
+{"id": "lb:32268b89b-321e74f81", "verdict": "reject", "reason": "specific news: company's losses"}
+{"id": "8s:135caba", "verdict": "ok", "en": ["The election must be within two months.", "The election has to be within two months.", "The election must be held within two months."]}
+{"id": "r1:acbbb7754-acb8a2e96", "verdict": "ok", "en": ["Other women check their faces.", "Other women are checking their faces."]}
+{"id": "lb:8aada13e0-8af714c61", "verdict": "reject", "reason": "error: two sentences run together"}
+{"id": "8s:1391834", "verdict": "ok", "en": ["Today it is not fair.", "It is not fair today."]}
+{"id": "r1:149cdc776-1496d891f", "verdict": "ok", "en": ["He waited for half an hour."]}
+{"id": "8s:f049a8c", "verdict": "ok", "en": ["Nobody regrets that today.", "No one regrets that today.", "Nobody regrets it today."]}
+{"id": "8s:969798e", "verdict": "reject", "reason": "specific news: sailing race finish"}
+{"id": "r1:bb944f2a4-bb997779f", "verdict": "ok", "en": ["Was it her age?"]}
+{"id": "r1:8d9144dfa-8d92b2f15", "verdict": "ok", "en": ["She turns fifteen in July.", "She will be fifteen in July."]}
+{"id": "r1:0f938f51f-0f98c4aa2", "verdict": "ok", "en": ["Within a week we were back again."]}
+{"id": "lb:2a97faa6-2afc516a", "verdict": "ok", "en": ["It is a secret place."]}
+{"id": "r1:42d4d5759-42d9df80c", "verdict": "ok", "en": ["I regretted my words at the same moment.", "I regretted my words in the same moment."]}
+{"id": "8s:0a0933b", "verdict": "ok", "en": ["It is the age.", "It is age."]}
+{"id": "lb:b1bae3b44-b1da058fe", "verdict": "ok", "en": ["Within a minute or so she was back at his side.", "Within a minute she was back at his side."]}
+{"id": "lb:32f4bf181-3284b44e8", "verdict": "ok", "en": ["It is secret.", "It is a secret."]}
+{"id": "lb:327075b39-32b31f7b7", "verdict": "ok", "en": ["The man is Danish but lives in Sweden."]}
+{"id": "8s:3e513fa", "verdict": "ok", "en": ["It rained a lot in July.", "It rained much in July."]}
+{"id": "r1:1395f93d8-139c1bc41", "verdict": "ok", "en": ["He regretted it at the same moment that he said it.", "He regretted it the same moment he said it."]}
+{"id": "r1:42d4855da-42df51b6b", "verdict": "ok", "en": ["I was the same age.", "I was of the same age."]}
+{"id": "ct:a2320db-a2b9cf9", "verdict": "ok", "en": ["The teacher jokes with Emil and Hanna, who come too late.", "The teacher is joking with Emil and Hanna, who arrive too late.", "The teacher jokes with Emil and Hanna, who are late."]}
+{"id": "r1:4e0fa8190-4e057b4ef", "verdict": "reject", "reason": "colloquial spelling: dar"}
+{"id": "r1:c4df0cddc-c4d63d567", "verdict": "ok", "en": ["They talked together for fifteen minutes.", "They spoke together for fifteen minutes."]}
+{"id": "8s:7293758", "verdict": "ok", "en": ["He gets several million kronor a year.", "He gets several million kronor per year.", "He receives several million kronor a year."]}
+{"id": "lb:10bfe17d-10820fe8", "verdict": "ok", "en": ["I turn the bike around and quietly say goodbye.", "I turn the bicycle and quietly say goodbye."]}
+{"id": "lb:8a93bf9ef-8a9a59a42", "verdict": "reject", "reason": "error: 'var' for 'vara'"}
+{"id": "8s:13a38a7", "verdict": "reject", "reason": "specific person and film; needs context"}
+{"id": "lb:10ee42b6-10f0192c", "verdict": "ok", "en": ["I myself stare into the fire.", "I myself am staring into the fire."]}
+{"id": "r1:4b706c274-4b7af95b1", "verdict": "ok", "en": ["It is a difficult age.", "It is a hard age."]}
+{"id": "8s:85a9c7a", "verdict": "ok", "en": ["The fire started in a forest.", "The fire began in a forest."]}
+{"id": "r1:61f703c0c-61f73c18e", "verdict": "reject", "reason": "needs context: odd out of context, about dying"}
+{"id": "8s:9697056", "verdict": "reject", "reason": "needs context: 'det valet'"}
+{"id": "r1:7c396330-7c3179da", "verdict": "ok", "en": ["Sara is my age.", "Sara is of my age."]}
+{"id": "r1:a59a454b3-a59e46d0e", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:f32b615", "verdict": "reject", "reason": "needs context: which age"}
+{"id": "8s:0325b8e", "verdict": "reject", "reason": "needs context: specific news event"}
+{"id": "r1:07768a6e3-077e3cfd1", "verdict": "ok", "en": ["Tomorrow it is Gabriel's birthday.", "Tomorrow is Gabriel's birthday."]}
+{"id": "lb:103d4ddf-10817945", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:0779c94ae-077b1b9b3", "verdict": "ok", "en": ["We take a walk in the park.", "We are taking a walk in the park.", "We go for a walk in the park."]}
+{"id": "lb:10a2870d-10cea86d", "verdict": "ok", "en": ["He looks to be my age.", "He seems to be my age.", "He appears to be my age."]}
+{"id": "8s:0a4d265", "verdict": "ok", "en": ["There were people of different ages."]}
+{"id": "r1:22cd2734b-22c99ec50", "verdict": "ok", "en": ["He looked into the fire again."]}
+{"id": "8s:137f77f", "verdict": "ok", "en": ["They are about the same age.", "They are roughly the same age.", "They are approximately the same age."]}
+{"id": "r1:6723bf452-672b65b3b", "verdict": "ok", "en": ["Age has no power over him."]}
+{"id": "8s:16520d7", "verdict": "reject", "reason": "specific news: sports team and award"}
+{"id": "ct:f008b7f8-f072bac1", "verdict": "ok", "en": ["We only had a few thousand kronor.", "We had only a few thousand kronor.", "We only had some thousand kronor."]}
+{"id": "8s:3eae0da", "verdict": "reject", "reason": "specific news: sports team and match"}
+{"id": "8s:3ebffd4", "verdict": "reject", "reason": "specific news: sports team and match"}
+{"id": "8s:47076bf", "verdict": "reject", "reason": "specific news: sports team and match"}
+{"id": "r1:f78203e9-f783bbcd", "verdict": "reject", "reason": "needs context: unclear 'det', idiomatic"}
+{"id": "lb:10c13351-105d9bee", "verdict": "ok", "en": ["On the floor sit two guys of his own age.", "Two guys his own age are sitting on the floor.", "On the floor two boys his own age are sitting."]}
+{"id": "8s:7218b4b", "verdict": "reject", "reason": "specific news: sports team and match"}
+{"id": "ct:f08b5759-f0cd6d4a", "verdict": "ok", "en": ["He has shopped for several hundred kronor.", "He has bought things for several hundred kronor."]}
+{"id": "ct:a251c90-a283a94", "verdict": "ok", "en": ["How far is it between ICA and Konsum?"]}
+{"id": "ct:f0b5e7df-f006a531", "verdict": "ok", "en": ["There was war again between Sweden and Russia.", "It was war again between Sweden and Russia."]}
+{"id": "ct:fa81777c-fae1a248", "verdict": "ok", "en": ["On the road between Enköping and Uppsala the car suddenly stopped.", "On the way between Enköping and Uppsala the car suddenly stopped."]}
+{"id": "8s:9627330", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:965ce9e", "verdict": "reject", "reason": "needs context: 'den rättegången'"}
+{"id": "8s:967fa8f", "verdict": "ok", "en": ["Others get a few kronor an hour.", "Others get a few kronor per hour.", "Others get some kronor an hour."]}
+{"id": "8s:a4f5b0d", "verdict": "ok", "en": ["She got to play for half an hour.", "She was allowed to play for half an hour."]}

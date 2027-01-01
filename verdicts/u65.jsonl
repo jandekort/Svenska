@@ -407,3 +407,124 @@
 {"id": "r1:519913fa-519a9073", "verdict": "ok", "en": ["In that way he made me unsure.", "In that way he made me insecure.", "That way he made me unsure."]}
 {"id": "r1:519d934a-519b742c", "verdict": "ok", "en": ["In a way it was wonderful.", "In a way, it was lovely."]}
 {"id": "r1:56c35ec1b-56c9d253b", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:706434e53-70691c31f", "verdict": "ok", "en": ["Lightning cut through the air above them as the storm approached.", "Lightning cut through the air above them when the storm approached.", "Flashes of lightning cut through the air above them as the storm approached."]}
+{"id": "r1:7c3c2686-7c368431", "verdict": "ok", "en": ["It was a small comfortable car he had.", "It was a small, comfortable car that he had."]}
+{"id": "r1:694235691-694a3dd8c", "verdict": "ok", "en": ["Below the farm was an old road.", "Below the farm there was an old road."]}
+{"id": "8s:16f6d0d", "verdict": "ok", "en": ["The weather is nice for those who like sun and swimming.", "The weather is lovely for those who like sun and swimming."]}
+{"id": "r1:69488c780-694da3d62", "verdict": "ok", "en": ["When the bus had stopped, I got off.", "When the bus had stopped, I stepped off."]}
+{"id": "r1:353890541-3537de6d3", "verdict": "ok", "en": ["He had totally forgotten it.", "He had completely forgotten it.", "He had totally forgotten about it."]}
+{"id": "8s:4c267f5", "verdict": "ok", "en": ["Researchers at Luleå University of Technology are going to start doing research on snow.", "Researchers at Luleå University of Technology will start researching snow."]}
+{"id": "lb:3211da0d1-32f32b909", "verdict": "ok", "en": ["It is a scandal that so many children die.", "It is a scandal that so many children are dying."]}
+{"id": "8s:85b15b9", "verdict": "reject", "reason": "needs context: unclear which 'badet', news fragment"}
+{"id": "r1:8d959e2e2-8d97351c1", "verdict": "ok", "en": ["We got off the bus at the church.", "We stepped off the bus by the church."]}
+{"id": "8s:f9b0c28", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "ct:2cec7e89-2c599e0d", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "8s:88b5f20", "verdict": "ok", "en": ["They have not found any technical faults.", "They have not found any technical errors."]}
+{"id": "r1:d39ec3063-d39c7acf5", "verdict": "ok", "en": ["Had the scandal become too much for her?"]}
+{"id": "r1:5e30fd874-5e3f29146", "verdict": "reject", "reason": "needs context: obscure idiom 'så det skar', colloquial 'sen'"}
+{"id": "r1:ed6508450-ed666e8cb", "verdict": "ok", "en": ["When he felt better, he got out of the car.", "When he felt better, he stepped out of the car."]}
+{"id": "8s:4c3688b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:06dd4b8", "verdict": "ok", "en": ["There they found a small bone from a dinosaur.", "They found a small bone from a dinosaur there."]}
+{"id": "8s:7240b04", "verdict": "reject", "reason": "error in Swedish: doubled 'ut ut', incomplete sentence"}
+{"id": "8s:f320743", "verdict": "ok", "en": ["Milk is supposed to give strong bones.", "Milk is said to give strong bones."]}
+{"id": "8s:4713e6c", "verdict": "reject", "reason": "needs context: unclear 'det hände'"}
+{"id": "8s:c4541f8", "verdict": "ok", "en": ["Her horse Herta has injured its leg and cannot compete.", "Her horse Herta has hurt her leg and cannot compete."]}
+{"id": "ct:2cec81dc-2c0e5f54", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:0f9a04507-0f9c26b55", "verdict": "ok", "en": ["What on earth does the old woman need seven dogs for?", "What in the world does the old woman want with seven dogs?"]}
+{"id": "8s:0369bd7", "verdict": "ok", "en": ["Violence against women exists all over the world.", "Violence against women exists in the whole world."]}
+{"id": "r1:8da6fcdf3-8da0203a6", "verdict": "reject", "reason": "colloquial spelling (sånt), fragment"}
+{"id": "r1:077bff471-077790e75", "verdict": "ok", "en": ["Anna lay there and was wide awake.", "There lay Anna, wide awake."]}
+{"id": "ct:29c2c16-29dfe26", "verdict": "ok", "en": ["What would you like to become world champion in?", "What would you like to be world champion in?"]}
+{"id": "8s:3ebaa98", "verdict": "ok", "en": ["The government wants to invest a lot of money in the climate.", "The government wants to put a lot of money into the climate."]}
+{"id": "lb:10943462-103bcb0b", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "lb:3225b84e4-321e0f206", "verdict": "ok", "en": ["For three hours, earth and mud slid down over the villages.", "For three hours, soil and mud came down over the villages."]}
+{"id": "ct:d03f155-d01831d", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:0f98432c5-0f9ad983c", "verdict": "ok", "en": ["Tabary was in seventh heaven."]}
+{"id": "r1:61f281057-61f0d5591", "verdict": "ok", "en": ["The old woman showed the photos to the other old woman."]}
+{"id": "8s:0aca391", "verdict": "ok", "en": ["There is a lot of violence in the country of Haiti.", "There is much violence in the country of Haiti."]}
+{"id": "r1:49c2103bb-49c48cd20", "verdict": "ok", "en": ["How often had her parents repeated that warning?"]}
+{"id": "r1:b9da58d42-b9d0ef5ad", "verdict": "ok", "en": ["I was still awake when he came.", "I was still awake when he arrived."]}
+{"id": "ct:9d38b1f7-9dda1dec", "verdict": "ok", "en": ["On the other hand, one did not see her so often in the churches.", "On the other hand, you did not see her so often in the churches."]}
+{"id": "lb:8aa8437b9-8a0983371", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32dc7bdd8-3209c2213", "verdict": "reject", "reason": "error in the Swedish (blev hängde)"}
+{"id": "lb:b1e324a06-b14c58dbe", "verdict": "ok", "en": ["I crawled into the tent and waited."]}
+{"id": "lb:1509a8b3-15217b64", "verdict": "ok", "en": ["Frida stirred around with her hands in the mud.", "Frida stirred around with her hands in the clay."]}
+{"id": "r1:149a7ab1a-1492fd3bf", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d9bf268-9d1ca702", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "8s:96e4d65", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:32113a165-321785803", "verdict": "ok", "en": ["Now there can be more violence in the country.", "Now there may be more violence in the country."]}
+{"id": "lb:8a0dfec48-8a09f59d7", "verdict": "ok", "en": ["You can choose whichever health centre you want in the whole country.", "You can choose any health centre you want in the whole country."]}
+{"id": "r1:5d9b86e0a-5d914a26f", "verdict": "ok", "en": ["He repeated his question, and she woke up.", "He repeated his question, and she woke with a start."]}
+{"id": "r1:2892e6ed0-28976d7ac", "verdict": "ok", "en": ["Poirot, on the other hand, was very amused by the scene.", "Poirot, on the other hand, had great fun at the scene."]}
+{"id": "lb:326f50d0c-32f0f7aa3", "verdict": "ok", "en": ["In the football match, things went more calmly.", "Things were calmer in the football match."]}
+{"id": "lb:b16f99373-b1509b32b", "verdict": "ok", "en": ["Someone was coming down in the entrance again.", "Someone came down in the doorway again."]}
+{"id": "8s:06faf57", "verdict": "ok", "en": ["Anyone who protests in the street can get a fine.", "Whoever protests in the street can be fined."]}
+{"id": "r1:22cd90baa-22ce9b207", "verdict": "ok", "en": ["It was Karanja who finally decided the matter.", "It was Karanja who settled the matter in the end."]}
+{"id": "r1:706e5717d-706a1c1f6", "verdict": "ok", "en": ["Only one road and the railway go here, as you see.", "Only one road and the railway come here, as you can see."]}
+{"id": "r1:5e3897c9f-5e3e46b45", "verdict": "ok", "en": ["Lots of small animals were crawling on the ground.", "The ground was crawling with small animals."]}
+{"id": "8s:cc59f0e", "verdict": "ok", "en": ["Earth and mud have slid down in the mountains.", "Soil and mud have come down in the mountains."]}
+{"id": "ct:2c2fbf94-2c69453a", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:f0f03a3c-f0d39844", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "8s:0ad9474", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c5eeb1", "verdict": "ok", "en": ["People in the city are afraid of the violence.", "People in the town are afraid of the violence."]}
+{"id": "r1:502de25a1-5022dbab0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a49e7ef", "verdict": "ok", "en": ["The union had a meeting at the Hilton hotel in Malmö.", "The trade union had a meeting at the Hilton hotel in Malmö."]}
+{"id": "r1:0e9b8a1f3-0e9a58428", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:49cd46da2-49ca6752b", "verdict": "ok", "en": ["That was what decided the matter.", "It was that which settled the matter."]}
+{"id": "lb:b16bc0030-b16a3a28c", "verdict": "ok", "en": ["I walked through the garden and crawled into the tent.", "I went through the garden and crawled into the tent."]}
+{"id": "8s:967bc36", "verdict": "ok", "en": ["The warning comes from Sweden's embassy in Great Britain.", "The warning comes from the Swedish embassy in Great Britain."]}
+{"id": "r1:139fc84a5-139d62136", "verdict": "ok", "en": ["Despite this, the mood is still very good.", "In spite of this, the atmosphere is still very good."]}
+{"id": "r1:749986c95-7495b5bbb", "verdict": "ok", "en": ["She gaped at the fact that the education was so long.", "She gaped at the training being so long."]}
+{"id": "ct:9da98dc3-9d851441", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8830267", "verdict": "ok", "en": ["The children in seventh grade did not come to school.", "The children in the seventh grade did not come to school."]}
+{"id": "r1:8da428d42-8da718d75", "verdict": "reject", "reason": "colloquial spelling (sej)"}
+{"id": "lb:b1762e558-b1b6fbe60", "verdict": "ok", "en": ["He fills the stable with his calm sense of security.", "He fills the stable with his calm security."]}
+{"id": "r1:ab804e5f-ab876e5c", "verdict": "reject", "reason": "dated idiom, not something to imitate"}
+{"id": "r1:61fb561cd-61fad59bc", "verdict": "ok", "en": ["Stig, on the other hand, did not need to dress up."]}
+{"id": "lb:32bd9581a-323102814", "verdict": "ok", "en": ["Violence is a big problem at football matches in Italy.", "Violence is a major problem at football matches in Italy."]}
+{"id": "r1:28910f87b-28934170b", "verdict": "ok", "en": ["I have to buy them privately, of course.", "I must buy them privately, of course."]}
+{"id": "r1:0f9b836b4-0f9094bd7", "verdict": "ok", "en": ["Trokhim jumped down and opened the gate."]}
+{"id": "lb:32edefac7-32b4a0359", "verdict": "reject", "reason": "headline run together with sentence"}
+{"id": "8s:c42a050", "verdict": "ok", "en": ["The Social Democrats want to invest in more jobs in the forest."]}
+{"id": "8s:4cbfa8f", "verdict": "ok", "en": ["Many roads and railways have been destroyed by the water."]}
+{"id": "r1:ebca5e015-ebcef8c50", "verdict": "ok", "en": ["The child crawled up to one of the dogs and frightened it.", "The child crawled up to one of the dogs and scared it."]}
+{"id": "ct:4c00e64e-4ca3dc9d", "verdict": "reject", "reason": "about a text the learner cannot see"}
+{"id": "r1:8d9cbccf9-8d9324097", "verdict": "ok", "en": ["The whole body is about to go to pieces.", "The whole body is falling to pieces."]}
+{"id": "ct:d08ff65-d0189b1", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "8s:1378866", "verdict": "ok", "en": ["Now he is the seventh best player in the world."]}
+{"id": "lb:32f651e72-32c9fbfb8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc8222c", "verdict": "ok", "en": ["There is war and violence in the country."]}
+{"id": "8s:cca6203", "verdict": "ok", "en": ["The violence and the unrest in the country of Venezuela continue.", "The violence and the fighting in the country of Venezuela continue."]}
+{"id": "8s:f04b5d9", "verdict": "ok", "en": ["The violence in the country of Syria is getting worse and worse.", "The violence in the country of Syria is becoming ever worse."]}
+{"id": "8s:f3cabf1", "verdict": "ok", "en": ["The unrest and the violence continue in the country of Turkey.", "The fighting and the violence continue in the country of Turkey."]}
+{"id": "8s:163d7aa", "verdict": "ok", "en": ["The violence in the streets is increasing in Sweden.", "The violence on the streets is increasing in Sweden."]}
+{"id": "8s:16499b0", "verdict": "ok", "en": ["There was a lot of trouble and violence in the streets.", "There was a lot of fighting and violence on the streets."]}
+{"id": "8s:3e8ea4f", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "8s:3ee3890", "verdict": "ok", "en": ["There is war and violence in many countries."]}
+{"id": "8s:4619f67", "verdict": "ok", "en": ["They are going to stop the violence in the city.", "They will stop the violence in the town."]}
+{"id": "8s:7bedab1", "verdict": "ok", "en": ["Many municipalities have wished for better roads and railways.", "Many municipalities have wanted better roads and railways."]}
+{"id": "8s:7ec5f6b", "verdict": "ok", "en": ["They protested against the violence in the city.", "They protested against the violence in the town."]}
+{"id": "8s:884892b", "verdict": "ok", "en": ["There is more and more violence in the country of Iraq."]}
+{"id": "8s:961bafb", "verdict": "ok", "en": ["The water has destroyed houses, railways, roads and bridges."]}
+{"id": "8s:96320e8", "verdict": "ok", "en": ["There has been a lot of violence in the city of Eskilstuna.", "There has been a lot of violence in the town of Eskilstuna."]}
+{"id": "8s:beb21a5", "verdict": "ok", "en": ["After the election in Iraq, the violence in the country decreased.", "After the election in Iraq, the violence in the country went down."]}
+{"id": "8s:beeddb8", "verdict": "ok", "en": ["The railway between the two cities is going to get better.", "The railway between the two towns will be better."]}
+{"id": "8s:c4d95dd", "verdict": "ok", "en": ["The government is investing money in making the schools better.", "The government invests money in making the schools better."]}
+{"id": "8s:ccc9f3a", "verdict": "ok", "en": ["The violence in Swedish schools has increased."]}
+{"id": "8s:db04cc6", "verdict": "ok", "en": ["The UN says that violence exists all over the world.", "The UN says that there is violence all over the world."]}
+{"id": "8s:dbf0c72", "verdict": "ok", "en": ["There is violence in the country of Ethiopia in Africa."]}
+{"id": "8s:f093dc2", "verdict": "ok", "en": ["Violence against teachers is becoming more and more common in the schools.", "Violence against teachers is getting increasingly common in the schools."]}
+{"id": "8s:f3b9530", "verdict": "ok", "en": ["The dispute is about another country, namely Iran.", "The quarrel is about another country, namely Iran."]}
+{"id": "8s:06a318f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ae0b0b", "verdict": "ok", "en": ["As a child he fled from the violence in the country of Congo-Kinshasa."]}
+{"id": "r1:0e9004b3f-0e9ec6208", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32091aa71-329d806d1", "verdict": "ok", "en": ["In Karachi the protests turned into violence.", "In Karachi the protests turned to violence."]}
+{"id": "r1:353be3ae1-353d07a30", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e0ef9e45-4e0f71e9b", "verdict": "ok", "en": ["It is the atmosphere I am after.", "It is the mood that I am after."]}
+{"id": "lb:3259eb38b-329e12671", "verdict": "ok", "en": ["The violence in Pakistan has increased this year."]}
+{"id": "ct:32e2948-320741b", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "lb:32a99ee26-32738f500", "verdict": "reject", "reason": "specific political news event"}
+{"id": "r1:61fe8f25c-61ff4fa6a", "verdict": "ok", "en": ["Now he was only waiting for his punishment.", "Now he was just waiting for his punishment."]}
+{"id": "lb:32d066554-32eb8be16", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:f0f7c9fa-f071daeb", "verdict": "ok", "en": ["We are standing at the hatch.", "We stand at the hatch.", "We are standing at the counter."]}
+{"id": "r1:7dc9324ea-7dca6941b", "verdict": "ok", "en": ["We fell asleep without having crawled into bed.", "We fell asleep without having crawled under the covers."]}

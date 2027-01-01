@@ -428,3 +428,107 @@
 {"id": "r1:7063d1c35-7066f533b", "verdict": "ok", "en": ["She took a napkin and wiped his uniform.", "She took a napkin and dried his uniform."]}
 {"id": "r1:9a76ba880-9a70faa9e", "verdict": "ok", "en": ["Now father will mutter and mother cry.", "Now father is going to mutter and mother cry.", "Now father will mutter and mother will cry."]}
 {"id": "r1:d27d6a46c-d2744e135", "verdict": "ok", "en": ["There are two comfortable chairs, and one uncomfortable chair.", "There are two comfortable chairs and an uncomfortable chair."]}
+{"id": "r1:694c1dcbd-69496822b", "verdict": "ok", "en": ["Ebba comforted him and wiped away the water.", "Ebba consoled him and wiped away the water.", "Ebba comforted him and wiped the water away."]}
+{"id": "r1:ed63df51f-ed62da92e", "verdict": "ok", "en": ["They would never let their guests down.", "They would never let down their guests.", "They would never fail their guests."]}
+{"id": "lb:3238c0c2a-32332771a", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "r1:cb423fdee-cb4230f8d", "verdict": "reject", "reason": "fragment without subject; needs context"}
+{"id": "8s:472a23a", "verdict": "ok", "en": ["Food with a lot of sugar and fat makes people fat.", "Food with much sugar and fat makes people fat."]}
+{"id": "lb:2a2c139f-2ac4f8b6", "verdict": "ok", "en": ["She comforts Elin and then she goes and gets food.", "She is comforting Elin and then she goes and gets food.", "She comforts Elin and then she goes and fetches food."]}
+{"id": "r1:49c1416ad-49cba81e5", "verdict": "ok", "en": ["What was it that was so terrible?", "What was it that was so awful?"]}
+{"id": "r1:01d15148d-01d16752f", "verdict": "ok", "en": ["Three times he has hoped, three times the hope has been betrayed.", "Three times he has hoped, three times hope has been betrayed."]}
+{"id": "8s:7b9f6fe", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "8s:1647427", "verdict": "ok", "en": ["So the court of appeal changed the district court's judgment a little.", "So the court of appeal changed the district court's verdict a little."]}
+{"id": "r1:51975d03-519e51a5", "verdict": "ok", "en": ["I intended to say goodbye forever.", "I was going to say goodbye forever.", "I meant to say goodbye forever."]}
+{"id": "r1:0e93d4b74-0e900a2af", "verdict": "ok", "en": ["It was cold and terribly uncomfortable.", "It was cold and awfully uncomfortable."]}
+{"id": "8s:85364d8", "verdict": "ok", "en": ["It is food with a lot of sugar, fat and salt.", "That is food with a lot of sugar, fat and salt."]}
+{"id": "lb:324180cc5-32987f27e", "verdict": "reject", "reason": "specific person and political event a learner cannot place"}
+{"id": "r1:5022305cc-502420716", "verdict": "ok", "en": ["Mom was always happy, positive and curious about life.", "Mum was always happy, positive and curious about life.", "Mother was always happy, positive and curious about life."]}
+{"id": "8s:1319337", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "r1:67230e069-672f374c0", "verdict": "ok", "en": ["She would live forever just like me.", "She would live forever exactly like me.", "She was going to live forever just like me."]}
+{"id": "ct:fa28e23f-fa86c634", "verdict": "ok", "en": ["She is probably coming.", "She will probably come.", "She probably comes."]}
+{"id": "8s:9683e3f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:502a438e2-50283ff7b", "verdict": "ok", "en": ["This was a rather terrible time.", "This was a quite terrible time.", "This was a pretty awful time."]}
+{"id": "r1:0e936a70d-0e9ac32a3", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:0a5e0ed", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "r1:a0e9c6914-a0ed86b93", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:519291be-519f566c", "verdict": "reject", "reason": "colloquial (sen, stack); needs context"}
+{"id": "r1:353475726-3533019d9", "verdict": "ok", "en": ["Andrew was probably one of her children.", "Andrew was presumably one of her children."]}
+{"id": "8s:7e24588", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "r1:4e0cce239-4e08e362f", "verdict": "reject", "reason": "needs context: unknown person; about dying"}
+{"id": "8s:4706615", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "r1:56ca20a29-56cc6666f", "verdict": "ok", "en": ["No one was eternally young.", "Nobody was eternally young.", "No one was forever young."]}
+{"id": "8s:a474057", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "8s:beddd22", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "8s:f364b4d", "verdict": "reject", "reason": "specific person in a news event a learner cannot place"}
+{"id": "8s:f9c3d10", "verdict": "reject", "reason": "unsuitable: violent (murder)"}
+{"id": "ct:1aef4f03-1a74512d", "verdict": "ok", "en": ["We studied a lot but also had many parties.", "We studied a lot but also had a lot of parties."]}
+{"id": "ct:1aef846a-1a8a5ecc", "verdict": "ok", "en": ["Sara says that they will be there by lunch.", "Sara says that they will arrive by lunch.", "Sara says they are there by lunch."]}
+{"id": "ct:297d637-294e93d", "verdict": "ok", "en": ["It must be your turn to cook.", "It must be your turn to make food.", "It has to be your turn to cook."]}
+{"id": "ct:2cb0c0e5-2c974200", "verdict": "ok", "en": ["I hope that it will be a fun party.", "I hope that it is going to be a fun party.", "I hope that it will be a nice party."]}
+{"id": "ct:4ca214a8-4c216453", "verdict": "ok", "en": ["Some weeks everyone eats dinner on their own.", "Some weeks each one eats dinner by themselves.", "Certain weeks everyone eats dinner alone."]}
+{"id": "8s:0a5d7ef", "verdict": "reject", "reason": "needs context: unclear 'där'; news event"}
+{"id": "ct:9d2316fb-9d4d86b2", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:a2bacac-a2a0db3", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:4e0e78f1a-4e0c4902b", "verdict": "ok", "en": ["One went up and lit a candle.", "People went up and lit a candle.", "You went up and lit a candle."]}
+{"id": "ct:a2bb2c0-a2fa64b", "verdict": "ok", "en": ["She eats the apple but not the orange.", "She is eating the apple but not the orange."]}
+{"id": "r1:4fe21fde2-4fe7dc672", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "8s:0a78030", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:5d99725b7-5d90d06bc", "verdict": "ok", "en": ["There were also two lifts, cages of glass.", "There were also two elevators, cages of glass."]}
+{"id": "r1:b9d960ac3-b9d7118f6", "verdict": "ok", "en": ["She said goodbye to me, and I thanked her for the tea."]}
+{"id": "8s:f90a6c6", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:457641e9-45715443", "verdict": "ok", "en": ["Welfare is not the same as happiness.", "Prosperity is not the same as happiness."]}
+{"id": "8s:7b631b4", "verdict": "ok", "en": ["Christmas can look many different ways.", "Christmas can look like many different things."]}
+{"id": "ct:4c81f1e3-4c036d6f", "verdict": "ok", "en": ["Tor struck with his hammer.", "Tor hit with his hammer.", "Thor struck with his hammer."]}
+{"id": "r1:4b2f44f9b-4b2bd30d3", "verdict": "ok", "en": ["For him, sleep is not the opposite of life.", "Sleep is not the opposite of life for him."]}
+{"id": "r1:e1cc1873f-e1c5ac269", "verdict": "ok", "en": ["Death lay around her like a coat."]}
+{"id": "ct:d06eb6d-d0a3f10", "verdict": "ok", "en": ["Tourists from Germany go to southeastern Sweden.", "Tourists from Germany travel to southeastern Sweden."]}
+{"id": "r1:706513722-7063652b9", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0abafb7", "verdict": "ok", "en": ["No one knows why the door fell off the lift.", "Nobody knows why the door fell off the elevator."]}
+{"id": "8s:3e16bac", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16c1099", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a156a0a-2a9b13a3", "verdict": "ok", "en": ["He has a hammer in his hand.", "In his hand he has a hammer."]}
+{"id": "lb:32af28a4b-321e354ac", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:105a35f7-10df132c", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f03b4dff-f02afefd", "verdict": "ok", "en": ["They take the lift up.", "They are taking the lift up.", "They take the elevator up."]}
+{"id": "8s:4c39032", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:f78a1c91-f78dbc83", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:4c818f0f-4c0f37ca", "verdict": "ok", "en": ["One morning when Tor woke up, his hammer, Mjölner, was gone.", "One morning when Tor woke up, his hammer, Mjölner, had disappeared."]}
+{"id": "8s:0aa8dab", "verdict": "ok", "en": ["Crisps are my great love in life.", "Chips are my great love in life."]}
+{"id": "8s:f93ba9d", "verdict": "ok", "en": ["In southeastern Sweden it is still summer.", "It is still summer in southeastern Sweden."]}
+{"id": "ct:f00133db-f0db419f", "verdict": "ok", "en": ["Furthest to the left sits Mattias with his chin in his hand.", "Mattias is sitting furthest to the left with his chin in his hand."]}
+{"id": "lb:2abf2e4c-2ab3148b", "verdict": "ok", "en": ["He rolls them into the lift.", "He is rolling them into the lift.", "He rolls them into the elevator."]}
+{"id": "lb:b1dbbd0bb-b1abee380", "verdict": "ok", "en": ["They chewed down the second-to-last sandwich.", "They ate up the second-to-last sandwich."]}
+{"id": "lb:8abc3c8dc-8ab1f6e80", "verdict": "ok", "en": ["Is there a big difference in welfare in different municipalities?"]}
+{"id": "r1:22c7c1b29-22cad0d52", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a490d8e", "verdict": "ok", "en": ["She had a hammer in her bag.", "In her bag she had a hammer."]}
+{"id": "8s:0ae824d", "verdict": "ok", "en": ["The city of Mariupol is in southeastern Ukraine.", "The city of Mariupol lies in southeastern Ukraine."]}
+{"id": "lb:15e8c79e-153802fd", "verdict": "ok", "en": ["This time he hurt his chin.", "This time he hit his chin."]}
+{"id": "8s:85fa45a", "verdict": "reject", "reason": "unsuitable: fatal accident, news event"}
+{"id": "8s:3e5eee6", "verdict": "ok", "en": ["The painters are dissatisfied with the proposal for new wages.", "The painters are unhappy with the proposal for new wages."]}
+{"id": "lb:b12939302-b18c6848e", "verdict": "ok", "en": ["He hardly chews the food.", "He barely chews the food.", "He is hardly chewing the food."]}
+{"id": "lb:324c2d697-32a5abdad", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d27d8b833-d27c2f5ed", "verdict": "ok", "en": ["We were going to buy a hammer for Sam.", "We would buy a hammer for Sam."]}
+{"id": "8s:72350bd", "verdict": "ok", "en": ["There was a decimetre of snow in Östersund.", "In Östersund there was a decimetre of snow."]}
+{"id": "r1:6e5b8bf92-6e54d46e2", "verdict": "ok", "en": ["Her new coat lay on the sofa.", "Her new coat was lying on the sofa."]}
+{"id": "8s:887ecbb", "verdict": "ok", "en": ["There was an earthquake in the southeastern part of the country."]}
+{"id": "ct:f0c9ba71-f019656f", "verdict": "ok", "en": ["Put your chin in your hand!", "Rest your chin in your hand!"]}
+{"id": "lb:8a170e712-8a36c1773", "verdict": "ok", "en": ["They eat crisps and sweets but exercise too little.", "They eat chips and candy but exercise too little."]}
+{"id": "r1:ce208285f-ce2412c7b", "verdict": "ok", "en": ["He bit into the bread and chewed."]}
+{"id": "r1:d2721f4a1-d271e8d3b", "verdict": "ok", "en": ["He puts a chocolate bar in his mouth and chews.", "He is putting a chocolate bar in his mouth and chewing."]}
+{"id": "r1:0e9f42557-0e9b55acc", "verdict": "ok", "en": ["I chewed biscuits and did not listen to what he said.", "I chewed cookies and did not listen to what he said."]}
+{"id": "r1:69438c16a-694e8aa21", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:7e62376", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:7c3ca28b-7c392bd3", "verdict": "ok", "en": ["I am frying sausage.", "I fry sausage.", "I am frying sausages."]}
+{"id": "8s:03d665b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3299e2949-329a166b0", "verdict": "ok", "en": ["It is the world's highest jump this year."]}
+{"id": "ct:d0b4e74-d06dc4f", "verdict": "ok", "en": ["They like the food and the wine in Italy."]}
+{"id": "lb:32ad2b471-32cf3990f", "verdict": "ok", "en": ["Last Thursday he had lunch with the government.", "On Thursday he ate lunch with the government."]}
+{"id": "lb:32ced168a-32c914be6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32cf4dc54-3276f978a", "verdict": "ok", "en": ["The girl's parents called the police at the weekend.", "The girl's parents called the police this weekend."]}
+{"id": "8s:0628a68", "verdict": "ok", "en": ["It is an important celebration in China.", "It is an important festival in China."]}
+{"id": "8s:063846f", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:06558ed", "verdict": "ok", "en": ["Fruit and vegetables are good for the memory.", "Fruit and vegetables are good for your memory."]}
+{"id": "lb:32fd380f3-3252efb18", "verdict": "ok", "en": ["It is Christian's longest jump this year."]}
+{"id": "lb:32ff3ae37-32842095c", "verdict": "ok", "en": ["He was on holiday in the town of Nessebar.", "He was on vacation in the city of Nessebar."]}
+{"id": "lb:32ff82d07-32cb6e74e", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:0678791", "verdict": "reject", "reason": "needs context"}

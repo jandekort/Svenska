@@ -352,3 +352,55 @@
 {"id": "lb:2a0f1fdb-2a6801ec", "verdict": "ok", "en": ["There was one more thing.", "There was one thing more."]}
 {"id": "8s:1677dd1", "verdict": "reject", "reason": "needs context: unspecified survey, and a specific newspaper a learner cannot place"}
 {"id": "8s:7e7ebaf", "verdict": "reject", "reason": "needs context: specific news event, headline-like bare nouns (Personal, gamla)"}
+{"id": "r1:139955661-139e40191", "verdict": "reject", "reason": "grammar: s-form verb in the past (saknades)"}
+{"id": "lb:b10d12915-b14fdb30e", "verdict": "reject", "reason": "needs context: unclear 'detta'"}
+{"id": "8s:03950d5", "verdict": "reject", "reason": "needs context: unclear 'det' and which papers"}
+{"id": "r1:cb4aa66a9-cb44c112d", "verdict": "ok", "en": ["Nora sighed tiredly and started to walk towards the door.", "Nora sighed tiredly and began to walk toward the door.", "Nora sighed tiredly and started walking towards the door."]}
+{"id": "lb:101984b1-10331187", "verdict": "ok", "en": ["Jake's team Sharks played hard.", "Jake's team, the Sharks, played hard."]}
+{"id": "r1:61fd00157-61f1db570", "verdict": "ok", "en": ["The apartment was empty.", "The flat was empty."]}
+{"id": "8s:a435f6e", "verdict": "ok", "en": ["Sweden had the ball a lot and played well out on the pitch.", "Sweden had the ball a lot and played well out on the field."]}
+{"id": "ct:a425253-a47b1d3", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "lb:15803b96-15ec65d2", "verdict": "ok", "en": ["The film started at seven o'clock.", "The movie began at seven o'clock.", "The film started at seven."]}
+{"id": "ct:2c416924-2c9b0d2c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "8s:4ce160a", "verdict": "reject", "reason": "specific political news about a person"}
+{"id": "lb:10356c0d-10cbcf30", "verdict": "ok", "en": ["He started the car."]}
+{"id": "r1:49cd3c8f1-49c7a57ef", "verdict": "ok", "en": ["Shelagh started to open the door.", "Shelagh began to open the door.", "Shelagh started opening the door."]}
+{"id": "8s:037e6ce", "verdict": "reject", "reason": "specific political news about a person"}
+{"id": "ct:fad6926b-fa95e0d9", "verdict": "ok", "en": ["I watch Swedish TV.", "I am watching Swedish TV.", "I watch Swedish television."]}
+{"id": "8s:0a1c8e0", "verdict": "ok", "en": ["We work in the garden.", "We are working in the garden."]}
+{"id": "lb:b109e0b0e-b11389176", "verdict": "ok", "en": ["The house was quiet.", "The house was silent."]}
+{"id": "ct:1aebb5ab-1ae0d866", "verdict": "ok", "en": ["Yesterday Filip woke up at six o'clock.", "Filip woke up at six o'clock yesterday.", "Yesterday Filip woke up at six."]}
+{"id": "ct:f0934ff6-f01fc5fd", "verdict": "ok", "en": ["Now I know exactly.", "Now I know precisely."]}
+{"id": "ct:9d0da7cb-9dd1a5ab", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:10b88d7f-107f8eb4", "verdict": "ok", "en": ["Erik stared down at the table.", "Erik was staring down at the table."]}
+{"id": "ct:a46e438-a4d0287", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1e30a813-b178ea781", "verdict": "ok", "en": ["Felix hesitated in the doorway.", "Felix hesitated at the door."]}
+{"id": "8s:96023b1", "verdict": "reject", "reason": "needs context: unknown plant name"}
+{"id": "lb:104adb12-10bd45cd", "verdict": "ok", "en": ["It becomes completely quiet in the room.", "It gets completely quiet in the room.", "It becomes completely silent in the room."]}
+{"id": "ct:1a00b79a-1a9eb3e4", "verdict": "ok", "en": ["I looked at an apartment yesterday.", "I looked at a flat yesterday."]}
+{"id": "ct:f0aa1c7b-f0b05e8c", "verdict": "ok", "en": ["Pontus has just been shopping.", "Pontus has just shopped.", "Pontus has just done the shopping."]}
+{"id": "lb:10f52422-10919b75", "verdict": "ok", "en": ["They went into the kitchen.", "They walked into the kitchen."]}
+{"id": "ct:29b72dc-2999563", "verdict": "ok", "en": ["Is there a lot of water in the garden?", "Is there much water in the garden?"]}
+{"id": "8s:7eabb1d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10b69ad4-109ee071", "verdict": "ok", "en": ["Now it is quiet in the room.", "It is quiet in the room now.", "Now it is silent in the room."]}
+{"id": "ct:1ad3cb30-1acfafb6", "verdict": "ok", "en": ["I started yesterday.", "I began yesterday."]}
+{"id": "r1:d277f0d84-d27ef4b85", "verdict": "ok", "en": ["Susan sighs and goes out into the kitchen.", "Susan sighs and walks out into the kitchen.", "Susan sighs and goes out to the kitchen."]}
+{"id": "r1:ae82be606-ae8004b91", "verdict": "ok", "en": ["She hesitated outside the door to Malie's room.", "She hesitated outside the door of Malie's room."]}
+{"id": "r1:d2741612d-d27e9e81b", "verdict": "ok", "en": ["The house is full of her things.", "It is full of her things in the house."]}
+{"id": "8s:7299aa0", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "lb:10cd5f35-10bef8a9", "verdict": "ok", "en": ["It was completely quiet in the house.", "It was completely silent in the house."]}
+{"id": "ct:1a0cb9a1-1a8c6791", "verdict": "ok", "en": ["Yes, I worked yesterday.", "Yes, I was working yesterday."]}
+{"id": "lb:108731b9-107a4ddf", "verdict": "reject", "reason": "grammar: supine without har (lovat)"}
+{"id": "lb:156650b0-15bd2e65", "verdict": "ok", "en": ["Hugo did not hesitate."]}
+{"id": "lb:320537836-32dbd2d30", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a08456e-2a161812", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4cfc111", "verdict": "ok", "en": ["Many houses stand empty in Denmark.", "Many houses are standing empty in Denmark.", "Many houses are empty in Denmark."]}
+{"id": "lb:2aa83a02-2abe4c19", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10e11728-10ac6ca6", "verdict": "ok", "en": ["It is completely quiet in the room.", "It is completely silent in the room."]}
+{"id": "ct:1a401b0e-1aa5c3cb", "verdict": "ok", "en": ["Axel came home yesterday."]}
+{"id": "ct:a2adafc-a221164", "verdict": "ok", "en": ["He did not even look at her."]}
+{"id": "8s:7e10ef2", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d252f18-9d228636", "verdict": "ok", "en": ["When the police stop him, he must show his driving licence.", "When the police stop him, he has to show his driving licence.", "When the police stop him, he must show his driver's license."]}
+{"id": "8s:164ba82", "verdict": "ok", "en": ["I hesitated a little at first.", "I hesitated a bit at first."]}
+{"id": "r1:0e9802b8f-0e9aadaf5", "verdict": "reject", "reason": "needs context; dated phrasing"}
+{"id": "r1:22cf08f87-22c535472", "verdict": "ok", "en": ["He looked in the book."]}

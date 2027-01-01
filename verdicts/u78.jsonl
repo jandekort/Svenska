@@ -357,3 +357,70 @@
 {"id": "lb:8a1995b06-8aa6a0513", "verdict": "ok", "en": ["They decided to form the European Union, the EU."]}
 {"id": "r1:83234d979-83294142a", "verdict": "ok", "en": ["Justice must not wait.", "Justice cannot wait."]}
 {"id": "r1:d279b5e05-d271e1b24", "verdict": "ok", "en": ["He knows that he has a little more than thirty dollars.", "He knows he has a bit more than thirty dollars."]}
+{"id": "r1:8e83874e6-8e8ccc10a", "verdict": "ok", "en": ["There was an assistant out at the reception.", "There was an assistant out at the reception desk."]}
+{"id": "8s:46145dd", "verdict": "reject", "reason": "non-standard spelling (EUs for EU:s) and news-style apposition"}
+{"id": "r1:ebc1a04c7-ebc822080", "verdict": "ok", "en": ["He checked that the rifle was loaded and followed the bear.", "He checked that the gun was loaded and followed the bear."]}
+{"id": "r1:ebc29801f-ebc2265d5", "verdict": "ok", "en": ["Uglik uncertainly raised the rifle.", "Uglik raised the rifle uncertainly.", "Uglik hesitantly raised the rifle."]}
+{"id": "r1:ebc8b3f49-ebca5ed73", "verdict": "ok", "en": ["He was going to sell the rifle.", "He would sell the rifle.", "He was going to sell the gun."]}
+{"id": "8s:88fbb28", "verdict": "ok", "en": ["More and more shops in Sweden are being robbed.", "More and more stores in Sweden are being robbed.", "More and more shops in Sweden get robbed."]}
+{"id": "lb:1503fff2-150f3969", "verdict": "ok", "en": ["Take out the mathematics book and start calculating.", "Take out the math book and start counting."]}
+{"id": "lb:b1ee6c347-b131946e3", "verdict": "ok", "en": ["There is no strength left in me.", "There is no power left in me."]}
+{"id": "8s:06bc624", "verdict": "ok", "en": ["In El Salvador they have American dollars."]}
+{"id": "ct:1abe89b9-1afdfd2a", "verdict": "ok", "en": ["In the future, robots will do all boring work.", "In the future, robots are going to do all boring work."]}
+{"id": "lb:320b10886-32e130d26", "verdict": "ok", "en": ["The people in Burma want democracy and justice."]}
+{"id": "r1:4fe98aa06-4fe6c5029", "verdict": "ok", "en": ["For some years he only did the long jump.", "For a few years he only did the long jump."]}
+{"id": "8s:03e22ad", "verdict": "ok", "en": ["She is a Social Democratic politician in Växjö municipality.", "She is a Social Democratic politician in the municipality of Växjö."]}
+{"id": "8s:1663ade", "verdict": "ok", "en": ["The debate was much about the violence in society.", "The debate was largely about the violence in society."]}
+{"id": "ct:a2046e4-a28112e", "verdict": "ok", "en": ["There is also a big river there, which is called Klarälven.", "There is also a large river there, which is called Klarälven."]}
+{"id": "8s:472dcd3", "verdict": "ok", "en": ["Swedish pupils have become worse at mathematics.", "Swedish students have become worse at math.", "Swedish pupils have got worse at mathematics."]}
+{"id": "lb:325a4daa4-32fe8851b", "verdict": "reject", "reason": "needs context: robotarna means missiles here"}
+{"id": "lb:b1c35bd52-b1e4516dc", "verdict": "ok", "en": ["Grandfather turned the coin.", "Grandpa turned the coin."]}
+{"id": "r1:5e3a5d2cb-5e3aa9215", "verdict": "ok", "en": ["They walked the bridge in its entire length.", "They walked the whole length of the bridge."]}
+{"id": "ct:1ade2d47-1a25bd88", "verdict": "ok", "en": ["One of the experiments ended in disaster and several people died.", "One of the experiments ended in catastrophe and several people died."]}
+{"id": "lb:328d2a7ba-327468a29", "verdict": "ok", "en": ["Several cars went down in the landslide.", "Several cars were carried along in the landslide."]}
+{"id": "8s:167bb45", "verdict": "ok", "en": ["In the debate the leaders talked about many things."]}
+{"id": "lb:32747acb6-322328951", "verdict": "reject", "reason": "needs context: which risks"}
+{"id": "ct:9d35f8c2-9d67fd14", "verdict": "ok", "en": ["We stand for several minutes and talk with each other.", "We stand for several minutes talking to each other.", "We stand for several minutes and converse with each other."]}
+{"id": "lb:32d7a458a-320177003", "verdict": "reject", "reason": "needs context: difference in what"}
+{"id": "r1:2df866ba0-2dfa7297a", "verdict": "ok", "en": ["There was no strength left in them.", "There was no power left in them."]}
+{"id": "r1:61fa2bb46-61f29eeb1", "verdict": "ok", "en": ["It could not be healthy in the long run.", "That could not be healthy in the long run."]}
+{"id": "r1:0e96c481d-0e93bfb73", "verdict": "ok", "en": ["People gathered on the sidewalks and stared at us.", "People gathered on the pavements and stared at us."]}
+{"id": "8s:4678b33", "verdict": "ok", "en": ["Social Democratic politicians in Stockholm arranged a dinner.", "Social Democratic politicians in Stockholm organised a dinner."]}
+{"id": "lb:3298be687-3297d4eaf", "verdict": "ok", "en": ["The experts thought that there would not be more landslides.", "The experts believed that there would not be any more landslides."]}
+{"id": "lb:3290458af-3245aa971", "verdict": "ok", "en": ["Many people were pulled out into the sea in the storm.", "Many people were dragged out into the sea in the storm."]}
+{"id": "8s:467cdfb", "verdict": "ok", "en": ["Unemployment was an important question in the debate.", "Unemployment was an important issue in the debate."]}
+{"id": "r1:b9d77f327-b9d78a48f", "verdict": "ok", "en": ["It seemed like a natural question."]}
+{"id": "lb:8a808cbaa-8a6efe099", "verdict": "reject", "reason": "needs context: which water, which problem"}
+{"id": "r1:c4daaf46b-c4d3e9462", "verdict": "reject", "reason": "needs context: which word"}
+{"id": "8s:0608dc8", "verdict": "ok", "en": ["There had been a thief in the house."]}
+{"id": "r1:ebc04e549-ebc6d364a", "verdict": "ok", "en": ["Forces were still in motion in the ice.", "Forces were still moving in the ice."]}
+{"id": "8s:0aac23c", "verdict": "reject", "reason": "needs context: unclear 'där' (phone booth)"}
+{"id": "ct:9da1c198-9dbab73c", "verdict": "ok", "en": ["Words spread quickly, but not all of them last in the long run.", "Words spread fast, but not all last in the long run."]}
+{"id": "8s:7b88b6b", "verdict": "ok", "en": ["This year they did experiments outdoors in the schoolyard.", "This year they did experiments outside in the schoolyard."]}
+{"id": "ct:2c56cdb1-2c1b6f0a", "verdict": "ok", "en": ["Sweden changed a lot during the Social Democratic period.", "Sweden changed much during the Social Democratic period."]}
+{"id": "r1:353f6ffb1-353760316", "verdict": "reject", "reason": "unplaceable person; 'Ras' is a name here, not the unit word"}
+{"id": "ct:32feb04-32a7ec7", "verdict": "ok", "en": ["Join the debate, you too.", "You join the debate too."]}
+{"id": "lb:1013820c-10a031b7", "verdict": "ok", "en": ["She is so natural."]}
+{"id": "r1:4e0f5670c-4e037a140", "verdict": "reject", "reason": "not to imitate: dated/unusual expression 'i flod'"}
+{"id": "r1:d27a326b4-d270d417f", "verdict": "reject", "reason": "needs context: which word"}
+{"id": "r1:139433077-13905a959", "verdict": "ok", "en": ["Lindblad rose to his full height.", "Lindblad stood up to his full height.", "Lindblad rose to her full height."]}
+{"id": "r1:4b74a3fe9-4b7d66c5c", "verdict": "ok", "en": ["The sidewalk was crowded with people now.", "The pavement was crowded with people now.", "There were lots of people on the sidewalk now."]}
+{"id": "8s:03e1c7a", "verdict": "ok", "en": ["Other countries can also be drawn into the war.", "Other countries may also be dragged into the war."]}
+{"id": "ct:29929bf-290e7ff", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "r1:0f989aa30-0f967da8f", "verdict": "ok", "en": ["He left the bank of the river.", "He left the river bank.", "He left the shore of the river."]}
+{"id": "r1:a594ad52f-a591649fa", "verdict": "ok", "en": ["I detest school, Mum.", "I loathe school, Mom.", "I hate school, Mum."]}
+{"id": "r1:d0231d9e-d02acc38", "verdict": "ok", "en": ["A colleague has found him in the workshop.", "A workmate has found him in the workshop.", "A coworker has found him in the workshop."]}
+{"id": "8s:7b1d921", "verdict": "ok", "en": ["A thief in Stockholm stole several shoes."]}
+{"id": "8s:7b47c2a", "verdict": "ok", "en": ["He has played a thief in film before.", "He has played a thief in films earlier."]}
+{"id": "8s:7e39f72", "verdict": "ok", "en": ["There was no strength left in the body.", "There was no power left in the body."]}
+{"id": "8s:7ecb23c", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:8575966", "verdict": "ok", "en": ["The length of the day increases most in northern Sweden.", "The day's length increases the most in northern Sweden."]}
+{"id": "ct:a461459-a4e351b", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:70771dafa-707dd9a56", "verdict": "ok", "en": ["There was still strength in him.", "There was still power in him."]}
+{"id": "r1:8d92df0d3-8d9f951d5", "verdict": "ok", "en": ["It does not work in the long run to only think.", "In the long run it is not possible to just think."]}
+{"id": "8s:ccfdd9c", "verdict": "ok", "en": ["The leaders of the parties have had a debate in the Riksdag.", "The parties' leaders have had a debate in parliament."]}
+{"id": "r1:a59f0be60-a59b88b4f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:acb2f232f-acb1f03f1", "verdict": "reject", "reason": "needs context: unclear statement"}
+{"id": "8s:03c26fa", "verdict": "ok", "en": ["Now experts are warning of more landslides in the area.", "Now experts warn of more landslides in the area."]}
+{"id": "r1:bb9048c99-bb9552481", "verdict": "ok", "en": ["They had a truck and rifles.", "They had a lorry and rifles.", "They had a truck and guns."]}
+{"id": "r1:cb44ddf2e-cb4cbfca1", "verdict": "ok", "en": ["The fact is that I am here on business."]}

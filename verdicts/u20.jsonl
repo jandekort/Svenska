@@ -370,3 +370,58 @@
 {"id": "8s:7e1ccd1", "verdict": "reject", "reason": "needs context: unclear 'the same thing'"}
 {"id": "8s:8893a38", "verdict": "reject", "reason": "specific person a learner cannot place"}
 {"id": "r1:d274e4a91-d27c7bba8", "verdict": "ok", "en": ["It is a long story.", "That is a long story."]}
+{"id": "ct:f08a9863-f07dbca5", "verdict": "ok", "en": ["In Tornedalen, at the border with Finland, many still speak Finnish.", "In Tornedalen, on the border with Finland, many people still speak Finnish."]}
+{"id": "8s:0a382da", "verdict": "reject", "reason": "needs context: which city"}
+{"id": "ct:fa20e8ad-fade5ad2", "verdict": "ok", "en": ["Crete is a Greek island in the Mediterranean.", "Crete is a Greek island in the Mediterranean Sea."]}
+{"id": "ct:a2546b6-a2bed14", "verdict": "ok", "en": ["The sun shines in Sweden.", "The sun is shining in Sweden."]}
+{"id": "8s:be0c795", "verdict": "reject", "reason": "grammar: passive (samlas in)"}
+{"id": "8s:0a39964", "verdict": "ok", "en": ["People are happy in the German city of Munich.", "People are happy in the German city Munich."]}
+{"id": "8s:85594e4", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:0a07be5", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:d01c814-d0c8f72", "verdict": "ok", "en": ["Oscar and Margrete are taking a course in Italian.", "Oscar and Margrete take a course in Italian.", "Oscar and Margrete attend a course in Italian."]}
+{"id": "8s:06e6f0b", "verdict": "reject", "reason": "needs context: unclear 'han' and which restaurant"}
+{"id": "8s:f03a43a", "verdict": "ok", "en": ["The Greek economy is in deep crisis.", "The Greek economy is in a deep crisis."]}
+{"id": "lb:107394df-1060f7dd", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:13deece", "verdict": "ok", "en": ["Once a month they gather at a library.", "Once a month they gather in a library.", "Once a month they meet at a library."]}
+{"id": "r1:7495108a7-7491221a7", "verdict": "ok", "en": ["What is it that happens when two become one?", "What happens when two become one?"]}
+{"id": "lb:2a603c63-2a18f43d", "verdict": "reject", "reason": "needs context: answer to unseen remark"}
+{"id": "8s:0656d4e", "verdict": "ok", "en": ["Now more people will be allowed to gather in many places again.", "Now more people are going to be allowed to gather in many places again."]}
+{"id": "8s:03c2055", "verdict": "reject", "reason": "needs context: unclear what the prizes belong to"}
+{"id": "8s:3e66a52", "verdict": "ok", "en": ["There are still many problems to solve in the country of Bolivia.", "There are still many problems to solve in the country Bolivia."]}
+{"id": "r1:d3905dc6f-d39c673bc", "verdict": "ok", "en": ["I hope not."]}
+{"id": "8s:dbe4d32", "verdict": "ok", "en": ["He plays for the Italian team Juventus.", "He plays in the Italian team Juventus.", "He plays on the Italian team Juventus."]}
+{"id": "r1:61fc9d654-61f9010e0", "verdict": "ok", "en": ["We will get to see other results.", "We are going to get to see other results.", "We will see other results."]}
+{"id": "r1:e1cefc63b-e1c333926", "verdict": "reject", "reason": "not to imitate: 'känner den hemligheten' (känner till), unplaceable name"}
+{"id": "8s:7b63737", "verdict": "ok", "en": ["In many countries, people should not gather in large groups.", "In many countries, people are not to gather in large groups.", "In many countries, people must not gather in large groups."]}
+{"id": "8s:469c3f4", "verdict": "ok", "en": ["All countries in the EU must agree.", "All countries in the EU have to agree.", "All countries in the EU must be in agreement."]}
+{"id": "8s:72a9103", "verdict": "ok", "en": ["There are many problems he must solve.", "There are many problems he has to solve.", "There are many problems that he must solve."]}
+{"id": "8s:c494089", "verdict": "reject", "reason": "error in Swedish: 'De finns' for 'Det finns'"}
+{"id": "r1:139429c89-139a3de0c", "verdict": "ok", "en": ["I hope you manage.", "I hope that you manage.", "I hope you will be all right."]}
+{"id": "8s:88f4f2e", "verdict": "ok", "en": ["Next month several countries will meet in Paris.", "Next month several countries are going to meet in Paris."]}
+{"id": "8s:db20d86", "verdict": "ok", "en": ["More people meet in schools and at work.", "More people are meeting in schools and at work."]}
+{"id": "r1:f784617a-f7892c16", "verdict": "reject", "reason": "not to imitate: double question mark"}
+{"id": "8s:13aef85", "verdict": "ok", "en": ["In Örebro, people will gather at Stortorget to remember.", "In Örebro, people are going to gather at Stortorget to remember."]}
+{"id": "8s:96e3bb2", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:1348b2c", "verdict": "ok", "en": ["Electricity is needed, among other things, to arrange water to drink.", "Electricity is needed, among other things, to provide water to drink."]}
+{"id": "8s:4cd026d", "verdict": "reject", "reason": "needs context: 'också', places for what"}
+{"id": "8s:7ba77f9", "verdict": "reject", "reason": "needs context: 'inte heller', unclear 'de'"}
+{"id": "8s:859fe1c", "verdict": "ok", "en": ["There are only women in the band.", "There are just women in the band."]}
+{"id": "8s:dbcc057", "verdict": "ok", "en": ["The sun is shining in Sweden right now.", "The sun shines in Sweden right now."]}
+{"id": "8s:dbf3536", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:164be02", "verdict": "ok", "en": ["People in the country complain about high prices.", "People in the country are complaining about high prices."]}
+{"id": "8s:3e62f40", "verdict": "reject", "reason": "specific news event, unclear 'han'"}
+{"id": "8s:7b3e125", "verdict": "ok", "en": ["Uje sings in the band and plays the piano.", "Uje sings in the band and plays piano."]}
+{"id": "8s:7be6cf2", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b7197f", "verdict": "ok", "en": ["The band comes from Grums, which is in Värmland.", "The band comes from Grums, which is located in Värmland.", "The band is from Grums, which is in Värmland."]}
+{"id": "8s:7e3f2a1", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7ea10cc", "verdict": "ok", "en": ["This year a Swede can win several prizes.", "This year a Swede can win several awards."]}
+{"id": "8s:888f080", "verdict": "ok", "en": ["The Swedish film Play gets a fine prize.", "The Swedish film Play receives a fine prize.", "The Swedish film Play gets a fine award."]}
+{"id": "8s:031e03c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0336956", "verdict": "ok", "en": ["In the summer many people like to listen to music.", "In summer many like to listen to music."]}
+{"id": "8s:16f9756", "verdict": "reject", "reason": "needs context: unclear 'det' and which country"}
+{"id": "8s:db7e455", "verdict": "ok", "en": ["This autumn there will be a new prize for books.", "This autumn a new prize for books is coming.", "This fall there will be a new prize for books."]}
+{"id": "8s:7b656a9", "verdict": "ok", "en": ["People in Sweden like to listen to Swedish music.", "People in Sweden like listening to Swedish music."]}
+{"id": "8s:db87d91", "verdict": "reject", "reason": "specific news event (needs context)"}
+{"id": "8s:f3db435", "verdict": "reject", "reason": "specific news event: tied to a particular day"}
+{"id": "8s:f9f9e64", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:a212836-a2065e4", "verdict": "ok", "en": ["He goes to school.", "He is in school."]}

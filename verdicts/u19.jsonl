@@ -325,3 +325,44 @@
 {"id": "r1:0e9ba2b30-0e982a25b", "verdict": "ok", "en": ["Should you or I move?", "Shall you or I move?"]}
 {"id": "ct:a2cb04f-a2e56e3", "verdict": "ok", "en": ["Where can I drink water?"]}
 {"id": "r1:1490e289e-14916e8d6", "verdict": "ok", "en": ["The water is on.", "The water is running."]}
+{"id": "ct:a240ca1-a245d53", "verdict": "ok", "en": ["At school they study Spanish.", "At school they are studying Spanish.", "In school they study Spanish."]}
+{"id": "lb:329d61085-3219334f2", "verdict": "ok", "en": ["I have to look into the camera.", "I must look into the camera."]}
+{"id": "8s:85f23b5", "verdict": "ok", "en": ["Many people like to hike in nature.", "Many like to hike in nature.", "Many people like hiking in nature."]}
+{"id": "lb:8aaaca505-8ab3823ea", "verdict": "reject", "reason": "unsuitable content: people dying for water; unclear without context"}
+{"id": "r1:3537d4a09-35384ffff", "verdict": "reject", "reason": "colloquial spelling: sånt"}
+{"id": "ct:2c21e1b6-2c6d0320", "verdict": "ok", "en": ["Unfortunately I cannot today.", "I cannot today, unfortunately."]}
+{"id": "lb:2a007abf-2a805fce", "verdict": "ok", "en": ["It is not fun at school.", "At school it is not fun.", "It is not fun in school."]}
+{"id": "ct:a23eb2c-a25ecbd", "verdict": "ok", "en": ["He is seventeen and he goes to school."]}
+{"id": "r1:139d65970-139e6e2db", "verdict": "ok", "en": ["There are many words."]}
+{"id": "lb:2a8e6386-2ad87411", "verdict": "ok", "en": ["It is no fun at school.", "It is no fun in school."]}
+{"id": "lb:b1eb6318b-b1ecb201a", "verdict": "reject", "reason": "needs context: unclear 'därför' and 'de'"}
+{"id": "8s:857b7d4", "verdict": "ok", "en": ["More and more people like to hike in nature in Sweden.", "More and more people like hiking in nature in Sweden."]}
+{"id": "8s:85abd57", "verdict": "ok", "en": ["More and more people in the world are becoming fat.", "More and more people in the world become fat.", "More and more people in the world are getting fat."]}
+{"id": "r1:7e4193d62-7e4685008", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "r1:b9d2c1455-b9d60d3c6", "verdict": "reject", "reason": "needs context: unclear 'för det'"}
+{"id": "lb:320858c97-32c7f7160", "verdict": "ok", "en": ["Normally there should not be any problems.", "In normal cases there should not be any problems."]}
+{"id": "8s:cc0e1d1", "verdict": "ok", "en": ["He plays for the Spanish team Real Madrid.", "He plays in the Spanish team Real Madrid."]}
+{"id": "8s:f99f748", "verdict": "ok", "en": ["They have many performances in Stockholm.", "They have many shows in Stockholm."]}
+{"id": "ct:fa349d5c-fa5664be", "verdict": "ok", "en": ["They are of course not at home.", "They are naturally not at home.", "Of course they are not at home."]}
+{"id": "8s:f35c4c3", "verdict": "reject", "reason": "needs context: unclear 'just då'"}
+{"id": "r1:3531437ef-3539eb885", "verdict": "reject", "reason": "needs context: fragment-like, unclear what word"}
+{"id": "r1:bb9f11bb0-bb9ea315d", "verdict": "ok", "en": ["We can buy food in this part of the country."]}
+{"id": "8s:47c833e", "verdict": "ok", "en": ["More and more Swedes are buying a new car.", "More and more Swedes buy a new car."]}
+{"id": "8s:db493a2", "verdict": "reject", "reason": "specific news item: unclear which bridge, needs context"}
+{"id": "8s:13136b8", "verdict": "ok", "en": ["She is looking into the camera in the picture.", "She looks into the camera in the picture."]}
+{"id": "8s:3eb1f16", "verdict": "reject", "reason": "specific person (Zlatan) and news event"}
+{"id": "8s:7e254d5", "verdict": "ok", "en": ["Sweden buys many flowers from other countries.", "Sweden buys a lot of flowers from other countries."]}
+{"id": "8s:7eb2f30", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:f0c3c1a", "verdict": "ok", "en": ["The man loves to watch funny films.", "The man loves to watch funny movies.", "The man loves watching funny films."]}
+{"id": "8s:0a7cfe9", "verdict": "ok", "en": ["Now there is no water left in the lake."]}
+{"id": "8s:85fc630", "verdict": "reject", "reason": "needs context: unclear 'det', unknown person"}
+{"id": "8s:881d1fa", "verdict": "reject", "reason": "specific news event; unsuitable content"}
+{"id": "8s:96b40e5", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "r1:0e913d471-0e99ee241", "verdict": "reject", "reason": "needs context: modal particle 'väl' has no clear translation on its own"}
+{"id": "r1:0e9f234ec-0e973d104", "verdict": "ok", "en": ["It is going to be fun.", "It will be fun."]}
+{"id": "r1:2df2e0cc3-2df0cf849", "verdict": "ok", "en": ["It is not funny.", "It is not fun."]}
+{"id": "ct:f0d814e2-f0ef20d9", "verdict": "ok", "en": ["Is it not fun?", "Is it not funny?"]}
+{"id": "ct:1ac14d3b-1ab58dd5", "verdict": "ok", "en": ["It is going to be so much fun.", "It will be so much fun.", "It is going to be so fun."]}
+{"id": "ct:2c64d492-2c7eb3b7", "verdict": "reject", "reason": "exercise material: refers to a coursebook exercise"}
+{"id": "ct:4c8f6e5a-4c7351c6", "verdict": "ok", "en": ["I do not understand a word.", "I do not understand one word."]}
+{"id": "ct:9dfd6a40-9d1a3650", "verdict": "reject", "reason": "exercise material: sentence about a nonsense word"}

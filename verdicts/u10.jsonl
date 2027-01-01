@@ -367,3 +367,55 @@
 {"id": "8s:4c15936", "verdict": "ok", "en": ["There are always a lot of people there.", "There are always many people there."]}
 {"id": "8s:4c40b99", "verdict": "reject", "reason": "needs context: unclear 'hon' and which people"}
 {"id": "8s:969c8ec", "verdict": "ok", "en": ["Ordinary people have a very hard time.", "Ordinary people are having a very hard time.", "Ordinary people have it very hard."]}
+{"id": "8s:960b179", "verdict": "ok", "en": ["They are only allowed to eat in the evening and at night.", "They may only eat in the evening and at night.", "They can only eat in the evening and at night."]}
+{"id": "8s:cc0d45c", "verdict": "ok", "en": ["We usually meet in the evening and eat together."]}
+{"id": "ct:fae81f6a-fa4da0ac", "verdict": "ok", "en": ["We are sitting and eating.", "We sit and eat."]}
+{"id": "lb:1025b7ad-10866eb2", "verdict": "ok", "en": ["Lisa and I say yes, but Maja cannot.", "Lisa and I are saying yes, but Maja cannot."]}
+{"id": "lb:8a3cd15a3-8a749099f", "verdict": "ok", "en": ["I want to be able to help him, but what should I do?", "I want to be able to help him, but what am I going to do?"]}
+{"id": "r1:74967cc85-749651d4f", "verdict": "reject", "reason": "error in the Swedish: stray speaker label 'Han' at the start"}
+{"id": "lb:2a124041-2ad2a9a3", "verdict": "reject", "reason": "colloquial spelling 'dom'; fragment that needs context"}
+{"id": "lb:2a2cdb65-2a1c5600", "verdict": "ok", "en": ["Do you say yes or no?", "Are you saying yes or no?"]}
+{"id": "lb:15928ca3-154a54da", "verdict": "ok", "en": ["You never need to miss anything, do you?", "You never have to miss anything, do you?", "You never need to lack anything, do you?"]}
+{"id": "lb:b19a9a5ff-b183ba35b", "verdict": "ok", "en": ["Do you want to get rid of me, or what?", "Do you want to get rid of me, or?"]}
+{"id": "lb:b1b1e958c-b11af6ead", "verdict": "ok", "en": ["Do you want to be together with me, or what?", "Do you want to go out with me, or what?", "Do you want to be with me, or what?"]}
+{"id": "r1:b9d19a36a-b9d63b389", "verdict": "ok", "en": ["May I come and visit tomorrow?", "Can I come and visit tomorrow?"]}
+{"id": "r1:d02255da-d025c2c3", "verdict": "reject", "reason": "unclear idiom, not something to imitate"}
+{"id": "r1:4e0739c76-4e005f336", "verdict": "ok", "en": ["We have a whole year ahead of us.", "We have an entire year ahead of us."]}
+{"id": "lb:b1bbb664e-b116d19fa", "verdict": "ok", "en": ["I am leaving tomorrow afternoon, you know.", "I am leaving tomorrow afternoon, after all."]}
+{"id": "ct:2ce0c1a1-2cbddd55", "verdict": "ok", "en": ["Rolf comes home tomorrow.", "Rolf is coming home tomorrow."]}
+{"id": "ct:4c7a0cdb-4cd4534d", "verdict": "ok", "en": ["When does spring begin in Göteborg?", "When does spring start in Göteborg?", "When does spring begin in Gothenburg?"]}
+{"id": "ct:4c151bcb-4c84481e", "verdict": "ok", "en": ["Yes, we have an appointment at three o'clock.", "Yes, we have an appointment at three."]}
+{"id": "ct:1a7516ca-1ad2a665", "verdict": "ok", "en": ["They can stay away for a month."]}
+{"id": "8s:038a128", "verdict": "ok", "en": ["Sweden has been in NATO for some time.", "Sweden has been a member of NATO for some time."]}
+{"id": "8s:7ec35c7", "verdict": "ok", "en": ["Maybe I want to forget that time passes.", "Perhaps I want to forget that time passes."]}
+{"id": "lb:32175e1c7-32a4b9e2f", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:13f8bd8", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:7c3b3d41-7c36bdc1", "verdict": "ok", "en": ["I am always here for a month or so in the spring.", "I am always here for a month or so in spring."]}
+{"id": "lb:15423bde-15fc7abf", "verdict": "ok", "en": ["I am not at home this afternoon.", "I am not home this afternoon."]}
+{"id": "8s:3e70a24", "verdict": "ok", "en": ["The European Football Championship goes on for a whole month.", "The European Football Championship lasts a whole month."]}
+{"id": "8s:854e9d9", "verdict": "reject", "reason": "needs context: unclear 'de tre', 'gruppen'"}
+{"id": "8s:7e405d9", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:036b262", "verdict": "ok", "en": ["Today many people quit SFI before they are finished.", "Today many quit SFI before they are done."]}
+{"id": "ct:1afc8302-1a782306", "verdict": "reject", "reason": "exercise material: instruction for a classroom game"}
+{"id": "ct:d08a564-d0863d6", "verdict": "ok", "en": ["I am coming back this afternoon.", "I will come back this afternoon."]}
+{"id": "ct:f049d19e-f0eacba4", "verdict": "ok", "en": ["How much do you want?", "How much would you like?"]}
+{"id": "8s:f960c35", "verdict": "ok", "en": ["Others have difficulty falling asleep in the evening.", "Others find it hard to fall asleep in the evening."]}
+{"id": "r1:0e97a00ca-0e92fe568", "verdict": "ok", "en": ["We will go and look at it together this afternoon.", "We are going to look at it together this afternoon."]}
+{"id": "8s:1646e8b", "verdict": "ok", "en": ["Sweden and Mexico play on Wednesday afternoon.", "Sweden and Mexico are playing on Wednesday afternoon."]}
+{"id": "ct:2c434cdd-2c5dc76b", "verdict": "reject", "reason": "needs context: unclear which dish"}
+{"id": "ct:f0017ecc-f0c60525", "verdict": "ok", "en": ["When are you coming to visit?", "When will you come and visit?"]}
+{"id": "r1:13969dc26-13917f5c3", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:7492e86b9-749e48087", "verdict": "ok", "en": ["Everything is upside down."]}
+{"id": "r1:01def0b4a-01dddb364", "verdict": "reject", "reason": "needs context: obscure literary sentence"}
+{"id": "r1:4e059dafb-4e09c38a4", "verdict": "ok", "en": ["I am sorry, but I do not smoke."]}
+{"id": "lb:b190354ff-b1019d751", "verdict": "ok", "en": ["It will last for a month or two.", "It is going to last for a month or two."]}
+{"id": "8s:7b9c94a", "verdict": "ok", "en": ["It usually happens in the afternoon or in the evening."]}
+{"id": "lb:8af8da48f-8ab92217a", "verdict": "reject", "reason": "needs context: unclear 'det', regional administrative reference"}
+{"id": "lb:b121d6f31-b12f2928c", "verdict": "ok", "en": ["It is half past one in the afternoon.", "The time is half past one in the afternoon."]}
+{"id": "r1:139defcdc-139df0bfc", "verdict": "ok", "en": ["We will have a nice afternoon, you will see.", "We are going to have a nice afternoon, you will see."]}
+{"id": "8s:13dba5a", "verdict": "ok", "en": ["They are going to meet this weekend.", "They will meet this weekend."]}
+{"id": "8s:46ea8c7", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f9ed246", "verdict": "ok", "en": ["The Premier League starts this weekend.", "The Premier League begins this weekend."]}
+{"id": "r1:4e0cfae50-4e027354d", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "lb:15d86ceb-15e2f38b", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "8s:3e991ae", "verdict": "ok", "en": ["Madonna is playing in Stockholm this weekend.", "Madonna plays in Stockholm this weekend."]}

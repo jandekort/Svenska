@@ -314,3 +314,60 @@
 {"id": "ct:a24c498-a236d97", "verdict": "ok", "en": ["Who does Hassan want to live with?", "With whom does Hassan want to live?"]}
 {"id": "r1:7494839a2-749fd8ed7", "verdict": "ok", "en": ["We can buy ourselves things.", "We can buy things for ourselves."]}
 {"id": "r1:749574785-74956d56f", "verdict": "ok", "en": ["I will fix that.", "I will take care of that.", "I will sort that out."]}
+{"id": "ct:1ae935dc-1a1dfde8", "verdict": "ok", "en": ["In the subway you see nothing.", "In the subway one sees nothing.", "You see nothing in the subway.", "In the metro you see nothing."]}
+{"id": "8s:0313ad1", "verdict": "reject", "reason": "needs context: hundred stations of what"}
+{"id": "ct:fa54fdd4-fa349d81", "verdict": "ok", "en": ["The church is in the park.", "The church lies in the park.", "The church is located in the park."]}
+{"id": "lb:2a0b9dac-2a8f075a", "verdict": "ok", "en": ["Alva sleeps in the tent.", "Alva is sleeping in the tent.", "In the tent Alva sleeps."]}
+{"id": "lb:b1c1580bd-b124e209d", "verdict": "ok", "en": ["Now we take a trip in the forest.", "Now we are taking a trip in the forest.", "Now we take a trip in the woods."]}
+{"id": "8s:13cc15c", "verdict": "reject", "reason": "news event: unknown factory"}
+{"id": "lb:2a376dc3-2a354521", "verdict": "ok", "en": ["Maybe he is in the park.", "Perhaps he is in the park.", "He may be in the park."]}
+{"id": "ct:d043bea-d08bd98", "verdict": "ok", "en": ["Everyone is going to sleep in the tent.", "Everyone will sleep in the tent.", "Everybody is going to sleep in the tent."]}
+{"id": "8s:13950a6", "verdict": "ok", "en": ["Every summer there are especially many concerts in Sweden.", "Each summer there are especially many concerts in Sweden.", "Every summer there are extra many concerts in Sweden."]}
+{"id": "r1:5d99db623-5d94cf1aa", "verdict": "ok", "en": ["There must be order.", "There has to be order."]}
+{"id": "8s:7e343a0", "verdict": "ok", "en": ["In the house there are several offices.", "There are several offices in the house."]}
+{"id": "8s:dbcc553", "verdict": "reject", "reason": "needs context: which beach"}
+{"id": "lb:2a7b7b40-2a249698", "verdict": "ok", "en": ["We go out into the park.", "We are going out into the park.", "We walk out into the park."]}
+{"id": "r1:5e301adde-5e33b53c3", "verdict": "reject", "reason": "needs context: unclear 'han'"}
+{"id": "8s:96bef2c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:3e1753c", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:d067870-d0c107b", "verdict": "ok", "en": ["Many Swedes like to be alone in nature.", "Many Swedes like being alone in nature."]}
+{"id": "8s:037433a", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:2a751b4d-2a52f7f1", "verdict": "ok", "en": ["He looks straight up at the sky.", "He is looking straight up at the sky.", "He looks straight up into the sky."]}
+{"id": "8s:06cac9d", "verdict": "ok", "en": ["Unesco works with books and other culture.", "Unesco is working with books and other culture."]}
+{"id": "8s:a46c536", "verdict": "reject", "reason": "needs context: unclear 'de', political news"}
+{"id": "ct:f0ed0ba3-f098407f", "verdict": "ok", "en": ["How do old people live in other countries?"]}
+{"id": "8s:13bd63f", "verdict": "reject", "reason": "news event: unclear 'de' and Victoria"}
+{"id": "lb:b1f640a6d-b19ee5e0a", "verdict": "ok", "en": ["Malte swims straight out into the lake.", "Malte is swimming straight out into the lake."]}
+{"id": "r1:706da8e0f-706c595c0", "verdict": "reject", "reason": "needs context: exclamation with unclear 'det'"}
+{"id": "8s:85196b0", "verdict": "reject", "reason": "news event: specific person"}
+{"id": "ct:f0df1c0f-f0598bc0", "verdict": "reject", "reason": "coursebook question about unseen material"}
+{"id": "r1:8d988ca8c-8d91c3757", "verdict": "ok", "en": ["The world is big again, it is possible to live in it.", "The world is big again; one can live in it."]}
+{"id": "ct:a260b15-a20df6d", "verdict": "ok", "en": ["We ask Bosse too.", "We are asking Bosse too.", "We ask Bosse as well.", "We ask Bosse also."]}
+{"id": "r1:00e0c448-00eff735", "verdict": "ok", "en": ["Everything sleeps in the house.", "Everything is sleeping in the house.", "Everything in the house sleeps."]}
+{"id": "r1:706d44548-706190406", "verdict": "ok", "en": ["I will be back soon.", "I will be right back.", "I am back soon."]}
+{"id": "ct:1a64bb62-1a5d8735", "verdict": "ok", "en": ["How many lakes are there in Sweden?"]}
+{"id": "8s:4764cba", "verdict": "reject", "reason": "news event: unclear 'de'"}
+{"id": "8s:7eb9cd0", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:dbee36d", "verdict": "ok", "en": ["She is a researcher in history.", "She is a history researcher."]}
+{"id": "ct:d0c3cdc-d0ff3f6", "verdict": "ok", "en": ["Today we must go to the beach.", "Today we have to go to the beach."]}
+{"id": "8s:1650d20", "verdict": "reject", "reason": "garbled sentence"}
+{"id": "ct:d0ee0f4-d0e3ec3", "verdict": "ok", "en": ["What do you do on a day in the park?", "What do you do during a day in the park?"]}
+{"id": "r1:4e0b41a6e-4e0f7dea7", "verdict": "reject", "reason": "needs context: 'sådan' refers to unseen text"}
+{"id": "lb:8a3271395-8acabb1e4", "verdict": "ok", "en": ["We become happy from swimming in the lake or the sea.", "We get happy from swimming in the lake or the sea.", "We become happy from bathing in the lake or the sea."]}
+{"id": "ct:fa3f9eaf-fae02f2d", "verdict": "ok", "en": ["I will ask Mom.", "I am going to ask Mom.", "I will ask Mum.", "I am going to ask Mum."]}
+{"id": "ct:fad36ca7-fa348d0f", "verdict": "ok", "en": ["He goes and asks.", "He is going and asking."]}
+{"id": "ct:1ac3f8b1-1a8402b3", "verdict": "ok", "en": ["The house is big.", "The house is large."]}
+{"id": "r1:4e0950856-4e02716c8", "verdict": "ok", "en": ["Why are you asking me?", "Why do you ask me?"]}
+{"id": "8s:7b125dd", "verdict": "ok", "en": ["The subway in Mexico City is quite new.", "The metro in Mexico City is quite new.", "The subway in Mexico City is fairly new.", "The subway in Mexico City is pretty new."]}
+{"id": "ct:9d52176e-9d943ccf", "verdict": "ok", "en": ["The house is old."]}
+{"id": "8s:967b33e", "verdict": "ok", "en": ["There are several thousand houses near the beach.", "There are several thousand houses close to the beach."]}
+{"id": "8s:96f4b90", "verdict": "ok", "en": ["Visingsö is an island in the lake Vättern.", "Visingsö is an island in Lake Vättern."]}
+{"id": "ct:a22bfcd-a290b74", "verdict": "ok", "en": ["I am asking you.", "I ask you."]}
+{"id": "8s:db334d8", "verdict": "reject", "reason": "needs context: news statement about borders"}
+{"id": "ct:a2ce9dc-a26237e", "verdict": "ok", "en": ["Do you know anyone in the house?", "Do you know someone in the house?", "Do you know anybody in the house?"]}
+{"id": "8s:f92e0a1", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:a4e9396-a4242f4", "verdict": "ok", "en": ["The family has a house of its own.", "The family has its own house.", "The family has a house of their own."]}
+{"id": "lb:2a61fec5-2a154627", "verdict": "ok", "en": ["They go into the house.", "They are going into the house.", "They walk into the house."]}
+{"id": "8s:038eb99", "verdict": "reject", "reason": "specific TV series plot a learner cannot place"}
+{"id": "ct:f004cc49-f08a1525", "verdict": "ok", "en": ["What is she going to ask about?", "What will she ask about?"]}
+{"id": "ct:f0c35ced-f036b576", "verdict": "ok", "en": ["What are you going to ask about?", "What will you ask about?"]}

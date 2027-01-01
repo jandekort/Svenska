@@ -20,7 +20,7 @@ units = [
   { focus = "questions and word order", opens = [], practise = ["question"] },
   { focus = "vocabulary", opens = [] },
   { focus = "auxiliaries with an infinitive: kan, vill, ska, måste", opens = ["inf"] },
-  { focus = "talking about the future: ska, kommer att", opens = [], practise = ["skola/vb"] },
+  { focus = "talking about the future: ska", opens = [], practise = ["skola/vb"] },
 ]
 
 [[chapter]]
@@ -31,7 +31,7 @@ units = [
   { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
   { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av"] },
   { focus = "days of the week", opens = [], practise = ["måndag/nn", "tisdag/nn", "onsdag/nn", "torsdag/nn", "fredag/nn", "lördag/nn", "söndag/nn"] },
-  { focus = "och, men, eller, för, så", opens = [], practise = ["och/x", "men/x", "eller/x", "för/x", "så/x"] },
+  { focus = "och, men, eller", opens = [], practise = ["och/x", "men/x", "eller/x"] },
 ]
 
 [[chapter]]

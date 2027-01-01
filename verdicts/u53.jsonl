@@ -371,3 +371,79 @@
 {"id": "ct:2c75fcfd-2c554961", "verdict": "reject", "reason": "coursebook instruction to the learner"}
 {"id": "8s:a4409a6", "verdict": "reject", "reason": "specific news event; needs context (which countries)"}
 {"id": "8s:cc95391", "verdict": "ok", "en": ["Last year he fled from the country.", "Last year he fled the country."]}
+{"id": "r1:4b7e98386-4b71fb53a", "verdict": "ok", "en": ["She turned towards the corner.", "She turned toward the corner."]}
+{"id": "8s:46995b6", "verdict": "reject", "reason": "specific news event (war), needs context"}
+{"id": "r1:7dcc7f54d-7dc7fde38", "verdict": "ok", "en": ["We will be down in a couple of minutes.", "We are down in a couple of minutes.", "We will be downstairs in a couple of minutes."]}
+{"id": "lb:b1ef286d7-b179bdedf", "verdict": "ok", "en": ["Down at the start it is full of people.", "Down by the start it is full of people.", "Down at the start it is crowded with people."]}
+{"id": "8s:a49b393", "verdict": "ok", "en": ["Now many people risk losing their jobs.", "Now many people are at risk of losing their jobs.", "Now many people risk losing the jobs."]}
+{"id": "r1:672b449e2-6722d3d2e", "verdict": "ok", "en": ["The boy looked towards the door to the hall.", "The boy looked toward the door to the hall.", "The boy looked towards the door to the hallway."]}
+{"id": "r1:353e83800-353d74cf2", "verdict": "reject", "reason": "needs context: unclear what seems so"}
+{"id": "lb:10f1f011-107d5485", "verdict": "reject", "reason": "needs context: unclear who and where"}
+{"id": "8s:c4e7ab1", "verdict": "reject", "reason": "needs context: permission for what is not said"}
+{"id": "8s:dba6eac", "verdict": "ok", "en": ["Several small towns risk burning down.", "Several small towns are at risk of burning down.", "Several small cities risk burning down."]}
+{"id": "8s:dbafda7", "verdict": "ok", "en": ["Now the Swedish ice hockey is under way.", "Now Swedish ice hockey is under way.", "Now the Swedish ice hockey has started."]}
+{"id": "8s:7bcf3e2", "verdict": "ok", "en": ["The men travelled on a German boat.", "The men travelled by a German boat.", "The men travelled with a German boat."]}
+{"id": "8s:960db17", "verdict": "ok", "en": ["Spanish Barcelona played against French Lyon.", "Spain's Barcelona played against France's Lyon."]}
+{"id": "r1:ec8004baa-ec8f49141", "verdict": "reject", "reason": "faulty punctuation and needs context"}
+{"id": "8s:c447ab9", "verdict": "ok", "en": ["Every country shall come up with solutions itself.", "Each country shall come up with solutions itself.", "Every country is to come up with solutions itself."]}
+{"id": "8s:16b1939", "verdict": "ok", "en": ["The ferry was close to land when it began to sink.", "The ferry was near land when it started to sink.", "The ferry was close to land when it started sinking."]}
+{"id": "8s:f3d80ed", "verdict": "ok", "en": ["The country must become safe before the election can be held.", "The country has to become safe before the election can be held."]}
+{"id": "lb:3212a6e1d-32a7c966a", "verdict": "ok", "en": ["Many people who are dissatisfied with the election have demonstrated.", "Many people who are unhappy with the election have demonstrated.", "Many people who are dissatisfied with the election have protested."]}
+{"id": "r1:139a5ea05-139ad93a6", "verdict": "ok", "en": ["After ten minutes he was down by the lake.", "After ten minutes he was down at the lake."]}
+{"id": "8s:46dd5d2", "verdict": "reject", "reason": "specific person and unclear 'he', needs context"}
+{"id": "8s:4718df3", "verdict": "ok", "en": ["Those who live near the river must move.", "Those who live close to the river have to move.", "The people who live near the river must move."]}
+{"id": "8s:4c16690", "verdict": "ok", "en": ["Trains and subways are running.", "Trains and undergrounds are running.", "Trains and subways are in operation."]}
+{"id": "r1:35362236e-353a56293", "verdict": "reject", "reason": "needs context: unknown person and situation"}
+{"id": "8s:7292489", "verdict": "ok", "en": ["The Americans choose who will become president.", "The Americans are choosing who will become president.", "The Americans elect who will be president."]}
+{"id": "lb:32d4aa5db-327adffd6", "verdict": "reject", "reason": "needs context: unclear 'det', and the organisation Byggnads"}
+{"id": "8s:03d6f17", "verdict": "ok", "en": ["The police officers saw two people in the harbour.", "The police officers saw two persons in the port."]}
+{"id": "lb:b10be100c-b13a5856a", "verdict": "ok", "en": ["She peeked carefully into a couple of the drawers.", "She peeked cautiously into a couple of the drawers."]}
+{"id": "ct:2c88ef66-2cdd77e2", "verdict": "ok", "en": ["My knees hurt if I run.", "I get pain in my knees if I run."]}
+{"id": "ct:faae4e37-fa6431d4", "verdict": "ok", "en": ["It is just my cousin, after all.", "It is only my cousin, you know."]}
+{"id": "lb:32656e7f5-321275723", "verdict": "ok", "en": ["They have got into the country illegally.", "They have entered the country illegally."]}
+{"id": "8s:c452558", "verdict": "ok", "en": ["The girl lived with a couple of relatives."]}
+{"id": "ct:f04b79af-f04deedb", "verdict": "ok", "en": ["We got into the car and made a new attempt.", "We sat down in the car and made another attempt."]}
+{"id": "r1:694c4d113-694ceb15c", "verdict": "ok", "en": ["Where did the man go?", "Where did the man get to?"]}
+{"id": "r1:cb4db0184-cb4772094", "verdict": "reject", "reason": "needs context: unclear 'he' and 'also'"}
+{"id": "lb:2ab08f37-2ad32a70", "verdict": "reject", "reason": "needs context: unclear who or what Hoppsan is"}
+{"id": "ct:1a9210d3-1a60f7f0", "verdict": "ok", "en": ["I never meet my cousins.", "I never see my cousins."]}
+{"id": "ct:4c336a99-4c25dc38", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "lb:b1731adb4-b12e07098", "verdict": "reject", "reason": "needs context: unclear what 'kom upp' refers to"}
+{"id": "8s:0aac912", "verdict": "ok", "en": ["He is American and plays basketball.", "He is an American and plays basketball."]}
+{"id": "r1:706c0eb4a-70636b5fc", "verdict": "reject", "reason": "needs context: 'hon' refers to a ship"}
+{"id": "8s:f9538e9", "verdict": "ok", "en": ["Many in the population feel no hope.", "Many in the population do not feel any hope."]}
+{"id": "ct:fa7cad73-fa033468", "verdict": "ok", "en": ["What is the date today?", "What date is it today?"]}
+{"id": "r1:457bfa16-4574b4e2", "verdict": "ok", "en": ["There is a big difference between companions and friends.", "There is a big difference between comrades and friends."]}
+{"id": "8s:0a8d9d7", "verdict": "reject", "reason": "needs context: unclear which persons"}
+{"id": "r1:0e91c13f5-0e91d1b56", "verdict": "reject", "reason": "needs context: unclear comparison"}
+{"id": "ct:2c5a25a3-2c6a2195", "verdict": "ok", "en": ["The meeting starts in five minutes in another building.", "The meeting begins in five minutes in another building."]}
+{"id": "8s:0a3fadf", "verdict": "reject", "reason": "needs context: unclear which party"}
+{"id": "8s:726fe5f", "verdict": "reject", "reason": "needs context: unclear 'sådana'"}
+{"id": "ct:d088df2-d0aeaef", "verdict": "ok", "en": ["Daniel is Sofia's cousin."]}
+{"id": "ct:f01bcb35-f06297f1", "verdict": "ok", "en": ["I ask the classmates in the class.", "I am asking the classmates in the class."]}
+{"id": "lb:321122674-3292d0d71", "verdict": "ok", "en": ["It is illegal in Sweden.", "That is illegal in Sweden."]}
+{"id": "8s:03058f9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:0e9a273fa-0e97ec171", "verdict": "ok", "en": ["None of the men was over forty.", "None of the men were over forty."]}
+{"id": "lb:325cf3b3d-3286b095b", "verdict": "ok", "en": ["They get money from the state to pay the assistant.", "They receive money from the state to pay the assistant."]}
+{"id": "r1:a0e4afac7-a0e6ecedb", "verdict": "reject", "reason": "needs context: unclear who or what Fleurette is"}
+{"id": "8s:464f58b", "verdict": "ok", "en": ["The Americans are winning most things this year.", "The Americans win most things this year."]}
+{"id": "8s:0388ce5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:b120e3b6c-b1c37c54f", "verdict": "ok", "en": ["Are you coming to swim in the harbour tomorrow?", "Are you coming to bathe in the harbour tomorrow?"]}
+{"id": "lb:2aaccac4-2a6c6e7a", "verdict": "ok", "en": ["Inez peeks into the garden, as usual.", "Inez is peeking into the garden, as usual."]}
+{"id": "ct:9d8eee88-9debf6fa", "verdict": "ok", "en": ["By far the most common activity was using the internet.", "The very most common activity was to use the internet."]}
+{"id": "lb:8a01eb398-8ad6aa399", "verdict": "ok", "en": ["The states should ask companies to think of people with disabilities.", "The states ought to ask companies to think about people with disabilities."]}
+{"id": "8s:03dd280", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:4b7723386-4b73c0f94", "verdict": "reject", "reason": "colloquial spelling: karln"}
+{"id": "8s:cce6d7b", "verdict": "ok", "en": ["The strike in the Swedish ports continues.", "The strike in the Swedish harbours is continuing."]}
+{"id": "8s:0a88227", "verdict": "reject", "reason": "needs context: unclear 'de', news event"}
+{"id": "ct:f002a80c-f034c5a5", "verdict": "ok", "en": ["In Sweden all children study English.", "In Sweden all children learn English."]}
+{"id": "8s:72b9d5a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32f4b7cd6-32867c5ae", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:325d59a26-322b76124", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:13d5dce", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a4d7204-2ac445bf", "verdict": "ok", "en": ["It is like a secret language."]}
+{"id": "ct:9da15b69-9d759409", "verdict": "ok", "en": ["How is it in your language?", "What is it like in your language?"]}
+{"id": "ct:29f0144-299cf2f", "verdict": "ok", "en": ["Jonas is going to go out with the guys from work tonight.", "Jonas is going out with the guys at work this evening."]}
+{"id": "8s:72bfdbd", "verdict": "ok", "en": ["The wedding will be in Storkyrkan in Stockholm."]}
+{"id": "r1:7e6979b94-7e66f41fe", "verdict": "ok", "en": ["The wedding was in New Jersey."]}
+{"id": "8s:ccae3de", "verdict": "reject", "reason": "needs context: unclear 'hon', news event"}

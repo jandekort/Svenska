@@ -342,3 +342,92 @@
 {"id": "ct:a2cd862-a2d5094", "verdict": "ok", "en": ["Emil does not eat lunch.", "Emil is not eating lunch."]}
 {"id": "ct:a2d2807-a21dae2", "verdict": "ok", "en": ["When do you eat lunch?", "When are you eating lunch?", "When do you have lunch?"]}
 {"id": "ct:a2d97b4-a22924c", "verdict": "ok", "en": ["Where do you eat lunch?", "Where are you eating lunch?", "Where do you have lunch?"]}
+{"id": "r1:4b7e50bbd-4b7f49284", "verdict": "ok", "en": ["Slowly he opened his eyes.", "He slowly opened his eyes."]}
+{"id": "8s:c4d4430", "verdict": "ok", "en": ["The players often passed wrong and lost the ball.", "The players often passed badly and lost the ball.", "The players often passed wrong and dropped the ball."]}
+{"id": "8s:c41a261", "verdict": "ok", "en": ["The students get to keep their money.", "The students may keep their money.", "The students are allowed to keep their money."]}
+{"id": "r1:d2763a0ad-d27bd8f02", "verdict": "ok", "en": ["He pulls the pillow over his head.", "He is pulling the pillow over his head."]}
+{"id": "lb:15162ae6-15476fec", "verdict": "ok", "en": ["Now the plane began to lose speed.", "Now the plane started to lose speed.", "Now the plane started losing speed."]}
+{"id": "r1:8392d829e-839178292", "verdict": "reject", "reason": "fragment without a main verb; needs context"}
+{"id": "ct:29d42e2-299ee10", "verdict": "ok", "en": ["I am often at the training and help out.", "I am often at practice and help out."]}
+{"id": "ct:f054e9c7-f07a5eb0", "verdict": "ok", "en": ["It will probably rain tomorrow.", "It is probably going to rain tomorrow."]}
+{"id": "ct:f0238fba-f06bb010", "verdict": "ok", "en": ["They have cigarettes."]}
+{"id": "r1:d272a5635-d275c2d5e", "verdict": "ok", "en": ["It is so grey outside.", "It is so gray outside."]}
+{"id": "ct:d079509-d0fb2ac", "verdict": "ok", "en": ["I got completely wet on the way here.", "I got all wet on the way here."]}
+{"id": "ct:2cd9a5e6-2c22b5d7", "verdict": "ok", "en": ["You have to know how you should plan your training.", "You must know how to plan your training.", "One must know how one should plan one's training."]}
+{"id": "ct:f0e7f5c6-f002c5f1", "verdict": "ok", "en": ["It is going to rain.", "It will rain."]}
+{"id": "r1:8e8a9a6b4-8e8c32d2a", "verdict": "reject", "reason": "needs context: unclear which situation and who is addressed"}
+{"id": "r1:56c982f4e-56cd50ced", "verdict": "reject", "reason": "needs context: unclear 'deras' and 'några'; comma splice"}
+{"id": "8s:be0bc92", "verdict": "ok", "en": ["Nobody knows if they get to keep their jobs.", "No one knows whether they may keep their jobs.", "Nobody knows if they are allowed to keep their jobs."]}
+{"id": "8s:1322b43", "verdict": "reject", "reason": "specific news event and person; violent background"}
+{"id": "r1:a598b40b4-a59256218", "verdict": "ok", "en": ["Everything happens slowly, slowly.", "Everything is happening slowly, slowly."]}
+{"id": "r1:ae80cd172-ae8728619", "verdict": "ok", "en": ["Everyone in the yard was quiet now.", "Everyone on the farm was quiet now.", "Everybody in the yard was silent now."]}
+{"id": "8s:138e056", "verdict": "reject", "reason": "specific news person and political party"}
+{"id": "8s:966548e", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:0a0b88c", "verdict": "reject", "reason": "needs context: 'också' and 'han' refer to an unseen person in a news text"}
+{"id": "ct:a2802cd-a218f89", "verdict": "ok", "en": ["It is cold outside and it is raining.", "It is cold out and it is raining."]}
+{"id": "ct:d0f3d74-d07f0da", "verdict": "ok", "en": ["It was not raining when I walked here.", "It did not rain when I walked here.", "It was not raining when I came here."]}
+{"id": "ct:f002285b-f0e6eae5", "verdict": "ok", "en": ["It has rained.", "It has been raining."]}
+{"id": "r1:5d9de08c4-5d915b7ca", "verdict": "ok", "en": ["I take my hat off to you.", "I take off my hat to you."]}
+{"id": "ct:f00ee8a9-f01e549e", "verdict": "ok", "en": ["It has probably rained a little too much.", "It has probably rained a bit too much."]}
+{"id": "ct:fa5a02dd-faf7c7ac", "verdict": "ok", "en": ["Is it raining outside?", "Is it raining out?"]}
+{"id": "ct:1a7ba2f3-1ad9f2e7", "verdict": "ok", "en": ["Jim runs every day even if it rains.", "Jim runs every day even if it is raining."]}
+{"id": "8s:7eca975", "verdict": "ok", "en": ["My hair is also gray.", "My hair is gray too.", "My hair is also grey."]}
+{"id": "r1:4e0633fb6-4e08e1f80", "verdict": "ok", "en": ["She smiles softly at him.", "She is smiling softly at him.", "She smiles gently at him."]}
+{"id": "8s:13aa72e", "verdict": "reject", "reason": "unsuitable: pictures of dead people; needs context"}
+{"id": "lb:32f670158-32d573b42", "verdict": "ok", "en": ["Trucks and buses got stuck in the snow.", "Lorries and buses got stuck in the snow."]}
+{"id": "lb:10314b9d-103175be", "verdict": "ok", "en": ["We have only one thing in our heads.", "We only have one thing on our minds."]}
+{"id": "lb:32f9f396d-32eecb523", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "lb:10cf037d-10747725", "verdict": "reject", "reason": "idiom a learner cannot place; needs context"}
+{"id": "lb:b1cf12727-b1c910470", "verdict": "ok", "en": ["The hair was gray.", "The hair was grey."]}
+{"id": "ct:a2460f7-a295363", "verdict": "ok", "en": ["Lasse is dead!"]}
+{"id": "r1:acb83c88b-acbe9c980", "verdict": "ok", "en": ["Dawe carefully opened his eyes.", "Dawe cautiously opened his eyes.", "Dawe opened his eyes carefully."]}
+{"id": "8s:0a12761", "verdict": "ok", "en": ["Volvo makes cars, heavy trucks and machines.", "Volvo makes cars, heavy lorries and machines."]}
+{"id": "lb:155330e6-15c21e9b", "verdict": "ok", "en": ["Almost all the hair on the head was gone.", "Nearly all the hair on the head was gone."]}
+{"id": "ct:1a1fc573-1a2d9137", "verdict": "ok", "en": ["They are in the third year of upper secondary school.", "They are in the third year of high school."]}
+{"id": "8s:7e11322", "verdict": "ok", "en": ["Some get gray hair late.", "Some people get gray hair late.", "Some get grey hair late."]}
+{"id": "r1:2df39bff4-2dfc441e1", "verdict": "ok", "en": ["Her voice was calm and soft.", "Her voice was calm and gentle."]}
+{"id": "ct:1a2a5113-1a1d3a5f", "verdict": "reject", "reason": "error: two sentences run together without punctuation"}
+{"id": "8s:7be0696", "verdict": "reject", "reason": "needs context: which things"}
+{"id": "8s:7ece5ee", "verdict": "ok", "en": ["Some get gray hair early.", "Some people get gray hair early.", "Some get grey hair early."]}
+{"id": "r1:d27beac57-d27a5c7c0", "verdict": "ok", "en": ["She had long brown hair."]}
+{"id": "ct:d01cc0f-d09f858", "verdict": "ok", "en": ["In the bookcase he has lots of books and things.", "He has lots of books and things in the bookcase.", "On the bookshelf he has lots of books and things."]}
+{"id": "8s:f98ed3a", "verdict": "reject", "reason": "specific news item about an organisation"}
+{"id": "ct:fa46beb7-fa96c272", "verdict": "ok", "en": ["It was not I who was curious.", "It was not me who was curious."]}
+{"id": "8s:853139d", "verdict": "ok", "en": ["They compete in different sports.", "They are competing in different sports.", "They compete in various sports."]}
+{"id": "lb:10ef1ef7-108de985", "verdict": "ok", "en": ["It was a guy with brown hair and a round face.", "It was a boy with brown hair and a round face."]}
+{"id": "r1:c4d98ef1a-c4d93e638", "verdict": "reject", "reason": "needs context: obscure literary sentence"}
+{"id": "ct:1a3d97c4-1ad9f4a2", "verdict": "reject", "reason": "exercise material: question about grammar"}
+{"id": "r1:a5971c0d0-a59fd4f0e", "verdict": "ok", "en": ["I searched carefully, without touching too many things.", "I looked carefully, without touching too many things."]}
+{"id": "ct:f03a331c-f0cfb903", "verdict": "ok", "en": ["He puts the books in the bookcase and the computer on the desk.", "He is putting the books in the bookcase and the computer on the desk.", "He puts the books on the bookshelf and the computer on the desk."]}
+{"id": "lb:3208ee4be-320b3f440", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "lb:2ac6bf55-2a47665f", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "r1:ac54961b-ac526fa9", "verdict": "reject", "reason": "dated language (må ... hållas)"}
+{"id": "ct:faa18277-fa4e7302", "verdict": "ok", "en": ["Emil goes to upper secondary school and is quite tired of school.", "Emil goes to high school and is quite tired of school.", "Emil is in upper secondary school and is rather tired of school."]}
+{"id": "8s:03e110f", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:0364883", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:f0e85b0", "verdict": "reject", "reason": "specific news event; unsuitable content"}
+{"id": "r1:a594c8682-a59f76f88", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:3ed1b2e", "verdict": "reject", "reason": "unsuitable: dead children, news event"}
+{"id": "r1:1399ce03a-13963e54e", "verdict": "ok", "en": ["Someone was dead.", "Somebody was dead."]}
+{"id": "8s:0a9aebe", "verdict": "ok", "en": ["Someone had left the truck on a road.", "Somebody had left the truck on a road.", "Someone had left the lorry on a road."]}
+{"id": "r1:a0e43fe45-a0ecacb85", "verdict": "ok", "en": ["Something tells me that Jean-Paul is dead."]}
+{"id": "r1:d27ebaea2-d27e6bfd4", "verdict": "ok", "en": ["No, there is no art in the bathroom."]}
+{"id": "8s:3e90523", "verdict": "reject", "reason": "specific news event: arson"}
+{"id": "r1:4b2ceb425-4b27694f4", "verdict": "ok", "en": ["I have nothing against the dead."]}
+{"id": "8s:0af7413", "verdict": "ok", "en": ["More people must vote, otherwise it will not be good.", "More must vote, otherwise it will not be good.", "More people have to vote, otherwise it will not be good."]}
+{"id": "8s:8809898", "verdict": "ok", "en": ["Nobody knows if they are alive or dead.", "No one knows whether they are alive or dead."]}
+{"id": "8s:7b8c73f", "verdict": "ok", "en": ["Nobody knows yet if he is alive or dead.", "No one knows yet whether he is alive or dead."]}
+{"id": "8s:96c725e", "verdict": "ok", "en": ["It is art that belongs to everyone.", "It is art that belongs to everybody."]}
+{"id": "8s:13dc8e2", "verdict": "ok", "en": ["Everyone can afford to have a hat.", "Everybody can afford to have a cap."]}
+{"id": "r1:56cad74fa-56c9912d6", "verdict": "reject", "reason": "dated phrasing; needs context"}
+{"id": "8s:9674ed1", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:f30d504", "verdict": "reject", "reason": "needs context: which three; news event"}
+{"id": "ct:f052273b-f0018bb2", "verdict": "ok", "en": ["On a bookshelf in the living room there are ten books.", "There are ten books on a bookshelf in the living room."]}
+{"id": "8s:7b5ceb2", "verdict": "ok", "en": ["I light a candle or two.", "I am lighting a candle or two."]}
+{"id": "r1:c4d3b50ee-c4db1cb57", "verdict": "ok", "en": ["The dresses became too big.", "The dresses got too big.", "The dresses turned out too big."]}
+{"id": "lb:32dc27f72-3298524cf", "verdict": "reject", "reason": "needs context: unclear what becomes the hat"}
+{"id": "8s:7e3b151", "verdict": "ok", "en": ["People can come and light candles."]}
+{"id": "r1:1393e8e24-139f6851b", "verdict": "ok", "en": ["Do I have a roof over my head tonight?"]}
+{"id": "ct:4cc33ae9-4ccc8701", "verdict": "reject", "reason": "needs context: literary fragment"}
+{"id": "r1:42dd6772e-42d1e8a89", "verdict": "reject", "reason": "needs context: capitalised 'Mössor' is a reference a learner cannot place"}
+{"id": "lb:10c0d9c0-106c5e85", "verdict": "ok", "en": ["Erik shook his head again."]}

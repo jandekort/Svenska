@@ -381,3 +381,100 @@
 {"id": "r1:56c38efad-56ca5d5d1", "verdict": "ok", "en": ["She waited a little before she answered.", "She hesitated a little before she answered.", "She waited a little before answering."]}
 {"id": "8s:cca88f6", "verdict": "ok", "en": ["Örebro scored their goal just before the match was over.", "Örebro scored its goal just before the match was over.", "Örebro scored their goal right before the game was over."]}
 {"id": "lb:3293a3a75-32f6a32f0", "verdict": "ok", "en": ["The match was more even than the result shows.", "The game was more even than the result shows.", "The match was closer than the result shows."]}
+{"id": "ct:1a39be2a-1a5d367a", "verdict": "reject", "reason": "exercise instruction to the learner"}
+{"id": "r1:42d0c45f8-42d44de1d", "verdict": "reject", "reason": "literary phrasing, not something to imitate"}
+{"id": "8s:0a80317", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:ce2d536fb-ce230cf4c", "verdict": "ok", "en": ["Slowly the calm settled over them.", "Slowly, calm descended over them."]}
+{"id": "8s:13b47ec", "verdict": "ok", "en": ["Unemployment has increased in the last year.", "Unemployment has risen in the last year.", "Unemployment has increased over the past year."]}
+{"id": "lb:b1f0c40eb-b150bd7ef", "verdict": "ok", "en": ["She threw an envious glance at Amanda.", "She cast an envious glance at Amanda.", "She threw a jealous glance at Amanda."]}
+{"id": "8s:72a8a62", "verdict": "ok", "en": ["The shops lower the price of many goods.", "The shops are lowering the price of many goods.", "The stores lower the price of many goods."]}
+{"id": "r1:7e461931d-7e412040d", "verdict": "reject", "reason": "unusual names (Snus as a name misleads for the new word snus)"}
+{"id": "r1:22c75c077-22c3efb15", "verdict": "ok", "en": ["Now he slowly lifted his head.", "Now he slowly raised his head."]}
+{"id": "lb:3246d85b7-320897b4d", "verdict": "reject", "reason": "specific organisation (SOK) a learner cannot place"}
+{"id": "r1:7e47126d2-7e4625767", "verdict": "reject", "reason": "unusual names (Snus as a name misleads for the new word snus)"}
+{"id": "8s:7b6f43b", "verdict": "reject", "reason": "spelling: EUs without colon; needs news context"}
+{"id": "r1:8398c5c45-83978728f", "verdict": "ok", "en": ["The tears slowly began to come.", "The tears slowly started to come."]}
+{"id": "ct:298ef13-29b21d9", "verdict": "reject", "reason": "speaker label fused into the sentence"}
+{"id": "8s:f015eac", "verdict": "ok", "en": ["They need new goods every day."]}
+{"id": "r1:7e4c5f857-7e428c3ce", "verdict": "reject", "reason": "unusual names (Snus as a name misleads for the new word snus)"}
+{"id": "lb:320fa25c5-32d9fda94", "verdict": "ok", "en": ["We should have done more to stop unemployment.", "We should have done more to stop the unemployment."]}
+{"id": "ct:1abec439-1a64e818", "verdict": "ok", "en": ["I love flying, so I want to become a pilot.", "I love to fly, so I want to become a pilot.", "I love flying, so I want to be a pilot."]}
+{"id": "8s:f93e826", "verdict": "reject", "reason": "specific news event; spelling FNs without colon"}
+{"id": "8s:be78e82", "verdict": "ok", "en": ["Before the match everyone talked about how difficult it would be.", "Before the game everyone talked about how hard it would be."]}
+{"id": "lb:32c290591-3258c56c5", "verdict": "reject", "reason": "specific person (Annan) a learner cannot place"}
+{"id": "8s:4c30269", "verdict": "reject", "reason": "unsuitable content: sexual"}
+{"id": "8s:a4cda66", "verdict": "ok", "en": ["The game was slow and the players did not dare to take any risks.", "The play was slow and the players did not dare to take any risks."]}
+{"id": "8s:725b1d9", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "8s:3ea3bad", "verdict": "ok", "en": ["Sweden's play in midfield worked badly.", "Sweden's play in the middle worked badly."]}
+{"id": "lb:32664d021-32fbec0cd", "verdict": "ok", "en": ["The Taliban want to take power in the country."]}
+{"id": "r1:4e094c7b6-4e0a8df01", "verdict": "ok", "en": ["He puts the bicycle in the stable.", "He puts the bike in the stable.", "The bicycle he puts in the stable."]}
+{"id": "8s:85cf46c", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:9d02066f-9df6c0a3", "verdict": "ok", "en": ["In the USA it is exactly the opposite.", "In the USA it is just the opposite.", "In the USA it is exactly the other way around."]}
+{"id": "ct:f07ef22e-f06ad552", "verdict": "ok", "en": ["There is a department store in the town.", "There is a department store in the city."]}
+{"id": "ct:2ce9b97a-2ce9b0a5", "verdict": "reject", "reason": "error in the Swedish (garbled: 'i över mellan')"}
+{"id": "8s:03f8a3f", "verdict": "ok", "en": ["Many have wondered how the security works at the museum.", "Many people have wondered how security works at the museum."]}
+{"id": "8s:f9be258", "verdict": "reject", "reason": "specific news person/event/organisation: film title"}
+{"id": "ct:fac24648-faf86b6d", "verdict": "ok", "en": ["Do they have boots on?", "Are they wearing boots?"]}
+{"id": "r1:01d4ebabb-01d3bb532", "verdict": "reject", "reason": "needs context: unclear 'detta'"}
+{"id": "8s:06e9068", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a41639d-a4e7d6b", "verdict": "ok", "en": ["Do you read historical books?", "Are you reading historical books?"]}
+{"id": "lb:1057b9e2-10f578ff", "verdict": "ok", "en": ["The horses stand in a row in the stable.", "The horses are standing in a row in the stable."]}
+{"id": "8s:dbe146a", "verdict": "ok", "en": ["Every summer a group of Swedish artists meet on Gotland.", "Every summer a bunch of Swedish artists meet on Gotland.", "Every summer a group of Swedish performers meet on Gotland."]}
+{"id": "r1:0e9bc4aaf-0e98f34fc", "verdict": "reject", "reason": "colloquial spelling (sej, mej)"}
+{"id": "8s:0642425", "verdict": "ok", "en": ["They talked about the security in the country.", "They talked about security in the country."]}
+{"id": "r1:49c30cd21-49cfcc31e", "verdict": "ok", "en": ["I thought every minute was lovely.", "I thought every minute was wonderful."]}
+{"id": "ct:2c77a509-2c9ee76d", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "8s:464a2be", "verdict": "ok", "en": ["Nothing in the Swedish play worked.", "Nothing in the Swedish game worked."]}
+{"id": "lb:106c1038-10c68f4e", "verdict": "ok", "en": ["We hurried out to the stable.", "We hurried out into the stable."]}
+{"id": "lb:32dfa4c95-32a4c7ad5", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:0f95bf896-0f9604f78", "verdict": "reject", "reason": "odd literary phrasing, not to imitate"}
+{"id": "lb:32d830029-32c7f09ab", "verdict": "ok", "en": ["In other schools it is the opposite.", "In other schools it is the other way around."]}
+{"id": "lb:1056ff64-10594ff6", "verdict": "ok", "en": ["Ronja looked forward in the bus.", "Ronja looked ahead in the bus."]}
+{"id": "ct:2c817919-2cec6448", "verdict": "ok", "en": ["Think through which questions you can get.", "Think through which questions you may get.", "Think through what questions you can get."]}
+{"id": "8s:0698dc4", "verdict": "ok", "en": ["He works with the security in the prison.", "He works with security at the prison."]}
+{"id": "r1:4b283e49d-4b2501dc5", "verdict": "ok", "en": ["Look, today it is lovely outside.", "Look, it is lovely outside today.", "Look, today it is wonderful outside."]}
+{"id": "r1:375b183f9-375db9c07", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e30ec081-5e3c93608", "verdict": "ok", "en": ["Now people noticed him.", "Now they noticed him.", "Now one noticed him."]}
+{"id": "8s:4cab662", "verdict": "ok", "en": ["She had no alarm with her.", "She did not have an alarm with her."]}
+{"id": "lb:b1d0f7139-b15f19c98", "verdict": "ok", "en": ["I had the sun in my eyes so the tears started to run.", "I had the sun in my eyes so the tears began to run.", "I had the sun in my eyes so the tears started to flow."]}
+{"id": "8s:72e624e", "verdict": "ok", "en": ["The Swedish play did not work at all.", "The Swedish game did not work at all."]}
+{"id": "lb:32246af6a-321f7d9d6", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:296f08c-2925bf9", "verdict": "ok", "en": ["You cannot feel safe anywhere nowadays.", "One cannot feel safe anywhere nowadays.", "You cannot feel safe anywhere these days."]}
+{"id": "8s:0668675", "verdict": "ok", "en": ["Several of the gangs are in Stockholm.", "Several of the gangs exist in Stockholm."]}
+{"id": "ct:9dde1578-9df5a5f8", "verdict": "ok", "en": ["Think carefully through what you yourself think.", "Think through carefully what you yourself think."]}
+{"id": "ct:f031a435-f02953ac", "verdict": "ok", "en": ["Ulrika sits at the information desk in a large department store in Stockholm.", "Ulrika sits at the information desk in a big department store in Stockholm."]}
+{"id": "8s:06b2432", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "8s:f9d739d", "verdict": "ok", "en": ["The film is also lovely for everyone who likes history.", "The movie is also lovely for everyone who likes history.", "The film is also wonderful for everyone who likes history."]}
+{"id": "r1:375e2e97d-375cec07a", "verdict": "reject", "reason": "awkward literary phrasing, needs context"}
+{"id": "8s:7e33cdd", "verdict": "ok", "en": ["On the Tuesday the police officers got an alarm.", "On Tuesday the police officers got an alarm.", "On Tuesday the police officers received an alarm."]}
+{"id": "ct:2caaac90-2c6a0983", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "8s:a401b50", "verdict": "ok", "en": ["Finally the Swedish play worked well.", "At last the Swedish play worked well.", "Finally the Swedish game worked well."]}
+{"id": "ct:2ca46f45-2c0ca90c", "verdict": "ok", "en": ["Their most important task is to take care of the healthcare.", "Their most important task is to take care of healthcare.", "Their most important task is to take care of the medical care."]}
+{"id": "8s:46a6c27", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:068acce", "verdict": "ok", "en": ["The Taliban have taken power in Afghanistan.", "The Taliban have taken the power in Afghanistan."]}
+{"id": "8s:066b97b", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "r1:4b2ab68dc-4b2c1c19d", "verdict": "ok", "en": ["In the room it was dark again.", "It was dark again in the room."]}
+{"id": "ct:f0bc5414-f077331f", "verdict": "ok", "en": ["Every evening Nina calls Martin or the other way around.", "Every evening Nina calls Martin or vice versa.", "Every evening Nina phones Martin or the other way around."]}
+{"id": "8s:dbf2bfe", "verdict": "ok", "en": ["He does research on the seas in Gothenburg.", "He researches the seas in Gothenburg.", "He does research on the oceans in Gothenburg."]}
+{"id": "8s:0a34db2", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "lb:32c26ba38-32162df13", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "r1:bb97432ad-bb9f99506", "verdict": "reject", "reason": "not to imitate: comma splice, odd 'framåt gatan'"}
+{"id": "8s:03016c3", "verdict": "ok", "en": ["The police officers got an alarm before lunch on the Thursday.", "The police officers got an alarm before lunch on Thursday.", "The police officers received an alarm before lunch on Thursday."]}
+{"id": "8s:3eb030f", "verdict": "ok", "en": ["It is the last match before the Ice Hockey World Championship in Russia.", "It is the last game before the Ice Hockey World Championship in Russia."]}
+{"id": "8s:16952da", "verdict": "ok", "en": ["Last Saturday Sweden played its last match before the World Championship.", "Last Saturday Sweden played its last match before the World Cup.", "Last Saturday Sweden played its last game before the World Championship."]}
+{"id": "8s:4c52e71", "verdict": "reject", "reason": "specific news person/event/organisation: film title"}
+{"id": "8s:7255b67", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "8s:ccdfe26", "verdict": "ok", "en": ["They must redo the law before it can work.", "They have to redo the law before it can work.", "They must change the law before it can work."]}
+{"id": "8s:72741ca", "verdict": "ok", "en": ["The Swedish play did not work especially well.", "The Swedish game did not work especially well.", "The Swedish play did not work particularly well."]}
+{"id": "8s:4c0363c", "verdict": "ok", "en": ["The Swedish play did not work as it usually does.", "The Swedish game did not work as it usually does."]}
+{"id": "8s:4c88bb8", "verdict": "ok", "en": ["Sweden had the ball most and the play worked well.", "Sweden had the ball the most and the game worked well."]}
+{"id": "8s:a4aa5e3", "verdict": "reject", "reason": "specific news person/event/organisation"}
+{"id": "8s:cc5eeb9", "verdict": "ok", "en": ["The play worked and the team created several dangerous chances.", "The game worked and the team created several dangerous chances."]}
+{"id": "8s:f91db6b", "verdict": "reject", "reason": "not to imitate: faulty coordination of noun and infinitive"}
+{"id": "8s:f9c3954", "verdict": "ok", "en": ["The Swedish play has not worked really well.", "The Swedish game has not worked really well."]}
+{"id": "8s:a4a770f", "verdict": "ok", "en": ["The team played nervously and uncertainly at the beginning of the match.", "The team played nervously and insecurely at the beginning of the match.", "The team played nervously and uncertainly at the start of the game."]}
+{"id": "8s:bed5446", "verdict": "ok", "en": ["The play worked badly.", "The game worked badly.", "The play worked poorly."]}
+{"id": "8s:f9a6d81", "verdict": "ok", "en": ["Sweden has not got the play to work in the European Championship.", "Sweden has not gotten the game to work in the European Championship."]}
+{"id": "8s:0623bb5", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:13698d2", "verdict": "ok", "en": ["The games only work if you are two people who play.", "The games only work if you are two people playing.", "The games work only if you are two people who play."]}
+{"id": "8s:9606f86", "verdict": "reject", "reason": "needs context"}

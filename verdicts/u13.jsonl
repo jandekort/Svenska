@@ -407,3 +407,42 @@
 {"id": "ct:a27f506-a20f4e0", "verdict": "ok", "en": ["Emil wants to sleep."]}
 {"id": "8s:4ca071c", "verdict": "ok", "en": ["Those who work as police officers complain too.", "Those who work as police officers also complain.", "The ones who work as police officers are complaining too."]}
 {"id": "r1:d39da31e7-d390187d8", "verdict": "ok", "en": ["Everyone wants to have a home of their own, Harry.", "Everyone wants a home of their own, Harry.", "Everybody wants their own home, Harry."]}
+{"id": "8s:7be0cd4", "verdict": "ok", "en": ["Many teams need help with money."]}
+{"id": "ct:a29ae3a-a2e7e05", "verdict": "ok", "en": ["Our last name is Åberg.", "Our surname is Åberg."]}
+{"id": "lb:3230e47ba-32287a9d1", "verdict": "ok", "en": ["The next election is this summer.", "The next election is in the summer."]}
+{"id": "ct:a2c2f68-a2f325d", "verdict": "ok", "en": ["What is your last name?", "What is your surname?"]}
+{"id": "ct:4c8d34de-4cf81e04", "verdict": "reject", "reason": "needs context: unclear what 'det' refers to"}
+{"id": "lb:150d2276-15533315", "verdict": "ok", "en": ["I do not know what his last name is.", "I do not know what his surname is."]}
+{"id": "lb:32e6df7da-32e1d0e79", "verdict": "reject", "reason": "specific news event: unplaced election"}
+{"id": "ct:f0c1f2ad-f0981b7f", "verdict": "ok", "en": ["My last name is Kim.", "My surname is Kim.", "Kim is my last name."]}
+{"id": "ct:2c311b0f-2c6bb660", "verdict": "ok", "en": ["Is everything all right with you?", "Is everything okay with you?", "Is everything fine with you?"]}
+{"id": "ct:2c92fd00-2c3a4d2b", "verdict": "ok", "en": ["They meet about once a month.", "They meet approximately once a month."]}
+{"id": "r1:7c38d30d-7c31425c", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:a2c2bbd-a232162", "verdict": "ok", "en": ["Klara has a brother who goes to school.", "Klara has a brother, who goes to school."]}
+{"id": "ct:a2f1d44-a2ff53b", "verdict": "ok", "en": ["I am coming to pick you up now.", "I am coming to get you now.", "I will come and pick you up now."]}
+{"id": "r1:7c3b5a45-7c3a83d1", "verdict": "ok", "en": ["Gotthard is going to work for me.", "Gotthard will work for me."]}
+{"id": "lb:b1a4763af-b1134f4f6", "verdict": "ok", "en": ["There are not that many people whose last name is Magnet.", "There are not so many people whose surname is Magnet.", "There are not many people with the last name Magnet."]}
+{"id": "8s:96d6ab9", "verdict": "reject", "reason": "specific news event: unplaced home in Hagfors"}
+{"id": "r1:cb4426566-cb42dd174", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:457f9e62-4575e4cf", "verdict": "ok", "en": ["Is it not nice today?", "Is it not lovely today?"]}
+{"id": "8s:9611bbe", "verdict": "reject", "reason": "needs context: unplaced election"}
+{"id": "r1:749bb74bc-7499460bb", "verdict": "ok", "en": ["They do not talk about the matter.", "They are not talking about the matter.", "They do not talk about it."]}
+{"id": "r1:7c3cecb4-7c3ef44e", "verdict": "ok", "en": ["It cannot be possible.", "That cannot be possible."]}
+{"id": "r1:8d9f5871a-8d9243f1b", "verdict": "reject", "reason": "marked word order (subject after inte), not something to imitate in a unit on adverb placement"}
+{"id": "8s:850397a", "verdict": "ok", "en": ["The pay for one job is not enough for her.", "The salary from one job is not enough for her."]}
+{"id": "r1:35347caa6-3533370fe", "verdict": "ok", "en": ["I often think about that matter.", "I often think about that thing.", "I often think about that."]}
+{"id": "8s:c417bdb", "verdict": "reject", "reason": "needs context: 'inte heller' continues an unseen sentence, unclear 'de'"}
+{"id": "r1:4e0c41918-4e0dabc40", "verdict": "ok", "en": ["That has nothing to do with the matter.", "It has nothing to do with the matter.", "That has nothing to do with it."]}
+{"id": "r1:a0e7e18b3-a0e813356", "verdict": "ok", "en": ["You cannot make up such things.", "One cannot make up such things.", "You cannot make up things like that."]}
+{"id": "8s:85f3126", "verdict": "ok", "en": ["People who are without a home often have many other problems.", "People who are homeless often have many other problems."]}
+{"id": "8s:f9e50c7", "verdict": "reject", "reason": "specific news event: sanctions on Iran"}
+{"id": "r1:29e2f549c-29ed6f2dd", "verdict": "reject", "reason": "needs context: opaque idiom 'vill åt', unclear situation"}
+{"id": "r1:51946b44-51959b15", "verdict": "reject", "reason": "needs context: opaque idiom 'komma åt', adverb splitting the infinitive"}
+{"id": "r1:6ccbccd9-6ccfc321", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:7dc531c46-7dcd86edc", "verdict": "ok", "en": ["He would like to talk to you about something.", "He would like to speak with you about a matter.", "He would like to talk to you about one thing."]}
+{"id": "r1:9a749abbd-9a775d541", "verdict": "reject", "reason": "needs context: unclear 'det', colloquial 'börjar sju'"}
+{"id": "r1:d27d6f21a-d27b435f2", "verdict": "ok", "en": ["What is Betty's last name?", "What is Betty's surname?"]}
+{"id": "r1:7e473db63-7e4e278b9", "verdict": "reject", "reason": "likely misspelled name (Getrud)"}
+{"id": "r1:7e4c23b10-7e4fe31a0", "verdict": "ok", "en": ["On the way out she meets Grandfather.", "On the way out she meets Grandpa.", "On her way out she meets Grandfather."]}
+{"id": "ct:f03ac4b7-f0ddc070", "verdict": "ok", "en": ["Why do some get everything?", "Why do some people get everything?"]}
+{"id": "ct:f0e41c7e-f01e902e", "verdict": "ok", "en": ["He arrives at seven o'clock.", "He arrives at seven.", "He gets there at seven o'clock."]}

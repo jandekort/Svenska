@@ -331,3 +331,44 @@
 {"id": "r1:01dae8d1e-01d854753", "verdict": "ok", "en": ["Would you like to have an answer?", "Would you like an answer?", "Would you like to have answers?"]}
 {"id": "ct:fa1f14a5-fa1062b4", "verdict": "ok", "en": ["Did the police officers come to Lisa's home?", "Did the police officers come home to Lisa?", "Did the police come to Lisa's home?"]}
 {"id": "lb:8a636ec6b-8a355a182", "verdict": "ok", "en": ["Here are some of the letters."]}
+{"id": "lb:323b0fc4c-32bfbcfed", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:f026d032-f08960a7", "verdict": "ok", "en": ["She opened one of the letters immediately.", "She opened one of the letters at once.", "One of the letters she opened immediately."]}
+{"id": "lb:32234dd85-3291534b8", "verdict": "ok", "en": ["The municipalities have not paid the bills."]}
+{"id": "r1:a59dba8bf-a590530d4", "verdict": "ok", "en": ["The company did nothing by halves.", "The company did not do anything by halves."]}
+{"id": "lb:b11176f93-b164380d8", "verdict": "reject", "reason": "fragment without subject, needs context"}
+{"id": "r1:83968b803-8393e6c1d", "verdict": "reject", "reason": "needs context: half of what is unclear"}
+{"id": "8s:06a349e", "verdict": "ok", "en": ["The meeting started quite well.", "The meeting began quite well.", "The meeting started pretty well."]}
+{"id": "ct:1aadafb4-1a23f0d7", "verdict": "ok", "en": ["I started studying Swedish a year ago.", "I began studying Swedish a year ago.", "I started to study Swedish a year ago."]}
+{"id": "lb:329a42619-32c838238", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:61fd471a4-61fe6586a", "verdict": "ok", "en": ["What had the doctor meant?"]}
+{"id": "ct:fa6bb7fb-fa3ac895", "verdict": "reject", "reason": "exercise question about an unseen text"}
+{"id": "ct:fa868e42-faa87b0a", "verdict": "ok", "en": ["I have been to the doctor.", "I have been at the doctor's.", "I have been to the doctor's."]}
+{"id": "8s:036bb4c", "verdict": "ok", "en": ["The meeting was in the USA.", "The meeting was in the United States."]}
+{"id": "r1:56cebe7d6-56c824db2", "verdict": "ok", "en": ["It cost no money!", "It did not cost any money!"]}
+{"id": "r1:3535dd3d2-35329de21", "verdict": "reject", "reason": "needs context: literary repetition, not a sentence to imitate"}
+{"id": "8s:062fda5", "verdict": "ok", "en": ["The politician works in the parliament.", "The politician works in parliament.", "The politician is working in the parliament."]}
+{"id": "r1:502288f26-5023ce53e", "verdict": "reject", "reason": "needs context: reply to unseen statement"}
+{"id": "lb:1077bc78-10470b97", "verdict": "ok", "en": ["It became quiet in the class.", "It went quiet in the class.", "It got quiet in the class."]}
+{"id": "ct:2957688-29bcb72", "verdict": "ok", "en": ["I want to play with my friends during the breaks.", "I want to play during the breaks with my friends."]}
+{"id": "8s:f947d85", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "lb:154047cd-151cf19c", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:0ab9b51", "verdict": "reject", "reason": "specific person/organisation"}
+{"id": "ct:a49795d-a4318fb", "verdict": "ok", "en": ["Grandma has a watch that has cost a lot of money.", "Grandma has a clock that has cost a lot of money.", "Grandmother has a watch that has cost a lot of money."]}
+{"id": "r1:694786ecd-6941a714f", "verdict": "ok", "en": ["We silently counted the seconds.", "We counted the seconds silently.", "We quietly counted the seconds."]}
+{"id": "lb:2a70d535-2ad507df", "verdict": "ok", "en": ["We were in the same class.", "We went to the same class."]}
+{"id": "ct:d011e16-d082b30", "verdict": "ok", "en": ["What are they discussing?", "What do they discuss?"]}
+{"id": "ct:d02d4b0-d032c0d", "verdict": "ok", "en": ["The sofa is expensive, but the lamps are cheap.", "The couch is expensive, but the lamps are cheap."]}
+{"id": "8s:16ad7d4", "verdict": "reject", "reason": "needs context: unclear 'they', specific news event"}
+{"id": "ct:4c2f02fd-4c3901af", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see"}
+{"id": "8s:03f59ad", "verdict": "ok", "en": ["The meeting is in Brazil."]}
+{"id": "r1:01dc844ae-01dcd60ed", "verdict": "ok", "en": ["That was the answer.", "It was the answer."]}
+{"id": "r1:0354d2b9c-0358ab092", "verdict": "ok", "en": ["The answer is simple.", "The answer is easy."]}
+{"id": "r1:0e9b415e8-0e9d31b51", "verdict": "ok", "en": ["We are going to have meetings here.", "We will have meetings here."]}
+{"id": "lb:3261b732b-321cbbc5f", "verdict": "ok", "en": ["We will get the answer this afternoon.", "We get the answer this afternoon."]}
+{"id": "ct:f0634c43-f0079c05", "verdict": "ok", "en": ["I am borrowing the phone.", "I borrow the phone.", "I am borrowing the telephone."]}
+{"id": "r1:0e9e40150-0e9fc688a", "verdict": "ok", "en": ["We have the money."]}
+{"id": "r1:0f90564e8-0f9b36385", "verdict": "ok", "en": ["She can give the answer herself."]}
+{"id": "r1:289f24cf8-289d615b5", "verdict": "ok", "en": ["The doctors did a bad job.", "The doctors did bad work."]}
+{"id": "r1:3537789eb-353962d30", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:4e04e620c-4e08f9a73", "verdict": "ok", "en": ["The conversation dies away.", "The conversation is dying away.", "The conversation dies down."]}
+{"id": "ct:faab7765-faaf6cbb", "verdict": "ok", "en": ["May I borrow your phone?", "Can I borrow your phone?", "May I borrow your telephone?"]}

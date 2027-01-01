@@ -52,6 +52,12 @@ def word_levels(min_count, extra=None):
     return out
 
 
+# Coursebooks also list the letters of the alphabet as words. A one-letter word is taught
+# only if it is named here: the preposition i and ö (island). Not å: in the corpora it is
+# mostly the exclamation, or a colloquial spelling of att and och.
+ONE_LETTER_WORDS = {"i", "ö"}
+
+
 def excluded():
     lines = (common.CONFIG / "exclude.txt").read_text(encoding="utf-8").splitlines()
     return {x.strip() for x in lines if x.strip() and not x.startswith("#")}
@@ -78,7 +84,7 @@ def run():
         if k.endswith("s/vb") and k not in level and base in level:
             level[k] = level[base]
     universe = {k for k, lv in level.items()
-                if count[k] >= P["min_support"] and lemma_of(k) not in skip and len(lemma_of(k)) > 1}
+                if count[k] >= P["min_support"] and lemma_of(k) not in skip and (len(lemma_of(k)) > 1 or lemma_of(k) in ONE_LETTER_WORDS)}
 
     # Only sentences made entirely of candidate words can ever be used.
     keys, gate, weight, index = [], [], [], collections.defaultdict(list)

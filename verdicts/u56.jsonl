@@ -357,3 +357,59 @@
 {"id": "ct:1a75dcdb-1a016891", "verdict": "reject", "reason": "exercise instruction"}
 {"id": "ct:1aa5cb1b-1aa29a73", "verdict": "reject", "reason": "exercise instruction"}
 {"id": "ct:2c739ecf-2cd43c81", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "8s:06d37a6", "verdict": "ok", "en": ["Before Christmas, several party leaders give speeches to the people.", "Before Christmas, several party leaders give a speech to the people."]}
+{"id": "r1:d3900663d-d392b9bb8", "verdict": "ok", "en": ["Barbara had not mentioned the word."]}
+{"id": "lb:b19d2939b-b1bb8b957", "verdict": "ok", "en": ["Felix understood nothing and just gaped.", "Felix did not understand anything and just gaped."]}
+{"id": "ct:f0a08ced-f0323541", "verdict": "ok", "en": ["After a few years he opened a large department store outside Stockholm.", "After some years he opened a big department store outside Stockholm."]}
+{"id": "8s:85aea1f", "verdict": "ok", "en": ["He thanked his mother for her love.", "He thanked his mom for her love."]}
+{"id": "8s:476baec", "verdict": "reject", "reason": "needs context: news report on an unnamed team; 'överraskat stort' has no plain translation"}
+{"id": "8s:85c8d31", "verdict": "ok", "en": ["Players and leaders thanked him.", "Players and coaches thanked him."]}
+{"id": "r1:7e6a40f58-7e6be11c0", "verdict": "ok", "en": ["Tony called and asked what she was going to do on New Year's Eve.", "Tony phoned and asked what she would do on New Year's Eve."]}
+{"id": "lb:b12170a57-b151c4f74", "verdict": "ok", "en": ["Excuse me, but who are you?", "Sorry, but who are you?"]}
+{"id": "8s:f0bcd45", "verdict": "ok", "en": ["People drink more wine, spirits and beer.", "People are drinking more wine, spirits and beer.", "People drink more wine, liquor and beer."]}
+{"id": "r1:56c4cc852-56c39238a", "verdict": "ok", "en": ["Andreas has lived with them since his mother's death.", "Andreas has been living with them since his mother's death."]}
+{"id": "8s:46d7b22", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:a59c0a682-a598354cd", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:46bfcd6", "verdict": "reject", "reason": "specific news event: match against Åtvidaberg"}
+{"id": "8s:be4d574", "verdict": "ok", "en": ["The conflict between North Korea and the USA is about nuclear weapons.", "The dispute between North Korea and the USA is about nuclear weapons."]}
+{"id": "8s:7beba01", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:320f0842b-32648ad21", "verdict": "reject", "reason": "specific news event and person: Britta Norgren"}
+{"id": "r1:ec8a25ecc-ec8474ef6", "verdict": "reject", "reason": "needs context: unclear 'det tredje'"}
+{"id": "8s:03c19ca", "verdict": "ok", "en": ["Many people sing in a choir."]}
+{"id": "r1:13989aa86-139feaac6", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "r1:4b724789b-4b7e9dc7d", "verdict": "ok", "en": ["He tried not to swallow.", "He tried to avoid swallowing."]}
+{"id": "lb:329a2a830-32f6de4bb", "verdict": "ok", "en": ["Five people drowned this weekend alone.", "This weekend alone, five people drowned."]}
+{"id": "ct:1a87a95e-1a90f84f", "verdict": "ok", "en": ["On Mondays I always sing in a choir."]}
+{"id": "lb:32aad9d8b-32de21860", "verdict": "reject", "reason": "specific news event: cars destroyed in Örgryte"}
+{"id": "lb:328e04f29-32152ddd7", "verdict": "reject", "reason": "specific news event: Irish EU presidency"}
+{"id": "r1:4b7ae6ebc-4b7c19b0b", "verdict": "ok", "en": ["He shook the sleepy boy again."]}
+{"id": "ct:9d217291-9d10db22", "verdict": "reject", "reason": "needs context: imprecise statement from a coursebook text"}
+{"id": "8s:031a1ce", "verdict": "ok", "en": ["All the people have fled from the islands.", "All people have fled from the islands."]}
+{"id": "r1:83250383e-832ecb312", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "lb:327ba7369-326f1db53", "verdict": "ok", "en": ["Marta had tears in her eyes when she gave thanks for the prize.", "Marta had tears in her eyes when she said thank you for the prize."]}
+{"id": "ct:4ca0a534-4cf0f2be", "verdict": "ok", "en": ["What does Selma get as a Christmas present?", "What is Selma getting as a Christmas present?", "What does Selma get for Christmas?"]}
+{"id": "r1:8326f1ad7-832413a4a", "verdict": "ok", "en": ["What would people say if he and Berit got divorced?", "What would people say if he and Berit divorced?"]}
+{"id": "ct:2993208-293fb4e", "verdict": "ok", "en": ["She was the second oldest among the siblings in her family.", "She was the second eldest among the siblings in her family."]}
+{"id": "lb:8a4cfe714-8afdcf82c", "verdict": "ok", "en": ["We rent out premises in the municipality's buildings.", "We are renting out premises in the municipality's buildings."]}
+{"id": "r1:5195e556-519848cf", "verdict": "ok", "en": ["That was so typical of him.", "It was so typical of him."]}
+{"id": "lb:32a0b3fa5-325132d77", "verdict": "ok", "en": ["Six cars were destroyed in the fire."]}
+{"id": "r1:8e89784b7-8e811f128", "verdict": "ok", "en": ["How long are you on duty?"]}
+{"id": "ct:fab85afa-fa52ece7", "verdict": "ok", "en": ["Ellen quit at the post office last Friday.", "Ellen stopped working at the post office last Friday."]}
+{"id": "lb:b1a675026-b1bfe96e7", "verdict": "ok", "en": ["I am too sleepy, I do not have the energy.", "I am too sleepy, I cannot manage."]}
+{"id": "r1:7495353bd-749286baf", "verdict": "reject", "reason": "needs context: odd literary sentence"}
+{"id": "lb:3237aa733-32ef11071", "verdict": "ok", "en": ["In the month of June, eighteen people drowned in Sweden.", "In June, eighteen people drowned in Sweden."]}
+{"id": "lb:b10abe969-b1de6050b", "verdict": "ok", "en": ["In reality it is different, I know that now."]}
+{"id": "lb:2a9a65cc-2aaa8f83", "verdict": "ok", "en": ["Search along the walls and in the corners.", "Look along the walls and in the corners."]}
+{"id": "lb:3256ca689-3281aa784", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:32a1434a7-323188861", "verdict": "ok", "en": ["They have probably come into the wrong room.", "They have probably come into the wrong premises."]}
+{"id": "r1:cb4fd889a-cb4d49f04", "verdict": "reject", "reason": "colloquial spelling: fyrtinio; needs context"}
+{"id": "8s:133c7ce", "verdict": "ok", "en": ["Many people are now fleeing from the area by the coast.", "Many people now flee from the area by the coast."]}
+{"id": "8s:1679e55", "verdict": "reject", "reason": "specific news event: attack on factories"}
+{"id": "r1:7e6bd2e46-7e6ee54bd", "verdict": "ok", "en": ["She has to replace them during the break.", "She must replace them during the holidays."]}
+{"id": "8s:47139d3", "verdict": "ok", "en": ["Many people have drowned in Sweden during the month of July.", "Many people have drowned in Sweden during July."]}
+{"id": "8s:13d08cd", "verdict": "ok", "en": ["Three million people fled from Ukraine during the first month of the war."]}
+{"id": "8s:f3697d2", "verdict": "ok", "en": ["Many people have fled across the border.", "Many people have fled over the border."]}
+{"id": "8s:7bd538e", "verdict": "ok", "en": ["Many people flee across the Mediterranean to Europe.", "Many people are fleeing across the Mediterranean to Europe."]}
+{"id": "8s:4c974c0", "verdict": "ok", "en": ["The differences between the people in the country are increasing.", "The differences between the people in the country increase."]}
+{"id": "8s:0acdf01", "verdict": "ok", "en": ["More than a million have fled to the countries next to Ukraine.", "Over a million have fled to the countries next to Ukraine."]}
+{"id": "r1:61f383da4-61fedb5a4", "verdict": "reject", "reason": "colloquial spelling: dom"}

@@ -352,3 +352,66 @@
 {"id": "8s:4c8f488", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
 {"id": "8s:7bb132a", "verdict": "ok", "en": ["There can be over ten thousand new jobs.", "There may be over ten thousand new jobs.", "There can be more than ten thousand new jobs."]}
 {"id": "8s:96ecb76", "verdict": "ok", "en": ["Japan will help Ukraine with money for ten years.", "Japan is going to help Ukraine with money for ten years."]}
+{"id": "ct:1a4ae993-1a912068", "verdict": "ok", "en": ["He has a Swedish girlfriend."]}
+{"id": "r1:56c007455-56caf4dca", "verdict": "ok", "en": ["Why don't you say Uncle Evert?", "Why do you not say Uncle Evert?"]}
+{"id": "r1:56cf7b357-56cd34c9b", "verdict": "ok", "en": ["Uncle Evert wants to talk to you.", "Uncle Evert wants to speak with you.", "Uncle Evert wants to speak to you."]}
+{"id": "8s:06c0fb2", "verdict": "reject", "reason": "needs context: unclear meaning of 'skriva dig på' without the situation"}
+{"id": "8s:0647ee9", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "ct:d0e72df-d0f8f72", "verdict": "ok", "en": ["A Swedish family often has two children."]}
+{"id": "8s:06fbd34", "verdict": "ok", "en": ["She has three small children herself.", "She herself has three small children.", "She has three little children herself."]}
+{"id": "8s:7b02a73", "verdict": "reject", "reason": "news event without context; 'fyra hundra' written apart is not a spelling to imitate"}
+{"id": "8s:0a774b6", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7bd9e32", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "ct:1a3548b9-1a8df051", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1ac6a774-1aaf6540", "verdict": "ok", "en": ["She has a Swedish husband who is called Tomas.", "She has a Swedish husband whose name is Tomas.", "She has a Swedish husband named Tomas."]}
+{"id": "8s:06e0063", "verdict": "ok", "en": ["Swedish companies sell a lot to Germany.", "Swedish companies sell much to Germany."]}
+{"id": "8s:0aa851d", "verdict": "ok", "en": ["Evin Ahmad is a Swedish actor."]}
+{"id": "8s:1676667", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:729eb80", "verdict": "ok", "en": ["Many Swedish companies are having a hard time.", "Many Swedish companies have a hard time.", "Many Swedish companies are having a difficult time."]}
+{"id": "8s:8580e1a", "verdict": "reject", "reason": "needs context: unclear 'honom', specific news event"}
+{"id": "ct:9d57bf80-9d2149a4", "verdict": "ok", "en": ["Is he Swedish?"]}
+{"id": "8s:db92ecc", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "r1:0e95087c6-0e94824c6", "verdict": "ok", "en": ["It runs in the family!"]}
+{"id": "lb:326e68172-3272992ef", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:01d1efc19-01d9c8a9f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:030c4f1", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "8s:7e25e21", "verdict": "ok", "en": ["They have a break from work.", "They are having a break from work."]}
+{"id": "lb:32ac3b2bc-32bfacbd2", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:32b1d00f7-327628ca5", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:dbc00e5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b550ad", "verdict": "ok", "en": ["She is in shape.", "She is in form.", "She is fit."]}
+{"id": "8s:03533fb", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:727df6c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a09370382-a09d7a3cb", "verdict": "ok", "en": ["I still keep myself in shape.", "I still keep in shape.", "I still stay in shape."]}
+{"id": "r1:5d986352d-5d9a7e344", "verdict": "ok", "en": ["The war is over."]}
+{"id": "8s:7e2ee75", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "ct:f0ccdef6-f065316f", "verdict": "ok", "en": ["When do you wake up?"]}
+{"id": "8s:7eeccef", "verdict": "ok", "en": ["He is in good shape.", "He is in good form."]}
+{"id": "r1:5e3547a60-5e3d0b94c", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "lb:2a49494d-2a881071", "verdict": "ok", "en": ["Everything is wrong today, Love thinks.", "Everything is wrong today, thinks Love."]}
+{"id": "8s:72a64b5", "verdict": "ok", "en": ["The company has factories in several cities.", "The company has factories in several towns."]}
+{"id": "r1:7c3b5e5b-7c39a7cf", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:7b9f0e2", "verdict": "ok", "en": ["The city is three thousand years old.", "The town is three thousand years old."]}
+{"id": "8s:96c4baa", "verdict": "ok", "en": ["The break is going to last for three days.", "The break will last for three days.", "The pause is going to last for three days."]}
+{"id": "8s:88f3f7c", "verdict": "ok", "en": ["Five people in one family are seriously ill.", "Five people in a family are seriously ill.", "Five people in one family are seriously sick."]}
+{"id": "8s:1655049", "verdict": "ok", "en": ["The break is going to last for five hours.", "The break will last for five hours.", "The pause is going to last for five hours."]}
+{"id": "8s:f93a889", "verdict": "ok", "en": ["The break is going to last for five days.", "The break will last for five days.", "The pause is going to last for five days."]}
+{"id": "ct:51ac7a11-5175c6a2", "verdict": "ok", "en": ["We have five children in the family."]}
+{"id": "8s:13dafba", "verdict": "ok", "en": ["The break is going to last for six weeks.", "The break will last for six weeks.", "The pause is going to last for six weeks."]}
+{"id": "8s:13abced", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "8s:9626fce", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "8s:8586de1", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4fe04a049-4fe6d9ea6", "verdict": "ok", "en": ["I have to be in town at nine.", "I must be in town at nine."]}
+{"id": "8s:4786750", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b40569", "verdict": "ok", "en": ["They are tired after ten years of war."]}
+{"id": "8s:7e9c295", "verdict": "reject", "reason": "specific news event or place a learner cannot place"}
+{"id": "r1:8dafd856c-8da0fc032", "verdict": "ok", "en": ["We have money for the taxi, do you hear that?", "We have money for the taxi, do you hear?"]}
+{"id": "8s:03fdcb6", "verdict": "ok", "en": ["Saab has a factory in the city of Linköping.", "Saab has a factory in the town of Linköping."]}
+{"id": "8s:064be7c", "verdict": "ok", "en": ["The factory is in the city of Leverkusen in Germany.", "The factory is located in the city of Leverkusen in Germany."]}
+{"id": "8s:db9866e", "verdict": "reject", "reason": "not to imitate: plural adjective with singular subject"}
+{"id": "8s:f38b250", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0354a93", "verdict": "ok", "en": ["They have a factory and an office in the city of Södertälje.", "They have a factory and offices in the city of Södertälje."]}
+{"id": "8s:3eb0f9d", "verdict": "ok", "en": ["Many in the city will be without jobs.", "Many people in the city will be without a job.", "Many in the city are going to be without jobs."]}
+{"id": "8s:4c738dc", "verdict": "reject", "reason": "specific news event a learner cannot place"}
+{"id": "8s:7b28649", "verdict": "ok", "en": ["Many who work at the school are also ill.", "Many who work at the school are also sick.", "Many people who work at the school are also ill."]}
+{"id": "8s:7b64211", "verdict": "ok", "en": ["The city of Eskilstuna is going to get a new big factory.", "The city of Eskilstuna will get a new big factory.", "The city of Eskilstuna is going to get a big new factory."]}

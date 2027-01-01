@@ -359,3 +359,98 @@
 {"id": "r1:077b011fd-0772182b6", "verdict": "reject", "reason": "fragment without subject"}
 {"id": "lb:b1c6aaf2c-b1f0253a0", "verdict": "ok", "en": ["That means that he wants candy.", "It means that he wants candy.", "That means that he wants sweets."]}
 {"id": "8s:06bbf51", "verdict": "ok", "en": ["It certainly is lovely to get candy.", "It sure is lovely to get candy.", "It certainly is lovely to get sweets."]}
+{"id": "ct:f0095ea7-f0c871aa", "verdict": "ok", "en": ["It can be dangerous to eat certain fish.", "It can be dangerous to eat some fish."]}
+{"id": "r1:375d8b256-37554efc8", "verdict": "ok", "en": ["The food tasted good now."]}
+{"id": "r1:61f3c137a-61fd1a4ab", "verdict": "ok", "en": ["It actually tasted of orange.", "It actually tasted like orange."]}
+{"id": "r1:5e3f14845-5e3ee8e87", "verdict": "reject", "reason": "literary word order with modal particle, needs context"}
+{"id": "8s:8557e23", "verdict": "ok", "en": ["They say that the water can be dangerous.", "They say the water may be dangerous."]}
+{"id": "ct:f09fcaf3-f078a294", "verdict": "ok", "en": ["The most dangerous animal is the wolf."]}
+{"id": "ct:f013fd68-f09709fc", "verdict": "ok", "en": ["I have tasted that once!", "I have tried that once!"]}
+{"id": "r1:0e984cf96-0e9ac8ae1", "verdict": "ok", "en": ["Mother had started to clear the table.", "Mother had begun to clear the table.", "Mother had started clearing the table."]}
+{"id": "lb:3263105bd-32e3c0301", "verdict": "ok", "en": ["When it is at its lightest, it is Midsummer.", "When it is at its brightest, it is Midsummer."]}
+{"id": "lb:10cd4a26-10b81b3e", "verdict": "ok", "en": ["We have bought soda.", "We have bought soft drinks."]}
+{"id": "lb:8a2dac001-8a71fedc8", "verdict": "ok", "en": ["The animals shall get good food that suits them.", "The animals are to get good food that suits them.", "The animals will get good food that suits them."]}
+{"id": "8s:0abf6ee", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "lb:b123fbdb8-b160b5490", "verdict": "ok", "en": ["Now he seemed less dangerous."]}
+{"id": "r1:d021c35c-d0225f0c", "verdict": "reject", "reason": "literary word order with modal particle, needs context"}
+{"id": "lb:b1f7dad51-b1383d0df", "verdict": "ok", "en": ["I went to Frederic's apartment to think further.", "I went to Frederic's flat to think further.", "I went to Frederic's apartment to keep thinking."]}
+{"id": "lb:8a55a35d4-8aebedb6e", "verdict": "ok", "en": ["We must quickly hurry on to the next one who needs help.", "We have to quickly hurry on to the next one who needs help."]}
+{"id": "8s:72b3ecb", "verdict": "ok", "en": ["There were hardly any dangerous attacks."]}
+{"id": "8s:4c8d97b", "verdict": "ok", "en": ["It is tough but usually not dangerous.", "It is hard but most often not dangerous."]}
+{"id": "8s:4c34e8d", "verdict": "ok", "en": ["Germany had the ball the most and the best attacks.", "Germany had the ball most and the best attacks."]}
+{"id": "8s:cc20972", "verdict": "reject", "reason": "specific news item, medical abbreviation"}
+{"id": "r1:8e8665c05-8e8043a70", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c2194d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e73e18", "verdict": "ok", "en": ["They go around and ask for candy.", "They go around and ask for sweets.", "They walk around and ask for candy."]}
+{"id": "8s:858d4e1", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "8s:f9da4c3", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a1d5b6e-1a8dd2d1", "verdict": "ok", "en": ["Vegetables are tasty and healthy.", "Vegetables are good and healthy."]}
+{"id": "ct:f02b2a25-f0c736db", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7e9a8e6", "verdict": "ok", "en": ["There is nothing that protects small fish.", "There is nothing that protects little fish."]}
+{"id": "ct:2ca79d9d-2ce0c9f8", "verdict": "ok", "en": ["They are probably waiting for something more fun to turn up?", "I suppose they are waiting for something more fun to turn up?"]}
+{"id": "ct:f037b5cd-f0dee7c3", "verdict": "ok", "en": ["Do horses eat meat?"]}
+{"id": "ct:f0bb3bc2-f0d84300", "verdict": "ok", "en": ["The owner intends to be away for two years.", "The owner plans to be away for two years."]}
+{"id": "r1:7e40dcbdd-7e42e92ce", "verdict": "ok", "en": ["They drink tea in the kitchen.", "They are drinking tea in the kitchen."]}
+{"id": "ct:1a72c39c-1ae40aa1", "verdict": "ok", "en": ["I do not like vegetables.", "Vegetables I do not like."]}
+{"id": "r1:5e314de3d-5e3fd9604", "verdict": "ok", "en": ["Maria defended her.", "Maria stood up for her."]}
+{"id": "lb:109a770a-10a4027a", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "ct:fa93d2a3-fa249f21", "verdict": "ok", "en": ["Why do you not eat any vegetables?", "Why do you eat no vegetables?"]}
+{"id": "lb:3281b70ea-322ec3489", "verdict": "ok", "en": ["The problems are greatest in eastern Europe.", "In eastern Europe the problems are greatest.", "The problems are biggest in eastern Europe."]}
+{"id": "lb:32056f8fe-32f128c72", "verdict": "ok", "en": ["They get to play in Allsvenskan next season.", "They may play in Allsvenskan next season."]}
+{"id": "r1:7e4542daa-7e43f6a75", "verdict": "ok", "en": ["He keeps the other one himself.", "The other one he keeps himself."]}
+{"id": "r1:acb2b0edd-acb83426d", "verdict": "ok", "en": ["Elena played the record several times."]}
+{"id": "lb:b1404ba39-b17b0df0b", "verdict": "ok", "en": ["Does that Staffan not have food for his own horse?"]}
+{"id": "ct:9ddfc19f-9dee2e18", "verdict": "ok", "en": ["We must pick the fruit tomorrow.", "We have to pick the fruit tomorrow."]}
+{"id": "r1:0771403b0-077c6cf46", "verdict": "ok", "en": ["She gets fish, potatoes and vegetables.", "She is getting fish, potatoes and vegetables."]}
+{"id": "8s:96cfb6c", "verdict": "ok", "en": ["Vegetables are supposed to be healthy.", "Vegetables are said to be healthy."]}
+{"id": "ct:f004b256-f0a8b29e", "verdict": "ok", "en": ["I am much stronger than you."]}
+{"id": "8s:0a19de6", "verdict": "ok", "en": ["Sudan is in eastern Africa.", "Sudan lies in eastern Africa.", "Sudan is in East Africa."]}
+{"id": "r1:7c32444a-7c3fe563", "verdict": "ok", "en": ["You cannot allow that.", "You cannot permit that."]}
+{"id": "lb:32d03c488-32919a54c", "verdict": "ok", "en": ["Fewer and fewer people buy records.", "Fewer and fewer people are buying records."]}
+{"id": "lb:107e4c10-106e32c8", "verdict": "ok", "en": ["Now Holm and the owner go into the house.", "Now Holm and the owner are going into the house."]}
+{"id": "lb:107c0cc0-109f9c73", "verdict": "ok", "en": ["Maria starts making tea in the kitchen.", "Maria begins to make tea in the kitchen."]}
+{"id": "r1:ab843b16-ab898fea", "verdict": "ok", "en": ["Are you not thirsty?"]}
+{"id": "ct:f0620e10-f034713d", "verdict": "ok", "en": ["I am as strong as you.", "I am just as strong as you."]}
+{"id": "8s:0a4ee49", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7e3c5fe", "verdict": "ok", "en": ["It is the last season.", "That is the last season."]}
+{"id": "r1:7c3a726c-7c31efb8", "verdict": "ok", "en": ["I do not allow that.", "I do not permit that."]}
+{"id": "8s:96629b9", "verdict": "reject", "reason": "needs context: which hats, protect what"}
+{"id": "r1:353dedb76-353b2a591", "verdict": "reject", "reason": "opaque idiom (vara i gasen)"}
+{"id": "r1:6e544d43a-6e5a4c240", "verdict": "ok", "en": ["The owner is called Birch.", "The owner's name is Birch."]}
+{"id": "8s:474231c", "verdict": "ok", "en": ["The Swedish people eat the most candy in the world.", "The Swedish people eat the most sweets in the world."]}
+{"id": "8s:cc4efeb", "verdict": "ok", "en": ["The children should get to eat vegetables and fish more often.", "The children ought to get to eat vegetables and fish more often."]}
+{"id": "r1:707ec2b88-70791a6f7", "verdict": "ok", "en": ["They mostly traded in horses.", "They mostly dealt in horses."]}
+{"id": "8s:727c29a", "verdict": "ok", "en": ["We Swedes eat the most candy of all countries in the world.", "We Swedes eat the most sweets of all countries in the world."]}
+{"id": "r1:4b7f03499-4b759bd8d", "verdict": "ok", "en": ["I feel stronger.", "I am feeling stronger."]}
+{"id": "8s:7ebf21c", "verdict": "ok", "en": ["Many people do not buy as much fruit and vegetables as before.", "Many do not buy as much fruit and vegetables as earlier."]}
+{"id": "8s:be9cb1a", "verdict": "ok", "en": ["The armed forces must save even more.", "The armed forces have to save even more.", "The military must save even more."]}
+{"id": "r1:8e84a2079-8e84204c0", "verdict": "ok", "en": ["So for the time being we are keeping her here.", "So for now we are keeping her here."]}
+{"id": "r1:c4dcf4c70-c4dab11a5", "verdict": "ok", "en": ["Most often he said that one of the horses seemed ill.", "Usually he said that one of the horses seemed sick."]}
+{"id": "8s:4643f65", "verdict": "reject", "reason": "needs context: ambiguous 'försvaret', worst at what"}
+{"id": "8s:4767cc4", "verdict": "ok", "en": ["The training no longer makes Susanne stronger.", "The exercise no longer makes Susanne stronger."]}
+{"id": "8s:4cb884d", "verdict": "reject", "reason": "specific news/politics: party position"}
+{"id": "8s:c4f5d36", "verdict": "ok", "en": ["A few minutes later the horse was dead.", "Some minutes later the horse was dead."]}
+{"id": "8s:ccc288b", "verdict": "reject", "reason": "specific news event/person (Assange)"}
+{"id": "8s:0a41632", "verdict": "reject", "reason": "specific news event (Russia, gas)"}
+{"id": "8s:0a78c33", "verdict": "reject", "reason": "specific news event: war"}
+{"id": "8s:1372b4d", "verdict": "ok", "en": ["Later this spring a new record is coming.", "A new record is coming later this spring.", "A new record comes later this spring."]}
+{"id": "8s:167048c", "verdict": "ok", "en": ["Later this year a new record is coming.", "A new record is coming later this year.", "A new record comes later this year."]}
+{"id": "8s:4c6c2e7", "verdict": "reject", "reason": "unsuitable: war, gas weapons"}
+{"id": "8s:85097e6", "verdict": "reject", "reason": "specific news event (Libya), unclear 'det'"}
+{"id": "8s:883aeae", "verdict": "ok", "en": ["The most snow came in the eastern parts of the country.", "Most snow fell in the eastern parts of the country."]}
+{"id": "8s:967d2cd", "verdict": "ok", "en": ["Exercise also makes us sleep better.", "Training also makes us sleep better."]}
+{"id": "8s:f0815b1", "verdict": "ok", "en": ["After the break we played better in defence.", "After half-time we played better in defence."]}
+{"id": "8s:067b13b", "verdict": "reject", "reason": "specific news event/person"}
+{"id": "8s:3eae15e", "verdict": "ok", "en": ["Two years later he released his first record."]}
+{"id": "8s:3ec1aa4", "verdict": "ok", "en": ["The USA played best but Sweden's defence was good."]}
+{"id": "8s:47605a7", "verdict": "reject", "reason": "specific news event (Libya)"}
+{"id": "8s:726b236", "verdict": "ok", "en": ["Today it costs more than twice as much.", "Today it costs more than double."]}
+{"id": "8s:728f66c", "verdict": "reject", "reason": "needs context: twice as many of what"}
+{"id": "8s:887d2d5", "verdict": "reject", "reason": "needs context: twice as many of what"}
+{"id": "8s:968bbd4", "verdict": "reject", "reason": "needs context: twice as many of what"}
+{"id": "8s:f3a2505", "verdict": "ok", "en": ["Many people in Sweden love candy.", "Many in Sweden love sweets."]}
+{"id": "ct:fa810e62-fae99b47", "verdict": "ok", "en": ["Do you never eat vegetables?"]}
+{"id": "8s:7b90f63", "verdict": "reject", "reason": "needs context: which egg"}
+{"id": "8s:962d5a8", "verdict": "ok", "en": ["Tomato is a vegetable.", "The tomato is a vegetable."]}
+{"id": "8s:c4ede8a", "verdict": "ok", "en": ["The shops buy cheaper vegetables from Holland.", "The stores buy cheaper vegetables from Holland.", "The shops are buying cheaper vegetables from Holland."]}
+{"id": "ct:9d03df31-9d9a7c0b", "verdict": "reject", "reason": "exercise material"}

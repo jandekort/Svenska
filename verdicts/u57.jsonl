@@ -404,3 +404,93 @@
 {"id": "8s:f9f0a03", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:0341c9b", "verdict": "ok", "en": ["The company that sent off the rocket lost contact with the rocket.", "The company that launched the rocket lost contact with the rocket.", "The company that sent the rocket off lost contact with the rocket."]}
 {"id": "r1:7dcb905f4-7dc8bb30d", "verdict": "ok", "en": ["I was only going to stop her.", "I was just going to stop her.", "I was only going to stop her, after all."]}
+{"id": "lb:151ce532-1580249b", "verdict": "ok", "en": ["Frida gathered up the remains of her mobile phone.", "Frida gathered up the remains of her mobile.", "Frida collected the remains of her mobile phone."]}
+{"id": "lb:b1f2df35a-b19788ee6", "verdict": "ok", "en": ["I have checked your mobile phone.", "I have checked your mobile.", "I have checked your phone."]}
+{"id": "r1:6e57d69c9-6e5e5bd45", "verdict": "ok", "en": ["With these words he turned away and left the cottage.", "With these words he turned away and left the cabin."]}
+{"id": "lb:b16237573-b1b2fb747", "verdict": "ok", "en": ["All of a sudden Joakim's mobile phone started to ring.", "Suddenly Joakim's mobile phone started ringing.", "All of a sudden Joakim's mobile began to ring."]}
+{"id": "r1:4e03d9f51-4e0bbae5c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:0778a31ea-07749cf68", "verdict": "ok", "en": ["Drive off to the cliffs.", "Drive away to the cliffs.", "Drive off to the rocks."]}
+{"id": "8s:0629fa0", "verdict": "ok", "en": ["On the night before Christmas Day their house started to burn.", "On the night before Christmas Day their house began to burn."]}
+{"id": "r1:4fe072da8-4fead3ce0", "verdict": "reject", "reason": "not to imitate: supine 'betalt' for 'betalat', and 'betala' without 'för'"}
+{"id": "r1:149438ad1-14937336f", "verdict": "reject", "reason": "unsuitable: suicide threat"}
+{"id": "r1:f781a189-f786eb1b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:5d937cca3-5d9872005", "verdict": "reject", "reason": "needs context: unknown person and topic"}
+{"id": "lb:322af9bb1-32d08e112", "verdict": "reject", "reason": "error: headline and sentence run together"}
+{"id": "r1:ac55af92-ac536355", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:db69547", "verdict": "reject", "reason": "needs context: unclear 'han' and 'det'"}
+{"id": "r1:4b7e604b2-4b74fcfbf", "verdict": "ok", "en": ["I am afraid that he is not awake right now.", "I am afraid he is not awake right now."]}
+{"id": "r1:b9d050961-b9dbb23e3", "verdict": "ok", "en": ["He made no comment on what I had said.", "He did not make any comment on what I had said."]}
+{"id": "r1:5e3d29887-5e3f07e92", "verdict": "reject", "reason": "needs context: nicknamed character, narrative fragment"}
+{"id": "8s:72b0003", "verdict": "ok", "en": ["Groups that want more democracy demonstrated.", "Groups who want more democracy demonstrated."]}
+{"id": "8s:db8c5d9", "verdict": "ok", "en": ["The people want more democracy."]}
+{"id": "8s:dbc7ab9", "verdict": "ok", "en": ["People want more democracy."]}
+{"id": "8s:dbe62fa", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:0a1873f", "verdict": "ok", "en": ["The new leader liked dogs more than democracy."]}
+{"id": "8s:133ffd0", "verdict": "reject", "reason": "error: imperative ending in a question mark"}
+{"id": "8s:4764c9f", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:7b593b7", "verdict": "ok", "en": ["Feel free to write a comment and tell us.", "Please write a comment and tell us."]}
+{"id": "8s:7b7753f", "verdict": "ok", "en": ["People want democracy.", "People want to have democracy."]}
+{"id": "8s:7e04347", "verdict": "ok", "en": ["Feel free to write a comment and tell about love.", "Please write a comment and tell about love."]}
+{"id": "r1:7c35d461-7c346ac6", "verdict": "ok", "en": ["I thought about Sara, Einar's wife.", "I thought of Sara, Einar's wife.", "I was thinking about Sara, Einar's wife."]}
+{"id": "r1:acb474dbe-acb4ea1c9", "verdict": "ok", "en": ["He thought about Marvin Howe's wife.", "He thought of Marvin Howe's wife.", "He was thinking about Marvin Howe's wife."]}
+{"id": "r1:c4d7a6675-c4d5d72e0", "verdict": "ok", "en": ["His wife was afraid of the staff.", "His wife was scared of the staff."]}
+{"id": "r1:c4de4e2d7-c4d03f620", "verdict": "ok", "en": ["He had a wife and three children."]}
+{"id": "r1:cb4603b0e-cb4a4271e", "verdict": "ok", "en": ["He and his wife are coming today.", "He and his wife come today."]}
+{"id": "r1:ebc5b538f-ebc81ed4d", "verdict": "ok", "en": ["Was he shy with his wife?", "Was he shy in front of his wife?"]}
+{"id": "lb:32ff812e4-322853cd7", "verdict": "ok", "en": ["Afghanistan got democracy and a new government."]}
+{"id": "r1:01d67bf74-01d8dd696", "verdict": "ok", "en": ["The wife fetched the little child.", "The wife fetched the small child.", "The wife picked up the little child."]}
+{"id": "ct:2cf7bf8a-2c88df99", "verdict": "ok", "en": ["I sent out the invitation in good time.", "I sent the invitation out in good time."]}
+{"id": "lb:320e4215d-32cfa49a9", "verdict": "ok", "en": ["Many leaders in other countries are trying to stop the war.", "Many leaders in other countries try to stop the war.", "Many leaders in other countries are trying to put a stop to the war."]}
+{"id": "lb:32ee4883d-32d7c848c", "verdict": "reject", "reason": "specific sports event and team a learner cannot place"}
+{"id": "lb:3241fc8c8-324c5f08b", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:8a702bd1e-8a3cc57d0", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "8s:7bf866f", "verdict": "ok", "en": ["Feel free to write to us in the comments.", "Please write to us in the comments."]}
+{"id": "lb:b1be39007-b18b894a5", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:100fd7bc-102e7017", "verdict": "ok", "en": ["He is helping our coach this year.", "He helps our coach this year.", "He is helping our trainer this year."]}
+{"id": "lb:320279a1c-32efb8f2d", "verdict": "ok", "en": ["It is the world's highest jump so far this year.", "That is the world's highest jump so far this year."]}
+{"id": "lb:32cb03f83-320dd6078", "verdict": "ok", "en": ["The bus's first stop was in Sundsvall.", "The first stop of the bus was in Sundsvall."]}
+{"id": "lb:3282f2b5a-32223970a", "verdict": "ok", "en": ["Now the discussions have begun in earnest in the party.", "Now the discussions have started in earnest in the party.", "Now the discussions have started seriously in the party."]}
+{"id": "r1:67254c215-672f0be93", "verdict": "ok", "en": ["My words irritated her.", "My words annoyed her."]}
+{"id": "lb:3207ab63b-32b9c27a3", "verdict": "reject", "reason": "specific sports event and team a learner cannot place"}
+{"id": "8s:720b269", "verdict": "ok", "en": ["Today it happens that adults contact children on the internet.", "Nowadays it happens that adults contact children on the internet."]}
+{"id": "8s:0368fac", "verdict": "reject", "reason": "needs context: unclear what is being stopped"}
+{"id": "r1:1490aa20c-1499a3e16", "verdict": "ok", "en": ["There must be some reason for it.", "There has to be some reason for it.", "There must be some cause for it."]}
+{"id": "ct:a2e6cc2-a27e9f6", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see"}
+{"id": "r1:01d6addf6-01d778b28", "verdict": "reject", "reason": "needs context: unplaceable name"}
+{"id": "lb:32a7fb953-32aa2352a", "verdict": "ok", "en": ["The match was completely even for two periods.", "The game was completely even for two periods."]}
+{"id": "r1:a59639be5-a5942e359", "verdict": "ok", "en": ["He would contact me later.", "He was going to contact me later."]}
+{"id": "8s:065ec2b", "verdict": "reject", "reason": "specific news event, unclear \"det\""}
+{"id": "lb:1576bf71-15420b33", "verdict": "ok", "en": ["He is surely in the workshop.", "He is probably in the workshop.", "He is certainly in the workshop."]}
+{"id": "r1:5e34653c9-5e3828c32", "verdict": "reject", "reason": "needs context: literary fragment-like sentence"}
+{"id": "8s:3e302e0", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:03dcc96", "verdict": "reject", "reason": "needs context: unclear which leaders and what is stopped"}
+{"id": "r1:4fe097728-4fedb406b", "verdict": "reject", "reason": "needs context: unplaceable place name"}
+{"id": "8s:884be59", "verdict": "ok", "en": ["The Finnish girls kept up well for two periods."]}
+{"id": "r1:dd00ad542-dd094bf09", "verdict": "ok", "en": ["The light grips me when I get off the ferry.", "The light seizes me when I get off the ferry.", "The light grips me when I step off the ferry."]}
+{"id": "lb:15929e74-1545c64e", "verdict": "ok", "en": ["Almost every day we were in the workshop.", "We were in the workshop almost every day."]}
+{"id": "8s:16ddc5a", "verdict": "ok", "en": ["She said that all ordinary people must say stop.", "She said that all ordinary people have to say stop."]}
+{"id": "ct:a22f232-a2e9757", "verdict": "ok", "en": ["He eats a hamburger in the car on the way home.", "He is eating a hamburger in the car on the way home."]}
+{"id": "r1:42d298077-42d66c103", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "8s:88c2b43", "verdict": "ok", "en": ["They listened to the politicians' phone calls and read their emails.", "They listened to the politicians' telephone calls and read their emails."]}
+{"id": "lb:32431fab9-32c28a338", "verdict": "reject", "reason": "specific sports event and person a learner cannot place"}
+{"id": "8s:138b66e", "verdict": "ok", "en": ["They are in two different religious groups.", "They are members of two different religious groups.", "They belong to two different religious groups."]}
+{"id": "r1:7490c087e-749fda41c", "verdict": "ok", "en": ["I do not know what changes a person.", "I do not know what changes a human being."]}
+{"id": "r1:7491e5ad9-7493a9595", "verdict": "ok", "en": ["I do not know what it is that changes a person.", "I do not know what it is that changes a human being."]}
+{"id": "r1:61f7df424-61f6d68e9", "verdict": "reject", "reason": "fragment: conditional clause without a main clause"}
+{"id": "8s:f974ed1", "verdict": "ok", "en": ["Many think that he has not taken the crisis seriously.", "Many people think that he has not taken the crisis seriously."]}
+{"id": "r1:acbfb0554-acb0b96e6", "verdict": "ok", "en": ["Jack saw that she was not a friend.", "Jack saw that she was no friend."]}
+{"id": "r1:139129225-13945ff18", "verdict": "ok", "en": ["What if no people came and listened.", "What if no people came to listen.", "Imagine if no people came and listened."]}
+{"id": "8s:060238f", "verdict": "ok", "en": ["Feel free to write in our comments.", "Please write in our comments."]}
+{"id": "8s:061a43d", "verdict": "ok", "en": ["Feel free to write and tell us in a comment.", "Please write and tell us in a comment."]}
+{"id": "8s:064716e", "verdict": "ok", "en": ["Feel free to write in a comment.", "Please write in a comment."]}
+{"id": "8s:068b62e", "verdict": "ok", "en": ["Feel free to tell us in a comment!", "Please tell us in a comment!"]}
+{"id": "r1:7e613cae4-7e6eb9f40", "verdict": "ok", "en": ["They looked like strangers in his eyes.", "They looked like strangers to him."]}
+{"id": "ct:a2d01c2-a2bd326", "verdict": "ok", "en": ["Emil dreams about driving fast on the motorcycle.", "Emil dreams of riding fast on the motorcycle.", "Emil is dreaming about driving fast on the motorcycle."]}
+{"id": "8s:06cc680", "verdict": "ok", "en": ["Feel free to answer in a comment.", "Please answer in a comment.", "Feel free to reply in a comment."]}
+{"id": "ct:f02a3575-f03e7db7", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see, unclear \"de\""}
+{"id": "r1:b9d0f39bb-b9d83981c", "verdict": "reject", "reason": "fragment without a main verb"}
+{"id": "ct:f0df859b-f0c7d431", "verdict": "ok", "en": ["Several dream in colour.", "Several people dream in colour.", "Several dream in color."]}
+{"id": "ct:fa41ee64-faca9ec0", "verdict": "ok", "en": ["He is standing and dreaming.", "He stands and dreams.", "He stands dreaming."]}
+{"id": "ct:fa689eb1-fa5052e8", "verdict": "ok", "en": ["Hassan answers that he thinks that he is dreaming.", "Hassan replies that he thinks he is dreaming.", "Hassan answers that he believes he is dreaming."]}
+{"id": "ct:facadce4-fadc8ddb", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see"}
+{"id": "8s:7b12dfb", "verdict": "ok", "en": ["Tell us in the comments."]}

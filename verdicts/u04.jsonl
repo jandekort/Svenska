@@ -322,3 +322,18 @@
 {"id": "r1:5e3512210-5e3b5f363", "verdict": "ok", "en": ["I see nothing.", "I do not see anything.", "I cannot see anything."]}
 {"id": "ct:a2eb03d-a242bf7", "verdict": "ok", "en": ["Is Linda allowed to fly?", "May Linda fly?"]}
 {"id": "r1:5e36642fe-5e37840bd", "verdict": "ok", "en": ["What does Matilda think?", "What does Matilda believe?"]}
+{"id": "lb:1000d8d8-10e1a9ae", "verdict": "ok", "en": ["Which school do you go to?", "What school do you go to?"]}
+{"id": "r1:42dcb70e7-42dacddf0", "verdict": "ok", "en": ["I have to help Ingrid ashore.", "I must help Ingrid ashore."]}
+{"id": "8s:0a3aabf", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:8daa4df1e-8dad61af2", "verdict": "ok", "en": ["It is a train.", "That is a train."]}
+{"id": "r1:d271d14a3-d278ed462", "verdict": "ok", "en": ["I know which one you mean.", "I know which you mean."]}
+{"id": "ct:1a64bf1b-1a9b0b90", "verdict": "ok", "en": ["Brian wonders when they are going to leave.", "Brian wonders when they are going to go.", "Brian is wondering when they are going to leave."]}
+{"id": "r1:707c89386-707164756", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "r1:4e0f7e306-4e0f77723", "verdict": "reject", "reason": "needs context: unclear 'det', figurative idiom"}
+{"id": "8s:f9f796e", "verdict": "ok", "en": ["They are not allowed to go ashore.", "They may not go ashore."]}
+{"id": "ct:d09d221-d019681", "verdict": "ok", "en": ["I take it.", "I am taking it.", "I will take it."]}
+{"id": "r1:61f3673dd-61fc519a4", "verdict": "ok", "en": ["Reine has to think.", "Reine must think."]}
+{"id": "ct:f010c20b-f0d01f90", "verdict": "ok", "en": ["Do you want to wait?"]}
+{"id": "r1:61fddfccc-61f4cedde", "verdict": "reject", "reason": "needs context: unclear what is redone"}
+{"id": "ct:f0221821-f0447fd5", "verdict": "ok", "en": ["When do you finish?", "When do you stop?"]}
+{"id": "ct:f022c7f6-f00ff655", "verdict": "reject", "reason": "needs context: unclear 'det'"}

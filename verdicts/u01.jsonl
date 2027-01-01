@@ -229,3 +229,27 @@
 {"id": "r1:749fecba6-749b5edbb", "verdict": "reject", "reason": "needs context: echo question fragment"}
 {"id": "r1:7c36c2e2-7c324a14", "verdict": "reject", "reason": "needs context: ambiguous without its context (fronted 'varför')"}
 {"id": "r1:7c3835a2-7c36b217", "verdict": "ok", "en": ["Sara and Einar are coming.", "Sara and Einar come."]}
+{"id": "8s:0325b4f", "verdict": "reject", "reason": "specific news event a learner cannot place (unnamed VM); abbreviation"}
+{"id": "ct:1aae6e2c-1ac62a3f", "verdict": "ok", "en": ["Are you in Stockholm?"]}
+{"id": "ct:d0bf46c-d0f884e", "verdict": "reject", "reason": "spelling error (Sverise)"}
+{"id": "ct:2932c84-297f721", "verdict": "reject", "reason": "needs context: idiom with unclear 'det'"}
+{"id": "ct:fa2ed1c8-fa92566c", "verdict": "ok", "en": ["Systembolaget is on Storgatan.", "Systembolaget is located on Storgatan."]}
+{"id": "lb:10dba0c3-10e2b858", "verdict": "ok", "en": ["It is Raja and Melody.", "That is Raja and Melody."]}
+{"id": "ct:f0ee9357-f0c37da3", "verdict": "ok", "en": ["Is Stockholm in Denmark?", "Is Stockholm located in Denmark?"]}
+{"id": "8s:138bbc4", "verdict": "ok", "en": ["Sudan is in Africa.", "Sudan lies in Africa.", "Sudan is located in Africa."]}
+{"id": "8s:7e2505d", "verdict": "reject", "reason": "needs context: unclear 'de'; specific news event"}
+{"id": "lb:10711edc-1023057b", "verdict": "ok", "en": ["It is Lisa, Maja and I.", "It is Lisa, Maja and me."]}
+{"id": "8s:066d4af", "verdict": "ok", "en": ["It is in Canada.", "That is in Canada."]}
+{"id": "8s:06a950f", "verdict": "ok", "en": ["It is in Stockholm."]}
+{"id": "8s:0a2d957", "verdict": "ok", "en": ["It is in Stockholm.", "It exists in Stockholm."]}
+{"id": "ct:d0e511c-d0d459c", "verdict": "ok", "en": ["How is it in Sweden?", "What is it like in Sweden?"]}
+{"id": "ct:f0f40ce6-f0988d4e", "verdict": "ok", "en": ["Is Stockholm not in Sweden?", "Is Stockholm not located in Sweden?"]}
+{"id": "8s:7e729ef", "verdict": "reject", "reason": "needs context: unclear 'det'; place a learner cannot place"}
+{"id": "8s:855d440", "verdict": "ok", "en": ["It is in Azerbaijan.", "It lies in Azerbaijan.", "It is located in Azerbaijan."]}
+{"id": "r1:ed62a99eb-ed63c093e", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "8s:85cdeab", "verdict": "ok", "en": ["They are in Stockholm.", "They exist in Stockholm."]}
+{"id": "r1:f78c797f-f78202ab", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "8s:962b881", "verdict": "ok", "en": ["It is in the Netherlands.", "It lies in the Netherlands.", "It is located in the Netherlands."]}
+{"id": "r1:0f90bdf3e-0f91325c1", "verdict": "ok", "en": ["I do not know it.", "I do not know that."]}
+{"id": "8s:cc537ef", "verdict": "ok", "en": ["They are in Göteborg.", "They are in Gothenburg."]}
+{"id": "r1:5d9360d6d-5d942a0f0", "verdict": "ok", "en": ["They exist.", "They do exist."]}

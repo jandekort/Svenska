@@ -399,3 +399,81 @@
 {"id": "8s:4c2cd02", "verdict": "ok", "en": ["Sweden lost Saturday's match against the Netherlands.", "Sweden lost Saturday's game against the Netherlands."]}
 {"id": "8s:7221e75", "verdict": "ok", "en": ["Last year the company lost a lot of money.", "Last year the company lost much money."]}
 {"id": "8s:728b877", "verdict": "ok", "en": ["Every day the company loses a lot of money.", "Every day the company is losing a lot of money.", "Each day the company loses a lot of money."]}
+{"id": "r1:c4dbf5add-c4dfe2c21", "verdict": "ok", "en": ["He loved walks."]}
+{"id": "ct:2cb9aeec-2c89183e", "verdict": "ok", "en": ["I loved parties, music and theatre.", "I loved parties, music and theater."]}
+{"id": "lb:b1f254986-b199f49c7", "verdict": "ok", "en": ["It is lots of hours until they start to miss us.", "It is lots of hours until they start missing us.", "There are lots of hours until they start to miss us."]}
+{"id": "lb:32ebb66c2-329626905", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "r1:49cd9b788-49c67c87d", "verdict": "ok", "en": ["It made me crazy.", "It drove me crazy.", "That made me crazy."]}
+{"id": "ct:2cbccfc3-2cfe3407", "verdict": "ok", "en": ["I do not save money but spend it all right away.", "I do not save money but spend it all immediately."]}
+{"id": "r1:8d90f8015-8d91964b7", "verdict": "reject", "reason": "needs context: literary sentence from a novel"}
+{"id": "8s:8574423", "verdict": "ok", "en": ["He played music at parties."]}
+{"id": "ct:fa6d92c1-fa060482", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "8s:9691370", "verdict": "ok", "en": ["Now the future begins.", "Now the future starts.", "The future begins now."]}
+{"id": "8s:96ae2a8", "verdict": "ok", "en": ["They talk about Sweden's future.", "They are talking about Sweden's future.", "They talk about the future of Sweden."]}
+{"id": "lb:32061ede3-320e4a7fc", "verdict": "reject", "reason": "needs context: specific event from a news text"}
+{"id": "ct:d026e19-d0fef38", "verdict": "ok", "en": ["I am going to work all of August.", "I will work all of August.", "I am going to work the whole of August."]}
+{"id": "r1:cb40c13fe-cb495e962", "verdict": "ok", "en": ["In October the crisis came.", "The crisis came in October."]}
+{"id": "r1:8d94ba307-8d976a7c0", "verdict": "ok", "en": ["Out here in the sun they look quite ugly.", "Out here in the sun they look rather ugly."]}
+{"id": "r1:70666215d-706c6aaf4", "verdict": "ok", "en": ["It was in April."]}
+{"id": "lb:32235749a-32a8d4d38", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "lb:2ae80d7f-2aa02aca", "verdict": "ok", "en": ["He is reading a book and does not notice Inez.", "He reads a book and does not notice Inez."]}
+{"id": "lb:32a461269-320162d25", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "r1:ab89bb12-ab83c0ea", "verdict": "ok", "en": ["It was in August."]}
+{"id": "ct:f04993f5-f0f4883d", "verdict": "ok", "en": ["Tomorrow we are free.", "We are free tomorrow.", "Tomorrow we are off."]}
+{"id": "8s:0a1de4a", "verdict": "ok", "en": ["He won two golds at the Olympics recently.", "He took two golds at the Olympics recently.", "He recently won two gold medals at the Olympics."]}
+{"id": "8s:0a0627f", "verdict": "ok", "en": ["The trial starts in October.", "The trial begins in October."]}
+{"id": "ct:f0775cf3-f08f74ce", "verdict": "ok", "en": ["It is April."]}
+{"id": "r1:832404f62-8322276d2", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:cb4448b43-cb461bbce", "verdict": "ok", "en": ["Just packing took almost four days.", "Packing alone took almost four days.", "Just packing took nearly four days."]}
+{"id": "8s:0616c02", "verdict": "ok", "en": ["The trial starts in August.", "The trial begins in August."]}
+{"id": "8s:0af5c8e", "verdict": "ok", "en": ["It starts in October.", "It begins in October."]}
+{"id": "r1:8dadef8cf-8daea5d47", "verdict": "ok", "en": ["It was at the end of April.", "It was in late April."]}
+{"id": "ct:d088d2c-d00fb3b", "verdict": "ok", "en": ["It is going to rain tomorrow.", "It will rain tomorrow."]}
+{"id": "lb:3226e0a5a-32c637327", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "ct:1a8046de-1a974dd0", "verdict": "ok", "en": ["He worked, among other places, in mines in Sweden and Norway.", "Among other things, he worked in mines in Sweden and Norway."]}
+{"id": "r1:694d79a9b-694d642f5", "verdict": "ok", "en": ["Pretend that you are walking in deep snow.", "Pretend you are walking in deep snow."]}
+{"id": "8s:4ca9a05", "verdict": "ok", "en": ["Last week Italy's prime minister resigned.", "Last week Italy's prime minister quit.", "Italy's prime minister resigned last week."]}
+{"id": "r1:749ec135c-749576959", "verdict": "reject", "reason": "Swedish error or garbled sentence"}
+{"id": "ct:f0a4c341-f0837671", "verdict": "ok", "en": ["What are you going to do tomorrow?", "What will you do tomorrow?"]}
+{"id": "8s:1365bcf", "verdict": "ok", "en": ["It was in October."]}
+{"id": "r1:6e576253f-6e54b7956", "verdict": "ok", "en": ["It was a Sunday late in April.", "It was a Sunday in late April."]}
+{"id": "r1:4febe643b-4fe1b9e00", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fab1c8b0-fa8494df", "verdict": "ok", "en": ["Yesterday it rained a lot all day.", "It rained a lot all day yesterday.", "Yesterday it rained a lot the whole day."]}
+{"id": "lb:3270da98a-32511a9db", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "8s:a47e711", "verdict": "ok", "en": ["Sweden had a good chance in the match against Russia.", "Sweden had a good chance in the game against Russia."]}
+{"id": "r1:5e3d964a1-5e319346e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8d9a9523f-8d9a4e81c", "verdict": "reject", "reason": "not Swedish to imitate: literary comma splice and ellipsis"}
+{"id": "8s:7b6f0d6", "verdict": "ok", "en": ["It will be in August.", "It is going to be in August."]}
+{"id": "ct:9d04c930-9d4cf8fe", "verdict": "ok", "en": ["He, Victoria and Julia are proud of their three languages."]}
+{"id": "r1:077fcb894-0776c2374", "verdict": "ok", "en": ["I was in Germany quite recently.", "I was in Germany fairly recently."]}
+{"id": "8s:1687b54", "verdict": "ok", "en": ["It started in October.", "It began in October."]}
+{"id": "lb:32eadb22d-3249bb40c", "verdict": "ok", "en": ["At the beginning of April the trial may be finished.", "At the beginning of April the trial can be finished.", "The trial may be finished at the beginning of April."]}
+{"id": "ct:9d0e764f-9d1188d7", "verdict": "ok", "en": ["Are your children growing up with two or more languages?", "Do your children grow up with two or more languages?"]}
+{"id": "lb:327e703f3-321203a1a", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "8s:8884e29", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "r1:a0e3ae1f1-a0e93beb3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:888904a", "verdict": "ok", "en": ["She was prime minister for eleven years."]}
+{"id": "8s:f98f21a", "verdict": "ok", "en": ["Last week she was fifth.", "Last week she came fifth.", "She came fifth last week."]}
+{"id": "r1:acb9cb9fd-acb33b165", "verdict": "ok", "en": ["But it does not matter.", "Though it does not matter.", "But it makes no difference."]}
+{"id": "ct:2ce16674-2c69e291", "verdict": "ok", "en": ["Agneta cycles every day, even if it rains.", "Agneta cycles every day, even if it is raining.", "Agneta bikes every day, even if it rains."]}
+{"id": "r1:61ffe40c4-61f6c6bb5", "verdict": "ok", "en": ["This summer it did not rain.", "It did not rain this summer."]}
+{"id": "r1:ab8920cf-ab8bfecf", "verdict": "ok", "en": ["It had rained a lot in October."]}
+{"id": "lb:8a662a037-8ad692f19", "verdict": "ok", "en": ["The bus is coming to Sweden in August.", "The bus comes to Sweden in August."]}
+{"id": "lb:b19ca7402-b1c52cd32", "verdict": "ok", "en": ["It does get quite dark in August.", "It gets quite dark in August, after all.", "It gets pretty dark in August, you know."]}
+{"id": "8s:13740de", "verdict": "ok", "en": ["That match is in October.", "That game is in October."]}
+{"id": "r1:5e3089614-5e37c5eb8", "verdict": "reject", "reason": "not Swedish to imitate: literary omission of hade"}
+{"id": "lb:b14a2c323-b14d5dc9b", "verdict": "ok", "en": ["At the end of the summer holidays she may be allowed to come.", "At the end of the summer holiday she can be allowed to come.", "At the end of the summer vacation she may be allowed to come."]}
+{"id": "8s:1644091", "verdict": "ok", "en": ["It opens again in October.", "It reopens in October."]}
+{"id": "r1:cb4f68a6c-cb4a4c64f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47c1b19", "verdict": "ok", "en": ["Last Thursday the team lost again.", "The team lost again last Thursday."]}
+{"id": "lb:3221997c7-32fb9faf5", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "8s:7b4f57e", "verdict": "ok", "en": ["The factory is going to open in October.", "The factory will open in October."]}
+{"id": "ct:f03c9bfb-f0bd9ce1", "verdict": "ok", "en": ["What are you planning to do tonight?", "What do you intend to do tonight?", "What are you planning to do this evening?"]}
+{"id": "r1:0e98cd48c-0e9bd9095", "verdict": "ok", "en": ["Isn't it terrible?", "Isn't it awful?", "Is it not terrible?"]}
+{"id": "ct:f07fe557-f01e5e56", "verdict": "ok", "en": ["We will meet tonight!", "See you tonight!", "We are meeting tonight!"]}
+{"id": "lb:32a1c3050-32440e906", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "ct:f09221a8-f0950073", "verdict": "ok", "en": ["They have run out.", "They are all gone.", "They are finished."]}
+{"id": "r1:139c0acc3-13963ccdd", "verdict": "ok", "en": ["It had stopped raining."]}
+{"id": "r1:35316ef7f-35376cd89", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "lb:32448e8f6-32367dcab", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:297343a-29e7dfe", "verdict": "ok", "en": ["What are you up to tonight?", "What are you doing tonight?", "What are you up to this evening?"]}

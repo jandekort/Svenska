@@ -345,3 +345,81 @@
 {"id": "8s:1399b85", "verdict": "ok", "en": ["It took many hours before the electricity came back.", "It took many hours before the power came back."]}
 {"id": "r1:4b7ee88f1-4b7ae62a9", "verdict": "ok", "en": ["Next week I am going off to India.", "Next week I am going away to India.", "Next week I am off to India."]}
 {"id": "8s:7e0314f", "verdict": "ok", "en": ["On the Tuesday the water and the electricity were back again.", "On Tuesday the water and the electricity were back again.", "On Tuesday the water and the power were back again."]}
+{"id": "8s:0680a62", "verdict": "reject", "reason": "needs context: unclear 'de' and 'den tiden'"}
+{"id": "ct:9de3f490-9d44e766", "verdict": "ok", "en": ["We are both silent, but nothing is like before.", "We are both quiet, but nothing is like before.", "We are both silent, but nothing is as before."]}
+{"id": "lb:2a69f37c-2a3106c5", "verdict": "reject", "reason": "needs context: unclear 'där' and 'den'"}
+{"id": "ct:d0af3ef-d04549a", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:dbe51d4", "verdict": "ok", "en": ["Sweden started the match nervously.", "Sweden began the match nervously."]}
+{"id": "r1:61f599f0c-61fc3c800", "verdict": "ok", "en": ["It was probably September."]}
+{"id": "lb:1074f523-10f16473", "verdict": "ok", "en": ["She is grumpy absolutely all the time.", "She is sour absolutely all the time."]}
+{"id": "8s:0606761", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a2d61c6-a2edd78", "verdict": "ok", "en": ["It is spring in May."]}
+{"id": "8s:ccec647", "verdict": "ok", "en": ["The painting ended up in Sweden."]}
+{"id": "lb:32c5dafa0-32f59e5e0", "verdict": "ok", "en": ["He had a fantastic evening and saved everything."]}
+{"id": "r1:0e9d7145b-0e914a8ff", "verdict": "reject", "reason": "not to imitate: comma splice, needs context"}
+{"id": "lb:2a54b74a-2aba4186", "verdict": "ok", "en": ["It is twenty to twelve!", "The time is twenty to twelve!"]}
+{"id": "lb:b1c414900-b1431b681", "verdict": "ok", "en": ["At that moment I hate her.", "In that moment I hate her."]}
+{"id": "r1:839756eff-83951e788", "verdict": "ok", "en": ["She looked nervously at the clock.", "She looked nervously at her watch."]}
+{"id": "8s:16b0960", "verdict": "ok", "en": ["He quit in September.", "He stopped in September.", "He finished in September."]}
+{"id": "r1:9a74d735b-9a756aeb9", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:06cf1d4", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b74332", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:16d9eb0", "verdict": "ok", "en": ["A man ended up under the snow."]}
+{"id": "r1:ac5d7195-ac501a8f", "verdict": "ok", "en": ["Many were afraid at first, of course.", "Many people were scared at first, of course."]}
+{"id": "lb:b193c5fd6-b1d1dc632", "verdict": "ok", "en": ["We watched for twenty minutes.", "We looked for twenty minutes."]}
+{"id": "lb:323aec2f2-32a5f6560", "verdict": "ok", "en": ["At the beginning of the match it was nervous.", "At the start of the match it was tense."]}
+{"id": "r1:ac557c05-ac5cc62e", "verdict": "ok", "en": ["It is still September."]}
+{"id": "lb:107c493d-102afc73", "verdict": "ok", "en": ["I am red in the face.", "My face is red."]}
+{"id": "lb:b1858342e-b14f724c0", "verdict": "ok", "en": ["In the end she almost got grumpy with me.", "In the end she almost got annoyed with me."]}
+{"id": "8s:4cc159a", "verdict": "ok", "en": ["The programme starts in December.", "The program begins in December."]}
+{"id": "8s:7b8fdbd", "verdict": "ok", "en": ["The trial will be in May.", "The trial is going to be in May."]}
+{"id": "r1:149395940-1497fa9f7", "verdict": "ok", "en": ["He waited for twenty minutes."]}
+{"id": "r1:fbc318b59-fbc9dc0eb", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:a0e86a344-a0e35faea", "verdict": "ok", "en": ["No, Bep is not playing.", "No, Bep does not play."]}
+{"id": "ct:a26ac9f-a2aba33", "verdict": "ok", "en": ["He is very nervous."]}
+{"id": "8s:96dfc1d", "verdict": "ok", "en": ["The book is coming in September.", "The book comes out in September."]}
+{"id": "r1:ec8f6e655-ec81dcd1f", "verdict": "ok", "en": ["For several days they were happy with each other."]}
+{"id": "lb:10cd2946-10d2e741", "verdict": "ok", "en": ["There are three doors in the hall.", "There are three doors in the hallway."]}
+{"id": "ct:2c77d290-2c6f3264", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "ct:a203d51-a24a562", "verdict": "ok", "en": ["It is the month of December in Kiruna."]}
+{"id": "lb:32fc5dd0b-328d514ac", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:4b75b70d9-4b7105e5c", "verdict": "ok", "en": ["The question shook them."]}
+{"id": "lb:326d60e1c-327ba74c3", "verdict": "reject", "reason": "specific person/news event"}
+{"id": "ct:fa97e742-faf2899e", "verdict": "ok", "en": ["Bosse waits outside the library for twenty minutes.", "Bosse is waiting outside the library for twenty minutes."]}
+{"id": "8s:0622759", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "r1:a0e9450a6-a0ed3cb7c", "verdict": "ok", "en": ["Bep, do you want to play?"]}
+{"id": "ct:fa0e8ceb-fa713be8", "verdict": "ok", "en": ["Is she nervous?"]}
+{"id": "8s:f3c2434", "verdict": "ok", "en": ["He is quitting in September.", "He stops in September.", "He finishes in September."]}
+{"id": "r1:dd016ee0c-dd083871b", "verdict": "ok", "en": ["It was fun, but the ending was not happy."]}
+{"id": "lb:2ad16427-2a2883aa", "verdict": "ok", "en": ["She is red in the face.", "Her face is red."]}
+{"id": "r1:4b2d001be-4b275509d", "verdict": "ok", "en": ["He went out into the hall.", "He went out into the hallway."]}
+{"id": "8s:0393ead", "verdict": "ok", "en": ["The election may be in December.", "The election can be in December."]}
+{"id": "r1:cb4944cd1-cb49af987", "verdict": "reject", "reason": "needs context: ambiguous"}
+{"id": "r1:ed62c94d1-ed6cb037d", "verdict": "ok", "en": ["Farquar did everything to try to save his holiday.", "Farquar did everything to try to save his vacation."]}
+{"id": "lb:32ba2443e-32db508d7", "verdict": "ok", "en": ["There were no goals in Wednesday's match."]}
+{"id": "lb:2aa749ac-2a78b786", "verdict": "ok", "en": ["She has red hair and green eyes."]}
+{"id": "ct:2935484-2955cbc", "verdict": "ok", "en": ["Why must you have lights on the bicycle?", "Why does one have to have a light on the bike?"]}
+{"id": "ct:1abd8d65-1a0c762b", "verdict": "ok", "en": ["In my free time I usually work in the garden."]}
+{"id": "r1:56c2b6ec1-56c9358bf", "verdict": "ok", "en": ["What a wonderful month September was!"]}
+{"id": "8s:033bf17", "verdict": "ok", "en": ["Love is the same today."]}
+{"id": "8s:03a8e14", "verdict": "ok", "en": ["It is September."]}
+{"id": "ct:2cf27564-2c2ad28d", "verdict": "ok", "en": ["Which sports are popular in your countries?", "What sports are popular in your countries?"]}
+{"id": "ct:a2d4f41-a274742", "verdict": "ok", "en": ["In December the sun never rises here.", "In December the sun never comes up here."]}
+{"id": "lb:3223b056f-3293e68a0", "verdict": "ok", "en": ["The next match is in September against Denmark."]}
+{"id": "ct:d0a10b8-d07a8cb", "verdict": "ok", "en": ["Tennis is a popular sport in Sweden."]}
+{"id": "lb:3226f63b2-32eab65aa", "verdict": "reject", "reason": "specific news event"}
+{"id": "ct:f09c5c43-f0b93be9", "verdict": "ok", "en": ["What do people in Sweden do in their free time?"]}
+{"id": "r1:8d98f3736-8d9f3f010", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "8s:13d5a80", "verdict": "ok", "en": ["In December it is Christmas."]}
+{"id": "ct:2c2d26fa-2c81605b", "verdict": "reject", "reason": "exercise material: rhyme/pronunciation sentence"}
+{"id": "r1:a59234536-a594ef49a", "verdict": "ok", "en": ["I have talked about love.", "I have spoken about love."]}
+{"id": "ct:2cfc456e-2cb74e40", "verdict": "ok", "en": ["Which sports do you think are popular in Sweden?", "What sports do you think are popular in Sweden?"]}
+{"id": "r1:acb6a49f0-acbc3a5e2", "verdict": "ok", "en": ["It was December."]}
+{"id": "lb:32fb70d13-32d839e4a", "verdict": "reject", "reason": "specific person/news event"}
+{"id": "8s:7e5056d", "verdict": "ok", "en": ["The trial started already in September.", "The trial already began in September."]}
+{"id": "r1:d3914708c-d3951c39f", "verdict": "ok", "en": ["Such was love.", "That was what love was like."]}
+{"id": "lb:8aa3533e4-8ab63a54b", "verdict": "ok", "en": ["How will it go for them in the future?", "How will things go for them in the future?"]}
+{"id": "8s:857d0dd", "verdict": "reject", "reason": "not to imitate: awkward Swedish"}
+{"id": "r1:d39da32fa-d398c4fd9", "verdict": "ok", "en": ["Love was for the young."]}
+{"id": "lb:8ab30cfea-8a219a4da", "verdict": "ok", "en": ["How will it be for them in the future?", "How will things be for them in the future?"]}
+{"id": "8s:85c3930", "verdict": "reject", "reason": "needs context: unclear 'det'"}

@@ -422,3 +422,83 @@
 {"id": "8s:7b42c4c", "verdict": "ok", "en": ["He hopes that all activities can start again soon.", "He hopes that all businesses can start again soon.", "He hopes that all operations can start again soon."]}
 {"id": "r1:6e54fdc91-6e5558e26", "verdict": "ok", "en": ["Would it be like this every single night?", "Was it going to be like this every single night?"]}
 {"id": "8s:7e7aa85", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:f0d156c2-f079b867", "verdict": "ok", "en": ["We think intensely.", "We are thinking intensely.", "We are thinking hard."]}
+{"id": "r1:353e12ca0-353f0be18", "verdict": "ok", "en": ["He felt that he missed her intensely.", "He felt that he intensely missed her."]}
+{"id": "r1:8e8ec9b4c-8e8c8ad92", "verdict": "reject", "reason": "needs context: unclear 'den', and the name Mitten reads as 'the middle'"}
+{"id": "r1:7067f40d1-70658ea45", "verdict": "ok", "en": ["Sister Angela's voice was low and intense."]}
+{"id": "r1:bb96bbe1e-bb98c2e4c", "verdict": "ok", "en": ["They welcomed her in different ways.", "They welcomed her in various ways."]}
+{"id": "r1:8e8f31d79-8e8085ddb", "verdict": "reject", "reason": "needs context: the name Mitten reads as 'the middle'"}
+{"id": "lb:b1cd12ec7-b1b7fcb7f", "verdict": "ok", "en": ["Her eyes shone intensely at him.", "Her eyes shone intensely towards him."]}
+{"id": "r1:8e8f40b4a-8e8e7f04c", "verdict": "reject", "reason": "needs context: the name Mitten reads as 'the middle', unclear what was damaged"}
+{"id": "r1:22ce47fe1-22ce20981", "verdict": "reject", "reason": "dated language: litet for lite"}
+{"id": "8s:a4d43cc", "verdict": "reject", "reason": "specific news event and organisation (AIG)"}
+{"id": "8s:bef5c1a", "verdict": "reject", "reason": "specific news event and organisation (Skandia)"}
+{"id": "8s:727e631", "verdict": "ok", "en": ["The hardest question is how the borders should be drawn.", "The most difficult question is how the borders should be drawn.", "The hardest question is how the boundaries should be drawn."]}
+{"id": "r1:22c8fca7c-22cc2f93e", "verdict": "ok", "en": ["The engine was started.", "The motor was started.", "The engine was started up."]}
+{"id": "r1:353edf424-353e4d807", "verdict": "reject", "reason": "fragment: relative clause without a main clause"}
+{"id": "8s:88034dd", "verdict": "reject", "reason": "needs context: unclear 'det', specific news event"}
+{"id": "8s:882fe88", "verdict": "reject", "reason": "needs context: unclear 'det', specific news event"}
+{"id": "8s:be08275", "verdict": "reject", "reason": "specific news event and organisation (Skandia)"}
+{"id": "r1:ebcc101f8-ebcf0b9e5", "verdict": "ok", "en": ["Why did he go to so much trouble?", "Why did he take so much trouble?"]}
+{"id": "r1:ed6367183-ed6088848", "verdict": "ok", "en": ["Scaith got up with great difficulty.", "Scaith stood up with great difficulty."]}
+{"id": "r1:0f9825dd1-0f97adcf1", "verdict": "ok", "en": ["Villon turned angrily towards him.", "Villon turned angrily toward him.", "Villon turned to him angrily."]}
+{"id": "8s:c49845d", "verdict": "ok", "en": ["The world championship will be played next year in the country of Qatar.", "The world championship is being played next year in the country of Qatar."]}
+{"id": "8s:03c335a", "verdict": "ok", "en": ["From September, athletics has new rules.", "Starting in September, athletics has new rules."]}
+{"id": "lb:326439c19-32aa55832", "verdict": "reject", "reason": "specific news event: political organisation"}
+{"id": "lb:32be82633-32752cc17", "verdict": "ok", "en": ["Today there were several changes in the government."]}
+{"id": "r1:d274e219f-d272f989f", "verdict": "ok", "en": ["Charles stares straight ahead, in case there is trouble.", "Charles is staring straight ahead, in case there is a fight."]}
+{"id": "lb:2ad6c1d2-2a6950b7", "verdict": "ok", "en": ["How much was there in the wallet?", "How much was in the wallet?"]}
+{"id": "lb:8ae82cacf-8adad09cb", "verdict": "ok", "en": ["The government will investigate how the insurance companies should work in the future.", "The government is going to examine how the insurance companies are to work in the future."]}
+{"id": "ct:d0a37da-d0baba4", "verdict": "ok", "en": ["Erik works in a school and teaches pupils mathematics.", "Erik works at a school and teaches students mathematics."]}
+{"id": "lb:3270bdbdd-322711725", "verdict": "ok", "en": ["Mats took Sweden's first medal in the world championship.", "Mats won Sweden's first medal in the world championship."]}
+{"id": "ct:4cd9b326-4ced8046", "verdict": "reject", "reason": "needs context: 'not only' without continuation"}
+{"id": "ct:9ddc0aa2-9dfe8e05", "verdict": "ok", "en": ["She stayed in several countries and was still celebrated as a queen.", "She stayed in several countries and was still hailed as a queen."]}
+{"id": "8s:c44692b", "verdict": "ok", "en": ["The world's best football players earn an incredible amount of money.", "The world's best footballers earn incredibly much money."]}
+{"id": "r1:8da9be990-8daa99136", "verdict": "ok", "en": ["New cars came in a stream.", "New cars kept coming in a stream."]}
+{"id": "r1:0e9c4f5d7-0e95804bf", "verdict": "ok", "en": ["He is going on tour in July."]}
+{"id": "lb:8a1f65dea-8a6cdf042", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:325f41345-3249981c7", "verdict": "ok", "en": ["It can rise a lot in value.", "It can increase a lot in value."]}
+{"id": "r1:0f95c43c4-0f95fe895", "verdict": "ok", "en": ["It says so in the contract that they have signed.", "It is in the contract that they have signed."]}
+{"id": "r1:706de11da-706879a6e", "verdict": "ok", "en": ["He put the papers back in the wallet.", "He put the papers back into the wallet."]}
+{"id": "8s:a4b8e07", "verdict": "ok", "en": ["They teach a subject they know.", "They teach a subject that they know."]}
+{"id": "r1:d39769a88-d3983fdcc", "verdict": "ok", "en": ["In the yard stood one of the army's trucks.", "One of the army's trucks stood in the yard."]}
+{"id": "8s:16c1c9e", "verdict": "ok", "en": ["Channels for radio and TV have been closed.", "Radio and TV channels have been shut down."]}
+{"id": "lb:323862f97-3284def68", "verdict": "ok", "en": ["The world championship in football in Germany begins.", "The football world championship in Germany is beginning."]}
+{"id": "lb:320fd3808-321dfaa28", "verdict": "reject", "reason": "needs context: 'två pris till'"}
+{"id": "8s:06b4974", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:32ca824bb-32226f279", "verdict": "reject", "reason": "unsuitable content: terrorism; unclear 'landet'"}
+{"id": "lb:8aedf3861-8a17d5b57", "verdict": "ok", "en": ["There were some changes in the region after the election.", "There were a number of changes in the region after the election."]}
+{"id": "8s:72b71a5", "verdict": "reject", "reason": "specific news event: political threat"}
+{"id": "lb:327d76cd3-32cffdaee", "verdict": "ok", "en": ["Now she has to wait two months for the world championship.", "Now she must wait two months for the world championship."]}
+{"id": "ct:295cd8f-2964a35", "verdict": "ok", "en": ["Interest in athletics is increasing.", "The interest in athletics is growing."]}
+{"id": "8s:db829bc", "verdict": "ok", "en": ["The football player Magdalena Eriksson gets a fine prize.", "The footballer Magdalena Eriksson is receiving a fine award."]}
+{"id": "r1:03576b542-03522cba3", "verdict": "ok", "en": ["After a while I turn off the power.", "After a while I switch off the electricity."]}
+{"id": "8s:16e7603", "verdict": "ok", "en": ["Beyoncé and Jay-Z are out on tour.", "Beyoncé and Jay-Z are on tour."]}
+{"id": "8s:cc7ac5f", "verdict": "ok", "en": ["He has made several changes in the country."]}
+{"id": "r1:01d9bb8ba-01dabbcf4", "verdict": "ok", "en": ["We have our horses in the meadow behind the house.", "We keep our horses in the meadow behind the house."]}
+{"id": "8s:db7687d", "verdict": "reject", "reason": "needs context: unknown list and rating"}
+{"id": "lb:3217a7462-321585101", "verdict": "reject", "reason": "needs context: 'en sådan armé'"}
+{"id": "lb:32479698e-32e895175", "verdict": "ok", "en": ["She took two golds and two silvers in the world championship.", "She won two golds and two silvers in the world championship."]}
+{"id": "lb:32931e9f3-3236e1426", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:2dff4c2ef-2df905f2b", "verdict": "ok", "en": ["I want it to be a success.", "I want it to be a hit."]}
+{"id": "ct:51717fb5-51899a4c", "verdict": "reject", "reason": "error in the Swedish: stray 'I' from exercise numbering"}
+{"id": "8s:f3e6d55", "verdict": "ok", "en": ["The best football players earn very much money.", "The best footballers earn a great deal of money."]}
+{"id": "lb:32260cf28-32162e354", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:3e018ff", "verdict": "ok", "en": ["The tour starts today, Thursday, in Lysekil.", "The tour begins today, Thursday, in Lysekil."]}
+{"id": "r1:832bc7942-8328932e1", "verdict": "ok", "en": ["The smallest change can feel like a threat to security.", "The slightest change can feel like a threat to one's sense of security."]}
+{"id": "r1:8d9ecb719-8d9726181", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "8s:3ee3b30", "verdict": "ok", "en": ["The country's money has lost a lot in value.", "The country's money has lost a lot of value."]}
+{"id": "r1:8da490520-8da0cfd40", "verdict": "ok", "en": ["There must be other values in life too?", "There must be other values in life as well?"]}
+{"id": "lb:32b2ba9c7-32163f870", "verdict": "ok", "en": ["During the autumn the American dollar decreased sharply in value.", "During the fall the American dollar fell sharply in value."]}
+{"id": "8s:72a26e0", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:9634594", "verdict": "ok", "en": ["Zlatan has been celebrated in several countries.", "Zlatan has been praised in several countries."]}
+{"id": "r1:8d9fc598a-8d9ba4cee", "verdict": "reject", "reason": "needs context; awkward construction not to imitate"}
+{"id": "8s:be9dff7", "verdict": "ok", "en": ["A woman in Malmö dropped her wallet.", "A woman in Malmö lost her wallet."]}
+{"id": "8s:beb4b8c", "verdict": "ok", "en": ["The robbers wanted to get hold of her wallet."]}
+{"id": "lb:8aa4408a7-8a19b2345", "verdict": "ok", "en": ["At many courts in Sweden there is support for witnesses.", "There is support for witnesses at many courts in Sweden."]}
+{"id": "r1:7dc7c60ce-7dc432ea1", "verdict": "ok", "en": ["The money was in the wallet."]}
+{"id": "r1:8399b5d6b-8390ca700", "verdict": "ok", "en": ["I looked in the wallet."]}
+{"id": "r1:ae84fbb54-ae8c08a33", "verdict": "ok", "en": ["Most of them were the host's age or older.", "Most of them were of the host's age or older."]}
+{"id": "8s:f96ed9f", "verdict": "ok", "en": ["The king praised everyone who works in healthcare.", "The king paid tribute to all who work in healthcare."]}
+{"id": "r1:d2709ef7e-d2714a064", "verdict": "ok", "en": ["Pete puts his hand in his pocket and takes out his wallet.", "Pete sticks his hand in his pocket and pulls out his wallet."]}
+{"id": "8s:06f00bf", "verdict": "reject", "reason": "needs context: unclear 'där'"}

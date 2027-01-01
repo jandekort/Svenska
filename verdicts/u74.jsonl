@@ -372,3 +372,66 @@
 {"id": "lb:b1957fe6e-b167f2479", "verdict": "ok", "en": ["One should live one's own life, after all.", "You should live your own life, after all."]}
 {"id": "ct:fa37302c-fa8c78a0", "verdict": "ok", "en": ["Linda has bought white and red wine."]}
 {"id": "lb:b17835711-b170f21f2", "verdict": "reject", "reason": "fragment without a subject; needs its context"}
+{"id": "ct:fad4518d-fa6729a3", "verdict": "reject", "reason": "error: question ending in a full stop"}
+{"id": "r1:2df2ce8cb-2df6d854f", "verdict": "ok", "en": ["Someone fell over at his feet.", "Somebody fell over at his feet.", "Someone fell down at his feet."]}
+{"id": "r1:8e835154d-8e8582fd6", "verdict": "reject", "reason": "needs context: unclear who 'gumman' is (old woman or term of endearment)"}
+{"id": "r1:375f7939d-375f93a6b", "verdict": "ok", "en": ["She wasn't going to fall over, was she?", "Surely she wasn't going to fall over?"]}
+{"id": "r1:7e60d86b0-7e6327ede", "verdict": "reject", "reason": "unsuitable content: abortion"}
+{"id": "r1:22c2d52a7-22c71a141", "verdict": "ok", "en": ["It seemed as if he was appealing to him.", "It seemed as though he was appealing to him.", "It seemed as if he were appealing to him."]}
+{"id": "r1:a594268c4-a59c4918e", "verdict": "ok", "en": ["I had no sense of humour.", "I did not have a sense of humour.", "I had no humour."]}
+{"id": "ct:a2dd6d4-a219397", "verdict": "ok", "en": ["After compulsory school, most people continue to upper secondary school.", "After compulsory school, most continue to upper secondary school."]}
+{"id": "8s:4764ed6", "verdict": "ok", "en": ["This weekend he won the tournament in Rotterdam.", "At the weekend he won the tournament in Rotterdam."]}
+{"id": "lb:326b070b5-326144d96", "verdict": "ok", "en": ["There were more Swedish gold medals at the European Championships.", "There were more Swedish gold medals in the European Championships."]}
+{"id": "lb:b1c040bb4-b167feeb9", "verdict": "ok", "en": ["I sneak an apple out of my pocket.", "Out of my pocket I sneak an apple."]}
+{"id": "ct:a2fd29f-a24bd57", "verdict": "ok", "en": ["Lisa wakes up at a quarter to nine in the morning."]}
+{"id": "r1:d39d01c9d-d3960a5b0", "verdict": "ok", "en": ["Dan gasped for breath again.", "Dan gasped sharply for breath again."]}
+{"id": "r1:289b294a8-289f1a3ad", "verdict": "ok", "en": ["Poirot stood up and puffed out his chest.", "Poirot got up and puffed out his chest."]}
+{"id": "8s:f3fd192", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "r1:3535ab5ac-353cf78f8", "verdict": "ok", "en": ["He was, as always, moved by signs of life.", "He was, as always, touched by signs of life."]}
+{"id": "8s:135e8cc", "verdict": "reject", "reason": "context: unclear which prize"}
+{"id": "8s:3e6aca3", "verdict": "ok", "en": ["The tournament ends this weekend.", "This weekend the tournament ends."]}
+{"id": "lb:109d9ad7-1027a309", "verdict": "ok", "en": ["Luckily, I have a carrot in my pocket.", "Fortunately, I have a carrot in my pocket."]}
+{"id": "ct:2ca0b6ac-2c60d601", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "r1:4feb85f79-4fe1e3125", "verdict": "reject", "reason": "context: unclear 'den'"}
+{"id": "r1:289d459ae-2891bca45", "verdict": "ok", "en": ["The question surprised her and she gasped for breath.", "The question surprised her and she gasped sharply for breath."]}
+{"id": "r1:4fe6579d7-4fe09a55b", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "8s:1397339", "verdict": "ok", "en": ["Visitors can walk around freely in the exhibition.", "Visitors can go around freely in the exhibition."]}
+{"id": "8s:3e8353e", "verdict": "ok", "en": ["It was a real surprise.", "It was a big surprise.", "That was a real surprise."]}
+{"id": "lb:8a9a98ac0-8aba089c9", "verdict": "ok", "en": ["They start upper secondary school in a few years.", "They will start upper secondary school in a few years."]}
+{"id": "8s:03bc207", "verdict": "ok", "en": ["They also get to keep playing in the tournament.", "They also get to play on in the tournament."]}
+{"id": "8s:f3b0cda", "verdict": "ok", "en": ["She won the gold medal at the Youth World Championships in Colombia this weekend.", "She won the gold medal at the Youth World Championships in Colombia at the weekend."]}
+{"id": "8s:0ae4ee7", "verdict": "ok", "en": ["The police officers have questioned the man who drove the truck.", "The police officers have questioned the man who was driving the truck.", "The police officers have questioned the man who drove the lorry."]}
+{"id": "lb:107af594-1013b4b0", "verdict": "ok", "en": ["He takes his mobile phone out of his pocket.", "He takes his phone out of his pocket.", "He is taking his mobile phone out of his pocket."]}
+{"id": "8s:db3ef73", "verdict": "ok", "en": ["The great river Nile has an enormous amount of water now.", "The big river Nile has an enormous amount of water now."]}
+{"id": "ct:f02e397f-f0875829", "verdict": "reject", "reason": "context: unclear 'det'"}
+{"id": "r1:749957beb-749c8b723", "verdict": "ok", "en": ["Finally she fixed her eyes on him.", "At last she fixed her eyes on him."]}
+{"id": "8s:0a051f3", "verdict": "reject", "reason": "context: unclear 'den'"}
+{"id": "8s:13d1ecb", "verdict": "ok", "en": ["The park is hoping for many visitors this year.", "The park hopes for many visitors this year."]}
+{"id": "r1:56c643b5f-56c19af70", "verdict": "reject", "reason": "fragment without a verb in the main clause"}
+{"id": "8s:06e2e65", "verdict": "ok", "en": ["The tournament can perhaps continue later this year.", "The tournament can maybe continue later this year."]}
+{"id": "8s:db95171", "verdict": "ok", "en": ["Now the apples are starting to get ripe in Sweden.", "Now the apples are beginning to ripen in Sweden."]}
+{"id": "r1:706e846c6-706620ba5", "verdict": "ok", "en": ["Murdoch took a small bottle out of his pocket.", "Murdoch took a little bottle out of his pocket."]}
+{"id": "ct:f0c1c357-f0cdf380", "verdict": "ok", "en": ["At a quarter to eight we have a break.", "We have a break at a quarter to eight."]}
+{"id": "r1:6e576c6ef-6e51d8ca5", "verdict": "ok", "en": ["She drew in her breath sharply.", "She breathed in sharply."]}
+{"id": "8s:0aee478", "verdict": "reject", "reason": "unsuitable: politically sensitive topic"}
+{"id": "r1:5e323efe8-5e38be4b5", "verdict": "ok", "en": ["The grass in the sand was dry and strange.", "The grass in the sand was dry and odd."]}
+{"id": "8s:85dfabe", "verdict": "ok", "en": ["New Year is the biggest celebration in China.", "The New Year is the biggest celebration in China.", "New Year is the biggest party in China."]}
+{"id": "8s:4604ab5", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:5e38cab5e-5e3474d71", "verdict": "ok", "en": ["Her strange eyes were suddenly completely shiny.", "Her strange eyes were suddenly quite shiny."]}
+{"id": "lb:325a8b0e8-328c2e4ce", "verdict": "ok", "en": ["The victory meant that Sweden came second in the tournament.", "The win meant that Sweden came second in the tournament."]}
+{"id": "8s:471b09b", "verdict": "ok", "en": ["Many houses have collapsed in the area."]}
+{"id": "lb:10931fe3-104092f7", "verdict": "ok", "en": ["Oliver is standing nearby with his hands in his pockets.", "Oliver stands nearby with his hands in his pockets."]}
+{"id": "r1:7e4b7c927-7e41c315d", "verdict": "ok", "en": ["The factory is a little way into the forest.", "The factory lies a little way into the forest."]}
+{"id": "lb:2add1a05-2a5831a3", "verdict": "ok", "en": ["Dad promises to come in a quarter of an hour.", "Dad promises to come in fifteen minutes."]}
+{"id": "r1:b9df5cbf1-b9df7e1dd", "verdict": "ok", "en": ["I drew in my breath sharply.", "I breathed in sharply."]}
+{"id": "r1:672264d8d-67289a29d", "verdict": "ok", "en": ["He struggled to get the bottle out of his pocket.", "He fought to get the bottle out of his pocket."]}
+{"id": "r1:cb487715f-cb45c874f", "verdict": "ok", "en": ["Nora gasped for breath.", "Nora gasped sharply for breath."]}
+{"id": "r1:139e20b57-139db9e7b", "verdict": "reject", "reason": "context: unclear which year and event"}
+{"id": "8s:03468c8", "verdict": "reject", "reason": "context: 'bredvid' refers to something unseen"}
+{"id": "ct:4ce9093d-4caf0e90", "verdict": "ok", "en": ["Yesterday I was at a party in Paris.", "I was at a party in Paris yesterday."]}
+{"id": "8s:037af10", "verdict": "ok", "en": ["Many cannot afford to buy food.", "Many people cannot afford to buy food."]}
+{"id": "8s:0388b05", "verdict": "ok", "en": ["She is a guest on one of the programmes.", "She is a guest in one of the programmes.", "She is a guest on one of the programs."]}
+{"id": "lb:323b1eca0-3257f25ea", "verdict": "ok", "en": ["This weekend there was an election in Russia.", "At the weekend there was an election in Russia."]}
+{"id": "r1:13988dcf9-139693c0a", "verdict": "reject", "reason": "dated language: subjunctive 'funnes'"}
+{"id": "lb:32632856a-325341cc8", "verdict": "ok", "en": ["The fire started in a workshop next to the church.", "The fire began in a workshop next to the church."]}
+{"id": "8s:03bbfa2", "verdict": "ok", "en": ["She is a guest on the second programme.", "She is a guest on the other programme.", "She is a guest on the second program."]}

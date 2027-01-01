@@ -324,3 +324,95 @@
 {"id": "8s:037add9", "verdict": "ok", "en": ["We think differently about things.", "We have different opinions about things."]}
 {"id": "ct:a2dd287-a2b0c45", "verdict": "ok", "en": ["Bosse is going to buy a computer.", "Bosse will buy a computer."]}
 {"id": "r1:01dd8112d-01de334af", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7494f08ec-7497522ff", "verdict": "ok", "en": ["The coat felt warm and heavy."]}
+{"id": "r1:ed69e7a1e-ed62f2c40", "verdict": "ok", "en": ["She threw the package to him.", "She threw the parcel to him."]}
+{"id": "r1:d27220a68-d27f5dfc1", "verdict": "ok", "en": ["She gives him her coat.", "She is giving him her coat."]}
+{"id": "lb:b145c9f28-b13ad8c53", "verdict": "ok", "en": ["His eyes are shining and his cheeks are red.", "His eyes shine and his cheeks are red.", "His eyes are shining and the cheeks are red."]}
+{"id": "r1:4e0b776d6-4e04f19c4", "verdict": "ok", "en": ["She laughed and cast a glance at him.", "She laughed and glanced at him."]}
+{"id": "r1:a0e10294d-a0e267ad3", "verdict": "ok", "en": ["She took out a letter from her coat.", "She took a letter out of her coat.", "She pulled out a letter from her coat."]}
+{"id": "r1:7dcaa6bb8-7dc3b046b", "verdict": "ok", "en": ["I went to the telephone and took the receiver.", "I went to the phone and took the receiver.", "I walked to the telephone and took the receiver."]}
+{"id": "8s:965cbc3", "verdict": "ok", "en": ["The doll has a blue dress, a black coat and black shoes."]}
+{"id": "8s:7286802", "verdict": "reject", "reason": "needs context: unclear who 'dem' are and what race"}
+{"id": "8s:13a3423", "verdict": "reject", "reason": "needs context: unclear 'de' and which permits"}
+{"id": "lb:1046b891-1081a56b", "verdict": "ok", "en": ["They were probably playing ball on the field in front of the school.", "They probably played ball on the field in front of the school.", "They were surely playing ball on the pitch in front of the school."]}
+{"id": "r1:8d963bd78-8d9889055", "verdict": "reject", "reason": "needs context: unclear 'den' and 'där'"}
+{"id": "ct:f055dbc0-f08f93da", "verdict": "ok", "en": ["I am good at almost everything."]}
+{"id": "8s:130662b", "verdict": "reject", "reason": "needs context: 'den påsen' refers to an unseen bag"}
+{"id": "r1:2df371bc4-2dfc4f5e3", "verdict": "ok", "en": ["He hung up the receiver and went back to the desk.", "He hung up and went back to the desk.", "He put down the receiver and went back to the desk."]}
+{"id": "r1:ac5347cb-ac5feb60", "verdict": "reject", "reason": "needs context; literary word order not to imitate"}
+{"id": "8s:06b9afa", "verdict": "ok", "en": ["These parties like to talk about nuclear power.", "These parties gladly talk about nuclear power."]}
+{"id": "8s:c4aaeef", "verdict": "reject", "reason": "needs context: refers to an unseen question and answer"}
+{"id": "8s:4c9dd95", "verdict": "ok", "en": ["They have not received permission to stay here.", "They have not got permission to stay here.", "They have not been given permission to stay here."]}
+{"id": "8s:88b8d51", "verdict": "ok", "en": ["Some of them do not get permission to stay here.", "Some of them are not given permission to stay here."]}
+{"id": "8s:0a45599", "verdict": "ok", "en": ["There is a gym there.", "A gym is located there."]}
+{"id": "lb:8af487252-8a0bcd1e7", "verdict": "ok", "en": ["There you can look for associations that suit you.", "You can look for associations that suit you there.", "There you can look for clubs that suit you."]}
+{"id": "r1:1395edb6f-139d93cf3", "verdict": "ok", "en": ["Fredrik stopped in front of the house where he lived."]}
+{"id": "r1:749eb654a-749765e90", "verdict": "ok", "en": ["He is standing there on the floor in front of her.", "He stands there on the floor in front of her."]}
+{"id": "8s:961f56a", "verdict": "ok", "en": ["He did not have permission to paint there."]}
+{"id": "8s:f9fb4b5", "verdict": "ok", "en": ["Companies make expensive films and TV series there.", "There, companies make expensive films and TV series.", "Companies make expensive movies and TV series there."]}
+{"id": "8s:06be861", "verdict": "ok", "en": ["Nobody knows who has thrown them there.", "No one knows who has thrown them there.", "Nobody knows who has dumped them there."]}
+{"id": "8s:f33d645", "verdict": "reject", "reason": "needs context: unclear 'där'; specific organisation and event"}
+{"id": "r1:7dc7a9c7a-7dc5ecc9d", "verdict": "ok", "en": ["I stood in front of her desk and looked at her.", "I placed myself in front of her desk and looked at her."]}
+{"id": "r1:d272b18d0-d276052c0", "verdict": "ok", "en": ["He wishes that he had bought more toys for the dog.", "He wishes he had bought more toys for the dog."]}
+{"id": "8s:132cd70", "verdict": "ok", "en": ["I want to reduce the time in front of the screen on my mobile phone.", "I want to reduce the time in front of the screen on my phone."]}
+{"id": "8s:1342d0a", "verdict": "ok", "en": ["He likes to draw and sit in front of his computer.", "He likes drawing and sitting in front of his computer."]}
+{"id": "8s:7b7fdfc", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:96352de", "verdict": "reject", "reason": "needs context: unclear what 'det' refers to"}
+{"id": "8s:a43fd8b", "verdict": "ok", "en": ["Several of his books have become films and TV series.", "Several of his books have become movies and TV series."]}
+{"id": "8s:f94b9b7", "verdict": "ok", "en": ["There are many books, films and TV series about it.", "There are many books, movies and TV series about it.", "There are many books, films and TV series about that."]}
+{"id": "8s:1321140", "verdict": "reject", "reason": "needs context: defines an unseen word"}
+{"id": "8s:1332be7", "verdict": "ok", "en": ["Everyone may need a break in front of their TV at Christmas.", "Everybody may need a break in front of their TV at Christmas.", "Everyone can need a break in front of their TV at Christmas."]}
+{"id": "8s:be48e4f", "verdict": "reject", "reason": "specific book and author a learner cannot place"}
+{"id": "lb:2adb4ad6-2a1cd0da", "verdict": "ok", "en": ["She has a small jar in her hand.", "She has a small can in her hand."]}
+{"id": "ct:fa251e4b-fa4f6bdd", "verdict": "ok", "en": ["A bookshelf is a shelf that you have books in.", "A bookshelf is a shelf that you keep books on."]}
+{"id": "lb:2a4c0164-2a0d3551", "verdict": "ok", "en": ["What are you doing up in the middle of the night?"]}
+{"id": "8s:1620f2a", "verdict": "ok", "en": ["He gets the prize for the fifth time.", "He is getting the prize for the fifth time.", "He receives the prize for the fifth time."]}
+{"id": "8s:cc131f5", "verdict": "ok", "en": ["Many men lose their hair."]}
+{"id": "8s:0af42ae", "verdict": "reject", "reason": "specific news event and organisation"}
+{"id": "8s:0a472d3", "verdict": "ok", "en": ["There are holes in the walls."]}
+{"id": "r1:29e882166-29e2dbb64", "verdict": "reject", "reason": "needs context: reference to a specific author"}
+{"id": "lb:2ae5cc75-2a933d5f", "verdict": "ok", "en": ["Now they are almost up in the sky.", "Now they are almost up in heaven."]}
+{"id": "8s:16aed3b", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:0a3323c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:ce2112ed8-ce2ce190c", "verdict": "ok", "en": ["He had looked at the bicycle up in the yard.", "He had looked at the bike up in the yard."]}
+{"id": "ct:2c371f05-2c46ab2b", "verdict": "ok", "en": ["What do you think is different in Sweden?"]}
+{"id": "ct:f00f02d3-f01b5c62", "verdict": "ok", "en": ["The boy is somewhere in the USA.", "The boy is somewhere in the US."]}
+{"id": "8s:0362586", "verdict": "ok", "en": ["Anyone who wants to can buy a pink ribbon in shops.", "Those who want to can buy a pink ribbon in stores."]}
+{"id": "8s:06f4c41", "verdict": "ok", "en": ["In the shops, some shelves are completely empty of food.", "In the stores, some shelves are completely empty of food."]}
+{"id": "r1:61f5278c6-61fc1cea2", "verdict": "reject", "reason": "needs context: idiomatic fragment from a novel"}
+{"id": "ct:fa97ed83-fa47502c", "verdict": "ok", "en": ["A bus goes every five minutes.", "There is a bus every five minutes.", "A bus leaves every five minutes."]}
+{"id": "r1:0e944726a-0e9887b25", "verdict": "reject", "reason": "colloquial spelling: sej, mej"}
+{"id": "lb:1031355d-1060929c", "verdict": "ok", "en": ["We ride calmly and slowly around in a ring.", "We are riding calmly and slowly around in a circle."]}
+{"id": "lb:b1dc659b9-b18cdd8e1", "verdict": "ok", "en": ["I will go there tonight and investigate.", "I am going there tonight and investigating."]}
+{"id": "r1:acb3d30f8-acb516963", "verdict": "ok", "en": ["They came out of an aisle between the shelves.", "They came out of a passage between the shelves."]}
+{"id": "8s:dbabba9", "verdict": "reject", "reason": "needs context: unclear what is described"}
+{"id": "8s:13afd0d", "verdict": "ok", "en": ["It is Sweden's fifth gold in this year's World Championships.", "It is Sweden's fifth gold medal in this year's World Championships."]}
+{"id": "8s:f0ecbe5", "verdict": "reject", "reason": "specific news event and person; violent background"}
+{"id": "ct:2c263aeb-2cc7ffaf", "verdict": "ok", "en": ["Peter is very fast.", "Peter is very quick."]}
+{"id": "lb:8aaf0aaff-8a970d111", "verdict": "ok", "en": ["They are rules that the EU has decided.", "Those are rules that the EU has decided on."]}
+{"id": "ct:f021bed3-f03be7f0", "verdict": "ok", "en": ["I want a two-room flat somewhere in town.", "I want a two-room apartment somewhere in town."]}
+{"id": "r1:8e88c1dac-8e8813f7e", "verdict": "ok", "en": ["I do not want to sit up here tonight."]}
+{"id": "r1:ec89a04f1-ec85790fa", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "8s:db9f952", "verdict": "ok", "en": ["This is the fifth part."]}
+{"id": "8s:f02f41f", "verdict": "ok", "en": ["This group has grown quickly.", "This group has grown fast."]}
+{"id": "r1:0f98eab8f-0f97698a8", "verdict": "ok", "en": ["We came here last night.", "We came here tonight."]}
+{"id": "lb:b1fbe0288-b17f3d388", "verdict": "ok", "en": ["It was shining up there.", "There was a light up there."]}
+{"id": "lb:b19f7b5ec-b140ff8c7", "verdict": "ok", "en": ["When we got there, Grandpa was there.", "When we came there, Grandfather was there."]}
+{"id": "8s:7e8744d", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:1078b02c-10bc38a9", "verdict": "ok", "en": ["Manuel looked quickly at the ball and then at Erik again."]}
+{"id": "r1:d27eeacee-d27f46ce5", "verdict": "ok", "en": ["Bill is losing his hair."]}
+{"id": "r1:d392fdfc2-d391b27ac", "verdict": "ok", "en": ["The man looked at his wristwatch again."]}
+{"id": "ct:2c828ed6-2c623e6f", "verdict": "ok", "en": ["Peter runs very fast.", "Peter is running very fast.", "Peter runs very quickly."]}
+{"id": "ct:326dd97-32ce7c8", "verdict": "ok", "en": ["Do you solve problems quickly?", "Do you solve problems fast?"]}
+{"id": "ct:fac84c00-fac16f3e", "verdict": "ok", "en": ["He drives quickly into town.", "He is driving quickly into town."]}
+{"id": "lb:105ebacb-10882eaf", "verdict": "ok", "en": ["We take a quick shower.", "We are taking a quick shower."]}
+{"id": "ct:2c291cb7-2ca339d4", "verdict": "ok", "en": ["Peter is fast.", "Peter is quick."]}
+{"id": "ct:2c8a8c81-2c42d9ee", "verdict": "ok", "en": ["Peter runs fast.", "Peter is running fast.", "Peter runs quickly."]}
+{"id": "r1:fbc4d7837-fbcad455f", "verdict": "reject", "reason": "needs context: obscure statement from a novel"}
+{"id": "lb:152e3e6e-15dc12e1", "verdict": "ok", "en": ["The truck is up on the road.", "The lorry is standing up on the road."]}
+{"id": "ct:f027474e-f09e1324", "verdict": "reject", "reason": "exercise question about an unseen text"}
+{"id": "8s:06d2744", "verdict": "ok", "en": ["Some people lose their hair when they take medicines.", "Some lose their hair when they take medication."]}
+{"id": "ct:fae94005-fac5005c", "verdict": "ok", "en": ["He reads quickly.", "He is reading quickly.", "He reads fast."]}
+{"id": "r1:acbb4b1ce-acb4df8f5", "verdict": "ok", "en": ["His father's eyes were clear, quick, nervous.", "His dad's eyes were clear, quick, nervous."]}
+{"id": "r1:cb436f8b5-cb431c8bc", "verdict": "reject", "reason": "unsuitable: sexual undertone, needs context"}
+{"id": "ct:2c6365cb-2c220f32", "verdict": "ok", "en": ["Slowly but surely he will become like before.", "Slowly but surely he will be like before."]}

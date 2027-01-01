@@ -349,3 +349,40 @@
 {"id": "8s:13972b4", "verdict": "ok", "en": ["On Saturday Denmark plays against Switzerland.", "On Saturday Denmark is playing against Switzerland.", "On Saturday Denmark plays Switzerland."]}
 {"id": "8s:137f72e", "verdict": "ok", "en": ["They are going to play against Finland on Saturday.", "They will play against Finland on Saturday.", "They are going to play Finland on Saturday."]}
 {"id": "8s:cc2efaf", "verdict": "ok", "en": ["Sweden gets to play against England on Saturday.", "Sweden has to play against England on Saturday.", "Sweden gets to play England on Saturday."]}
+{"id": "r1:7c35cc75-7c3a8b36", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:ddc2d3470-ddc9a671e", "verdict": "ok", "en": ["The crisis is severe.", "The crisis is difficult."]}
+{"id": "lb:b16c3d17f-b14b23473", "verdict": "ok", "en": ["Tomorrow it is only Thursday."]}
+{"id": "r1:353132392-353a6c45f", "verdict": "ok", "en": ["Are we the same people?"]}
+{"id": "r1:d39a47c0b-d39668a93", "verdict": "ok", "en": ["The winter is over.", "Winter is over."]}
+{"id": "ct:29564de-2910de5", "verdict": "ok", "en": ["Who do you live together with?", "Who do you live with?"]}
+{"id": "r1:b9dbaa225-b9d7ccf09", "verdict": "ok", "en": ["May we meet today?", "Can we meet today?"]}
+{"id": "8s:167bdb1", "verdict": "ok", "en": ["In Halland almost everyone gets care in time.", "In Halland nearly everyone gets care in time."]}
+{"id": "r1:37500c4bc-375d4b9e9", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "8s:7ba5398", "verdict": "ok", "en": ["The people decide in Sweden."]}
+{"id": "lb:322734de3-324e0a5ff", "verdict": "ok", "en": ["In the winter they are going to live in Åre.", "In winter they will live in Åre."]}
+{"id": "ct:f0a9cb5c-f0b5a5a8", "verdict": "ok", "en": ["When does she arrive at the school?", "When does she get to the school?", "When does she arrive at school?"]}
+{"id": "8s:c4a43d3", "verdict": "ok", "en": ["One should have the right to get care in time.", "You should have the right to get care in time."]}
+{"id": "ct:f0a6ca2e-f057bc38", "verdict": "ok", "en": ["We are all sitting in the same boat.", "We are all in the same boat."]}
+{"id": "lb:10f273a2-10801639", "verdict": "ok", "en": ["Not tomorrow, but the next day, then it is Thursday."]}
+{"id": "ct:a2e2823-a29dfa3", "verdict": "ok", "en": ["He thinks that you are nice.", "He thinks you are nice."]}
+{"id": "lb:8aa8afc36-8ac112176", "verdict": "ok", "en": ["Every day a lot happens in the Västra Götaland region.", "Every day much happens in the Västra Götaland region."]}
+{"id": "r1:d27692100-d270b5929", "verdict": "ok", "en": ["He drives fast.", "He is driving fast."]}
+{"id": "r1:c4d607e98-c4d64b659", "verdict": "ok", "en": ["How small it is."]}
+{"id": "r1:a0e5892ca-a0ea7f534", "verdict": "ok", "en": ["That will have to be enough.", "That will have to do."]}
+{"id": "r1:0f9dcae17-0f99602ea", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:c4de7ab2f-c4dbf0e1a", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "8s:0a63aa6", "verdict": "ok", "en": ["The country is in crisis."]}
+{"id": "8s:4c9e16d", "verdict": "ok", "en": ["Sweden meets Denmark tonight, Monday.", "Sweden plays Denmark tonight, Monday.", "Sweden meets Denmark this evening, Monday."]}
+{"id": "8s:880d8b9", "verdict": "ok", "en": ["Today, Monday, Sweden meets Spain.", "Today, Monday, Sweden plays Spain."]}
+{"id": "lb:324365f3c-3288fe411", "verdict": "ok", "en": ["On Tuesday Sweden meets Slovakia.", "On Tuesday Sweden plays Slovakia."]}
+{"id": "8s:3effbc5", "verdict": "ok", "en": ["On Tuesday Sweden plays against Denmark.", "On Tuesday Sweden is playing against Denmark.", "On Tuesday Sweden plays Denmark."]}
+{"id": "8s:3ed4e8b", "verdict": "ok", "en": ["On Thursday and Friday he plays in Stockholm.", "On Thursday and Friday he is playing in Stockholm."]}
+{"id": "lb:b1301cac3-b1a27f1ff", "verdict": "ok", "en": ["You can stay here tonight."]}
+{"id": "ct:4c637c84-4c864456", "verdict": "ok", "en": ["How long is the winter in Ystad?", "How long is winter in Ystad?"]}
+{"id": "ct:1af4c1c4-1ad183bc", "verdict": "ok", "en": ["They can come to Sweden this winter."]}
+{"id": "ct:9d270a6b-9d24dfbd", "verdict": "ok", "en": ["It becomes autumn, and it becomes winter.", "It becomes fall, and it becomes winter."]}
+{"id": "r1:ac5ddfeb-ac5393a5", "verdict": "ok", "en": ["Now you have to get through the winter alone.", "Now you have to manage the winter alone."]}
+{"id": "8s:0650dcf", "verdict": "ok", "en": ["The people of Tonga need help.", "The people in Tonga need help."]}
+{"id": "ct:f0f86d0c-f01926a0", "verdict": "ok", "en": ["How can one fish in the winter in Sweden?", "How can you fish in the winter in Sweden?", "How can you fish in winter in Sweden?"]}
+{"id": "8s:3e62668", "verdict": "reject", "reason": "Swedish error: misspelt 'Slovienien'; unclear 'de'"}
+{"id": "r1:61fee8771-61fc84df8", "verdict": "ok", "en": ["I never have time.", "I never make it in time."]}

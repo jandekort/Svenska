@@ -1,100 +1,100 @@
-{"id": "ct:1a4e6304-1a569c42", "unit": 17, "sv": "Olle studerar på universitetet.", "en": ["Olle studies at the university.", "Olle is studying at the university.", "Olle studies at university."], "source": "COCTAILL", "targets": ["universitet/nn"]}
-{"id": "r1:4e0655c8b-4e0ab395f", "unit": 17, "sv": "Det är hela historien.", "en": ["That is the whole story.", "It is the whole story."], "source": "Bonnier novels", "targets": ["historia/nn"]}
-{"id": "lb:1074df3e-108b9e72", "unit": 17, "sv": "Hela gatan kommer att vakna!", "en": ["The whole street will wake up!", "The whole street is going to wake up!"], "source": "LäSBarT", "targets": ["gata/nn"]}
-{"id": "ct:a292d41-a255045", "unit": 17, "sv": "Han kan inte simma.", "en": ["He cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
-{"id": "r1:4e07d64cb-4e0bac877", "unit": 17, "sv": "Utanför hotellet stannar bussen.", "en": ["The bus stops outside the hotel.", "Outside the hotel the bus stops."], "source": "Bonnier novels", "targets": ["hotell/nn"]}
-{"id": "r1:a0e8a36bb-a0e797e24", "unit": 17, "sv": "Hela världen är där.", "en": ["The whole world is there.", "The entire world is there."], "source": "Bonnier novels", "targets": ["värld/nn"]}
-{"id": "8s:0ac9734", "unit": 17, "sv": "Många bibliotek är borta.", "en": ["Many libraries are gone."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
-{"id": "r1:7dc3fd49c-7dcd32fd4", "unit": 17, "sv": "Detta gäller inte affärer.", "en": ["This does not concern business.", "This is not about business."], "source": "Bonnier novels", "targets": ["demo", "denna/x"]}
-{"id": "lb:2aad0418-2ae26e1f", "unit": 17, "sv": "Mormor älskar blommor.", "en": ["Grandma loves flowers.", "Grandmother loves flowers."], "source": "LäSBarT", "targets": ["blomma/nn"]}
-{"id": "ct:1ae959e4-1a91b6b5", "unit": 17, "sv": "Vad gör han på tunnelbanan?", "en": ["What does he do on the subway?", "What is he doing on the subway?", "What is he doing on the underground?"], "source": "COCTAILL", "targets": ["tunnelbana/nn"]}
-{"id": "r1:4fe8a9091-4fe3cf92d", "unit": 17, "sv": "Maten kanske är färdig.", "en": ["Maybe the food is ready.", "The food may be ready.", "Perhaps the food is ready."], "source": "Bonnier novels", "targets": ["färdig/av"]}
-{"id": "lb:159fac95-15406d8e", "unit": 17, "sv": "Filmen börjar strax!", "en": ["The film starts soon!", "The movie starts soon!", "The film is about to start!"], "source": "LäSBarT", "targets": ["strax/x"]}
-{"id": "ct:1a5bcc19-1abde8d9", "unit": 17, "sv": "Här arbetar forskare från hela världen.", "en": ["Researchers from all over the world work here.", "Researchers from the whole world work here."], "source": "COCTAILL", "targets": ["forskare/nn", "värld/nn"]}
-{"id": "ct:1ab82dae-1aae9631", "unit": 17, "sv": "Han frågar en man på gatan.", "en": ["He asks a man on the street.", "He is asking a man on the street.", "He asks a man in the street."], "source": "COCTAILL", "targets": ["fråga/vb", "gata/nn"]}
-{"id": "ct:d02eaa4-d0a1e99", "unit": 17, "sv": "Var kommer de ifrån?", "en": ["Where do they come from?", "Where are they from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
-{"id": "lb:32805e44c-3274f5ccf", "unit": 17, "sv": "Vad är speciellt med staden?", "en": ["What is special about the city?", "What is special about the town?"], "source": "LäSBarT", "targets": ["speciell/av"]}
-{"id": "ct:f006bedf-f01611e4", "unit": 17, "sv": "När stiger hon upp?", "en": ["When does she get up?"], "source": "COCTAILL", "targets": ["stiga/vb"]}
-{"id": "8s:13a546a", "unit": 17, "sv": "Det är roliga filmer.", "en": ["They are funny films.", "They are fun films.", "They are funny movies.", "Those are funny films."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "lb:b19c28677-b1d7f1a33", "unit": 17, "sv": "Ulf är inte fet.", "en": ["Ulf is not fat."], "source": "LäSBarT", "targets": ["fet/av"]}
-{"id": "lb:2a1663f0-2a7f6b24", "unit": 17, "sv": "Du är lik henne.", "en": ["You are like her.", "You look like her.", "You resemble her."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "8s:03d74f1", "unit": 17, "sv": "Sverige har fantastiska spelare.", "en": ["Sweden has fantastic players."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "lb:2a4a845f-2a4c7c36", "unit": 17, "sv": "De hittar en massa fina stenar.", "en": ["They find a lot of nice stones.", "They find lots of nice stones.", "They find a lot of fine stones."], "source": "LäSBarT", "targets": ["sten/nn"]}
-{"id": "ct:1a6687b9-1a2a9da6", "unit": 17, "sv": "De pratar om universitetet.", "en": ["They talk about the university.", "They are talking about the university."], "source": "COCTAILL", "targets": ["universitet/nn"]}
-{"id": "8s:06fc57d", "unit": 17, "sv": "Är historien sann?", "en": ["Is the story true?"], "source": "8 Sidor", "targets": ["historia/nn"]}
-{"id": "ct:faf177b7-fafb6792", "unit": 17, "sv": "Mannen kan inte simma.", "en": ["The man cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
+{"id": "lb:b160183bf-b1288c64c", "unit": 17, "sv": "Vi sover kvar på ön.", "en": ["We stay the night on the island.", "We are staying the night on the island.", "We sleep over on the island."], "source": "LäSBarT", "targets": ["ö/nn"]}
+{"id": "8s:134a45d", "unit": 17, "sv": "Det kommer ingen snö.", "en": ["No snow is coming.", "There will be no snow."], "source": "8 Sidor", "targets": ["snö/nn"]}
+{"id": "8s:0aa29c1", "unit": 17, "sv": "Jakarta ligger vid havet.", "en": ["Jakarta is by the sea.", "Jakarta lies by the sea."], "source": "8 Sidor", "targets": ["hav/nn"]}
+{"id": "8s:7badc6c", "unit": 17, "sv": "Det blir sex konserter.", "en": ["There will be six concerts."], "source": "8 Sidor", "targets": ["konsert/nn"]}
 {"id": "ct:d0414a7-d019749", "unit": 17, "sv": "Pierre har ett hotell.", "en": ["Pierre has a hotel."], "source": "COCTAILL", "targets": ["hotell/nn"]}
-{"id": "8s:131f393", "unit": 17, "sv": "Många kommer till biblioteket.", "en": ["Many come to the library.", "Many people come to the library."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
-{"id": "lb:8a3d72c8e-8a22acd0b", "unit": 17, "sv": "På teatern kan detta hända.", "en": ["At the theatre this can happen.", "This can happen at the theatre.", "This can happen in the theatre."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
-{"id": "r1:fbcaac220-fbcb68465", "unit": 17, "sv": "Här är blommor också!", "en": ["Here are flowers too!", "There are flowers here too!"], "source": "Bonnier novels", "targets": ["blomma/nn"]}
-{"id": "ct:d0a7673-d04786a", "unit": 17, "sv": "Jag åker tunnelbana.", "en": ["I take the subway.", "I am taking the subway.", "I go by subway.", "I take the underground."], "source": "COCTAILL", "targets": ["tunnelbana/nn"]}
-{"id": "lb:32b25514d-329d335f6", "unit": 17, "sv": "Det här är inte någon olycka.", "en": ["This is not an accident.", "This is no accident."], "source": "LäSBarT", "targets": ["demo", "olycka/nn"]}
-{"id": "ct:f0539520-f097ce26", "unit": 17, "sv": "Strax efter åtta går de på en restaurang och äter.", "en": ["Just after eight they go to a restaurant and eat.", "Shortly after eight they go to a restaurant and eat."], "source": "COCTAILL", "targets": ["strax/x"]}
-{"id": "lb:8a1c9be82-8ad560ad4", "unit": 17, "sv": "Där kan du fråga vad du vill om biblioteket.", "en": ["There you can ask what you want about the library.", "There you can ask whatever you want about the library."], "source": "LäSBarT", "targets": ["bibliotek/nn", "fråga/vb"]}
-{"id": "8s:0aa3cec", "unit": 17, "sv": "Det är kris på flera platser.", "en": ["There is a crisis in several places."], "source": "8 Sidor", "targets": ["kris/nn"]}
-{"id": "lb:b1afe78c3-b1e62000b", "unit": 17, "sv": "Jag kanske stör.", "en": ["Maybe I am disturbing.", "Perhaps I am disturbing.", "Maybe I am disturbing you."], "source": "LäSBarT", "targets": ["störa/vb"]}
-{"id": "ct:d035c93-d055dee", "unit": 17, "sv": "Var är du ifrån?", "en": ["Where are you from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
-{"id": "lb:2ae1100f-2ac5dc33", "unit": 17, "sv": "Jag är speciell.", "en": ["I am special."], "source": "LäSBarT", "targets": ["speciell/av"]}
-{"id": "r1:4e05ea613-4e0b2b48d", "unit": 17, "sv": "Får jag stiga på?", "en": ["May I come in?", "Can I come in?"], "source": "Bonnier novels", "targets": ["stiga/vb"]}
-{"id": "lb:b1d9d0ca9-b16ac81ff", "unit": 17, "sv": "Vill du höra en rolig historia?", "en": ["Do you want to hear a funny story?"], "source": "LäSBarT", "targets": ["historia/nn", "rolig/av"]}
-{"id": "ct:1a736bac-1a69eba2", "unit": 17, "sv": "Fet mat gillar jag inte.", "en": ["I do not like fatty food.", "Fatty food I do not like."], "source": "COCTAILL", "targets": ["fet/av"]}
-{"id": "lb:b1fffd76d-b144e51b7", "unit": 17, "sv": "Den är lik Malte.", "en": ["It is like Malte.", "It looks like Malte."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "8s:7b2c760", "unit": 17, "sv": "Inga spelare är sjuka.", "en": ["No players are ill.", "No players are sick."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "8s:4ced434", "unit": 17, "sv": "Stenen är stor.", "en": ["The stone is big.", "The stone is large."], "source": "8 Sidor", "targets": ["sten/nn"]}
-{"id": "ct:a2d4309-a23a8eb", "unit": 17, "sv": "Studerar Linda på universitetet?", "en": ["Does Linda study at the university?", "Is Linda studying at the university?", "Does Linda study at university?"], "source": "COCTAILL", "targets": ["universitet/nn"]}
-{"id": "8s:f9d9c15", "unit": 17, "sv": "Känner du igen den texten?", "en": ["Do you recognise that text?", "Do you recognize that text?"], "source": "8 Sidor", "targets": ["text/nn"]}
+{"id": "lb:1074df3e-108b9e72", "unit": 17, "sv": "Hela gatan kommer att vakna!", "en": ["The whole street will wake up!", "The whole street is going to wake up!"], "source": "LäSBarT", "targets": ["gata/nn"]}
+{"id": "8s:0635168", "unit": 17, "sv": "Museet finns i Norge.", "en": ["The museum is in Norway.", "The museum is located in Norway."], "source": "8 Sidor", "targets": ["museum/nn"]}
+{"id": "r1:d27dd0720-d27fdd449", "unit": 17, "sv": "Hon är på biblioteket.", "en": ["She is at the library.", "She is in the library."], "source": "Bonnier novels", "targets": ["bibliotek/nn"]}
+{"id": "ct:a292d41-a255045", "unit": 17, "sv": "Han kan inte simma.", "en": ["He cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
+{"id": "r1:7dc3fd49c-7dcd32fd4", "unit": 17, "sv": "Detta gäller inte affärer.", "en": ["This does not concern business.", "This is not about business."], "source": "Bonnier novels", "targets": ["demo", "denna/x"]}
+{"id": "8s:963a914", "unit": 17, "sv": "Många olyckor händer i städer.", "en": ["Many accidents happen in cities.", "A lot of accidents happen in cities."], "source": "8 Sidor", "targets": ["olycka/nn"]}
+{"id": "r1:4e0fd177c-4e0a2dd00", "unit": 17, "sv": "Bilden försvinner.", "en": ["The picture disappears.", "The picture is disappearing.", "The image disappears."], "source": "Bonnier novels", "targets": ["försvinna/vb"]}
+{"id": "lb:32961e0f5-32ab16861", "unit": 17, "sv": "Han ska kunna spela ishockey igen.", "en": ["He will be able to play ice hockey again.", "He will be able to play hockey again."], "source": "LäSBarT", "targets": ["ishockey/nn"]}
+{"id": "lb:105175f4-10cab0dd", "unit": 17, "sv": "Jag är inte rädd.", "en": ["I am not afraid.", "I am not scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
+{"id": "r1:4fe8a9091-4fe3cf92d", "unit": 17, "sv": "Maten kanske är färdig.", "en": ["Maybe the food is ready.", "The food may be ready.", "Perhaps the food is ready."], "source": "Bonnier novels", "targets": ["färdig/av"]}
+{"id": "lb:108993c4-1099eabe", "unit": 17, "sv": "Ja, det får duga.", "en": ["Yes, it will have to do.", "Yes, that will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
+{"id": "lb:2aa9103f-2a4a5384", "unit": 17, "sv": "Några barn går omkring och tittar på skolan.", "en": ["Some children walk around and look at the school.", "Some children are walking around and looking at the school.", "A few children walk around and look at the school."], "source": "LäSBarT", "targets": ["omkring/x"]}
+{"id": "ct:1a5bcc19-1abde8d9", "unit": 17, "sv": "Här arbetar forskare från hela världen.", "en": ["Researchers from all over the world work here.", "Researchers from the whole world work here."], "source": "COCTAILL", "targets": ["forskare/nn"]}
+{"id": "lb:32805e44c-3274f5ccf", "unit": 17, "sv": "Vad är speciellt med staden?", "en": ["What is special about the city?", "What is special about the town?"], "source": "LäSBarT", "targets": ["speciell/av"]}
+{"id": "8s:96082fc", "unit": 17, "sv": "Ovädret kommer från havet.", "en": ["The storm comes from the sea.", "The storm is coming from the sea.", "The bad weather comes from the sea."], "source": "8 Sidor", "targets": ["hav/nn", "oväder/nn"]}
+{"id": "8s:0ae31fd", "unit": 17, "sv": "Ön ligger nära Sverige.", "en": ["The island is near Sweden.", "The island lies near Sweden.", "The island is close to Sweden."], "source": "8 Sidor", "targets": ["ö/nn"]}
+{"id": "r1:4b7839d26-4b7da0c58", "unit": 17, "sv": "Är det för mycket snö?", "en": ["Is there too much snow?", "Is it too much snow?"], "source": "Bonnier novels", "targets": ["snö/nn"]}
+{"id": "8s:7e017d8", "unit": 17, "sv": "Det blir två konserter.", "en": ["There will be two concerts."], "source": "8 Sidor", "targets": ["konsert/nn"]}
+{"id": "lb:2a4a845f-2a4c7c36", "unit": 17, "sv": "De hittar en massa fina stenar.", "en": ["They find a lot of nice stones.", "They find lots of nice stones.", "They find a lot of fine stones."], "source": "LäSBarT", "targets": ["sten/nn"]}
+{"id": "r1:4b790557f-4b7d2d137", "unit": 17, "sv": "Solen går upp.", "en": ["The sun rises.", "The sun is rising.", "The sun comes up.", "The sun is coming up."], "source": "Bonnier novels", "targets": ["sol/nn"]}
+{"id": "r1:4e07d64cb-4e0bac877", "unit": 17, "sv": "Utanför hotellet stannar bussen.", "en": ["The bus stops outside the hotel.", "Outside the hotel the bus stops."], "source": "Bonnier novels", "targets": ["hotell/nn"]}
 {"id": "ct:1a26c468-1a3cadc2", "unit": 17, "sv": "Vilken gata bor du på?", "en": ["Which street do you live on?", "What street do you live on?"], "source": "COCTAILL", "targets": ["gata/nn"]}
-{"id": "ct:fa9e7ba4-fa084206", "unit": 17, "sv": "Var ligger kyrkan?", "en": ["Where is the church?", "Where is the church located?"], "source": "COCTAILL", "targets": ["kyrka/nn"]}
-{"id": "8s:856682e", "unit": 17, "sv": "Det ska vara ett hotell.", "en": ["It is going to be a hotel.", "It will be a hotel.", "It is supposed to be a hotel."], "source": "8 Sidor", "targets": ["hotell/nn"]}
-{"id": "r1:01d3dcb3a-01d0ef8e5", "unit": 17, "sv": "Samoa är inte hela världen.", "en": ["Samoa is not the whole world."], "source": "Bonnier novels", "targets": ["värld/nn"]}
-{"id": "r1:01d7ebaf9-01da25496", "unit": 17, "sv": "Detta är en annan värld.", "en": ["This is another world.", "This is a different world."], "source": "Bonnier novels", "targets": ["demo", "denna/x", "värld/nn"]}
-{"id": "lb:2a61d9d9-2acb937c", "unit": 17, "sv": "Jag har med mig en blomma.", "en": ["I have a flower with me.", "I am bringing a flower."], "source": "LäSBarT", "targets": ["blomma/nn"]}
-{"id": "lb:324de1dde-322f5c0de", "unit": 17, "sv": "Resan tar sex minuter med tunnelbana.", "en": ["The trip takes six minutes by subway.", "The journey takes six minutes by subway.", "The trip takes six minutes by metro."], "source": "LäSBarT", "targets": ["tunnelbana/nn"]}
+{"id": "8s:0ac9734", "unit": 17, "sv": "Många bibliotek är borta.", "en": ["Many libraries are gone."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
+{"id": "ct:faf177b7-fafb6792", "unit": 17, "sv": "Mannen kan inte simma.", "en": ["The man cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
+{"id": "lb:8a3d72c8e-8a22acd0b", "unit": 17, "sv": "På teatern kan detta hända.", "en": ["At the theatre this can happen.", "This can happen at the theatre.", "This can happen in the theatre."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
+{"id": "8s:f38d78f", "unit": 17, "sv": "Olyckor på fabriker i Kina är vanliga.", "en": ["Accidents at factories in China are common.", "Accidents in factories in China are common."], "source": "8 Sidor", "targets": ["olycka/nn"]}
+{"id": "lb:10ef4949-10de1637", "unit": 17, "sv": "Ingen av oss svarar.", "en": ["None of us answers.", "None of us answer.", "None of us is answering."], "source": "LäSBarT", "targets": ["svara/vb"]}
+{"id": "ct:4cad9e71-4c9e0095", "unit": 17, "sv": "En bil startar och försvinner.", "en": ["A car starts and disappears."], "source": "COCTAILL", "targets": ["försvinna/vb"]}
+{"id": "lb:109892aa-106bb63b", "unit": 17, "sv": "Han ser rädd ut.", "en": ["He looks scared.", "He looks afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
 {"id": "ct:1a42e777-1a8a4e7e", "unit": 17, "sv": "Jag är färdig om två år.", "en": ["I will be finished in two years.", "I will be done in two years.", "I am finished in two years."], "source": "COCTAILL", "targets": ["färdig/av"]}
-{"id": "8s:0a83aab", "unit": 17, "sv": "Det händer fler olyckor.", "en": ["More accidents happen.", "More accidents are happening."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "ct:a217932-a2d39a0", "unit": 17, "sv": "Brukar läraren fråga dig?", "en": ["Does the teacher usually ask you?"], "source": "COCTAILL", "targets": ["fråga/vb"]}
-{"id": "8s:7eab010", "unit": 17, "sv": "Det är kris på många sjukhus.", "en": ["There is a crisis at many hospitals.", "There is a crisis in many hospitals."], "source": "8 Sidor", "targets": ["kris/nn"]}
-{"id": "lb:b1c2d83df-b1b3e6edd", "unit": 17, "sv": "Han stör mig.", "en": ["He disturbs me.", "He is disturbing me.", "He bothers me."], "source": "LäSBarT", "targets": ["störa/vb"]}
-{"id": "ct:f01433da-f081006f", "unit": 17, "sv": "Jag förstår inte ordet!", "en": ["I do not understand the word!"], "source": "COCTAILL", "targets": ["ord/nn"]}
-{"id": "r1:4e0d88d9e-4e0a9f197", "unit": 17, "sv": "Det är du som kommer ifrån staden, eller hur?", "en": ["You are the one who comes from the city, aren't you?", "It is you who comes from the city, right?", "You are the one who comes from the town, aren't you?"], "source": "Bonnier novels", "targets": ["ifrån/x"]}
-{"id": "ct:f0857e17-f05cdff1", "unit": 17, "sv": "Finns det någon speciell svensk mat?", "en": ["Is there any special Swedish food?"], "source": "COCTAILL", "targets": ["speciell/av"]}
-{"id": "lb:b10689160-b1ea80c10", "unit": 17, "sv": "Anton stiger in.", "en": ["Anton steps in.", "Anton steps inside."], "source": "LäSBarT", "targets": ["stiga/vb"]}
-{"id": "lb:2a40704f-2ab55748", "unit": 17, "sv": "Det är roligt att vara på biblioteket.", "en": ["It is fun to be at the library.", "It is fun to be in the library."], "source": "LäSBarT", "targets": ["bibliotek/nn", "rolig/av"]}
-{"id": "lb:8af5c4f9c-8a787e345", "unit": 17, "sv": "Varför blir egentligen människor feta?", "en": ["Why do people actually get fat?", "Why do people actually become fat?"], "source": "LäSBarT", "targets": ["fet/av"]}
-{"id": "lb:b1dabeae3-b170aab35", "unit": 17, "sv": "Hon är rätt lik dig.", "en": ["She is quite like you.", "She looks quite like you.", "She is rather like you."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "8s:7b7f920", "unit": 17, "sv": "Många spelare är sjuka.", "en": ["Many players are sick.", "Many players are ill."], "source": "8 Sidor", "targets": ["spelare/nn"]}
-{"id": "8s:13f22d7", "unit": 17, "sv": "Vi skriver bara den här texten.", "en": ["We only write this text.", "We are only writing this text.", "We just write this text."], "source": "8 Sidor", "targets": ["demo", "text/nn"]}
-{"id": "lb:8af1e20a7-8a15a8e0b", "unit": 17, "sv": "Svenska kyrkan vill hjälpa människor som har det svårt.", "en": ["The Church of Sweden wants to help people who are having a hard time.", "The Church of Sweden wants to help people who have a hard time.", "The Swedish Church wants to help people who are having a hard time."], "source": "LäSBarT", "targets": ["kyrka/nn"]}
-{"id": "ct:fa2f411f-faac58f6", "unit": 17, "sv": "Jag känner en man som inte kan simma.", "en": ["I know a man who cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
-{"id": "lb:10e92b24-10ae3b00", "unit": 17, "sv": "Detta är inte sant!", "en": ["This is not true!"], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
+{"id": "lb:8a08a411b-8adc716ef", "unit": 17, "sv": "Alla är underbara människor.", "en": ["All of them are wonderful people.", "They are all wonderful people.", "All are wonderful people."], "source": "LäSBarT", "targets": ["underbar/av"]}
+{"id": "lb:1018cede-1072c397", "unit": 17, "sv": "Jag ser mig omkring.", "en": ["I look around.", "I am looking around."], "source": "LäSBarT", "targets": ["omkring/x"]}
+{"id": "ct:9d971bff-9dbf072c", "unit": 17, "sv": "Är det något speciellt på gång på stan i dag?", "en": ["Is there anything special going on in town today?", "Is anything special going on in town today?"], "source": "COCTAILL", "targets": ["speciell/av"]}
+{"id": "ct:1ac1bbdf-1a36c1bb", "unit": 17, "sv": "Annette undrar när kursen börjar.", "en": ["Annette wonders when the course starts.", "Annette wonders when the course begins."], "source": "COCTAILL", "targets": ["kurs/nn"]}
+{"id": "8s:f3816dd", "unit": 17, "sv": "Det blir fler oväder i världen.", "en": ["There will be more storms in the world.", "There are going to be more storms in the world."], "source": "8 Sidor", "targets": ["oväder/nn"]}
+{"id": "ct:f0397e92-f00d9e85", "unit": 17, "sv": "Det ligger en ö mitt i Vättern.", "en": ["There is an island in the middle of Vättern.", "An island lies in the middle of Vättern."], "source": "COCTAILL", "targets": ["ö/nn"]}
+{"id": "8s:7e5bd5b", "unit": 17, "sv": "De klagar på snön.", "en": ["They complain about the snow.", "They are complaining about the snow."], "source": "8 Sidor", "targets": ["snö/nn"]}
+{"id": "lb:108bb6b9-102f3f81", "unit": 17, "sv": "Vi kan se stan och havet.", "en": ["We can see the town and the sea.", "We can see the city and the sea."], "source": "LäSBarT", "targets": ["hav/nn"]}
+{"id": "ct:1ac6bf70-1a2c404d", "unit": 17, "sv": "Vi går ofta på teater eller konsert.", "en": ["We often go to the theatre or to a concert.", "We often go to the theater or a concert."], "source": "COCTAILL", "targets": ["konsert/nn"]}
+{"id": "8s:0a32f41", "unit": 17, "sv": "Solen går aldrig riktigt ner.", "en": ["The sun never really goes down.", "The sun never really sets."], "source": "8 Sidor", "targets": ["sol/nn"]}
+{"id": "lb:2a5b29a6-2a3e9f0c", "unit": 17, "sv": "Nu stannar en bil utanför på gatan.", "en": ["Now a car stops outside on the street.", "Now a car is stopping outside on the street.", "Now a car stops outside in the street."], "source": "LäSBarT", "targets": ["gata/nn"]}
+{"id": "lb:32b25514d-329d335f6", "unit": 17, "sv": "Det här är inte någon olycka.", "en": ["This is not an accident.", "This is no accident."], "source": "LäSBarT", "targets": ["demo", "olycka/nn"]}
+{"id": "ct:f0c41088-f0a3115a", "unit": 17, "sv": "Vad svarar du henne?", "en": ["What do you answer her?", "What are you answering her?", "What do you reply to her?"], "source": "COCTAILL", "targets": ["svara/vb"]}
+{"id": "ct:a40fd62-a4e5e7f", "unit": 17, "sv": "Kanske försvinner den helt en dag.", "en": ["Maybe it will disappear completely one day.", "Perhaps it will disappear entirely one day."], "source": "COCTAILL", "targets": ["försvinna/vb"]}
+{"id": "8s:47206a7", "unit": 17, "sv": "Jag slutar att spela ishockey.", "en": ["I am going to stop playing ice hockey.", "I am quitting ice hockey.", "I am stopping playing ice hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
+{"id": "lb:2a64549e-2ac6ef8d", "unit": 17, "sv": "Först blir Inez rädd.", "en": ["At first Inez gets scared.", "First Inez gets scared.", "At first Inez becomes afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
 {"id": "r1:8d9de1c5b-8d9a178b1", "unit": 17, "sv": "De är redan färdiga.", "en": ["They are already finished.", "They are already done.", "They are already ready."], "source": "Bonnier novels", "targets": ["färdig/av"]}
-{"id": "8s:0a863d5", "unit": 17, "sv": "Det kan hända olyckor.", "en": ["Accidents can happen."], "source": "8 Sidor", "targets": ["olycka/nn"]}
-{"id": "lb:8afd8fa65-8a9f96d6c", "unit": 17, "sv": "Vad är en kris?", "en": ["What is a crisis?"], "source": "LäSBarT", "targets": ["kris/nn"]}
-{"id": "r1:8da255518-8dadba4a3", "unit": 17, "sv": "Jag stör er ju!", "en": ["I am disturbing you, after all!", "I am disturbing you, you know!"], "source": "Bonnier novels", "targets": ["störa/vb"]}
-{"id": "lb:1022e197-10bec782", "unit": 17, "sv": "Maja säger inte ett ord.", "en": ["Maja does not say a word.", "Maja is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
-{"id": "r1:a599437af-a599f635c", "unit": 17, "sv": "New York är bara sten.", "en": ["New York is only stone.", "New York is just stone."], "source": "Bonnier novels", "targets": ["sten/nn"]}
-{"id": "r1:8e8f1426a-8e87b19d7", "unit": 17, "sv": "Det behöver inte vara denna kyrka.", "en": ["It does not have to be this church.", "It does not need to be this church."], "source": "Bonnier novels", "targets": ["demo", "denna/x", "kyrka/nn"]}
+{"id": "ct:f089cc88-f0d40257", "unit": 17, "sv": "Ibland vinner han.", "en": ["Sometimes he wins."], "source": "COCTAILL", "targets": ["vinna/vb"]}
+{"id": "lb:b17734a44-b195320b3", "unit": 17, "sv": "Är det inte underbart?", "en": ["Is it not wonderful?", "Is that not wonderful?"], "source": "LäSBarT", "targets": ["underbar/av"]}
+{"id": "r1:2df99491f-2dfcc10f7", "unit": 17, "sv": "Duger han åt oss?", "en": ["Is he good enough for us?", "Will he do for us?"], "source": "Bonnier novels", "targets": ["duga/vb"]}
+{"id": "ct:f0857e17-f05cdff1", "unit": 17, "sv": "Finns det någon speciell svensk mat?", "en": ["Is there any special Swedish food?"], "source": "COCTAILL", "targets": ["speciell/av"]}
+{"id": "ct:d008243-d06294e", "unit": 17, "sv": "Jag kommer inte till kursen.", "en": ["I am not coming to the course.", "I do not come to the course."], "source": "COCTAILL", "targets": ["kurs/nn"]}
+{"id": "lb:2a9705db-2a5f0754", "unit": 17, "sv": "Det är sex stenar allt som allt.", "en": ["There are six stones in all.", "There are six stones all in all.", "There are six stones altogether."], "source": "LäSBarT", "targets": ["sten/nn"]}
+{"id": "r1:ac57023c-ac5c460d", "unit": 17, "sv": "Det kanske kommer att bli sol.", "en": ["Maybe it will be sunny.", "Perhaps it will be sunny.", "Maybe there will be sun."], "source": "Bonnier novels", "targets": ["sol/nn"]}
+{"id": "lb:32107160a-32116d2c5", "unit": 17, "sv": "Hotellet ligger i staden Belek utanför Antalya.", "en": ["The hotel is in the town of Belek outside Antalya.", "The hotel is located in the town of Belek outside Antalya.", "The hotel is in the city of Belek outside Antalya."], "source": "LäSBarT", "targets": ["hotell/nn"]}
+{"id": "8s:13b6b2e", "unit": 17, "sv": "Den finns på museet.", "en": ["It is at the museum.", "It is in the museum."], "source": "8 Sidor", "targets": ["museum/nn"]}
+{"id": "8s:131f393", "unit": 17, "sv": "Många kommer till biblioteket.", "en": ["Many come to the library.", "Many people come to the library."], "source": "8 Sidor", "targets": ["bibliotek/nn"]}
+{"id": "ct:fa2f411f-faac58f6", "unit": 17, "sv": "Jag känner en man som inte kan simma.", "en": ["I know a man who cannot swim."], "source": "COCTAILL", "targets": ["simma/vb"]}
+{"id": "r1:01d7ebaf9-01da25496", "unit": 17, "sv": "Detta är en annan värld.", "en": ["This is another world.", "This is a different world."], "source": "Bonnier novels", "targets": ["demo", "denna/x"]}
 {"id": "lb:b194259c6-b12b37bf6", "unit": 17, "sv": "Det här är ju en olycka.", "en": ["This is an accident, after all.", "This is an accident, you know."], "source": "LäSBarT", "targets": ["demo", "olycka/nn"]}
-{"id": "lb:1035b6a1-10b915fa", "unit": 17, "sv": "Strax efter henne kommer Tim.", "en": ["Right after her comes Tim.", "Tim comes right after her.", "Just after her comes Tim."], "source": "LäSBarT", "targets": ["strax/x"]}
+{"id": "lb:2aa1681d-2a960685", "unit": 17, "sv": "Alva kan inte svara.", "en": ["Alva cannot answer.", "Alva cannot reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
+{"id": "8s:859d0ff", "unit": 17, "sv": "Det är dags för ishockey.", "en": ["It is time for ice hockey.", "It is time for hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
+{"id": "lb:2a205064-2a38fffe", "unit": 17, "sv": "Jaff vinner.", "en": ["Jaff wins.", "Jaff is winning."], "source": "LäSBarT", "targets": ["vinna/vb"]}
+{"id": "r1:35358ac8e-353bdd4ba", "unit": 17, "sv": "Det är underbart, underbart!", "en": ["It is wonderful, wonderful!"], "source": "Bonnier novels", "targets": ["underbar/av"]}
+{"id": "lb:b1de84502-b1acb4df8", "unit": 17, "sv": "Ingenting jag gör duger.", "en": ["Nothing I do is good enough."], "source": "LäSBarT", "targets": ["duga/vb"]}
+{"id": "r1:7c30ef83-7c3b7fa3", "unit": 17, "sv": "Sen ser jag mig omkring.", "en": ["Then I look around.", "Then I look around me."], "source": "Bonnier novels", "targets": ["omkring/x"]}
+{"id": "ct:fa91de2e-fa7f01be", "unit": 17, "sv": "Varför berättar hon ingenting?", "en": ["Why does she not tell anything?", "Why is she not telling anything?", "Why does she tell nothing?"], "source": "COCTAILL", "targets": ["berätta/vb"]}
+{"id": "8s:f3abea4", "unit": 17, "sv": "Han är forskare på universitetet i Boston i USA.", "en": ["He is a researcher at the university in Boston in the USA.", "He is a researcher at the university in Boston in the US."], "source": "8 Sidor", "targets": ["forskare/nn"]}
+{"id": "ct:d04f0c1-d011b38", "unit": 17, "sv": "Hur kommer du till kursen?", "en": ["How do you get to the course?", "How do you come to the course?"], "source": "COCTAILL", "targets": ["kurs/nn"]}
+{"id": "8s:0633551", "unit": 17, "sv": "Det är oväder på flera platser i USA.", "en": ["There are storms in several places in the USA.", "There is stormy weather in several places in the USA.", "There is bad weather in several places in the USA."], "source": "8 Sidor", "targets": ["oväder/nn"]}
+{"id": "r1:a599437af-a599f635c", "unit": 17, "sv": "New York är bara sten.", "en": ["New York is only stone.", "New York is just stone."], "source": "Bonnier novels", "targets": ["sten/nn"]}
+{"id": "r1:2df04d9d5-2df73cb1d", "unit": 17, "sv": "Jag kan texten, men inget händer.", "en": ["I know the text, but nothing happens.", "I know the text, but nothing is happening."], "source": "Bonnier novels", "targets": ["text/nn"]}
+{"id": "8s:f38bbd5", "unit": 17, "sv": "Museet ligger i Stockholm.", "en": ["The museum is in Stockholm.", "The museum is located in Stockholm."], "source": "8 Sidor", "targets": ["museum/nn"]}
+{"id": "ct:29fa6be-29b1003", "unit": 17, "sv": "Hur kan detta hända?", "en": ["How can this happen?"], "source": "COCTAILL", "targets": ["demo", "denna/x"]}
+{"id": "lb:b174e0800-b105636e4", "unit": 17, "sv": "Berättar du för Bitte?", "en": ["Are you telling Bitte?", "Will you tell Bitte?", "Do you tell Bitte?"], "source": "LäSBarT", "targets": ["berätta/vb"]}
 {"id": "ct:f023858a-f02a727e", "unit": 17, "sv": "Är den här platsen ledig?", "en": ["Is this seat free?", "Is this place free?", "Is this seat available?"], "source": "COCTAILL", "targets": ["demo"]}
 {"id": "r1:3538be7ac-353272185", "unit": 17, "sv": "Är den där bion bra?", "en": ["Is that cinema good?", "Is that movie theater good?"], "source": "Bonnier novels", "targets": ["demo"]}
+{"id": "lb:2a817734-2a471416", "unit": 17, "sv": "Jag vill inte vara i den här skogen.", "en": ["I do not want to be in this forest.", "I do not want to be in this wood."], "source": "LäSBarT", "targets": ["demo"]}
+{"id": "r1:7060d8ba7-7067997cb", "unit": 17, "sv": "Det här är en liten ö.", "en": ["This is a small island.", "This is a little island."], "source": "Bonnier novels", "targets": ["demo", "ö/nn"]}
+{"id": "r1:8e8f1426a-8e87b19d7", "unit": 17, "sv": "Det behöver inte vara denna kyrka.", "en": ["It does not have to be this church.", "It does not need to be this church."], "source": "Bonnier novels", "targets": ["demo", "denna/x"]}
+{"id": "ct:2c2cbf89-2cd2c21b", "unit": 17, "sv": "Den här gillar jag.", "en": ["I like this one.", "This one I like."], "source": "COCTAILL", "targets": ["demo"]}
 {"id": "lb:108c6593-10580fb5", "unit": 17, "sv": "Det här ordnar jag.", "en": ["I will arrange this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["demo"]}
+{"id": "lb:10e92b24-10ae3b00", "unit": 17, "sv": "Detta är inte sant!", "en": ["This is not true!"], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
+{"id": "ct:f007d6c7-f0914574", "unit": 17, "sv": "Det här är Pernilla.", "en": ["This is Pernilla."], "source": "COCTAILL", "targets": ["demo"]}
 {"id": "lb:1548882d-1531e12e", "unit": 17, "sv": "Vad är det där?", "en": ["What is that?"], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "lb:15ab2fbf-1596a256", "unit": 17, "sv": "Vad heter den här?", "en": ["What is this one called?", "What is this called?"], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "8s:886ec7a", "unit": 17, "sv": "Den här bilden är från Stockholm.", "en": ["This picture is from Stockholm.", "This image is from Stockholm."], "source": "8 Sidor", "targets": ["demo"]}
 {"id": "lb:15b29b4e-158aa282", "unit": 17, "sv": "Den här har två.", "en": ["This one has two."], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "ct:29fa6be-29b1003", "unit": 17, "sv": "Hur kan detta hända?", "en": ["How can this happen?"], "source": "COCTAILL", "targets": ["demo", "denna/x"]}
-{"id": "ct:2c2cbf89-2cd2c21b", "unit": 17, "sv": "Den här gillar jag.", "en": ["I like this one.", "This one I like."], "source": "COCTAILL", "targets": ["demo"]}
-{"id": "lb:2a882d15-2a7a2f75", "unit": 17, "sv": "Nu bor de här.", "en": ["Now they live here.", "They live here now."], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "lb:8a61834e5-8a34f95ef", "unit": 17, "sv": "Dessa lagar finns idag.", "en": ["These laws exist today.", "These laws are in place today."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
 {"id": "r1:d024ecf4-d02b9d6a", "unit": 17, "sv": "Det här är ingen plats för barn.", "en": ["This is no place for children.", "This is not a place for children."], "source": "Bonnier novels", "targets": ["demo"]}
-{"id": "lb:b13bddf10-b172bd26f", "unit": 17, "sv": "Vad är det här?", "en": ["What is this?"], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "ct:f007d6c7-f0914574", "unit": 17, "sv": "Det här är Pernilla.", "en": ["This is Pernilla."], "source": "COCTAILL", "targets": ["demo"]}
-{"id": "8s:8530747", "unit": 17, "sv": "Regnet kan fortsätta även den här veckan.", "en": ["The rain may continue this week too.", "The rain can continue this week as well.", "The rain may continue this week as well."], "source": "8 Sidor", "targets": ["demo"]}
-{"id": "lb:105fac0f-10421164", "unit": 17, "sv": "Den här ska du ha!", "en": ["You should have this one!", "You shall have this one!", "This one is for you!"], "source": "LäSBarT", "targets": ["demo"]}
-{"id": "lb:10aa66ec-1008690c", "unit": 17, "sv": "Hur ska det här gå?", "en": ["How is this going to go?", "How will this go?"], "source": "LäSBarT", "targets": ["demo"]}
 {"id": "ct:f0e6eb23-f0ea90b8", "unit": 17, "sv": "Det här vet vi.", "en": ["We know this.", "This we know."], "source": "COCTAILL", "targets": ["demo"]}
-{"id": "lb:2a782ba7-2ad9cca8", "unit": 17, "sv": "Är inte det här roligt?", "en": ["Isn't this fun?", "Is this not fun?"], "source": "LäSBarT", "targets": ["demo", "rolig/av"]}
-{"id": "lb:2aa8c8f7-2a1db27f", "unit": 17, "sv": "Detta går inte att förstå.", "en": ["This cannot be understood.", "This is impossible to understand."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
-{"id": "lb:2abfe7bb-2a89a08b", "unit": 17, "sv": "Vad är detta?", "en": ["What is this?"], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
+{"id": "lb:2a882d15-2a7a2f75", "unit": 17, "sv": "Nu bor de här.", "en": ["Now they live here.", "They live here now."], "source": "LäSBarT", "targets": ["demo"]}
+{"id": "r1:acb01dac2-acb58573f", "unit": 17, "sv": "Jag är mycket ensam i den här stan.", "en": ["I am very lonely in this town.", "I am very lonely in this city.", "I am very alone in this town."], "source": "Bonnier novels", "targets": ["demo"]}
 {"id": "ct:1a100745-1a87ddd7", "unit": 17, "sv": "Jag förstår inte det här.", "en": ["I do not understand this."], "source": "COCTAILL", "targets": ["demo"]}
+{"id": "lb:8a61834e5-8a34f95ef", "unit": 17, "sv": "Dessa lagar finns idag.", "en": ["These laws exist today.", "These laws are in place today."], "source": "LäSBarT", "targets": ["demo", "denna/x"]}
+{"id": "lb:b13bddf10-b172bd26f", "unit": 17, "sv": "Vad är det här?", "en": ["What is this?"], "source": "LäSBarT", "targets": ["demo"]}
+{"id": "ct:9d241e26-9daf07ad", "unit": 17, "sv": "Vad betyder detta?", "en": ["What does this mean?"], "source": "COCTAILL", "targets": ["demo", "denna/x"]}

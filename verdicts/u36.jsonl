@@ -345,3 +345,66 @@
 {"id": "8s:0367dc7", "verdict": "ok", "en": ["He worked making clothes.", "He worked with making clothes."]}
 {"id": "ct:faedba8e-fa40193e", "verdict": "ok", "en": ["Why are you not wearing a sweater?", "Why do you have no sweater on?"]}
 {"id": "ct:1aca565d-1aeff408", "verdict": "ok", "en": ["Which artists from Sweden do you know of?", "Which artists from Sweden do you know about?", "Which performers from Sweden do you know of?"]}
+{"id": "8s:3eabdc5", "verdict": "ok", "en": ["Two things happen at the same time that night.", "Two things are happening at the same time that night.", "Two things happen simultaneously that night."]}
+{"id": "r1:49c580385-49c358582", "verdict": "ok", "en": ["One day I asked Dad straight out about the matter.", "One day I asked Dad outright about the matter."]}
+{"id": "r1:6727b03bd-672ad9e9e", "verdict": "ok", "en": ["She closed her eyes and shook her head."]}
+{"id": "8s:0ab8b23", "verdict": "ok", "en": ["The cameras film moose when they wander.", "The cameras film elk when they wander.", "The cameras film moose when they migrate."]}
+{"id": "8s:7eee40c", "verdict": "reject", "reason": "needs context: unclear 'they'"}
+{"id": "ct:2c0a4dca-2cab4043", "verdict": "ok", "en": ["The sun is shining and the colours are wonderful.", "The sun shines and the colours are wonderful."]}
+{"id": "8s:db6a747", "verdict": "ok", "en": ["It can also be both things at the same time.", "It can also be both things simultaneously."]}
+{"id": "ct:9d7e7b4b-9d0f26bd", "verdict": "ok", "en": ["It is not possible to draw any boundaries.", "It is not possible to draw any borders.", "You cannot draw any boundaries."]}
+{"id": "8s:c4317b5", "verdict": "reject", "reason": "specific news event; awkward measure expression"}
+{"id": "ct:4ca430ef-4c988d65", "verdict": "ok", "en": ["It was clean an hour ago, after all.", "It was clean an hour ago, you know."]}
+{"id": "r1:7e6652e88-7e638a2e3", "verdict": "ok", "en": ["She shook her head without opening her eyes."]}
+{"id": "8s:16895fc", "verdict": "ok", "en": ["Many who drive a car use their mobile phone at the same time.", "Many people who drive a car use their mobile phone at the same time.", "Many who drive a car use their cell phone at the same time."]}
+{"id": "r1:a59816d38-a591857c4", "verdict": "ok", "en": ["We got our clothes off very quickly.", "We got our clothes off very fast."]}
+{"id": "8s:f9218d6", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "8s:47329f8", "verdict": "reject", "reason": "specific news person and event"}
+{"id": "r1:49ce0ac04-49c0400d3", "verdict": "reject", "reason": "ambiguous idiom without context"}
+{"id": "r1:502b02adb-502930a76", "verdict": "reject", "reason": "fragment: relative clause needing its context"}
+{"id": "ct:fa4c77a5-fa4163e1", "verdict": "ok", "en": ["The chairs have different colours than the table.", "The chairs have other colours than the table.", "The chairs have different colours from the table."]}
+{"id": "ct:2cb4f7a6-2cbce095", "verdict": "ok", "en": ["The hair is long and dirty."]}
+{"id": "r1:a0975d1fc-a09705283", "verdict": "ok", "en": ["She came straight to the point.", "She got straight to the point.", "She came directly to the point."]}
+{"id": "ct:a232ec0-a2a6099", "verdict": "ok", "en": ["Is one allowed to pick flowers in the park?", "Are you allowed to pick flowers in the park?", "May one pick flowers in the park?", "Can you pick flowers in the park?"]}
+{"id": "lb:8aa181fdb-8a14ac3f7", "verdict": "ok", "en": ["You also avoid long queues on the phone.", "You also avoid long lines on the phone.", "You also escape long queues on the phone."]}
+{"id": "r1:acb175648-acbf7eb65", "verdict": "ok", "en": ["Someone answered the phone immediately.", "Somebody answered the phone immediately.", "Someone answered the phone at once."]}
+{"id": "r1:d279118d3-d27c137c0", "verdict": "ok", "en": ["He catches sight of the woman's eyes in the mirror.", "He sees the woman's eyes in the mirror."]}
+{"id": "lb:2ad081dd-2aa6cef1", "verdict": "ok", "en": ["It becomes quiet in the class.", "It gets quiet in the class.", "It becomes still in the class."]}
+{"id": "r1:0f9178d30-0f952726f", "verdict": "ok", "en": ["He has permission to be with you tonight.", "He has permission to stay with you tonight.", "He has permission to be at your place tonight."]}
+{"id": "8s:8531345", "verdict": "reject", "reason": "needs context: 'sådana' refers to something unseen"}
+{"id": "8s:859737f", "verdict": "reject", "reason": "needs context: 'sådana' refers to something unseen"}
+{"id": "lb:32ea384f2-328e5bffc", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "8s:8514761", "verdict": "ok", "en": ["The shoes are in the colour gold.", "The shoes are in the color gold.", "The shoes are gold-coloured."]}
+{"id": "r1:c4d89a886-c4d9c2436", "verdict": "ok", "en": ["The machines made no difference.", "The machines did not make any difference."]}
+{"id": "ct:9d116f45-9d9134ec", "verdict": "ok", "en": ["Nice, we do not have to clean today!", "Great, we do not have to clean today!", "Nice, we get out of cleaning today!"]}
+{"id": "r1:ebc23e655-ebcd4203b", "verdict": "ok", "en": ["He caught sight of the island.", "He spotted the island."]}
+{"id": "lb:324f3b4d0-329c03d85", "verdict": "reject", "reason": "specific news event; needs context ('sådana')"}
+{"id": "ct:d0ba12a-d0e97d9", "verdict": "ok", "en": ["He walks with the bicycle to the pharmacy and hands in the prescription.", "He walks with the bike to the pharmacy and hands in the prescription.", "He is walking with the bicycle to the pharmacy and handing in the prescription."]}
+{"id": "ct:1acc9a93-1ac7268c", "verdict": "ok", "en": ["Some foreign students in Sweden talk about the future.", "Some foreign students in Sweden are talking about the future.", "A few foreign students in Sweden talk about the future."]}
+{"id": "r1:ab8a3510-ab83bb5c", "verdict": "ok", "en": ["Then she went straight out with the bag in her hand.", "Then she went directly out with the bag in her hand.", "Then she walked straight out with the bag in her hand."]}
+{"id": "r1:ed6c13aa1-ed64cf826", "verdict": "ok", "en": ["Farquar picked up the camera."]}
+{"id": "r1:077b0cc8c-0770f627a", "verdict": "reject", "reason": "fragment without subject; needs context"}
+{"id": "8s:7b6cdfd", "verdict": "ok", "en": ["Those are things that he seldom uses.", "They are things that he rarely uses.", "It is things that he seldom uses."]}
+{"id": "ct:9daf1451-9df62e60", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db4a043", "verdict": "ok", "en": ["There are recipes in the book.", "In the book there are recipes."]}
+{"id": "r1:56cb78bc7-56cb6d6e2", "verdict": "reject", "reason": "fragment; needs context"}
+{"id": "ct:a235450-a2b768a", "verdict": "ok", "en": ["Everyone thinks that he is good-looking.", "Everybody thinks that he is handsome.", "Everyone thinks that he is handsome."]}
+{"id": "r1:acbf09d82-acb76384f", "verdict": "reject", "reason": "colloquial spelling (såna); needs context"}
+{"id": "r1:d272f7e98-d27534bcd", "verdict": "ok", "en": ["His hair is dirty."]}
+{"id": "8s:85262fe", "verdict": "reject", "reason": "specific news event; unsuitable content (accident)"}
+{"id": "r1:d02c80c5-d023790d", "verdict": "ok", "en": ["She must be allowed to pick those flowers.", "She has to be allowed to pick those flowers."]}
+{"id": "r1:3531fdbe2-3535fa530", "verdict": "ok", "en": ["Malemba and Bray immediately began to talk about the letter.", "Malemba and Bray immediately started talking about the letter.", "Malemba and Bray began at once to talk about the letter."]}
+{"id": "r1:a59be9646-a592bd629", "verdict": "reject", "reason": "needs context: 'Saks' cannot be placed"}
+{"id": "8s:3e4fcb0", "verdict": "ok", "en": ["The camp was finished last Tuesday.", "The camp was ready last Tuesday.", "The camp became ready last Tuesday."]}
+{"id": "lb:327d92f50-323120ae3", "verdict": "reject", "reason": "specific news event/organisation"}
+{"id": "r1:4fe48b89b-4fea81aaf", "verdict": "ok", "en": ["He belongs to the Persson family, our neighbours.", "He belongs to the Persson family, our neighbors."]}
+{"id": "ct:1a687610-1a566dfc", "verdict": "ok", "en": ["Which colours are you going to have in the apartment?", "What colours are you going to have in the apartment?", "Which colours will you have in the flat?", "Which colors are you going to have in the apartment?"]}
+{"id": "ct:4c04fe40-4c599fad", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:519117b9-5193932c", "verdict": "ok", "en": ["I mean which girls he was together with.", "I mean which girls he was with."]}
+{"id": "ct:1ab7cb5b-1a9946c0", "verdict": "ok", "en": ["Which things does one have in the different rooms?", "Which things do you have in the different rooms?", "What things does one have in the different rooms?"]}
+{"id": "8s:0a54c72", "verdict": "ok", "en": ["Which other things are important in the election?", "What other things are important in the election?"]}
+{"id": "ct:1aecdb23-1a10ca94", "verdict": "ok", "en": ["Which rules are there in your country?", "What rules are there in your country?", "Which rules exist in your country?"]}
+{"id": "lb:10b0ceaf-108ce1a9", "verdict": "reject", "reason": "fragment; needs context"}
+{"id": "8s:467f4b8", "verdict": "reject", "reason": "grammar: s-passive (behövs) not listed"}
+{"id": "8s:4783f4f", "verdict": "ok", "en": ["The people need food, clothes and medicines.", "The people need food, clothes and medicine."]}
+{"id": "r1:acb8d76cd-acb371259", "verdict": "ok", "en": ["His clothes were cheap."]}

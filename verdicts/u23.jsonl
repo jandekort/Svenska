@@ -372,3 +372,57 @@
 {"id": "8s:16b57bb", "verdict": "reject", "reason": "needs context: unclear \"de\""}
 {"id": "r1:7dc63075c-7dc82e6dc", "verdict": "reject", "reason": "fragment without subject; grammar: past tense"}
 {"id": "ct:f01dd996-f0f48d10", "verdict": "ok", "en": ["Do you watch TV every evening?", "Do you watch television every evening?", "Do you watch TV every night?"]}
+{"id": "lb:325d6f938-32bc6d6a8", "verdict": "reject", "reason": "specific person in a news event the learner cannot place"}
+{"id": "lb:3230709b8-32a6656e7", "verdict": "reject", "reason": "specific person in a news event the learner cannot place"}
+{"id": "lb:3261af69b-324d6bc14", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "8s:7b13852", "verdict": "ok", "en": ["It can be both small and big things.", "It can be both small and large things."]}
+{"id": "lb:32705ab69-322d00c90", "verdict": "reject", "reason": "needs context: result of an unnamed sports event"}
+{"id": "lb:b1eff110b-b1c86e9c5", "verdict": "ok", "en": ["There is no point anyway.", "It is no use anyway."]}
+{"id": "r1:de0327fde-de0559f44", "verdict": "ok", "en": ["The radio only played music.", "The radio was only playing music.", "The radio just played music."]}
+{"id": "8s:06b2eae", "verdict": "reject", "reason": "needs context: unclear \"de\"; crime report about knives"}
+{"id": "8s:13a6869", "verdict": "ok", "en": ["Sveriges Radio has an important job."]}
+{"id": "ct:f03f7927-f0cbacf7", "verdict": "ok", "en": ["Who watches TV every evening?", "Who watches television every evening?", "Who watches TV every night?"]}
+{"id": "8s:066f588", "verdict": "reject", "reason": "needs context: unclear \"det\", odd \"ett silver\""}
+{"id": "ct:f0c7ac88-f0b7c8a3", "verdict": "ok", "en": ["The programme is on channel two.", "The program is on channel two.", "The show is on channel two."]}
+{"id": "r1:61ffabad7-61fde1a44", "verdict": "ok", "en": ["It was a strange room.", "It was an odd room."]}
+{"id": "8s:0a2fb41", "verdict": "ok", "en": ["The fire started in an apartment.", "The fire began in an apartment.", "The fire started in a flat."]}
+{"id": "ct:4cef829a-4c00bcbf", "verdict": "ok", "en": ["Different books are popular in different countries."]}
+{"id": "lb:b1932e8f5-b1c6b43e5", "verdict": "reject", "reason": "needs context: unclear who \"Myran\" and \"henne\" are"}
+{"id": "r1:6ccef2eb-6ccd040c", "verdict": "ok", "en": ["Karin searched in the bag.", "Karin looked in the bag.", "Karin was searching in the bag."]}
+{"id": "r1:0f97ab227-0f903bedb", "verdict": "ok", "en": ["Everything is in the car.", "Everything is lying in the car."]}
+{"id": "r1:6940fe68b-69485c370", "verdict": "ok", "en": ["One sits in a chair.", "You sit in a chair."]}
+{"id": "r1:13903e99b-1395f3695", "verdict": "ok", "en": ["Frans owns a bicycle.", "Frans owns a bike."]}
+{"id": "lb:326d144da-3241de577", "verdict": "reject", "reason": "specific person/sports event a learner cannot place"}
+{"id": "lb:b14ad644b-b1e881179", "verdict": "ok", "en": ["It feels strange to be back in my own room.", "It feels odd to be back in my own room."]}
+{"id": "ct:a222c01-a26a447", "verdict": "ok", "en": ["When do you speak Swedish?"]}
+{"id": "8s:beefb75", "verdict": "ok", "en": ["The fire started in an apartment.", "The fire started in a flat."]}
+{"id": "lb:2a0d1c22-2a978d1a", "verdict": "ok", "en": ["She is in third grade.", "She is in the third grade.", "She is in year three."]}
+{"id": "lb:1024a123-10874b99", "verdict": "ok", "en": ["Mum and Dad are sitting on the sofa.", "Mom and Dad are sitting on the sofa.", "Mum and Dad sit on the sofa."]}
+{"id": "8s:06d3dae", "verdict": "reject", "reason": "specific person/sports event a learner cannot place"}
+{"id": "ct:a279b05-a2eb7e9", "verdict": "ok", "en": ["Can you speak Swedish?"]}
+{"id": "r1:69417bb47-6942fc30e", "verdict": "reject", "reason": "grammar: pluperfect; needs context"}
+{"id": "ct:d0d097a-d019924", "verdict": "ok", "en": ["Daniel is sitting on the sofa now.", "Daniel sits on the sofa now."]}
+{"id": "lb:2a8368cf-2aa568fa", "verdict": "ok", "en": ["He is sitting on a chair in the middle of the room.", "He sits on a chair in the middle of the room."]}
+{"id": "lb:32362e7ee-32cd2b210", "verdict": "reject", "reason": "specific person/sports event a learner cannot place"}
+{"id": "8s:7b6a376", "verdict": "ok", "en": ["Sweden came second and gets silver.", "Sweden finished second and gets silver."]}
+{"id": "lb:10eb9aca-10fa0252", "verdict": "ok", "en": ["Why is he so quiet about certain things?", "Why is he so silent about certain things?", "Why is he so quiet about some things?"]}
+{"id": "ct:f07737ae-f0fa3e66", "verdict": "ok", "en": ["Where do you study Swedish?", "Where are you studying Swedish?"]}
+{"id": "r1:749658c27-749bef677", "verdict": "reject", "reason": "needs context: unclear \"dem båda\"; literary construction"}
+{"id": "8s:db263b4", "verdict": "ok", "en": ["The fire started in one of the school's buildings.", "The fire began in one of the school's buildings."]}
+{"id": "8s:f3cf2b0", "verdict": "ok", "en": ["Sweden took silver and France came third.", "Sweden won silver and France came third."]}
+{"id": "lb:b140b3ef1-b1e5dc234", "verdict": "ok", "en": ["No, certain things I keep to myself.", "No, I keep certain things to myself.", "No, some things I keep to myself."]}
+{"id": "ct:f0f2441a-f09dae71", "verdict": "ok", "en": ["Why do you study Swedish?", "Why are you studying Swedish?"]}
+{"id": "8s:f934da9", "verdict": "reject", "reason": "needs context: \"sådana cyklar\" refers to something unseen"}
+{"id": "r1:a59d9ec8c-a59afd8cb", "verdict": "ok", "en": ["It sounds as if you just agreed to everything.", "It sounds like you just agreed to everything.", "It sounds as if you just went along with everything."]}
+{"id": "8s:f383829", "verdict": "reject", "reason": "specific politician; unclear \"det\""}
+{"id": "8s:0ac2675", "verdict": "reject", "reason": "needs context: unclear \"han\" and which crisis"}
+{"id": "8s:4c07817", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "ct:f02f2847-f0465eb4", "verdict": "ok", "en": ["How often do you talk on the phone?", "How often do you speak on the phone?", "How often do you talk on the telephone?"]}
+{"id": "8s:7e65340", "verdict": "ok", "en": ["Those who do not have a car must live in a tent.", "Those who do not have a car have to live in a tent.", "Those who do not have a car must live in tents."]}
+{"id": "8s:7bb2d84", "verdict": "reject", "reason": "specific person/sports event a learner cannot place"}
+{"id": "r1:61f5bcff1-61f0b6261", "verdict": "reject", "reason": "needs context: unclear \"man\" and situation"}
+{"id": "lb:10d3a7dc-109310a8", "verdict": "reject", "reason": "needs context: unclear \"den där\""}
+{"id": "8s:0651d87", "verdict": "ok", "en": ["A fire started in the house.", "It started to burn in the house.", "A fire broke out in the house."]}
+{"id": "8s:0689b9f", "verdict": "ok", "en": ["Spain got silver.", "Spain received silver."]}
+{"id": "8s:06c4dbc", "verdict": "ok", "en": ["They took silver.", "They won silver."]}
+{"id": "ct:f0ed51b4-f0f22fff", "verdict": "ok", "en": ["Who almost never watches TV?", "Who almost never watches television?", "Who hardly ever watches TV?"]}

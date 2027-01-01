@@ -324,3 +324,48 @@
 {"id": "8s:85afb27", "verdict": "ok", "en": ["When the day begins, we never know how it ends.", "When the day starts, we never know how it ends.", "When the day begins, we never know how it will end."]}
 {"id": "8s:7ee4aab", "verdict": "reject", "reason": "specific news person"}
 {"id": "8s:f3704e9", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "lb:2a02400f-2aa24b7d", "verdict": "reject", "reason": "needs context: unclear 'det blir han'"}
+{"id": "r1:7dc2c66b7-7dcdfbf30", "verdict": "ok", "en": ["I decide myself.", "I decide for myself."]}
+{"id": "r1:7497dd660-749d44bda", "verdict": "ok", "en": ["We will have to shop tomorrow.", "We have to shop tomorrow.", "We will have to go shopping tomorrow."]}
+{"id": "ct:d09e779-d049f96", "verdict": "ok", "en": ["I promise to come on time next time.", "I promise to be on time next time."]}
+{"id": "lb:2a53b607-2a0e07b5", "verdict": "ok", "en": ["Today he looks really kind.", "Today he looks really nice."]}
+{"id": "r1:c4d9ed8b0-c4db96bff", "verdict": "ok", "en": ["It is a year ago now.", "It has been a year now."]}
+{"id": "ct:4c4829a2-4c9ed7e0", "verdict": "ok", "en": ["He does not decide everything, does he?", "Surely he does not decide everything?"]}
+{"id": "8s:8567bf2", "verdict": "reject", "reason": "needs context: unclear 'det' and 'alla'"}
+{"id": "ct:9dbcd517-9d900627", "verdict": "ok", "en": ["I do not need to shop today.", "I do not have to shop today.", "I do not need to go shopping today."]}
+{"id": "8s:a45783b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a2745da-a21a03c", "verdict": "ok", "en": ["Does he often think about her?", "Does he often think of her?"]}
+{"id": "ct:a20d2b5-a266562", "verdict": "ok", "en": ["How long are you going to stay here?", "How long will you stay here?"]}
+{"id": "lb:2a68f41c-2a67f448", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:ebc926647-ebc40f8d4", "verdict": "ok", "en": ["Joe must decide.", "Joe has to decide."]}
+{"id": "8s:88f7b60", "verdict": "reject", "reason": "needs context: unclear 'det' and 'så'"}
+{"id": "ct:f067c4b7-f00c21ec", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:a2b0754-a2141fb", "verdict": "ok", "en": ["Hassan loves Linda."]}
+{"id": "r1:0f9e879b3-0f977375c", "verdict": "ok", "en": ["She gets to decide herself.", "She may decide for herself.", "She can decide herself."]}
+{"id": "ct:a231b50-a2ae785", "verdict": "ok", "en": ["She also comes too late.", "She is also late.", "She also arrives late."]}
+{"id": "r1:ec8074f44-ec847c92a", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:4c14e76e-4cfc8552", "verdict": "reject", "reason": "needs context: question about an unseen text, vague 'en plats'"}
+{"id": "ct:32aa9e4-321e74a", "verdict": "ok", "en": ["Lillan cannot walk so well yet.", "Lillan cannot walk very well yet."]}
+{"id": "ct:f0441245-f0e6fa9c", "verdict": "reject", "reason": "exercise material: question about unseen texts"}
+{"id": "8s:cc02875", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:9da030fa-9dc43dc8", "verdict": "ok", "en": ["Karin is as old as I am.", "Karin is as old as me.", "Karin is the same age as me."]}
+{"id": "8s:bef3fab", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:f01c8b97-f0f67636", "verdict": "ok", "en": ["Why are you late?", "Why do you come too late?", "Why are you coming late?"]}
+{"id": "ct:9d2a14b7-9da2e2de", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "ct:d0a41ac-d067934", "verdict": "ok", "en": ["Olof is going to talk to him tonight.", "Olof will talk to him tonight.", "Olof is going to talk with him this evening."]}
+{"id": "r1:b9d80baae-b9d6b42df", "verdict": "ok", "en": ["Today he must meet them.", "Today he has to meet them."]}
+{"id": "r1:bb9197f71-bb9f5ea42", "verdict": "ok", "en": ["Do you want to meet me here tomorrow?", "Will you meet me here tomorrow?"]}
+{"id": "ct:a230e24-a2351c7", "verdict": "ok", "en": ["Does Jonas know her?"]}
+{"id": "ct:f002c5b0-f0b34416", "verdict": "ok", "en": ["Do you love me?"]}
+{"id": "r1:bb955018d-bb9b0795b", "verdict": "ok", "en": ["This summer I can perhaps come with you to Budapest.", "This summer maybe I can go with you to Budapest.", "This summer I can maybe come along with you to Budapest."]}
+{"id": "ct:2c0c0011-2cd3b227", "verdict": "ok", "en": ["Here you have me!", "Here I am!"]}
+{"id": "ct:9d30ba09-9dc521e1", "verdict": "ok", "en": ["Can you help me?"]}
+{"id": "lb:32b6b4dd8-3210a3d23", "verdict": "reject", "reason": "specific news event/name a learner cannot place (Lordi)"}
+{"id": "lb:32619607e-32db1da17", "verdict": "reject", "reason": "specific news event, unclear 'han'"}
+{"id": "8s:0aa24a5", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b3b8fe", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7ed9cfe", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:855055c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:ddc5c7559-ddc96686f", "verdict": "reject", "reason": "needs context: narrative fragment with obscure place name (Chicagoland)"}
+{"id": "ct:f08310a4-f067a5cf", "verdict": "ok", "en": ["They love each other.", "They love one another."]}
+{"id": "8s:0ae64f5", "verdict": "ok", "en": ["What are you doing this summer?", "What will you do this summer?", "What are you going to do this summer?"]}

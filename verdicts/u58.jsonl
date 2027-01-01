@@ -372,3 +372,110 @@
 {"id": "8s:f0b6654", "verdict": "reject", "reason": "needs context: which law; specific news event"}
 {"id": "8s:f94c9be", "verdict": "reject", "reason": "needs context: explanation of what"}
 {"id": "8s:0391792", "verdict": "reject", "reason": "specific news event; unclear 'de'; violent/political content"}
+{"id": "r1:749c2f62e-7495d7b77", "verdict": "ok", "en": ["Joakim rushes to the TV.", "Joakim is rushing to the TV.", "Joakim rushes to the television."]}
+{"id": "r1:7e63d4aa0-7e6cff811", "verdict": "ok", "en": ["She shook her head and fought with the tears.", "She shook her head and fought back the tears.", "She shook her head and struggled with the tears."]}
+{"id": "r1:4b7e12c44-4b7b13726", "verdict": "ok", "en": ["Dan began to get up from his knees.", "Dan started to get up from his knees.", "Dan began to rise from his knees."]}
+{"id": "r1:4e06b2bdd-4e06ccfa3", "verdict": "reject", "reason": "fragment without subject; needs context"}
+{"id": "r1:7e4125061-7e425e365", "verdict": "reject", "reason": "error: misspelled name (Getrud)"}
+{"id": "r1:a0e4a339c-a0ee07038", "verdict": "reject", "reason": "needs context: unclear 'honom'"}
+{"id": "r1:3537f106e-353e7db60", "verdict": "ok", "en": ["The men rushed back to their comrades.", "The men rushed back to their friends."]}
+{"id": "r1:839b09270-8399db947", "verdict": "ok", "en": ["I paint from memory, you see.", "I am painting from memory, you see."]}
+{"id": "lb:8af1e9882-8a13e9532", "verdict": "ok", "en": ["Some municipalities invest a lot of money in the school.", "Some municipalities invest a lot of money in schools.", "Some municipalities put a lot of money into schools."]}
+{"id": "8s:beaa070", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "lb:3261afa69-32bebbea5", "verdict": "ok", "en": ["We have to get used to saving money all the time.", "We must get used to saving money all the time."]}
+{"id": "lb:8a950546c-8aae87719", "verdict": "reject", "reason": "needs context: unclear 'de' and 'andra varor'"}
+{"id": "r1:ed64273d5-ed6ff8ed0", "verdict": "ok", "en": ["Now I repeat your instructions for the last time.", "Now I am repeating your instructions for the last time."]}
+{"id": "r1:4b22cfcfe-4b2f9db84", "verdict": "reject", "reason": "needs context; colloquial 'sen'"}
+{"id": "8s:0605500", "verdict": "reject", "reason": "violent news event; needs context"}
+{"id": "8s:067bdcb", "verdict": "reject", "reason": "needs context: which tests"}
+{"id": "8s:0a16154", "verdict": "ok", "en": ["Some bacteria can make us sick.", "Some bacteria can make us ill."]}
+{"id": "r1:e1cf3dc51-e1cd1ad6f", "verdict": "reject", "reason": "answer to unseen dialogue; needs context"}
+{"id": "8s:a46d62f", "verdict": "ok", "en": ["Some bacteria are difficult to stop.", "Some bacteria are hard to stop."]}
+{"id": "8s:06411f9", "verdict": "reject", "reason": "political news content; needs context"}
+{"id": "8s:0afc80a", "verdict": "ok", "en": ["You never get used to this sight.", "One never gets used to this sight."]}
+{"id": "8s:13d6c4f", "verdict": "ok", "en": ["We have fought so long for this.", "We have fought for this for so long.", "We have struggled so long for this."]}
+{"id": "8s:c47144d", "verdict": "ok", "en": ["Many people often travel between different counties.", "Many people often go between different counties."]}
+{"id": "lb:2a7d88a5-2a39af89", "verdict": "ok", "en": ["They can hardly wait until tomorrow.", "They can hardly wait till tomorrow."]}
+{"id": "r1:4b254e24e-4b28b8d01", "verdict": "ok", "en": ["If at least a letter had come!", "If only some letter had at least come!"]}
+{"id": "lb:32757a1af-32d6d2d18", "verdict": "reject", "reason": "headline run together with a sentence; specific news person"}
+{"id": "r1:7076a57b6-707f6a3ee", "verdict": "reject", "reason": "literary word order, not something to imitate"}
+{"id": "ct:a215777-a266a61", "verdict": "ok", "en": ["There is a newspaper in the armchair.", "A newspaper is lying in the armchair."]}
+{"id": "ct:1aebdbe3-1ae85ec6", "verdict": "ok", "en": ["How do you answer the phone in different situations in Sweden?", "How does one answer the telephone in different situations in Sweden?"]}
+{"id": "ct:4c1bc98e-4cefaa0c", "verdict": "ok", "en": ["In which province, county and municipality do you live?", "Which province, county and municipality do you live in?"]}
+{"id": "8s:88ae77b", "verdict": "ok", "en": ["They have also read people's email.", "They have also read people's emails."]}
+{"id": "r1:4b7c4ef5f-4b70cfe0b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f04cf8c", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:d02e9f6-d00a535", "verdict": "ok", "en": ["In the middle of the floor stands a large armchair.", "In the middle of the floor there is a big armchair."]}
+{"id": "ct:9d54b7b9-9d93e0fb", "verdict": "ok", "en": ["The mother is talking on her mobile phone and does not react.", "The mother talks on her mobile phone and does not react.", "The mother is talking on her cell phone and does not react."]}
+{"id": "ct:29ebd4c-293afd9", "verdict": "ok", "en": ["In which situations is it best to work in a group?", "In what situations is it best to work in a group?"]}
+{"id": "8s:0a0f1fb", "verdict": "ok", "en": ["Many people moved from Västernorrland County and from Blekinge County.", "Many people moved from the county of Västernorrland and from the county of Blekinge."]}
+{"id": "8s:4ce6c89", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e30a9797-5e359a8a2", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7dc1a6990-7dcdbb6d9", "verdict": "ok", "en": ["At eight o'clock the telephone woke me.", "At eight o'clock the phone woke me up."]}
+{"id": "r1:4e075492c-4e076b3e6", "verdict": "ok", "en": ["She is sitting in the room's only armchair.", "She sits in the only armchair in the room."]}
+{"id": "r1:49c76e341-49c6b65c8", "verdict": "ok", "en": ["She did not seem to be Terry's type at all.", "She did not seem like Terry's type at all."]}
+{"id": "r1:a0eea5625-a0e488841", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f03b80fb-f08f049d", "verdict": "ok", "en": ["I have an aunt who is a teacher of Swedish.", "I have an aunt who is a Swedish teacher.", "I have a paternal aunt who is a teacher of Swedish."]}
+{"id": "8s:9697b8f", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:83907171f-8390eb9b4", "verdict": "ok", "en": ["The telephone rang and woke me.", "The phone rang and woke me up."]}
+{"id": "8s:88f48fd", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:f0cf4cfb-f030f36d", "verdict": "ok", "en": ["The bookshelf is behind the armchair.", "The bookshelf stands behind the armchair.", "The bookcase is behind the armchair."]}
+{"id": "r1:4e02d4247-4e010859f", "verdict": "ok", "en": ["Put yourself in his situation.", "Imagine yourself in his situation."]}
+{"id": "8s:036179d", "verdict": "ok", "en": ["Jokkmokk Municipality is in Norrbotten County.", "The municipality of Jokkmokk is in the county of Norrbotten.", "Jokkmokk Municipality lies in Norrbotten County."]}
+{"id": "8s:880ac16", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a4eaf70", "verdict": "ok", "en": ["More and more young people are careless with their money.", "An increasing number of young people are careless with their money."]}
+{"id": "r1:b9ddb8ccd-b9ddbd46e", "verdict": "ok", "en": ["His smile also awakened memories.", "His smile also brought back memories."]}
+{"id": "8s:cc160e7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:4c08798e-4c1d2e6b", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:4e0f36d66-4e0800309", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:cc373bb", "verdict": "ok", "en": ["Around ten thousand people usually visit the festival.", "About ten thousand people usually visit the festival."]}
+{"id": "lb:321cc5ee0-32b3cee70", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:502aa8e1a-50283673c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ac54a074-ac56b0d3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c45049a", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:3e53a12", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e8772a", "verdict": "ok", "en": ["Today, Tuesday, there is a celebration in our neighbouring country Norway.", "Today, Tuesday, there is a party in our neighbouring country Norway."]}
+{"id": "lb:320a0ce23-32576286f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7e296a5", "verdict": "ok", "en": ["Normally there is usually a lot of trade before Christmas.", "Normally there tends to be a lot of shopping for Christmas."]}
+{"id": "r1:0f9610fec-0f995db57", "verdict": "ok", "en": ["Can you put yourself in the situation?", "Can you imagine yourself in the situation?"]}
+{"id": "r1:3537ab4cd-353cfa4d2", "verdict": "ok", "en": ["What kind of guy is he really?", "What sort of character is he actually?", "What kind of type is he really?"]}
+{"id": "r1:5191a29e-5192f443", "verdict": "reject", "reason": "fragment; colloquial spelling (nån)"}
+{"id": "r1:519d7c01-5194f3c2", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c34daef-7c3aaace", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b124acc91-b15ed13c2", "verdict": "ok", "en": ["I must try to put myself in his situation.", "I have to try to put myself in his situation."]}
+{"id": "lb:b1ced8bb2-b1ab96a4f", "verdict": "ok", "en": ["You begin by imagining yourself in the situation.", "You start by putting yourself in the situation.", "One begins by imagining oneself in the situation."]}
+{"id": "8s:46a7215", "verdict": "ok", "en": ["There were thirteen victories in a row.", "It ended up being thirteen wins in a row."]}
+{"id": "r1:8e834b965-8e8069f27", "verdict": "ok", "en": ["Darling, you are feeling well, aren't you?", "Darling, you are all right, aren't you?"]}
+{"id": "lb:32a6a10b3-32f007fc2", "verdict": "ok", "en": ["He wants to keep that job even if he becomes party leader.", "That job he wants to keep even if he becomes party leader."]}
+{"id": "r1:f78d3680-f783f9e4", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:fbcc10a76-fbc0c0fd0", "verdict": "ok", "en": ["Surely I have the right to sleep at least!", "I have the right to sleep at least, don't I!"]}
+{"id": "r1:3532adb2e-35391daf0", "verdict": "ok", "en": ["Unfortunately this is not the best season.", "Unfortunately this is not the best time of year."]}
+{"id": "r1:4e05cc218-4e01b2375", "verdict": "ok", "en": ["All at once the girl reacts.", "Suddenly the girl reacts."]}
+{"id": "r1:e1c5d0f03-e1c0ba7e1", "verdict": "ok", "en": ["Listen, my darling.", "Listen, my love."]}
+{"id": "r1:22cabf34e-22cf04553", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:2df1791f5-2df891f04", "verdict": "ok", "en": ["What business do I have among these characters?", "What am I doing among these types?"]}
+{"id": "8s:038474b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:3752049f0-375c27bb1", "verdict": "ok", "en": ["Then the hours passed as usual, at least roughly.", "Then the hours went by as usual, at least approximately."]}
+{"id": "r1:4e06de100-4e0874c58", "verdict": "ok", "en": ["We must ask about that wonderful house, darling.", "We have to ask about that wonderful house, darling."]}
+{"id": "8s:88a37fc", "verdict": "ok", "en": ["Many people in the neighbouring countries protested."]}
+{"id": "8s:03423bb", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4c9f98b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8586672", "verdict": "ok", "en": ["It was people from Eritrea who organised the festival.", "It was people from Eritrea who arranged the festival."]}
+{"id": "8s:85cf869", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88be545", "verdict": "ok", "en": ["Nine thousand people have bought a ticket to the festival.", "Nine thousand people have bought tickets for the festival."]}
+{"id": "8s:96c07c3", "verdict": "ok", "en": ["She had been at a music festival.", "She had been to a festival for music."]}
+{"id": "8s:f0e13c7", "verdict": "ok", "en": ["His laughter wakes the neighbours.", "His laugh wakes the neighbours.", "His laughter is waking the neighbours."]}
+{"id": "8s:f93afac", "verdict": "ok", "en": ["They have created a new festival on the internet.", "They have created a new festival online."]}
+{"id": "8s:f9df718", "verdict": "ok", "en": ["The festival was on the internet.", "The festival was online."]}
+{"id": "8s:168edc9", "verdict": "ok", "en": ["Sveriges Radio has looked at ten festivals in Sweden."]}
+{"id": "8s:1699de3", "verdict": "ok", "en": ["Bråvalla was one of Sweden's biggest music festivals.", "Bråvalla was one of Sweden's largest festivals for music."]}
+{"id": "8s:4c04491", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:851ca88", "verdict": "ok", "en": ["Many people had gone to the festival to protest.", "Many people had travelled to the festival in order to protest."]}
+{"id": "8s:8535fb3", "verdict": "ok", "en": ["Several thousand young people were at the festival and danced.", "Several thousand young people were at the festival, dancing."]}
+{"id": "8s:727dfbd", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7e6e36c", "verdict": "ok", "en": ["Now the government wants people to save two percent more.", "Now the government wants people to save another two percent."]}
+{"id": "8s:856c76f", "verdict": "ok", "en": ["Many people had gone there to protest against the festival.", "Many people had travelled there in order to protest against the festival."]}
+{"id": "8s:880be6d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:96bd000", "verdict": "ok", "en": ["They are fast songs that mix different types of music.", "These are fast songs that blend different kinds of music."]}
+{"id": "8s:be008c2", "verdict": "ok", "en": ["A while later several newspapers received a letter by email.", "A moment later several newspapers got a letter by email."]}
+{"id": "8s:be21ae5", "verdict": "reject", "reason": "specific news event or person"}

@@ -24,7 +24,7 @@ under a minute, and one agent role.
     raw/       source data, downloaded, never edited, checked by checksum    not in git
     config/    the decisions: outline, themes, settings, grammar notes, exclusions
     verdicts/  the judge's verdict on each candidate sentence, written once
-    build/     generated; delete it and rebuild at any time                  not in git
+    build/     generated; delete it and rebuild at any time
     docs/      the course interface: index.html, and course.js which finalize generates
     svenska/   the code;  tests/  the tests;  .claude/agents/judge.md  the judge
 
@@ -55,7 +55,8 @@ Python 3.11 or newer. Nothing to install.
 |---|---|---|
 | raw files, `[sentences]` in the settings, `svenska/extract.py` | `all` | what `todo` lists |
 | outline (`opens`, `practise`), themes, exclusions, other settings | `course` | what `todo` lists |
-| unit or chapter titles, grammar notes, verdicts | `finalize` | none |
+| unit or chapter titles only | `course` | none |
+| grammar notes, verdicts | `finalize` | none |
 
 ### Rebuild from nothing
 
@@ -200,45 +201,43 @@ a question), `pron3` (*den, det, de, dem* as pronouns), `advpos` (*inte, alltid*
 verb of a main clause), `subadv` (the same adverbs before the verb of a subordinate
 clause), `detadj` (*den stora bilen*), `advcmp` (comparative or superlative adverb), `attr`
 (adjective directly before a noun), `reladv` (*där, dit* as relative adverbs), `compound`
-(compound noun), `partverb` (*tycka om, komma ihåg*), `idiom` (other fixed expression).
+(compound noun, see `is_compound` in `svenska/extract.py`), `partverb` (*tycka om, komma
+ihåg*), `idiom` (other fixed expression).
 
 - The corpora give no dictionary entry to some very common words (relative *som*, *många*,
-  *varje*, *vilken*). Function words and adjectives without an entry are kept under their
-  written form; a noun, verb or participle without an entry drops the sentence.
-- A verb's conjugation comes from Sen*Lex. Eleven very common irregular verbs (*vara, ha,
-  komma, gå, få, göra, säga, se, bli, ta, skola*) are treated as first conjugation, so
-  *var*, *hade* and *skulle* arrive at unit 22 and not at unit 61; see
-  `[verb_class_override]` in the settings.
+  *varje*, *vilken*, the ordinals *första*, *tredje*). Function words, adjectives and
+  ordinals without an entry are kept under their written form; a noun, verb or participle
+  without an entry drops the sentence.
+- A word is taught only if it has a level. A common word without one is silently never
+  taught, and every sentence containing it is unusable: give it a level in `[extra_levels]`
+  in the settings. Coursebooks list the letters of the alphabet as words, so one-letter
+  words are left out, except *i* and *ö* (`ONE_LETTER_WORDS` in `svenska/plan.py`).
+- A verb's conjugation comes from Sen*Lex; `[verb_class_override]` in the settings
+  corrects it. Eleven very common irregular verbs (*vara, ha, komma, gå, få, göra, säga, se,
+  bli, ta, skola*) are treated as first conjugation, so *var*, *hade* and *skulle* arrive
+  at unit 22 and not at unit 61. About 60 regular verbs for which Sen*Lex gives no
+  conjugation or a wrong one (*börja, köpa, tala*) are listed there too. A verb without any
+  class waits for the unit that opens `v4`: when a new verb enters the plan, check it.
 - Verbs that only exist with -s (*finnas, hoppas, trivas*) are ordinary verbs, not passives.
 
 ## The course interface
 
 Open `docs/index.html` in a browser (double-click; no server needed). It reads `course.js`
 in the same folder, which `finalize` rewrites every time. `docs/` is self-contained and is
-served as a static site by GitHub Pages. Each view has its own address (`#unit=6`,
-`#practice=6`), and the browser's Back button works.
+served as a static site by GitHub Pages. Each view has its own address (`#unit=6`).
 
-- **Outline.** The 16 chapters and 80 units, each with its title, its number of sentences
-  and how many of them you have learnt. Units with a grammar note are printed bold, the
-  others lighter.
-- **Unit page.** The practice settings, a "Grammar" button that opens the unit's note, and
-  two lists that start closed: the new words with their common forms, and all sentences
-  with translations.
-- **Practice.** Five kinds of exercise, chosen on the unit page: type the Swedish sentence
-  from its English; type the missing word (the unit's new word is left out); build the
-  Swedish sentence from tiles, where the extra tiles are near misses such as other forms of
-  the same word; type the English; build the English (off by default).
-  - Typed answers ignore capitals and punctuation, and any Swedish sentence of the unit
-    with the same English is accepted.
-  - A Swedish answer that is right except for å, ä, ö counts as correct but is shown in
-    yellow with the correct spelling; the switch "Strict about å, ä, ö" turns that off.
-  - An empty answer may be handed in ("Show answer"); it counts as a miss. A missed
-    sentence comes back at the end of the session, up to twice.
-  - A sentence answered correctly at the first attempt counts as learnt. The order "Not yet
-    learnt first" (the default) asks the others first.
-  - Results and settings are remembered in the browser.
-- **Flags.** "Flag sentence" during practice marks a sentence you want out; "Download
-  flags" at the end gives lines to append to `verdicts/human.jsonl`.
+- **Outline.** Chapters and units, with the number of sentences and how many you have
+  learnt. Units with a grammar note are printed bold, the others lighter.
+- **Unit page.** Practice settings, a "Grammar" button for the unit's note, and two closed
+  lists: the new words, and all sentences with translations.
+- **Practice.** Five kinds of exercise: type the Swedish, type the missing word, build the
+  Swedish from tiles, type the English, build the English (off by default). An answer that
+  is right except for å, ä, ö counts as correct and is shown in yellow, unless "Strict" is
+  on. An empty answer shows the solution and counts as a miss. A missed sentence comes back
+  at the end, up to twice. A sentence answered correctly at the first attempt counts as
+  learnt, and the default order asks the others first. Results stay in the browser.
+- **Flags.** "Flag sentence" marks a sentence you want out; "Download flags" gives lines to
+  append to `verdicts/human.jsonl`.
 
 ## Reports
 
@@ -251,11 +250,9 @@ served as a static site by GitHub Pages. Each view has its own address (`#unit=6
 
 ## Sources and credit
 
-`CREDITS.md` has the full attribution for every source, with links and licences. The same
-credits are shown to learners: a footer on every page, a "Sources and licences" page, and
-the corpus and sentence id beside each sentence. If you add or change a source, update
-`CREDITS.md` and the credits section in `docs/index.html` together. On the Kelly list, see
-`raw/README.md`.
+`CREDITS.md` has the full attribution, with links and licences. The interface shows the
+same credits. If you add or change a source, update `CREDITS.md` and the credits section
+in `docs/index.html` together. On the Kelly list, see `raw/README.md`.
 
 | What | Source | Licence |
 |---|---|---|
@@ -276,8 +273,6 @@ English translations are made in step 4 with an AI model and are not part of the
   reject all of these.
 - A chapter's theme shows in a good half of its sentences, not in all: every unit must also
   practise its 28 new words, and many of those are not theme words.
-- Within a chapter the themed words tend to come in the first units and general words
-  after them, because the planner optimises for usable sentences.
 - Words above B1 are never taught, so about half of the pool is unused.
 - A theme word waits for its chapter. *Bröd* and *mjölk* therefore come at unit 41,
   although they are beginner words. Lower `later_theme_weight` towards 1.0 to loosen this.

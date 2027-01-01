@@ -338,3 +338,86 @@
 {"id": "r1:749027e2f-7493cd383", "verdict": "ok", "en": ["He gave her a venomous look.", "He gave her a poisonous look."]}
 {"id": "r1:4b75dff9c-4b73c0880", "verdict": "reject", "reason": "needs context: unclear which 'våningen' (flat or floor) and what 'skulle' refers to"}
 {"id": "8s:7e7913e", "verdict": "ok", "en": ["They are tracks of large dinosaurs.", "These are tracks of big dinosaurs.", "They are traces of large dinosaurs."]}
+{"id": "r1:353bd6c9f-35310b989", "verdict": "ok", "en": ["They gave her one of their suitcases."]}
+{"id": "8s:0aea665", "verdict": "ok", "en": ["The hospitals and the health centres also need to work faster.", "The hospitals and the health centers also need to work faster.", "The hospitals and the health centres need to work faster too."]}
+{"id": "8s:c457998", "verdict": "ok", "en": ["All health centres and hospitals should be good.", "All health centers and hospitals should be good.", "All health centres and hospitals are to be good."]}
+{"id": "8s:c4eb7f5", "verdict": "ok", "en": ["More people are going to work at hospitals and health centres.", "More people will work at hospitals and health centers.", "More people are to work in hospitals and health centres."]}
+{"id": "8s:f0f7a63", "verdict": "reject", "reason": "needs context: 'this fly' refers to an unseen picture or news item"}
+{"id": "8s:8864995", "verdict": "reject", "reason": "Swedish not to imitate: singular 'giftigt' with a coordinated subject"}
+{"id": "r1:acbf49d16-acb4868bc", "verdict": "reject", "reason": "needs context: unclear what 'alltihop' and 'det' refer to"}
+{"id": "r1:694b5f261-694df5fc1", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:f359a12", "verdict": "reject", "reason": "specific news person (name also misspelled)"}
+{"id": "8s:3ea2522", "verdict": "reject", "reason": "needs context: unclear which authority and which insects"}
+{"id": "lb:10784e29-105ed982", "verdict": "ok", "en": ["It was in the cage that he belonged.", "It was in the cage he belonged."]}
+{"id": "ct:d07fadd-d071099", "verdict": "ok", "en": ["He greets the guests in the reception.", "He is greeting the guests in the reception.", "He greets the guests at reception."]}
+{"id": "8s:f903062", "verdict": "ok", "en": ["For several days she was in hospital.", "She was in the hospital for several days."]}
+{"id": "lb:321686ca9-32860a43b", "verdict": "ok", "en": ["The robbers fled from the shop in a car.", "The robbers fled from the store in a car."]}
+{"id": "8s:165137c", "verdict": "ok", "en": ["Getting sun on the body is healthy.", "To get sun on the body is healthy.", "Getting sun on your body is good for you."]}
+{"id": "8s:13f80f5", "verdict": "ok", "en": ["She is the best in the world at slalom.", "She is best in the world in slalom."]}
+{"id": "ct:a284e7e-a265a86", "verdict": "ok", "en": ["He wanted to become an interpreter.", "He wanted to be an interpreter."]}
+{"id": "8s:ccf30f1", "verdict": "ok", "en": ["In the parliament he wants to work for the climate.", "In parliament he wants to work for the climate."]}
+{"id": "lb:32d3b3054-327ce45f8", "verdict": "reject", "reason": "specific news event and person; unclear 'det'"}
+{"id": "8s:4cedd2c", "verdict": "ok", "en": ["In winter many people get sick with the flu.", "In the winter many get ill with influenza."]}
+{"id": "8s:f05687c", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:cb4860564-cb40c6a41", "verdict": "ok", "en": ["Only dogs were in motion, and the birds.", "Only dogs were moving, and the birds."]}
+{"id": "lb:32c4c3e61-32987bd6d", "verdict": "ok", "en": ["The robbers burned the car they fled in.", "The robbers burned up the car that they fled in."]}
+{"id": "r1:4e097953e-4e04a7f0a", "verdict": "reject", "reason": "literary and odd out of context"}
+{"id": "8s:0a0b476", "verdict": "ok", "en": ["Most people ski slalom when there is snow.", "Most people do slalom when there is snow."]}
+{"id": "8s:0a76dc1", "verdict": "reject", "reason": "unclear without context (var/vart the trains go)"}
+{"id": "lb:32b03a2fc-327e939a6", "verdict": "ok", "en": ["Yesterday, Thursday, the parliament held its first meeting.", "Yesterday, Thursday, parliament held its first meeting."]}
+{"id": "lb:b1ce445ca-b1f7a156d", "verdict": "ok", "en": ["What if the dog were to stop him from getting up?", "What if the dog would prevent him from getting up?", "What if the dog stopped him from standing up?"]}
+{"id": "ct:2cd01785-2c724a3f", "verdict": "ok", "en": ["We will meet in the reception.", "We are meeting in the reception.", "We will meet at reception."]}
+{"id": "r1:28934620c-28948ac74", "verdict": "ok", "en": ["Two minutes later the train started to move.", "Two minutes later the train started moving.", "Two minutes later the train set itself in motion."]}
+{"id": "r1:cb4ef5755-cb498d1bf", "verdict": "ok", "en": ["That whole summer John had prepared himself.", "All that summer John had been preparing himself.", "That whole summer John had prepared."]}
+{"id": "8s:0a5dd51", "verdict": "ok", "en": ["Now it is possible to ski slalom on grass.", "Now you can ski slalom on grass."]}
+{"id": "lb:32fb379d0-32a3dcd01", "verdict": "reject", "reason": "specific news event; political conflict"}
+{"id": "8s:f93bccf", "verdict": "ok", "en": ["In winter the flu is a common illness.", "In the winter influenza is a common disease."]}
+{"id": "8s:7ebcef6", "verdict": "ok", "en": ["Greta Thunberg fights to save the climate.", "Greta Thunberg is fighting to save the climate."]}
+{"id": "8s:7bd3a21", "verdict": "ok", "en": ["A group of wild elephants is wandering in China.", "A group of wild elephants wanders in China.", "A group of wild elephants is walking in China."]}
+{"id": "lb:2a07b392-2a83105d", "verdict": "ok", "en": ["She has a book about dinosaurs in her lap.", "She has a book about dinosaurs on her lap."]}
+{"id": "8s:47fae3f", "verdict": "ok", "en": ["The hens came from a farm in Halland."]}
+{"id": "8s:bea32e0", "verdict": "ok", "en": ["The Pope has been in hospital since February.", "The Pope has been in the hospital since February."]}
+{"id": "lb:8ad86785b-8a20e8899", "verdict": "ok", "en": ["In the house there is staff around the clock.", "There is staff in the house around the clock.", "There are staff in the house day and night."]}
+{"id": "8s:8865a46", "verdict": "ok", "en": ["The robbers then left from there in a car.", "The robbers then went away from there in a car."]}
+{"id": "ct:29227ac-29568b6", "verdict": "ok", "en": ["It is so important, after all, to keep the body in shape.", "It is so important to keep your body in shape, you know.", "It is so important to keep the body in shape."]}
+{"id": "lb:325c07976-324ed5645", "verdict": "ok", "en": ["Last Saturday it was time for slalom.", "On Saturday it was time for slalom."]}
+{"id": "lb:32fd1f42e-321b4508f", "verdict": "ok", "en": ["There will soon be an election to the parliament in Pakistan.", "There will soon be elections to the parliament in Pakistan."]}
+{"id": "8s:06a624b", "verdict": "ok", "en": ["The flu is usually a common illness in winter.", "Influenza is usually a common disease in the winter."]}
+{"id": "8s:dbb22d8", "verdict": "ok", "en": ["The organisation Greenpeace fights for the climate and the environment.", "The organization Greenpeace is fighting for the climate and the environment."]}
+{"id": "lb:32522cb61-32f3a9b22", "verdict": "reject", "reason": "specific news event; violent conflict"}
+{"id": "8s:f036f29", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "r1:7dce80a73-7dcf0c4b0", "verdict": "ok", "en": ["We stayed there for five days.", "We stayed there for five days and nights."]}
+{"id": "r1:cb4aeb7d9-cb44b71f6", "verdict": "ok", "en": ["The train immediately started to move.", "The train started moving at once.", "The train immediately set itself in motion."]}
+{"id": "8s:88ab9cb", "verdict": "ok", "en": ["When the robbers left the shop, the police officers were there.", "When the robbers left the store, the police were there."]}
+{"id": "r1:01d371330-01d0df1f0", "verdict": "ok", "en": ["The clothes hung on his body, he looked down at the ground.", "The clothes hung on the body, he looked down at the ground."]}
+{"id": "lb:3257af819-325ee3a1a", "verdict": "ok", "en": ["The Swedish men also skied well in the slalom.", "The Swedish men also did well in slalom."]}
+{"id": "r1:4e05a2a2a-4e0ee32f8", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "8s:47029bb", "verdict": "ok", "en": ["He can govern the country without having to ask the parliament's politicians.", "He can rule the country without needing to ask the politicians of the parliament."]}
+{"id": "r1:2894984fc-28909ab42", "verdict": "ok", "en": ["Nothing can stop one from thinking.", "Nothing can prevent you from thinking.", "Nothing can stop you from thinking."]}
+{"id": "lb:322fbaf00-32611ca08", "verdict": "ok", "en": ["The flu comes every winter.", "Influenza comes every winter."]}
+{"id": "lb:10373f7d-1058b7c7", "verdict": "ok", "en": ["The ball went back and forth and they fought in the heat.", "The ball flew back and forth and they struggled in the heat."]}
+{"id": "lb:2a38343b-2aed164f", "verdict": "ok", "en": ["Alva puts Pricken down in the cage.", "Alva is putting Pricken down in the cage."]}
+{"id": "lb:2a5f22dc-2a0469d5", "verdict": "ok", "en": ["Love puts Hoppsan back in the cage with the young ones.", "Love is putting Hoppsan back in the cage with the babies."]}
+{"id": "8s:7edd54f", "verdict": "ok", "en": ["The sign said Skolstrejk för klimatet.", "On the sign it said Skolstrejk för klimatet.", "The sign said School Strike for the Climate."]}
+{"id": "r1:ebc72e40c-ebc127b9f", "verdict": "ok", "en": ["Everything was in motion, even the mountains.", "Everything was moving, even the mountains."]}
+{"id": "r1:f781ca6e-f78a16b7", "verdict": "ok", "en": ["The light in the windows did not reach out to him.", "The light in the windows did not reach him."]}
+{"id": "r1:0777e2669-0778b8bc5", "verdict": "ok", "en": ["I am starting to reach the limit now.", "I am beginning to reach the limit now."]}
+{"id": "8s:be52c02", "verdict": "ok", "en": ["Nobody knew where the robber had gone.", "No one knew where the robber had gone."]}
+{"id": "lb:32079fd9a-32b7389ff", "verdict": "ok", "en": ["Some have not bothered to get new cages.", "Some people have not bothered to get new cages."]}
+{"id": "8s:bea5764", "verdict": "ok", "en": ["The robbers were able to drive on in their car.", "The robbers could drive on in their car."]}
+{"id": "8s:cc015ea", "verdict": "ok", "en": ["The company Anticimex stops rats in all of Sweden.", "The company Anticimex stops rats all over Sweden."]}
+{"id": "8s:cc0ede3", "verdict": "ok", "en": ["The robbers then fled in a white car.", "Then the robbers fled in a white car."]}
+{"id": "lb:32f503651-324552b3c", "verdict": "ok", "en": ["The robbers then fled by car.", "Then the robbers fled by car.", "The robbers then fled in a car."]}
+{"id": "lb:b1de7d13a-b16799b20", "verdict": "ok", "en": ["I blush all over my body and can hardly breathe.", "I blush over my whole body and can barely get air."]}
+{"id": "lb:100f4ef3-100a9c2f", "verdict": "reject", "reason": "needs context (unclear 'den'; sports report)"}
+{"id": "r1:ed664fd7d-ed61cc96f", "verdict": "ok", "en": ["The car started to move.", "The car started moving.", "The car set itself in motion."]}
+{"id": "r1:22cbe1240-22c1f8ce5", "verdict": "reject", "reason": "contains foreign words; needs context"}
+{"id": "r1:4b75fb4c0-4b7f55ed6", "verdict": "ok", "en": ["By this time they had reached the corner.", "By now they had reached the corner."]}
+{"id": "lb:32558fe05-32f438297", "verdict": "ok", "en": ["A man rushed into the shop and tried to stop the robbers.", "A man rushed into the store and tried to stop the robbers."]}
+{"id": "8s:06d203a", "verdict": "reject", "reason": "needs context (which opponents, which country)"}
+{"id": "r1:56ccab9ce-56c755732", "verdict": "reject", "reason": "literary ellipsis without subject; not something to imitate"}
+{"id": "r1:67255e721-672944b2e", "verdict": "ok", "en": ["It was a rat."]}
+{"id": "r1:8d9fee59a-8d9738fcf", "verdict": "reject", "reason": "needs context (unclear 'det')"}
+{"id": "8s:0a4e721", "verdict": "ok", "en": ["The butterfly lives for about ten days.", "The butterfly lives for approximately ten days."]}
+{"id": "r1:a096d3dbf-a090342d9", "verdict": "reject", "reason": "needs context (unknown place, unclear addressee)"}
+{"id": "8s:0abab4f", "verdict": "ok", "en": ["This year the programme is about insects.", "This year the program is about insects."]}

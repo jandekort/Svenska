@@ -345,3 +345,104 @@
 {"id": "r1:0e94c6658-0e9d4dd0c", "verdict": "ok", "en": ["The test was positive.", "The sample was positive."]}
 {"id": "8s:96903b3", "verdict": "ok", "en": ["Sweden will also help Ukraine with energy.", "Sweden is also going to help Ukraine with energy."]}
 {"id": "r1:289f0a7b9-2896c721e", "verdict": "ok", "en": ["Let us stick to the facts, as you say.", "Let us keep to the facts, as you say."]}
+{"id": "8s:c4188fb", "verdict": "ok", "en": ["On Monday Princess Estelle starts daycare.", "On Monday Princess Estelle is starting daycare.", "On Monday Princess Estelle starts preschool."]}
+{"id": "8s:c4824e3", "verdict": "reject", "reason": "needs context: which thieves and what illegal hunt"}
+{"id": "ct:fa6c4512-fa34e74f", "verdict": "ok", "en": ["It is my opinion that we cannot help you."]}
+{"id": "8s:f3227cd", "verdict": "ok", "en": ["All princes and princesses were at the party.", "All the princes and princesses were at the party."]}
+{"id": "8s:f3ffb33", "verdict": "ok", "en": ["The thieves often work together two and two.", "The thieves often work together in pairs.", "The thieves often work together two by two."]}
+{"id": "8s:f9596ec", "verdict": "ok", "en": ["She says that thieves often work together."]}
+{"id": "8s:f9c8939", "verdict": "ok", "en": ["The police officers have not yet caught the thieves.", "The police officers have not caught the thieves yet."]}
+{"id": "r1:149679b52-1491a0b2f", "verdict": "ok", "en": ["So it is a fact.", "It is thus a fact.", "So that is a fact."]}
+{"id": "8s:f9e1389", "verdict": "ok", "en": ["He had big injuries to his brain.", "He had major injuries to his brain.", "He had severe damage to his brain."]}
+{"id": "lb:322977dd1-3223e07fe", "verdict": "reject", "reason": "specific organisation and news event a learner cannot place"}
+{"id": "8s:03074a9", "verdict": "ok", "en": ["Those who used a mobile phone often had more alert brains.", "Those who used a cell phone often had more alert brains."]}
+{"id": "8s:0360133", "verdict": "ok", "en": ["The little word hej has a strong power.", "The small word hej has a strong power.", "The little word hi has a strong power."]}
+{"id": "r1:375311460-37517049a", "verdict": "reject", "reason": "fragment with colloquial spelling (säja)"}
+{"id": "lb:32f6d8373-32a91cafd", "verdict": "ok", "en": ["The police are looking for the thieves but have not found them yet.", "The police are looking for the thieves but have not yet found them."]}
+{"id": "8s:03dba14", "verdict": "ok", "en": ["The threats can make politicians change their opinions.", "The threats can cause politicians to change their opinions."]}
+{"id": "r1:4e0c6154c-4e00b9402", "verdict": "reject", "reason": "needs context: fragment replying to unseen dialogue"}
+{"id": "lb:b1f3cc268-b1c9bba08", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:4fea4a07d-4fe81918f", "verdict": "ok", "en": ["Johan felt how the strength returned.", "Johan felt the strength return.", "Johan felt the strength returning."]}
+{"id": "lb:10a0f8a7-10dc6f57", "verdict": "ok", "en": ["The thief was going to be caught.", "The thief would be caught.", "The thief was to be caught."]}
+{"id": "8s:0a1377e", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:5e3a18e9f-5e3ddfe8d", "verdict": "reject", "reason": "literary language not to imitate: omitted 'hade', 'farit ifrån'"}
+{"id": "r1:672e32013-672ed5d6a", "verdict": "reject", "reason": "needs context: meaning unclear on its own"}
+{"id": "8s:0a5c186", "verdict": "reject", "reason": "needs context: unclear 'deras'"}
+{"id": "r1:6e5c827f1-6e5ab8d7c", "verdict": "ok", "en": ["Her brain felt completely empty.", "Her brain felt totally empty."]}
+{"id": "lb:32ebccb7c-32b654c1a", "verdict": "ok", "en": ["There are many different opinions about grades.", "There are many different opinions on grades."]}
+{"id": "r1:45731482-4572e2dc", "verdict": "ok", "en": ["An idea was slowly born in my brain.", "An idea slowly came into being in my brain."]}
+{"id": "8s:0a262f1", "verdict": "reject", "reason": "needs context: 'då', 'landet' unclear"}
+{"id": "8s:467241c", "verdict": "reject", "reason": "specific news event, person or organisation: product name"}
+{"id": "ct:a267a7f-a2a198b", "verdict": "ok", "en": ["Last night he quarrelled with Linda.", "Yesterday evening he argued with Linda."]}
+{"id": "r1:ab8f84c4-ab88c4d2", "verdict": "ok", "en": ["Professor Bigot's questions were almost always unexpected."]}
+{"id": "8s:06612cb", "verdict": "ok", "en": ["Sweden's king and queen will be in the city hall.", "The king and queen of Sweden are going to be in the town hall."]}
+{"id": "r1:672367d99-6724cf60c", "verdict": "ok", "en": ["A stinging light pricked my eyes.", "A stinging light stabbed me in the eyes."]}
+{"id": "lb:32af7e695-32d7f6ee7", "verdict": "ok", "en": ["It is very crowded in the prisons in Sweden.", "The prisons in Sweden are very crowded."]}
+{"id": "r1:8da4ca349-8da7d1745", "verdict": "reject", "reason": "'Kalas' is a name here, misleading for the new word kalas"}
+{"id": "ct:4cf28787-4c75d4e5", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:a249f02-a286be4", "verdict": "ok", "en": ["Now I am taking a course in English.", "Now I am attending an English course."]}
+{"id": "8s:47f81e4", "verdict": "ok", "en": ["This summer Saab will make more cars.", "This summer Saab is going to manufacture more cars."]}
+{"id": "8s:0328e7c", "verdict": "ok", "en": ["In August people often have new energy."]}
+{"id": "lb:8a4c18cc7-8a3d4e4c8", "verdict": "ok", "en": ["The UN wants to fight against poverty in the world.", "The UN wants to fight poverty in the world."]}
+{"id": "ct:1a4199e5-1a88aab0", "verdict": "ok", "en": ["Today he is going to Moderna museet.", "Today he is going to the Museum of Modern Art."]}
+{"id": "lb:3254d8225-32f436035", "verdict": "reject", "reason": "specific news event, person or organisation: unclear which statue"}
+{"id": "lb:32697c654-3294a9143", "verdict": "reject", "reason": "unsuitable content and specific news event: murder"}
+{"id": "r1:fbc13bf04-fbc9afe6c", "verdict": "ok", "en": ["Only twice was he surprised by unexpected answers.", "He was surprised by unexpected answers only twice."]}
+{"id": "8s:7e1b869", "verdict": "ok", "en": ["The city hall has three crowns at the very top of the tower.", "The town hall has three crowns at the top of the tower."]}
+{"id": "lb:b1095c97a-b15bfd42f", "verdict": "ok", "en": ["Does it still sting in your heart?", "Does your heart still ache?"]}
+{"id": "8s:13a0137", "verdict": "ok", "en": ["It is crowded in the prisons in Sweden.", "The prisons in Sweden are crowded."]}
+{"id": "lb:b1138d930-b160b1e93", "verdict": "reject", "reason": "colloquial spelling (ja) and unsuitable content"}
+{"id": "lb:8a59df322-8a2ab7c01", "verdict": "ok", "en": ["Managers should get training in handling stress.", "Managers ought to get training in dealing with stress."]}
+{"id": "r1:8daa7c95a-8da44f489", "verdict": "reject", "reason": "'Kalas' is a name here, misleading; omitted auxiliary"}
+{"id": "r1:9a7e5cdd7-9a7fd2125", "verdict": "reject", "reason": "needs context: unclear 'henne'"}
+{"id": "lb:b13fd4380-b13dd57f5", "verdict": "ok", "en": ["At the same moment Staffan's car swings up in front of the stable.", "At the same moment Staffan's car turns up in front of the stable."]}
+{"id": "ct:a238d8d-a25c358", "verdict": "ok", "en": ["He is at a conference in Stockholm."]}
+{"id": "8s:be13331", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:a0e9e5686-a0e39f6f9", "verdict": "ok", "en": ["What can a foreign minister do without the rest of the government?"]}
+{"id": "r1:4e0492eb1-4e0bc5121", "verdict": "ok", "en": ["The question comes hard and unexpectedly."]}
+{"id": "8s:be860e7", "verdict": "reject", "reason": "Swedish error (missing 'i') and violent news event"}
+{"id": "lb:2a5467be-2a12b734", "verdict": "ok", "en": ["Berra turns as red as a napkin in the face.", "Berra goes red as a napkin in the face."]}
+{"id": "ct:a454239-a4ac00a", "verdict": "ok", "en": ["But I like a little stress anyway.", "Though I like a bit of stress anyway."]}
+{"id": "ct:2cbd4be3-2ca72dc3", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "lb:32b381f67-32ba3e8b1", "verdict": "reject", "reason": "specific news event, person or organisation: unclear which statue"}
+{"id": "lb:325ab03a2-32c68bd6a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:06f66a0", "verdict": "ok", "en": ["There will be no big party in the city hall.", "There will not be a big party in the town hall."]}
+{"id": "r1:0e94fcf5e-0e9df4026", "verdict": "ok", "en": ["My eyes stung although the sleep had left my body.", "My eyes were stinging though sleep had gone out of my body."]}
+{"id": "8s:85ba1b6", "verdict": "ok", "en": ["It is too crowded in Sweden's prisons.", "Sweden's prisons are too crowded."]}
+{"id": "ct:1adacb3d-1a2ff5a1", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "8s:138e85b", "verdict": "ok", "en": ["The disease causes damage in the brain and back.", "The illness causes injuries to the brain and back."]}
+{"id": "r1:a0969e3dc-a095a8e8e", "verdict": "reject", "reason": "needs context: unclear 'där' and 'nätet'"}
+{"id": "r1:4b23a51d9-4b214768a", "verdict": "ok", "en": ["Should she prove it to him?", "Is she going to prove it to him?"]}
+{"id": "ct:1a3c4b03-1a7c606c", "verdict": "ok", "en": ["Which countries in Europe are larger in area than Sweden?", "Which countries in Europe are bigger in area than Sweden?"]}
+{"id": "r1:4b704177a-4b78570c1", "verdict": "ok", "en": ["The words returned unexpectedly.", "The words came back unexpectedly."]}
+{"id": "8s:7e98446", "verdict": "ok", "en": ["The city hall is a well-known building in Sweden.", "The town hall is a famous building in Sweden."]}
+{"id": "lb:b1146adeb-b1d020aeb", "verdict": "ok", "en": ["It stung in the chest.", "There was a sudden sting in the chest."]}
+{"id": "ct:9d12f433-9d20bd57", "verdict": "ok", "en": ["The sweater feels tight.", "The jumper feels tight."]}
+{"id": "r1:8da386331-8da76a47c", "verdict": "ok", "en": ["Should she perhaps take the green skirt after all?", "Should she maybe take the green skirt anyway?"]}
+{"id": "r1:56cf75de9-56c873069", "verdict": "ok", "en": ["Bengta always helped out at all parties.", "Bengta always helped at all the parties."]}
+{"id": "lb:8ab585fdd-8a6dcf484", "verdict": "reject", "reason": "specific news event, person or organisation: SKI"}
+{"id": "ct:4c2fd20f-4c0abd98", "verdict": "reject", "reason": "coursebook exercise question about unseen material"}
+{"id": "r1:cb4d1cad9-cb4adfef3", "verdict": "ok", "en": ["He spoke to her in English.", "He talked to her in English."]}
+{"id": "r1:ebc378d58-ebc01c346", "verdict": "ok", "en": ["Pakti immediately got started with wild energy.", "Pakti at once set to work with wild energy."]}
+{"id": "r1:22cbd40e7-22c91a0f0", "verdict": "ok", "en": ["He surely speaks fluent English.", "He probably speaks fluent English."]}
+{"id": "8s:13b797f", "verdict": "ok", "en": ["In Sweden most people can speak English."]}
+{"id": "ct:a2fcd50-a2a5ca7", "verdict": "ok", "en": ["Ericsson's conference is in Stockholm."]}
+{"id": "8s:7b47ad9", "verdict": "ok", "en": ["In the beginning she spoke English in Sweden.", "At first she spoke English in Sweden."]}
+{"id": "r1:a598c77be-a592f03c6", "verdict": "reject", "reason": "odd content, not a sentence to learn from"}
+{"id": "r1:b9d2f96e1-b9d4574c5", "verdict": "ok", "en": ["I meant that we read Greek tales in English.", "I meant that we read Greek fairy tales in English."]}
+{"id": "8s:7bc08d1", "verdict": "ok", "en": ["The texts for the films are often in English.", "The subtitles of the films are often in English."]}
+{"id": "r1:bb9482565-bb9335f39", "verdict": "reject", "reason": "unsuitable content: violent"}
+{"id": "r1:cb4187542-cb4e97bde", "verdict": "ok", "en": ["He prayed first in English.", "He first prayed in English."]}
+{"id": "r1:cb45d4f82-cb4345bbb", "verdict": "ok", "en": ["That girl has a brain, I will tell you.", "That girl has a brain, let me tell you."]}
+{"id": "lb:106c04f7-10655fd2", "verdict": "ok", "en": ["His English sounds strange.", "His English sounds odd."]}
+{"id": "ct:a2b8952-a277b83", "verdict": "ok", "en": ["Does she study English?", "Is she studying English?"]}
+{"id": "r1:ebc370d46-ebca5362c", "verdict": "ok", "en": ["The blood rushed up into the brain.", "The blood rushed to the brain."]}
+{"id": "lb:10c410ed-1082edf7", "verdict": "reject", "reason": "needs context: 'också mer' unclear"}
+{"id": "r1:ebcdd6ca6-ebcf8ef37", "verdict": "ok", "en": ["The brain had stopped working.", "The brain had stopped functioning."]}
+{"id": "lb:15ba890b-15133ed7", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7eea228", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:857d905", "verdict": "ok", "en": ["He has got a disease in the brain.", "He has got a brain disease."]}
+{"id": "lb:322bc23e8-32b1a5a59", "verdict": "ok", "en": ["Iran needs cheap energy."]}
+{"id": "r1:22c5525eb-22c1d65aa", "verdict": "reject", "reason": "needs context: unclear who 'han' is"}
+{"id": "r1:22cb482d9-22cabf4f4", "verdict": "ok", "en": ["Those words had stuck fast in my brain.", "Those words had lodged themselves in my brain."]}
+{"id": "lb:32b4e039a-32b8aafa1", "verdict": "ok", "en": ["Princess Lilian and her prince often lived in the south of France.", "Princess Lilian and her prince often lived in southern France."]}

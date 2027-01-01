@@ -463,3 +463,140 @@
 {"id": "r1:5025b22f1-502860a93", "verdict": "ok", "en": ["It was a really nice evening.", "It turned out to be a really nice evening.", "It was a very nice evening."]}
 {"id": "r1:8e8281d45-8e8d07992", "verdict": "reject", "reason": "needs context: Mitten is an unexplained name, reads as 'the middle'"}
 {"id": "r1:8e82fa2af-8e80627fc", "verdict": "reject", "reason": "needs context: Mitten is an unexplained name, reads as 'the middle'"}
+{"id": "ct:2c5c3dbb-2c0eaa36", "verdict": "reject", "reason": "exercise instruction to the learner"}
+{"id": "r1:56c8df92d-56c419a4c", "verdict": "ok", "en": ["We also swim every day but are careful of the sun.", "We also bathe every day but watch out for the sun."]}
+{"id": "lb:152f9481-158b5f2e", "verdict": "ok", "en": ["The count looked at Mother, who threw out her hands.", "The count looked at Mother, who spread her hands."]}
+{"id": "lb:b16f3779d-b15892abe", "verdict": "ok", "en": ["Mirran and Myran start to squirm.", "Mirran and Myran are starting to squirm.", "Mirran and Myran begin to fidget."]}
+{"id": "r1:749042da2-749b140be", "verdict": "reject", "reason": "figurative literary sentence, unclear without context"}
+{"id": "r1:7e40a1f79-7e44deed3", "verdict": "ok", "en": ["Relieved, he notes that the money will last a few more days.", "Relieved, he establishes that the money is enough for a few more days."]}
+{"id": "ct:329fd59-3252ddd", "verdict": "reject", "reason": "exercise material, fragment needing context"}
+{"id": "8s:7b65175", "verdict": "ok", "en": ["It is easy to spread lies on the internet."]}
+{"id": "r1:ebcb1dc5e-ebc87d4f1", "verdict": "ok", "en": ["He increased the pace and let his gaze glide around.", "He increased the pace and let his gaze wander around."]}
+{"id": "lb:1540f140-15a0faa3", "verdict": "ok", "en": ["Maria's and Pia's father was called the Count.", "Maria and Pia's father was called the Count."]}
+{"id": "r1:353d0ed1b-35357282e", "verdict": "ok", "en": ["He turned down the radio.", "He turned the radio down."]}
+{"id": "8s:0635dde", "verdict": "ok", "en": ["Several celebrities have been hosts of the programme over the years.", "Several celebrities have been presenters of the programme through the years."]}
+{"id": "ct:f008d2dd-f0f5d0ed", "verdict": "ok", "en": ["Now he is standing in front of the mirror tying his tie.", "Now he stands in front of the mirror and ties his tie."]}
+{"id": "ct:f040df31-f0b9bd40", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:9d718748-9db029e4", "verdict": "ok", "en": ["One thing he can establish, however.", "However, he can establish one thing.", "He can note one thing, however."]}
+{"id": "ct:9d150c5c-9d0185c3", "verdict": "reject", "reason": "needs context: unclear 'här', instruction-like"}
+{"id": "8s:db3b457", "verdict": "reject", "reason": "specific news event, unclear 'han' and 'länderna'"}
+{"id": "ct:f0cc75bc-f00292f1", "verdict": "ok", "en": ["Are you interested in literature?"]}
+{"id": "r1:a09d3a902-a09d096f4", "verdict": "ok", "en": ["The food and the drink were better at our place.", "The food and drink were better at our place."]}
+{"id": "lb:15517434-152ef145", "verdict": "ok", "en": ["The count walked back and forth with his hands behind his back.", "The count walked to and fro with his hands behind his back."]}
+{"id": "r1:2dfd12843-2df941baa", "verdict": "ok", "en": ["Dane squirmed irritably but did not answer.", "Dane fidgeted irritably but did not reply."]}
+{"id": "8s:cc66e05", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:dd0fd6925-dd07e2fa5", "verdict": "ok", "en": ["The idea was not that she should read but analyse.", "She was not supposed to read but to analyse."]}
+{"id": "8s:060719c", "verdict": "ok", "en": ["There are unusually many lies on the internet right now.", "There are an unusual number of lies on the internet right now."]}
+{"id": "8s:c47963a", "verdict": "ok", "en": ["The government pays money to companies that employ people.", "The government pays money to companies that hire people."]}
+{"id": "r1:139ac9248-1393d49d4", "verdict": "ok", "en": ["How would one be able to slow the pace then?", "How could you slow down then?"]}
+{"id": "r1:d393781e3-d39b0cb37", "verdict": "ok", "en": ["She would be able to study English literature.", "She could study English literature."]}
+{"id": "r1:7067686df-706722429", "verdict": "reject", "reason": "needs context: unclear 'det', idiomatic"}
+{"id": "r1:a0ec7f758-a0e3dbee2", "verdict": "ok", "en": ["I am careful not to touch them.", "I take care not to touch them."]}
+{"id": "lb:15415f86-158eb205", "verdict": "ok", "en": ["The count had immediately gone with them.", "The count had gone with them at once."]}
+{"id": "r1:61f57c240-61fc2b808", "verdict": "reject", "reason": "needs context, unclear meaning"}
+{"id": "r1:3754fb64c-3751ddc4b", "verdict": "reject", "reason": "needs context: unclear what is tied together"}
+{"id": "8s:f0025c5", "verdict": "ok", "en": ["More and more young girls are subjected to violence.", "More and more young girls are exposed to violence."]}
+{"id": "r1:7e6c53063-7e6c1292c", "verdict": "ok", "en": ["She was deeply depressed without yet being able to analyse the causes.", "She was deeply depressed without yet being able to analyse the reasons."]}
+{"id": "8s:3e4fdc6", "verdict": "ok", "en": ["Bolivia sells oil, gas and metal to other countries.", "Bolivia sells both oil, gas and metal to other countries."]}
+{"id": "8s:167d3f0", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:c4d3ab3", "verdict": "ok", "en": ["Companies that employ young people will get lower tax.", "Companies that hire young people are going to get lower taxes."]}
+{"id": "r1:3532677ec-353462d5f", "verdict": "ok", "en": ["Keep your own pace and stick to it.", "Keep to your own pace and hold on to it."]}
+{"id": "r1:d393cb97e-d3934d5fb", "verdict": "ok", "en": ["Dan had a much broader taste when it came to literature.", "Dan had a much wider taste when it came to literature."]}
+{"id": "r1:0e940ce15-0e967cc6b", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:4b278616e-4b22a1c85", "verdict": "ok", "en": ["He became afraid that he had been discovered.", "He got scared that he had been discovered."]}
+{"id": "r1:7c35ff3b-7c3ee662", "verdict": "reject", "reason": "needs context: fragment of a conversation"}
+{"id": "r1:9a75977ed-9a7a48ebc", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "8s:061857c", "verdict": "ok", "en": ["Britney Spears has earned hundreds of millions of kronor from the music.", "Britney Spears has made hundreds of millions of kronor from her music."]}
+{"id": "8s:8594b39", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:8815dbc", "verdict": "ok", "en": ["The upper secondary schools fight hard to get pupils for their programmes.", "The upper secondary schools are fighting hard to get students for their programmes."]}
+{"id": "8s:0626d07", "verdict": "reject", "reason": "needs context: unclear 'de' and 'då'"}
+{"id": "8s:dbd2fb9", "verdict": "reject", "reason": "needs context: unclear 'han', ambiguous 'stänga igen'"}
+{"id": "8s:f3bea82", "verdict": "ok", "en": ["Companies that employ young people do not get higher tax.", "Companies that hire young people will not get higher taxes."]}
+{"id": "8s:03ad155", "verdict": "ok", "en": ["When the purchase is complete, they will start to employ staff.", "When the purchase is done, they are going to start hiring staff."]}
+{"id": "r1:acbf47d8c-acb3cd03a", "verdict": "ok", "en": ["It happens to be a fact.", "That happens to be a fact."]}
+{"id": "ct:faa2bc28-fae5677b", "verdict": "ok", "en": ["I can also ask whether they need to employ someone.", "I can of course also ask if they need to hire anyone."]}
+{"id": "8s:1647e93", "verdict": "ok", "en": ["More and more politicians are subjected to threats and violence.", "More and more politicians are exposed to threats and violence."]}
+{"id": "8s:169ea40", "verdict": "ok", "en": ["Swedish farmers are often subjected to hatred and threats.", "Swedish farmers are often exposed to hate and threats."]}
+{"id": "8s:478a4de", "verdict": "ok", "en": ["A manager at the bank and an employee are suspected.", "A boss at the bank and an employee are suspects."]}
+{"id": "r1:4e0b7b3db-4e0bb5492", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:6e5fd1e72-6e5b12ba1", "verdict": "ok", "en": ["Why did things like this happen to her of all people?", "Why did this kind of thing happen to her in particular?"]}
+{"id": "8s:4ce7f4e", "verdict": "reject", "reason": "error in the Swedish: missing 'att'"}
+{"id": "r1:7c3977cc-7c3b73a2", "verdict": "ok", "en": ["The count cannot protest and neither can we.", "The count cannot protest and we cannot either."]}
+{"id": "lb:157a7191-15181bda", "verdict": "ok", "en": ["The count did not have time to say more.", "The count did not manage to say more."]}
+{"id": "8s:7b6b7f2", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "r1:8daa1872b-8da72f3f9", "verdict": "ok", "en": ["Surely nothing had happened to her?", "She had not got into some kind of trouble, had she?"]}
+{"id": "8s:7b9f80d", "verdict": "reject", "reason": "needs context: specific news event, unclear 'han'"}
+{"id": "r1:8e825fe53-8e813c58d", "verdict": "ok", "en": ["He ran into a young and new assistant.", "He came across a young and fresh assistant."]}
+{"id": "8s:853c8b8", "verdict": "ok", "en": ["People have also spread lies about Sweden on the internet."]}
+{"id": "lb:b1cf2d236-b181059ed", "verdict": "ok", "en": ["It is no lie, after all.", "That is no lie, you know."]}
+{"id": "r1:a590d5720-a5912f239", "verdict": "ok", "en": ["Wright has started to skip school, and I am afraid.", "Wright has started playing truant, and I am scared."]}
+{"id": "8s:8862e04", "verdict": "reject", "reason": "unsuitable content: offensive"}
+{"id": "8s:72751e7", "verdict": "ok", "en": ["Now Swedish pupils are going to get better at maths.", "Now Swedish students are going to get better at math.", "Now Swedish pupils will get better at maths."]}
+{"id": "lb:15770881-152655d7", "verdict": "ok", "en": ["At low altitude above me an airplane swept past.", "An airplane swept past at low altitude above me."]}
+{"id": "lb:3282cca80-32c919c29", "verdict": "ok", "en": ["The pupils in the study went to lower secondary school or upper secondary school.", "The students in the survey went to lower secondary school or upper secondary school."]}
+{"id": "8s:039d289", "verdict": "ok", "en": ["The series is about a threat from space."]}
+{"id": "lb:324f91736-3279a4299", "verdict": "ok", "en": ["The Centre Party got more votes than in the last election.", "The Centre Party received more votes than in the previous election."]}
+{"id": "ct:f0bdcdfd-f0606cba", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "8s:88a2b04", "verdict": "ok", "en": ["The Norwegians are going to elect politicians to their parliament, the Storting.", "The Norwegians will choose politicians for their parliament, the Storting."]}
+{"id": "8s:13660ed", "verdict": "ok", "en": ["It is possible to make a lot of money on shares.", "It is possible to earn a lot of money on stocks."]}
+{"id": "8s:0688d3c", "verdict": "reject", "reason": "specific person/organisation a learner cannot place"}
+{"id": "r1:a0e87edce-a0e3a7774", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:107bf49c-103d9714", "verdict": "ok", "en": ["The rooster ate up everything green that came up in the flower beds."]}
+{"id": "lb:32b302c6e-3293f9e31", "verdict": "ok", "en": ["In the school there is both a lower secondary school and an upper secondary school."]}
+{"id": "8s:ccf4bab", "verdict": "ok", "en": ["The independent schools more often have higher grades than the municipalities' schools."]}
+{"id": "r1:ed6fe1efa-ed69a0b2a", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "8s:060d7fe", "verdict": "ok", "en": ["He does research on space at Stockholm University.", "He researches space at Stockholm University."]}
+{"id": "8s:7231647", "verdict": "ok", "en": ["The Centre Party wants to continue making it easier for companies.", "The Centre Party wants to continue to make it easier for companies."]}
+{"id": "ct:f00aef83-f0388df3", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "r1:0e9950d5f-0e9fae227", "verdict": "ok", "en": ["I was cosy and comfortable in my nest.", "I had it nice and comfortable in my nest."]}
+{"id": "lb:8a5632a4d-8aa5f9215", "verdict": "ok", "en": ["Sweden is a cheap country for Norwegians to shop in."]}
+{"id": "8s:7bf0f90", "verdict": "reject", "reason": "specific person/organisation a learner cannot place"}
+{"id": "8s:88a2b7b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:061ba80", "verdict": "ok", "en": ["More and more pupils finish lower secondary school with passing grades.", "More and more students leave lower secondary school with passing grades."]}
+{"id": "r1:00e572ac-00e1fdee", "verdict": "ok", "en": ["No, there is actually nothing to do, poor friend.", "No, there is actually nothing to be done, poor friend."]}
+{"id": "r1:4fed65f85-4fe773ff0", "verdict": "ok", "en": ["Not a single car passed outside the window."]}
+{"id": "lb:2a0f0e5a-2a0e4412", "verdict": "ok", "en": ["Lasse and Felix go up into space.", "Lasse and Felix are going up into space."]}
+{"id": "lb:32e1a9fb1-320c24fff", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:1398138fb-139e6cfde", "verdict": "ok", "en": ["No, we must lead ourselves from now on.", "No, we have to lead ourselves in future."]}
+{"id": "r1:49c887305-49cbe6b6a", "verdict": "ok", "en": ["Lesley sat silent now while the car continued to climb upwards.", "Lesley sat quiet now while the car continued climbing upwards."]}
+{"id": "8s:4c6a6c8", "verdict": "ok", "en": ["He had bought and sold shares in the team."]}
+{"id": "lb:8a1a3d7de-8ae7ed16e", "verdict": "ok", "en": ["Trucks drive the bottles long distances to the shops all over Europe.", "Lorries drive the bottles long distances to the stores all over Europe."]}
+{"id": "r1:035b846fd-0356454d1", "verdict": "ok", "en": ["The rest of the notes will of course have to go up in smoke.", "The rest of the notes must naturally go up in smoke."]}
+{"id": "r1:cb48a182c-cb4cb49e7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e9612406-0e9441adc", "verdict": "ok", "en": ["I think that it works fine between us.", "I think it works well between us."]}
+{"id": "r1:00e971f6-00eea77e", "verdict": "reject", "reason": "unsuitable content, needs context"}
+{"id": "8s:06e4f17", "verdict": "ok", "en": ["The countries in Europe are going to send a rocket into space.", "The countries of Europe will send a rocket to space."]}
+{"id": "8s:7b30ef6", "verdict": "ok", "en": ["The Liberals have previously cooperated with the Centre Party and the government.", "The Liberals have earlier collaborated with the Centre Party and the government."]}
+{"id": "r1:22c7025ff-22c28bb91", "verdict": "ok", "en": ["From then on we did not even talk to each other.", "After that we did not even speak to each other."]}
+{"id": "lb:2a4de155-2ae2b527", "verdict": "ok", "en": ["In that case it will be embarrassing, Love thinks.", "In that case it gets embarrassing, thinks Love."]}
+{"id": "r1:4b7ee318d-4b73570b1", "verdict": "ok", "en": ["Field mice withdrew down into their nests.", "Field mice retreated down into their nests."]}
+{"id": "r1:ed64959be-ed647210f", "verdict": "ok", "en": ["The car began to climb upwards.", "The car started climbing upwards."]}
+{"id": "8s:7237714", "verdict": "ok", "en": ["This year the shares have increased a lot in value.", "This year the stocks have risen a lot in value."]}
+{"id": "8s:dba5f46", "verdict": "ok", "en": ["They said that it was in Italy that the pizza was invented.", "They said that it was in Italy that pizza was invented."]}
+{"id": "8s:72352fd", "verdict": "ok", "en": ["Many have thought that the government should stop religious independent schools.", "Many people have thought that the government should stop religious independent schools."]}
+{"id": "r1:42dfbaea2-42db38bb0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:acb988b9f-acb753ec0", "verdict": "ok", "en": ["She passed the car."]}
+{"id": "lb:322fb3d5e-32bd1fd67", "verdict": "reject", "reason": "specific person/organisation a learner cannot place"}
+{"id": "r1:375410efb-3755cb6a8", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3245f0c19-3275ada30", "verdict": "ok", "en": ["No Norwegians were in the race.", "No Norwegians took part in the race."]}
+{"id": "8s:c4033b0", "verdict": "reject", "reason": "specific person/organisation a learner cannot place"}
+{"id": "r1:cb4c40b44-cb471e5cb", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32d34d679-3237e5a26", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:32ede471a-32776dcbd", "verdict": "ok", "en": ["In recent years the Centre Party and the Social Democrats have cooperated in the government.", "In the last few years the Centre Party and the Social Democrats have collaborated in the government."]}
+{"id": "8s:c45fb06", "verdict": "ok", "en": ["The Centre Party says that they want stricter rules.", "The Centre Party says that they want to have tougher rules."]}
+{"id": "8s:cccdd3f", "verdict": "ok", "en": ["The bank's shares have lost a lot of value during the crisis.", "The bank's stocks have lost much value during the crisis."]}
+{"id": "8s:dbfc7a9", "verdict": "ok", "en": ["SAS's owners are going to buy more shares in the company.", "The owners of SAS will buy more shares in the company."]}
+{"id": "8s:f00f4b5", "verdict": "reject", "reason": "specific person/organisation a learner cannot place"}
+{"id": "8s:f0cd668", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:4fe2318c8-4feb51774", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f92675e", "verdict": "ok", "en": ["Those who save money in shares are worried.", "Those who save money in stocks are worried."]}
+{"id": "8s:f9d5f47", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03f7bca", "verdict": "ok", "en": ["If a company does well, the value of the shares increases.", "If a company is doing well, the value of the shares goes up."]}
+{"id": "lb:b1f11c73a-b174996a2", "verdict": "ok", "en": ["He was afraid that it would be embarrassing.", "He was afraid that it would get embarrassing."]}
+{"id": "8s:0ae4c89", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13ce9d9", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:167c323", "verdict": "ok", "en": ["She cleared three heights on the first jump.", "She cleared three heights on her first jump."]}
+{"id": "8s:16cd36d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:9a7714b70-9a7d4deb1", "verdict": "ok", "en": ["Embarrassing, I said that we would eat there.", "Embarrassing, I said that we were going to eat there."]}
+{"id": "8s:16f754e", "verdict": "ok", "en": ["The experts think that the costs will increase even more.", "The experts believe that the costs are going to increase even more."]}
+{"id": "r1:a0e2ad44e-a0e1cc9da", "verdict": "reject", "reason": "needs context"}

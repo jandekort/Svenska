@@ -331,3 +331,33 @@
 {"id": "ct:1a382dbc-1a1dca09", "verdict": "ok", "en": ["I am looking for Gunilla Berg.", "I am seeking Gunilla Berg."]}
 {"id": "r1:7e42ef51b-7e4ef000d", "verdict": "reject", "reason": "name looks misspelt"}
 {"id": "ct:a2744cf-a2c2f76", "verdict": "ok", "en": ["Everyone who lives here talks to me.", "Everybody who lives here talks to me.", "Everyone who lives here talks with me."]}
+{"id": "ct:a290080-a24d49b", "verdict": "ok", "en": ["Hassan is sitting and thinking about many different things.", "Hassan sits and thinks about many different things.", "Hassan is sitting thinking about many different things."]}
+{"id": "r1:375b20cc2-3759d17d2", "verdict": "reject", "reason": "fragment: relative clause without a main clause, needs context"}
+{"id": "r1:4e0331d94-4e0884e9f", "verdict": "reject", "reason": "fragment: relative clause without a main clause, needs context"}
+{"id": "lb:3267afd8e-320259760", "verdict": "ok", "en": ["Many people in Sweden are without work.", "Many people in Sweden are out of work.", "Many people in Sweden are without a job."]}
+{"id": "r1:8e8651690-8e8aba667", "verdict": "reject", "reason": "needs context: unclear 'det' and 'de'"}
+{"id": "lb:321e36412-32bbbb719", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:32280b7a6-3206e7dfa", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b146cf4b9-b151549d9", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:a4e8e34-a4d21e0", "verdict": "reject", "reason": "needs context: unclear 'det', follow-up to an unseen question"}
+{"id": "ct:2c47f985-2c27acec", "verdict": "ok", "en": ["Are you going to look for a job in Sweden?", "Are you going to look for work in Sweden?", "Will you look for a job in Sweden?"]}
+{"id": "8s:06b3830", "verdict": "ok", "en": ["In the programme, people can give money.", "In the program, people can give money.", "People can give money in the programme."]}
+{"id": "lb:1031a52c-10129726", "verdict": "ok", "en": ["We are only going to go to shops.", "We are just going to go to shops.", "We are just going to go shopping."]}
+{"id": "lb:32ec1cd1e-320643e10", "verdict": "ok", "en": ["For ten days they can wait.", "They can wait for ten days."]}
+{"id": "8s:7ecd2f1", "verdict": "ok", "en": ["Many are off work.", "Many people are off work.", "Many have time off from work."]}
+{"id": "r1:0f952936c-0f9aad4df", "verdict": "ok", "en": ["You can even sell them.", "One can even sell them."]}
+{"id": "r1:706093aba-706af3daf", "verdict": "ok", "en": ["I am here as a doctor."]}
+{"id": "r1:ce28e47ad-ce2db7125", "verdict": "ok", "en": ["We will not get away without money.", "We cannot get away without money.", "We are not getting away without money."]}
+{"id": "lb:32922c0b6-326753421", "verdict": "ok", "en": ["Zlatan is back in the team.", "Zlatan is back on the team."]}
+{"id": "lb:8a1d295b3-8a53206a9", "verdict": "ok", "en": ["What do those who go to school think?", "What do the ones who go to school think?"]}
+{"id": "r1:4e082a37a-4e06b8587", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:9a74abca3-9a75aca18", "verdict": "reject", "reason": "needs context: unclear meaning, question without question mark"}
+{"id": "r1:61f414a31-61fc95d81", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:61f4e6a48-61f837f98", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:3e3048d", "verdict": "ok", "en": ["The boy lives in Stockholm."]}
+{"id": "8s:46fdcf2", "verdict": "ok", "en": ["The family lives in Gothenburg.", "The family lives in Göteborg."]}
+{"id": "r1:fbc2a1ce2-fbce98e64", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:00e35934-00e2a344", "verdict": "ok", "en": ["We are from a good family.", "We are of good family.", "We come from a good family."]}
+{"id": "8s:85f654b", "verdict": "ok", "en": ["The girl lives in the Netherlands."]}
+{"id": "r1:8d990706d-8d947cd5e", "verdict": "reject", "reason": "not to imitate: colloquial dislocation with doubled subject"}
+{"id": "r1:a591fb8ef-a5953c5a1", "verdict": "ok", "en": ["I already understand that girl."]}

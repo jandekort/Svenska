@@ -334,3 +334,48 @@
 {"id": "8s:13aa753", "verdict": "ok", "en": ["Others say that they do not have time.", "Others say they do not have time."]}
 {"id": "r1:74977924c-749e9c379", "verdict": "ok", "en": ["Do you have time for that, then?", "Do you have time for it, then?"]}
 {"id": "8s:85b2e31", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:749d97dee-7494eb3a0", "verdict": "ok", "en": ["We will have to talk tonight.", "We will have to talk this evening.", "We can talk tonight."]}
+{"id": "ct:a45c2fb-a4e9c6e", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "lb:32c24b5ed-320f64710", "verdict": "ok", "en": ["The World Cup starts tomorrow, Friday.", "The World Cup begins tomorrow, Friday.", "The World Championship starts tomorrow, Friday."]}
+{"id": "8s:162f1cc", "verdict": "ok", "en": ["Today Catalonia is a part of Spain.", "Today Catalonia is part of Spain.", "Catalonia is a part of Spain today."]}
+{"id": "ct:1a2a0b3c-1a6a4434", "verdict": "ok", "en": ["Do you have a lot to do today?", "Do you have much to do today?"]}
+{"id": "r1:c4d2a34eb-c4d1dfcc7", "verdict": "ok", "en": ["Tomorrow I have to come here again.", "Tomorrow I get to come here again.", "I have to come here again tomorrow."]}
+{"id": "r1:d276cbf7a-d27a7543c", "verdict": "ok", "en": ["Are you feeling well?", "Are you well?", "Do you feel well?"]}
+{"id": "r1:7dc11fc4a-7dcb6454c", "verdict": "reject", "reason": "colloquial spelling: sånt"}
+{"id": "8s:be49c0c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:9d6a07e7-9de769a3", "verdict": "ok", "en": ["Are you coming tonight?", "Are you coming this evening?"]}
+{"id": "r1:149c69cc8-1499108b7", "verdict": "ok", "en": ["Yes, I understand."]}
+{"id": "8s:db80611", "verdict": "ok", "en": ["Tomorrow they will drive again.", "Tomorrow they are going to drive again.", "They will drive again tomorrow."]}
+{"id": "r1:749e3146d-749718d3c", "verdict": "ok", "en": ["We will have to talk about it tomorrow!", "We will have to speak about it tomorrow!", "We can talk about it tomorrow!"]}
+{"id": "r1:0f91847a3-0f9cebdf3", "verdict": "ok", "en": ["I feel it.", "I can feel it."]}
+{"id": "ct:fa2943a9-faedcd62", "verdict": "ok", "en": ["It is Friday."]}
+{"id": "lb:2a0b0957-2a5da029", "verdict": "ok", "en": ["No, Felix understands nothing.", "No, Felix does not understand anything."]}
+{"id": "r1:7497207ee-7498496b5", "verdict": "ok", "en": ["Will you be happy?", "Do you get happy?", "Are you getting happy?"]}
+{"id": "r1:3536540dc-353653a24", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:ac51b8b0-ac59922a", "verdict": "reject", "reason": "needs context: literary inverted word order, not to imitate"}
+{"id": "r1:0e9fdad2f-0e925ee03", "verdict": "reject", "reason": "needs context: 'så dålig' ambiguous (ill/bad)"}
+{"id": "r1:0e9a8a095-0e9a47802", "verdict": "ok", "en": ["Are you doing well?", "Are you well?", "Are you all right?"]}
+{"id": "r1:0e9b5755f-0e9f1cc4c", "verdict": "ok", "en": ["It does not matter, does it?", "That does not matter, does it?"]}
+{"id": "r1:4e004f9bb-4e0916685", "verdict": "ok", "en": ["They talk to each other.", "They are talking to each other.", "They talk with each other.", "They are talking with each other."]}
+{"id": "lb:2ae2732e-2af2f06d", "verdict": "ok", "en": ["Tomorrow Edvin starts school.", "Edvin starts school tomorrow.", "Tomorrow Edvin begins school."]}
+{"id": "ct:2cb3acb4-2c144b7b", "verdict": "ok", "en": ["I am taking the car tonight.", "I will take the car tonight.", "I am taking the car this evening."]}
+{"id": "ct:4c3a5c03-4cd0692e", "verdict": "ok", "en": ["Tomorrow I start school.", "I start school tomorrow.", "Tomorrow I begin school."]}
+{"id": "ct:d083616-d00d51f", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "8s:f96a568", "verdict": "reject", "reason": "needs context: 'den dagen'"}
+{"id": "8s:7e9d82d", "verdict": "ok", "en": ["More people stay at home in Sweden during the holiday.", "More people are staying at home in Sweden during the holiday.", "More people stay home in Sweden during the vacation."]}
+{"id": "lb:b152e52e5-b1c3efce8", "verdict": "ok", "en": ["Shall we say tomorrow?", "Should we say tomorrow?"]}
+{"id": "lb:2a24a31a-2adbccf7", "verdict": "ok", "en": ["Tomorrow is another day."]}
+{"id": "r1:13978c299-13906cf8e", "verdict": "ok", "en": ["He is coming tomorrow.", "He comes tomorrow.", "He will come tomorrow."]}
+{"id": "lb:324e0171c-328709027", "verdict": "ok", "en": ["Today is a good day."]}
+{"id": "lb:3297d4b73-320445cf7", "verdict": "ok", "en": ["Today the Pride festival starts in Stockholm.", "Today the Pride festival begins in Stockholm.", "The Pride festival starts in Stockholm today."]}
+{"id": "ct:a26e33b-a2b52cd", "verdict": "ok", "en": ["Today he is coming.", "He is coming today.", "Today he comes."]}
+{"id": "8s:db3c829", "verdict": "ok", "en": ["Today the Nobel Week starts.", "Today the Nobel Week begins.", "The Nobel Week starts today."]}
+{"id": "ct:fa7f74bf-fa8601b6", "verdict": "ok", "en": ["Is Frida coming tomorrow?", "Will Frida come tomorrow?"]}
+{"id": "lb:b1afd85e1-b1768e6ea", "verdict": "ok", "en": ["May I come back tomorrow?", "Can I come back tomorrow?"]}
+{"id": "r1:4e06905c1-4e08e0a44", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "lb:2a7cf00a-2ac7810f", "verdict": "ok", "en": ["Today she is not allowed to come out.", "Today she may not come out.", "She is not allowed to come out today."]}
+{"id": "lb:b167bd67a-b191d105f", "verdict": "ok", "en": ["Do you want to do it again tomorrow?", "Do you want to redo it tomorrow?"]}
+{"id": "8s:0ae5190", "verdict": "reject", "reason": "needs context: sports news fragment"}
+{"id": "ct:a238344-a2d6c88", "verdict": "ok", "en": ["What is he doing today?", "What does he do today?"]}
+{"id": "r1:749f5f5ae-749ae0768", "verdict": "ok", "en": ["Are you planning to go tomorrow?", "Do you intend to go tomorrow?", "Are you planning to leave tomorrow?"]}
+{"id": "lb:10e0505c-106d2a3d", "verdict": "reject", "reason": "fragment: no subject"}

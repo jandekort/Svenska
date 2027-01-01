@@ -366,3 +366,119 @@
 {"id": "r1:8e8a282eb-8e8c70d11", "verdict": "reject", "reason": "fragment"}
 {"id": "r1:acb5ac1f9-acba424d7", "verdict": "ok", "en": ["He kissed his daughter on the forehead."]}
 {"id": "r1:ae80e049e-ae8a62675", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:749df8aa6-749dc89ba", "verdict": "ok", "en": ["She regarded the home as a hotel.", "She regarded home as a hotel."]}
+{"id": "r1:0f999ebfb-0f9ae0c13", "verdict": "ok", "en": ["We were not annoyed by her.", "We did not get annoyed with her.", "We were not irritated by her."]}
+{"id": "r1:8397f9230-83908b80f", "verdict": "ok", "en": ["At that time I regarded myself as a democrat.", "At that time I considered myself a democrat."]}
+{"id": "lb:b1e5cefa6-b1e557e66", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:077be513a-077e31846", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:694388b1a-69475d530", "verdict": "ok", "en": ["Mostly he looked after the stable all alone.", "Mostly he took care of the stable completely alone."]}
+{"id": "r1:139466b1f-139dea28c", "verdict": "ok", "en": ["The juice was red and cold.", "The squash was red and cold."]}
+{"id": "r1:d27d942ff-d27179bb2", "verdict": "ok", "en": ["I was a stupid little secretary.", "I was a silly little secretary."]}
+{"id": "lb:b15447d5f-b183d30f0", "verdict": "ok", "en": ["No, he shook off the thought.", "No, he shook the thought off."]}
+{"id": "r1:8e87bffa8-8e8876fdb", "verdict": "ok", "en": ["He then never spoke about the incident.", "He never talked about the event after that."]}
+{"id": "r1:35394a1ea-353bec583", "verdict": "ok", "en": ["That side of the matter would annoy him.", "That side of the matter would irritate him."]}
+{"id": "r1:6948dd610-6945386a9", "verdict": "ok", "en": ["I continued with the horse to the stable.", "I went on with the horse to the stable."]}
+{"id": "r1:ed6187c66-ed672a268", "verdict": "ok", "en": ["He turned to his secretary."]}
+{"id": "r1:a0e8f9e17-a0e5f7515", "verdict": "ok", "en": ["It is impossible to paint here!"]}
+{"id": "r1:61f295c73-61fb39f06", "verdict": "reject", "reason": "needs context; dated 'litet' for 'lite'"}
+{"id": "lb:b1852ebc5-b14e78b90", "verdict": "ok", "en": ["Felix suddenly turned around and observed the beach carefully.", "Felix suddenly turned around and looked at the beach carefully."]}
+{"id": "8s:4c1585c", "verdict": "ok", "en": ["The Taliban are at war with the country's government.", "The Taliban are fighting against the country's government."]}
+{"id": "8s:7286bb1", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:8894a79", "verdict": "ok", "en": ["Roads and houses have been destroyed by the water."]}
+{"id": "8s:88b463f", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:9682fa5", "verdict": "ok", "en": ["There is a crisis for the climate on Earth.", "It is a crisis for the climate on Earth."]}
+{"id": "8s:96f8173", "verdict": "ok", "en": ["They tell people to seek shelter.", "They are telling people to seek shelter.", "They tell people to take shelter."]}
+{"id": "8s:a4cd687", "verdict": "ok", "en": ["Probably most of the school has been destroyed.", "Most of the school has probably been destroyed.", "Probably the greater part of the school has been destroyed."]}
+{"id": "8s:be34c68", "verdict": "ok", "en": ["Houses, roads and bridges are destroyed.", "Houses, roads and bridges are being destroyed."]}
+{"id": "8s:be374c2", "verdict": "ok", "en": ["The government and the rebels have governed the country together.", "The government and the rebels have ruled the country together."]}
+{"id": "8s:be97730", "verdict": "ok", "en": ["The rebels and the government have governed the country together.", "The rebels and the government have ruled the country together."]}
+{"id": "8s:c418e21", "verdict": "ok", "en": ["They want the ports to be safe.", "They want the harbours to be safe."]}
+{"id": "8s:c43dfac", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:c448df4", "verdict": "ok", "en": ["People say that they heard three shots."]}
+{"id": "8s:c45fb65", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:c475af9", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:4b75a86e6-4b7403cf5", "verdict": "reject", "reason": "needs context: answer to unseen question"}
+{"id": "r1:7e6cdacda-7e6c17366", "verdict": "ok", "en": ["He looked at her without smiling.", "He regarded her without smiling.", "He observed her without smiling."]}
+{"id": "r1:8da0bb470-8da7dcb92", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:8e82bc053-8e81b0002", "verdict": "ok", "en": ["Kent raised his head and looked at the ceiling.", "Kent raised his head and observed the ceiling.", "Kent raised his head and looked at the roof."]}
+{"id": "lb:329c48bf9-32526cba6", "verdict": "ok", "en": ["They want democracy in the country.", "They want to have democracy in the country."]}
+{"id": "lb:3261712a3-320a81154", "verdict": "reject", "reason": "needs context (similar to what)"}
+{"id": "r1:22c448a8e-22c1b06f5", "verdict": "ok", "en": ["Abe took a couple of steps towards him.", "Abe took a few steps towards him."]}
+{"id": "r1:4e05fef28-4e08b7e78", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a0b9cc3-1afab64b", "verdict": "ok", "en": ["Anders's instructions have come in the wrong order.", "Anders' instructions have arrived in the wrong order."]}
+{"id": "r1:7e447dc37-7e423a158", "verdict": "reject", "reason": "odd names (Getrud, Snus); Snus is a name here, not the noun"}
+{"id": "r1:6948fc159-694649291", "verdict": "ok", "en": ["Lina had not gone to school at all.", "Lina had not been to school at all."]}
+{"id": "lb:8a48e4c0d-8a2ea2780", "verdict": "ok", "en": ["Children go to daycare and to school.", "Children go to day nursery and to school."]}
+{"id": "lb:2a2f8238-2a904ea9", "verdict": "ok", "en": ["Love is sitting in one corner of the sofa.", "Love sits in one corner of the sofa."]}
+{"id": "8s:0a3e069", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c07fe4e-4c5a9c24", "verdict": "ok", "en": ["What did people believe in in olden times in your home country?", "What did people believe in in earlier times in your home country?"]}
+{"id": "r1:ebc79aa59-ebcc260ae", "verdict": "ok", "en": ["Uglik was gone from the world for fourteen hours.", "Uglik was away from the world for fourteen hours."]}
+{"id": "lb:32b76ffe3-324b0e09c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:707182b6f-707dbec1d", "verdict": "reject", "reason": "needs context (vocative, unknown names)"}
+{"id": "r1:7e476f41e-7e4120d60", "verdict": "reject", "reason": "odd names (Getrud, Snus); Snus is a name here, not the noun"}
+{"id": "r1:6942ed0ee-6944091c6", "verdict": "ok", "en": ["From an early age Lina got to go with her parents to church.", "From an early age Lina had to go with her parents to church."]}
+{"id": "8s:0ab22a8", "verdict": "ok", "en": ["People have taken shelter in the subway.", "People have taken shelter in the underground.", "People have taken shelter in the metro."]}
+{"id": "ct:4c5b50bb-4c64c5ee", "verdict": "ok", "en": ["How is it in your home country?", "What is it like in your home country?"]}
+{"id": "8s:0a5bb73", "verdict": "ok", "en": ["Democracy has become worse in the world.", "Democracy has got worse in the world."]}
+{"id": "lb:8ae2904dc-8aa4ec068", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fade500e-fa26b2eb", "verdict": "ok", "en": ["We visited her in her small apartment one afternoon.", "We visited her in her little flat one afternoon."]}
+{"id": "8s:06933e5", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:a0e2cf281-a0e22ebc8", "verdict": "ok", "en": ["My neighbour gets up and walks a few steps forward.", "My neighbour stands up and takes a few steps forward."]}
+{"id": "r1:ae8de70b0-ae8061e3c", "verdict": "ok", "en": ["Felix would never go to the country in March.", "Felix would never travel to the country in March."]}
+{"id": "r1:a0e97f06c-a0ebad30c", "verdict": "ok", "en": ["I feel like jumping off the train.", "I want to jump off the train."]}
+{"id": "r1:7e672fa32-7e6528496", "verdict": "ok", "en": ["Marvella was a photographer and Rafe an artist.", "Marvella was a photographer and Rafe was an artist."]}
+{"id": "r1:7e4ba2d30-7e4e2d9d2", "verdict": "ok", "en": ["Getrud listens up towards the second floor."]}
+{"id": "lb:b1c088274-b15aa0bfb", "verdict": "ok", "en": ["With a couple of steps he is by me.", "In a couple of steps he has reached me."]}
+{"id": "r1:ddc21e453-ddc06df6e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1e3ff35a-b13c4a0b6", "verdict": "ok", "en": ["Mirran cycled slowly alongside on the old bicycle.", "Mirran cycled slowly alongside on the old bike."]}
+{"id": "lb:32837539c-320b1d914", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c4e302", "verdict": "ok", "en": ["An aeroplane has crashed in Pakistan.", "A plane has crashed in Pakistan."]}
+{"id": "8s:4cdabc1", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:3e5ecac", "verdict": "ok", "en": ["There must be democracy in the country.", "There has to be democracy in the country."]}
+{"id": "r1:353d85b47-353b5efa1", "verdict": "reject", "reason": "odd sentence, needs context"}
+{"id": "r1:28931642d-2897c5f4a", "verdict": "ok", "en": ["From there he took the subway to Down Street.", "From there he took the underground to Down Street."]}
+{"id": "lb:8aa0d1ed8-8a654c857", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32cbd56df-326796578", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:d022bab6-d0213daa", "verdict": "ok", "en": ["Jump into the car and we will go!", "Hop into the car and we will go!"]}
+{"id": "ct:a44727f-a4423d6", "verdict": "ok", "en": ["It is not particularly unusual to get divorced today.", "It is not especially unusual to get divorced nowadays."]}
+{"id": "r1:0e92960de-0e94cc81c", "verdict": "ok", "en": ["I yawned but Andro had no peace.", "I yawned but Andro could not rest."]}
+{"id": "8s:47f11e2", "verdict": "ok", "en": ["The people demand more democracy in the country.", "The people are demanding more democracy in the country."]}
+{"id": "lb:321737ef1-324180115", "verdict": "ok", "en": ["Last Saturday an aeroplane crashed in the Red Sea.", "Last Saturday a plane crashed into the Red Sea."]}
+{"id": "8s:72329f3", "verdict": "ok", "en": ["The aeroplane must have crashed in the sea.", "The plane must have crashed into the sea."]}
+{"id": "r1:7e4ef5abd-7e4c2aeb7", "verdict": "ok", "en": ["Quickly and quietly they jump into the car.", "Quickly and silently they jump into the car."]}
+{"id": "r1:8d932733a-8d924a392", "verdict": "ok", "en": ["From there you can see various lakes and forests.", "From there one can see different lakes and forests."]}
+{"id": "lb:32b260f04-321166fdb", "verdict": "ok", "en": ["Shortly after the take-off the aeroplane crashed in the Red Sea.", "Shortly after take-off the plane crashed into the Red Sea."]}
+{"id": "r1:ae824b08d-ae81a3b95", "verdict": "ok", "en": ["Amalia gave a start and dropped the bag on the floor.", "Amalia jumped and dropped the bag on the floor."]}
+{"id": "8s:7e0c4c7", "verdict": "ok", "en": ["The group works for democracy in Ukraine.", "The group is working for democracy in Ukraine."]}
+{"id": "8s:7e6fa31", "verdict": "ok", "en": ["The military took away democracy in the country.", "The soldiers took away democracy in the country."]}
+{"id": "r1:c4da422d9-c4d4b5a3e", "verdict": "reject", "reason": "literary/rhetorical, needs context"}
+{"id": "8s:96a545b", "verdict": "ok", "en": ["They jump straight down into the sea.", "They are jumping straight down into the sea."]}
+{"id": "r1:ed6e02af2-ed66917b5", "verdict": "ok", "en": ["Now I am going to jump into the car again.", "Now I will jump into the car again."]}
+{"id": "lb:10c7bf12-100041fe", "verdict": "ok", "en": ["Joel jumps out of the car and walks up to me.", "Joel jumps out of the car and comes up to me."]}
+{"id": "8s:be22439", "verdict": "ok", "en": ["The plane crashed in the sea off Karlskrona.", "The plane crashed into the sea outside Karlskrona."]}
+{"id": "r1:35397764a-353dd8d49", "verdict": "ok", "en": ["Mweta turned around and jumped into the taxi."]}
+{"id": "lb:2a0e1214-2a5a7a4e", "verdict": "ok", "en": ["The old man walked away from there.", "The old man left."]}
+{"id": "8s:c40eb10", "verdict": "ok", "en": ["The plane has probably crashed in the sea.", "Probably the plane has crashed into the sea."]}
+{"id": "8s:cc1bb03", "verdict": "ok", "en": ["In a democracy the people should decide.", "In a democracy the people are to decide."]}
+{"id": "8s:f9e9fc8", "verdict": "reject", "reason": "needs context (news)"}
+{"id": "r1:acb7edf07-acb0e3c6a", "verdict": "ok", "en": ["He jumped out of the car to get away from her.", "He jumped out of the car in order to escape from her."]}
+{"id": "8s:0333079", "verdict": "ok", "en": ["The authority works for democracy in the whole world.", "The agency works for democracy all over the world."]}
+{"id": "ct:f0d5696b-f08d05d5", "verdict": "ok", "en": ["Unfortunately the instructions have ended up in the wrong order."]}
+{"id": "8s:033afd9", "verdict": "ok", "en": ["She has found shelter in a school."]}
+{"id": "lb:10d9b0b1-109a2502", "verdict": "ok", "en": ["Soon all three horses are standing at the very bottom in one corner.", "Soon all three horses stand furthest down in one corner."]}
+{"id": "8s:03b7bb1", "verdict": "ok", "en": ["Democracy in many countries in the world is decreasing.", "Democracy in many countries of the world is declining."]}
+{"id": "lb:156dbb6f-15688b70", "verdict": "ok", "en": ["After only a few steps they saw a person in front of them.", "After just a few steps they saw a person ahead of them."]}
+{"id": "r1:0f9dc2498-0f94bf2b0", "verdict": "ok", "en": ["Jump down now and come in."]}
+{"id": "lb:324b6db02-3213e0e4a", "verdict": "reject", "reason": "unplaced news event, political"}
+{"id": "r1:0f9e3fd67-0f9347f8e", "verdict": "ok", "en": ["They heard the steps out in the kitchen.", "They heard the footsteps out in the kitchen."]}
+{"id": "8s:0690506", "verdict": "ok", "en": ["Nobody in the world has jumped as high.", "No one in the world has jumped equally high."]}
+{"id": "r1:14926901d-149d36f98", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:149b15d43-1498ce655", "verdict": "ok", "en": ["We are going to go there tomorrow.", "We will travel there tomorrow."]}
+{"id": "lb:32abc5995-32aba7d55", "verdict": "ok", "en": ["Nobody in the world has jumped higher than that this year.", "No one in the world has jumped higher than that this year."]}
+{"id": "r1:149c715ad-149ae0ee8", "verdict": "ok", "en": ["Our house is not far from there.", "Our house does not lie far from there."]}
+{"id": "lb:32c42d659-322b3f3fa", "verdict": "ok", "en": ["In a democracy all people should get a fair trial.", "In a democracy everyone should get a fair trial."]}
+{"id": "8s:0a84ecb", "verdict": "ok", "en": ["People in several cities had to seek shelter.", "People in several towns had to seek shelter."]}
+{"id": "r1:2df23c4e0-2dff171cf", "verdict": "ok", "en": ["He would walk slowly to the shower.", "He was going to walk slowly to the shower."]}
+{"id": "8s:1338a08", "verdict": "reject", "reason": "unplaced news claim, political"}
+{"id": "ct:4c8069c0-4c689afd", "verdict": "ok", "en": ["Are the figures correct?", "Are the numbers right?"]}
+{"id": "ct:4ce34678-4c2c4c8e", "verdict": "ok", "en": ["What do the figures say?", "What do the numbers say?"]}
