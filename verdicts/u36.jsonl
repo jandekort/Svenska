@@ -217,3 +217,130 @@
 {"id": "8s:9615cc2", "verdict": "ok", "en": ["They talked about their policy.", "They talked about their politics.", "They talked about their policies."]}
 {"id": "lb:8aaa4fbc8-8a6a28175", "verdict": "ok", "en": ["Here there are books that suit everyone.", "There are books here that suit everyone."]}
 {"id": "8s:96d8466", "verdict": "ok", "en": ["She writes a lot about politics.", "She is writing a lot about politics."]}
+{"id": "8s:161306c", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "r1:a5951be88-a5969f97c", "verdict": "reject", "reason": "doubtful: idiomatic \"bära upp\", no plain translation"}
+{"id": "ct:9d360129-9db4f2c3", "verdict": "ok", "en": ["She has the same shoes as I do.", "She has the same kind of shoes as me."]}
+{"id": "ct:fac5f052-fa449fb4", "verdict": "ok", "en": ["Did he get a jacket from Jonas?"]}
+{"id": "r1:de0f9b27f-de04a4313", "verdict": "ok", "en": ["Have you seen my hat?"]}
+{"id": "ct:2c69e9c2-2cc754de", "verdict": "ok", "en": ["In the countryside many people have their own horse.", "In the country many have their own horse."]}
+{"id": "r1:acb842c7c-acb7dba34", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a59be27ff-a59082ca8", "verdict": "ok", "en": ["Afterwards I gather up my clothes.", "Afterwards I collect my clothes."]}
+{"id": "r1:7e4a4c7e6-7e467988e", "verdict": "ok", "en": ["The clothes are a little too big.", "The clothes are slightly too big."]}
+{"id": "8s:963c2f0", "verdict": "ok", "en": ["His art is usually political.", "His art tends to be political."]}
+{"id": "r1:9a7984c71-9a77172c8", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:5195ef75-51936723", "verdict": "reject", "reason": "needs context: idiom \"av bara farten\""}
+{"id": "8s:85c2b19", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa76bd52-fab9ec4d", "verdict": "ok", "en": ["There is ice hockey on TV, after all.", "There is ice hockey on TV, you know."]}
+{"id": "ct:292a506-2962105", "verdict": "ok", "en": ["The teacher walks quickly up to the board.", "The teacher goes quickly up to the board."]}
+{"id": "ct:fac09d08-fabdd9d7", "verdict": "ok", "en": ["I do not care about that.", "That I do not care about."]}
+{"id": "8s:7ede64e", "verdict": "ok", "en": ["Those who found the stone get to keep it.", "Those who found the stone may keep it."]}
+{"id": "ct:4c24e6aa-4cc47eb1", "verdict": "ok", "en": ["The kid must be allowed to play, after all.", "The kid has to be allowed to play, you know."]}
+{"id": "r1:61f848adf-61fa44a12", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "ct:d072805-d01ff5b", "verdict": "ok", "en": ["It goes so well with my shoes.", "It matches my shoes so well."]}
+{"id": "r1:d27bc0c07-d27664b2f", "verdict": "ok", "en": ["The furniture is not good-looking.", "The furniture is not nice-looking."]}
+{"id": "ct:1a5aa35f-1ac8e359", "verdict": "reject", "reason": "doubtful: \"ren\" is the noun reindeer here, bare and odd"}
+{"id": "ct:fa0fd031-fa93e8ad", "verdict": "ok", "en": ["Are you wearing the sweater?", "Do you have the sweater on?"]}
+{"id": "ct:1a7b0487-1ac812ba", "verdict": "ok", "en": ["Whose are these dirty cups?"]}
+{"id": "r1:7e4825b0f-7e4594636", "verdict": "ok", "en": ["Getrud takes her jacket and leaves.", "Getrud takes her jacket and goes."]}
+{"id": "r1:a09245402-a09ce1e3e", "verdict": "ok", "en": ["It was barely six in the morning.", "It was just before six in the morning."]}
+{"id": "ct:2c8c537e-2cebba63", "verdict": "ok", "en": ["Does she have a horse?"]}
+{"id": "ct:326dfcf-329f25b", "verdict": "ok", "en": ["How can you be so thin?", "How can you be so slim?"]}
+{"id": "8s:cc0b120", "verdict": "ok", "en": ["Tough things can become fun afterwards.", "Hard things can be fun afterwards."]}
+{"id": "ct:faaf063b-fa951362", "verdict": "ok", "en": ["I have no idea about that.", "I have no idea."]}
+{"id": "ct:4c1d8c52-4c34f4b9", "verdict": "ok", "en": ["People usually say that the newspaper has a political colour.", "One usually says that the newspaper has a political colour."]}
+{"id": "r1:a0eaff0a0-a0e738180", "verdict": "ok", "en": ["You have to wind it up, like an ordinary clock.", "One must wind it up, like an ordinary clock."]}
+{"id": "r1:01dd2d061-01d3fe4ae", "verdict": "ok", "en": ["I only want to protect him, after all.", "I just want to protect him, you know."]}
+{"id": "ct:4c538e74-4c548ece", "verdict": "ok", "en": ["That means that you care about me, after all.", "It means that you care about me, you know."]}
+{"id": "ct:2c05697e-2c8a79bd", "verdict": "ok", "en": ["Where were the kids, then?"]}
+{"id": "ct:2c8f3466-2c123d6a", "verdict": "ok", "en": ["I will probably change now.", "I am probably going to change now."]}
+{"id": "ct:f01aa930-f000650c", "verdict": "ok", "en": ["How good-looking you are today!", "How nice you look today!"]}
+{"id": "ct:4cdeb40f-4cf6db20", "verdict": "ok", "en": ["Is it clean?"]}
+{"id": "r1:d27a6e9d5-d27a9be6c", "verdict": "ok", "en": ["Charles looks at Pete's shoes.", "Charles is looking at Pete's shoes."]}
+{"id": "r1:d272583c8-d27d1b4c4", "verdict": "ok", "en": ["All his clothes are dirty."]}
+{"id": "r1:fbc316abe-fbce40713", "verdict": "ok", "en": ["The jackets come the next day.", "The jackets arrive the next day."]}
+{"id": "ct:9d7e2cec-9d7ba564", "verdict": "ok", "en": ["I hardly write to my parents.", "I barely write to my parents."]}
+{"id": "ct:a2fd359-a238c47", "verdict": "ok", "en": ["He is quite thin.", "He is rather slim."]}
+{"id": "ct:f031b2a1-f08f7fde", "verdict": "ok", "en": ["What do you say afterwards?"]}
+{"id": "8s:16679ba", "verdict": "ok", "en": ["He often paints pictures that are political."]}
+{"id": "r1:149276140-14923b689", "verdict": "ok", "en": ["No, now we must get going.", "No, now we have to get moving."]}
+{"id": "8s:96b3c29", "verdict": "ok", "en": ["The company helps many other companies to protect their computers."]}
+{"id": "8s:0a25a82", "verdict": "ok", "en": ["Do you care about what others think of your clothes?", "Do you care what other people think of your clothes?"]}
+{"id": "r1:0e9c7069c-0e9233998", "verdict": "reject", "reason": "doubtful: statement with question mark, needs context"}
+{"id": "r1:6721fc912-672ac5ee5", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "ct:f0eed572-f030ca14", "verdict": "ok", "en": ["Why do you want to change course?", "Why do you want to switch courses?"]}
+{"id": "lb:b1b35a17c-b16294b10", "verdict": "reject", "reason": "doubtful: odd comparison, needs context"}
+{"id": "r1:7e44d9dd6-7e48ef0eb", "verdict": "reject", "reason": "doubtful: \"rent\" as intensifier, confusing beside the adjective ren"}
+{"id": "ct:faa87e7f-faa89848", "verdict": "ok", "en": ["What a nice sweater you have!", "What a fine sweater you have!"]}
+{"id": "8s:3e3f425", "verdict": "ok", "en": ["She will carry the Swedish flag.", "She is going to carry the Swedish flag."]}
+{"id": "r1:353df0111-3531ad7c1", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa05b518-faf25f07", "verdict": "ok", "en": ["This glass is still dirty."]}
+{"id": "r1:8da584584-8da8ad5a2", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "ct:facc55d7-faa076bd", "verdict": "ok", "en": ["The street is narrow."]}
+{"id": "r1:61f624495-61f958d8b", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "r1:a5998af5d-a59eb7f0e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e050de7f-4e06a3cf5", "verdict": "ok", "en": ["He pulls his hand away.", "He pulls away his hand."]}
+{"id": "r1:353613eb0-353056074", "verdict": "reject", "reason": "name the learner cannot place, needs context"}
+{"id": "r1:3535847b6-353c3dd48", "verdict": "ok", "en": ["Mweta's reply to his letter came quickly.", "Mweta's answer to his letter came quickly."]}
+{"id": "r1:0f93d4df1-0f9bfbb12", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:4572a383-457664b8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a0935d45f-a09e53353", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "ct:1a5dc5cb-1a946531", "verdict": "ok", "en": ["Friday does not suit so well.", "Friday is not so convenient."]}
+{"id": "ct:a2ada42-a24a435", "verdict": "ok", "en": ["He is trying to change jobs.", "He tries to change jobs."]}
+{"id": "ct:1af8ecb5-1a36c4da", "verdict": "ok", "en": ["Yes, that will look good!", "Yes, it will look nice!"]}
+{"id": "8s:c4bdef8", "verdict": "ok", "en": ["They need food, clean water, clothes and tents."]}
+{"id": "ct:a438614-a4dec78", "verdict": "ok", "en": ["The water has become dirty.", "The water has got dirty."]}
+{"id": "r1:42d3f1694-42d5eb931", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2f377f-a292680", "verdict": "ok", "en": ["She is slim and fair and quite young.", "She is thin and fair and rather young."]}
+{"id": "ct:9dc61dad-9d6a99af", "verdict": "ok", "en": ["I have no idea where he belongs."]}
+{"id": "lb:325904144-321737390", "verdict": "reject", "reason": "specific person and team a learner cannot place"}
+{"id": "8s:c441496", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:7b45253", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa080fcd-fa697514", "verdict": "ok", "en": ["He has a fast car."]}
+{"id": "8s:03aa504", "verdict": "ok", "en": ["They get bad grades.", "They are getting bad grades."]}
+{"id": "r1:a097e6746-a090f31f3", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "ct:2c38ed33-2c9c4125", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "ct:1a175350-1a6b2ce5", "verdict": "ok", "en": ["What time does he finish working?", "What time does he stop working?"]}
+{"id": "ct:1afdf279-1a1a5030", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "r1:139c38e5b-1392851ee", "verdict": "reject", "reason": "not to imitate: subject left out"}
+{"id": "ct:fadfb740-faf5ebb3", "verdict": "ok", "en": ["Which seat is free here?", "Which place is free here?"]}
+{"id": "ct:faefa4c4-fa5ac8b0", "verdict": "ok", "en": ["Which politician has said that?", "Which politician said that?"]}
+{"id": "ct:1ae62fad-1a2b21b4", "verdict": "ok", "en": ["Which food do you not like?", "What food do you not like?"]}
+{"id": "r1:4e0c8bb44-4e08a04d0", "verdict": "ok", "en": ["What a wonderful time it was."]}
+{"id": "ct:1aceceb8-1a205367", "verdict": "ok", "en": ["Which restaurant should Mirja and Klaus choose?", "Which restaurant will Mirja and Klaus choose?"]}
+{"id": "ct:2c2f1101-2cc6636e", "verdict": "ok", "en": ["Which job suits you, do you think?", "What job suits you, do you think?"]}
+{"id": "ct:f04668cf-f07c096f", "verdict": "reject", "reason": "exercise material: instruction-like question"}
+{"id": "r1:672105517-672c6fefc", "verdict": "ok", "en": ["I do not care which."]}
+{"id": "8s:4c21604", "verdict": "ok", "en": ["Those tests are important for which grade a pupil gets.", "Those tests are important for what grade a student gets."]}
+{"id": "ct:a4295b2-a45baab", "verdict": "ok", "en": ["What profession did Selma Lagerlöf have?", "Which profession did Selma Lagerlöf have?"]}
+{"id": "ct:f0e05de3-f02a5fe7", "verdict": "ok", "en": ["Which year did he finish school?", "What year did he leave school?"]}
+{"id": "ct:4c5c6d8d-4c90df77", "verdict": "ok", "en": ["Which train from Malmö will you take?", "Which train from Malmö are you going to take?"]}
+{"id": "ct:a251d87-a213e91", "verdict": "ok", "en": ["What a fine job you have done here!", "What a nice job you have done here!"]}
+{"id": "r1:61fa125cd-61f4efdcb", "verdict": "ok", "en": ["Which hospital was it, by the way?"]}
+{"id": "r1:6e5e64199-6e515d437", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "r1:7c3e0924-7c3598d5", "verdict": "reject", "reason": "needs context: fragment of a sentence"}
+{"id": "r1:01d7c2e01-01da3559b", "verdict": "ok", "en": ["Which year was it?", "What year was it?"]}
+{"id": "ct:f02490b8-f0fb71f0", "verdict": "ok", "en": ["Which four things do you choose?"]}
+{"id": "ct:faedf86a-fa9ee56d", "verdict": "ok", "en": ["Which books are yours?"]}
+{"id": "ct:2ce73880-2ced48dc", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "ct:2ce807d0-2ce66707", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "ct:a4bd466-a4abf36", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "ct:fa47d9ca-fa48d539", "verdict": "ok", "en": ["Which girls had Emil met?"]}
+{"id": "ct:1a2b9913-1ab0341b", "verdict": "reject", "reason": "exercise material: description of a classroom game"}
+{"id": "ct:9d520c2f-9d09fcb7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:3531b4bac-353511a89", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "8s:7b02a4c", "verdict": "ok", "en": ["Which books do you think are good to read?"]}
+{"id": "ct:1aaa7337-1a39d6d4", "verdict": "reject", "reason": "exercise material: question about an unseen text or picture"}
+{"id": "r1:7e4235cd1-7e48c7cc2", "verdict": "ok", "en": ["They fall asleep with their clothes on."]}
+{"id": "r1:ae8488e00-ae8352979", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d0ef59d-d0f6805", "verdict": "ok", "en": ["The happy man has new clothes."]}
+{"id": "ct:f048d4dd-f0bc6639", "verdict": "ok", "en": ["We borrow each other's clothes."]}
+{"id": "r1:d27919344-d2701279c", "verdict": "ok", "en": ["He picks up her sweater.", "He takes up her sweater."]}
+{"id": "ct:f0a6956f-f031d61c", "verdict": "ok", "en": ["They have to wash clothes.", "They must wash clothes."]}
+{"id": "8s:96c80ba", "verdict": "ok", "en": ["They sell a lot of cheap clothes.", "They sell many cheap clothes."]}
+{"id": "ct:fa7bbf7f-fad58f67", "verdict": "ok", "en": ["He has many sweaters.", "He has a lot of sweaters."]}
+{"id": "r1:56cb546a6-56c25e94f", "verdict": "ok", "en": ["Now we must think about clothes.", "Now we have to think about clothes."]}
+{"id": "r1:74929c887-749198298", "verdict": "ok", "en": ["She fetches his shoes.", "She gets his shoes."]}
+{"id": "ct:f0e3a33f-f09e0179", "verdict": "ok", "en": ["Where are the shoes?"]}
+{"id": "r1:749662e22-7496955f4", "verdict": "ok", "en": ["He has fallen asleep with his clothes on."]}
+{"id": "8s:0367dc7", "verdict": "ok", "en": ["He worked making clothes.", "He worked with making clothes."]}
+{"id": "ct:faedba8e-fa40193e", "verdict": "ok", "en": ["Why are you not wearing a sweater?", "Why do you have no sweater on?"]}
