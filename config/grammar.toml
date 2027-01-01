@@ -45,7 +45,6 @@ rows = [["kan", "can", "Jag kan komma."],
 
 [unit.5]
 note = "Swedish has no future tense (futurum) of its own. It uses ska for a plan, kommer att for what will happen anyway, or simply the present with a time word. In everyday Swedish att is often dropped: Det kommer regna."
-words = ["skola/vb", "komma/vb"]
 [[unit.5.table]]
 head = ["form", "use", "example"]
 rows = [["ska + infinitive", "a plan or decision", "Jag ska resa i morgon."],
@@ -82,7 +81,6 @@ rows = [["Vad är klockan?", "What time is it?"],
 
 [unit.9]
 note = "The days of the week (veckodagar) are written with a small letter and are en-words: en måndag, måndagen."
-words = ["tisdag/nn", "onsdag/nn", "torsdag/nn", "måndag/nn", "fredag/nn", "lördag/nn", "söndag/nn"]
 [[unit.9.table]]
 head = ["Swedish", "English"]
 rows = [["måndag", "Monday"], ["tisdag", "Tuesday"], ["onsdag", "Wednesday"], ["torsdag", "Thursday"],
@@ -93,7 +91,6 @@ rows = [["på måndag", "on Monday (the coming one)"], ["i måndags", "last Mond
 
 [unit.10]
 note = "These words (samordnande konjunktioner) join two main clauses. After them the word order stays that of a main clause: the verb before inte."
-words = ["men/x", "eller/x", "och/x", "så/x", "för/x"]
 [[unit.10.table]]
 head = ["Swedish", "English", "example"]
 rows = [["och", "and", "Han läser och hon skriver."],
@@ -137,7 +134,6 @@ rows = [["statement", "Han", "kommer", "", "inte", "i dag."],
 
 [unit.15]
 note = "Numbers (grundtal). Only one changes form: en bil, ett hus. Higher numbers are written as one word: tjugofem, trettiotvå."
-words = ["åtta/nl", "nio/nl", "sju/nl", "tio/nl", "fem/nl", "sex/nl", "fyra/nl", "tre/nl", "två/nl"]
 [[unit.15.table]]
 head = ["", "Swedish", "", "Swedish"]
 rows = [["1", "en, ett", "7", "sju"], ["2", "två", "8", "åtta"], ["3", "tre", "9", "nio"],
@@ -174,7 +170,6 @@ rows = [["an en-word", "den", "den", "Var är boken? Den är här."],
 
 [unit.20]
 note = "Some verbs always end in -s without being passive (deponens). In the present the ending is -s, not -r. Det finns means there is or there are."
-words = ["hoppas/vb", "finnas/vb", "träffas/vb", "minnas/vb", "saknas/vb", "behövas/vb", "kännas/vb"]
 [[unit.20.table]]
 head = ["infinitive", "present", "English", "example"]
 rows = [["finnas", "finns", "exist; there is", "Det finns kaffe."],
@@ -201,10 +196,15 @@ rows = [["Han kör sin bil.", "He drives his own car."],
         ["Han kör hans bil.", "He drives some other man's car."]]
 
 [unit.22]
-note = "First conjugation (första konjugationen). The past (preteritum) adds -de, the supine (supinum) adds -t. The supine follows har or hade: Jag har talat."
+note = "First conjugation (första konjugationen). The past (preteritum) adds -de, the supine (supinum) adds -t. The supine follows har or hade and forms the perfect (perfekt) and the pluperfect (pluskvamperfekt). With a finished time such as i går Swedish uses the past, as English does. inte comes after har: Jag har inte talat."
 [[unit.22.table]]
 head = ["infinitive", "present", "past", "supine"]
 rows = [["tala", "talar", "talade", "talat"], ["arbeta", "arbetar", "arbetade", "arbetat"], ["fråga", "frågar", "frågade", "frågat"]]
+[[unit.22.table]]
+head = ["tense", "form", "example", "English"]
+rows = [["past", "", "Jag talade med henne i går.", "I talked to her yesterday."],
+        ["perfect", "har + supine", "Jag har talat med henne.", "I have talked to her."],
+        ["pluperfect", "hade + supine", "Jag hade talat med henne.", "I had talked to her."]]
 [[unit.22.table]]
 head = ["common irregular verbs", "present", "past", "supine"]
 rows = [["vara", "är", "var", "varit"], ["ha", "har", "hade", "haft"], ["komma", "kommer", "kom", "kommit"],
@@ -221,18 +221,8 @@ rows = [["main clause", "verb, inte", "Han kommer inte."],
         ["subordinate clause", "alltid, verb", "Jag vet att hon alltid läser."],
         ["subordinate clause", "inte, verb", "Vi stannar hemma om det inte går."]]
 
-[unit.24]
-note = "The perfect (perfekt) is har and the supine; the pluperfect (pluskvamperfekt) is hade and the supine. With a finished time such as i går Swedish uses the past, as English does. inte comes after har: Jag har inte talat."
-words = ["ha/vb"]
-[[unit.24.table]]
-head = ["tense", "form", "example", "English"]
-rows = [["perfect", "har + supine", "Jag har talat med henne.", "I have talked to her."],
-        ["pluperfect", "hade + supine", "Jag hade talat med henne.", "I had talked to her."],
-        ["past", "", "Jag talade med henne i går.", "I talked to her yesterday."]]
-
 [unit.28]
 note = "Words for amounts (mängdord). många and få go with things you can count, mycket and lite with things you cannot."
-words = ["få/av", "många/x", "mycket/x", "lite/x"]
 [[unit.28.table]]
 head = ["", "countable", "uncountable"]
 rows = [["a lot", "många böcker", "mycket kaffe"],
@@ -396,7 +386,6 @@ rows = [["subject", "man", "Man vet aldrig."],
 
 [unit.52]
 note = "Time expressions (tidsadverbial). When one starts the sentence, the verb comes directly after it: I dag arbetar jag."
-words = ["nu/x", "snart/x", "ofta/x", "alltid/x", "aldrig/x", "ibland/x", "i_går/x"]
 [[unit.52.table]]
 head = ["Swedish", "English"]
 rows = [["i dag, i går, i morgon", "today, yesterday, tomorrow"],
@@ -411,7 +400,6 @@ rows = [["i dag, i går, i morgon", "today, yesterday, tomorrow"],
 
 [unit.53]
 note = "Nationality adjectives and languages (nationalitetsord) are written with a small letter: Hon är svensk. Han talar svenska."
-words = ["svensk/av", "engelsk/av", "tysk/av", "fransk/av", "språk/nn", "land/nn"]
 [[unit.53.table]]
 head = ["country", "adjective", "person", "language"]
 rows = [["Sverige", "svensk", "en svensk", "svenska"], ["Norge", "norsk", "en norrman", "norska"],
@@ -421,7 +409,6 @@ rows = [["Sverige", "svensk", "en svensk", "svenska"], ["Norge", "norsk", "en no
 
 [unit.56]
 note = "Prepositions of place (prepositioner). The choice between i and på often has to be learned with the noun: i skolan, på jobbet."
-words = ["vid/x", "hos/x", "under/x", "över/x", "mellan/x", "bakom/x", "framför/x", "bredvid/x"]
 [[unit.56.table]]
 head = ["preposition", "meaning", "example"]
 rows = [["i", "in", "i huset, i Sverige"], ["på", "on; at", "på bordet, på jobbet"], ["vid", "by, at", "vid fönstret"],

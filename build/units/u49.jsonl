@@ -80,11 +80,11 @@
 {"id": "r1:0e9f2e5c2-0e9870070", "unit": 49, "sv": "Vi hade varit vakna sedan fem.", "en": ["We had been awake since five."], "source": "Bonnier novels", "targets": ["sedan/x"]}
 {"id": "r1:0e9fff402-0e93b8ffb", "unit": 49, "sv": "Morfar var död sedan trettio år.", "en": ["Grandfather had been dead for thirty years.", "Grandpa had been dead for thirty years."], "source": "Bonnier novels", "targets": ["sedan/x"]}
 {"id": "ct:2c939d81-2c4d862e", "unit": 49, "sv": "Det blir er tur sedan!", "en": ["It will be your turn afterwards!", "It will be your turn later!"], "source": "COCTAILL", "targets": ["sedan/x"]}
-{"id": "lb:327ce31b7-3208f892f", "unit": 49, "sv": "Det hände för fem år sedan.", "en": ["It happened five years ago."], "source": "LäSBarT", "targets": ["sedan/x"]}
 {"id": "8s:7e5beb9", "unit": 49, "sv": "Filmen blev klar för två år sedan.", "en": ["The film was finished two years ago.", "The movie was finished two years ago."], "source": "8 Sidor", "targets": ["sedan/x"]}
+{"id": "lb:327ce31b7-3208f892f", "unit": 49, "sv": "Det hände för fem år sedan.", "en": ["It happened five years ago."], "source": "LäSBarT", "targets": ["sedan/x"]}
 {"id": "lb:32b22192e-32186cac8", "unit": 49, "sv": "Hon har inte tränat sedan dess.", "en": ["She has not trained since then.", "She has not practised since then."], "source": "LäSBarT", "targets": ["sedan/x"]}
 {"id": "lb:32f0ec0ff-32de0962f", "unit": 49, "sv": "Det hände för fyra år sedan.", "en": ["It happened four years ago."], "source": "LäSBarT", "targets": ["sedan/x"]}
-{"id": "ct:f0a3fff0-f0b7c087", "unit": 49, "sv": "Hur länge sedan var det?", "en": ["How long ago was it?", "How long ago was that?"], "source": "COCTAILL", "targets": ["sedan/x"]}
+{"id": "ct:a2e3737-a21fc80", "unit": 49, "sv": "Han tar sedan taxi hem.", "en": ["He then takes a taxi home.", "Then he takes a taxi home.", "He takes a taxi home afterwards."], "source": "COCTAILL", "targets": ["sedan/x"]}
 {"id": "ct:1a08df76-1ad5c7d3", "unit": 49, "sv": "Tavlan hänger över soffan.", "en": ["The painting hangs above the sofa.", "The painting is hanging above the sofa.", "The picture hangs over the sofa."], "source": "COCTAILL", "targets": ["hänga/vb"]}
 {"id": "8s:88790d2", "unit": 49, "sv": "Sverige har problem inför matchen.", "en": ["Sweden has problems ahead of the match.", "Sweden has problems before the match.", "Sweden has problems ahead of the game."], "source": "8 Sidor", "targets": ["inför/x"]}
 {"id": "ct:f0d7df78-f07d87d6", "unit": 49, "sv": "Tavlorna hänger på väggen.", "en": ["The paintings hang on the wall.", "The paintings are hanging on the wall.", "The pictures hang on the wall."], "source": "COCTAILL", "targets": ["hänga/vb"]}

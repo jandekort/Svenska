@@ -29,7 +29,7 @@
 {"id": "8s:c4afc21", "unit": 11, "sv": "Det ger fler jobb.", "en": ["It gives more jobs.", "That gives more jobs.", "It creates more jobs."], "source": "8 Sidor", "targets": ["fler/x", "jobb/nn", "plur"]}
 {"id": "lb:2a53ed2c-2a378283", "unit": 11, "sv": "Det är mycket pengar.", "en": ["That is a lot of money.", "It is a lot of money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
 {"id": "lb:b1ae4f0f1-b11bd6928", "unit": 11, "sv": "Vad säger mormor?", "en": ["What does Grandma say?", "What is Grandma saying?", "What does Grandmother say?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "ct:a4ed630-a45f5a3", "unit": 11, "sv": "Vad studerar du?", "en": ["What do you study?", "What are you studying?"], "source": "COCTAILL", "targets": ["studera/vb"]}
+{"id": "lb:8a248e90a-8af8c3db5", "unit": 11, "sv": "Ska du studera?", "en": ["Are you going to study?", "Will you study?"], "source": "LäSBarT", "targets": ["studera/vb"]}
 {"id": "r1:4e095dc32-4e093894f", "unit": 11, "sv": "Andra gör arbetet.", "en": ["Others do the work.", "Others are doing the work."], "source": "Bonnier novels", "targets": ["arbete/nn"]}
 {"id": "ct:fa765323-fac0740f", "unit": 11, "sv": "Vem är chef här?", "en": ["Who is the boss here?", "Who is boss here?"], "source": "COCTAILL", "targets": ["chef/nn"]}
 {"id": "lb:2a27baf9-2a6031ac", "unit": 11, "sv": "Klockan är fyra.", "en": ["It is four o'clock.", "The time is four."], "source": "LäSBarT", "targets": ["fyra/nl"]}
@@ -46,7 +46,7 @@
 {"id": "ct:a2ee2d0-a2e0fa4", "unit": 11, "sv": "Emil behöver tjäna pengar.", "en": ["Emil needs to earn money.", "Emil needs to make money."], "source": "COCTAILL", "targets": ["peng/nn", "plur", "tjäna/vb"]}
 {"id": "lb:10dff614-10e89f77", "unit": 11, "sv": "Nu får du inga pengar.", "en": ["Now you get no money.", "Now you do not get any money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
 {"id": "r1:749ecb7f6-749158fc9", "unit": 11, "sv": "Det är mormor!", "en": ["It is Grandma!", "It is Grandmother!"], "source": "Bonnier novels", "targets": ["mormor/nn"]}
-{"id": "lb:8a248e90a-8af8c3db5", "unit": 11, "sv": "Ska du studera?", "en": ["Are you going to study?", "Will you study?"], "source": "LäSBarT", "targets": ["studera/vb"]}
+{"id": "ct:a4ed630-a45f5a3", "unit": 11, "sv": "Vad studerar du?", "en": ["What do you study?", "What are you studying?"], "source": "COCTAILL", "targets": ["studera/vb"]}
 {"id": "8s:16e7e4e", "unit": 11, "sv": "Arbetet är svårt.", "en": ["The work is difficult.", "The work is hard."], "source": "8 Sidor", "targets": ["arbete/nn"]}
 {"id": "8s:16370cc", "unit": 11, "sv": "Fyra av dem är poliser.", "en": ["Four of them are police officers.", "Four of them are policemen."], "source": "8 Sidor", "targets": ["fyra/nl", "plur", "polis/nn"]}
 {"id": "ct:510c454f-51481326", "unit": 11, "sv": "Han slutar arbeta klockan sex.", "en": ["He stops working at six o'clock.", "He finishes work at six o'clock.", "He stops working at six."], "source": "COCTAILL", "targets": ["arbeta/vb", "sex/nl"]}
@@ -54,8 +54,8 @@
 {"id": "r1:a0959d891-a09cf2955", "unit": 11, "sv": "Jobbet går bra.", "en": ["The job is going well.", "Work is going well."], "source": "Bonnier novels", "targets": ["jobb/nn"]}
 {"id": "lb:b18bfcc07-b1bef08ee", "unit": 11, "sv": "Mannen skrattar igen.", "en": ["The man laughs again.", "The man is laughing again."], "source": "LäSBarT", "targets": ["man/nn"]}
 {"id": "r1:7e4bf070f-7e47f9eb4", "unit": 11, "sv": "Pappa är också trött.", "en": ["Dad is also tired.", "Dad is tired too."], "source": "Bonnier novels", "targets": ["pappa/nn", "trött/av"]}
-{"id": "ct:f0c12598-f06301f9", "unit": 11, "sv": "Jag har flera förslag.", "en": ["I have several suggestions."], "source": "COCTAILL", "targets": ["flera/x", "plur"]}
 {"id": "ct:f0fa6cd6-f06b5dec", "unit": 11, "sv": "Jag slutar tre idag.", "en": ["I finish at three today.", "I stop at three today."], "source": "COCTAILL", "targets": ["tre/nl"]}
+{"id": "ct:f0c12598-f06301f9", "unit": 11, "sv": "Jag har flera förslag.", "en": ["I have several suggestions."], "source": "COCTAILL", "targets": ["flera/x", "plur"]}
 {"id": "8s:4cceb26", "unit": 11, "sv": "Fler företag ger fler jobb.", "en": ["More companies give more jobs.", "More companies create more jobs."], "source": "8 Sidor", "targets": ["fler/x", "företag/nn", "jobb/nn", "plur"]}
 {"id": "r1:fbc917338-fbc15f1ec", "unit": 11, "sv": "Jag tjänar pengar.", "en": ["I earn money.", "I am earning money.", "I make money."], "source": "Bonnier novels", "targets": ["peng/nn", "plur", "tjäna/vb"]}
 {"id": "8s:a4443ce", "unit": 11, "sv": "Nu har hon sex barn.", "en": ["Now she has six children.", "She now has six children."], "source": "8 Sidor", "targets": ["barn/nn", "plur", "sex/nl"]}

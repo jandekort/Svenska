@@ -13,10 +13,10 @@
 {"id": "ct:2c3c8624-2c90226d", "unit": 19, "sv": "Det är normalt för oss.", "en": ["It is normal for us.", "That is normal for us."], "source": "COCTAILL", "targets": ["normal/av"]}
 {"id": "ct:1a5ba5c0-1ac42934", "unit": 19, "sv": "Frågan är om han kommer att söka jobb efter resan.", "en": ["The question is whether he will look for a job after the trip.", "The question is if he is going to look for a job after the trip."], "source": "COCTAILL", "targets": ["fråga/nn"]}
 {"id": "r1:0777e1e54-077556fc1", "unit": 19, "sv": "Jag skriker på Satu.", "en": ["I shout at Satu.", "I am shouting at Satu.", "I yell at Satu."], "source": "Bonnier novels", "targets": ["skrika/vb"]}
+{"id": "lb:1022ac56-100e064d", "unit": 19, "sv": "Klockan är halv elva.", "en": ["It is half past ten.", "It is ten thirty.", "The time is half past ten."], "source": "LäSBarT", "targets": ["elva/nl"]}
 {"id": "r1:b9dc238dd-b9d4fafa7", "unit": 19, "sv": "Nej, jag skämtar inte.", "en": ["No, I am not joking.", "No, I am not kidding."], "source": "Bonnier novels", "targets": ["skämta/vb"]}
 {"id": "r1:dd0d889c9-dd0159dfb", "unit": 19, "sv": "Naturligtvis är vi överens.", "en": ["Of course we agree.", "Naturally we agree.", "Of course we are in agreement."], "source": "Bonnier novels", "targets": ["överens/x"]}
 {"id": "r1:149e41c80-149c93251", "unit": 19, "sv": "Jag är inte psykolog.", "en": ["I am not a psychologist."], "source": "Bonnier novels", "targets": ["psykolog/nn"]}
-{"id": "lb:1022ac56-100e064d", "unit": 19, "sv": "Klockan är halv elva.", "en": ["It is half past ten.", "It is ten thirty.", "The time is half past ten."], "source": "LäSBarT", "targets": ["elva/nl"]}
 {"id": "lb:107c2af3-10922efe", "unit": 19, "sv": "Ni måste flytta igen.", "en": ["You have to move again.", "You must move again."], "source": "LäSBarT", "targets": ["flytta/vb"]}
 {"id": "ct:1ae053a9-1a682024", "unit": 19, "sv": "Känner du någon som talar kinesiska?", "en": ["Do you know anyone who speaks Chinese?", "Do you know someone who speaks Chinese?"], "source": "COCTAILL", "targets": ["kinesisk/av"]}
 {"id": "r1:7c32f631-7c3ecf85", "unit": 19, "sv": "Bron håller inte.", "en": ["The bridge does not hold.", "The bridge will not hold."], "source": "Bonnier novels", "targets": ["bro/nn"]}
@@ -33,13 +33,13 @@
 {"id": "ct:fa07cc8c-faf0ccfa", "unit": 19, "sv": "På vilken gata ligger apoteket?", "en": ["On which street is the pharmacy?", "Which street is the pharmacy on?"], "source": "COCTAILL", "targets": ["apotek/nn"]}
 {"id": "lb:8a093e701-8a8d43923", "unit": 19, "sv": "Nu tycker vi att det är normalt.", "en": ["Now we think that it is normal.", "Now we think it is normal."], "source": "LäSBarT", "targets": ["normal/av"]}
 {"id": "lb:10c9fb78-10f7bd92", "unit": 19, "sv": "Lisa skriker högt.", "en": ["Lisa screams loudly.", "Lisa is screaming loudly.", "Lisa shouts loudly."], "source": "LäSBarT", "targets": ["skrika/vb"]}
-{"id": "ct:a2d0239-a2ca8a7", "unit": 19, "sv": "Jag skämtar bara med dig.", "en": ["I am only joking with you.", "I am just joking with you.", "I am just kidding with you."], "source": "COCTAILL", "targets": ["skämta/vb"]}
+{"id": "ct:a2029d3-a21f1c6", "unit": 19, "sv": "Det är elva.", "en": ["It is eleven."], "source": "COCTAILL", "targets": ["elva/nl"]}
 {"id": "8s:c428e01", "unit": 19, "sv": "Sverige är ett av de länder som hjälper till.", "en": ["Sweden is one of the countries that help.", "Sweden is one of the countries that are helping.", "Sweden is one of the countries that help out."], "source": "8 Sidor", "targets": ["ett/x"]}
+{"id": "ct:a2d0239-a2ca8a7", "unit": 19, "sv": "Jag skämtar bara med dig.", "en": ["I am only joking with you.", "I am just joking with you.", "I am just kidding with you."], "source": "COCTAILL", "targets": ["skämta/vb"]}
 {"id": "ct:f0031414-f0d3d5aa", "unit": 19, "sv": "Bodil tvekar inte.", "en": ["Bodil does not hesitate.", "Bodil is not hesitating."], "source": "COCTAILL", "targets": ["tveka/vb"]}
 {"id": "ct:1a1b5fdb-1a0bff87", "unit": 19, "sv": "Hon är psykolog.", "en": ["She is a psychologist."], "source": "COCTAILL", "targets": ["psykolog/nn"]}
-{"id": "ct:a2029d3-a21f1c6", "unit": 19, "sv": "Det är elva.", "en": ["It is eleven."], "source": "COCTAILL", "targets": ["elva/nl"]}
-{"id": "r1:4e00f7978-4e014ea74", "unit": 19, "sv": "De kommer att flytta.", "en": ["They are going to move.", "They will move."], "source": "Bonnier novels", "targets": ["flytta/vb"]}
 {"id": "8s:dbaef73", "unit": 19, "sv": "Nu delar folk också filmer med varandra.", "en": ["Now people also share films with each other.", "Now people also share movies with each other.", "Now people also share films with one another."], "source": "8 Sidor", "targets": ["dela/vb"]}
+{"id": "r1:4e00f7978-4e014ea74", "unit": 19, "sv": "De kommer att flytta.", "en": ["They are going to move.", "They will move."], "source": "Bonnier novels", "targets": ["flytta/vb"]}
 {"id": "lb:323bded74-324c114d2", "unit": 19, "sv": "Kinesiska journalister får inte skriva vad de vill.", "en": ["Chinese journalists are not allowed to write what they want.", "Chinese journalists may not write what they want."], "source": "LäSBarT", "targets": ["kinesisk/av"]}
 {"id": "8s:0698dc7", "unit": 19, "sv": "Den handlar om den amerikanska författaren Sylvia Plath.", "en": ["It is about the American author Sylvia Plath.", "It is about the American writer Sylvia Plath."], "source": "8 Sidor", "targets": ["amerikansk/av"]}
 {"id": "8s:06ce7c7", "unit": 19, "sv": "Ryssland och Ukraina är grannar.", "en": ["Russia and Ukraine are neighbours.", "Russia and Ukraine are neighbors."], "source": "8 Sidor", "targets": ["granne/nn"]}
@@ -55,13 +55,13 @@
 {"id": "lb:8ad114cb6-8a37d21ba", "unit": 19, "sv": "Vad är studiemedel?", "en": ["What is student aid?", "What is student finance?"], "source": "LäSBarT", "targets": ["studiemedel/nn"]}
 {"id": "lb:b1f8f59bf-b175b7689", "unit": 19, "sv": "Frågan är bara hur.", "en": ["The question is just how.", "The only question is how."], "source": "LäSBarT", "targets": ["fråga/nn"]}
 {"id": "lb:2a8b6b4a-2a63e679", "unit": 19, "sv": "Martina skriker nästan.", "en": ["Martina almost screams.", "Martina nearly screams.", "Martina is almost screaming."], "source": "LäSBarT", "targets": ["skrika/vb"]}
+{"id": "r1:14904380d-149ea9b80", "unit": 19, "sv": "Det händer alltid halv elva.", "en": ["It always happens at half past ten.", "That always happens at half past ten."], "source": "Bonnier novels", "targets": ["elva/nl"]}
 {"id": "lb:b13b27a83-b1b792db3", "unit": 19, "sv": "Du måste skämta.", "en": ["You must be joking.", "You have to be joking."], "source": "LäSBarT", "targets": ["skämta/vb"]}
 {"id": "8s:8591aac", "unit": 19, "sv": "Många länder är överens om det.", "en": ["Many countries agree on that.", "Many countries agree about that.", "Many countries agree on it."], "source": "8 Sidor", "targets": ["överens/x"]}
 {"id": "r1:4e0134ee3-4e0672217", "unit": 19, "sv": "Kvinnan tvekar fortfarande.", "en": ["The woman is still hesitating.", "The woman still hesitates."], "source": "Bonnier novels", "targets": ["tveka/vb"]}
 {"id": "8s:96b7a03", "unit": 19, "sv": "Sydafrika har stora problem som landet måste lösa.", "en": ["South Africa has big problems that the country must solve.", "South Africa has big problems that the country has to solve.", "South Africa has major problems that the country must solve."], "source": "8 Sidor", "targets": ["lösa/vb"]}
-{"id": "r1:14904380d-149ea9b80", "unit": 19, "sv": "Det händer alltid halv elva.", "en": ["It always happens at half past ten.", "That always happens at half past ten."], "source": "Bonnier novels", "targets": ["elva/nl"]}
-{"id": "ct:f0130004-f0bc9517", "unit": 19, "sv": "Varför flyttar du inte?", "en": ["Why do you not move?", "Why are you not moving?"], "source": "COCTAILL", "targets": ["flytta/vb"]}
 {"id": "8s:f37144b", "unit": 19, "sv": "Många delar roliga filmer som ska få andra att skratta.", "en": ["Many people share funny films that are meant to make others laugh.", "Many share funny movies that are supposed to make others laugh."], "source": "8 Sidor", "targets": ["dela/vb"]}
+{"id": "ct:f0130004-f0bc9517", "unit": 19, "sv": "Varför flyttar du inte?", "en": ["Why do you not move?", "Why are you not moving?"], "source": "COCTAILL", "targets": ["flytta/vb"]}
 {"id": "8s:85f5f99", "unit": 19, "sv": "Tesla är ett amerikanskt företag.", "en": ["Tesla is an American company."], "source": "8 Sidor", "targets": ["amerikansk/av"]}
 {"id": "8s:be4726a", "unit": 19, "sv": "Turkiet är granne med Irak.", "en": ["Turkey is a neighbour of Iraq.", "Turkey is a neighbor of Iraq.", "Turkey is next to Iraq."], "source": "8 Sidor", "targets": ["granne/nn"]}
 {"id": "8s:7bd94a0", "unit": 19, "sv": "De säger att det är dåligt för naturen.", "en": ["They say that it is bad for nature.", "They say it is bad for nature."], "source": "8 Sidor", "targets": ["natur/nn"]}

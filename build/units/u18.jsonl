@@ -3,15 +3,15 @@
 {"id": "r1:4b790557f-4b7d2d137", "unit": 18, "sv": "Solen går upp.", "en": ["The sun rises.", "The sun is rising.", "The sun comes up.", "The sun is coming up."], "source": "Bonnier novels", "targets": ["sol/nn"]}
 {"id": "8s:7badc6c", "unit": 18, "sv": "Det blir sex konserter.", "en": ["There will be six concerts."], "source": "8 Sidor", "targets": ["konsert/nn", "pron3"]}
 {"id": "lb:10beba93-10cdf129", "unit": 18, "sv": "Ska vi till skogen igen?", "en": ["Are we going to the forest again?", "Shall we go to the forest again?"], "source": "LäSBarT", "targets": ["skog/nn"]}
+{"id": "r1:4b7839d26-4b7da0c58", "unit": 18, "sv": "Är det för mycket snö?", "en": ["Is there too much snow?", "Is it too much snow?"], "source": "Bonnier novels", "targets": ["pron3", "snö/nn"]}
 {"id": "ct:a20c34b-a2f3f31", "unit": 18, "sv": "Emil skriver på tavlan.", "en": ["Emil writes on the board.", "Emil is writing on the board."], "source": "COCTAILL", "targets": ["tavla/nn"]}
 {"id": "lb:8a3a8ebfd-8a69937fb", "unit": 18, "sv": "De spelar teater, dansar eller målar.", "en": ["They do theatre, dance or paint.", "They act, dance or paint."], "source": "LäSBarT", "targets": ["måla/vb", "pron3"]}
-{"id": "r1:4b7839d26-4b7da0c58", "unit": 18, "sv": "Är det för mycket snö?", "en": ["Is there too much snow?", "Is it too much snow?"], "source": "Bonnier novels", "targets": ["pron3", "snö/nn"]}
 {"id": "lb:10928db7-102bf23d", "unit": 18, "sv": "Först ska jag bara titta på stranden.", "en": ["First I am just going to look at the beach.", "First I will just look at the beach."], "source": "LäSBarT", "targets": ["strand/nn"]}
 {"id": "8s:06132df", "unit": 18, "sv": "De gör klassisk musik.", "en": ["They make classical music.", "They are making classical music."], "source": "8 Sidor", "targets": ["klassisk/av", "pron3"]}
-{"id": "lb:1524e640-15a42fa3", "unit": 18, "sv": "Det här fixar jag.", "en": ["I will fix this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["fixa/vb", "pron3"]}
 {"id": "8s:3e1b8ca", "unit": 18, "sv": "Svenska sjukhus har ofta för lite personal.", "en": ["Swedish hospitals often have too little staff.", "Swedish hospitals often have too few staff."], "source": "8 Sidor", "targets": ["personal/nn"]}
-{"id": "lb:1006932f-10e2d76f", "unit": 18, "sv": "Det känns inte bra.", "en": ["It does not feel good."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
+{"id": "lb:1524e640-15a42fa3", "unit": 18, "sv": "Det här fixar jag.", "en": ["I will fix this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["fixa/vb", "pron3"]}
 {"id": "ct:1a0ff315-1accaeee", "unit": 18, "sv": "När fyller du år?", "en": ["When is your birthday?", "When do you have your birthday?"], "source": "COCTAILL", "targets": ["fylla/vb"]}
+{"id": "lb:1006932f-10e2d76f", "unit": 18, "sv": "Det känns inte bra.", "en": ["It does not feel good."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
 {"id": "ct:a26265d-a25f94c", "unit": 18, "sv": "Hur ofta duschar du?", "en": ["How often do you shower?", "How often do you take a shower?"], "source": "COCTAILL", "targets": ["duscha/vb"]}
 {"id": "lb:10356c74-104a98a2", "unit": 18, "sv": "Det är en hemlighet!", "en": ["It is a secret!", "That is a secret!"], "source": "LäSBarT", "targets": ["hemlighet/nn", "pron3"]}
 {"id": "lb:2a155783-2ab27a9c", "unit": 18, "sv": "Edvin skriver en hel sida.", "en": ["Edvin writes a whole page.", "Edvin is writing a whole page."], "source": "LäSBarT", "targets": ["sida/nn"]}
@@ -22,13 +22,13 @@
 {"id": "r1:149a2c0a4-149f19a5d", "unit": 18, "sv": "Är det stationen?", "en": ["Is that the station?", "Is it the station?"], "source": "Bonnier novels", "targets": ["pron3", "station/nn"]}
 {"id": "8s:7e017d8", "unit": 18, "sv": "Det blir två konserter.", "en": ["There will be two concerts."], "source": "8 Sidor", "targets": ["konsert/nn", "pron3"]}
 {"id": "8s:03211c4", "unit": 18, "sv": "De går mot skogen.", "en": ["They walk towards the forest.", "They are walking towards the forest.", "They go towards the forest."], "source": "8 Sidor", "targets": ["pron3", "skog/nn"]}
-{"id": "ct:f08c1669-f0ee7789", "unit": 18, "sv": "Tycker du om tavlan?", "en": ["Do you like the painting?", "Do you like the picture?"], "source": "COCTAILL", "targets": ["tavla/nn"]}
 {"id": "8s:134a45d", "unit": 18, "sv": "Det kommer ingen snö.", "en": ["No snow is coming.", "There will be no snow."], "source": "8 Sidor", "targets": ["pron3", "snö/nn"]}
+{"id": "ct:f08c1669-f0ee7789", "unit": 18, "sv": "Tycker du om tavlan?", "en": ["Do you like the painting?", "Do you like the picture?"], "source": "COCTAILL", "targets": ["tavla/nn"]}
 {"id": "ct:9db51329-9d3aaf1e", "unit": 18, "sv": "Jag sitter kvar på stranden.", "en": ["I stay on the beach.", "I remain sitting on the beach.", "I am staying on the beach."], "source": "COCTAILL", "targets": ["strand/nn"]}
 {"id": "8s:96a3e09", "unit": 18, "sv": "Hon gillar huvudstaden Stockholm.", "en": ["She likes the capital Stockholm.", "She likes the capital city Stockholm."], "source": "8 Sidor", "targets": ["huvudstad/nn"]}
 {"id": "ct:f037ee99-f099d477", "unit": 18, "sv": "Vem älskar klassisk musik?", "en": ["Who loves classical music?"], "source": "COCTAILL", "targets": ["klassisk/av"]}
-{"id": "lb:107a344f-107e34b5", "unit": 18, "sv": "Det känns så svårt.", "en": ["It feels so hard.", "It feels so difficult."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
 {"id": "lb:2aecb415-2a9e44a2", "unit": 18, "sv": "Hon fyller ju år!", "en": ["It is her birthday, after all!", "She is having her birthday, after all!", "It is her birthday, you know!"], "source": "LäSBarT", "targets": ["fylla/vb"]}
+{"id": "lb:107a344f-107e34b5", "unit": 18, "sv": "Det känns så svårt.", "en": ["It feels so hard.", "It feels so difficult."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
 {"id": "ct:2c42f9e8-2c7499b0", "unit": 18, "sv": "Nu kan jag inte duscha.", "en": ["Now I cannot shower.", "Now I cannot take a shower."], "source": "COCTAILL", "targets": ["duscha/vb"]}
 {"id": "ct:a296cbd-a21111b", "unit": 18, "sv": "Emil lyssnar på musik.", "en": ["Emil listens to music.", "Emil is listening to music."], "source": "COCTAILL", "targets": ["lyssna/vb"]}
 {"id": "lb:2a2d97bd-2a271eb6", "unit": 18, "sv": "Det ska vara en hemlighet.", "en": ["It is supposed to be a secret.", "It should be a secret.", "It is going to be a secret."], "source": "LäSBarT", "targets": ["hemlighet/nn", "pron3"]}
@@ -42,15 +42,15 @@
 {"id": "8s:13b6b2e", "unit": 18, "sv": "Den finns på museet.", "en": ["It is at the museum.", "It is in the museum."], "source": "8 Sidor", "targets": ["museum/nn", "pron3"]}
 {"id": "ct:1ac6bf70-1a2c404d", "unit": 18, "sv": "Vi går ofta på teater eller konsert.", "en": ["We often go to the theatre or to a concert.", "We often go to the theater or a concert."], "source": "COCTAILL", "targets": ["konsert/nn"]}
 {"id": "r1:0f9334bb6-0f9759027", "unit": 18, "sv": "Det finns så många skogar.", "en": ["There are so many forests.", "There are so many woods."], "source": "Bonnier novels", "targets": ["pron3", "skog/nn"]}
-{"id": "8s:0a7351d", "unit": 18, "sv": "Han målar tavlor.", "en": ["He paints pictures.", "He paints paintings.", "He is painting pictures."], "source": "8 Sidor", "targets": ["måla/vb", "tavla/nn"]}
 {"id": "r1:7c3dd231-7c311f45", "unit": 18, "sv": "Nu blir det väl snö.", "en": ["Now there will probably be snow.", "Now it will probably snow."], "source": "Bonnier novels", "targets": ["pron3", "snö/nn"]}
+{"id": "8s:0a7351d", "unit": 18, "sv": "Han målar tavlor.", "en": ["He paints pictures.", "He paints paintings.", "He is painting pictures."], "source": "8 Sidor", "targets": ["måla/vb", "tavla/nn"]}
 {"id": "8s:0613898", "unit": 18, "sv": "Huvudstaden heter Ouagadougou.", "en": ["The capital is called Ouagadougou.", "The capital city is called Ouagadougou."], "source": "8 Sidor", "targets": ["huvudstad/nn"]}
 {"id": "ct:f0549508-f012c42e", "unit": 18, "sv": "Älskar du klassisk musik?", "en": ["Do you love classical music?"], "source": "COCTAILL", "targets": ["klassisk/av"]}
 {"id": "ct:f063969d-f0a9163e", "unit": 18, "sv": "Hur ofta köper du blommor?", "en": ["How often do you buy flowers?"], "source": "COCTAILL", "targets": ["köpa/vb"]}
-{"id": "lb:b1c1912c3-b1d7330f1", "unit": 18, "sv": "Det kan vi fixa.", "en": ["We can fix that.", "We can sort that out."], "source": "LäSBarT", "targets": ["fixa/vb", "pron3"]}
 {"id": "8s:9699102", "unit": 18, "sv": "Personalen bestämmer tillsammans vilka böcker som biblioteket ska köpa.", "en": ["The staff decide together which books the library will buy.", "The staff decides together which books the library is going to buy."], "source": "8 Sidor", "targets": ["köpa/vb", "personal/nn"]}
-{"id": "lb:325681829-32d1c51d2", "unit": 18, "sv": "Det känns helt fantastiskt.", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
+{"id": "lb:b1c1912c3-b1d7330f1", "unit": 18, "sv": "Det kan vi fixa.", "en": ["We can fix that.", "We can sort that out."], "source": "LäSBarT", "targets": ["fixa/vb", "pron3"]}
 {"id": "ct:f03ac79f-f0073fc2", "unit": 18, "sv": "Jag fyller år idag.", "en": ["It is my birthday today.", "I have my birthday today."], "source": "COCTAILL", "targets": ["fylla/vb"]}
+{"id": "lb:325681829-32d1c51d2", "unit": 18, "sv": "Det känns helt fantastiskt.", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."], "source": "LäSBarT", "targets": ["kännas/vb", "pron3"]}
 {"id": "ct:d07ec9c-d05fbe4", "unit": 18, "sv": "Brukar du duscha på morgonen?", "en": ["Do you usually shower in the morning?", "Do you usually take a shower in the morning?"], "source": "COCTAILL", "targets": ["duscha/vb"]}
 {"id": "r1:a59266912-a59d5891d", "unit": 18, "sv": "Vill du veta en hemlighet?", "en": ["Do you want to know a secret?"], "source": "Bonnier novels", "targets": ["hemlighet/nn"]}
 {"id": "r1:acbcf157d-acb4c07a3", "unit": 18, "sv": "Vi står på samma sida.", "en": ["We are on the same side.", "We stand on the same side."], "source": "Bonnier novels", "targets": ["sida/nn"]}
@@ -78,9 +78,9 @@
 {"id": "8s:0a60bb6", "unit": 18, "sv": "Museet handlar också om musik.", "en": ["The museum is also about music."], "source": "8 Sidor", "targets": ["museum/nn"]}
 {"id": "8s:03b071b", "unit": 18, "sv": "Konserten är på fredag kväll.", "en": ["The concert is on Friday evening.", "The concert is on Friday night."], "source": "8 Sidor", "targets": ["konsert/nn"]}
 {"id": "r1:8d911150a-8d959afce", "unit": 18, "sv": "Harald kan skogen.", "en": ["Harald knows the forest.", "Harald knows the woods."], "source": "Bonnier novels", "targets": ["skog/nn"]}
+{"id": "8s:7e5bd5b", "unit": 18, "sv": "De klagar på snön.", "en": ["They complain about the snow.", "They are complaining about the snow."], "source": "8 Sidor", "targets": ["pron3", "snö/nn"]}
 {"id": "lb:2a18e54d-2a1cd9a5", "unit": 18, "sv": "Alva ser Love gå fram till tavlan.", "en": ["Alva sees Love walk up to the board.", "Alva sees Love go up to the board.", "Alva sees Love walk up to the painting."], "source": "LäSBarT", "targets": ["tavla/nn"]}
 {"id": "ct:f01e85f6-f01a8692", "unit": 18, "sv": "Målar du?", "en": ["Do you paint?", "Are you painting?"], "source": "COCTAILL", "targets": ["måla/vb"]}
-{"id": "8s:7e5bd5b", "unit": 18, "sv": "De klagar på snön.", "en": ["They complain about the snow.", "They are complaining about the snow."], "source": "8 Sidor", "targets": ["pron3", "snö/nn"]}
 {"id": "8s:f9b6d46", "unit": 18, "sv": "Många sover på stranden.", "en": ["Many sleep on the beach.", "Many people sleep on the beach.", "Many are sleeping on the beach."], "source": "8 Sidor", "targets": ["strand/nn"]}
 {"id": "8s:bebea73", "unit": 18, "sv": "Fabriken ligger utanför huvudstaden Dhaka.", "en": ["The factory is outside the capital Dhaka.", "The factory is located outside the capital Dhaka.", "The factory lies outside the capital Dhaka."], "source": "8 Sidor", "targets": ["huvudstad/nn"]}
 {"id": "8s:7e871f2", "unit": 18, "sv": "Han gör klassisk musik.", "en": ["He makes classical music.", "He is making classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}

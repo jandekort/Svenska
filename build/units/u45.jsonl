@@ -77,24 +77,24 @@
 {"id": "r1:7e4e0624d-7e46553e1", "unit": 45, "sv": "Det här är ju politik.", "en": ["This is politics, after all.", "This is politics, you know."], "source": "Bonnier novels", "targets": ["politik/nn"]}
 {"id": "8s:47d6791", "unit": 45, "sv": "Fem experter vill ha extra skatt på godis och läsk.", "en": ["Five experts want extra tax on sweets and soft drinks.", "Five experts want an extra tax on candy and soda."], "source": "8 Sidor", "targets": ["läsk/nn"]}
 {"id": "lb:2adb4482-2afe3500", "unit": 45, "sv": "Vill ni ha lite kaffe, pojkar?", "en": ["Do you want some coffee, boys?", "Would you like some coffee, boys?"], "source": "LäSBarT", "targets": []}
-{"id": "ct:fa8f7d46-faf6bca0", "unit": 45, "sv": "Vill du ha lite kaffe?", "en": ["Do you want some coffee?", "Would you like some coffee?"], "source": "COCTAILL", "targets": []}
-{"id": "r1:a59fc09e7-a594ac1cd", "unit": 45, "sv": "Det är bara ett glas.", "en": ["It is only a glass.", "It is just one glass."], "source": "Bonnier novels", "targets": []}
+{"id": "ct:fa114d8b-faacafaa", "unit": 45, "sv": "Har ni mat med er?", "en": ["Do you have food with you?"], "source": "COCTAILL", "targets": []}
+{"id": "r1:c4d2f8604-c4d90daea", "unit": 45, "sv": "Det var riktigt kaffe förstås.", "en": ["It was real coffee, of course."], "source": "Bonnier novels", "targets": []}
 {"id": "lb:32284e61e-324ceba51", "unit": 45, "sv": "Det hände inne på en restaurang.", "en": ["It happened inside a restaurant.", "It happened in a restaurant."], "source": "LäSBarT", "targets": []}
 {"id": "8s:134deee", "unit": 45, "sv": "Kaffe är redan ovanligt dyrt.", "en": ["Coffee is already unusually expensive."], "source": "8 Sidor", "targets": []}
-{"id": "ct:1a5898ba-1a91e2cb", "unit": 45, "sv": "Man får inte röka på restauranger.", "en": ["You are not allowed to smoke in restaurants.", "One may not smoke in restaurants.", "You must not smoke in restaurants."], "source": "COCTAILL", "targets": []}
-{"id": "r1:c4d2f8604-c4d90daea", "unit": 45, "sv": "Det var riktigt kaffe förstås.", "en": ["It was real coffee, of course."], "source": "Bonnier novels", "targets": []}
+{"id": "ct:fa8f7d46-faf6bca0", "unit": 45, "sv": "Vill du ha lite kaffe?", "en": ["Do you want some coffee?", "Would you like some coffee?"], "source": "COCTAILL", "targets": []}
+{"id": "r1:c4d8ab0d5-c4d0de601", "unit": 45, "sv": "De behövde kaffe båda två.", "en": ["They both needed coffee.", "Both of them needed coffee."], "source": "Bonnier novels", "targets": []}
 {"id": "lb:8a7760008-8aa5c2012", "unit": 45, "sv": "Har Snurre fått mat?", "en": ["Has Snurre been fed?", "Has Snurre got food?", "Has Snurre had food?"], "source": "LäSBarT", "targets": []}
 {"id": "8s:1350590", "unit": 45, "sv": "Många människor har ingen mat.", "en": ["Many people have no food.", "Many people do not have any food."], "source": "8 Sidor", "targets": []}
-{"id": "ct:1af7e3ec-1a61e8fb", "unit": 45, "sv": "Vad tycker du om för mat?", "en": ["What kind of food do you like?"], "source": "COCTAILL", "targets": []}
-{"id": "r1:c4d8ab0d5-c4d0de601", "unit": 45, "sv": "De behövde kaffe båda två.", "en": ["They both needed coffee.", "Both of them needed coffee."], "source": "Bonnier novels", "targets": []}
-{"id": "8s:13ee87a", "unit": 45, "sv": "Mat måste ju alla ha.", "en": ["Everyone must have food, after all.", "Everyone has to have food, after all.", "Everyone must have food."], "source": "8 Sidor", "targets": []}
-{"id": "ct:4c084d7d-4c770d95", "unit": 45, "sv": "Maten var också god.", "en": ["The food was also good.", "The food was good too."], "source": "COCTAILL", "targets": []}
+{"id": "ct:1a5898ba-1a91e2cb", "unit": 45, "sv": "Man får inte röka på restauranger.", "en": ["You are not allowed to smoke in restaurants.", "One may not smoke in restaurants.", "You must not smoke in restaurants."], "source": "COCTAILL", "targets": []}
 {"id": "r1:cb4f63a7a-cb40aa0e7", "unit": 45, "sv": "Efter lunch var hon tillbaka.", "en": ["After lunch she was back."], "source": "Bonnier novels", "targets": []}
-{"id": "lb:b135530f4-b185b12a9", "unit": 45, "sv": "Jag hade helt glömt bort lunchen.", "en": ["I had completely forgotten the lunch.", "I had completely forgotten about lunch."], "source": "LäSBarT", "targets": []}
-{"id": "8s:3eb152f", "unit": 45, "sv": "De får mat och vatten.", "en": ["They get food and water.", "They are getting food and water."], "source": "8 Sidor", "targets": []}
-{"id": "ct:a205ec5-a2b9c84", "unit": 45, "sv": "Var köper ni bröd?", "en": ["Where do you buy bread?"], "source": "COCTAILL", "targets": []}
+{"id": "8s:13ee87a", "unit": 45, "sv": "Mat måste ju alla ha.", "en": ["Everyone must have food, after all.", "Everyone has to have food, after all.", "Everyone must have food."], "source": "8 Sidor", "targets": []}
+{"id": "ct:1af7e3ec-1a61e8fb", "unit": 45, "sv": "Vad tycker du om för mat?", "en": ["What kind of food do you like?"], "source": "COCTAILL", "targets": []}
 {"id": "r1:ce20562b0-ce293f883", "unit": 45, "sv": "Han stirrade ut över vattnet.", "en": ["He stared out over the water.", "He stared out across the water."], "source": "Bonnier novels", "targets": []}
-{"id": "lb:b196a110e-b165020a4", "unit": 45, "sv": "När blir maten klar?", "en": ["When will the food be ready?", "When is the food going to be ready?"], "source": "LäSBarT", "targets": []}
-{"id": "8s:469787a", "unit": 45, "sv": "Mannen jobbade på en restaurang.", "en": ["The man worked at a restaurant.", "The man worked in a restaurant."], "source": "8 Sidor", "targets": []}
-{"id": "ct:a2201ab-a290eb0", "unit": 45, "sv": "De äter middag på en restaurang.", "en": ["They are eating dinner at a restaurant.", "They eat dinner at a restaurant.", "They are having dinner at a restaurant."], "source": "COCTAILL", "targets": []}
+{"id": "lb:8ae557a3f-8ac65d290", "unit": 45, "sv": "De följer med honom på restaurang.", "en": ["They go with him to a restaurant.", "They come with him to a restaurant.", "They are going with him to a restaurant."], "source": "LäSBarT", "targets": []}
+{"id": "8s:3eb152f", "unit": 45, "sv": "De får mat och vatten.", "en": ["They get food and water.", "They are getting food and water."], "source": "8 Sidor", "targets": []}
+{"id": "ct:4c084d7d-4c770d95", "unit": 45, "sv": "Maten var också god.", "en": ["The food was also good.", "The food was good too."], "source": "COCTAILL", "targets": []}
 {"id": "r1:ddc3e474d-ddcb2a3dc", "unit": 45, "sv": "Över Medelhavet dricker vi kaffe.", "en": ["Over the Mediterranean we drink coffee.", "Over the Mediterranean we are drinking coffee."], "source": "Bonnier novels", "targets": []}
+{"id": "lb:b135530f4-b185b12a9", "unit": 45, "sv": "Jag hade helt glömt bort lunchen.", "en": ["I had completely forgotten the lunch.", "I had completely forgotten about lunch."], "source": "LäSBarT", "targets": []}
+{"id": "8s:469787a", "unit": 45, "sv": "Mannen jobbade på en restaurang.", "en": ["The man worked at a restaurant.", "The man worked in a restaurant."], "source": "8 Sidor", "targets": []}
+{"id": "ct:a205ec5-a2b9c84", "unit": 45, "sv": "Var köper ni bröd?", "en": ["Where do you buy bread?"], "source": "COCTAILL", "targets": []}
+{"id": "r1:ec833a38c-ec8a5b7e4", "unit": 45, "sv": "De pekade ut mot vattnet.", "en": ["They pointed out towards the water.", "They pointed out toward the water."], "source": "Bonnier novels", "targets": []}

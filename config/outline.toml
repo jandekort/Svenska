@@ -2,7 +2,8 @@
 #
 # The chapter themes and the ORDER in which grammar is introduced follow the
 # "Swedish Basic Course" of the Foreign Service Institute (U.S. Department of State, 1982),
-# a public-domain work. The split into five small units per chapter is ours.
+# a public-domain work. The split into five small units per chapter is ours, and so are the
+# chapter titles: each names what the chapter's theme lists make its sentences about.
 #
 # For each unit:  focus = what the unit is about (for people; not used by the code)
 #                 opens = grammar features allowed from this unit on (see README, "Grammar features")
@@ -19,18 +20,18 @@ units = [
   { focus = "questions and word order", opens = [], practise = ["question"] },
   { focus = "vocabulary", opens = [] },
   { focus = "auxiliaries with an infinitive: kan, vill, ska, måste", opens = ["inf"] },
-  { focus = "talking about the future: ska, kommer att", opens = [] },
+  { focus = "talking about the future: ska, kommer att", opens = [], practise = ["skola/vb"] },
 ]
 
 [[chapter]]
-title = "Meeting People"
+title = "People and Time"
 themes = ["greetings", "people", "time"]
 units = [
   { focus = "definite singular: bilen, huset", opens = ["def"] },
   { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
   { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av"] },
-  { focus = "days of the week", opens = [] },
-  { focus = "och, men, eller, för, så", opens = [] },
+  { focus = "days of the week", opens = [], practise = ["måndag/nn", "tisdag/nn", "onsdag/nn", "torsdag/nn", "fredag/nn", "lördag/nn", "söndag/nn"] },
+  { focus = "och, men, eller, för, så", opens = [], practise = ["och/x", "men/x", "eller/x", "för/x", "så/x"] },
 ]
 
 [[chapter]]
@@ -41,18 +42,18 @@ units = [
   { focus = "the relative pronoun som", opens = ["rel"] },
   { focus = "placement of adverbs: inte, alltid", opens = [], practise = ["advpos"] },
   { focus = "vocabulary", opens = [] },
-  { focus = "numbers", opens = [] },
+  { focus = "numbers", opens = [], practise = ["två/nl", "tre/nl", "fyra/nl", "fem/nl", "sex/nl", "sju/nl", "åtta/nl", "nio/nl", "tio/nl"] },
 ]
 
 [[chapter]]
-title = "Seeing the Sights"
+title = "Places and the Arts"
 themes = ["places", "geography", "arts"]
 units = [
   { focus = "adjectives ending in -a, plural and definite: trötta, den stora bilen", opens = ["adjdef"] },
   { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
   { focus = "den, det, de as pronouns", opens = [], practise = ["pron3"] },
   { focus = "vocabulary", opens = [] },
-  { focus = "verbs ending in -s: finns, hoppas", opens = [] },
+  { focus = "verbs ending in -s: finns, hoppas", opens = [], practise = ["finnas/vb", "hoppas/vb", "träffas/vb", "minnas/vb", "saknas/vb", "behövas/vb"] },
 ]
 
 [[chapter]]
@@ -62,7 +63,7 @@ units = [
   { focus = "possessives and the genitive: min, din, Annas", opens = ["poss", "gen"] },
   { focus = "first conjugation, past and supine: talade, talat", opens = ["v1"] },
   { focus = "word order after adverbs and in subordinate clauses", opens = [], practise = ["subadv"] },
-  { focus = "perfect and pluperfect: har talat, hade talat", opens = [] },
+  { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
 
@@ -72,13 +73,13 @@ themes = ["time", "colors", "feelings", "hobbies"]
 units = [
   { focus = "consolidation", opens = [] },
   { focus = "consolidation", opens = [] },
-  { focus = "mycket and många, lite and få", opens = [] },
+  { focus = "mycket and många, lite and få", opens = [], practise = ["mycket/x", "många/x", "lite/x", "få/av"] },
   { focus = "consolidation", opens = [] },
   { focus = "consolidation", opens = [] },
 ]
 
 [[chapter]]
-title = "At the Office"
+title = "Work, Money and School"
 themes = ["work", "business", "communication", "education"]
 units = [
   { focus = "definite plural: bilarna, husen", opens = ["defplur"] },
@@ -89,7 +90,7 @@ units = [
 ]
 
 [[chapter]]
-title = "Shopping for Clothes"
+title = "Clothes and Things"
 themes = ["clothing", "colors", "objects"]
 units = [
   { focus = "vilken, vilket, vilka", opens = [], practise = ["vilken/x", "vilket/x", "vilka/x"] },
@@ -100,7 +101,7 @@ units = [
 ]
 
 [[chapter]]
-title = "Eating in a Restaurant"
+title = "Food and Drink"
 themes = ["food"]
 units = [
   { focus = "comparison of adjectives: större, störst", opens = ["cmp"] },
@@ -111,7 +112,7 @@ units = [
 ]
 
 [[chapter]]
-title = "An Evening Out"
+title = "Free Time and the Arts"
 themes = ["hobbies", "arts", "feelings"]
 units = [
   { focus = "reflexive verbs: sätta sig", opens = ["refl"] },
@@ -122,21 +123,21 @@ units = [
 ]
 
 [[chapter]]
-title = "Nations, Languages and Nationalities"
+title = "Countries, Travel and People"
 themes = ["geography", "travel", "people"]
 units = [
   { focus = "the pronoun man", opens = [], practise = ["man/x"] },
-  { focus = "time adverbials", opens = [] },
-  { focus = "nations, nationalities, languages", opens = [] },
+  { focus = "time adverbials", opens = [], practise = ["nu/x", "snart/x", "ofta/x", "alltid/x", "aldrig/x", "ibland/x"] },
+  { focus = "nations, nationalities, languages", opens = [], practise = ["svensk/av", "engelsk/av", "tysk/av", "fransk/av", "språk/nn", "land/nn"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
 ]
 
 [[chapter]]
-title = "Social Gatherings"
+title = "People and Communication"
 themes = ["people", "feelings", "celebration", "communication"]
 units = [
-  { focus = "prepositions of place", opens = [] },
+  { focus = "prepositions of place", opens = [], practise = ["vid/x", "hos/x", "under/x", "över/x", "mellan/x", "bakom/x", "framför/x", "bredvid/x"] },
   { focus = "placement of adverbs, continued", opens = [], practise = ["advpos", "subadv"] },
   { focus = "idiomatic expressions", opens = [], practise = ["idiom"] },
   { focus = "vocabulary", opens = [] },
@@ -144,7 +145,7 @@ units = [
 ]
 
 [[chapter]]
-title = "On the Way to the Country"
+title = "Nature, Animals and Travel"
 themes = ["nature", "animals", "travel"]
 units = [
   { focus = "fourth conjugation and irregular verbs, past and supine: skrev, skrivit", opens = ["v4"] },
@@ -155,7 +156,7 @@ units = [
 ]
 
 [[chapter]]
-title = "On the Island"
+title = "Health, Nature and Sport"
 themes = ["nature", "animals", "sports", "health"]
 units = [
   { focus = "past participles: stängd, skriven", opens = ["pcprf"] },
@@ -166,7 +167,7 @@ units = [
 ]
 
 [[chapter]]
-title = "Holidays and Traditions"
+title = "Traditions and Beliefs"
 themes = ["celebration", "belief", "food"]
 units = [
   { focus = "compound nouns", opens = [], practise = ["compound"] },

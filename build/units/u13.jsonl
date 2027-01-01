@@ -11,16 +11,15 @@
 {"id": "lb:b145168d8-b19bb323a", "unit": 13, "sv": "Jobbet tar alldeles för mycket tid.", "en": ["The job takes far too much time.", "Work takes far too much time."], "source": "LäSBarT", "targets": ["alldeles/x"]}
 {"id": "lb:3246413b6-3217d8d39", "unit": 13, "sv": "FN behöver en ny chef.", "en": ["The UN needs a new head.", "The UN needs a new boss.", "The UN needs a new chief."], "source": "LäSBarT", "targets": ["ny/av"]}
 {"id": "8s:7b14f71", "unit": 13, "sv": "Samma sak gäller författare.", "en": ["The same thing applies to authors.", "The same applies to authors.", "The same thing applies to writers."], "source": "8 Sidor", "targets": ["sak/nn"]}
-{"id": "ct:f093f79f-f06f4739", "unit": 13, "sv": "Kärt barn har många namn.", "en": ["A dear child has many names.", "A beloved child has many names."], "source": "COCTAILL", "targets": ["namn/nn"]}
 {"id": "r1:4575c503-457255dd", "unit": 13, "sv": "Mamma klagar alltid.", "en": ["Mom always complains.", "Mom is always complaining.", "Mum always complains."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
 {"id": "lb:323ad283d-3277b68fc", "unit": 13, "sv": "Skolan ska vara öppen för alla.", "en": ["The school should be open to everyone.", "The school should be open for everyone.", "The school should be open to all."], "source": "LäSBarT", "targets": ["öppen/av"]}
 {"id": "8s:85f5123", "unit": 13, "sv": "Bland dem finns ofta barn.", "en": ["Among them there are often children.", "There are often children among them."], "source": "8 Sidor", "targets": ["advpos", "bland/x"]}
+{"id": "r1:7e44d0d0b-7e4d94aaa", "unit": 13, "sv": "Barnet får namnet Ernst Mikael.", "en": ["The child gets the name Ernst Mikael.", "The child is given the name Ernst Mikael."], "source": "Bonnier novels", "targets": ["namn/nn"]}
 {"id": "ct:1a7070d4-1ac0da61", "unit": 13, "sv": "Man börjar skolan när man är sex eller sju år.", "en": ["You start school when you are six or seven years old.", "One starts school when one is six or seven years old."], "source": "COCTAILL", "targets": ["sju/nl"]}
 {"id": "lb:104a3f4c-10559308", "unit": 13, "sv": "Jag får kolla.", "en": ["I will have to check.", "I have to check."], "source": "LäSBarT", "targets": ["kolla/vb"]}
 {"id": "lb:b127086ad-b19ff3e36", "unit": 13, "sv": "Mormor kan vakna.", "en": ["Grandma may wake up.", "Grandma can wake up.", "Grandmother may wake up."], "source": "LäSBarT", "targets": ["vakna/vb"]}
 {"id": "lb:2a2768c0-2a01b9e8", "unit": 13, "sv": "Mamma och pappa sover.", "en": ["Mom and Dad are sleeping.", "Mum and Dad are sleeping.", "Mom and Dad sleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
 {"id": "8s:7b04ca6", "unit": 13, "sv": "Allt fler saknar jobb.", "en": ["More and more people lack a job.", "More and more people are without a job."], "source": "8 Sidor", "targets": ["allt/x"]}
-{"id": "ct:f001b8f7-f0efe6e3", "unit": 13, "sv": "Vi ser en massa affärer.", "en": ["We see a lot of shops.", "We see a lot of stores."], "source": "COCTAILL", "targets": ["massa/nn"]}
 {"id": "8s:3e8e9d0", "unit": 13, "sv": "Mannen är advokat.", "en": ["The man is a lawyer."], "source": "8 Sidor", "targets": ["advokat/nn"]}
 {"id": "ct:2c7dd1e7-2cc07fe2", "unit": 13, "sv": "Jag är arbetslös så jag måste söka jobb.", "en": ["I am unemployed, so I have to look for a job.", "I am unemployed, so I must look for work."], "source": "COCTAILL", "targets": ["arbetslös/av"]}
 {"id": "ct:290ce1f-29579b5", "unit": 13, "sv": "Håller du med farmor?", "en": ["Do you agree with Grandma?", "Do you agree with Grandmother?"], "source": "COCTAILL", "targets": ["farmor/nn"]}
@@ -32,13 +31,10 @@
 {"id": "r1:bb977a1e9-bb9b0baa8", "unit": 13, "sv": "Pappa har alldeles rätt.", "en": ["Dad is absolutely right.", "Dad is completely right."], "source": "Bonnier novels", "targets": ["alldeles/x"]}
 {"id": "ct:a2332af-a298279", "unit": 13, "sv": "Emil har en ny lärare.", "en": ["Emil has a new teacher."], "source": "COCTAILL", "targets": ["ny/av"]}
 {"id": "lb:2a1633b4-2a9a03e4", "unit": 13, "sv": "Det är alltid samma sak.", "en": ["It is always the same thing."], "source": "LäSBarT", "targets": ["advpos", "sak/nn"]}
-{"id": "r1:7e44d0d0b-7e4d94aaa", "unit": 13, "sv": "Barnet får namnet Ernst Mikael.", "en": ["The child gets the name Ernst Mikael.", "The child is given the name Ernst Mikael."], "source": "Bonnier novels", "targets": ["namn/nn"]}
-{"id": "lb:3216d2cfd-322b49fb4", "unit": 13, "sv": "Om några veckor kommer domen.", "en": ["In a few weeks the verdict comes.", "In a few weeks the verdict will come.", "The verdict comes in a few weeks."], "source": "LäSBarT", "targets": ["dom/nn"]}
 {"id": "r1:4e0a4ee89-4e02676f8", "unit": 13, "sv": "Han är inne hos mamma.", "en": ["He is in with Mom.", "He is inside with Mom.", "He is in with Mum."], "source": "Bonnier novels", "targets": ["inne/x"]}
 {"id": "r1:fbcf1f244-fbcc5df81", "unit": 13, "sv": "Pojken sover.", "en": ["The boy is sleeping.", "The boy sleeps.", "The boy is asleep."], "source": "Bonnier novels", "targets": ["sova/vb"]}
 {"id": "lb:2a01f0d0-2a948e49", "unit": 13, "sv": "Kanske morfar inte hör vad hon säger.", "en": ["Maybe Grandpa does not hear what she is saying.", "Perhaps Grandpa does not hear what she says.", "Maybe Grandfather does not hear what she is saying."], "source": "LäSBarT", "targets": ["höra/vb"]}
 {"id": "8s:1650e9e", "unit": 13, "sv": "Allt fler människor får jobb.", "en": ["More and more people are getting jobs.", "More and more people get jobs."], "source": "8 Sidor", "targets": ["allt/x"]}
-{"id": "r1:ae83f4b03-ae819fcc6", "unit": 13, "sv": "Massor av flickor tar arbete nu.", "en": ["Lots of girls are taking jobs now.", "Lots of girls take jobs now."], "source": "Bonnier novels", "targets": ["massa/nn"]}
 {"id": "8s:850d32d", "unit": 13, "sv": "Systern heter Kate.", "en": ["The sister is called Kate.", "The sister's name is Kate."], "source": "8 Sidor", "targets": ["syster/nn"]}
 {"id": "ct:1a960700-1a1fc1ca", "unit": 13, "sv": "Han är advokat.", "en": ["He is a lawyer."], "source": "COCTAILL", "targets": ["advokat/nn"]}
 {"id": "8s:7283a85", "unit": 13, "sv": "Många unga föräldrar är arbetslösa.", "en": ["Many young parents are unemployed."], "source": "8 Sidor", "targets": ["arbetslös/av", "förälder/nn"]}
@@ -49,9 +45,10 @@
 {"id": "ct:f0e2dfb8-f054379b", "unit": 13, "sv": "Vi måste hitta nya kunder!", "en": ["We have to find new customers!", "We must find new customers!"], "source": "COCTAILL", "targets": ["kund/nn", "ny/av"]}
 {"id": "lb:b1f331224-b17fb5e4b", "unit": 13, "sv": "Den är alldeles ny.", "en": ["It is brand new.", "It is completely new."], "source": "LäSBarT", "targets": ["alldeles/x", "ny/av"]}
 {"id": "8s:cc82ac6", "unit": 13, "sv": "Alla barn gillar inte samma saker.", "en": ["Not all children like the same things.", "All children do not like the same things."], "source": "8 Sidor", "targets": ["advpos", "sak/nn"]}
+{"id": "lb:3216d2cfd-322b49fb4", "unit": 13, "sv": "Om några veckor kommer domen.", "en": ["In a few weeks the verdict comes.", "In a few weeks the verdict will come.", "The verdict comes in a few weeks."], "source": "LäSBarT", "targets": ["dom/nn"]}
 {"id": "ct:d0c984b-d0d6d7e", "unit": 13, "sv": "Är Annika inne?", "en": ["Is Annika in?", "Is Annika inside?"], "source": "COCTAILL", "targets": ["inne/x"]}
 {"id": "ct:fa2d6123-fa567b86", "unit": 13, "sv": "Är den öppen nu?", "en": ["Is it open now?"], "source": "COCTAILL", "targets": ["öppen/av"]}
-{"id": "lb:2a334b05-2a29e553", "unit": 13, "sv": "Klockan är bara halv sju.", "en": ["It is only half past six.", "It is only six thirty."], "source": "LäSBarT", "targets": ["advpos", "sju/nl"]}
+{"id": "ct:9dbd8418-9d63c1de", "unit": 13, "sv": "Vilka namn är vanliga?", "en": ["Which names are common?", "What names are common?"], "source": "COCTAILL", "targets": ["namn/nn"]}
 {"id": "lb:b1962789f-b1cb36f4f", "unit": 13, "sv": "Först måste vi kolla.", "en": ["First we have to check.", "First we must check."], "source": "LäSBarT", "targets": ["kolla/vb"]}
 {"id": "lb:2a3a765c-2acc0b56", "unit": 13, "sv": "Hon vaknar.", "en": ["She wakes up.", "She is waking up."], "source": "LäSBarT", "targets": ["vakna/vb"]}
 {"id": "lb:10372c63-10663932", "unit": 13, "sv": "Kanske sover hon.", "en": ["Maybe she is sleeping.", "Perhaps she is sleeping.", "Maybe she is asleep."], "source": "LäSBarT", "targets": ["sova/vb"]}
@@ -61,40 +58,43 @@
 {"id": "r1:6e53972bc-6e5fada3e", "unit": 13, "sv": "Han har pengar på banken.", "en": ["He has money in the bank."], "source": "Bonnier novels", "targets": ["bank/nn"]}
 {"id": "8s:f91ad81", "unit": 13, "sv": "Vad är ett hem?", "en": ["What is a home?"], "source": "8 Sidor", "targets": ["hem/nn"]}
 {"id": "8s:030e2c7", "unit": 13, "sv": "Nu är han skådespelare.", "en": ["Now he is an actor.", "He is an actor now."], "source": "8 Sidor", "targets": ["skådespelare/nn"]}
-{"id": "ct:9dbd8418-9d63c1de", "unit": 13, "sv": "Vilka namn är vanliga?", "en": ["Which names are common?", "What names are common?"], "source": "COCTAILL", "targets": ["namn/nn"]}
+{"id": "ct:d0e6cdb-d027b56", "unit": 13, "sv": "Åsa har en syster och en bror.", "en": ["Åsa has a sister and a brother."], "source": "COCTAILL", "targets": ["bror/nn", "syster/nn"]}
 {"id": "lb:b1c31e67d-b198f0442", "unit": 13, "sv": "Han är här inne.", "en": ["He is in here."], "source": "LäSBarT", "targets": ["inne/x"]}
 {"id": "lb:32fca9730-32e262e63", "unit": 13, "sv": "Bland annat Volvo får problem.", "en": ["Volvo, among others, gets problems.", "Volvo, among others, is getting problems."], "source": "LäSBarT", "targets": ["bland/x"]}
+{"id": "lb:100cd8e5-10733756", "unit": 13, "sv": "Det är ett bra namn.", "en": ["It is a good name.", "That is a good name."], "source": "LäSBarT", "targets": ["namn/nn"]}
+{"id": "lb:2a334b05-2a29e553", "unit": 13, "sv": "Klockan är bara halv sju.", "en": ["It is only half past six.", "It is only six thirty."], "source": "LäSBarT", "targets": ["advpos", "sju/nl"]}
 {"id": "ct:1a5622d6-1a6cdff9", "unit": 13, "sv": "Det måste han kolla upp.", "en": ["He has to check that.", "He must check that.", "He has to check that out."], "source": "COCTAILL", "targets": ["kolla/vb"]}
 {"id": "ct:f06e770a-f0136bf6", "unit": 13, "sv": "Jag vaknar aldrig.", "en": ["I never wake up."], "source": "COCTAILL", "targets": ["advpos", "vakna/vb"]}
 {"id": "8s:9636cc4", "unit": 13, "sv": "Allt fler är utan jobb.", "en": ["More and more people are without a job.", "More and more people are without jobs.", "More and more are without a job."], "source": "8 Sidor", "targets": ["allt/x"]}
-{"id": "r1:4e0cd620d-4e07ac583", "unit": 13, "sv": "Menar ni att han inte har en massa pengar egentligen?", "en": ["Do you mean that he does not really have a lot of money?", "Do you mean that he does not actually have a lot of money?"], "source": "Bonnier novels", "targets": ["massa/nn"]}
-{"id": "lb:2ace4f77-2abcd00a", "unit": 13, "sv": "Sofia och Petra är systrar.", "en": ["Sofia and Petra are sisters."], "source": "LäSBarT", "targets": ["syster/nn"]}
 {"id": "ct:a2e75e9-a2166c2", "unit": 13, "sv": "Vad ska han göra på banken på tisdag?", "en": ["What is he going to do at the bank on Tuesday?", "What will he do at the bank on Tuesday?"], "source": "COCTAILL", "targets": ["bank/nn"]}
 {"id": "r1:56c07cbd3-56cce276b", "unit": 13, "sv": "Vi kan inte betala dem någon lön.", "en": ["We cannot pay them any salary.", "We cannot pay them any wages."], "source": "Bonnier novels", "targets": ["advpos", "lön/nn"]}
 {"id": "r1:4fee58f30-4fe09feb4", "unit": 13, "sv": "Hon har ju så snälla föräldrar.", "en": ["She has such kind parents, after all.", "She has such nice parents, after all."], "source": "Bonnier novels", "targets": ["förälder/nn"]}
-{"id": "ct:d0e6cdb-d027b56", "unit": 13, "sv": "Åsa har en syster och en bror.", "en": ["Åsa has a sister and a brother."], "source": "COCTAILL", "targets": ["bror/nn", "syster/nn"]}
 {"id": "ct:f0166608-f0bd3212", "unit": 13, "sv": "Mamman träffar en ny man.", "en": ["The mother meets a new man.", "The mother is meeting a new man."], "source": "COCTAILL", "targets": ["ny/av"]}
 {"id": "lb:32b7b4293-3264fdf42", "unit": 13, "sv": "Vi ska klaga på domen.", "en": ["We are going to complain about the verdict.", "We will complain about the verdict.", "We are going to appeal the verdict."], "source": "LäSBarT", "targets": ["dom/nn", "klaga/vb"]}
 {"id": "8s:cc50582", "unit": 13, "sv": "Skolan har öppet som vanligt igen på fredagen.", "en": ["The school is open as usual again on Friday."], "source": "8 Sidor", "targets": ["öppen/av"]}
+{"id": "lb:2a1b3143-2ad8cc5a", "unit": 13, "sv": "Hon känner inte igen namnet.", "en": ["She does not recognize the name.", "She does not recognise the name."], "source": "LäSBarT", "targets": ["advpos", "namn/nn"]}
 {"id": "ct:a2f61d9-a25df24", "unit": 13, "sv": "Linda vaknar halv sju.", "en": ["Linda wakes up at half past six.", "Linda wakes at half past six."], "source": "COCTAILL", "targets": ["sju/nl", "vakna/vb"]}
-{"id": "8s:3e6520c", "unit": 13, "sv": "Massor av människor är utan jobb.", "en": ["Lots of people are without a job.", "Lots of people are without jobs.", "Lots of people are out of work."], "source": "8 Sidor", "targets": ["massa/nn"]}
 {"id": "lb:8a60493ad-8ae8b978c", "unit": 13, "sv": "Ibland är också farfar och farmor med.", "en": ["Sometimes Grandpa and Grandma are there too.", "Sometimes Grandfather and Grandmother come along too."], "source": "LäSBarT", "targets": ["advpos", "farmor/nn"]}
 {"id": "ct:a24639d-a299caa", "unit": 13, "sv": "Han vill också träffa en ny kvinna.", "en": ["He also wants to meet a new woman.", "He wants to meet a new woman too."], "source": "COCTAILL", "targets": ["advpos", "ny/av"]}
 {"id": "r1:7e409470c-7e43b2921", "unit": 13, "sv": "Farfar och farmor kommer inte tillbaka.", "en": ["Grandpa and Grandma are not coming back.", "Grandpa and Grandma do not come back.", "Grandfather and Grandmother are not coming back."], "source": "Bonnier novels", "targets": ["advpos", "farmor/nn"]}
 {"id": "lb:108fd0f4-10f231f9", "unit": 13, "sv": "Jag kan inte sova.", "en": ["I cannot sleep."], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "ct:a24e47e-a23edd7", "unit": 13, "sv": "Klara sover inte.", "en": ["Klara is not sleeping.", "Klara does not sleep.", "Klara is not asleep."], "source": "COCTAILL", "targets": ["advpos", "sova/vb"]}
 {"id": "ct:fa4b5d9b-fad97631", "unit": 13, "sv": "Sover de redan?", "en": ["Are they already sleeping?", "Are they sleeping already?", "Are they already asleep?"], "source": "COCTAILL", "targets": ["advpos", "sova/vb"]}
-{"id": "lb:b187b40b1-b1dcab00a", "unit": 13, "sv": "Amanda sover inte, Jonathan!", "en": ["Amanda is not sleeping, Jonathan!", "Amanda is not asleep, Jonathan!"], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:00efee49-00ef8d25", "unit": 13, "sv": "Jag hör inte.", "en": ["I do not hear.", "I cannot hear."], "source": "Bonnier novels", "targets": ["advpos", "höra/vb"]}
+{"id": "lb:b187b40b1-b1dcab00a", "unit": 13, "sv": "Amanda sover inte, Jonathan!", "en": ["Amanda is not sleeping, Jonathan!", "Amanda is not asleep, Jonathan!"], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:07763398c-077a509f4", "unit": 13, "sv": "Thomas sover redan.", "en": ["Thomas is already sleeping.", "Thomas is already asleep.", "Thomas is sleeping already."], "source": "Bonnier novels", "targets": ["advpos", "sova/vb"]}
 {"id": "ct:a20f018-a2b50b2", "unit": 13, "sv": "Han kan inte sova.", "en": ["He cannot sleep."], "source": "COCTAILL", "targets": ["advpos", "sova/vb"]}
-{"id": "lb:2a1b3143-2ad8cc5a", "unit": 13, "sv": "Hon känner inte igen namnet.", "en": ["She does not recognize the name.", "She does not recognise the name."], "source": "LäSBarT", "targets": ["advpos", "namn/nn"]}
 {"id": "ct:a273909-a289642", "unit": 13, "sv": "Kan du inte sova?", "en": ["Can you not sleep?", "Are you not able to sleep?"], "source": "COCTAILL", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:7e4941f69-7e45141c6", "unit": 13, "sv": "Stig hör inte.", "en": ["Stig does not hear.", "Stig cannot hear."], "source": "Bonnier novels", "targets": ["advpos", "höra/vb"]}
-{"id": "lb:b14be9f65-b1575e638", "unit": 13, "sv": "Kan du inte sova, Tess?", "en": ["Can you not sleep, Tess?", "Are you not able to sleep, Tess?"], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:8d9615ce2-8d9b7374d", "unit": 13, "sv": "Hon sover aldrig.", "en": ["She never sleeps."], "source": "Bonnier novels", "targets": ["advpos", "sova/vb"]}
-{"id": "lb:100660d1-1051a9d5", "unit": 13, "sv": "Maja är inte ensam här inne.", "en": ["Maja is not alone in here."], "source": "LäSBarT", "targets": ["advpos", "inne/x"]}
-{"id": "r1:acb377e4e-acb02f97e", "unit": 13, "sv": "Hon klagar aldrig.", "en": ["She never complains."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
 {"id": "8s:16a3e21", "unit": 13, "sv": "Hon tycker inte att lönen är okej.", "en": ["She does not think that the salary is okay.", "She does not think the pay is okay.", "She does not think that the wages are okay."], "source": "8 Sidor", "targets": ["advpos", "lön/nn"]}
-{"id": "8s:3ec40f8", "unit": 13, "sv": "Lagen kan också tjäna massor med pengar.", "en": ["The teams can also earn lots of money.", "The teams can also make lots of money.", "The teams can also earn a lot of money."], "source": "8 Sidor", "targets": ["advpos", "massa/nn"]}
+{"id": "r1:acb377e4e-acb02f97e", "unit": 13, "sv": "Hon klagar aldrig.", "en": ["She never complains."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
+{"id": "lb:b14be9f65-b1575e638", "unit": 13, "sv": "Kan du inte sova, Tess?", "en": ["Can you not sleep, Tess?", "Are you not able to sleep, Tess?"], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:acbe443cb-acb8d7615", "unit": 13, "sv": "Jag klagar inte.", "en": ["I am not complaining.", "I do not complain."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
+{"id": "lb:100660d1-1051a9d5", "unit": 13, "sv": "Maja är inte ensam här inne.", "en": ["Maja is not alone in here."], "source": "LäSBarT", "targets": ["advpos", "inne/x"]}
+{"id": "lb:2ace4f77-2abcd00a", "unit": 13, "sv": "Sofia och Petra är systrar.", "en": ["Sofia and Petra are sisters."], "source": "LäSBarT", "targets": ["syster/nn"]}
+{"id": "r1:7e42359d4-7e43ada41", "unit": 13, "sv": "Hon ser på farmor.", "en": ["She looks at Grandma.", "She is looking at Grandma.", "She looks at Grandmother."], "source": "Bonnier novels", "targets": ["farmor/nn"]}
+{"id": "lb:b1088bd66-b189b1a11", "unit": 13, "sv": "Vi måste säga till farmor.", "en": ["We must tell Grandma.", "We have to tell Grandma.", "We must tell Grandmother."], "source": "LäSBarT", "targets": ["farmor/nn"]}
+{"id": "ct:fa6a58a7-fac2509a", "unit": 13, "sv": "Jag har två systrar.", "en": ["I have two sisters."], "source": "COCTAILL", "targets": ["syster/nn"]}
+{"id": "r1:7e4c4fde2-7e4c49f5b", "unit": 13, "sv": "Farmor ser på farfar.", "en": ["Grandma looks at Grandpa.", "Grandma is looking at Grandpa.", "Grandmother looks at Grandfather."], "source": "Bonnier novels", "targets": ["farmor/nn"]}
+{"id": "r1:d0254294-d0230d3b", "unit": 13, "sv": "Han ser på farmor.", "en": ["He looks at Grandma.", "He is looking at Grandma.", "He looks at Grandmother."], "source": "Bonnier novels", "targets": ["farmor/nn"]}

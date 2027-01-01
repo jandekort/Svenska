@@ -32,13 +32,15 @@
 {"id": "8s:13225cb", "unit": 12, "sv": "Fler är utan jobb länge.", "en": ["More people are without a job for a long time.", "More are without a job for a long time.", "More people are without work for a long time."], "source": "8 Sidor", "targets": ["utan/x"]}
 {"id": "8s:8517b53", "unit": 12, "sv": "Flera tusen av dem är barn.", "en": ["Several thousand of them are children."], "source": "8 Sidor", "targets": ["tusen/nl"]}
 {"id": "lb:b1a6cc1a9-b1a9552a9", "unit": 12, "sv": "Klockan är bara tio.", "en": ["It is only ten o'clock.", "It is only ten."], "source": "LäSBarT", "targets": ["tio/nl"]}
-{"id": "ct:9d4363a0-9dc47ef4", "unit": 12, "sv": "Han heter alltså Håkan.", "en": ["So his name is Håkan.", "So he is called Håkan."], "source": "COCTAILL", "targets": ["alltså/x"]}
+{"id": "lb:2aca863a-2ab7a7f5", "unit": 12, "sv": "Är det möjligt?", "en": ["Is it possible?", "Is that possible?"], "source": "LäSBarT", "targets": ["möjlig/av"]}
+{"id": "r1:8d957bbd4-8d900710a", "unit": 12, "sv": "Den är skön.", "en": ["It is comfortable.", "It is nice."], "source": "Bonnier novels", "targets": ["skön/av"]}
 {"id": "lb:2a36ac37-2a10b372", "unit": 12, "sv": "Love vet inte vilket.", "en": ["Love does not know which.", "Love does not know which one."], "source": "LäSBarT", "targets": ["vilket/x"]}
 {"id": "ct:face2c59-fa089dd4", "unit": 12, "sv": "Vilket program kommer sedan?", "en": ["Which programme comes next?", "Which program comes next?", "Which programme comes afterwards?"], "source": "COCTAILL", "targets": ["program/nn", "vilket/x"]}
 {"id": "lb:322948f6d-32c1b8487", "unit": 12, "sv": "Lagen är inte klar.", "en": ["The law is not ready.", "The law is not finished."], "source": "LäSBarT", "targets": ["lag/nn"]}
 {"id": "8s:96e9544", "unit": 12, "sv": "Hon hjälper pojken.", "en": ["She helps the boy.", "She is helping the boy."], "source": "8 Sidor", "targets": ["pojke/nn"]}
 {"id": "lb:b1b00a761-b15593721", "unit": 12, "sv": "Efter honom kommer en flicka.", "en": ["After him comes a girl.", "A girl comes after him."], "source": "LäSBarT", "targets": ["flicka/nn"]}
 {"id": "ct:f0932b50-f024abfe", "unit": 12, "sv": "Det är morfar.", "en": ["It is Grandpa.", "It is Grandfather.", "That is Grandpa."], "source": "COCTAILL", "targets": ["morfar/nn"]}
+{"id": "ct:a2dbc9f-a2c4afc", "unit": 12, "sv": "Han är ledig.", "en": ["He is free.", "He is off.", "He is off work."], "source": "COCTAILL", "targets": ["ledig/av"]}
 {"id": "ct:f01bc923-f047c2a9", "unit": 12, "sv": "Läraren är trött idag.", "en": ["The teacher is tired today."], "source": "COCTAILL", "targets": ["lärare/nn"]}
 {"id": "lb:2abc501d-2a801bce", "unit": 12, "sv": "Här finns ju inga affärer!", "en": ["There are no shops here!", "There are no stores here!"], "source": "LäSBarT", "targets": ["affär/nn"]}
 {"id": "r1:bb9264765-bb9d207e7", "unit": 12, "sv": "Jag behöver ingen läkare.", "en": ["I do not need a doctor.", "I need no doctor."], "source": "Bonnier novels", "targets": ["läkare/nn"]}
@@ -50,12 +52,12 @@
 {"id": "lb:2a9e7bb9-2a5f65fd", "unit": 12, "sv": "Efter ett tag stannar Berra.", "en": ["After a while Berra stops.", "After a while Berra stays."], "source": "LäSBarT", "targets": ["tag/nn"]}
 {"id": "8s:3ee4e1a", "unit": 12, "sv": "Många unga är utan jobb.", "en": ["Many young people are without a job.", "Many young people are without jobs.", "Many young people are out of work."], "source": "8 Sidor", "targets": ["ung/av", "utan/x"]}
 {"id": "ct:fa9338b2-fa9dd723", "unit": 12, "sv": "Kommer det tio personer?", "en": ["Are ten people coming?", "Are there ten people coming?"], "source": "COCTAILL", "targets": ["tio/nl"]}
+{"id": "lb:b109fb5f0-b105037a0", "unit": 12, "sv": "Det är möjligt.", "en": ["It is possible.", "That is possible."], "source": "LäSBarT", "targets": ["möjlig/av"]}
 {"id": "lb:b1787e389-b18c7cc9d", "unit": 12, "sv": "När hämtar de honom?", "en": ["When are they picking him up?", "When do they pick him up?", "When are they fetching him?"], "source": "LäSBarT", "targets": ["hämta/vb"]}
 {"id": "ct:fa506752-fa9df9d3", "unit": 12, "sv": "Vilka program brukar de titta på?", "en": ["Which programmes do they usually watch?", "Which programs do they usually watch?", "What programmes do they usually watch?"], "source": "COCTAILL", "targets": ["program/nn", "vilka/x"]}
 {"id": "lb:32fe5735e-32bc545a8", "unit": 12, "sv": "Det är emot lagen.", "en": ["It is against the law.", "That is against the law."], "source": "LäSBarT", "targets": ["lag/nn"]}
 {"id": "8s:cca6f26", "unit": 12, "sv": "Pojken heter Dante.", "en": ["The boy is called Dante.", "The boy is named Dante.", "The boy's name is Dante."], "source": "8 Sidor", "targets": ["pojke/nn"]}
 {"id": "r1:4e0c6dba5-4e0efcb36", "unit": 12, "sv": "Flickan tittar på honom.", "en": ["The girl looks at him.", "The girl is looking at him."], "source": "Bonnier novels", "targets": ["flicka/nn"]}
-{"id": "ct:a2dbc9f-a2c4afc", "unit": 12, "sv": "Han är ledig.", "en": ["He is free.", "He is off.", "He is off work."], "source": "COCTAILL", "targets": ["ledig/av"]}
 {"id": "r1:4b7ac1b4d-4b7eb472c", "unit": 12, "sv": "Familjen är här.", "en": ["The family is here."], "source": "Bonnier novels", "targets": ["familj/nn"]}
 {"id": "8s:4c2eecb", "unit": 12, "sv": "Det behövs många lärare.", "en": ["Many teachers are needed.", "A lot of teachers are needed."], "source": "8 Sidor", "targets": ["lärare/nn"]}
 {"id": "8s:96ed63d", "unit": 12, "sv": "Där finns många affärer.", "en": ["There are many shops there.", "There are many stores there."], "source": "8 Sidor", "targets": ["affär/nn"]}
@@ -68,16 +70,14 @@
 {"id": "r1:1395f8775-139ae71f7", "unit": 12, "sv": "Vi ska visa dem.", "en": ["We will show them.", "We are going to show them."], "source": "Bonnier novels", "targets": ["visa/vb"]}
 {"id": "ct:a209eb6-a2989ca", "unit": 12, "sv": "Vad är klockan om tio timmar?", "en": ["What time is it in ten hours?", "What is the time in ten hours?"], "source": "COCTAILL", "targets": ["tio/nl"]}
 {"id": "lb:1554ffeb-1530962e", "unit": 12, "sv": "Jag hämtar Pia och Maria!", "en": ["I will pick up Pia and Maria!", "I am picking up Pia and Maria!", "I will fetch Pia and Maria!"], "source": "LäSBarT", "targets": ["hämta/vb"]}
-{"id": "r1:8d957bbd4-8d900710a", "unit": 12, "sv": "Den är skön.", "en": ["It is comfortable.", "It is nice."], "source": "Bonnier novels", "targets": ["skön/av"]}
 {"id": "8s:859c4b2", "unit": 12, "sv": "SVT gör många program för barn.", "en": ["SVT makes many programmes for children.", "SVT makes many programs for children.", "SVT makes a lot of programmes for children."], "source": "8 Sidor", "targets": ["program/nn"]}
+{"id": "ct:a24e8c3-a24467a", "unit": 12, "sv": "Ellen har en pojke.", "en": ["Ellen has a boy.", "Ellen has a son."], "source": "COCTAILL", "targets": ["pojke/nn"]}
 {"id": "r1:d020eded-d027db72", "unit": 12, "sv": "Morfar tänker efter.", "en": ["Grandpa thinks it over.", "Grandfather thinks it over.", "Grandpa thinks for a moment."], "source": "Bonnier novels", "targets": ["morfar/nn"]}
 {"id": "8s:7b94e23", "unit": 12, "sv": "Det är olika hur mycket pengar folk får.", "en": ["It varies how much money people get.", "How much money people get varies.", "It differs how much money people get."], "source": "8 Sidor", "targets": ["olik/av"]}
 {"id": "r1:e1c271fdc-e1c28e162", "unit": 12, "sv": "Det måste finnas ett sätt!", "en": ["There must be a way!", "There has to be a way!"], "source": "Bonnier novels", "targets": ["sätt/nn"]}
 {"id": "8s:cc6c88a", "unit": 12, "sv": "Fler än tusen av dem är barn.", "en": ["More than a thousand of them are children.", "More than one thousand of them are children."], "source": "8 Sidor", "targets": ["tusen/nl"]}
-{"id": "lb:328b01fd5-3263c6f65", "unit": 12, "sv": "Nu väljer han alltså att sluta.", "en": ["So now he chooses to quit.", "So now he is choosing to quit.", "So now he chooses to stop."], "source": "LäSBarT", "targets": ["alltså/x"]}
-{"id": "lb:b1bf4a26b-b15430905", "unit": 12, "sv": "Majsan går och hämtar Ludde.", "en": ["Majsan goes and gets Ludde.", "Majsan goes and fetches Ludde.", "Majsan goes and picks up Ludde."], "source": "LäSBarT", "targets": ["hämta/vb"]}
+{"id": "ct:2c062398-2c854121", "unit": 12, "sv": "Nej, det är inte möjligt!", "en": ["No, that is not possible!", "No, it is not possible!"], "source": "COCTAILL", "targets": ["möjlig/av"]}
 {"id": "ct:faddf01d-fa4bbd21", "unit": 12, "sv": "Jag undrar vilket program som kommer sedan.", "en": ["I wonder which programme comes next.", "I wonder which program comes next.", "I wonder which programme comes afterwards."], "source": "COCTAILL", "targets": ["program/nn", "rel", "vilket/x"]}
-{"id": "lb:2acf5c85-2a459c23", "unit": 12, "sv": "Det är pappa som kör nu.", "en": ["It is Dad who is driving now.", "It is Dad who drives now."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:100bddc2-1070de54", "unit": 12, "sv": "Mamma är en sådan som vill veta allt.", "en": ["Mom is someone who wants to know everything.", "Mum is someone who wants to know everything.", "Mom is the kind of person who wants to know everything."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:329409fbb-329ba03fc", "unit": 12, "sv": "Många av dem är barn som behöver hjälp.", "en": ["Many of them are children who need help."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:32f9cd554-32a257c5d", "unit": 12, "sv": "De som är kvar hinner inte med allt jobb.", "en": ["Those who are left do not have time for all the work.", "Those who remain do not have time for all the work.", "The ones who are left cannot keep up with all the work."], "source": "LäSBarT", "targets": ["rel"]}
@@ -89,12 +89,12 @@
 {"id": "r1:ebca7165b-ebce60fac", "unit": 12, "sv": "Inuk betyder en man som är en av oss.", "en": ["Inuk means a man who is one of us."], "source": "Bonnier novels", "targets": ["rel"]}
 {"id": "r1:5d99d472c-5d9c0bc45", "unit": 12, "sv": "Jag har ett arbete som jag vill hålla på med.", "en": ["I have a job that I want to keep doing.", "I have work that I want to keep doing.", "I have a job that I want to carry on with."], "source": "Bonnier novels", "targets": ["rel"]}
 {"id": "lb:10aa0217-104e3681", "unit": 12, "sv": "Är det någon som har pengar?", "en": ["Is there anyone who has money?", "Is there someone who has money?"], "source": "LäSBarT", "targets": ["rel"]}
-{"id": "lb:2a844ae0-2a76f330", "unit": 12, "sv": "Hon vet vem som bor där.", "en": ["She knows who lives there."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "ct:fa383f33-fafc8f7c", "unit": 12, "sv": "Vad är det som ska hända?", "en": ["What is it that is going to happen?", "What is going to happen?", "What will happen?"], "source": "COCTAILL", "targets": ["rel"]}
+{"id": "lb:2a844ae0-2a76f330", "unit": 12, "sv": "Hon vet vem som bor där.", "en": ["She knows who lives there."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:321b86827-324e365ff", "unit": 12, "sv": "Vad som händer nu vet ingen.", "en": ["What happens now, nobody knows.", "Nobody knows what happens now.", "No one knows what is happening now."], "source": "LäSBarT", "targets": ["rel"]}
-{"id": "lb:32b75d9b7-321e7c50c", "unit": 12, "sv": "Ingen vet vad som händer nu.", "en": ["Nobody knows what happens now.", "Nobody knows what is happening now.", "No one knows what happens now."], "source": "LäSBarT", "targets": ["rel"]}
-{"id": "ct:2c2667c6-2c079136", "unit": 12, "sv": "Vet du hur många som röker här?", "en": ["Do you know how many people smoke here?", "Do you know how many smoke here?"], "source": "COCTAILL", "targets": ["rel"]}
-{"id": "lb:32ed420fc-32ad5dd87", "unit": 12, "sv": "Nu vet ingen vad som händer.", "en": ["Now nobody knows what is happening.", "Now nobody knows what happens.", "Now no one knows what is happening."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "8s:165b568", "unit": 12, "sv": "Elever som mår dåligt behöver hjälp.", "en": ["Pupils who feel bad need help.", "Students who feel bad need help.", "Pupils who are not feeling well need help."], "source": "8 Sidor", "targets": ["elev/nn", "rel"]}
+{"id": "ct:2c2667c6-2c079136", "unit": 12, "sv": "Vet du hur många som röker här?", "en": ["Do you know how many people smoke here?", "Do you know how many smoke here?"], "source": "COCTAILL", "targets": ["rel"]}
+{"id": "lb:32b75d9b7-321e7c50c", "unit": 12, "sv": "Ingen vet vad som händer nu.", "en": ["Nobody knows what happens now.", "Nobody knows what is happening now.", "No one knows what happens now."], "source": "LäSBarT", "targets": ["rel"]}
+{"id": "lb:32ed420fc-32ad5dd87", "unit": 12, "sv": "Nu vet ingen vad som händer.", "en": ["Now nobody knows what is happening.", "Now nobody knows what happens.", "Now no one knows what is happening."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:8af53039e-8a2c76296", "unit": 12, "sv": "Det finns lagar som säger det.", "en": ["There are laws that say that.", "There are laws which say that."], "source": "LäSBarT", "targets": ["lag/nn", "rel"]}
 {"id": "ct:a215a98-a2a91b6", "unit": 12, "sv": "Emil träffar en tjej, som heter Hanna.", "en": ["Emil meets a girl who is called Hanna.", "Emil meets a girl whose name is Hanna.", "Emil meets a girl named Hanna."], "source": "COCTAILL", "targets": ["rel"]}

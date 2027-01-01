@@ -23,77 +23,77 @@ None.
 | 2 | Getting Around | 28 | 578 | 200 | 200 | 65 | 100 | 4 | 45 | 23 |
 | 3 | Getting Around | 28 | 812 | 200 | 200 | 41 | 100 | 6 |  | 21 |
 | 4 | Getting Around | 28 | 1499 | 200 | 200 | 53 | 100 | 3 | 39 | 39 |
-| 5 | Getting Around | 28 | 871 | 200 | 200 | 64 | 100 | 7 |  | 15 |
-| 6 | Meeting People | 28 | 1342 | 200 | 200 | 36 | 100 | 2 | 30 | 22 |
-| 7 | Meeting People | 28 | 1522 | 200 | 200 | 54 | 100 | 3 | 29 | 36 |
-| 8 | Meeting People | 28 | 579 | 200 | 200 | 51 | 100 | 2 | 16 | 53 |
-| 9 | Meeting People | 28 | 719 | 200 | 200 | 52 | 100 | 4 |  | 71 |
-| 10 | Meeting People | 28 | 651 | 200 | 200 | 42 | 100 | 3 |  | 63 |
-| 11 | Family and Occupation | 28 | 1686 | 200 | 200 | 45 | 100 | 1 | 44 | 80 |
-| 12 | Family and Occupation | 28 | 1186 | 200 | 200 | 63 | 100 | 5 | 22 | 61 |
-| 13 | Family and Occupation | 28 | 840 | 200 | 200 | 62 | 100 | 5 | 30 | 68 |
-| 14 | Family and Occupation | 28 | 617 | 200 | 200 | 61 | 100 | 5 |  | 67 |
-| 15 | Family and Occupation | 28 | 790 | 200 | 200 | 39 | 100 | 6 |  | 68 |
-| 16 | Seeing the Sights | 28 | 1201 | 200 | 200 | 52 | 100 | 4 | 28 | 43 |
-| 17 | Seeing the Sights | 28 | 832 | 200 | 200 | 52 | 100 | 3 | 30 | 48 |
-| 18 | Seeing the Sights | 28 | 623 | 200 | 200 | 54 | 100 | 2 | 30 | 62 |
-| 19 | Seeing the Sights | 28 | 496 | 200 | 200 | 55 | 100 | 4 |  | 58 |
-| 20 | Seeing the Sights | 28 | 435 | 200 | 200 | 51 | 100 | 4 |  | 51 |
-| 21 | A Place to Live | 28 | 2777 | 200 | 200 | 46 | 100 | 3 | 30 | 73 |
-| 22 | A Place to Live | 28 | 10945 | 200 | 200 | 29 | 100 | 1 | 35 | 73 |
-| 23 | A Place to Live | 28 | 1453 | 200 | 200 | 73 | 100 | 6 | 21 | 62 |
-| 24 | A Place to Live | 28 | 1205 | 200 | 200 | 62 | 100 | 3 |  | 63 |
-| 25 | A Place to Live | 28 | 1211 | 200 | 200 | 43 | 100 | 4 |  | 78 |
-| 26 | Everyday Life | 28 | 2000 | 200 | 200 | 33 | 100 | 0 |  | 86 |
-| 27 | Everyday Life | 28 | 1038 | 200 | 200 | 46 | 100 | 3 |  | 69 |
-| 28 | Everyday Life | 28 | 1196 | 200 | 200 | 46 | 100 | 3 |  | 58 |
-| 29 | Everyday Life | 28 | 1114 | 200 | 200 | 53 | 100 | 4 |  | 71 |
-| 30 | Everyday Life | 28 | 1161 | 200 | 200 | 64 | 100 | 4 |  | 69 |
-| 31 | At the Office | 28 | 5604 | 200 | 200 | 42 | 100 | 3 | 30 | 80 |
-| 32 | At the Office | 28 | 1493 | 200 | 200 | 44 | 100 | 3 | 27 | 54 |
-| 33 | At the Office | 28 | 1094 | 200 | 200 | 64 | 100 | 7 | 29 | 53 |
-| 34 | At the Office | 28 | 657 | 200 | 200 | 76 | 100 | 6 | 19 | 54 |
-| 35 | At the Office | 28 | 878 | 200 | 200 | 57 | 100 | 8 |  | 64 |
-| 36 | Shopping for Clothes | 28 | 1069 | 200 | 200 | 57 | 100 | 4 | 26 | 46 |
-| 37 | Shopping for Clothes | 28 | 549 | 200 | 200 | 47 | 100 | 1 | 29 | 54 |
-| 38 | Shopping for Clothes | 28 | 5480 | 200 | 200 | 66 | 100 | 7 | 37 | 63 |
-| 39 | Shopping for Clothes | 28 | 1020 | 200 | 200 | 60 | 100 | 7 | 29 | 53 |
-| 40 | Shopping for Clothes | 28 | 879 | 200 | 200 | 60 | 100 | 5 | 25 | 42 |
-| 41 | Eating in a Restaurant | 28 | 7241 | 200 | 200 | 37 | 100 | 1 | 32 | 66 |
-| 42 | Eating in a Restaurant | 28 | 773 | 200 | 200 | 44 | 100 | 1 | 22 | 40 |
-| 43 | Eating in a Restaurant | 28 | 899 | 200 | 200 | 58 | 100 | 2 | 30 | 57 |
-| 44 | Eating in a Restaurant | 28 | 492 | 200 | 200 | 41 | 100 | 3 |  | 55 |
-| 45 | Eating in a Restaurant | 28 | 1190 | 200 | 200 | 45 | 100 | 6 |  | 43 |
-| 46 | An Evening Out | 28 | 6146 | 200 | 200 | 54 | 100 | 9 | 30 | 46 |
-| 47 | An Evening Out | 28 | 4315 | 200 | 200 | 36 | 100 | 1 | 20 | 48 |
-| 48 | An Evening Out | 28 | 3094 | 200 | 200 | 106 | 94 | 9 | 19 | 36 |
-| 49 | An Evening Out | 28 | 1524 | 200 | 200 | 84 | 100 | 12 | 23 | 37 |
-| 50 | An Evening Out | 28 | 1088 | 200 | 200 | 60 | 100 | 8 | 30 | 21 |
-| 51 | Nations, Languages and Nationalities | 28 | 1606 | 200 | 200 | 55 | 100 | 4 | 23 | 72 |
-| 52 | Nations, Languages and Nationalities | 28 | 861 | 200 | 200 | 63 | 100 | 4 |  | 70 |
-| 53 | Nations, Languages and Nationalities | 28 | 1602 | 200 | 200 | 60 | 100 | 5 |  | 68 |
-| 54 | Nations, Languages and Nationalities | 28 | 715 | 200 | 200 | 72 | 100 | 4 |  | 72 |
-| 55 | Nations, Languages and Nationalities | 28 | 1276 | 200 | 200 | 75 | 100 | 8 |  | 60 |
-| 56 | Social Gatherings | 28 | 1013 | 200 | 200 | 52 | 100 | 4 |  | 66 |
-| 57 | Social Gatherings | 28 | 689 | 200 | 200 | 77 | 100 | 7 | 24 | 60 |
-| 58 | Social Gatherings | 28 | 1155 | 200 | 200 | 69 | 100 | 2 | 25 | 30 |
-| 59 | Social Gatherings | 28 | 1432 | 200 | 200 | 64 | 100 | 3 |  | 64 |
-| 60 | Social Gatherings | 28 | 827 | 200 | 200 | 70 | 100 | 2 |  | 51 |
-| 61 | On the Way to the Country | 28 | 17204 | 200 | 200 | 63 | 100 | 9 | 44 | 88 |
-| 62 | On the Way to the Country | 28 | 1311 | 200 | 200 | 50 | 100 | 3 | 25 | 67 |
-| 63 | On the Way to the Country | 28 | 1056 | 200 | 200 | 74 | 100 | 9 | 20 | 75 |
-| 64 | On the Way to the Country | 28 | 857 | 200 | 200 | 52 | 100 | 1 |  | 73 |
-| 65 | On the Way to the Country | 28 | 1081 | 200 | 200 | 50 | 100 | 2 |  | 60 |
-| 66 | On the Island | 28 | 7357 | 200 | 200 | 70 | 100 | 5 | 30 | 84 |
-| 67 | On the Island | 28 | 5736 | 200 | 200 | 67 | 100 | 9 | 32 | 80 |
-| 68 | On the Island | 28 | 1463 | 200 | 200 | 66 | 100 | 7 | 30 | 61 |
-| 69 | On the Island | 28 | 1278 | 200 | 200 | 44 | 100 | 2 |  | 65 |
-| 70 | On the Island | 28 | 1129 | 200 | 200 | 65 | 100 | 3 |  | 64 |
-| 71 | Holidays and Traditions | 28 | 1261 | 200 | 200 | 67 | 100 | 7 | 33 | 58 |
-| 72 | Holidays and Traditions | 28 | 759 | 200 | 200 | 56 | 100 | 4 | 30 | 45 |
-| 73 | Holidays and Traditions | 28 | 548 | 200 | 200 | 59 | 100 | 4 |  | 46 |
-| 74 | Holidays and Traditions | 28 | 598 | 200 | 200 | 71 | 100 | 9 |  | 46 |
-| 75 | Holidays and Traditions | 28 | 509 | 200 | 200 | 48 | 100 | 4 |  | 35 |
+| 5 | Getting Around | 28 | 871 | 200 | 170 | 56 | 100 | 7 | 8 | 15 |
+| 6 | People and Time | 28 | 1342 | 200 | 200 | 36 | 100 | 2 | 30 | 22 |
+| 7 | People and Time | 28 | 1522 | 200 | 200 | 54 | 100 | 3 | 29 | 36 |
+| 8 | People and Time | 28 | 579 | 200 | 200 | 51 | 100 | 2 | 16 | 53 |
+| 9 | People and Time | 28 | 744 | 200 | 187 | 46 | 100 | 3 | 27 | 70 |
+| 10 | People and Time | 28 | 635 | 200 | 172 | 43 | 100 | 6 | 9 | 68 |
+| 11 | Family and Occupation | 28 | 1685 | 200 | 200 | 45 | 100 | 1 | 44 | 80 |
+| 12 | Family and Occupation | 28 | 1191 | 200 | 195 | 59 | 100 | 5 | 21 | 61 |
+| 13 | Family and Occupation | 28 | 842 | 200 | 198 | 66 | 100 | 6 | 29 | 67 |
+| 14 | Family and Occupation | 28 | 618 | 200 | 197 | 54 | 100 | 4 |  | 70 |
+| 15 | Family and Occupation | 28 | 790 | 200 | 174 | 37 | 100 | 5 | 13 | 62 |
+| 16 | Places and the Arts | 28 | 1200 | 200 | 200 | 52 | 100 | 4 | 28 | 43 |
+| 17 | Places and the Arts | 28 | 832 | 200 | 200 | 52 | 100 | 3 | 30 | 48 |
+| 18 | Places and the Arts | 28 | 623 | 200 | 200 | 54 | 100 | 2 | 30 | 62 |
+| 19 | Places and the Arts | 28 | 498 | 200 | 200 | 55 | 100 | 4 |  | 58 |
+| 20 | Places and the Arts | 28 | 432 | 200 | 166 | 43 | 100 | 5 | 17 | 43 |
+| 21 | A Place to Live | 28 | 2778 | 200 | 198 | 46 | 100 | 3 | 30 | 73 |
+| 22 | A Place to Live | 28 | 10653 | 200 | 198 | 32 | 100 | 3 | 36 | 73 |
+| 23 | A Place to Live | 28 | 1803 | 200 | 187 | 64 | 100 | 6 | 16 | 68 |
+| 24 | A Place to Live | 28 | 1524 | 200 | 199 | 60 | 100 | 4 |  | 68 |
+| 25 | A Place to Live | 28 | 820 | 200 | 193 | 42 | 100 | 4 |  | 76 |
+| 26 | Everyday Life | 28 | 1865 | 200 | 188 | 31 | 100 | 0 |  | 85 |
+| 27 | Everyday Life | 28 | 1088 | 200 | 191 | 43 | 100 | 5 |  | 72 |
+| 28 | Everyday Life | 28 | 936 | 200 | 169 | 41 | 100 | 4 | 12 | 51 |
+| 29 | Everyday Life | 28 | 1471 | 200 | 181 | 47 | 100 | 5 |  | 76 |
+| 30 | Everyday Life | 28 | 1115 | 200 | 196 | 62 | 100 | 4 |  | 68 |
+| 31 | Work, Money and School | 28 | 5598 | 200 | 200 | 42 | 100 | 3 | 30 | 80 |
+| 32 | Work, Money and School | 28 | 1462 | 200 | 196 | 46 | 100 | 4 | 28 | 54 |
+| 33 | Work, Money and School | 28 | 1164 | 200 | 200 | 61 | 100 | 7 | 28 | 53 |
+| 34 | Work, Money and School | 28 | 657 | 200 | 200 | 76 | 100 | 6 | 19 | 54 |
+| 35 | Work, Money and School | 28 | 878 | 200 | 200 | 57 | 100 | 8 |  | 64 |
+| 36 | Clothes and Things | 28 | 1069 | 200 | 199 | 58 | 100 | 4 | 25 | 46 |
+| 37 | Clothes and Things | 28 | 549 | 200 | 200 | 47 | 100 | 1 | 29 | 54 |
+| 38 | Clothes and Things | 28 | 5480 | 200 | 200 | 66 | 100 | 7 | 37 | 63 |
+| 39 | Clothes and Things | 28 | 1020 | 200 | 200 | 60 | 100 | 7 | 29 | 53 |
+| 40 | Clothes and Things | 28 | 879 | 200 | 200 | 60 | 100 | 5 | 25 | 42 |
+| 41 | Food and Drink | 28 | 7241 | 200 | 200 | 37 | 100 | 1 | 32 | 66 |
+| 42 | Food and Drink | 28 | 773 | 200 | 200 | 44 | 100 | 1 | 22 | 40 |
+| 43 | Food and Drink | 28 | 899 | 200 | 200 | 58 | 100 | 2 | 30 | 57 |
+| 44 | Food and Drink | 28 | 492 | 200 | 200 | 41 | 100 | 3 |  | 55 |
+| 45 | Food and Drink | 28 | 1190 | 200 | 199 | 45 | 100 | 6 |  | 43 |
+| 46 | Free Time and the Arts | 28 | 6146 | 200 | 200 | 54 | 100 | 9 | 30 | 46 |
+| 47 | Free Time and the Arts | 28 | 4315 | 200 | 200 | 36 | 100 | 1 | 20 | 48 |
+| 48 | Free Time and the Arts | 28 | 3094 | 200 | 200 | 106 | 94 | 9 | 19 | 36 |
+| 49 | Free Time and the Arts | 28 | 1524 | 200 | 200 | 84 | 100 | 12 | 23 | 37 |
+| 50 | Free Time and the Arts | 28 | 1088 | 200 | 200 | 60 | 100 | 8 | 30 | 21 |
+| 51 | Countries, Travel and People | 28 | 1606 | 200 | 198 | 55 | 100 | 4 | 23 | 72 |
+| 52 | Countries, Travel and People | 28 | 861 | 200 | 178 | 57 | 100 | 5 | 11 | 64 |
+| 53 | Countries, Travel and People | 28 | 1602 | 200 | 169 | 53 | 100 | 5 | 9 | 67 |
+| 54 | Countries, Travel and People | 28 | 715 | 200 | 200 | 72 | 100 | 4 |  | 72 |
+| 55 | Countries, Travel and People | 28 | 1276 | 200 | 200 | 75 | 100 | 8 |  | 60 |
+| 56 | People and Communication | 28 | 1013 | 200 | 171 | 42 | 100 | 4 | 8 | 63 |
+| 57 | People and Communication | 28 | 689 | 200 | 200 | 77 | 100 | 7 | 24 | 60 |
+| 58 | People and Communication | 28 | 1155 | 200 | 200 | 69 | 100 | 2 | 25 | 30 |
+| 59 | People and Communication | 28 | 1432 | 200 | 200 | 64 | 100 | 3 |  | 64 |
+| 60 | People and Communication | 28 | 827 | 200 | 199 | 69 | 100 | 2 |  | 51 |
+| 61 | Nature, Animals and Travel | 28 | 17204 | 200 | 200 | 63 | 100 | 9 | 44 | 88 |
+| 62 | Nature, Animals and Travel | 28 | 1311 | 200 | 200 | 50 | 100 | 3 | 25 | 67 |
+| 63 | Nature, Animals and Travel | 28 | 1056 | 200 | 200 | 74 | 100 | 9 | 20 | 75 |
+| 64 | Nature, Animals and Travel | 28 | 857 | 200 | 200 | 52 | 100 | 1 |  | 73 |
+| 65 | Nature, Animals and Travel | 28 | 1081 | 200 | 200 | 50 | 100 | 2 |  | 60 |
+| 66 | Health, Nature and Sport | 28 | 7357 | 200 | 200 | 70 | 100 | 5 | 30 | 84 |
+| 67 | Health, Nature and Sport | 28 | 5736 | 200 | 200 | 67 | 100 | 9 | 32 | 80 |
+| 68 | Health, Nature and Sport | 28 | 1463 | 200 | 200 | 66 | 100 | 7 | 30 | 61 |
+| 69 | Health, Nature and Sport | 28 | 1278 | 200 | 200 | 44 | 100 | 2 |  | 65 |
+| 70 | Health, Nature and Sport | 28 | 1129 | 200 | 200 | 65 | 100 | 3 |  | 64 |
+| 71 | Traditions and Beliefs | 28 | 1261 | 200 | 200 | 67 | 100 | 7 | 33 | 58 |
+| 72 | Traditions and Beliefs | 28 | 759 | 200 | 200 | 56 | 100 | 4 | 30 | 45 |
+| 73 | Traditions and Beliefs | 28 | 548 | 200 | 200 | 57 | 100 | 4 |  | 46 |
+| 74 | Traditions and Beliefs | 28 | 598 | 200 | 200 | 72 | 100 | 9 |  | 46 |
+| 75 | Traditions and Beliefs | 28 | 509 | 200 | 200 | 50 | 100 | 4 |  | 35 |
 | 76 | Glimpses of Sweden Today | 28 | 2743 | 200 | 200 | 62 | 100 | 6 | 38 | 94 |
 | 77 | Glimpses of Sweden Today | 28 | 929 | 200 | 200 | 83 | 100 | 8 |  | 78 |
 | 78 | Glimpses of Sweden Today | 28 | 757 | 200 | 200 | 63 | 100 | 4 |  | 84 |

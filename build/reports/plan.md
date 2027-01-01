@@ -13,76 +13,76 @@ Pool sentences: 316779; made only of candidate words: 168103; usable in the cour
 | 3 | 1 Getting Around | vocabulary |  | 28 | 8 | 812 |
 | 4 | 1 Getting Around | auxiliaries with an infinitive: kan, vill, ska, måste | inf | 28 | 7 | 1499 |
 | 5 | 1 Getting Around | talking about the future: ska, kommer att |  | 28 | 4 | 871 |
-| 6 | 2 Meeting People | definite singular: bilen, huset | def | 28 | 25 | 1342 |
-| 7 | 2 Meeting People | personal pronouns, object forms: mig, dig, honom | objpron | 28 | 12 | 1522 |
-| 8 | 2 Meeting People | telling time |  | 28 | 12 | 579 |
-| 9 | 2 Meeting People | days of the week |  | 28 | 12 | 719 |
-| 10 | 2 Meeting People | och, men, eller, för, så |  | 28 | 12 | 651 |
-| 11 | 3 Family and Occupation | indefinite plural: bilar, hus | plur | 28 | 19 | 1686 |
-| 12 | 3 Family and Occupation | the relative pronoun som | rel | 28 | 12 | 1186 |
-| 13 | 3 Family and Occupation | placement of adverbs: inte, alltid |  | 28 | 12 | 840 |
-| 14 | 3 Family and Occupation | vocabulary |  | 28 | 12 | 617 |
+| 6 | 2 People and Time | definite singular: bilen, huset | def | 28 | 25 | 1342 |
+| 7 | 2 People and Time | personal pronouns, object forms: mig, dig, honom | objpron | 28 | 12 | 1522 |
+| 8 | 2 People and Time | telling time |  | 28 | 12 | 579 |
+| 9 | 2 People and Time | days of the week |  | 28 | 12 | 744 |
+| 10 | 2 People and Time | och, men, eller, för, så |  | 28 | 12 | 635 |
+| 11 | 3 Family and Occupation | indefinite plural: bilar, hus | plur | 28 | 19 | 1685 |
+| 12 | 3 Family and Occupation | the relative pronoun som | rel | 28 | 12 | 1191 |
+| 13 | 3 Family and Occupation | placement of adverbs: inte, alltid |  | 28 | 12 | 842 |
+| 14 | 3 Family and Occupation | vocabulary |  | 28 | 12 | 618 |
 | 15 | 3 Family and Occupation | numbers |  | 28 | 9 | 790 |
-| 16 | 4 Seeing the Sights | adjectives ending in -a, plural and definite: trötta, den stora bilen | adjdef | 28 | 14 | 1201 |
-| 17 | 4 Seeing the Sights | demonstratives: den här, det där, denna | demo | 28 | 12 | 832 |
-| 18 | 4 Seeing the Sights | den, det, de as pronouns |  | 28 | 12 | 623 |
-| 19 | 4 Seeing the Sights | vocabulary |  | 28 | 12 | 496 |
-| 20 | 4 Seeing the Sights | verbs ending in -s: finns, hoppas |  | 28 | 12 | 435 |
-| 21 | 5 A Place to Live | possessives and the genitive: min, din, Annas | poss gen | 28 | 12 | 2777 |
-| 22 | 5 A Place to Live | first conjugation, past and supine: talade, talat | v1 | 28 | 12 | 10945 |
-| 23 | 5 A Place to Live | word order after adverbs and in subordinate clauses |  | 28 | 12 | 1453 |
-| 24 | 5 A Place to Live | perfect and pluperfect: har talat, hade talat |  | 28 | 12 | 1205 |
-| 25 | 5 A Place to Live | vocabulary |  | 28 | 12 | 1211 |
-| 26 | 6 Everyday Life | consolidation |  | 28 | 28 | 2000 |
-| 27 | 6 Everyday Life | consolidation |  | 28 | 19 | 1038 |
-| 28 | 6 Everyday Life | mycket and många, lite and få |  | 28 | 12 | 1196 |
-| 29 | 6 Everyday Life | consolidation |  | 28 | 12 | 1114 |
-| 30 | 6 Everyday Life | consolidation |  | 28 | 12 | 1161 |
-| 31 | 7 At the Office | definite plural: bilarna, husen | defplur | 28 | 22 | 5604 |
-| 32 | 7 At the Office | definite noun with adjective |  | 28 | 12 | 1493 |
-| 33 | 7 At the Office | ligga and lägga, sitta and sätta |  | 28 | 12 | 1094 |
-| 34 | 7 At the Office | ordinal numbers: första, andra | ord | 28 | 12 | 657 |
-| 35 | 7 At the Office | vocabulary |  | 28 | 12 | 878 |
-| 36 | 8 Shopping for Clothes | vilken, vilket, vilka |  | 28 | 12 | 1069 |
-| 37 | 8 Shopping for Clothes | någon, ingen, all |  | 28 | 12 | 549 |
-| 38 | 8 Shopping for Clothes | second conjugation, past and supine: köpte, köpt | v2 | 28 | 12 | 5480 |
-| 39 | 8 Shopping for Clothes | third conjugation, past and supine: bodde, bott | v3 | 28 | 12 | 1020 |
-| 40 | 8 Shopping for Clothes | adverbs of place: här and hit, där and dit |  | 28 | 7 | 879 |
-| 41 | 9 Eating in a Restaurant | comparison of adjectives: större, störst | cmp | 28 | 15 | 7241 |
-| 42 | 9 Eating in a Restaurant | comparison of adverbs |  | 28 | 12 | 773 |
-| 43 | 9 Eating in a Restaurant | adjectives before nouns |  | 28 | 12 | 899 |
-| 44 | 9 Eating in a Restaurant | vocabulary |  | 28 | 12 | 492 |
-| 45 | 9 Eating in a Restaurant | vocabulary |  | 28 | 2 | 1190 |
-| 46 | 10 An Evening Out | reflexive verbs: sätta sig | refl | 28 | 12 | 6146 |
-| 47 | 10 An Evening Out | more auxiliaries: skulle, borde | cond | 28 | 12 | 4315 |
-| 48 | 10 An Evening Out | the imperative: kom, vänta | imp | 28 | 2 | 3094 |
-| 49 | 10 An Evening Out | då and sedan |  | 28 | 0 | 1524 |
-| 50 | 10 An Evening Out | före and innan |  | 28 | 3 | 1088 |
-| 51 | 11 Nations, Languages and Nationalities | the pronoun man |  | 28 | 25 | 1606 |
-| 52 | 11 Nations, Languages and Nationalities | time adverbials |  | 28 | 12 | 861 |
-| 53 | 11 Nations, Languages and Nationalities | nations, nationalities, languages |  | 28 | 12 | 1602 |
-| 54 | 11 Nations, Languages and Nationalities | vocabulary |  | 28 | 12 | 715 |
-| 55 | 11 Nations, Languages and Nationalities | vocabulary |  | 28 | 2 | 1276 |
-| 56 | 12 Social Gatherings | prepositions of place |  | 28 | 12 | 1013 |
-| 57 | 12 Social Gatherings | placement of adverbs, continued |  | 28 | 7 | 689 |
-| 58 | 12 Social Gatherings | idiomatic expressions |  | 28 | 2 | 1155 |
-| 59 | 12 Social Gatherings | vocabulary |  | 28 | 0 | 1432 |
-| 60 | 12 Social Gatherings | vocabulary |  | 28 | 0 | 827 |
-| 61 | 13 On the Way to the Country | fourth conjugation and irregular verbs, past and supine: skrev, skrivit | v4 | 28 | 19 | 17204 |
-| 62 | 13 On the Way to the Country | tycka, tänka, tro |  | 28 | 12 | 1311 |
-| 63 | 13 On the Way to the Country | där and dit as relative adverbs |  | 28 | 12 | 1056 |
-| 64 | 13 On the Way to the Country | vocabulary |  | 28 | 12 | 857 |
-| 65 | 13 On the Way to the Country | vocabulary |  | 28 | 2 | 1081 |
-| 66 | 14 On the Island | past participles: stängd, skriven | pcprf | 28 | 22 | 7357 |
-| 67 | 14 On the Island | the passive: stängs, blev stängd | pass | 28 | 12 | 5736 |
-| 68 | 14 On the Island | present participles: leende, gående | pcprs | 28 | 9 | 1463 |
-| 69 | 14 On the Island | vocabulary |  | 28 | 2 | 1278 |
-| 70 | 14 On the Island | vocabulary |  | 28 | 2 | 1129 |
-| 71 | 15 Holidays and Traditions | compound nouns |  | 28 | 12 | 1261 |
-| 72 | 15 Holidays and Traditions | compound verbs |  | 28 | 12 | 759 |
-| 73 | 15 Holidays and Traditions | vocabulary |  | 28 | 5 | 548 |
-| 74 | 15 Holidays and Traditions | vocabulary |  | 28 | 2 | 598 |
-| 75 | 15 Holidays and Traditions | vocabulary |  | 28 | 0 | 509 |
+| 16 | 4 Places and the Arts | adjectives ending in -a, plural and definite: trötta, den stora bilen | adjdef | 28 | 14 | 1200 |
+| 17 | 4 Places and the Arts | demonstratives: den här, det där, denna | demo | 28 | 12 | 832 |
+| 18 | 4 Places and the Arts | den, det, de as pronouns |  | 28 | 12 | 623 |
+| 19 | 4 Places and the Arts | vocabulary |  | 28 | 12 | 498 |
+| 20 | 4 Places and the Arts | verbs ending in -s: finns, hoppas |  | 28 | 12 | 432 |
+| 21 | 5 A Place to Live | possessives and the genitive: min, din, Annas | poss gen | 28 | 12 | 2778 |
+| 22 | 5 A Place to Live | first conjugation, past and supine: talade, talat | v1 | 28 | 12 | 10653 |
+| 23 | 5 A Place to Live | word order after adverbs and in subordinate clauses |  | 28 | 12 | 1803 |
+| 24 | 5 A Place to Live | vocabulary |  | 28 | 12 | 1524 |
+| 25 | 5 A Place to Live | vocabulary |  | 28 | 12 | 820 |
+| 26 | 6 Everyday Life | consolidation |  | 28 | 28 | 1865 |
+| 27 | 6 Everyday Life | consolidation |  | 28 | 18 | 1088 |
+| 28 | 6 Everyday Life | mycket and många, lite and få |  | 28 | 12 | 936 |
+| 29 | 6 Everyday Life | consolidation |  | 28 | 12 | 1471 |
+| 30 | 6 Everyday Life | consolidation |  | 28 | 12 | 1115 |
+| 31 | 7 Work, Money and School | definite plural: bilarna, husen | defplur | 28 | 22 | 5598 |
+| 32 | 7 Work, Money and School | definite noun with adjective |  | 28 | 12 | 1462 |
+| 33 | 7 Work, Money and School | ligga and lägga, sitta and sätta |  | 28 | 12 | 1164 |
+| 34 | 7 Work, Money and School | ordinal numbers: första, andra | ord | 28 | 12 | 657 |
+| 35 | 7 Work, Money and School | vocabulary |  | 28 | 12 | 878 |
+| 36 | 8 Clothes and Things | vilken, vilket, vilka |  | 28 | 12 | 1069 |
+| 37 | 8 Clothes and Things | någon, ingen, all |  | 28 | 12 | 549 |
+| 38 | 8 Clothes and Things | second conjugation, past and supine: köpte, köpt | v2 | 28 | 12 | 5480 |
+| 39 | 8 Clothes and Things | third conjugation, past and supine: bodde, bott | v3 | 28 | 12 | 1020 |
+| 40 | 8 Clothes and Things | adverbs of place: här and hit, där and dit |  | 28 | 7 | 879 |
+| 41 | 9 Food and Drink | comparison of adjectives: större, störst | cmp | 28 | 15 | 7241 |
+| 42 | 9 Food and Drink | comparison of adverbs |  | 28 | 12 | 773 |
+| 43 | 9 Food and Drink | adjectives before nouns |  | 28 | 12 | 899 |
+| 44 | 9 Food and Drink | vocabulary |  | 28 | 12 | 492 |
+| 45 | 9 Food and Drink | vocabulary |  | 28 | 2 | 1190 |
+| 46 | 10 Free Time and the Arts | reflexive verbs: sätta sig | refl | 28 | 12 | 6146 |
+| 47 | 10 Free Time and the Arts | more auxiliaries: skulle, borde | cond | 28 | 12 | 4315 |
+| 48 | 10 Free Time and the Arts | the imperative: kom, vänta | imp | 28 | 2 | 3094 |
+| 49 | 10 Free Time and the Arts | då and sedan |  | 28 | 0 | 1524 |
+| 50 | 10 Free Time and the Arts | före and innan |  | 28 | 3 | 1088 |
+| 51 | 11 Countries, Travel and People | the pronoun man |  | 28 | 25 | 1606 |
+| 52 | 11 Countries, Travel and People | time adverbials |  | 28 | 12 | 861 |
+| 53 | 11 Countries, Travel and People | nations, nationalities, languages |  | 28 | 12 | 1602 |
+| 54 | 11 Countries, Travel and People | vocabulary |  | 28 | 12 | 715 |
+| 55 | 11 Countries, Travel and People | vocabulary |  | 28 | 2 | 1276 |
+| 56 | 12 People and Communication | prepositions of place |  | 28 | 12 | 1013 |
+| 57 | 12 People and Communication | placement of adverbs, continued |  | 28 | 7 | 689 |
+| 58 | 12 People and Communication | idiomatic expressions |  | 28 | 2 | 1155 |
+| 59 | 12 People and Communication | vocabulary |  | 28 | 0 | 1432 |
+| 60 | 12 People and Communication | vocabulary |  | 28 | 0 | 827 |
+| 61 | 13 Nature, Animals and Travel | fourth conjugation and irregular verbs, past and supine: skrev, skrivit | v4 | 28 | 19 | 17204 |
+| 62 | 13 Nature, Animals and Travel | tycka, tänka, tro |  | 28 | 12 | 1311 |
+| 63 | 13 Nature, Animals and Travel | där and dit as relative adverbs |  | 28 | 12 | 1056 |
+| 64 | 13 Nature, Animals and Travel | vocabulary |  | 28 | 12 | 857 |
+| 65 | 13 Nature, Animals and Travel | vocabulary |  | 28 | 2 | 1081 |
+| 66 | 14 Health, Nature and Sport | past participles: stängd, skriven | pcprf | 28 | 22 | 7357 |
+| 67 | 14 Health, Nature and Sport | the passive: stängs, blev stängd | pass | 28 | 12 | 5736 |
+| 68 | 14 Health, Nature and Sport | present participles: leende, gående | pcprs | 28 | 9 | 1463 |
+| 69 | 14 Health, Nature and Sport | vocabulary |  | 28 | 2 | 1278 |
+| 70 | 14 Health, Nature and Sport | vocabulary |  | 28 | 2 | 1129 |
+| 71 | 15 Traditions and Beliefs | compound nouns |  | 28 | 12 | 1261 |
+| 72 | 15 Traditions and Beliefs | compound verbs |  | 28 | 12 | 759 |
+| 73 | 15 Traditions and Beliefs | vocabulary |  | 28 | 5 | 548 |
+| 74 | 15 Traditions and Beliefs | vocabulary |  | 28 | 2 | 598 |
+| 75 | 15 Traditions and Beliefs | vocabulary |  | 28 | 0 | 509 |
 | 76 | 16 Glimpses of Sweden Today | reading: crime and justice |  | 28 | 28 | 2743 |
 | 77 | 16 Glimpses of Sweden Today | reading |  | 28 | 14 | 929 |
 | 78 | 16 Glimpses of Sweden Today | reading |  | 28 | 12 | 757 |
@@ -108,214 +108,214 @@ hit*, fiska*, sluta, bio*, ta, vilken*, mången [många], sjukhus*, plats*, hjä
 **Unit 5** (Getting Around: talking about the future: ska, kommer att)  
 tåg*, lova, jo, hända, sån [sådana], upp, man, röka, betyda, först, visst, bli, låta, försöka, stor, bra, gammal, än, ja, men, också, språk*, lite, eller, fortfarande, vid*, teater*, mot
 
-**Unit 6** (Meeting People: definite singular: bilen, huset)  
+**Unit 6** (People and Time: definite singular: bilen, huset)  
 mycket*, förstå*, nej*, från*, prata*, tala*, igen*, glad*, aldrig*, tid*, känna*, ledsen*, efter*, må*, ensam*, dålig, väl*, varandra*, gilla*, bra*, ibland*, fin*, sen*, del, länge*, ofta*, handla, lördag*
 
-**Unit 7** (Meeting People: personal pronouns, object forms: mig, dig, honom)  
+**Unit 7** (People and Time: personal pronouns, object forms: mig, dig, honom)  
 träffa*, alltid*, sakna*, klocka*, dag*, idag*, snäll*, snart*, sen [senaste]*, fredag*, kväll*, god*, älska, nästan, bestämma, klara, minnas, lika, lång, borta, faktisk, fel, heller, ändra, förstås, ge, gälla, ihop
 
-**Unit 8** (Meeting People: telling time)  
+**Unit 8** (People and Time: telling time)  
 timme*, minut*, halv*, redan*, hej*, hinna*, människa*, måndag*, grupp*, trevlig*, gärna*, natt*, två, fort, gång, stämma, förresten, titta, räcka, fram, liten, ganska, många, sig, bort, behövas, rätt, fri
 
-**Unit 9** (Meeting People: days of the week)  
-nästa*, år*, sommar*, vecka*, hälsa*, kille*, tillsammans*, morgon*, söndag*, innan*, folk*, kompis*, hos, hel, vanlig, spela, roll, varje, ner, problem, somna, just, sticka, illa, hem, fem, glömma, rätt
+**Unit 9** (People and Time: days of the week)  
+tisdag*, onsdag*, torsdag*, söndag*, nästa*, år*, sommar*, vecka*, hälsa*, kille*, tillsammans*, morgon*, spela, roll, varje, hos, vanlig, hel, ner, problem, somna, sticka, just, illa, hem, fem, glömma, rätt
 
-**Unit 10** (Meeting People: och, men, eller, för, så)  
-tisdag*, onsdag*, träffas*, slut*, okej*, sedan*, person*, imorgon*, tjej*, vår*, tur*, kär*, rätt, mycken, åt, vård, lust, förslag, emot, bo, därför, välja, helt, skratta, äntligen, möjlig, äta, ute
+**Unit 10** (People and Time: och, men, eller, för, så)  
+innan*, träffas*, folk*, kompis*, slut*, okej*, sedan*, person*, imorgon*, tjej*, vår*, tur*, rätt, mycken, åt, vård, lust, förslag, emot, bo, därför, välja, helt, skratta, äntligen, äta, ute, alltså
 
 **Unit 11** (Family and Occupation: indefinite plural: bilar, hus)  
-jobba*, barn*, mamma*, peng*, skola*, arbeta*, jobb*, man*, pappa*, betala*, trött*, polis*, flera, tre, kvinna*, andra, företag*, fler, tjäna*, pengar, mormor*, studera*, arbete*, chef*, fyra, samma, sex, egen
+jobba*, barn*, mamma*, peng*, skola*, arbeta*, jobb*, man*, pappa*, betala*, trött*, polis*, tre, flera, kvinna*, andra, företag*, fler, tjäna*, pengar, mormor*, studera*, arbete*, chef*, fyra, samma, sex, egen
 
 **Unit 12** (Family and Occupation: the relative pronoun som)  
-pojke*, flicka*, morfar*, ledig*, familj*, lärare*, sälja*, affär*, farfar*, läkare*, elev*, författare*, vilka, ung, olik, sätt, söka, tag, utan, visa, tusen, tio, alltså, hämta, skön, vilket, program, lag
+pojke*, flicka*, morfar*, ledig*, familj*, lärare*, sälja*, affär*, farfar*, läkare*, elev*, författare*, vilka, ung, olik, sätt, söka, tag, utan, visa, tusen, tio, möjlig, hämta, skön, vilket, program, lag
 
 **Unit 13** (Family and Occupation: placement of adverbs: inte, alltid)  
-syster*, advokat*, arbetslös*, farmor*, bank*, hem*, lön*, förälder*, skådespelare*, fru*, bror*, kund*, alldeles, ny, sak, namn, klaga, dom, inne, öppen, bland, sju, kolla, vakna, sova, höra, allt, massa
+syster*, advokat*, arbetslös*, farmor*, bank*, hem*, lön*, förälder*, skådespelare*, fru*, bror*, kund*, alldeles, ny, sak, klaga, dom, inne, öppen, bland, namn, sju, kolla, mötas, vakna, sova, höra, allt
 
 **Unit 14** (Family and Occupation: vocabulary)  
-yrke*, sjuksköterska*, fabrik*, student*, kontor*, mor*, son*, taxichaufför*, präst*, syskon*, dotter*, krama*, utanför, ordna, även, fantastisk, nio, saknas, hundra, mötas, under, match, ungefär, åtta, va, spännande, ropa, skriva [skriver]
+yrke*, sjuksköterska*, fabrik*, student*, kontor*, mor*, son*, taxichaufför*, präst*, syskon*, dotter*, krama*, utanför, massa, ordna, även, fantastisk, under, nio, saknas, hundra, match, ungefär, åtta, va, spännande, ropa, skriva [skriver]
 
 **Unit 15** (Family and Occupation: numbers)  
 skådespelerska*, tandläkare*, frisör*, lista, släkt*, varifrån, svara, läsa, risk, sjuk, fel, kusin*, tolv, bada, lägga, mat, enkel, arg, barnbarn*, flickvän*, duga, moster*, journalist, rädd, tråkig, underbar, affärsman*, fel
 
-**Unit 16** (Seeing the Sights: adjectives ending in -a, plural and definite: trötta, den stora bilen)  
+**Unit 16** (Places and the Arts: adjectives ending in -a, plural and definite: trötta, den stora bilen)  
 svensk*, film*, bok*, stad*, svensk*, dansa*, sjunga*, musik*, bild*, engelsk*, regn*, gitarr*, resa*, gräns*, starta, kort, släppa, ekonomi, omkring, berätta, naturligtvis, försvinna, kultur, kurs, vinna, ur, paus, sätta
 
-**Unit 17** (Seeing the Sights: demonstratives: den här, det där, denna)  
+**Unit 17** (Places and the Arts: demonstratives: den här, det där, denna)  
 sten*, universitet*, text*, historia*, gata*, kyrka*, simma*, hotell*, värld*, bibliotek*, denna, blomma*, tunnelbana*, färdig, olycka, strax, forskare, fråga, kris, störa, ord, ifrån, speciell, stiga, rolig, fet, lik, spelare
 
-**Unit 18** (Seeing the Sights: den, det, de as pronouns)  
-station*, hav*, sol*, museum*, konsert*, skog*, tavla*, måla*, snö*, strand*, huvudstad*, klassisk*, köpa, fixa, personal, kännas, fylla [fyllde], duscha, lyssna, håll, hemlighet, sida, extra, leva, sjutton, tyvärr, dricka, val
+**Unit 18** (Places and the Arts: den, det, de as pronouns)  
+station*, hav*, sol*, museum*, konsert*, skog*, snö*, tavla*, måla*, strand*, huvudstad*, klassisk*, köpa, personal, fixa, fylla [fyllde], kännas, duscha, lyssna, håll, hemlighet, sida, extra, leva, sjutton, tyvärr, dricka, val
 
-**Unit 19** (Seeing the Sights: vocabulary)  
-kinesisk*, amerikansk*, bro*, granne*, natur*, piano*, sjö*, karta*, fransk*, tysk*, himmel*, sång*, vatten, dö, apotek, studiemedel, normal, fråga, skrika, skämta, överens, ett, tveka, lösa, psykolog, elva, flytta, dela
+**Unit 19** (Places and the Arts: vocabulary)  
+kinesisk*, amerikansk*, bro*, granne*, natur*, piano*, sjö*, karta*, fransk*, tysk*, himmel*, sång*, vatten, dö, apotek, studiemedel, normal, fråga, skrika, elva, ett, skämta, överens, tveka, lösa, psykolog, dela, flytta
 
-**Unit 20** (Seeing the Sights: verbs ending in -s: finns, hoppas)  
-föreställning*, tält*, slott*, foto*, kamera*, vandra*, rysk*, japansk*, rita*, finsk*, band*, spansk*, vän, rast, densamma, jaså, driva, växa, skina, gråta, inom, sönder, kosta, kaffe, förmiddag, legitimation, spår, spara
+**Unit 20** (Places and the Arts: verbs ending in -s: finns, hoppas)  
+hoppas, föreställning*, tält*, slott*, foto*, kamera*, vandra*, rysk*, japansk*, rita*, finsk*, band*, spansk*, densamma, jaså, vän, rast, driva, växa, oväder, skina, gråta, inom, sönder, kosta, resultat, kaffe, förmiddag
 
 **Unit 21** (A Place to Live: possessives and the genitive: min, din, Annas)  
-hus*, tidning*, brev*, öppna*, lätt*, dörr*, dator*, rum*, full*, stänga*, fönster*, lägenhet*, säker (A2), viktig (A2), nog (A2), rättegång (A2), väldig (A2), rida (A2), parti (A2), verkligen (A2), alls (A2), bero (A2), chans (A2), precis (A2), fast (A2), tyst (A2), verka (A2), konstig (A2)
+hus*, tidning*, brev*, öppna*, lätt*, dörr*, dator*, rum*, full*, stänga*, fönster*, lägenhet*, säker (A2), viktig (A2), nog (A2), rättegång (A2), väldig (A2), rida (A2), parti (A2), verkligen (A2), alls (A2), bero (A2), chans (A2), fast (A2), precis (A2), tyst (A2), verka (A2), konstig (A2)
 
 **Unit 22** (A Place to Live: first conjugation, past and supine: talade, talat)  
-hård*, tom*, bord*, säng*, telefon*, golv*, tung*, tv*, present*, papper*, guld* (A2), städa*, undersökning (A2), stirra (A2), sucka (A2), ändå (A2), någonting (A2), ens (A2), genom, stoppa (A2), allvarlig (A2), plan (A2), viss (A2), leta (A2), allting (A2), peka, båda (A2), regering (A2)
+hård*, tom*, bord*, säng*, telefon*, golv*, tung*, tv*, present*, papper*, guld* (A2), städa*, undersökning (A2), stirra (A2), sucka (A2), ändå (A2), någonting (A2), ens (A2), genom, stoppa (A2), allvarlig (A2), plan (A2), viss (A2), allting (A2), leta (A2), peka, tävla (A2), båda (A2)
 
 **Unit 23** (A Place to Live: word order after adverbs and in subordinate clauses)  
-boll* (A2), stol*, glas*, äga* (A2), kök*, penna*, radio*, teve*, tvätta*, väska*, kniv*, ordbok*, kommun (A2), tävla (A2), plötslig (A2), riksdag (A2), röst (A2), tvåa (A2), svenska (A2), både_och [både] (A2), dum (A2), fundera (A2), trea (A2), far, populär (A2), idé (A2), kritik (A2), statsminister (A2)
+boll* (A2), stol*, glas*, äga* (A2), kök*, penna*, radio*, teve*, tvätta*, väska*, kniv*, ordbok*, regering (A2), riksdag (A2), plötslig (A2), kommun (A2), röst (A2), tvåa (A2), svenska (A2), både_och [både] (A2), dum (A2), fundera (A2), trea (A2), populär (A2), idé (A2), far, kritik (A2), statsminister (A2)
 
-**Unit 24** (A Place to Live: perfect and pluperfect: har talat, hade talat)  
-hyra*, mobiltelefon*, soffa*, toalett*, flaska*, skrivbord*, paket*, hyra*, möbel*, väckarklocka*, trädgård*, frimärke*, vuxen (A2), orka (A2), planera, jobbig (A2), nånting (A2), fröken (A2), pris, ovanlig (A2), jämn (A2), resultat, oväder, ljuga (A2), minister (A2), liv, rodna, sur (A2)
+**Unit 24** (A Place to Live: vocabulary)  
+hyra*, mobiltelefon*, soffa*, toalett*, flaska*, skrivbord*, paket*, hyra*, möbel*, väckarklocka*, trädgård*, frimärke*, planera, vuxen (A2), orka (A2), jobbig (A2), nånting (A2), fröken (A2), pris, ovanlig (A2), jämn (A2), minister (A2), ljuga (A2), liv, rodna, ledare (A2), sur (A2), runt (A2)
 
 **Unit 25** (A Place to Live: vocabulary)  
-nyckel*, trappa* (A2), vägg*, dusch*, matta*, badrum*, lampa*, kopp*, tak*, motor* (A2), mjuk*, maskin*, ledare (A2), rädda (A2), likadan (A2), runt (A2), vänsterparti (A2), tal, brott, jämt (A2), makt (A2), ungdom (A2), låtsas (A2), sort (A2), ryggsäck, intressant, el (A2), märka (A2)
+nyckel*, trappa* (A2), vägg*, dusch*, matta*, badrum*, lampa*, kopp*, tak*, motor* (A2), mjuk*, maskin*, likadan (A2), rädda (A2), vänsterparti (A2), tal, brott, jämt (A2), makt (A2), ungdom (A2), låtsas (A2), sort (A2), ryggsäck, intressant, märka (A2), räknas, lapp, packa
 
 **Unit 26** (Everyday Life: consolidation)  
-hoppas*, förra*, kul*, månad*, vacker*, träna*, orolig* (A2), mörk*, springa*, ännu* (A2), lugn*, stund* (A2), längta*, cykla*, torsdag*, öga*, före*, tidig*, le* (A2), slut* (A2), eftermiddag*, fotboll* (A2), vinter*, jul*, trivas*, sekund*, höst*, blå*
+förra*, kul*, vacker*, månad*, träna*, orolig* (A2), mörk*, springa*, ännu* (A2), lugn*, stund* (A2), längta*, cykla*, öga*, före*, tidig*, le* (A2), slut* (A2), eftermiddag*, fotboll* (A2), jul*, vinter*, trivas*, sekund*, kär*, höst*, blå*, röd*
 
 **Unit 27** (Everyday Life: consolidation)  
-röd*, medan*, förr*, helg*, början*, ögonblick*, svart*, leka*, sista*, kärlek* (A2), fritid*, lycklig* (A2), sport*, tidigare*, hata* (A2), iväg (A2), räknas, krig, hemsk (A2), önska* (A2), ställe (A2), nummer, lapp, humör*, packa, ljus*, förut* (A2), kalla [kallas] (A2)
+medan*, förr*, början*, helg*, ögonblick*, svart*, leka*, sista*, kärlek* (A2), fritid*, lycklig* (A2), sport*, tidigare*, hata* (A2), iväg (A2), krig, hemsk (A2), önska* (A2), nummer, ställe (A2), spår, el (A2), humör*, ljus*, kalla [kallas] (A2), slut* (A2), direkt, skynda (A2)
 
 **Unit 28** (Everyday Life: mycket and många, lite and få)  
-slut* (A2), stolt* (A2), vit*, grön*, ljus*, gul*, igår* (A2), ikväll* (A2), ful*, framtid* (A2), sommarlov* (A2), nöjd* (A2), utbildning (A2), direkt, skynda (A2), låg, kort, låna, skaffa (A2), tuff (A2), galen (A2), kontrollera, annorlunda (A2), gissa, serie (A2), intresse, premiärminister (A2), förlora (A2)
+få (A2), förut* (A2), stolt* (A2), vit*, grön*, ljus*, gul*, igår* (A2), ikväll* (A2), ful*, framtid* (A2), sommarlov* (A2), nöjd* (A2), utbildning (A2), låg, kort, låna, skaffa (A2), tuff (A2), galen (A2), kontrollera, annorlunda (A2), gissa, serie (A2), intresse, premiärminister (A2), hemifrån, trots (A2)
 
 **Unit 29** (Everyday Life: consolidation)  
-dagbok*, skida*, tills* (A2), samla*, blek* (A2), ångra* (A2), halvtimme*, segla*, födelsedag* (A2), promenad*, dikt* (A2), nyligen* (A2), trots (A2), ansikte (A2), vända (A2), nyfiken (A2), hemifrån, skolgård, ljud (A2), mellan, skillnad (A2), direkt (A2), annars (A2), bygga (A2), sköta (A2), fest, mål (A2), rättvis
+dagbok*, skida*, tills* (A2), samla*, blek* (A2), ångra* (A2), halvtimme*, segla*, födelsedag* (A2), promenad*, dikt* (A2), nyligen* (A2), ansikte (A2), vända (A2), nyfiken (A2), förlora (A2), spara, skolgård, ljud (A2), mellan, skillnad (A2), direkt (A2), annars (A2), bygga (A2), sköta (A2), fest, mål (A2), rättvis
 
 **Unit 30** (Everyday Life: consolidation)  
-promenera*, konst* (A2), klänning*, eld* (A2), banan*, olycklig* (A2), lugn*, hopp* (A2), flagga* (A2), färg* (A2), schack*, roman*, framme (A2), bit, invandrare (A2), särskilt, använda, viska, mitt, synas (A2), stilla (A2), pensionär, överallt (A2), president (A2), rösta (A2), hälft (A2), femton, centerparti [centerpartiet] (A2)
+promenera*, konst* (A2), klänning*, eld* (A2), banan*, olycklig* (A2), lugn*, hopp* (A2), flagga* (A2), färg* (A2), schack*, roman*, framme (A2), legitimation, bit, invandrare (A2), särskilt, använda, viska, mitt, synas (A2), stilla (A2), pensionär, överallt (A2), rösta (A2), hälft (A2), president (A2), femton
 
-**Unit 31** (At the Office: definite plural: bilarna, husen)  
-politiker* (A2), skicka*, dyr*, internet*, skatt*, expert* (A2), räkna*, svar*, krona*, möte* (A2), soldat* (A2), mening*, socialdemokrat [socialdemokraterna] (A2), diskutera*, artist* (A2), fattig* (A2), samtal*, billig*, lektion*, nyhet* (A2), en, lära* (A2), ekonomisk*, fånge (A2), brand (A2), doktor* (A2), minska (A2), miljon
+**Unit 31** (Work, Money and School: definite plural: bilarna, husen)  
+politiker* (A2), skicka*, dyr*, internet*, expert* (A2), skatt*, räkna*, svar*, krona*, möte* (A2), soldat* (A2), mening*, socialdemokrat [socialdemokraterna] (A2), diskutera*, artist* (A2), fattig* (A2), samtal*, billig*, lektion*, nyhet* (A2), en, lära* (A2), ekonomisk*, fånge (A2), brand (A2), doktor* (A2), minska (A2), miljon
 
-**Unit 32** (At the Office: definite noun with adjective)  
-räkning*, förklara* (A2), värd* (A2), rik* (A2), lån* (A2), adress*, telefonnummer*, klass*, skuld* (A2), prov* (A2), information* (A2), öva*, sänka (A2), liberal [liberalerna] (A2), kristdemokrat (A2), tas, katastrof, skåp, missa (A2), lämna (A2), tusentals, dansk, regel (A2), bryta, bestämd, konstnär, älg, medicin
+**Unit 32** (Work, Money and School: definite noun with adjective)  
+räkning*, förklara* (A2), värd* (A2), rik* (A2), lån* (A2), adress*, telefonnummer*, klass*, skuld* (A2), prov* (A2), information* (A2), öva*, centerparti [centerpartiet] (A2), sänka (A2), liberal [liberalerna] (A2), kristdemokrat (A2), tas, katastrof, skåp, missa (A2), älg, lämna (A2), tusentals, dansk, regel (A2), bryta, bestämd, konstnär
 
-**Unit 33** (At the Office: ligga and lägga, sitta and sätta)  
-euro*, uppgift* (A2), mobil* (A2), läxa* (A2), gratis* (A2), rapport* (A2), kontakt* (A2), bonde* (A2), meddelande* (A2), gratis* (A2), mejl*, importera [importerar]*, död (A2), tips, rest [resten] (A2), kamp, genast (A2), få (A2), ledning, plocka (A2), dans, våldsam (A2), ställa (A2), tända, farbror, slippa (A2), varm, femtio
+**Unit 33** (Work, Money and School: ligga and lägga, sitta and sätta)  
+euro*, uppgift* (A2), mobil* (A2), läxa* (A2), gratis* (A2), rapport* (A2), kontakt* (A2), bonde* (A2), meddelande* (A2), gratis* (A2), mejl*, importera [importerar]*, medicin, död (A2), tips, rest [resten] (A2), kamp, genast (A2), ledning, plocka (A2), dans, våldsam (A2), ställa (A2), tända, farbror, slippa (A2), varm, femtio
 
-**Unit 34** (At the Office: ordinal numbers: första, andra)  
+**Unit 34** (Work, Money and School: ordinal numbers: första, andra)  
 pension* (A2), stava*, klassrum*, examen*, kunskap* (A2), kvitto*, vykort*, kock*, butik* (A2), köp* (A2), ämne* (A2), uttala*, gruva, extra (A2), ramla (A2), kall, palestinier (A2), syn, tant, internationell, ordning, betydelse, hamna (A2), tillhöra (A2), sällan, system, femma, åklagare (A2)
 
-**Unit 35** (At the Office: vocabulary)  
+**Unit 35** (Work, Money and School: vocabulary)  
 rea*, professor* (A2), musiker* (A2), kemi*, ringa*, kreditkort*, marknad*, ordförande* (A2), mynt*, diskussion* (A2), video* (A2), kontakta* (A2), kö, hand (A2), höja (A2), hund, knappt (A2), bostad (A2), rycka, axel (A2), istället (A2), recept, förbi (A2), miljö (A2), dit (A2), mil, samtidig [samtidigt] (A2), filma
 
-**Unit 36** (Shopping for Clothes: vilken, vilket, vilka)  
+**Unit 36** (Clothes and Things: vilken, vilket, vilka)  
 kläder*, passa*, byta*, snygg*, ren*, tröja*, bära*, sko*, smutsig*, jacka*, knapp* (A2), hatt*, häst (A2), smal, efteråt (A2), aning (A2), varg (A2), politisk (A2), dra (A2), fart, skydda (A2), ishockey, snabb [snabbt] (A2), betyg (A2), bry (A2), behålla (A2), unge (A2), eftersom
 
-**Unit 37** (Shopping for Clothes: någon, ingen, all)  
+**Unit 37** (Clothes and Things: någon, ingen, all)  
 prova* (A2), kudde*, brun*, skjorta*, byxa [byxorna]*, mössa*, bänk*, strumpa*, ring* (A2), trasig* (A2), grå* (A2), paraply*, dataspel, våt, försiktig (A2), slag (A2), utländsk, cigarrett, tydlig (A2), presentera, lunch, läge, tappa (A2), regna, anse [anser], åh, träning (A2), släcka (A2)
 
-**Unit 38** (Shopping for Clothes: second conjugation, past and supine: köpte, köpt)  
+**Unit 38** (Clothes and Things: second conjugation, past and supine: köpte, köpt)  
 böra [borde] (A2), stryka* (A2), påse* (A2), slips*, klä*, tomat*, apelsin*, låda* (A2), sy*, blond*, tyckas, tallrik*, handske*, docka* (A2), undersöka (A2), dröja (A2), exakt (A2), föda [föddes], skrämma (A2), idrott, anmäla (A2), cigarett, efternamn, ägare (A2), svag, motorcykel (A2), tjugo, härlig (A2)
 
-**Unit 39** (Shopping for Clothes: third conjugation, past and supine: bodde, bott)  
+**Unit 39** (Clothes and Things: third conjugation, past and supine: bodde, bott)  
 spegel*, rund* (A2), naken* (A2), armbandsur* (A2), filt* (A2), ros*, gåva* (A2), knapp* (A2), skärm* (A2), storlek* (A2), tvätt* (A2), handduk* (A2), trycka (A2), snacka (A2), förrän (A2), arbetsplats, gård (A2), slå, arton, sakta (A2), undan (A2), framför, tv-serie (A2), torg, besök, dyka, bilda (A2), kung
 
-**Unit 40** (Shopping for Clothes: adverbs of place: här and hit, där and dit)  
+**Unit 40** (Clothes and Things: adverbs of place: här and hit, där and dit)  
 rosa* (A2), leksak* (A2), kjol*, handväska* (A2), ask* (A2), burk* (A2), skiva (A2), duktig (A2), ro, folkparti [folkpartiet] (A2), typisk, partner, rektor (A2), gym, bär, tillstånd (A2), kärnkraft (A2), farlig (A2), allihop, uppe (A2), samlas, anfall (A2), kassa* (A2), djur, uttryck, midsommar, fira, väder
 
-**Unit 41** (Eating in a Restaurant: comparison of adjectives: större, störst)  
+**Unit 41** (Food and Drink: comparison of adjectives: större, störst)  
 mer, middag*, laga*, hungrig*, frukost*, söt*, fisk*, mjölk*, kött*, äpple*, öl*, vin*, baka*, vid, bröd*, sist (A2), allra (A2), stark, glass*, försvar (A2), ond [ont] (A2), trettio, forskning, dubbel (A2), alkohol (A2), tillåta, ägg*, vidare
 
-**Unit 42** (Eating in a Restaurant: comparison of adverbs)  
+**Unit 42** (Food and Drink: comparison of adverbs)  
 te*, godis* (A2), potatis*, frukt*, kaka*, duka*, törstig*, tårta* (A2), bitter*, nyttig* (A2), lukt* (A2), smör*, plast, gas (A2), topp, södra, märke (A2), nobelpris, ränta (A2), frisk, pigg, slänga (A2), alternativ, fyrtio, lur (A2), katt, annorlunda (A2), svälja (A2)
 
-**Unit 43** (Eating in a Restaurant: adjectives before nouns)  
+**Unit 43** (Food and Drink: adjectives before nouns)  
 socker* (A2), smörgås*, morot*, korv*, smaka* (A2), servera*, ost*, kyckling*, smak* (A2), sallad*, päron*, ris*, form, bokhylla, arbetare (A2), låsa [låst] (A2), gäspa, säsong (A2), fungera (A2), förening (A2), forska, dagis, gymnasium (A2), klippa, sexa, någonstans (A2), flykting (A2), ända (A2)
 
-**Unit 44** (Eating in a Restaurant: vocabulary)  
+**Unit 44** (Food and Drink: vocabulary)  
 hälla* (A2), pizza* (A2), efterrätt*, jordgubbe [jordgubbar]* (A2), färsk*, blanda* (A2), sked*, mätt* (A2), vegetarian* (A2), meny*, drink* (A2), par, självklar (A2), skapa (A2), fotograf, kollega, e-post, hål, fjorton, pannkaka* (A2), sträng (A2), sömnig, kind (A2), torka (A2), möjlighet (A2), sanning (A2), tvärtom (A2), orsak
 
-**Unit 45** (Eating in a Restaurant: vocabulary)  
+**Unit 45** (Food and Drink: vocabulary)  
 lina (A2), ordentlig (A2), miljövänlig (A2), noga (A2), läsk, grilla* (A2), ugn* (A2), stat (A2), hamburgare, nja, släkting (A2), karl (A2), skiljas (A2), snus (A2), lysa (A2), glida, vara (A2), datum, tjänst, ro, minne (A2), turist, förbud (A2), sexton, tröttna (A2), fransman, döda [dödades] (A2), politik (A2)
 
-**Unit 46** (An Evening Out: reflexive verbs: sätta sig)  
+**Unit 46** (Free Time and the Arts: reflexive verbs: sätta sig)  
 resa* (B1), låt* (B1), besviken* (B1), spel* (B1), tår* (A2), protestera (B1), berättelse* (A2), utställning* (A2), publik* (B1), skämmas* (B1), oroa* (B1), lycka* (A2), leende* (A2), våga (B1), attack (B1), myndighet (B1), domstol (B1), militär [militärer] (B1), samarbeta (B1), moderat [moderaterna] (B1), snar (B1), protest (B1), lyckas (B1), enda (B1), medalj (B1), styra (B1), organisation (B1), vägra (B1)
 
-**Unit 47** (An Evening Out: more auxiliaries: skulle, borde)  
+**Unit 47** (Free Time and the Arts: more auxiliaries: skulle, borde)  
 poesi*, oro* (A2), tennis*, känsla* (B1), klättra* (A2), saga* (A2), skratt* (B1), tacksam* (B1), röra (B1), leda (B1), förvirrad* (B1), seger (B1), försvara (A2), troligen (B1), njuta* (A2), ringa (B1), deprimerad* (A2), blick (B1), stöd (B1), funktionshinder (B1), vaccin (B1), tillräcklig (B1), falla, erkänna (B1), lek* (B1), någonsin (B1), förstöra (B1), ansvar (B1)
 
-**Unit 48** (An Evening Out: the imperative: kom, vänta)  
+**Unit 48** (Free Time and the Arts: the imperative: kom, vänta)  
 förlåta, dialog, beskriva, jämföra (A2), motivera, ruta, intervju, annons, scen* (B1), osäker (B1), fuska (B1), fantasi, igenom, gripa [greps], stödja (A2), strejk (B1), varna (B1), psykisk (B1), kamrat (A2), stövel, utsläpp (B1), applådera* (A2), historisk (A2), personlig, assistent (A2), böja [böjde] (A2), bomb (B1), landsting (B1)
 
-**Unit 49** (An Evening Out: då and sedan)  
+**Unit 49** (Free Time and the Arts: då and sedan)  
 försäkringskassa [försäkringskassan] (B1), kontroll (B1), översvämning (B1), anteckna, be, rubrik (A2), artikel, otrolig (B1), markera, utom (A2), orättvis (B1), syssla, tvinga [tvingas] (B1), lyda, rinna, inför (A2), nära (A2), irakisk, palestinsk (A2), aktivitet, hänga (B1), gardin, kräva (B1), lopp (B1), trygg (B1), klimat (A2), liga, plåster
 
-**Unit 50** (An Evening Out: före and innan)  
+**Unit 50** (Free Time and the Arts: före and innan)  
 irriterad* (A2), hjälm (A2), mur, gömma (B1), rad, jodå, tjata (A2), mästare (B1), förändra (A2), sjukvård (B1), påstående, siffra, start (A2), nere (A2), bidrag (B1), sträcka (B1), kika (A2), därifrån (B1), fara, telefonsamtal, framåt (A2), steg (B1), åter, kriga (B1), fotografi* (B1), stressad* (A2), pilot (A2), drömma
 
-**Unit 51** (Nations, Languages and Nationalities: the pronoun man)  
+**Unit 51** (Countries, Travel and People: the pronoun man)  
 bakom*, område* (A2), rak*, gubbe*, flygplan* (A2), biljett*, dam [damer]* (A2), herre* (A2), berg*, kyssa* (A2), pass*, besöka* (A2), medlem* (A2), lita* (B1), norsk*, hjälte* (A2), gäst*, flygplats* (A2), härifrån* (A2), elak* (A2), parkera*, pojkvän*, by* (A2), gift*, flyg* (A2), brinna (A2), skilja (A2), lov (A2)
 
-**Unit 52** (Nations, Languages and Nationalities: time adverbials)  
+**Unit 52** (Countries, Travel and People: time adverbials)  
 sällskap* (A2), park*, utomlands* (A2), vänster*, höger*, ambassad*, italiensk*, blyg* (A2), väninna*, fiende* (B1), grekisk*, vänster*, nazist (A2), riskera (A2), igång (B1), rasa (B1), lugna (A2), lösning (A2), affisch, larm (A2), typ (A2), hall, ambassadör, åtminstone (B1), älskling, explodera (B1), trafik (A2), sval
 
-**Unit 53** (Nations, Languages and Nationalities: nations, nationalities, languages)  
+**Unit 53** (Countries, Travel and People: nations, nationalities, languages)  
 tysk [tyskarna]*, vänlig* (B1), turkisk*, norra*, gift*, hörn*, flod* (A2), amerikan* (B1), grabb* (A2), byggnad* (A2), torn*, singel*, krocka (A2), hållas, reagera (A2), väcka (A2), arbetslöshet (A2), sjunka (A2), skaka (A2), huvud (A2), lyfta (B1), demokrat, försök (A2), fly (B1), prins (A2), bråk (B1), öka (B1), olaglig (B1)
 
-**Unit 54** (Nations, Languages and Nationalities: vocabulary)  
+**Unit 54** (Countries, Travel and People: vocabulary)  
 befolkning* (A2), bröllop* (A2), höger* (B1), ryss* (B1), klasskamrat* (A2), kust* (B1), ärlig* (B1), spanska*, polsk [polska]*, idiot* (B1), utlänning* (A2), främling* (B1), motionera (A2), stall (B1), saft, bulle, tretton, mysig (A2), händelse (A2), reta (A2), boka, klubb, vila, långsam, skott (B1), missnöjd (A2), spis, löjlig (A2)
 
-**Unit 55** (Nations, Languages and Nationalities: vocabulary)  
+**Unit 55** (Countries, Travel and People: vocabulary)  
 hamn* (B1), årstid, tiga (A2), skydd (B1), längs (A2), läger (A2), allvar (B1), faster, panna (A2), levande, resväska*, ursäkta, redovisa, gäng (B1), rebell [rebellerna] (B1), färja (A2), ena (B1), nämna (A2), bred, vaken (A2), förskola (A2), partiledare (B1), tränare (B1), demokrati (A2), jord (A2), förstöras (B1), vilja, omöjlig (B1)
 
-**Unit 56** (Social Gatherings: prepositions of place)  
+**Unit 56** (People and Communication: prepositions of place)  
 bjuda*, tacka* (A2), överraskning* (A2), tack*, välkommen*, tack*, kram*, post* (B1), julklapp* (A2), överraska [överraskade]* (B1), uttrycka* (A2), kommentar* (B1), tanke (B1), skjuta, jordbruk (A2), sprit (A2), värma (A2), köttbulle [köttbullar], hoppa (A2), betrakta (A2), verklighet (A2), tolk, slarva (A2), äsch, usch, brist (B1), nämligen (A2), klippa
 
-**Unit 57** (Social Gatherings: placement of adverbs, continued)  
+**Unit 57** (People and Communication: placement of adverbs, continued)  
 nyårsafton* (A2), inbjudan* (A2), rykte* (B1), juldag [juldagen]* (A2), tidskrift* (A2), snack* (B1), avundsjuk* (B1), odla (A2), tredjedel (A2), figur (A2), sekreterare, död, bakterie (A2), vänja (A2), innehålla (A2), upprepa, fras, fattas, väsa (A2), pussas, satsa (B1), gapa (A2), instruktion, pröva (A2), israelisk (A2), hindra (B1), raket (B1), fred
 
-**Unit 58** (Social Gatherings: idiomatic expressions)  
+**Unit 58** (People and Communication: idiomatic expressions)  
 programledare (A2), procent, kafé, hustru (A2), mejla* (A2), förklaring (B1), varannan (A2), motståndare (A2), flygbolag (B1), strejka (B1), nöje, krog, trygghet (A2), barnslig (A2), fika (A2), tvåhundra, daghem, blunda (B1), nytta (A2), test (B1), kärnvapen (B1), kämpa (A2), mobil* (B1), knappast, prick, vinka (B1), grannland (B1), synd
 
-**Unit 59** (Social Gatherings: vocabulary)  
+**Unit 59** (People and Communication: vocabulary)  
 påsk (A2), vinnare (B1), region (B1), reklam (B1), arbetsförmedling [arbetsförmedlingen] (B1), misstag (B1), anledning (B1), nå (B1), drunkna (B1), bibliotekarie, meter, fall, sjukdom (A2), spruta (A2), skada (B1), influensa (B1), sprida (B1), förbereda (A2), taliban (B1), religiös (A2), folkomröstning (A2), hat, enorm (A2), stryk, javisst, fy, disko, jaga
 
-**Unit 60** (Social Gatherings: vocabulary)  
+**Unit 60** (People and Communication: vocabulary)  
 bensin (B1), därefter (A2), gemensam (A2), böter (B1), handel (A2), tystnad (B1), skandal (A2), teknisk, rök (A2), nedanför (B1), chips (A2), motsats, knä (A2), svära (A2), tillfälle (A2), min (A2), vårdcentral (A2), bad, bröst (A2), kräkas (A2), fågel, läpp (A2), finger (A2), skada [skadade] (A2), rörelse (A2), varuhus, stämning (A2), ton
 
-**Unit 61** (On the Way to the Country: fourth conjugation and irregular verbs, past and supine: skrev, skrivit)  
+**Unit 61** (Nature, Animals and Travel: fourth conjugation and irregular verbs, past and supine: skrev, skrivit)  
 mark* (A2), blåsa* (A2), torr*, snöa*, stjärna* (A2), träd* (A2), värme* (A2), djup*, tjock*, luft* (A2), vind* (A2), skugga*, kasta, is* (A2), finna, björn* (A2), spränga (B1), het*, brygga, ihjäl (A2), storm* (B1), vrida (A2), bita*, kanin* (A2), vild* (A2), rymma (A2), luta (B1), erbjuda
 
-**Unit 62** (On the Way to the Country: tycka, tänka, tro)  
+**Unit 62** (Nature, Animals and Travel: tycka, tänka, tro)  
 gren*, måne* (A2), temperatur*, frysa* (B1), grad*, skälla* (A2), jordbävning* (B1), mus*, räv*, ko* (A2), smälta* (B1), gran* (A2), överlägsen (B1), anfalla (B1), demonstrera (B1), befinna, blixt, rulla (A2), stuga, kraftig (B1), föreslå (B1), hittills (B1), ryka, disk, förbjuda (B1), arm (A2), landskap, ned (B1)
 
-**Unit 63** (On the Way to the Country: där and dit as relative adverbs)  
+**Unit 63** (Nature, Animals and Travel: där and dit as relative adverbs)  
 stig* (A2), växt* (B1), gris* (A2), blöt* (A2), moln* (B1), gräs* (B1), mörker* (B1), kyla* (A2), apa* (A2), djurpark* (A2), elefant* (A2), lejon* (A2), flyta [flöt], åker, skylt (A2), tävling (B1), israel [israeler] (A2), gumma, elda, sextio, fotografera, botten (A2), innebära (A2), punkt, däremot (A2), rusa (B1), liksom (B1), vifta (A2)
 
-**Unit 64** (On the Way to the Country: vocabulary)  
+**Unit 64** (Nature, Animals and Travel: vocabulary)  
 råtta* (B1), fluga* (A2), mulen* (A2), fält* (B1), orm* (A2), löv* (A2), myra* (A2), dinosaurie* (B1), insekt* (B1), bur* (B1), höna* (B1), fjäril* (B1), ifred (A2), äcklig, främmande (A2), intill (B1), inomhus (A2), opera, buske (A2), köksbord (A2), giftig (A2), störta (B1), våning (A2), svamp (A2), hopplös (A2), parfym, tupp (A2), straff (B1)
 
-**Unit 65** (On the Way to the Country: vocabulary)  
+**Unit 65** (Nature, Animals and Travel: vocabulary)  
 avgöra (B1), papegoja* (A2), alltihop (B1), avbryta (B1), falsk (A2), hastig (B1), rot*, närma (B1), firma, blank (A2), adjö, herr (A2), förhör (A2), hugga [högg] (B1), öra, total (A2), privat (A2), dessutom (A2), varning (A2), kappa, port (A2), morsa (A2), misslyckas (B1), andas (A2), bekant, vis (B1), påve (A2), stopp (A2)
 
-**Unit 66** (On the Island: past participles: stängd, skriven)  
+**Unit 66** (Health, Nature and Sport: past participles: stängd, skriven)  
 kropp* (A2), ambulans*, ben* (A2), fot* (A2), rygg* (A2), hjärta* (A2), tand*, mun* (A2), smitta [smittade]* (B1), bana*, hälsa*, förkyld*, känd (B1), misstänka [misstänkt] (A2), fånga* (A2), poäng* (B1), rekord* (B1), överleva* (B1), feber* (A2), mage* (A2), hals* (A2), förvåna [förvånad] (B1), patient* (A2), behandla [behandlas]* (B1), domare* (B1), intressera (B1), skära [skar] (A2), borsta
 
-**Unit 67** (On the Island: the passive: stängs, blev stängd)  
+**Unit 67** (Health, Nature and Sport: the passive: stängs, blev stängd)  
 näsa* (A2), oavgjord* (A2), heja* (A2), simmare* (A2), sparka* (B1), operera* (B1), blod* (B1), yr* (A2), blöda* (A2), operation* (B1), drabba [drabbats] (A2), värka* (A2), huvudvärk* (A2), föra (A2), vårda (A2), intervjua, järnväg (A2), avsluta (A2), utbilda (A2), binda (A2), auktion, godkänd (A2), åtala [åtalas] (B1), skotte (A2), centimeter, våldtäkt (B1), tonåring (A2), lokal (A2)
 
-**Unit 68** (On the Island: present participles: leende, gående)  
+**Unit 68** (Health, Nature and Sport: present participles: leende, gående)  
 hosta* (A2), smärta* (B1), svimma* (B1), pool*, allergisk* (B1), vila*, likna (B1), förkylning* (A2), sår* (B1), jogga* (A2), lätta (A2), vaccinera (B1), sända (A2), fängelse (A2), tingsrätt (B1), uppror (A2), tia, roa (A2), rånare (B1), lök, ombord (B1), avslöja (B1), agent, bolag (A2), pressa (A2), buller, situation (A2), balkong (A2)
 
-**Unit 69** (On the Island: vocabulary)  
+**Unit 69** (Health, Nature and Sport: vocabulary)  
 ting, expedit, vardagsrum, sopa [sopor] (A2), bestå, fotbollsmatch, gräva (A2), miljard (A2), grepp, springa*, get* (A2), norr, festival (B1), näst (B1), fria [friade] (B1), omröstning (B1), fördel (A2), påverka (B1), boende (A2), samman (A2), jättebra (A2), mord (B1), lös (A2), bekväm [bekvämt], kliva (B1), häftig (B1), fack (A2), målare
 
-**Unit 70** (On the Island: vocabulary)  
+**Unit 70** (Health, Nature and Sport: vocabulary)  
 centrum (A2), sammanlagd [sammanlagt] (A2), uppför (B1), kull*, återvända (B1), oväntad (B1), tugga (B1), tunn, svans* (B1), svänga (B1), trottoar (A2), tecken (A2), vinst (B1), ögonbryn (A2), samarbete (B1), förare (B1), spänna [spände] (A2), nerför (B1), rejäl (A2), åra (A2), hota [hotade] (B1), skjutsa (A2), segelbåt, liknande, chocka [chockade] (B1), finländare, mogen, ifall (A2)
 
-**Unit 71** (Holidays and Traditions: compound nouns)  
+**Unit 71** (Traditions and Beliefs: compound nouns)  
 anda [andan]* (A2), dröm* (A2), lukta* (B1), vampyr*, spöke* (A2), helvete*, religion* (A2), gud* (B1), synd* (A2), själ* (A2), kristen* (B1), begrava [begravdes]* (B1), dimma, upptäcka (A2), erfarenhet (A2), våld (B1), vana (A2), smyga [smög] (B1), friskola (A2), besluta (B1), kalas (B1), beundra (A2), avsky [avskyr] (A2), moped (A2), sjua, arbetskamrat, grav (B1), kvinnlig (A2)
 
-**Unit 72** (Holidays and Traditions: compound verbs)  
+**Unit 72** (Traditions and Beliefs: compound verbs)  
 koka* (B1), öde* (A2), döpa* (A2), tro* (A2), servitör*, salt* (B1), chokladkaka*, måltid* (A2), katolsk* (B1), macka*, laga*, nota* (A2), steka, jakt (B1), utrikesminister (B1), pinsam (B1), sjukskriva (B1), förhöra (B1), passera (A2), utifrån, kräfta (A2), medborgare, underlig (B1), visning (A2), världsmästare (B1), himla (B1), fotbollsspelare (B1), lagom (A2)
 
-**Unit 73** (Holidays and Traditions: vocabulary)  
+**Unit 73** (Traditions and Beliefs: vocabulary)  
 troll* (B1), gud* (B1), föredra* (A2), djävul* (B1), uppåt (A2), blind (B1), sovrum, förlovad, bränna (B1), mittemot, verkstad (A2), stackars, nitton, styck [stycken], retas (A2), utomhus (B1), högtalare, para (A2), högskola (A2), nyår (A2), besökare (A2), ogift, dygn (A2), uniform, bromsa (A2), dass (A2), borgerlig (B1), pasta* (B1)
 
-**Unit 74** (Holidays and Traditions: vocabulary)  
+**Unit 74** (Traditions and Beliefs: vocabulary)  
 nationaldag (A2), statistik, mars, avdelning (A2), ort, fast (A2), vagn (B1), sola, stycke (A2), dock (A2), naturlig (A2), vante, krypa (B1), sjöman, bakifrån, ekonom, abort (B1), gratulera (A2), vädja (B1), humor, grund (B1), äng (A2), argument (A2), högst, rå* (B1), gaffel* (B1), antagligen (B1), omkull (B1)
 
-**Unit 75** (Holidays and Traditions: vocabulary)  
+**Unit 75** (Traditions and Beliefs: vocabulary)  
 husdjur, snickare, ålder (A2), fackförening (A2), bo, sill, servett, stil, namnsdag (A2), fotbollsplan (A2), brorsa (A2), koncentrera (A2), misstänkt (A2), buga [bugade] (A2), muttra (B1), kanal (B1), grundlag (B1), allmän, åttio, tveksam (B1), obekväm, kör, decimeter, glittra (A2), nuförtiden (A2), tvättmedel, träff, meteorolog
 
 **Unit 76** (Glimpses of Sweden Today: reading: crime and justice)  

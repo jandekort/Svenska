@@ -70,6 +70,7 @@
 {"id": "r1:3535847b6-353c3dd48", "unit": 36, "sv": "Mwetas svar på hans brev kom snabbt.", "en": ["Mweta's reply to his letter came quickly.", "Mweta's answer to his letter came quickly."], "source": "Bonnier novels", "targets": ["snabb/av"]}
 {"id": "ct:1af8ecb5-1a36c4da", "unit": 36, "sv": "Ja, det blir snyggt!", "en": ["Yes, that will look good!", "Yes, it will look nice!"], "source": "COCTAILL", "targets": ["snygg/av"]}
 {"id": "8s:c4bdef8", "unit": 36, "sv": "De behöver mat, rent vatten, kläder och tält.", "en": ["They need food, clean water, clothes and tents."], "source": "8 Sidor", "targets": ["kläder/nn", "ren/av"]}
+{"id": "lb:2a844a58-2a27fa54", "unit": 36, "sv": "Vicke håller ut sin tröja.", "en": ["Vicke holds out his sweater.", "Vicke is holding out his sweater.", "Vicke holds out her sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
 {"id": "lb:8abf5f61d-8a4e68751", "unit": 36, "sv": "Böcker är tunga att bära hem.", "en": ["Books are heavy to carry home."], "source": "LäSBarT", "targets": ["bära/vb"]}
 {"id": "8s:a4f3ab5", "unit": 36, "sv": "Många har knappt några kläder och ingen mat.", "en": ["Many have hardly any clothes and no food.", "Many people have barely any clothes and no food."], "source": "8 Sidor", "targets": ["kläder/nn", "knapp/av"]}
 {"id": "8s:dbf8ffe", "unit": 36, "sv": "Hon skyddade mig mot regnet.", "en": ["She protected me from the rain.", "She protected me against the rain."], "source": "8 Sidor", "targets": ["skydda/vb"]}
@@ -92,7 +93,6 @@
 {"id": "ct:a251d87-a213e91", "unit": 36, "sv": "Vilket fint jobb ni har gjort här!", "en": ["What a fine job you have done here!", "What a nice job you have done here!"], "source": "COCTAILL", "targets": ["vilket/x"]}
 {"id": "r1:61fa125cd-61f4efdcb", "unit": 36, "sv": "Vilket sjukhus var det förresten?", "en": ["Which hospital was it, by the way?"], "source": "Bonnier novels", "targets": ["vilket/x"]}
 {"id": "r1:01d7c2e01-01da3559b", "unit": 36, "sv": "Vilket år var det?", "en": ["Which year was it?", "What year was it?"], "source": "Bonnier novels", "targets": ["vilket/x"]}
-{"id": "ct:f02490b8-f0fb71f0", "unit": 36, "sv": "Vilka fyra saker väljer du?", "en": ["Which four things do you choose?"], "source": "COCTAILL", "targets": ["vilka/x"]}
 {"id": "8s:16965a3", "unit": 36, "sv": "Vilka saker handlar det om?", "en": ["Which things is it about?", "What things is it about?"], "source": "8 Sidor", "targets": ["vilka/x"]}
 {"id": "ct:faedf86a-fa9ee56d", "unit": 36, "sv": "Vilka böcker är dina?", "en": ["Which books are yours?"], "source": "COCTAILL", "targets": ["vilka/x"]}
 {"id": "ct:fa47d9ca-fa48d539", "unit": 36, "sv": "Vilka tjejer hade Emil träffat?", "en": ["Which girls had Emil met?"], "source": "COCTAILL", "targets": ["vilka/x"]}

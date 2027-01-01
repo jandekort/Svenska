@@ -20,7 +20,6 @@
 {"id": "8s:f9f8464", "unit": 21, "sv": "Många nya bilar är tysta.", "en": ["Many new cars are quiet.", "Many new cars are silent."], "source": "8 Sidor", "targets": ["tyst/av"]}
 {"id": "lb:10628473-10c5ceea", "unit": 21, "sv": "Det kanske verkar konstigt?", "en": ["Maybe it seems strange?", "Perhaps it seems strange?", "Maybe that seems odd?"], "source": "LäSBarT", "targets": ["konstig/av", "verka/vb"]}
 {"id": "8s:062ae4f", "unit": 21, "sv": "Nu är huset färdigt.", "en": ["Now the house is finished.", "The house is finished now.", "Now the house is ready."], "source": "8 Sidor", "targets": ["hus/nn"]}
-{"id": "8s:883efd9", "unit": 21, "sv": "Tidningen ska spara pengar.", "en": ["The newspaper is going to save money.", "The newspaper will save money."], "source": "8 Sidor", "targets": ["tidning/nn"]}
 {"id": "ct:a29aa29-a26eae7", "unit": 21, "sv": "Klara skriver inte brev.", "en": ["Klara does not write letters.", "Klara is not writing letters."], "source": "COCTAILL", "targets": ["brev/nn"]}
 {"id": "r1:a0e28392b-a0e116b1c", "unit": 21, "sv": "Jag öppnar en dörr.", "en": ["I open a door.", "I am opening a door."], "source": "Bonnier novels", "targets": ["dörr/nn", "öppna/vb"]}
 {"id": "8s:7ee34f1", "unit": 21, "sv": "Han jobbar med datorer.", "en": ["He works with computers.", "He is working with computers."], "source": "8 Sidor", "targets": ["dator/nn"]}
@@ -37,6 +36,7 @@
 {"id": "8s:13cb3a4", "unit": 21, "sv": "Fast han vill ha sitt hem här.", "en": ["But he wants to have his home here.", "Though he wants to have his home here.", "But he wants his home here."], "source": "8 Sidor", "targets": ["fast/x", "poss"]}
 {"id": "lb:1066c38a-10e76e63", "unit": 21, "sv": "Nu gråter jag tyst.", "en": ["Now I cry quietly.", "Now I am crying quietly.", "Now I cry silently."], "source": "LäSBarT", "targets": ["tyst/av"]}
 {"id": "lb:10a564f6-10439d8d", "unit": 21, "sv": "Jag känner mig konstig.", "en": ["I feel strange.", "I am feeling strange.", "I feel weird."], "source": "LäSBarT", "targets": ["konstig/av"]}
+{"id": "ct:a21a1f9-a27c99a", "unit": 21, "sv": "Var läser Lisa tidningen?", "en": ["Where does Lisa read the newspaper?", "Where is Lisa reading the newspaper?", "Where does Lisa read the paper?"], "source": "COCTAILL", "targets": ["tidning/nn"]}
 {"id": "lb:2a504a2e-2a0405ef", "unit": 21, "sv": "Han öppnar brevet.", "en": ["He opens the letter.", "He is opening the letter."], "source": "LäSBarT", "targets": ["brev/nn", "öppna/vb"]}
 {"id": "ct:4c2b33de-4c46c822", "unit": 21, "sv": "Säljer du fortfarande datorer?", "en": ["Do you still sell computers?", "Are you still selling computers?"], "source": "COCTAILL", "targets": ["dator/nn"]}
 {"id": "r1:5d95da5ec-5d9c6f8d7", "unit": 21, "sv": "Sådana rum har farmor.", "en": ["Grandmother has such rooms.", "Grandma has rooms like that.", "Grandmother has rooms like that."], "source": "Bonnier novels", "targets": ["rum/nn"]}
@@ -52,7 +52,6 @@
 {"id": "lb:10671695-107bc05a", "unit": 21, "sv": "Vi är helt tysta.", "en": ["We are completely silent.", "We are completely quiet."], "source": "LäSBarT", "targets": ["tyst/av"]}
 {"id": "lb:10c86e15-10dddbea", "unit": 21, "sv": "Hon verkar må bra.", "en": ["She seems to be well.", "She seems to feel good.", "She seems to be doing well."], "source": "LäSBarT", "targets": ["verka/vb"]}
 {"id": "lb:2a0f32bb-2ac3d90f", "unit": 21, "sv": "Den är bara konstig.", "en": ["It is just strange.", "It is only strange.", "It is just weird."], "source": "LäSBarT", "targets": ["konstig/av"]}
-{"id": "ct:a21a1f9-a27c99a", "unit": 21, "sv": "Var läser Lisa tidningen?", "en": ["Where does Lisa read the newspaper?", "Where is Lisa reading the newspaper?", "Where does Lisa read the paper?"], "source": "COCTAILL", "targets": ["tidning/nn"]}
 {"id": "ct:a2ba024-a22e4dd", "unit": 21, "sv": "Hon skriver inte brev.", "en": ["She does not write letters.", "She is not writing letters."], "source": "COCTAILL", "targets": ["brev/nn"]}
 {"id": "lb:2acafdf3-2a924d2c", "unit": 21, "sv": "Hon öppnar fönstret.", "en": ["She opens the window.", "She is opening the window."], "source": "LäSBarT", "targets": ["fönster/nn", "öppna/vb"]}
 {"id": "lb:b1d48d98d-b1630c0a2", "unit": 21, "sv": "Det är så lätt.", "en": ["It is so easy.", "That is so easy."], "source": "LäSBarT", "targets": ["lätt/av"]}
@@ -74,6 +73,7 @@
 {"id": "lb:10de3de5-10b411c9", "unit": 21, "sv": "Han verkar vilja något.", "en": ["He seems to want something."], "source": "LäSBarT", "targets": ["verka/vb"]}
 {"id": "r1:0e9b8fa7f-0e9ed47bf", "unit": 21, "sv": "Det känns lite konstigt, det är hela saken.", "en": ["It feels a little strange, that is the whole thing.", "It feels a bit strange, that is the whole thing.", "It feels a little odd, that is the whole thing."], "source": "Bonnier novels", "targets": ["konstig/av"]}
 {"id": "ct:1a4da2c2-1a6465fc", "unit": 21, "sv": "Mitt hus är stort.", "en": ["My house is big.", "My house is large."], "source": "COCTAILL", "targets": ["hus/nn", "poss"]}
+{"id": "lb:10d56f54-101102cb", "unit": 21, "sv": "Han tittar upp från tidningen.", "en": ["He looks up from the newspaper.", "He is looking up from the newspaper.", "He looks up from the paper."], "source": "LäSBarT", "targets": ["tidning/nn"]}
 {"id": "8s:f340519", "unit": 21, "sv": "Många tycker att hans böcker är ganska lätta att läsa.", "en": ["Many think that his books are quite easy to read.", "Many people think that his books are quite easy to read.", "Many think his books are fairly easy to read."], "source": "8 Sidor", "targets": ["lätt/av", "poss"]}
 {"id": "8s:031f56f", "unit": 21, "sv": "Frankrike har många partier.", "en": ["France has many parties.", "France has many political parties."], "source": "8 Sidor", "targets": ["parti/nn"]}
 {"id": "ct:fac0dec2-fa71313a", "unit": 21, "sv": "Det här är din chans.", "en": ["This is your chance."], "source": "COCTAILL", "targets": ["chans/nn", "poss"]}

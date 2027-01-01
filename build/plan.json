@@ -775,7 +775,9 @@
    ],
    "focus": "talking about the future: ska, kommer att",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "skola/vb"
+   ],
    "words": [
     {
      "key": "tåg/nn",
@@ -951,7 +953,7 @@
   {
    "unit": 6,
    "chapter": 2,
-   "title": "Meeting People",
+   "title": "People and Time",
    "themes": [
     "greetings",
     "people",
@@ -1137,7 +1139,7 @@
   {
    "unit": 7,
    "chapter": 2,
-   "title": "Meeting People",
+   "title": "People and Time",
    "themes": [
     "greetings",
     "people",
@@ -1323,7 +1325,7 @@
   {
    "unit": 8,
    "chapter": 2,
-   "title": "Meeting People",
+   "title": "People and Time",
    "themes": [
     "greetings",
     "people",
@@ -1512,7 +1514,7 @@
   {
    "unit": 9,
    "chapter": 2,
-   "title": "Meeting People",
+   "title": "People and Time",
    "themes": [
     "greetings",
     "people",
@@ -1520,8 +1522,40 @@
    ],
    "focus": "days of the week",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "måndag/nn",
+    "tisdag/nn",
+    "onsdag/nn",
+    "torsdag/nn",
+    "fredag/nn",
+    "lördag/nn",
+    "söndag/nn"
+   ],
    "words": [
+    {
+     "key": "tisdag/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
+    },
+    {
+     "key": "onsdag/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 12
+    },
+    {
+     "key": "torsdag/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 14
+    },
+    {
+     "key": "söndag/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 20
+    },
     {
      "key": "nästa/av",
      "level": "A1",
@@ -1571,52 +1605,10 @@
      "unlocks": 7
     },
     {
-     "key": "söndag/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 20
-    },
-    {
-     "key": "innan/x",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 10
-    },
-    {
-     "key": "folk/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 18
-    },
-    {
-     "key": "kompis/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
-    },
-    {
-     "key": "hos/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
-    },
-    {
-     "key": "hel/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
-    },
-    {
-     "key": "vanlig/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
-    },
-    {
      "key": "spela/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 138
+     "unlocks": 169
     },
     {
      "key": "roll/nn",
@@ -1629,6 +1621,24 @@
      "level": "A1",
      "theme": false,
      "unlocks": 22
+    },
+    {
+     "key": "hos/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
+    },
+    {
+     "key": "vanlig/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
+    },
+    {
+     "key": "hel/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 24
     },
     {
      "key": "ner/x",
@@ -1649,16 +1659,16 @@
      "unlocks": 18
     },
     {
-     "key": "just/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 33
-    },
-    {
      "key": "sticka/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 17
+    },
+    {
+     "key": "just/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 32
     },
     {
      "key": "illa/x",
@@ -1688,15 +1698,15 @@
      "key": "rätt/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 29
+     "unlocks": 28
     }
    ],
-   "sentences": 719
+   "sentences": 744
   },
   {
    "unit": 10,
    "chapter": 2,
-   "title": "Meeting People",
+   "title": "People and Time",
    "themes": [
     "greetings",
     "people",
@@ -1704,25 +1714,37 @@
    ],
    "focus": "och, men, eller, för, så",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "och/x",
+    "men/x",
+    "eller/x",
+    "för/x",
+    "så/x"
+   ],
    "words": [
     {
-     "key": "tisdag/nn",
+     "key": "innan/x",
      "level": "A1",
      "theme": true,
-     "unlocks": 22
-    },
-    {
-     "key": "onsdag/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 24
+     "unlocks": 11
     },
     {
      "key": "träffas/vb",
      "level": "A1",
      "theme": true,
      "unlocks": 19
+    },
+    {
+     "key": "folk/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 21
+    },
+    {
+     "key": "kompis/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 10
     },
     {
      "key": "slut/av",
@@ -1771,12 +1793,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 11
-    },
-    {
-     "key": "kär/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
     },
     {
      "key": "rätt/x",
@@ -1857,12 +1873,6 @@
      "unlocks": 14
     },
     {
-     "key": "möjlig/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 21
-    },
-    {
      "key": "äta/vb",
      "level": "A1",
      "theme": false,
@@ -1873,9 +1883,15 @@
      "level": "A1",
      "theme": false,
      "unlocks": 13
+    },
+    {
+     "key": "alltså/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 18
     }
    ],
-   "sentences": 651
+   "sentences": 635
   },
   {
    "unit": 11,
@@ -1895,7 +1911,7 @@
      "key": "jobba/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 88
+     "unlocks": 89
     },
     {
      "key": "barn/nn",
@@ -1931,7 +1947,7 @@
      "key": "jobb/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 81
+     "unlocks": 79
     },
     {
      "key": "man/nn",
@@ -1964,16 +1980,16 @@
      "unlocks": 42
     },
     {
-     "key": "flera/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 43
-    },
-    {
      "key": "tre/nl",
      "level": "A1",
      "theme": false,
      "unlocks": 30
+    },
+    {
+     "key": "flera/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 42
     },
     {
      "key": "kvinna/nn",
@@ -2060,7 +2076,7 @@
      "unlocks": 25
     }
    ],
-   "sentences": 1686
+   "sentences": 1685
   },
   {
    "unit": 12,
@@ -2200,7 +2216,7 @@
      "key": "tusen/nl",
      "level": "A1",
      "theme": false,
-     "unlocks": 32
+     "unlocks": 33
     },
     {
      "key": "tio/nl",
@@ -2209,10 +2225,10 @@
      "unlocks": 29
     },
     {
-     "key": "alltså/x",
+     "key": "möjlig/av",
      "level": "A1",
      "theme": false,
-     "unlocks": 23
+     "unlocks": 26
     },
     {
      "key": "hämta/vb",
@@ -2242,10 +2258,10 @@
      "key": "lag/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 158
+     "unlocks": 159
     }
    ],
-   "sentences": 1186
+   "sentences": 1191
   },
   {
    "unit": 13,
@@ -2313,7 +2329,7 @@
      "key": "skådespelare/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 17
+     "unlocks": 16
     },
     {
      "key": "fru/nn",
@@ -2352,12 +2368,6 @@
      "unlocks": 132
     },
     {
-     "key": "namn/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
-    },
-    {
      "key": "klaga/vb",
      "level": "A1",
      "theme": false,
@@ -2388,6 +2398,12 @@
      "unlocks": 28
     },
     {
+     "key": "namn/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
+    },
+    {
      "key": "sju/nl",
      "level": "A1",
      "theme": false,
@@ -2398,6 +2414,12 @@
      "level": "A1",
      "theme": false,
      "unlocks": 15
+    },
+    {
+     "key": "mötas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 29
     },
     {
      "key": "vakna/vb",
@@ -2422,15 +2444,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 23
-    },
-    {
-     "key": "massa/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
     }
    ],
-   "sentences": 840
+   "sentences": 842
   },
   {
    "unit": 14,
@@ -2523,6 +2539,12 @@
      "unlocks": 20
     },
     {
+     "key": "massa/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
+    },
+    {
      "key": "ordna/vb",
      "level": "A1",
      "theme": false,
@@ -2539,6 +2561,12 @@
      "level": "A1",
      "theme": false,
      "unlocks": 23
+    },
+    {
+     "key": "under/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
     },
     {
      "key": "nio/nl",
@@ -2559,22 +2587,10 @@
      "unlocks": 29
     },
     {
-     "key": "mötas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 27
-    },
-    {
-     "key": "under/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 16
-    },
-    {
      "key": "match/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 154
+     "unlocks": 156
     },
     {
      "key": "ungefär/x",
@@ -2613,7 +2629,7 @@
      "unlocks": 74
     }
    ],
-   "sentences": 617
+   "sentences": 618
   },
   {
    "unit": 15,
@@ -2625,7 +2641,17 @@
    ],
    "focus": "numbers",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "två/nl",
+    "tre/nl",
+    "fyra/nl",
+    "fem/nl",
+    "sex/nl",
+    "sju/nl",
+    "åtta/nl",
+    "nio/nl",
+    "tio/nl"
+   ],
    "words": [
     {
      "key": "skådespelerska/nn",
@@ -2801,7 +2827,7 @@
   {
    "unit": 16,
    "chapter": 4,
-   "title": "Seeing the Sights",
+   "title": "Places and the Arts",
    "themes": [
     "places",
     "geography",
@@ -2841,7 +2867,7 @@
      "key": "svensk/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 53
+     "unlocks": 54
     },
     {
      "key": "dansa/vb",
@@ -2961,7 +2987,7 @@
      "key": "vinna/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 107
+     "unlocks": 108
     },
     {
      "key": "ur/x",
@@ -2982,12 +3008,12 @@
      "unlocks": 11
     }
    ],
-   "sentences": 1201
+   "sentences": 1200
   },
   {
    "unit": 17,
    "chapter": 4,
-   "title": "Seeing the Sights",
+   "title": "Places and the Arts",
    "themes": [
     "places",
     "geography",
@@ -3173,7 +3199,7 @@
   {
    "unit": 18,
    "chapter": 4,
-   "title": "Seeing the Sights",
+   "title": "Places and the Arts",
    "themes": [
     "places",
     "geography",
@@ -3222,6 +3248,12 @@
      "unlocks": 9
     },
     {
+     "key": "snö/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 12
+    },
+    {
      "key": "tavla/nn",
      "level": "A1",
      "theme": true,
@@ -3232,12 +3264,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 9
-    },
-    {
-     "key": "snö/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 12
     },
     {
      "key": "strand/nn",
@@ -3264,28 +3290,28 @@
      "unlocks": 58
     },
     {
-     "key": "fixa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 13
-    },
-    {
      "key": "personal/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 24
     },
     {
-     "key": "kännas/vb",
+     "key": "fixa/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 41
+     "unlocks": 13
     },
     {
      "key": "fylla/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 8
+    },
+    {
+     "key": "kännas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 41
     },
     {
      "key": "duscha/vb",
@@ -3359,7 +3385,7 @@
   {
    "unit": 19,
    "chapter": 4,
-   "title": "Seeing the Sights",
+   "title": "Places and the Arts",
    "themes": [
     "places",
     "geography",
@@ -3484,6 +3510,18 @@
      "unlocks": 10
     },
     {
+     "key": "elva/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 11
+    },
+    {
+     "key": "ett/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 22
+    },
+    {
      "key": "skämta/vb",
      "level": "A1",
      "theme": false,
@@ -3494,12 +3532,6 @@
      "level": "A1",
      "theme": false,
      "unlocks": 18
-    },
-    {
-     "key": "ett/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 22
     },
     {
      "key": "tveka/vb",
@@ -3520,7 +3552,7 @@
      "unlocks": 17
     },
     {
-     "key": "elva/nl",
+     "key": "dela/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 10
@@ -3530,20 +3562,14 @@
      "level": "A1",
      "theme": false,
      "unlocks": 65
-    },
-    {
-     "key": "dela/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 9
     }
    ],
-   "sentences": 496
+   "sentences": 498
   },
   {
    "unit": 20,
    "chapter": 4,
-   "title": "Seeing the Sights",
+   "title": "Places and the Arts",
    "themes": [
     "places",
     "geography",
@@ -3551,8 +3577,21 @@
    ],
    "focus": "verbs ending in -s: finns, hoppas",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "finnas/vb",
+    "hoppas/vb",
+    "träffas/vb",
+    "minnas/vb",
+    "saknas/vb",
+    "behövas/vb"
+   ],
    "words": [
+    {
+     "key": "hoppas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 55
+    },
     {
      "key": "föreställning/nn",
      "level": "A1",
@@ -3626,18 +3665,6 @@
      "unlocks": 3
     },
     {
-     "key": "vän/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 59
-    },
-    {
-     "key": "rast/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 6
-    },
-    {
      "key": "densamma/x",
      "level": "A1",
      "theme": false,
@@ -3650,6 +3677,18 @@
      "unlocks": 13
     },
     {
+     "key": "vän/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 58
+    },
+    {
+     "key": "rast/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 6
+    },
+    {
      "key": "driva/vb",
      "level": "A1",
      "theme": false,
@@ -3660,6 +3699,12 @@
      "level": "A1",
      "theme": false,
      "unlocks": 11
+    },
+    {
+     "key": "oväder/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 22
     },
     {
      "key": "skina/vb",
@@ -3692,6 +3737,12 @@
      "unlocks": 54
     },
     {
+     "key": "resultat/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 18
+    },
+    {
      "key": "kaffe/nn",
      "level": "A1",
      "theme": false,
@@ -3702,27 +3753,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 9
-    },
-    {
-     "key": "legitimation/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 9
-    },
-    {
-     "key": "spår/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 10
-    },
-    {
-     "key": "spara/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 78
     }
    ],
-   "sentences": 435
+   "sentences": 432
   },
   {
    "unit": 21,
@@ -3749,7 +3782,7 @@
      "key": "tidning/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 42
+     "unlocks": 40
     },
     {
      "key": "brev/nn",
@@ -3815,7 +3848,7 @@
      "key": "säker/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 168
+     "unlocks": 170
     },
     {
      "key": "viktig/av",
@@ -3827,19 +3860,19 @@
      "key": "nog/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 119
+     "unlocks": 118
     },
     {
      "key": "rättegång/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 173
+     "unlocks": 175
     },
     {
      "key": "väldig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 111
+     "unlocks": 112
     },
     {
      "key": "rida/vb",
@@ -3851,7 +3884,7 @@
      "key": "parti/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 90
+     "unlocks": 89
     },
     {
      "key": "verkligen/x",
@@ -3863,7 +3896,7 @@
      "key": "alls/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 66
+     "unlocks": 67
     },
     {
      "key": "bero/vb",
@@ -3875,19 +3908,19 @@
      "key": "chans/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 78
-    },
-    {
-     "key": "precis/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 57
+     "unlocks": 77
     },
     {
      "key": "fast/x",
      "level": "A2",
      "theme": false,
      "unlocks": 69
+    },
+    {
+     "key": "precis/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 57
     },
     {
      "key": "tyst/av",
@@ -3899,7 +3932,7 @@
      "key": "verka/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 54
+     "unlocks": 55
     },
     {
      "key": "konstig/av",
@@ -3908,7 +3941,7 @@
      "unlocks": 58
     }
    ],
-   "sentences": 2777
+   "sentences": 2778
   },
   {
    "unit": 22,
@@ -3928,7 +3961,7 @@
      "key": "hård/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 40
+     "unlocks": 39
     },
     {
      "key": "tom/av",
@@ -3988,7 +4021,7 @@
      "key": "guld/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 67
+     "unlocks": 70
     },
     {
      "key": "städa/vb",
@@ -4000,7 +4033,7 @@
      "key": "undersökning/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 177
+     "unlocks": 178
     },
     {
      "key": "stirra/vb",
@@ -4042,13 +4075,13 @@
      "key": "stoppa/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 96
+     "unlocks": 98
     },
     {
      "key": "allvarlig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 64
+     "unlocks": 65
     },
     {
      "key": "plan/nn",
@@ -4063,16 +4096,16 @@
      "unlocks": 89
     },
     {
-     "key": "leta/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 64
-    },
-    {
      "key": "allting/x",
      "level": "A2",
      "theme": false,
      "unlocks": 78
+    },
+    {
+     "key": "leta/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 62
     },
     {
      "key": "peka/vb",
@@ -4081,19 +4114,19 @@
      "unlocks": 40
     },
     {
+     "key": "tävla/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 106
+    },
+    {
      "key": "båda/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 65
-    },
-    {
-     "key": "regering/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 457
+     "unlocks": 66
     }
    ],
-   "sentences": 10945
+   "sentences": 10653
   },
   {
    "unit": 23,
@@ -4182,16 +4215,16 @@
      "unlocks": 8
     },
     {
-     "key": "kommun/nn",
+     "key": "regering/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 87
+     "unlocks": 452
     },
     {
-     "key": "tävla/vb",
+     "key": "riksdag/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 104
+     "unlocks": 70
     },
     {
      "key": "plötslig/av",
@@ -4200,10 +4233,10 @@
      "unlocks": 68
     },
     {
-     "key": "riksdag/nn",
+     "key": "kommun/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 68
+     "unlocks": 86
     },
     {
      "key": "röst/nn",
@@ -4227,7 +4260,7 @@
      "key": "både_och/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 73
+     "unlocks": 74
     },
     {
      "key": "dum/av",
@@ -4248,12 +4281,6 @@
      "unlocks": 106
     },
     {
-     "key": "far/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 46
-    },
-    {
      "key": "populär/av",
      "level": "A2",
      "theme": false,
@@ -4266,6 +4293,12 @@
      "unlocks": 59
     },
     {
+     "key": "far/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 45
+    },
+    {
      "key": "kritik/nn",
      "level": "A2",
      "theme": false,
@@ -4275,10 +4308,10 @@
      "key": "statsminister/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 89
+     "unlocks": 90
     }
    ],
-   "sentences": 1453
+   "sentences": 1803
   },
   {
    "unit": 24,
@@ -4288,7 +4321,7 @@
     "home",
     "objects"
    ],
-   "focus": "perfect and pluperfect: har talat, hade talat",
+   "focus": "vocabulary",
    "opens": [],
    "practise": [],
    "words": [
@@ -4365,6 +4398,12 @@
      "unlocks": 7
     },
     {
+     "key": "planera/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
      "key": "vuxen/av",
      "level": "A2",
      "theme": false,
@@ -4375,12 +4414,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 51
-    },
-    {
-     "key": "planera/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
     },
     {
      "key": "jobbig/av",
@@ -4398,7 +4431,7 @@
      "key": "fröken/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 37
+     "unlocks": 38
     },
     {
      "key": "pris/nn",
@@ -4410,37 +4443,25 @@
      "key": "ovanlig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 78
+     "unlocks": 77
     },
     {
      "key": "jämn/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 65
+     "unlocks": 66
     },
     {
-     "key": "resultat/nn",
-     "level": "A1",
+     "key": "minister/nn",
+     "level": "A2",
      "theme": false,
-     "unlocks": 36
-    },
-    {
-     "key": "oväder/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 43
+     "unlocks": 80
     },
     {
      "key": "ljuga/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 41
-    },
-    {
-     "key": "minister/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 79
     },
     {
      "key": "liv/nn",
@@ -4455,13 +4476,25 @@
      "unlocks": 31
     },
     {
+     "key": "ledare/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 368
+    },
+    {
      "key": "sur/av",
      "level": "A2",
      "theme": false,
      "unlocks": 31
+    },
+    {
+     "key": "runt/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 28
     }
    ],
-   "sentences": 1205
+   "sentences": 1524
   },
   {
    "unit": 25,
@@ -4548,34 +4581,22 @@
      "unlocks": 7
     },
     {
-     "key": "ledare/nn",
+     "key": "likadan/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 363
+     "unlocks": 51
     },
     {
      "key": "rädda/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 59
-    },
-    {
-     "key": "likadan/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 49
-    },
-    {
-     "key": "runt/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 28
+     "unlocks": 58
     },
     {
      "key": "vänsterparti/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 75
+     "unlocks": 76
     },
     {
      "key": "tal/nn",
@@ -4632,19 +4653,31 @@
      "unlocks": 21
     },
     {
-     "key": "el/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 66
-    },
-    {
      "key": "märka/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 40
+    },
+    {
+     "key": "räknas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 32
+    },
+    {
+     "key": "lapp/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 16
+    },
+    {
+     "key": "packa/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 16
     }
    ],
-   "sentences": 1211
+   "sentences": 820
   },
   {
    "unit": 26,
@@ -4661,12 +4694,6 @@
    "practise": [],
    "words": [
     {
-     "key": "hoppas/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 109
-    },
-    {
      "key": "förra/av",
      "level": "A1",
      "theme": true,
@@ -4679,16 +4706,16 @@
      "unlocks": 53
     },
     {
-     "key": "månad/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 91
-    },
-    {
      "key": "vacker/av",
      "level": "A1",
      "theme": true,
      "unlocks": 94
+    },
+    {
+     "key": "månad/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 90
     },
     {
      "key": "träna/vb",
@@ -4700,7 +4727,7 @@
      "key": "orolig/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 170
+     "unlocks": 169
     },
     {
      "key": "mörk/av",
@@ -4718,13 +4745,13 @@
      "key": "ännu/x",
      "level": "A2",
      "theme": true,
-     "unlocks": 169
+     "unlocks": 168
     },
     {
      "key": "lugn/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 62
+     "unlocks": 63
     },
     {
      "key": "stund/nn",
@@ -4743,12 +4770,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 42
-    },
-    {
-     "key": "torsdag/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 76
     },
     {
      "key": "öga/nn",
@@ -4793,16 +4814,16 @@
      "unlocks": 70
     },
     {
-     "key": "vinter/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 43
-    },
-    {
      "key": "jul/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 56
+     "unlocks": 55
+    },
+    {
+     "key": "vinter/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 41
     },
     {
      "key": "trivas/vb",
@@ -4817,6 +4838,12 @@
      "unlocks": 34
     },
     {
+     "key": "kär/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 33
+    },
+    {
      "key": "höst/nn",
      "level": "A1",
      "theme": true,
@@ -4827,9 +4854,15 @@
      "level": "A1",
      "theme": true,
      "unlocks": 20
+    },
+    {
+     "key": "röd/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 22
     }
    ],
-   "sentences": 2000
+   "sentences": 1865
   },
   {
    "unit": 27,
@@ -4846,12 +4879,6 @@
    "practise": [],
    "words": [
     {
-     "key": "röd/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 22
-    },
-    {
      "key": "medan/x",
      "level": "A1",
      "theme": true,
@@ -4864,16 +4891,16 @@
      "unlocks": 38
     },
     {
-     "key": "helg/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 31
-    },
-    {
      "key": "början/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 44
+     "unlocks": 45
+    },
+    {
+     "key": "helg/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 30
     },
     {
      "key": "ögonblick/nn",
@@ -4942,12 +4969,6 @@
      "unlocks": 40
     },
     {
-     "key": "räknas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 34
-    },
-    {
      "key": "krig/nn",
      "level": "A1",
      "theme": false,
@@ -4966,22 +4987,28 @@
      "unlocks": 42
     },
     {
+     "key": "nummer/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
      "key": "ställe/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 41
     },
     {
-     "key": "nummer/nn",
+     "key": "spår/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 19
+     "unlocks": 22
     },
     {
-     "key": "lapp/nn",
-     "level": "A1",
+     "key": "el/nn",
+     "level": "A2",
      "theme": false,
-     "unlocks": 17
+     "unlocks": 61
     },
     {
      "key": "humör/nn",
@@ -4990,31 +5017,37 @@
      "unlocks": 23
     },
     {
-     "key": "packa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 16
-    },
-    {
      "key": "ljus/av",
      "level": "A1",
      "theme": true,
      "unlocks": 18
     },
     {
-     "key": "förut/x",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 55
-    },
-    {
      "key": "kalla/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 42
+    },
+    {
+     "key": "slut/x",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 41
+    },
+    {
+     "key": "direkt/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
+     "key": "skynda/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 35
     }
    ],
-   "sentences": 1038
+   "sentences": 1088
   },
   {
    "unit": 28,
@@ -5028,13 +5061,24 @@
    ],
    "focus": "mycket and många, lite and få",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "mycket/x",
+    "många/x",
+    "lite/x",
+    "få/av"
+   ],
    "words": [
     {
-     "key": "slut/x",
+     "key": "få/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 26
+    },
+    {
+     "key": "förut/x",
      "level": "A2",
      "theme": true,
-     "unlocks": 41
+     "unlocks": 54
     },
     {
      "key": "stolt/av",
@@ -5106,19 +5150,7 @@
      "key": "utbildning/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 63
-    },
-    {
-     "key": "direkt/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 34
-    },
-    {
-     "key": "skynda/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 35
+     "unlocks": 62
     },
     {
      "key": "låg/av",
@@ -5136,7 +5168,7 @@
      "key": "låna/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 89
+     "unlocks": 88
     },
     {
      "key": "skaffa/vb",
@@ -5148,7 +5180,7 @@
      "key": "tuff/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 48
+     "unlocks": 47
     },
     {
      "key": "galen/av",
@@ -5193,13 +5225,19 @@
      "unlocks": 48
     },
     {
-     "key": "förlora/vb",
+     "key": "hemifrån/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 23
+    },
+    {
+     "key": "trots/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 289
+     "unlocks": 39
     }
    ],
-   "sentences": 1196
+   "sentences": 936
   },
   {
    "unit": 29,
@@ -5288,12 +5326,6 @@
      "unlocks": 31
     },
     {
-     "key": "trots/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 40
-    },
-    {
      "key": "ansikte/nn",
      "level": "A2",
      "theme": false,
@@ -5312,10 +5344,16 @@
      "unlocks": 38
     },
     {
-     "key": "hemifrån/x",
+     "key": "förlora/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 286
+    },
+    {
+     "key": "spara/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 23
+     "unlocks": 134
     },
     {
      "key": "skolgård/nn",
@@ -5384,7 +5422,7 @@
      "unlocks": 28
     }
    ],
-   "sentences": 1114
+   "sentences": 1471
   },
   {
    "unit": 30,
@@ -5479,6 +5517,12 @@
      "unlocks": 34
     },
     {
+     "key": "legitimation/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 13
+    },
+    {
      "key": "bit/nn",
      "level": "A1",
      "theme": false,
@@ -5539,16 +5583,10 @@
      "unlocks": 26
     },
     {
-     "key": "president/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 276
-    },
-    {
      "key": "rösta/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 274
+     "unlocks": 263
     },
     {
      "key": "hälft/nn",
@@ -5557,24 +5595,24 @@
      "unlocks": 54
     },
     {
+     "key": "president/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 289
+    },
+    {
      "key": "femton/nl",
      "level": "A1",
      "theme": false,
      "unlocks": 19
-    },
-    {
-     "key": "centerparti/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 61
     }
    ],
-   "sentences": 1161
+   "sentences": 1115
   },
   {
    "unit": 31,
    "chapter": 7,
-   "title": "At the Office",
+   "title": "Work, Money and School",
    "themes": [
     "work",
     "business",
@@ -5591,7 +5629,7 @@
      "key": "politiker/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 351
+     "unlocks": 350
     },
     {
      "key": "skicka/vb",
@@ -5612,16 +5650,16 @@
      "unlocks": 113
     },
     {
+     "key": "expert/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 234
+    },
+    {
      "key": "skatt/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 64
-    },
-    {
-     "key": "expert/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 233
     },
     {
      "key": "räkna/vb",
@@ -5645,13 +5683,13 @@
      "key": "möte/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 222
+     "unlocks": 219
     },
     {
      "key": "soldat/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 155
+     "unlocks": 156
     },
     {
      "key": "mening/nn",
@@ -5663,7 +5701,7 @@
      "key": "socialdemokrat/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 191
+     "unlocks": 190
     },
     {
      "key": "diskutera/vb",
@@ -5693,7 +5731,7 @@
      "key": "billig/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 28
+     "unlocks": 29
     },
     {
      "key": "lektion/nn",
@@ -5756,12 +5794,12 @@
      "unlocks": 163
     }
    ],
-   "sentences": 5604
+   "sentences": 5598
   },
   {
    "unit": 32,
    "chapter": 7,
-   "title": "At the Office",
+   "title": "Work, Money and School",
    "themes": [
     "work",
     "business",
@@ -5847,6 +5885,12 @@
      "unlocks": 13
     },
     {
+     "key": "centerparti/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 74
+    },
+    {
      "key": "sänka/vb",
      "level": "A2",
      "theme": false,
@@ -5889,6 +5933,12 @@
      "unlocks": 48
     },
     {
+     "key": "älg/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 21
+    },
+    {
      "key": "lämna/vb",
      "level": "A2",
      "theme": false,
@@ -5910,7 +5960,7 @@
      "key": "regel/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 282
+     "unlocks": 283
     },
     {
      "key": "bryta/vb",
@@ -5929,26 +5979,14 @@
      "level": "A1",
      "theme": false,
      "unlocks": 25
-    },
-    {
-     "key": "älg/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
-     "key": "medicin/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 107
     }
    ],
-   "sentences": 1493
+   "sentences": 1462
   },
   {
    "unit": 33,
    "chapter": 7,
-   "title": "At the Office",
+   "title": "Work, Money and School",
    "themes": [
     "work",
     "business",
@@ -5992,7 +6030,7 @@
      "key": "gratis/x",
      "level": "A2",
      "theme": true,
-     "unlocks": 36
+     "unlocks": 35
     },
     {
      "key": "rapport/nn",
@@ -6037,6 +6075,12 @@
      "unlocks": 4
     },
     {
+     "key": "medicin/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 108
+    },
+    {
      "key": "död/av",
      "level": "A2",
      "theme": false,
@@ -6065,12 +6109,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 58
-    },
-    {
-     "key": "få/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 37
     },
     {
      "key": "ledning/nn",
@@ -6133,12 +6171,12 @@
      "unlocks": 15
     }
    ],
-   "sentences": 1094
+   "sentences": 1164
   },
   {
    "unit": 34,
    "chapter": 7,
-   "title": "At the Office",
+   "title": "Work, Money and School",
    "themes": [
     "work",
     "business",
@@ -6325,7 +6363,7 @@
   {
    "unit": 35,
    "chapter": 7,
-   "title": "At the Office",
+   "title": "Work, Money and School",
    "themes": [
     "work",
     "business",
@@ -6510,7 +6548,7 @@
   {
    "unit": 36,
    "chapter": 8,
-   "title": "Shopping for Clothes",
+   "title": "Clothes and Things",
    "themes": [
     "clothing",
     "colors",
@@ -6698,7 +6736,7 @@
   {
    "unit": 37,
    "chapter": 8,
-   "title": "Shopping for Clothes",
+   "title": "Clothes and Things",
    "themes": [
     "clothing",
     "colors",
@@ -6886,7 +6924,7 @@
   {
    "unit": 38,
    "chapter": 8,
-   "title": "Shopping for Clothes",
+   "title": "Clothes and Things",
    "themes": [
     "clothing",
     "colors",
@@ -7072,7 +7110,7 @@
   {
    "unit": 39,
    "chapter": 8,
-   "title": "Shopping for Clothes",
+   "title": "Clothes and Things",
    "themes": [
     "clothing",
     "colors",
@@ -7258,7 +7296,7 @@
   {
    "unit": 40,
    "chapter": 8,
-   "title": "Shopping for Clothes",
+   "title": "Clothes and Things",
    "themes": [
     "clothing",
     "colors",
@@ -7447,7 +7485,7 @@
   {
    "unit": 41,
    "chapter": 9,
-   "title": "Eating in a Restaurant",
+   "title": "Food and Drink",
    "themes": [
     "food"
    ],
@@ -7631,7 +7669,7 @@
   {
    "unit": 42,
    "chapter": 9,
-   "title": "Eating in a Restaurant",
+   "title": "Food and Drink",
    "themes": [
     "food"
    ],
@@ -7815,7 +7853,7 @@
   {
    "unit": 43,
    "chapter": 9,
-   "title": "Eating in a Restaurant",
+   "title": "Food and Drink",
    "themes": [
     "food"
    ],
@@ -7999,7 +8037,7 @@
   {
    "unit": 44,
    "chapter": 9,
-   "title": "Eating in a Restaurant",
+   "title": "Food and Drink",
    "themes": [
     "food"
    ],
@@ -8181,7 +8219,7 @@
   {
    "unit": 45,
    "chapter": 9,
-   "title": "Eating in a Restaurant",
+   "title": "Food and Drink",
    "themes": [
     "food"
    ],
@@ -8363,7 +8401,7 @@
   {
    "unit": 46,
    "chapter": 10,
-   "title": "An Evening Out",
+   "title": "Free Time and the Arts",
    "themes": [
     "hobbies",
     "arts",
@@ -8549,7 +8587,7 @@
   {
    "unit": 47,
    "chapter": 10,
-   "title": "An Evening Out",
+   "title": "Free Time and the Arts",
    "themes": [
     "hobbies",
     "arts",
@@ -8735,7 +8773,7 @@
   {
    "unit": 48,
    "chapter": 10,
-   "title": "An Evening Out",
+   "title": "Free Time and the Arts",
    "themes": [
     "hobbies",
     "arts",
@@ -8921,7 +8959,7 @@
   {
    "unit": 49,
    "chapter": 10,
-   "title": "An Evening Out",
+   "title": "Free Time and the Arts",
    "themes": [
     "hobbies",
     "arts",
@@ -9108,7 +9146,7 @@
   {
    "unit": 50,
    "chapter": 10,
-   "title": "An Evening Out",
+   "title": "Free Time and the Arts",
    "themes": [
     "hobbies",
     "arts",
@@ -9295,7 +9333,7 @@
   {
    "unit": 51,
    "chapter": 11,
-   "title": "Nations, Languages and Nationalities",
+   "title": "Countries, Travel and People",
    "themes": [
     "geography",
     "travel",
@@ -9481,7 +9519,7 @@
   {
    "unit": 52,
    "chapter": 11,
-   "title": "Nations, Languages and Nationalities",
+   "title": "Countries, Travel and People",
    "themes": [
     "geography",
     "travel",
@@ -9489,7 +9527,14 @@
    ],
    "focus": "time adverbials",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "nu/x",
+    "snart/x",
+    "ofta/x",
+    "alltid/x",
+    "aldrig/x",
+    "ibland/x"
+   ],
    "words": [
     {
      "key": "sällskap/nn",
@@ -9665,7 +9710,7 @@
   {
    "unit": 53,
    "chapter": 11,
-   "title": "Nations, Languages and Nationalities",
+   "title": "Countries, Travel and People",
    "themes": [
     "geography",
     "travel",
@@ -9673,7 +9718,14 @@
    ],
    "focus": "nations, nationalities, languages",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "svensk/av",
+    "engelsk/av",
+    "tysk/av",
+    "fransk/av",
+    "språk/nn",
+    "land/nn"
+   ],
    "words": [
     {
      "key": "tysk/nn",
@@ -9849,7 +9901,7 @@
   {
    "unit": 54,
    "chapter": 11,
-   "title": "Nations, Languages and Nationalities",
+   "title": "Countries, Travel and People",
    "themes": [
     "geography",
     "travel",
@@ -10033,7 +10085,7 @@
   {
    "unit": 55,
    "chapter": 11,
-   "title": "Nations, Languages and Nationalities",
+   "title": "Countries, Travel and People",
    "themes": [
     "geography",
     "travel",
@@ -10217,7 +10269,7 @@
   {
    "unit": 56,
    "chapter": 12,
-   "title": "Social Gatherings",
+   "title": "People and Communication",
    "themes": [
     "people",
     "feelings",
@@ -10226,7 +10278,16 @@
    ],
    "focus": "prepositions of place",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "vid/x",
+    "hos/x",
+    "under/x",
+    "över/x",
+    "mellan/x",
+    "bakom/x",
+    "framför/x",
+    "bredvid/x"
+   ],
    "words": [
     {
      "key": "bjuda/vb",
@@ -10402,7 +10463,7 @@
   {
    "unit": 57,
    "chapter": 12,
-   "title": "Social Gatherings",
+   "title": "People and Communication",
    "themes": [
     "people",
     "feelings",
@@ -10590,7 +10651,7 @@
   {
    "unit": 58,
    "chapter": 12,
-   "title": "Social Gatherings",
+   "title": "People and Communication",
    "themes": [
     "people",
     "feelings",
@@ -10777,7 +10838,7 @@
   {
    "unit": 59,
    "chapter": 12,
-   "title": "Social Gatherings",
+   "title": "People and Communication",
    "themes": [
     "people",
     "feelings",
@@ -10962,7 +11023,7 @@
   {
    "unit": 60,
    "chapter": 12,
-   "title": "Social Gatherings",
+   "title": "People and Communication",
    "themes": [
     "people",
     "feelings",
@@ -11147,7 +11208,7 @@
   {
    "unit": 61,
    "chapter": 13,
-   "title": "On the Way to the Country",
+   "title": "Nature, Animals and Travel",
    "themes": [
     "nature",
     "animals",
@@ -11333,7 +11394,7 @@
   {
    "unit": 62,
    "chapter": 13,
-   "title": "On the Way to the Country",
+   "title": "Nature, Animals and Travel",
    "themes": [
     "nature",
     "animals",
@@ -11521,7 +11582,7 @@
   {
    "unit": 63,
    "chapter": 13,
-   "title": "On the Way to the Country",
+   "title": "Nature, Animals and Travel",
    "themes": [
     "nature",
     "animals",
@@ -11707,7 +11768,7 @@
   {
    "unit": 64,
    "chapter": 13,
-   "title": "On the Way to the Country",
+   "title": "Nature, Animals and Travel",
    "themes": [
     "nature",
     "animals",
@@ -11891,7 +11952,7 @@
   {
    "unit": 65,
    "chapter": 13,
-   "title": "On the Way to the Country",
+   "title": "Nature, Animals and Travel",
    "themes": [
     "nature",
     "animals",
@@ -12075,7 +12136,7 @@
   {
    "unit": 66,
    "chapter": 14,
-   "title": "On the Island",
+   "title": "Health, Nature and Sport",
    "themes": [
     "nature",
     "animals",
@@ -12262,7 +12323,7 @@
   {
    "unit": 67,
    "chapter": 14,
-   "title": "On the Island",
+   "title": "Health, Nature and Sport",
    "themes": [
     "nature",
     "animals",
@@ -12449,7 +12510,7 @@
   {
    "unit": 68,
    "chapter": 14,
-   "title": "On the Island",
+   "title": "Health, Nature and Sport",
    "themes": [
     "nature",
     "animals",
@@ -12636,7 +12697,7 @@
   {
    "unit": 69,
    "chapter": 14,
-   "title": "On the Island",
+   "title": "Health, Nature and Sport",
    "themes": [
     "nature",
     "animals",
@@ -12821,7 +12882,7 @@
   {
    "unit": 70,
    "chapter": 14,
-   "title": "On the Island",
+   "title": "Health, Nature and Sport",
    "themes": [
     "nature",
     "animals",
@@ -13006,7 +13067,7 @@
   {
    "unit": 71,
    "chapter": 15,
-   "title": "Holidays and Traditions",
+   "title": "Traditions and Beliefs",
    "themes": [
     "celebration",
     "belief",
@@ -13192,7 +13253,7 @@
   {
    "unit": 72,
    "chapter": 15,
-   "title": "Holidays and Traditions",
+   "title": "Traditions and Beliefs",
    "themes": [
     "celebration",
     "belief",
@@ -13378,7 +13439,7 @@
   {
    "unit": 73,
    "chapter": 15,
-   "title": "Holidays and Traditions",
+   "title": "Traditions and Beliefs",
    "themes": [
     "celebration",
     "belief",
@@ -13562,7 +13623,7 @@
   {
    "unit": 74,
    "chapter": 15,
-   "title": "Holidays and Traditions",
+   "title": "Traditions and Beliefs",
    "themes": [
     "celebration",
     "belief",
@@ -13746,7 +13807,7 @@
   {
    "unit": 75,
    "chapter": 15,
-   "title": "Holidays and Traditions",
+   "title": "Traditions and Beliefs",
    "themes": [
     "celebration",
     "belief",
