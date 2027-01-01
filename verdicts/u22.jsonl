@@ -404,3 +404,9 @@
 {"id": "8s:164ba82", "verdict": "ok", "en": ["I hesitated a little at first.", "I hesitated a bit at first."]}
 {"id": "r1:0e9802b8f-0e9aadaf5", "verdict": "reject", "reason": "needs context; dated phrasing"}
 {"id": "r1:22cf08f87-22c535472", "verdict": "ok", "en": ["He looked in the book."]}
+{"id": "8s:85cf7f0", "verdict": "ok", "en": ["Many people had gathered.", "A lot of people had gathered."]}
+{"id": "r1:7e44afc01-7e483743b", "verdict": "ok", "en": ["Mum walks across the floor.", "Mum is walking across the floor.", "Mom walks across the floor."]}
+{"id": "8s:882b0a4", "verdict": "ok", "en": ["A thousand people had gathered.", "One thousand people had gathered."]}
+{"id": "ct:4c84531e-4cbd722e", "verdict": "ok", "en": ["It was a quarter to ten.", "The time was a quarter to ten."]}
+{"id": "ct:a2117f1-a217e74", "verdict": "ok", "en": ["Can you not open the window?", "Could you not open the window?"]}
+{"id": "ct:a29ef6b-a218ba3", "verdict": "reject", "reason": "grammar: imperative"}

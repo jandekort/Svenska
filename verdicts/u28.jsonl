@@ -490,3 +490,13 @@
 {"id": "r1:839283662-8394307b9", "verdict": "ok", "en": ["It was seven o'clock and it was cold."]}
 {"id": "r1:8d969af6f-8d9df66f2", "verdict": "reject", "reason": "fragment"}
 {"id": "r1:ac59f261-ac527f6d", "verdict": "ok", "en": ["Now it is the short month of February."]}
+{"id": "ct:fa62395f-fa8a810c", "verdict": "reject", "reason": "error in the Swedish: subject 'det' missing after 'trots att'"}
+{"id": "8s:47b5fec", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "ct:faf705d3-fadb6e6c", "verdict": "ok", "en": ["Although it was cold in the water, Helena swam.", "Even though it was cold in the water, Helena swam.", "Although the water was cold, Helena went swimming."]}
+{"id": "ct:a2172ff-a224507", "verdict": "ok", "en": ["It is dark and cold and there is a lot of snow.", "It is dark and cold and a lot of snow."]}
+{"id": "lb:322a6d4a8-32d2438f6", "verdict": "ok", "en": ["He scored three goals and was very good.", "He made three goals and was very good."]}
+{"id": "r1:8396acfa7-839366be7", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "r1:4fe5fba4b-4fe892317", "verdict": "reject", "reason": "needs context: unknown Caesar, unclear reference"}
+{"id": "ct:d0cb93e-d0a0e98", "verdict": "ok", "en": ["It is a little cold but still nice.", "It is a bit cold but still nice.", "It is a little cold but nice anyway."]}
+{"id": "8s:beb5635", "verdict": "ok", "en": ["Half of all children sleep too little.", "Half of all children are sleeping too little."]}
+{"id": "r1:7dc331118-7dc1ad7a2", "verdict": "ok", "en": ["It is twenty to eleven now.", "The time is twenty to eleven now."]}

@@ -494,3 +494,8 @@
 {"id": "r1:7063a1bfa-706f0fc83", "verdict": "ok", "en": ["Nothing shows, because he reveals nothing.", "Nothing is visible, because he reveals nothing."]}
 {"id": "8s:0a7161f", "verdict": "ok", "en": ["In total there are about one million dogs in Sweden.", "Altogether there are approximately one million dogs in Sweden.", "In total there are about a million dogs in Sweden."]}
 {"id": "r1:7499238e8-74900b5d7", "verdict": "reject", "reason": "literary word order, needs context"}
+{"id": "8s:cc745b3", "verdict": "reject", "reason": "unsuitable content: bodies in a mass grave, needs its news context"}
+{"id": "8s:0690a3c", "verdict": "reject", "reason": "error in the Swedish: 'se ut' should be 'ser ut'"}
+{"id": "r1:4fe41ac26-4fe830da5", "verdict": "ok", "en": ["Do you think that graves are really needed?", "Do you think that graves are actually needed?", "Do you think that graves are really necessary?"]}
+{"id": "8s:130e928", "verdict": "ok", "en": ["The team that wins comes first in its group.", "The team that wins finishes first in its group.", "The team that wins will be first in its group."]}
+{"id": "8s:16b5a34", "verdict": "ok", "en": ["Many people who are fleeing come to the countries in the EU.", "Many people who are fleeing are coming to the countries in the EU.", "Many refugees come to the countries in the EU."]}

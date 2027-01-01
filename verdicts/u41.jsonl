@@ -365,3 +365,8 @@
 {"id": "r1:07761637a-07795d19c", "verdict": "reject", "reason": "fragment without a subject"}
 {"id": "8s:036308f", "verdict": "reject", "reason": "needs context: unclear 'den'"}
 {"id": "8s:03c40b3", "verdict": "ok", "en": ["Four people got sick from the lunch.", "Four people became ill from the lunch."]}
+{"id": "8s:c40c17c", "verdict": "ok", "en": ["The people in Norrbotten have to pay the very most for the food.", "The people in Norrbotten have to pay the most of all for food.", "People in Norrbotten have to pay the most of all for food."]}
+{"id": "lb:2ad51de6-2add4f1a", "verdict": "ok", "en": ["Love has a headache.", "Love has a pain in his head."]}
+{"id": "lb:1082872a-108c5fb4", "verdict": "ok", "en": ["Everyone is on their way farther out into the water.", "Everyone is on their way further out into the water.", "Everybody is on their way further out into the water."]}
+{"id": "ct:1a101b84-1aa1ea57", "verdict": "ok", "en": ["Here in Göteborg we love fish.", "Here in Gothenburg we love fish."]}
+{"id": "r1:e1c3534bc-e1c100ad7", "verdict": "ok", "en": ["Are your fish ready?", "Are your fish done?", "Are your fishes ready?"]}

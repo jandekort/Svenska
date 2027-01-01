@@ -395,3 +395,6 @@
 {"id": "r1:ab8f7877-ab86f4d7", "verdict": "ok", "en": ["More tourists come every year.", "More tourists are coming every year."]}
 {"id": "8s:0a27876", "verdict": "ok", "en": ["He is on the left in politics.", "He is to the left in politics."]}
 {"id": "8s:0a3dd1b", "verdict": "ok", "en": ["Sweden's men missed the football World Cup.", "Sweden's men missed the World Cup in football.", "Sweden's men missed the soccer World Cup."]}
+{"id": "ct:f0e0f511-f076a18e", "verdict": "ok", "en": ["Which is the highest mountain in your country?", "What is the highest mountain in your country?", "Which is the tallest mountain in your country?"]}
+{"id": "8s:03b6f55", "verdict": "reject", "reason": "specific news topic: PFAS is an abbreviation a learner cannot place"}
+{"id": "8s:0a7db9d", "verdict": "ok", "en": ["She is the government's minister for the climate.", "She is the government's climate minister."]}

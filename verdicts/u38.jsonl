@@ -405,3 +405,5 @@
 {"id": "r1:7c339699-7c3a6c43", "verdict": "ok", "en": ["I did not recognize the bicycle.", "I did not recognise the bike."]}
 {"id": "lb:b18229771-b1a2e2744", "verdict": "ok", "en": ["I read in the book.", "I was reading in the book."]}
 {"id": "lb:101dcccc-10eafaca", "verdict": "ok", "en": ["I have not put the bicycle down.", "I have not put my bike away."]}
+{"id": "r1:61f36e43e-61f40b42e", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "lb:2ab0d0b2-2a7aa56f", "verdict": "ok", "en": ["She gets milk on her head and on her sweater and trousers.", "She gets milk on her head and on her sweater and pants."]}

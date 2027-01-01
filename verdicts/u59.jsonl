@@ -468,3 +468,7 @@
 {"id": "lb:32378c72c-32aa71811", "verdict": "reject", "reason": "needs context"}
 {"id": "r1:a595ccd3e-a59c1183d", "verdict": "ok", "en": ["Darling, let us try to rest now."]}
 {"id": "ct:299a387-29f77c1", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:ddc171f06-ddcc326d9", "verdict": "reject", "reason": "needs context: obscure idiom about a specific situation in Beirut"}
+{"id": "8s:be5a41a", "verdict": "ok", "en": ["Half of the guys on the team are Palestinians and half Israelis.", "Half of the boys in the team are Palestinians and half are Israelis."]}
+{"id": "r1:ed63b0e70-ed6237208", "verdict": "ok", "en": ["Everything has gone up in smoke.", "It has all gone up in smoke."]}
+{"id": "r1:f78b8f04-f785386b", "verdict": "reject", "reason": "colloquial spelling: nåt"}

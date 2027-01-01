@@ -198,6 +198,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 8	2	timme/nn	A1	1	5	timmar timme timmarna timmen
 8	2	minut/nn	A1	1	2	minuter minut minuters minuten
 8	2	halv/av	A1	1	2	halv halva halvt
+8	2	kvart/nn	A1	1	3	kvart kvartar kvarts kvartarna
 8	2	sakna/vb	A1	1	24	saknar saknade sakna saknat
 8	2	vecka/nn	A1	1	22	veckan veckor vecka veckorna
 8	2	snart/x	A1	1	12	snart
@@ -206,11 +207,10 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 8	2	god/av	A1	1	22	gott god bättre bästa
 8	2	kär/av	A1	1	19	kär kära käraste käre
 8	2	människa/nn	A1	1	22	människor människorna människa människors
-8	2	höst/nn	A1	1	29	höst hösten höstens höstarna
 8	2	minnas/vb	A1	0	46	minns minnas mindes
 8	2	bo/vb	A1	0	141	bor bodde bo bott
 8	2	faktisk/av	A1	0	24	faktiskt faktisk
-8	2	spela/vb	A1	0	187	spela spelar spelade spelas
+8	2	spela/vb	A1	0	186	spela spelar spelade spelas
 8	2	tisdag/nn	A1	1	36	tisdagen tisdag tisdags tisdagens
 8	2	fel/av	A1	0	37	fel
 8	2	ändra/vb	A1	0	34	ändra ändras ändrat ändrade
@@ -226,6 +226,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 9	2	onsdag/nn	A1	1	38	onsdagen onsdag onsdags onsdagens
 9	2	torsdag/nn	A1	1	40	torsdagen torsdag torsdags torsdagens
 9	2	söndag/nn	A1	1	31	söndags söndagen söndag söndagens
+9	2	höst/nn	A1	1	30	höst hösten höstens höstarna
 9	2	hinna/vb	A1	1	23	hann hinner hunnit hinna
 9	2	hej/x	A1	1	16	hej
 9	2	natt/nn	A1	1	16	natten natt nätterna nätter
@@ -234,7 +235,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 9	2	tillsammans/x	A1	1	17	tillsammans
 9	2	gärna/x	A1	1	17	helst gärna hellre
 9	2	träffas/vb	A1	1	22	träffas träffades träffats
-9	2	trevlig/av	A1	1	13	trevlig trevligt trevliga trevligare
 9	2	vanlig/av	A1	0	31	vanligt vanliga vanlig vanligare
 9	2	varje/x	A1	0	22	varje
 9	2	fram/x	A1	0	21	fram
@@ -252,6 +252,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 9	2	stämma/vb	A1	0	35	stämmer stämde stämma stämt
 9	2	kris/nn	A1	0	45	kris krisen kriser kriserna
 10	2	hälsa/vb	A1	1	18	hälsa hälsade hälsar hälsat
+10	2	trevlig/av	A1	1	13	trevlig trevligt trevliga trevligare
 10	2	kille/nn	A1	1	12	killar killarna killen kille
 10	2	slut/av	A1	1	21	slut
 10	2	innan/x	A1	1	11	innan
@@ -262,7 +263,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 10	2	vår/nn	A1	1	19	våren vår vårens vårarna
 10	2	eftermiddag/nn	A1	1	9	eftermiddagen eftermiddag eftermiddags eftermiddagarna
 10	2	helg/nn	A1	1	18	helgen helgens helg helgerna
-10	2	sedan/x	A1	1	13	sedan
 10	2	hel/av	A1	0	27	hela helt hel
 10	2	fri/av	A1	0	45	fri fria fritt friare
 10	2	behövas/vb	A1	0	23	behövs behövdes behövas behövts
@@ -270,7 +270,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 10	2	problem/nn	A1	0	27	problem problemen problemet
 10	2	rätt/nn	A1	0	33	rätt rätten rätter rätterna
 10	2	sticka/vb	A1	0	18	stack sticker sticka stuckit
-10	2	hem/x	A1	0	96	hem
+10	2	hem/x	A1	0	95	hem
 10	2	mycken/x	A1	0	21	mycket mesta mycken mest
 10	2	glömma/vb	A1	0	23	glömt glömma glömde glömmer
 10	2	fem/nl	A1	0	15	fem
@@ -286,7 +286,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 11	3	mamma/nn	A1	1	69	mamma mamman mammas mammor
 11	3	jobb/nn	A1	1	96	jobb jobbet jobben
 11	3	man/nn	A1	1	64	mannen man män männen
-11	3	pappa/nn	A1	1	43	pappa pappan pappas pappor
+11	3	pappa/nn	A1	1	44	pappa pappan pappas pappor
 11	3	betala/vb	A1	1	44	betala betalar betalt betalade
 11	3	polis/nn	A1	1	48	poliserna polisen poliser polis
 11	3	trött/av	A1	1	53	trött trötta tröttare
@@ -295,18 +295,18 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 11	3	fall/nn	A1	0	53	fall fallet fallen
 11	3	andra/av	A1	0	61	andra andre andras andres
 11	3	företag/nn	A1	1	70	företaget företag företagen företagets
-11	3	fler/x	A1	0	65	fler
+11	3	fler/x	A1	0	64	fler
 11	3	fyra/nl	A1	0	40	fyra fjärde
 11	3	arbete/nn	A1	1	33	arbete arbetet arbeten arbetets
 11	3	tjäna/vb	A1	1	58	tjänar tjäna tjänade tjänat
+11	3	sex/nl	A1	0	33	sex
 11	3	pengar/nn	A1	0	15	pengar pengarna
 11	3	studera/vb	A1	1	23	studera studerar studerade studerat
-11	3	sex/nl	A1	0	32	sex
 11	3	tag/nn	A1	0	28	tag taget
 11	3	olik/av	A1	0	40	olika olikt olik
 11	3	mormor/nn	A1	1	17	mormor mormors mormodern mormödrar
 11	3	chef/nn	A1	1	39	chef chefer cheferna chefen
-11	3	tusen/nl	A1	0	38	tusen
+11	3	tusen/nl	A1	0	37	tusen
 12	3	ledig/av	A1	1	39	lediga ledig ledigt ledigare
 12	3	pojke/nn	A1	1	33	pojken pojkarna pojke pojkar
 12	3	flicka/nn	A1	1	35	flickan flicka flickor flickorna
@@ -328,13 +328,13 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 12	3	lag/nn	A1	0	222	laget lagen lag lagar
 12	3	sätt/nn	A1	0	34	sätt sättet sätten
 12	3	söka/vb	A1	0	29	söker söka sökte sökt
-12	3	vilket/x	A1	0	32	vilket
-12	3	program/nn	A1	0	41	programmet program programmen programmets
-12	3	välja/vb	A1	0	22	välja väljer valde valt
-12	3	därför/x	A1	0	33	därför
+12	3	välja/vb	A1	0	21	välja väljer valde valt
+12	3	därför/x	A1	0	32	därför
+12	3	vilket/x	A1	0	33	vilket
+12	3	program/nn	A1	0	40	programmet program programmen programmets
+12	3	visa/vb	A1	0	26	visar visade visa visat
 12	3	alltså/x	A1	0	24	alltså
 12	3	ny/av	A1	0	120	nya ny nytt nye
-12	3	match/nn	A1	0	240	matchen match matcher matcherna
 13	3	hem/nn	A1	1	23	hem hemmet hemmen hemmets
 13	3	farfar/nn	A1	1	11	farfar farfars
 13	3	advokat/nn	A1	1	14	advokat advokaten advokater advokatens
@@ -343,11 +343,11 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 13	3	författare/nn	A1	1	13	författaren författare författarna författares
 13	3	lön/nn	A1	1	17	löner lön lönerna lönen
 13	3	farmor/nn	A1	1	13	farmor farmors farmodern farmoderns
-13	3	förälder/nn	A1	1	6	föräldrar föräldrarna förälder föräldern
 13	3	skådespelare/nn	A1	1	19	skådespelare skådespelaren skådespelarna
+13	3	förälder/nn	A1	1	6	föräldrar föräldrarna förälder föräldern
 13	3	efternamn/nn	A1	1	8	efternamn efternamnet efternamnen
 13	3	bror/nn	A1	1	7	bror bröder brors bröderna
-13	3	visa/vb	A1	0	29	visar visade visa visat
+13	3	match/nn	A1	0	243	matchen match matcher matcherna
 13	3	sju/nl	A1	0	23	sju
 13	3	även/x	A1	0	26	även
 13	3	hämta/vb	A1	0	24	hämta hämtade hämtar hämtat
@@ -363,6 +363,12 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 13	3	emot/x	A1	0	18	emot
 13	3	sak/nn	A1	0	153	saker sak saken sakerna
 13	3	skön/av	A1	0	20	skönt skön sköna skönare
+14	3	bröd/nn	A1	0	6	bröd brödet brödets
+14	3	mjölk/nn	A1	0	9	mjölk mjölken
+14	3	kaffe/nn	A1	0	10	kaffe kaffet
+14	3	frukost/nn	A1	0	5	frukost frukosten
+14	3	te/nn	A1	0	2	te teet teer teets
+14	3	hungrig/av	A1	0	26	hungrig hungriga hungrige
 14	3	fru/nn	A1	1	12	fru frun fruar fruarna
 14	3	kund/nn	A1	1	5	kunder kunderna kund kunden
 14	3	kontor/nn	A1	1	11	kontor kontoret kontoren kontorets
@@ -375,93 +381,89 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 14	3	mor/nn	A1	1	9	mor mors modern
 14	3	krama/vb	A1	1	3	kramade kramar kramas krama
 14	3	taxichaufför/nn	A1	1	3	taxichauffören taxichaufför taxichaufförer
-14	3	äta/vb	A1	0	89	äta äter åt ätit
+14	3	äta/vb	A1	0	97	äta äter åt ätit
+14	3	åtta/nl	A1	0	20	åtta
 14	3	under/x	A1	0	24	under
+14	3	nio/nl	A1	0	22	nio
+14	3	saknas/vb	A1	0	43	saknas saknades saknats
 14	3	inne/x	A1	0	23	inne
 14	3	öppen/av	A1	0	28	öppet öppen öppna öppnare
-14	3	saknas/vb	A1	0	40	saknas saknades saknats
 14	3	äntligen/x	A1	0	16	äntligen
-14	3	namn/nn	A1	0	19	namn namnet namnen namnets
-14	3	åtta/nl	A1	0	19	åtta
-14	3	nio/nl	A1	0	23	nio
-14	3	helt/x	A1	0	8	helt
-14	3	klaga/vb	A1	0	25	klaga klagade klagat klagar
-14	3	dom/nn	A1	0	35	domen domarna dom domar
 14	3	sätta/vb	A1	0	14	satte sätter sätta satt
-14	3	lust/nn	A1	0	17	lust lusten lustar
-14	3	skratta/vb	A1	0	90	skrattade skrattar skratta skrattat
-14	3	sova/vb	A1	0	98	sov sova sover sovit
+14	3	namn/nn	A1	0	19	namn namnet namnen namnets
 15	3	syskon/nn	A1	1	6	syskon syskonen syskonet
 15	3	dotter/nn	A1	1	5	dotter dottern döttrar dotters
 15	3	frisör/nn	A1	1	7	frisören frisör frisörer
 15	3	skådespelerska/nn	A1	1	3	skådespelerska skådespelerskan skådespelerskor
 15	3	släkt/nn	A1	1	3	släkt släkten släkter släkterna
+15	3	paus/nn	A1	0	34	paus pausen pauser pauserna
+15	3	klaga/vb	A1	0	25	klaga klagade klagat klagar
+15	3	dom/nn	A1	0	34	domen domarna dom domar
+15	3	helt/x	A1	0	8	helt
+15	3	vakna/vb	A1	0	19	vaknade vaknar vakna vaknat
+15	3	tolv/nl	A1	0	20	tolv
+15	3	lust/nn	A1	0	17	lust lusten lustar
+15	3	skratta/vb	A1	0	90	skrattade skrattar skratta skrattat
+15	3	sova/vb	A1	0	98	sov sova sover sovit
 15	3	höra/vb	A1	0	126	hörde hör höra hört
 15	3	massa/nn	A1	0	25	massor massa massan massorna
-15	3	paus/nn	A1	0	33	paus pausen pauser pauserna
 15	3	kolla/vb	A1	0	15	kolla kollar kollade kollat
-15	3	tolv/nl	A1	0	18	tolv
 15	3	fantastisk/av	A1	0	24	fantastiskt fantastisk fantastiska fantastiske
-15	3	vakna/vb	A1	0	18	vaknade vaknar vakna vaknat
 15	3	spännande/av	A1	0	23	spännande
 15	3	bada/vb	A1	0	17	bada badar badade badat
 15	3	form/nn	A1	0	35	form formen former formerna
-15	3	krig/nn	A1	0	187	kriget krig krigets krigen
+15	3	mat/nn	A1	0	107	mat maten
+15	3	lista/nn	A1	0	23	listan lista listorna listor
+15	3	krig/nn	A1	0	185	kriget krig krigets krigen
 15	3	risk/nn	A1	0	21	risk risken risker riskerna
 15	3	fel/x	A1	0	22	fel
-15	3	lista/nn	A1	0	23	listan lista listorna listor
-15	3	mat/nn	A1	0	106	mat maten
-15	3	sjuk/av	A1	0	133	sjuka sjuk sjukt sjuke
-15	3	ekonomi/nn	A1	0	31	ekonomi ekonomin ekonomierna ekonomins
 15	3	lägga/vb	A1	0	16	lade lägger lägga la
-15	3	skriva/vb	A1	0	76	skriver skrev skrivit skriv
-15	3	varifrån/x	A1	0	15	varifrån
-15	3	va/x	A1	0	26	va
-15	3	stad/nn	A1	0	144	staden städer stan stad
-15	3	ropa/vb	A1	0	15	ropade ropar ropa ropat
-16	4	svensk/av	A1	1	93	svenska svensk svenskt svenske
-16	4	läsa/vb	A1	1	81	läsa läser läste läs
-16	4	film/nn	A1	1	141	filmen film filmer filmerna
+15	3	sjuk/av	A1	0	133	sjuka sjuk sjukt sjuke
+16	4	svensk/av	A1	1	91	svenska svensk svenskt svenske
+16	4	stad/nn	A1	1	153	staden städer stan stad
+16	4	läsa/vb	A1	1	77	läsa läser läste läs
+16	4	skriva/vb	A1	1	80	skriver skrev skrivit skriv
+16	4	film/nn	A1	1	142	filmen film filmer filmerna
 16	4	bok/nn	A1	1	73	boken böcker bok böckerna
 16	4	svensk/nn	A1	1	75	svenskar svenskarna svensken svensk
-16	4	värld/nn	A1	1	53	världen världens värld världar
-16	4	sjunga/vb	A1	1	39	sjunger sjunga sjöng sjungit
+16	4	värld/nn	A1	1	52	världen världens värld världar
+16	4	sjunga/vb	A1	1	38	sjunger sjunga sjöng sjungit
 16	4	dansa/vb	A1	1	41	dansa dansar dansade dansat
 16	4	musik/nn	A1	1	33	musik musiken musikens
 16	4	engelsk/av	A1	1	18	engelska engelsk engelskt engelske
 16	4	bild/nn	A1	1	27	bilder bilderna bilden bild
 16	4	regn/nn	A1	1	20	regnet regn regnen regnets
+16	4	ekonomi/nn	A1	0	34	ekonomi ekonomin ekonomierna ekonomins
 16	4	enkel/av	A1	0	26	enkelt enkla enklare enkel
 16	4	starta/vb	A1	0	19	startade startat starta startar
 16	4	tråkig/av	A1	0	20	tråkigt tråkiga tråkig tråkigaste
 16	4	journalist/nn	A1	0	32	journalister journalist journalisten journalisterna
 16	4	skog/nn	A1	1	18	skogen skog skogarna skogar
+16	4	varifrån/x	A1	0	15	varifrån
 16	4	arg/av	A1	0	121	arga arg argare argt
+16	4	dricka/vb	A1	0	67	dricker drack dricka druckit
+16	4	gitarr/nn	A1	1	14	gitarr gitarren gitarrer
 16	4	södra/av	A1	0	31	södra
 16	4	gräns/nn	A1	1	29	gränsen gränser gräns gränserna
-16	4	norra/av	A1	1	31	norra
-16	4	universitet/nn	A1	1	19	universitet universitetet universiteten universitetets
-16	4	kyrka/nn	A1	1	20	kyrkan kyrka kyrkans kyrkor
-16	4	huvudstad/nn	A1	1	31	huvudstaden huvudstad huvudstäder
-16	4	resa/nn	A1	1	23	resan resor resa resorna
-16	4	fylla/vb	A1	0	12	fyllde fyller fylldes fylld
-16	4	mitt/x	A1	0	23	mitt
-16	4	gitarr/nn	A1	1	13	gitarr gitarren gitarrer
-17	4	ö/nn	A1	1	24	ön ö öarna öar
-17	4	snö/nn	A1	1	26	snö snön snöns
+16	4	ropa/vb	A1	0	16	ropade ropar ropa ropat
+16	4	va/x	A1	0	26	va
+17	4	kyrka/nn	A1	1	20	kyrkan kyrka kyrkans kyrkor
+17	4	universitet/nn	A1	1	19	universitet universitetet universiteten universitetets
+17	4	norra/av	A1	1	30	norra
+17	4	huvudstad/nn	A1	1	31	huvudstaden huvudstad huvudstäder
+17	4	resa/nn	A1	1	23	resan resor resa resorna
+17	4	snö/nn	A1	1	25	snö snön snöns
+17	4	ö/nn	A1	1	23	ön ö öarna öar
+17	4	hotell/nn	A1	1	16	hotell hotellet hotellen hotellets
 17	4	hav/nn	A1	1	12	havet haven hav havets
 17	4	konsert/nn	A1	1	24	konserter konsert konserten konserterna
-17	4	sten/nn	A1	1	11	stenar sten stenen stenarna
 17	4	text/nn	A1	1	14	texten text texter texterna
 17	4	sol/nn	A1	1	16	solen sol solens solar
-17	4	hotell/nn	A1	1	14	hotell hotellet hotellen hotellets
-17	4	gata/nn	A1	1	15	gatorna gatan gator gata
-17	4	museum/nn	A1	1	23	museet museum museer museerna
-17	4	bibliotek/nn	A1	1	9	biblioteket bibliotek biblioteken bibliotekets
-17	4	simma/vb	A1	1	12	simma simmade simmar simmat
 17	4	denna/x	A1	0	67	detta denna dessa denne
-17	4	olycka/nn	A1	0	30	olyckan olycka olyckor olyckorna
+17	4	mitt/x	A1	0	25	mitt
 17	4	svara/vb	A1	0	73	svarade svara svarar svarat
+17	4	olycka/nn	A1	0	30	olyckan olycka olyckor olyckorna
+17	4	fylla/vb	A1	0	12	fyllde fyller fylldes fylld
 17	4	försvinna/vb	A1	0	24	försvann försvinner försvunnit försvinna
 17	4	ishockey/nn	A1	0	25	ishockey ishockeyn
 17	4	rädd/av	A1	0	104	rädd rädda räddare
@@ -473,484 +475,483 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 17	4	berätta/vb	A1	0	95	berätta berättade berättar berättat
 17	4	forskare/nn	A1	0	24	forskare forskarna forskaren forskarnas
 17	4	speciell/av	A1	0	13	speciellt speciell speciella specielle
-17	4	kurs/nn	A1	0	14	kursen kurs kurser kurserna
-17	4	oväder/nn	A1	0	37	ovädret oväder ovädren ovädrets
+18	4	sten/nn	A1	1	10	stenar sten stenen stenarna
 18	4	historia/nn	A1	1	18	historia historien historier historiens
+18	4	sjö/nn	A1	1	9	sjön sjöar sjö sjöarna
+18	4	simma/vb	A1	1	13	simma simmade simmar simmat
+18	4	museum/nn	A1	1	23	museet museum museer museerna
+18	4	gata/nn	A1	1	15	gatorna gatan gator gata
+18	4	bibliotek/nn	A1	1	9	biblioteket bibliotek biblioteken bibliotekets
 18	4	tunnelbana/nn	A1	1	14	tunnelbanan tunnelbana tunnelbanor tunnelbanorna
 18	4	natur/nn	A1	1	12	naturen natur naturens
-18	4	sjö/nn	A1	1	8	sjön sjöar sjö sjöarna
 18	4	station/nn	A1	1	11	stationen station stationer stationerna
 18	4	blomma/nn	A1	1	9	blommor blommorna blomma blomman
 18	4	strand/nn	A1	1	10	stranden stränderna stränder strand
-18	4	park/nn	A1	1	9	parken park parker parkerna
-18	4	tält/nn	A1	1	11	tält tältet tälten
-18	4	tavla/nn	A1	1	7	tavlan tavlor tavlorna tavla
-18	4	måla/vb	A1	1	9	målar måla målade målat
-18	4	himmel/nn	A1	1	7	himlen himmel himmelen himmeln
+18	4	kurs/nn	A1	0	14	kursen kurs kurser kurserna
+18	4	oväder/nn	A1	0	37	ovädret oväder ovädren ovädrets
 18	4	spelare/nn	A1	0	33	spelare spelarna spelaren spelarnas
 18	4	kultur/nn	A1	0	13	kultur kulturen kulturer kulturens
+18	4	ur/x	A1	0	20	ur ur-
 18	4	släppa/vb	A1	0	20	släppte släpper släppa släpptes
-18	4	ur/x	A1	0	19	ur ur-
+18	4	tur/nn	A1	0	15	tur turen turer
 18	4	kort/av	A1	0	17	kort korta kortare kortaste
-18	4	tur/nn	A1	0	14	tur turen turer
 18	4	sida/nn	A1	0	14	sidan sida sidorna sidor
 18	4	extra/x	A1	0	26	extra
 18	4	personal/nn	A1	0	30	personalen personal personalens
 18	4	ordning/nn	A1	0	15	ordning ordningen
 18	4	leva/vb	A1	0	107	lever leva levde levande
-18	4	elva/nl	A1	0	15	elva
+18	4	elva/nl	A1	0	14	elva
 18	4	fråga/vb	A1	0	62	frågade fråga frågar frågat
-18	4	hus/nn	A1	0	70	hus huset husen husets
-18	4	strax/x	A1	0	15	strax
-18	4	störa/vb	A1	0	20	stör störa störde störande
+18	4	köpa/vb	A1	0	68	köpa köper köpte köpt
+19	4	vänster/nn	A1	0	2	vänster vänstern vänsterns
+19	4	vänster/av	A1	0	1	vänstra vänster
+19	4	höger/av	A1	0	4	högra höger
+19	4	rak/av	A1	0	6	rakt rak raka rakare
+19	4	biljett/nn	A1	0	8	biljetter biljetterna biljett biljetten
+19	4	park/nn	A1	1	9	parken park parker parkerna
+19	4	tält/nn	A1	1	11	tält tältet tälten
+19	4	tavla/nn	A1	1	7	tavlan tavlor tavlorna tavla
+19	4	måla/vb	A1	1	9	målar måla målade målat
+19	4	himmel/nn	A1	1	7	himlen himmel himmelen himmeln
 19	4	amerikansk/av	A1	1	10	amerikanska amerikansk amerikanske amerikanskt
-19	4	bro/nn	A1	1	11	bron broar bro brons
 19	4	karta/nn	A1	1	7	kartan karta kartor kartorna
+19	4	bro/nn	A1	1	11	bron broar bro brons
 19	4	kinesisk/av	A1	1	5	kinesiska kinesiskt kinesisk kinesiske
 19	4	klassisk/av	A1	1	8	klassisk klassiska klassiskt
 19	4	granne/nn	A1	1	4	grannar granne grannen grannarna
 19	4	piano/nn	A1	1	6	piano pianot pianots
-19	4	spansk/av	A1	1	6	spanska spansk spanske spanskt
-19	4	kamera/nn	A1	1	6	kameror kamera kameran kamerorna
-19	4	slott/nn	A1	1	8	slottet slott slotten slottets
-19	4	vandra/vb	A1	1	8	vandrade vandra vandrar vandrat
-19	4	föreställning/nn	A1	1	6	föreställningen föreställningar föreställning föreställningens
-19	4	köpa/vb	A1	0	68	köpa köper köpte köpt
-19	4	ifrån/x	A1	0	18	ifrån
-19	4	fixa/vb	A1	0	14	fixa fixar fixade fixat
-19	4	vatten/nn	A1	0	72	vatten vattnet vattnets vatten-
+19	4	hus/nn	A1	0	73	hus huset husen husets
+19	4	vatten/nn	A1	0	76	vatten vattnet vattnets vatten-
 19	4	stiga/vb	A1	0	18	steg stiger stiga stigit
-19	4	fel/nn	A1	0	19	fel felet felen
+19	4	ifrån/x	A1	0	19	ifrån
+19	4	strax/x	A1	0	15	strax
+19	4	fel/nn	A1	0	20	fel felet felen
 19	4	naturligtvis/x	A1	0	25	naturligtvis
-19	4	tyvärr/x	A1	0	10	tyvärr
-19	4	fet/av	A1	0	14	fet feta fetare fete
+19	4	störa/vb	A1	0	20	stör störa störde störande
+19	4	fixa/vb	A1	0	14	fixa fixar fixade fixat
+19	4	duscha/vb	A1	0	12	duscha duschade duschar duschat
 19	4	ord/nn	A1	0	66	ord orden ordet ordens
-19	4	rolig/av	A1	0	76	roligt rolig roliga roligare
-19	4	dö/vb	A1	0	101	dog dött dö dör
-19	4	kännas/vb	A1	0	45	kändes känns kännas känts
-19	4	normal/av	A1	0	12	normalt normal normala normalare
-19	4	lik/av	A1	0	14	lik likt lika
-19	4	sjutton/nl	A1	0	10	sjutton
 20	4	hoppas/vb	A1	0	63	hoppas hoppades hoppats
+20	4	kamera/nn	A1	1	7	kameror kamera kameran kamerorna
+20	4	spansk/av	A1	1	6	spanska spansk spanske spanskt
+20	4	slott/nn	A1	1	8	slottet slott slotten slottets
 20	4	fransk/av	A1	1	4	franska fransk franskt franske
 20	4	tysk/av	A1	1	8	tyska tysk tyskt tyske
+20	4	vandra/vb	A1	1	8	vandrade vandra vandrar vandrat
+20	4	föreställning/nn	A1	1	6	föreställningen föreställningar föreställning föreställningens
 20	4	finsk/av	A1	1	5	finska finsk finskt finske
 20	4	italiensk/av	A1	1	7	italienska italiensk italienske italienskt
 20	4	band/nn	A1	1	10	bandet band banden bandets
 20	4	foto/nn	A1	1	4	fotot foton foto fotona
 20	4	rysk/av	A1	1	2	ryska rysk ryske ryskt
-20	4	sång/nn	A1	1	6	sång sånger sången sångerna
-20	4	djup/av	A1	1	2	djupt djup djupa djupare
-20	4	grekisk/av	A1	1	3	grekiska grekisk grekiske grekiskt
-20	4	japansk/av	A1	1	2	japanska japansk japanskt japanske
-20	4	rita/vb	A1	1	5	ritade rita ritat ritar
+20	4	fet/av	A1	0	14	fet feta fetare fete
+20	4	rolig/av	A1	0	76	roligt rolig roliga roligare
+20	4	tyvärr/x	A1	0	10	tyvärr
+20	4	dö/vb	A1	0	101	dog dött dö dör
+20	4	kännas/vb	A1	0	45	kändes känns kännas känts
+20	4	normal/av	A1	0	12	normalt normal normala normalare
+20	4	lik/av	A1	0	14	lik likt lika
 20	4	resultat/nn	A1	0	23	resultatet resultat resultaten
+20	4	sjutton/nl	A1	0	10	sjutton
 20	4	ett/x	A1	0	26	ett
 20	4	hemlighet/nn	A1	0	13	hemlighet hemligheter hemligheten hemligheterna
 20	4	håll/nn	A1	0	14	håll hållet hållen
-20	4	lyssna/vb	A1	0	65	lyssna lyssnade lyssnar lyssnat
+20	4	lyssna/vb	A1	0	64	lyssna lyssnade lyssnar lyssnat
 20	4	dela/vb	A1	0	11	dela delas delar delade
-20	4	duscha/vb	A1	0	11	duscha duschade duschar duschat
-20	4	dricka/vb	A1	0	37	dricker drack dricka druckit
 20	4	skina/vb	A1	0	11	sken skiner skinande skina
-20	4	samlas/vb	A1	0	29	samlades samlas samlats
-20	4	överens/x	A1	0	21	överens
-20	4	apotek/nn	A1	0	9	apotek apoteket apoteken apotekens
-20	4	skrika/vb	A1	0	10	skrek skrika skriker skrikit
-20	4	pris/nn	A1	0	97	priset pris priserna priser
-20	4	lösa/vb	A1	0	22	lösa löser lösas lösta
-21	5	tidning/nn	A1	1	56	tidningen tidningar tidningarna tidning
+21	5	tidning/nn	A1	1	52	tidningen tidningar tidningarna tidning
 21	5	flytta/vb	A1	1	83	flytta flyttar flyttade flyttat
 21	5	rum/nn	A1	1	41	rummet rum rummen rummets
 21	5	brev/nn	A1	1	40	brev brevet breven brevets
 21	5	öppna/vb	A1	1	52	öppnade öppnar öppna öppnades
 21	5	lätt/av	A1	1	47	lätt lättare lätta lättast
-21	5	säng/nn	A1	1	41	sängen säng sängs sängar
+21	5	säng/nn	A1	1	42	sängen säng sängs sängar
 21	5	telefon/nn	A1	1	32	telefonen telefon telefoner telefonerna
 21	5	lägenhet/nn	A1	1	40	lägenhet lägenheten lägenheter lägenheterna
-21	5	dator/nn	A1	1	32	datorer dator datorn datorerna
-21	5	dörr/nn	A1	1	32	dörren dörr dörrar dörrarna
-21	5	stänga/vb	A1	1	57	stänga stängt stängde stängda
-21	5	viktig/av	A2	0	197	viktigt viktigaste viktiga viktig
+21	5	dator/nn	A1	1	31	datorer dator datorn datorerna
+21	5	kök/nn	A1	1	32	köket kök köken
+21	5	dörr/nn	A1	1	33	dörren dörr dörrar dörrarna
+21	5	viktig/av	A2	0	194	viktigt viktigaste viktiga viktig
 21	5	säker/av	A2	0	183	säkert säker säkra säkrare
 21	5	rättegång/nn	A2	0	237	rättegång rättegången rättegångar rättegångarna
 21	5	nog/x	A2	0	121	nog
-21	5	parti/nn	A2	0	127	partiet partierna partier parti
-21	5	väldig/av	A2	0	124	väldigt väldiga väldig väldigare
+21	5	parti/nn	A2	0	123	partiet partierna partier parti
+21	5	väldig/av	A2	0	122	väldigt väldiga väldig väldigare
 21	5	rida/vb	A2	0	46	rida rider red ridit
-21	5	riksdag/nn	A2	0	112	riksdagen riksdag riksdagens riksdagarna
-21	5	tävla/vb	A2	0	145	tävlar tävla tävlade tävlat
-21	5	bero/vb	A2	0	103	beror berodde bero beroende
+21	5	riksdag/nn	A2	0	111	riksdagen riksdag riksdagens riksdagarna
+21	5	tävla/vb	A2	0	141	tävlar tävla tävlade tävlat
+21	5	bero/vb	A2	0	102	beror berodde bero beroende
 21	5	verkligen/x	A2	0	69	verkligen
-21	5	chans/nn	A2	0	102	chans chanser chansen chanserna
-21	5	kommun/nn	A2	0	97	kommuner kommunen kommunerna kommun
-21	5	alls/x	A2	0	71	alls
-21	5	fast/x	A2	0	74	fast
-21	5	fönster/nn	A1	1	23	fönstret fönster fönstren fönsterna
+21	5	chans/nn	A2	0	95	chans chanser chansen chanserna
+21	5	alls/x	A2	0	72	alls
+21	5	kommun/nn	A2	0	95	kommuner kommunen kommunerna kommun
+21	5	stänga/vb	A1	1	58	stänga stängt stängde stängda
+21	5	fast/x	A2	0	75	fast
 22	5	hård/av	A1	1	46	hårt hårda hårdare hård
-22	5	kök/nn	A1	1	48	köket kök köken
+22	5	fönster/nn	A1	1	44	fönstret fönster fönstren fönsterna
 22	5	full/av	A1	1	59	full fullt fulla fulle
 22	5	tv/nn	A1	1	62	tv tvn
 22	5	bord/nn	A1	1	35	bordet bord borden bords
 22	5	tom/av	A1	1	42	tom tomt tomma tommaste
 22	5	golv/nn	A1	1	26	golvet golv golven golvets
-22	5	trädgård/nn	A1	1	24	trädgården trädgård trädgårdar trädgårdarna
 22	5	tung/av	A1	1	28	tungt tunga tung tyngre
-22	5	guld/nn	A2	1	99	guld guldet gulden
-22	5	papper/nn	A1	1	24	papper papperet papperen pappret
+22	5	guld/nn	A2	1	98	guld guldet gulden
+22	5	trädgård/nn	A1	1	23	trädgården trädgård trädgårdar trädgårdarna
 22	5	present/nn	A1	1	20	presenter present presenten presenterna
+22	5	papper/nn	A1	1	23	papper papperet papperen pappret
 22	5	undersökning/nn	A2	0	220	undersökningen undersökning undersökningar undersökningarna
 22	5	tyst/av	A2	0	139	tyst tysta tystare tystast
-22	5	i_går/x	A1	0	66	går
-22	5	precis/x	A2	0	110	precis
+22	5	i_går/x	A1	0	64	går
+22	5	precis/x	A2	0	108	precis
 22	5	verka/vb	A2	0	115	verkade verkar verka verkat
-22	5	stirra/vb	A2	0	144	stirrade stirrar stirra stirrat
-22	5	sucka/vb	A2	0	102	suckade suckar sucka suckande
+22	5	stirra/vb	A2	0	145	stirrade stirrar stirra stirrat
 22	5	ändå/x	A2	0	97	ändå
+22	5	sucka/vb	A2	0	93	suckade suckar sucka suckande
 22	5	ens/x	A2	0	91	ens
 22	5	plan/nn	A2	0	92	planet plan planen planer
-22	5	stoppa/vb	A2	0	115	stoppa stoppade stoppat stoppar
-22	5	genom/x	A1	0	38	genom
+22	5	stoppa/vb	A2	0	114	stoppa stoppade stoppat stoppar
 22	5	tveka/vb	A1	0	56	tvekade tvekar tveka tvekande
-22	5	någonting/x	A2	0	86	någonting
-22	5	regering/nn	A2	0	598	regeringen regering regeringens regeringar
-22	5	minister/nn	A2	0	149	minister ministrar ministern ministrarna
+22	5	genom/x	A1	0	37	genom
+22	5	samlas/vb	A1	0	77	samlades samlas samlats
+22	5	någonting/x	A2	0	85	någonting
+22	5	tvåa/nn	A2	0	125	tvåa tvåan tvåorna tvåor
 23	5	radio/nn	A1	1	40	radio radion radions
 23	5	soffa/nn	A1	1	16	soffan soffa sofforna soffans
-23	5	stol/nn	A1	1	22	stolen stol stolar stolarna
-23	5	boll/nn	A2	1	34	bollen boll bollar bollarna
+23	5	stol/nn	A1	1	21	stolen stol stolar stolarna
+23	5	boll/nn	A2	1	33	bollen boll bollar bollarna
+23	5	teve/nn	A1	1	14	teve teven
 23	5	städa/vb	A1	1	19	städa städar städat städade
 23	5	äga/vb	A2	1	63	äger ägs ägde äga
-23	5	teve/nn	A1	1	14	teve teven
 23	5	tvätta/vb	A1	1	12	tvätta tvättar tvättade tvättat
 23	5	glas/nn	A1	1	17	glas glaset glasen glasets
 23	5	penna/nn	A1	1	12	pennan penna pennor pennorna
 23	5	väska/nn	A1	1	16	väskan väska väskor väskorna
-23	5	silver/nn	A2	1	45	silver silvret
-23	5	tvåa/nn	A2	0	130	tvåa tvåan tvåorna tvåor
+23	5	silver/nn	A2	1	49	silver silvret
+23	5	regering/nn	A2	0	586	regeringen regering regeringens regeringar
+23	5	minister/nn	A2	0	149	minister ministrar ministern ministrarna
 23	5	konstig/av	A2	0	79	konstigt konstig konstiga konstigare
 23	5	allvarlig/av	A2	0	73	allvarligt allvarliga allvarlig allvarligare
 23	5	viss/av	A2	0	104	vissa visst viss
 23	5	svenska/nn	A2	0	70	svenska svenskorna svenskan svenskor
-23	5	ovanlig/av	A2	0	115	ovanligt ovanlig ovanliga ovanligare
-23	5	plötslig/av	A2	0	77	plötsligt plötslig plötsliga
-23	5	båda/x	A2	0	75	båda bådas
-23	5	brand/nn	A2	0	125	branden bränderna bränder brand
-23	5	populär/av	A2	0	105	populära populär populärt populäraste
 23	5	både_och/x	A2	0	89	både
+23	5	ovanlig/av	A2	0	112	ovanligt ovanlig ovanliga ovanligare
+23	5	plötslig/av	A2	0	76	plötsligt plötslig plötsliga
+23	5	populär/av	A2	0	106	populära populär populärt populäraste
+23	5	brand/nn	A2	0	125	branden bränderna bränder brand
+23	5	båda/x	A2	0	74	båda bådas
 23	5	leta/vb	A2	0	74	letar leta letade letat
-23	5	brinna/vb	A2	0	117	brinna brann brinner brunnit
-23	5	allting/x	A2	0	88	allting alltings
+23	5	brinna/vb	A2	0	115	brinna brann brinner brunnit
+23	5	allting/x	A2	0	87	allting alltings
 23	5	trea/nn	A2	0	121	trea trean treor
-23	5	röst/nn	A2	0	69	röst röster rösten rösterna
 24	5	hyra/nn	A1	1	17	hyran hyra hyrorna hyror
-24	5	hyra/vb	A1	1	21	hyra hyr hyrde hyrt
+24	5	hyra/vb	A1	1	20	hyra hyr hyrde hyrt
+24	5	skrivbord/nn	A1	1	11	skrivbordet skrivbord
 24	5	vardagsrum/nn	A1	1	17	vardagsrummet vardagsrum
 24	5	badrum/nn	A1	1	12	badrummet badrum badrummen
 24	5	kniv/nn	A1	1	11	kniv kniven knivar knivarna
 24	5	tak/nn	A1	1	12	taket tak taken takets
 24	5	flaska/nn	A1	1	17	flaskor flaskan flaska flaskorna
-24	5	skrivbord/nn	A1	1	10	skrivbordet skrivbord
 24	5	ordbok/nn	A1	1	9	ordbok ordboken ordböcker ordböckerna
-24	5	mobiltelefon/nn	A1	1	14	mobiltelefoner mobiltelefon mobiltelefonen mobiltelefonerna
 24	5	paket/nn	A1	1	15	paket paketet paketen paketets
+24	5	mobiltelefon/nn	A1	1	14	mobiltelefoner mobiltelefon mobiltelefonen mobiltelefonerna
 24	5	toalett/nn	A1	1	17	toaletten toaletter toalett toaletterna
 24	5	peka/vb	A1	0	45	pekade pekar peka pekas
-24	5	makt/nn	A2	0	90	makten makt makter maktens
+24	5	röst/nn	A2	0	67	röst röster rösten rösterna
 24	5	statsminister/nn	A2	0	106	statsminister statsministern statsministerns statsministrar
+24	5	makt/nn	A2	0	88	makten makt makter maktens
 24	5	planera/vb	A1	0	23	planerat planerar planerade planera
 24	5	kritik/nn	A2	0	120	kritik kritiken kritikerna kritiker
 24	5	far/nn	A1	0	51	far fars fadern faderns
+24	5	pris/nn	A1	0	243	priset pris priserna priser
 24	5	vuxen/av	A2	0	85	vuxna vuxen vuxnas vuxet
+24	5	fundera/vb	A2	0	58	funderar funderade fundera funderat
 24	5	tal/nn	A1	0	49	tal talet talen tals
-24	5	fundera/vb	A2	0	57	funderar funderade fundera funderat
+24	5	sedan/x	A1	0	193	sedan
 24	5	jämn/av	A2	0	85	jämn jämnt jämna jämnare
 24	5	dum/av	A2	0	63	dum dumt dumma dummaste
 24	5	jobbig/av	A2	0	72	jobbigt jobbig jobbiga jobbigare
 24	5	liv/nn	A1	0	202	liv livet livets livs
-24	5	orka/vb	A2	0	54	orkar orkade orka orkat
-24	5	idé/nn	A2	0	58	idé idéer idén idéerna
-24	5	förra/av	A1	0	233	förra förre
 25	5	trappa/nn	A2	1	16	trappan trapporna trappa trappor
 25	5	vägg/nn	A1	1	5	väggen väggarna vägg väggar
 25	5	dusch/nn	A1	1	9	duschen dusch duschar
 25	5	nyckel/nn	A1	1	10	nyckeln nycklarna nyckel nycklar
 25	5	möbel/nn	A1	1	8	möbler möblerna möbel möbeln
+25	5	kopp/nn	A1	1	9	kopp koppar koppen kopparna
 25	5	frimärke/nn	A1	1	7	frimärken frimärke frimärket frimärkena
 25	5	matta/nn	A1	1	8	mattan matta mattorna mattor
 25	5	bänk/nn	A1	1	7	bänken bänk bänkarna bänkar
 25	5	motor/nn	A2	1	14	motorn motor motorer motorerna
 25	5	lampa/nn	A1	1	5	lampan lampor lamporna lampa
-25	5	spegel/nn	A1	1	8	spegeln spegel speglarna speglar
 25	5	väckarklocka/nn	A1	1	5	väckarklockan väckarklocka väckarklockor
 25	5	likadan/av	A2	0	66	likadant likadana likadan
+25	5	orka/vb	A2	0	55	orkar orkade orka orkat
+25	5	fröken/nn	A2	0	42	fröken frökens fröknar fröknarna
 25	5	råd/nn	A2	0	69	råd rådet råden rådets
-25	5	fröken/nn	A2	0	41	fröken frökens fröknar fröknarna
-25	5	ledare/nn	A2	0	459	ledare ledarna ledaren ledarens
-25	5	vänsterparti/nn	A2	0	103	vänsterpartiet vänsterpartiets vänsterpartier vänsterparti
+25	5	förra/av	A1	0	231	förra förre
+25	5	idé/nn	A2	0	58	idé idéer idén idéerna
+25	5	ledare/nn	A2	0	456	ledare ledarna ledaren ledarens
+25	5	vänsterparti/nn	A2	0	101	vänsterpartiet vänsterpartiets vänsterpartier vänsterparti
+25	5	överens/x	A1	0	44	överens
 25	5	runt/x	A2	0	39	runt
 25	5	sönder/x	A1	0	27	sönder
-25	5	vän/nn	A1	0	152	vänner vän vännen vännerna
-25	5	serie/nn	A2	0	95	serien serie serier serierna
+25	5	vän/nn	A1	0	153	vänner vän vännen vännerna
+25	5	serie/nn	A2	0	94	serien serie serier serierna
 25	5	ungdom/nn	A2	0	71	ungdomar ungdomarna ungdom ungdomen
-25	5	brott/nn	A1	0	195	brott brottet brotten brottets
+25	5	ställe/nn	A2	0	66	ställen ställe stället ställena
 25	5	ryggsäck/nn	A1	0	13	ryggsäcken ryggsäck ryggsäckar ryggsäckens
-25	5	ställe/nn	A2	0	65	ställen ställe stället ställena
-25	5	spår/nn	A1	0	31	spår spåret spåren
-25	5	fråga/nn	A1	0	136	fråga frågor frågan frågorna
-25	5	varm/av	A1	0	160	varmt varmare varm varma
 26	6	orolig/av	A2	1	276	oroliga orolig oroligt oroligare
-26	6	träna/vb	A1	1	103	träna tränar tränat tränade
-26	6	gråta/vb	A1	1	95	grät gråta gråter gråtit
+26	6	träna/vb	A1	1	102	träna tränar tränat tränade
+26	6	gråta/vb	A1	1	93	grät gråta gråter gråtit
 26	6	mörk/av	A1	1	98	mörkt mörka mörk mörkare
 26	6	springa/vb	A1	1	74	sprang springer springa springande
 26	6	kul/av	A1	1	56	kul
-26	6	vacker/av	A1	1	100	vacker vackert vackra vackrare
+26	6	vacker/av	A1	1	98	vacker vackert vackra vackrare
 26	6	ännu/x	A2	1	199	ännu
 26	6	lugn/av	A1	1	77	lugnt lugn lugnare lugna
 26	6	stund/nn	A2	1	125	stund stunden stunds stunder
+26	6	cykla/vb	A1	1	55	cyklar cykla cyklade cyklat
 26	6	fotboll/nn	A2	1	130	fotboll fotbollen fotbollens
-26	6	cykla/vb	A1	1	54	cyklar cykla cyklade cyklat
-26	6	öga/nn	A1	1	49	ögon ögonen öga ögat
 26	6	längta/vb	A1	1	70	längtar längtade längtat längta
+26	6	öga/nn	A1	1	47	ögon ögonen öga ögat
 26	6	tidig/av	A1	1	64	tidigare tidigt tidigast tidig
-26	6	början/nn	A1	1	69	början
-26	6	slut/nn	A2	1	94	slut slutet
+26	6	början/nn	A1	1	68	början
+26	6	slut/nn	A2	1	95	slut slutet
 26	6	före/x	A1	1	51	före
-26	6	trivas/vb	A1	1	45	trivs trivdes trivas trivts
-26	6	jul/nn	A1	1	68	jul julen julens jular
-26	6	röd/av	A1	1	25	röda röd rött rödare
-26	6	le/vb	A2	1	69	log ler le leende
-26	6	hår/nn	A1	1	27	hår håret håren
+26	6	trivas/vb	A1	1	44	trivs trivdes trivas trivts
+26	6	hår/nn	A1	1	28	hår håret håren
+26	6	röd/av	A1	1	27	röda röd rött rödare
+26	6	jul/nn	A1	1	66	jul julen julens jular
 26	6	ögonblick/nn	A1	1	51	ögonblick ögonblicket ögonblicks
+26	6	le/vb	A2	1	68	log ler le leende
 26	6	blå/av	A1	1	24	blå blått blåa blåare
-26	6	sekund/nn	A1	1	39	sekunder sekund sekunden sekunderna
 26	6	förr/x	A1	1	45	förr
+26	6	sekund/nn	A1	1	38	sekunder sekund sekunden sekunderna
 26	6	sista/av	A1	1	16	sista siste
-27	6	sport/nn	A1	1	36	sport sporten sporter sporterna
 27	6	medan/x	A1	1	30	medan
-27	6	svart/av	A1	1	29	svarta svart svartare svarte
+27	6	sport/nn	A1	1	36	sport sporten sporter sporterna
+27	6	svart/av	A1	1	28	svarta svart svartare svarte
 27	6	fritid/nn	A1	1	18	fritiden fritid fritids
 27	6	leka/vb	A1	1	28	leka lekte leker lekt
-27	6	ljus/av	A1	1	27	ljust ljusare ljusa ljus
 27	6	kärlek/nn	A2	1	56	kärlek kärleken kärlekens kärleks
-27	6	hata/vb	A2	1	59	hatar hatade hata hatat
+27	6	hata/vb	A2	1	58	hatar hatade hata hatat
+27	6	ljus/av	A1	1	25	ljust ljusare ljusa ljus
 27	6	nervös/av	A2	1	54	nervös nervöst nervösa nervösare
-27	6	september/nn	A1	1	41	september
-27	6	tidigare/x	A1	1	12	tidigare
 27	6	lycklig/av	A2	1	67	lycklig lyckliga lyckligt lyckligaste
-27	6	ansikte/nn	A2	0	71	ansikte ansiktet ansikten ansiktena
+27	6	september/nn	A1	1	38	september
+27	6	tidigare/x	A1	1	11	tidigare
+27	6	ansikte/nn	A2	0	73	ansikte ansiktet ansikten ansiktena
+27	6	varm/av	A1	0	171	varmt varmare varm varma
+27	6	brott/nn	A1	0	193	brott brottet brotten brottets
+27	6	spår/nn	A1	0	32	spår spåret spåren
 27	6	hall/nn	A1	0	22	hallen hall hallar hallens
+27	6	fråga/nn	A1	0	138	fråga frågor frågan frågorna
+27	6	skrika/vb	A1	0	24	skrek skrika skriker skrikit
 27	6	sur/av	A2	0	34	sur surt sura surare
 27	6	ljuga/vb	A2	0	42	ljuger ljög ljuga ljugit
+27	6	vit/av	A1	1	24	vita vit vitt vitare
 27	6	december/nn	A1	1	39	december
 27	6	maj/nn	A1	1	33	maj
 27	6	rodna/vb	A1	0	34	rodnade rodnar rodnande rodna
-27	6	hamna/vb	A2	0	59	hamnade hamnar hamnat hamna
-27	6	vit/av	A1	1	24	vita vit vitt vitare
-27	6	rädda/vb	A2	0	63	rädda räddade räddades räddat
-27	6	skaka/vb	A2	0	16	skakade skakar skaka skakad
-27	6	mål/nn	A2	0	353	mål målet målen måls
-27	6	tjugo/nl	A1	0	28	tjugo
-27	6	framtid/nn	A2	1	66	framtiden framtid framtidens framtider
-27	6	grön/av	A1	1	19	gröna grön grönt grönare
+27	6	grön/av	A1	1	20	gröna grön grönt grönare
 27	6	ljus/nn	A1	1	23	ljus ljuset ljusen ljusets
+27	6	rädda/vb	A2	0	64	rädda räddade räddades räddat
 28	6	få/av	A2	0	30	färre få
+28	6	framtid/nn	A2	1	65	framtiden framtid framtidens framtider
 28	6	januari/nn	A1	1	34	januari januaris
-28	6	februari/nn	A1	1	38	februari
-28	6	mars/nn	A1	1	38	mars
 28	6	humör/nn	A1	1	25	humör humöret humören
-28	6	önska/vb	A2	1	45	önskar önskade önska önskat
-28	6	förut/x	A2	1	70	förut
+28	6	februari/nn	A1	1	37	februari
+28	6	mars/nn	A1	1	38	mars
+28	6	förut/x	A2	1	71	förut
+28	6	önska/vb	A2	1	46	önskar önskade önska önskat
 28	6	dagbok/nn	A1	1	19	dagbok dagboken dagböcker dagböckerna
 28	6	november/nn	A1	1	39	november
 28	6	skida/nn	A1	1	22	skidor skidorna skida skidan
 28	6	juni/nn	A1	1	33	juni
 28	6	igår/x	A2	1	26	igår
-28	6	gul/av	A1	1	16	gula gul gult
-28	6	kall/av	A1	0	151	kallt kall kalla kallare
+28	6	hamna/vb	A2	0	59	hamnade hamnar hamnat hamna
+28	6	mål/nn	A2	0	357	mål målet målen måls
+28	6	tjugo/nl	A1	0	28	tjugo
+28	6	skaka/vb	A2	0	16	skakade skakar skaka skakad
+28	6	kall/av	A1	0	153	kallt kall kalla kallare
+28	6	nummer/nn	A1	0	25	nummer numret numren
 28	6	ledning/nn	A1	0	39	ledningen ledning ledningar ledningarna
 28	6	tusentals/x	A1	0	23	tusentals
 28	6	el/nn	A2	0	70	el elen
 28	6	favorit/nn	A2	0	74	favorit favoriter favoriterna favoriten
-28	6	nummer/nn	A1	0	25	nummer numret numren
 28	6	lapp/nn	A1	0	20	lapp lappen lappar lapparna
 28	6	rösta/vb	A2	0	378	rösta röstade röstar röstat
+28	6	trots/x	A2	0	50	trots
 28	6	fest/nn	A1	0	132	fest festen fester festerna
 28	6	hälft/nn	A2	0	75	hälften hälft
-28	6	trots/x	A2	0	50	trots
-28	6	räknas/vb	A1	0	37	räknas räknades räknats
-28	6	direkt/x	A1	0	42	direkt
-28	6	sort/nn	A2	0	51	sorts sorters sortens sort
-28	6	annorlunda/av	A2	0	65	annorlunda
+29	6	gul/av	A1	1	16	gula gul gult
 29	6	augusti/nn	A1	1	25	augusti
 29	6	imorgon/x	A1	1	15	imorgon
 29	6	stolt/av	A2	1	41	stolt stolta
-29	6	slut/x	A2	1	43	slut
+29	6	slut/x	A2	1	42	slut
 29	6	nyligen/x	A2	1	53	nyligen
 29	6	samla/vb	A1	1	28	samla samlar samlade samlat
+29	6	sång/nn	A1	1	21	sång sånger sången sångerna
 29	6	tills/x	A2	1	32	tills
 29	6	sommarlov/nn	A2	1	26	sommarlovet sommarlov
 29	6	ikväll/x	A2	1	29	ikväll
 29	6	oktober/nn	A1	1	29	oktober
-29	6	ful/av	A1	1	16	fula fult ful fulaste
-29	6	april/nn	A1	1	21	april
 29	6	växa/vb	A1	0	21	växer växte växa vuxit
 29	6	regna/vb	A1	0	136	regnat regnade regnar regna
-29	6	utbildning/nn	A2	0	76	utbildning utbildningen utbildningar utbildningarna
-29	6	president/nn	A2	0	379	president presidenten presidentens presidenter
-29	6	läge/nn	A1	0	40	läget läge lägen
+29	6	räknas/vb	A1	0	37	räknas räknades räknats
+29	6	direkt/x	A1	0	42	direkt
+29	6	sort/nn	A2	0	51	sorts sorters sortens sort
+29	6	annorlunda/av	A2	0	65	annorlunda
+29	6	president/nn	A2	0	378	president presidenten presidentens presidenter
+29	6	utbildning/nn	A2	0	75	utbildning utbildningen utbildningar utbildningarna
 29	6	gruva/nn	A1	0	38	gruvan gruvor gruva gruvorna
 29	6	hemsk/av	A2	0	55	hemskt hemska hemsk hemskare
+29	6	läge/nn	A1	0	39	läget läge lägen
 29	6	katastrof/nn	A1	0	32	katastrof katastrofen katastrofer katastroferna
-29	6	märka/vb	A2	0	43	märkte märker märka märks
-29	6	låtsas/vb	A2	0	58	låtsas låtsades låtsats
 29	6	förlora/vb	A2	0	357	förlorade förlorat förlorar förlora
 29	6	premiärminister/nn	A2	0	63	premiärminister premiärministern premiärministerns premiärministrar
 29	6	femma/nn	A1	0	28	femma femman
 29	6	intressant/av	A1	0	25	intressant intressanta intressantare intressantaste
-29	6	densamma/x	A1	0	35	detsamma densamma desamma densamme
-29	6	packa/vb	A1	0	18	packa packade packat packar
+30	6	ful/av	A1	1	17	fula fult ful fulaste
 30	6	nöjd/av	A2	1	14	nöjd nöjda nöjt nöjdast
 30	6	juli/nn	A1	1	23	juli
+30	6	april/nn	A1	1	21	april
+30	6	rita/vb	A1	1	15	ritade rita ritat ritar
 30	6	blek/av	A2	1	30	blek bleka blekt blekare
 30	6	halvtimme/nn	A1	1	9	halvtimme halvtimmes halvtimmen halvtimmar
-30	6	promenad/nn	A1	1	11	promenad promenader promenaden promenaderna
 30	6	födelsedag/nn	A2	1	18	födelsedag födelsedagen födelsedagar
+30	6	promenad/nn	A1	1	11	promenad promenader promenaden promenaderna
 30	6	ångra/vb	A2	1	23	ångrar ångrade ångra ångrat
 30	6	promenera/vb	A1	1	13	promenerade promenera promenerar
 30	6	eld/nn	A2	1	28	eld elden eldar eldarna
-30	6	dikt/nn	A2	1	26	dikter dikten dikt dikterna
-30	6	segla/vb	A1	1	14	seglar seglade segla seglat
-30	6	ålder/nn	A2	1	35	ålder åldern åldrar ålderns
+30	6	märka/vb	A2	0	42	märkte märker märka märks
+30	6	låtsas/vb	A2	0	57	låtsas låtsades låtsats
+30	6	densamma/x	A1	0	35	detsamma densamma desamma densamme
+30	6	packa/vb	A1	0	18	packa packade packat packar
 30	6	skämta/vb	A1	0	22	skämtade skämtar skämta skämtat
-30	6	iväg/x	A2	0	41	iväg
 30	6	låg/av	A1	0	25	lägre låga låg lågt
 30	6	femton/nl	A1	0	28	femton
 30	6	miljon/nn	A1	0	164	miljoner miljon miljonerna
 30	6	inom/x	A1	0	20	inom
-30	6	kontrollera/vb	A1	0	28	kontrollera kontrollerar kontrollerat kontrollerade
-30	6	vända/vb	A2	0	34	vände vänder vända vänt
-30	6	hemlig/av	A2	0	45	hemliga hemligt hemlig hemligaste
-30	6	mellan/x	A1	0	129	mellan
+30	6	iväg/x	A2	0	41	iväg
+30	6	förmiddag/nn	A1	0	20	förmiddagen förmiddag förmiddags förmiddagarna
+30	6	mellan/x	A1	0	130	mellan
 30	6	skillnad/nn	A2	0	67	skillnad skillnaden skillnaderna skillnader
 30	6	rättvis/av	A1	0	33	rättvist rättvis rättvisa rättvisare
 30	6	särskilt/x	A1	0	9	särskilt
 30	6	jämt/x	A2	0	35	jämt
-30	6	dansk/av	A1	0	26	danska dansk danske danskt
-30	6	krona/nn	A1	0	136	kronor krona kronan kronorna
-31	7	politiker/nn	A2	1	633	politiker politikerna politikern politikernas
-31	7	möte/nn	A2	1	376	möte mötet möten mötena
-31	7	kosta/vb	A1	1	120	kostar kosta kostade kostat
-31	7	spara/vb	A1	1	165	spara sparar sparat sparade
-31	7	låna/vb	A1	1	109	låna lånar lånat lånade
+31	7	politiker/nn	A2	1	624	politiker politikerna politikern politikernas
+31	7	möte/nn	A2	1	374	möte mötet möten mötena
+31	7	krona/nn	A1	1	142	kronor krona kronan kronorna
+31	7	kosta/vb	A1	1	123	kostar kosta kostade kostat
+31	7	spara/vb	A1	1	163	spara sparar sparat sparade
+31	7	låna/vb	A1	1	110	låna lånar lånat lånade
 31	7	skicka/vb	A1	1	124	skicka skickade skickat skickar
-31	7	skatt/nn	A1	1	88	skatten skatt skatter skatterna
-31	7	expert/nn	A2	1	281	experter experterna expert experten
-31	7	dyr/av	A1	1	109	dyrare dyrt dyra dyr
-31	7	internet/nn	A1	1	131	internet internets
+31	7	skatt/nn	A1	1	87	skatten skatt skatter skatterna
+31	7	dyr/av	A1	1	112	dyrare dyrt dyra dyr
+31	7	expert/nn	A2	1	278	experter experterna expert experten
+31	7	internet/nn	A1	1	128	internet internets
 31	7	räkna/vb	A1	1	94	räknat räknade räkna räknar
 31	7	svar/nn	A1	1	106	svar svaret svaren
-31	7	socialdemokrat/nn	A2	0	279	socialdemokraterna socialdemokraternas socialdemokraten socialdemokrater
+31	7	socialdemokrat/nn	A2	0	278	socialdemokraterna socialdemokraternas socialdemokraten socialdemokrater
 31	7	soldat/nn	A2	1	229	soldater soldaterna soldat soldaten
 31	7	klass/nn	A1	1	48	klassen klass klasser klasserna
 31	7	mening/nn	A1	1	51	meningen mening meningar meningarna
-31	7	artist/nn	A2	1	172	artister artisten artist artisterna
-31	7	fattig/av	A2	1	143	fattiga fattigt fattigaste fattig
+31	7	fattig/av	A2	1	144	fattiga fattigt fattigaste fattig
+31	7	artist/nn	A2	1	171	artister artisten artist artisterna
 31	7	diskutera/vb	A1	1	48	diskutera diskuterar diskuterade diskuterat
-31	7	samtal/nn	A1	1	59	samtal samtalet samtalen samtalets
-31	7	nyhet/nn	A2	1	125	nyheter nyheten nyhet nyheterna
-31	7	ekonomisk/av	A1	1	67	ekonomiska ekonomisk ekonomiskt ekonomiske
-31	7	lektion/nn	A1	1	35	lektioner lektion lektionerna lektionen
+31	7	samtal/nn	A1	1	58	samtal samtalet samtalen samtalets
+31	7	lektion/nn	A1	1	36	lektioner lektion lektionerna lektionen
+31	7	nyhet/nn	A2	1	126	nyheter nyheten nyhet nyheterna
+31	7	ekonomisk/av	A1	1	66	ekonomiska ekonomisk ekonomiskt ekonomiske
+31	7	lösa/vb	A1	0	60	lösa löser lösas lösta
 31	7	billig/av	A1	1	33	billigare billigt billig billiga
+31	7	kontrollera/vb	A1	0	42	kontrollera kontrollerar kontrollerat kontrollerade
 31	7	fånge/nn	A2	0	88	fångar fångarna fånge fångarnas
-31	7	rast/nn	A1	0	17	rast rasterna rasten raster
-31	7	räkning/nn	A1	1	38	räkningar räkningen räkning räkningarna
-31	7	centerparti/nn	A2	0	99	centerpartiet centerpartiets centerpartier
+32	7	räkning/nn	A1	1	38	räkningar räkningen räkning räkningarna
 32	7	lära/vb	A2	1	44	lära lärt lärde lär
 32	7	doktor/nn	A2	1	55	doktorn doktor doktorns doktorerna
 32	7	förklara/vb	A2	1	44	förklara förklarade förklarar förklarat
-32	7	värd/av	A2	1	53	värda värd värt
+32	7	värd/av	A2	1	55	värda värd värt
 32	7	rik/av	A2	1	48	rika rik rikaste rikare
 32	7	klassrum/nn	A1	1	12	klassrummet klassrum klassrummen
-32	7	adress/nn	A1	1	14	adress adressen adresser adresserna
-32	7	telefonnummer/nn	A1	1	14	telefonnummer telefonnumret telefonnumren
+32	7	adress/nn	A1	1	13	adress adressen adresser adresserna
+32	7	telefonnummer/nn	A1	1	13	telefonnummer telefonnumret telefonnumren
 32	7	prov/nn	A2	1	39	prov provet prover proven
 32	7	lån/nn	A2	1	33	lån lånet lånen lånets
 32	7	skuld/nn	A2	1	52	skulder skuld skulden skulderna
-32	7	rapport/nn	A2	1	43	rapport rapporten rapporter rapporterna
+32	7	rast/nn	A1	0	17	rast rasterna rasten raster
+32	7	centerparti/nn	A2	0	99	centerpartiet centerpartiets centerpartier
 32	7	liberal/nn	A2	0	113	liberalerna liberalernas liberalen liberaler
-32	7	minska/vb	A2	0	72	minska minskat minskar minskade
+32	7	minska/vb	A2	0	70	minska minskat minskar minskade
 32	7	kristdemokrat/nn	A2	0	94	kristdemokraterna kristdemokraternas kristdemokrater kristdemokrat
 32	7	en/nl	A1	0	14	en ett
 32	7	kort/nn	A1	0	26	kortet kort korten
 32	7	använda/vb	A1	0	167	använda använder användas använde
-32	7	pensionär/nn	A1	0	26	pensionärer pensionärerna pensionär pensionären
+32	7	skåp/nn	A1	0	16	skåpet skåp skåpen
 32	7	ställa/vb	A2	0	66	ställde ställer ställa ställt
-32	7	skåp/nn	A1	0	15	skåpet skåp skåpen
+32	7	pensionär/nn	A1	0	25	pensionärer pensionärerna pensionär pensionären
+32	7	dansk/av	A1	0	34	danska dansk danske danskt
+32	7	hemlig/av	A2	0	60	hemliga hemligt hemlig hemligaste
 32	7	regel/nn	A2	0	366	reglerna regler regeln regel
 32	7	bryta/vb	A1	0	31	bryter bröt brutit bryta
 32	7	tas/vb	A1	0	42	tas tagits togs
-32	7	kö/nn	A1	0	35	köerna köer kö kön
-32	7	invandrare/nn	A2	0	62	invandrare invandrarna invandraren invandrarnas
-32	7	bygga/vb	A2	0	56	bygga bygger byggt byggas
-32	7	rest/nn	A2	0	59	resten rester resterna
+33	7	rapport/nn	A2	1	43	rapport rapporten rapporter rapporterna
 33	7	bonde/nn	A2	1	45	bönder bönderna bonden bonde
 33	7	euro/nn	A1	1	23	euro euron
 33	7	information/nn	A2	1	36	information informationen informationer
-33	7	uppgift/nn	A2	1	34	uppgifter uppgift uppgifterna uppgiften
 33	7	mobil/nn	A2	1	46	mobilen mobiler mobil mobilerna
+33	7	uppgift/nn	A2	1	32	uppgifter uppgift uppgifterna uppgiften
+33	7	gratis/x	A2	1	41	gratis
 33	7	kontakt/nn	A2	1	28	kontakt kontakten kontakter kontakterna
-33	7	gratis/x	A2	1	39	gratis
 33	7	öva/vb	A1	1	13	öva övade övar övat
-33	7	pension/nn	A2	1	32	pension pensioner pensionerna pensionen
 33	7	meddelande/nn	A2	1	27	meddelande meddelanden meddelandet meddelandena
-33	7	läxa/nn	A2	1	18	läxor läxorna läxa läxan
+33	7	pension/nn	A2	1	31	pension pensioner pensionerna pensionen
 33	7	mejl/nn	A1	1	13	mejl mejlet mejlen
-33	7	tuff/av	A2	0	61	tuff tufft tuffare tuffa
+33	7	kö/nn	A1	0	35	köerna köer kö kön
+33	7	invandrare/nn	A2	0	62	invandrare invandrarna invandraren invandrarnas
+33	7	bygga/vb	A2	0	56	bygga bygger byggt byggas
+33	7	tuff/av	A2	0	60	tuff tufft tuffare tuffa
 33	7	sänka/vb	A2	0	78	sänka sänkt sänkte sänker
 33	7	femtio/nl	A1	0	19	femtio
+33	7	rest/nn	A2	0	58	resten rester resterna
 33	7	sköta/vb	A2	0	53	sköter sköta skött skötte
+33	7	dans/nn	A1	0	33	dans dansen danser danserna
 33	7	kalla/vb	A2	0	55	kallas kallar kallade kallades
 33	7	överallt/x	A2	0	38	överallt
-33	7	lämna/vb	A2	0	352	lämna lämnade lämnat lämnar
+33	7	kamp/nn	A1	0	31	kamp kampen kamperna
+33	7	lämna/vb	A2	0	353	lämna lämnade lämnat lämnar
 33	7	ljud/nn	A2	0	40	ljud ljudet ljuden
 33	7	topp/nn	A1	0	28	toppen topp topparna toppar
 33	7	intresse/nn	A1	0	22	intresse intresset intressen
-33	7	älg/nn	A1	0	26	älgar älg älgen älgarna
-33	7	område/nn	A2	0	350	området områden område områdena
-33	7	palestinier/nn	A2	0	71	palestinier palestinierna palestiniernas palestiniers
-33	7	kamp/nn	A1	0	30	kamp kampen kamperna
-33	7	tips/nn	A1	0	37	tips tipsen tipset
-33	7	hand/nn	A2	0	242	hand handen händerna händer
-34	7	första/x	A1	0	386	första
+34	7	första/x	A1	0	387	första
 34	7	tredje/x	A1	0	144	tredje
-34	7	andra/x	A1	0	58	andra
 34	7	ämne/nn	A2	1	26	ämnen ämnet ämne ämnena
+34	7	andra/x	A1	0	55	andra
+34	7	läxa/nn	A2	1	17	läxor läxorna läxa läxan
 34	7	gratis/av	A2	1	19	gratis
-34	7	butik/nn	A2	1	30	butiker butikerna butiken butik
+34	7	butik/nn	A2	1	31	butiker butikerna butiken butik
 34	7	importera/vb	A1	1	4	importerar importeras
-34	7	kunskap/nn	A2	1	8	kunskap kunskaper kunskaperna kunskapen
+34	7	kunskap/nn	A2	1	9	kunskap kunskaper kunskaperna kunskapen
 34	7	affärsman/nn	A1	1	9	affärsman affärsmannen affärsmän affärsmännen
 34	7	kock/nn	A1	1	13	kock kockar kocken kockarna
 34	7	stava/vb	A1	1	5	stavar stava stavade stavas
 34	7	professor/nn	A2	1	17	professor professorn professorer professorns
 34	7	marknad/nn	A1	1	7	marknaden marknad marknader marknaderna
 34	7	rea/nn	A1	1	11	rea rean reor
-34	7	ordförande/nn	A2	1	15	ordförande ordföranden ordförandens
 34	7	rad/nn	A1	0	45	rad raden rader raderna
-34	7	förmiddag/nn	A1	0	22	förmiddagen förmiddag förmiddags förmiddagarna
-34	7	betyg/nn	A2	0	63	betyg betygen betyget
+34	7	vända/vb	A2	0	36	vände vänder vända vänt
+34	7	betyg/nn	A2	0	62	betyg betygen betyget
+34	7	område/nn	A2	0	352	området områden område områdena
+34	7	palestinier/nn	A2	0	71	palestinier palestinierna palestiniernas palestiniers
+34	7	älg/nn	A1	0	28	älgar älg älgen älgarna
 34	7	missa/vb	A2	0	57	missade missar missa missat
-34	7	dans/nn	A1	0	33	dans dansen danser danserna
+34	7	tips/nn	A1	0	37	tips tipsen tipset
+34	7	hand/nn	A2	0	243	hand handen händerna händer
 34	7	våldsam/av	A2	0	58	våldsamma våldsamt våldsam våldsammare
-34	7	synas/vb	A2	0	46	syntes syns synas synts
-34	7	framme/x	A2	0	42	framme
-34	7	bostad/nn	A2	0	57	bostäder bostad bostaden bostäderna
-34	7	bit/nn	A1	0	19	bit bitar biten bitarna
-34	7	skolgård/nn	A1	0	12	skolgården skolgårdarna skolgårdar skolgård
-34	7	skynda/vb	A2	0	38	skyndade skynda skyndar skyndande
-34	7	medicin/nn	A1	0	128	mediciner medicin medicinen medicinerna
+34	7	framme/x	A2	0	43	framme
+34	7	synas/vb	A2	0	45	syntes syns synas synts
+34	7	ramla/vb	A2	0	39	ramlade ramla ramlar ramlat
+35	7	ordförande/nn	A2	1	15	ordförande ordföranden ordförandens
 35	7	kvitto/nn	A1	1	6	kvitto kvitton kvittot
 35	7	examen/nn	A1	1	4	examen
 35	7	vykort/nn	A1	1	4	vykort vykortet
@@ -960,111 +961,110 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 35	7	uttala/vb	A1	1	3	uttalar uttalade uttala uttalas
 35	7	ringa/av	A1	1	2	ringa
 35	7	diskussion/nn	A2	1	6	diskussioner diskussionen diskussion diskussionerna
-35	7	nobelpris/nn	A1	0	37	nobelpriset nobelpris nobelprisen nobelpriserna
 35	7	video/nn	A2	1	10	video videon videor videorna
 35	7	kreditkort/nn	A1	1	2	kreditkort kreditkortet
+35	7	bostad/nn	A2	0	57	bostäder bostad bostaden bostäderna
+35	7	bit/nn	A1	0	19	bit bitar biten bitarna
+35	7	apotek/nn	A1	0	20	apotek apoteket apoteken apotekens
+35	7	skolgård/nn	A1	0	12	skolgården skolgårdarna skolgårdar skolgård
+35	7	skynda/vb	A2	0	39	skyndade skynda skyndar skyndande
+35	7	plocka/vb	A2	0	30	plocka plockade plockar plockat
+35	7	medicin/nn	A1	0	128	mediciner medicin medicinen medicinerna
+35	7	nobelpris/nn	A1	0	37	nobelpriset nobelpris nobelprisen nobelpriserna
 35	7	jaså/x	A1	0	28	jaså
-35	7	politisk/av	A2	0	55	politiska politisk politiskt
 35	7	åklagare/nn	A2	0	52	åklagaren åklagare åklagarna åklagarens
 35	7	demokrat/nn	A1	0	38	demokraterna demokraternas demokrater demokrat
 35	7	gissa/vb	A1	0	21	gissa gissar gissat gissade
 35	7	hemifrån/x	A1	0	29	hemifrån
+35	7	politisk/av	A2	0	54	politiska politisk politiskt
 35	7	eftersom/x	A1	0	22	eftersom
-35	7	ramla/vb	A2	0	38	ramlade ramla ramlar ramlat
 35	7	besök/nn	A1	0	31	besök besöket besöken
-35	7	start/nn	A2	0	64	start starten start- starter
-35	7	extra/av	A2	0	52	extra
-35	7	liga/nn	A1	0	33	ligan liga ligor ligorna
-35	7	galen/av	A2	0	58	galen galna galet
-35	7	konstnär/nn	A1	0	29	konstnären konstnärer konstnär konstnärerna
-35	7	varg/nn	A2	0	35	vargar vargen varg vargarna
-35	7	samtidig/av	A2	0	55	samtidigt
-36	8	passa/vb	A1	1	106	passar passade passa passat
-36	8	kläder/nn	A1	1	101	kläder kläderna
+36	8	passa/vb	A1	1	104	passar passade passa passat
+36	8	kläder/nn	A1	1	100	kläder kläderna
 36	8	byta/vb	A1	1	67	byta bytte byter bytt
 36	8	ren/av	A1	1	53	rent ren rena renare
 36	8	snygg/av	A1	1	37	snyggt snygg snygga snyggaste
 36	8	tröja/nn	A1	1	23	tröja tröjan tröjor tröjorna
-36	8	bära/vb	A1	1	35	bar bär bära bars
+36	8	bära/vb	A1	1	36	bar bär bära bars
 36	8	sko/nn	A1	1	22	skor skorna skon sko
-36	8	smutsig/av	A1	1	21	smutsigt smutsiga smutsig smutsigare
+36	8	smutsig/av	A1	1	22	smutsigt smutsiga smutsig smutsigare
 36	8	färg/nn	A2	1	26	färg färger färgen färgerna
 36	8	maskin/nn	A1	1	16	maskiner maskin maskinen maskinerna
-36	8	knapp/av	A2	1	43	knappt knappast knapp knappa
-36	8	direkt/av	A2	0	31	direkt direkta
-36	8	plocka/vb	A2	0	30	plocka plockade plockar plockat
-36	8	slippa/vb	A2	0	35	slippa slipper slapp sluppit
+36	8	knapp/av	A2	1	45	knappt knappast knapp knappa
+36	8	direkt/av	A2	0	32	direkt direkta
+36	8	start/nn	A2	0	64	start starten start- starter
+36	8	liga/nn	A1	0	34	ligan liga ligor ligorna
+36	8	extra/av	A2	0	52	extra
+36	8	galen/av	A2	0	58	galen galna galet
+36	8	konstnär/nn	A1	0	29	konstnären konstnärer konstnär konstnärerna
+36	8	varg/nn	A2	0	35	vargar vargen varg vargarna
 36	8	genast/x	A2	0	67	genast
-36	8	syn/nn	A1	0	23	syn synen syner synerna
+36	8	samtidig/av	A2	0	55	samtidigt
+36	8	slippa/vb	A2	0	35	slippa slipper slapp sluppit
 36	8	stilla/x	A2	0	51	stilla
-36	8	sällan/x	A1	0	28	sällan
-36	8	tjej/nn	A1	0	93	tjejerna tjejer tjej tjejen
+36	8	syn/nn	A1	0	22	syn synen syner synerna
 36	8	skaffa/vb	A2	0	44	skaffa skaffat skaffar skaffade
 36	8	tillstånd/nn	A2	0	59	tillstånd tillståndet tillstånden
+36	8	tjej/nn	A1	0	93	tjejerna tjejer tjej tjejen
 36	8	läger/nn	A2	0	70	läger lägret lägren
-36	8	recept/nn	A1	0	16	recept receptet recepten
-36	8	höja/vb	A2	0	54	höja höjde höjer höjt
-36	8	istället/x	A2	0	42	istället
-36	8	utländsk/av	A1	0	20	utländska utländsk utländskt utländske
-36	8	tillhöra/vb	A2	0	56	tillhör tillhörde tillhöra tillhört
-37	8	konst/nn	A2	1	36	konst konsten konster konstens
+37	8	spegel/nn	A1	1	14	spegeln spegel speglarna speglar
+37	8	grå/av	A2	1	23	grå grått gråa gråare
 37	8	jacka/nn	A1	1	8	jacka jackan jackor jackorna
 37	8	skjorta/nn	A1	1	11	skjortan skjorta skjortor
-37	8	grå/av	A2	1	22	grå grått gråa gråare
+37	8	konst/nn	A2	1	35	konst konsten konster konstens
 37	8	mjuk/av	A1	1	12	mjuka mjuk mjukt mjukare
 37	8	kudde/nn	A1	1	12	kudden kudde kuddar kuddarna
 37	8	mössa/nn	A1	1	13	mössan mössa mössor mössorna
 37	8	klänning/nn	A1	1	11	klänningen klänning klänningar klänningens
-37	8	hatt/nn	A1	1	12	hatt hatten hattarna hattar
-37	8	brun/av	A1	1	7	bruna brunt brun
 37	8	prova/vb	A2	1	17	prova provade provat provar
-37	8	banan/nn	A1	1	6	bananer bananen bananerna banan
+37	8	brun/av	A1	1	7	bruna brunt brun
+37	8	hatt/nn	A1	1	11	hatt hatten hattarna hattar
 37	8	farbror/nn	A1	0	19	farbror farbrorn farbröder farbrodern
+37	8	recept/nn	A1	0	16	recept receptet recepten
+37	8	tillhöra/vb	A2	0	57	tillhör tillhörde tillhöra tillhört
+37	8	sällan/x	A1	0	27	sällan
+37	8	utländsk/av	A1	0	20	utländska utländsk utländskt utländske
+37	8	höja/vb	A2	0	53	höja höjde höjer höjt
+37	8	istället/x	A2	0	42	istället
 37	8	död/av	A2	0	313	död döda döde dött
 37	8	tända/vb	A1	0	29	tände tänt tänder tända
 37	8	smal/av	A1	0	16	smal smala smalare smalt
+37	8	tant/nn	A1	0	15	tant tanten tanterna tanter
 37	8	system/nn	A1	0	18	systemet system systemen
 37	8	försiktig/av	A2	0	43	försiktigt försiktig försiktiga försiktigare
 37	8	sexa/nn	A1	0	27	sexa sexan sexor
-37	8	bokhylla/nn	A1	0	12	bokhyllan bokhylla bokhyllor bokhyllorna
-37	8	internationell/av	A1	0	16	internationella internationell internationellt
-37	8	lastbil/nn	A2	0	61	lastbilar lastbil lastbilen lastbilarna
-37	8	annars/x	A2	0	40	annars
 37	8	huvud/nn	A2	0	195	huvudet huvud huvuden huvudena
-37	8	hållas/vb	A1	0	28	hållas hölls hålls hållits
-37	8	gymnasium/nn	A2	0	51	gymnasiet gymnasium gymnasier gymnasierna
-37	8	nyfiken/av	A2	0	39	nyfiken nyfiket nyfikna
-37	8	idrott/nn	A1	0	28	idrott idrotten idrotter idrottens
+37	8	bokhylla/nn	A1	0	12	bokhyllan bokhylla bokhyllor bokhyllorna
 38	8	böra/vb	A2	0	209	borde bör
+38	8	banan/nn	A1	1	7	bananer bananen bananerna banan
+38	8	byxa/nn	A1	1	8	byxorna byxor byxan
 38	8	flagga/nn	A2	1	26	flagga flaggan flaggor flaggorna
 38	8	ring/nn	A2	1	15	ringen ring ringar ringarna
 38	8	låda/nn	A2	1	23	lådan låda lådor lådorna
-38	8	klä/vb	A1	1	8	klä klädd klädde klär
-38	8	byxa/nn	A1	1	7	byxorna byxor byxan
-38	8	kopp/nn	A1	1	6	kopp koppar koppen kopparna
+38	8	klä/vb	A1	1	7	klä klädd klädde klär
 38	8	rycka/vb	A1	0	35	ryckte rycker rycka rycks
-38	8	axel/nn	A2	0	137	axlarna axeln axel axlar
-38	8	tomat/nn	A1	1	6	tomater tomat tomaterna
+38	8	axel/nn	A2	0	138	axlarna axeln axel axlar
 38	8	blond/av	A1	1	5	blonda blond blont blonde
 38	8	strumpa/nn	A1	1	4	strumpor strumpan strumporna strumpa
+38	8	tomat/nn	A1	1	5	tomater tomat tomaterna
 38	8	sy/vb	A1	1	10	sy sydde syr sytt
 38	8	stryka/vb	A2	1	10	strök stryker stryka strykas
 38	8	ros/nn	A1	1	5	rosor rosorna ros rosen
 38	8	tyckas/vb	A1	0	54	tycktes tycks tyckas tyckts
 38	8	undersöka/vb	A2	0	494	undersöka undersöker undersökt undersökte
-38	8	fart/nn	A1	0	28	fart farten
+38	8	fart/nn	A1	0	27	fart farten
 38	8	cigarrett/nn	A1	0	41	cigarrett cigarretten cigarretter cigarretterna
+38	8	lastbil/nn	A2	0	80	lastbilar lastbil lastbilen lastbilarna
+38	8	idrott/nn	A1	0	34	idrott idrotten idrotter idrottens
 38	8	västra/av	A1	0	44	västra
 38	8	trafik/nn	A2	0	70	trafiken trafik
 38	8	mil/nn	A1	0	37	mil mils
 38	8	föda/vb	A1	0	32	föddes född föds födde
-38	8	torg/nn	A1	0	27	torget torg torgen
-38	8	efteråt/x	A2	0	51	efteråt
-38	8	knappt/x	A2	0	19	knappt
 38	8	förbi/x	A2	0	54	förbi
-38	8	exakt/av	A2	0	64	exakt exakta
-39	8	slips/nn	A1	1	9	slips slipsen slipsar
+38	8	efteråt/x	A2	0	52	efteråt
+38	8	torg/nn	A1	0	27	torget torg torgen
 39	8	rund/av	A2	1	13	runt runda rund
+39	8	slips/nn	A1	1	9	slips slipsen slipsar
 39	8	trasig/av	A2	1	19	trasiga trasig trasigt trasigare
 39	8	tallrik/nn	A1	1	12	tallrik tallrikar tallrikarna tallriken
 39	8	naken/av	A2	1	17	naken nakna naket
@@ -1075,110 +1075,109 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 39	8	korg/nn	A2	1	8	korgen korg korgar korgarna
 39	8	handske/nn	A1	1	8	handskar handskarna handsken handske
 39	8	filt/nn	A2	1	11	filten filt filtar filtarna
+39	8	knappt/x	A2	0	20	knappt
+39	8	gymnasium/nn	A2	0	58	gymnasiet gymnasium gymnasier gymnasierna
+39	8	exakt/av	A2	0	64	exakt exakta
 39	8	dröja/vb	A2	0	59	dröjde dröjer dröja dröjande
 39	8	dra/vb	A2	0	40	drog drar dra dragit
 39	8	hund/nn	A1	0	112	hunden hund hundar hundarna
+39	8	lysa/vb	A2	0	37	lyste lyser lysande lysa
 39	8	filma/vb	A1	0	32	filmade filmat filmar filma
 39	8	släcka/vb	A2	0	53	släcka släckt släckte släckta
-39	8	lysa/vb	A2	0	36	lyste lyser lysande lysa
 39	8	betydelse/nn	A1	0	29	betydelse betydelsen
+39	8	annars/x	A2	0	41	annars
 39	8	viska/vb	A1	0	22	viskade viska viskar viskande
+39	8	uppe/x	A2	0	38	uppe
 39	8	klippa/vb	A1	0	18	klippte klippa klipper klippt
-39	8	skrämma/vb	A2	0	46	skrämma skrämde skrämmer skrämmande
 39	8	miljö/nn	A2	0	51	miljön miljö miljöns miljöer
-39	8	väder/nn	A1	0	129	vädret väder vädrets väders
-39	8	anfall/nn	A2	0	50	anfall anfallet anfallen anfallets
-39	8	presentera/vb	A1	0	21	presenterade presentera presenterades presenterar
-39	8	tydlig/av	A2	0	59	tydligt tydligare tydlig tydliga
-39	8	tv-serie/nn	A2	0	54	tv-serien tv-serie tv-serier
+39	8	skrämma/vb	A2	0	46	skrämma skrämde skrämmer skrämmande
 40	8	dit/x	A2	0	214	dit
 40	8	rosa/av	A2	1	12	rosa
 40	8	armbandsur/nn	A2	1	12	armbandsur armbandsuret armbandsuren
-40	8	handduk/nn	A2	1	7	handduk handduken handdukar handdukarna
+40	8	handduk/nn	A2	1	8	handduk handduken handdukar handdukarna
 40	8	burk/nn	A2	1	7	burken burkar burk burkarna
 40	8	knapp/nn	A2	1	6	knappen knappar knapparna knapp
 40	8	hylla/nn	A2	1	7	hyllan hyllorna hylla hyllor
 40	8	skärm/nn	A2	1	11	skärmar skärmarna skärmen skärm
 40	8	storlek/nn	A2	1	5	storlek storlekar storleken
 40	8	tvätt/nn	A2	1	5	tvätten tvätt
-40	8	uppe/x	A2	0	38	uppe
+40	8	väder/nn	A1	0	129	vädret väder vädrets väders
+40	8	tydlig/av	A2	0	60	tydligt tydligare tydlig tydliga
+40	8	internationell/av	A1	0	16	internationella internationell internationellt
+40	8	nyfiken/av	A2	0	41	nyfiken nyfiket nyfikna
+40	8	anfall/nn	A2	0	50	anfall anfallet anfallen anfallets
 40	8	femte/x	A2	0	62	femte
+40	8	tv-serie/nn	A2	0	54	tv-serien tv-serie tv-serier
 40	8	tappa/vb	A2	0	42	tappade tappat tappar tappa
 40	8	leksak/nn	A2	1	9	leksaker leksak leksakerna leksaken
-40	8	tant/nn	A1	0	15	tant tanten tanterna tanter
+40	8	hållas/vb	A1	0	28	hållas hölls hålls hållits
 40	8	gåva/nn	A2	1	9	gåva gåvor gåvan
 40	8	bry/vb	A2	0	40	bryr brydde bry brytt
 40	8	folkparti/nn	A2	0	50	folkpartiet folkpartiets
 40	8	gård/nn	A2	0	46	gården gård gårdar gårdarna
+40	8	åh/x	A1	0	19	åh
 40	8	dataspel/nn	A1	0	16	dataspel dataspelet
 40	8	psykolog/nn	A1	0	25	psykolog psykologer psykologen psykologerna
 40	8	annorlunda/x	A2	0	56	annorlunda
-40	8	snabb/av	A2	0	218	snabbt snabbare snabbast snabba
-40	8	bestämd/av	A1	0	14	bestämt bestämd bestämda
-40	8	trycka/vb	A2	0	39	tryckte trycker tryckt trycka
-40	8	någonstans/x	A2	0	50	någonstans
-40	8	hål/nn	A1	0	24	hål hålet hålen hålets
-40	8	sakta/x	A2	0	34	sakta saktare
 41	9	mer/x	A1	0	928	mer
-41	9	kaffe/nn	A1	1	77	kaffe kaffet
-41	9	lunch/nn	A1	1	62	lunch lunchen luncher luncherna
-41	9	laga/vb	A1	1	75	laga lagade lagar lagat
-41	9	middag/nn	A1	1	57	middag middagen middagar middagarna
+41	9	lunch/nn	A1	1	63	lunch lunchen luncher luncherna
+41	9	laga/vb	A1	1	74	laga lagade lagar lagat
+41	9	middag/nn	A1	1	59	middag middagen middagar middagarna
 41	9	fisk/nn	A1	1	49	fisk fiskar fisken fiskarna
-41	9	frukost/nn	A1	1	37	frukost frukosten
-41	9	hungrig/av	A1	1	52	hungrig hungriga hungrige
-41	9	söt/av	A1	1	38	söt söta sött sötare
-41	9	mjölk/nn	A1	1	36	mjölk mjölken
+41	9	söt/av	A1	1	39	söt söta sött sötare
 41	9	äpple/nn	A1	1	29	äpplen äpple äpplet äpplena
 41	9	kött/nn	A1	1	56	kött köttet kött- köttets
+41	9	baka/vb	A1	1	22	bakar baka bakade bakat
 41	9	öl/nn	A1	1	29	öl ölet ölen
+41	9	vin/nn	A1	1	26	vin vinet viner viners
+41	9	ägg/nn	A1	1	24	ägg äggen ägget
+41	9	glass/nn	A1	1	22	glass glassen glassar glassarna
 41	9	vid/av	A1	0	155	vidare vitt vid vida
-41	9	allra/x	A2	0	117	allra
-41	9	vin/nn	A1	1	27	vin vinet viner viners
+41	9	allra/x	A2	0	116	allra
 41	9	sist/x	A2	0	75	sist
-41	9	ond/av	A2	0	366	ont värre värsta värst
-41	9	baka/vb	A1	1	13	bakar baka bakade bakat
-41	9	bröd/nn	A1	1	30	bröd brödet brödets
+41	9	ond/av	A2	0	364	ont värre värsta värst
+41	9	snabb/av	A2	0	309	snabbt snabbare snabbast snabba
 41	9	vidare/x	A1	0	12	vidare
 41	9	svag/av	A1	0	38	svagt svag svaga svagare
-41	9	glass/nn	A1	1	22	glass glassen glassar glassarna
 41	9	alkohol/nn	A2	0	56	alkohol alkoholen
 41	9	kärnkraft/nn	A2	0	67	kärnkraft kärnkraften
 41	9	plast/nn	A1	0	43	plast plasten
 41	9	forskning/nn	A1	0	33	forskning forskningen forskningar
-41	9	ägg/nn	A1	1	24	ägg äggen ägget
-42	9	te/nn	A1	1	17	te teet teer teets
+41	9	försvar/nn	A2	0	77	försvaret försvar försvarets
+41	9	stark/av	A1	0	125	stark starka starkare starkt
+41	9	tillåta/vb	A1	0	22	tillåtet tillåter tillåta tillät
+41	9	dubbel/av	A2	0	68	dubbelt dubbel dubbla
 42	9	potatis/nn	A1	1	15	potatis potatisen potatisar potatisarna
-42	9	smaka/vb	A2	1	37	smakar smakade smaka smakat
+42	9	smaka/vb	A2	1	38	smakar smakade smaka smakat
 42	9	godis/nn	A2	1	32	godis godiset godisarna
 42	9	frukt/nn	A1	1	19	frukt frukten frukterna frukter
 42	9	grönsak/nn	A1	1	31	grönsaker grönsak grönsakerna
 42	9	kaka/nn	A1	1	10	kakor kaka kakorna kakan
 42	9	duka/vb	A1	1	13	dukade duka dukar dukat
-42	9	nyttig/av	A2	1	25	nyttigt nyttig nyttiga nyttigare
 42	9	törstig/av	A1	1	12	törstig törstiga törstigt
 42	9	tårta/nn	A2	1	15	tårta tårtan tårtor tårtorna
+42	9	nyttig/av	A2	1	24	nyttigt nyttig nyttiga nyttigare
 42	9	korv/nn	A1	1	14	korv korven korvar korvarna
-42	9	försvar/nn	A2	0	77	försvaret försvar försvarets
-42	9	stark/av	A1	0	126	stark starka starkare starkt
-42	9	dubbel/av	A2	0	68	dubbelt dubbel dubbla
+42	9	smör/nn	A1	1	9	smör smöret
 42	9	östra/av	A2	0	68	östra
 42	9	säsong/nn	A2	0	71	säsongen säsong säsongens säsonger
+42	9	dyka/vb	A1	0	13	dök dyker dyka dykt
 42	9	behålla/vb	A2	0	43	behålla behåller behöll behåll
-42	9	tillåta/vb	A1	0	20	tillåtet tillåter tillåta tillät
-42	9	skiva/nn	A2	0	69	skiva skivan skivor skivorna
+42	9	skiva/nn	A2	0	68	skiva skivan skivor skivorna
+42	9	trycka/vb	A2	0	42	tryckte trycker tryckt trycka
 42	9	träning/nn	A2	0	37	träning träningen träningar träningarna
-42	9	skydda/vb	A2	0	65	skydda skyddar skyddade skyddas
-42	9	dyka/vb	A1	0	12	dök dyker dyka dykt
+42	9	någonstans/x	A2	0	53	någonstans
+42	9	skydda/vb	A2	0	64	skydda skyddar skyddade skyddas
 42	9	unge/nn	A2	0	39	ungarna ungar unge ungen
 42	9	häst/nn	A2	0	132	hästen häst hästarna hästar
+42	9	sakta/x	A2	0	38	sakta saktare
 42	9	trettio/nl	A1	0	20	trettio
 42	9	gas/nn	A2	0	58	gas gasen gaser gaserna
 42	9	ägare/nn	A2	0	56	ägare ägarna ägaren ägarnas
-43	9	smör/nn	A1	1	9	smör smöret
-43	9	bitter/av	A1	1	19	bittert bitter bittra bittrare
+42	9	mitt/nn	A2	0	62	mitten mitt mittens
 43	9	socker/nn	A2	1	18	socker sockret
 43	9	morot/nn	A1	1	5	morötter morot morötterna moroten
+43	9	bitter/av	A1	1	19	bittert bitter bittra bittrare
 43	9	lukt/nn	A2	1	27	lukten lukt lukter
 43	9	smörgås/nn	A1	1	10	smörgås smörgåsar smörgåsen smörgåsarna
 43	9	ost/nn	A1	1	8	ost osten ostar
@@ -1187,9 +1186,8 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 43	9	ris/nn	A1	1	10	ris riset
 43	9	smak/nn	A2	1	21	smak smaken smaker smakerna
 43	9	sallad/nn	A1	1	3	sallad salladen sallader
-43	9	åh/x	A1	0	20	åh
-43	9	mitt/nn	A2	0	62	mitten mitt mittens
-43	9	kung/nn	A1	0	125	kungen kung kungens kungar
+43	9	päron/nn	A1	1	5	päron päronet
+43	9	kung/nn	A1	0	124	kungen kung kungens kungar
 43	9	duktig/av	A2	0	35	duktig duktiga duktigt duktigare
 43	9	slänga/vb	A2	0	42	slängde slänger slänga slängs
 43	9	cigarett/nn	A1	0	21	cigaretter cigarett cigaretten
@@ -1197,13 +1195,14 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 43	9	sval/av	A1	0	18	svalt sval svala svalare
 43	9	slag/nn	A2	0	39	slags slag slaget slagen
 43	9	uttryck/nn	A1	0	14	uttryck uttrycket uttrycken
+43	9	hål/nn	A1	0	25	hål hålet hålen hålets
+43	9	bestämd/av	A1	0	14	bestämt bestämd bestämda
 43	9	låsa/vb	A2	0	45	låst låste låser låsta
 43	9	flykting/nn	A2	0	328	flyktingar flyktingarna flykting flyktingen
 43	9	arbetare/nn	A2	0	64	arbetare arbetarna arbetarnas arbetares
 43	9	ränta/nn	A2	0	67	räntan ränta räntorna räntor
 43	9	folkomröstning/nn	A2	0	63	folkomröstning folkomröstningen folkomröstningar folkomröstningarna
-43	9	vara/nn	A2	0	43	varor vara varorna varan
-44	9	päron/nn	A1	1	5	päron päronet
+43	9	fira/vb	A1	0	148	fira firar firade firas
 44	9	färsk/av	A1	1	3	färsk färska färskt
 44	9	pizza/nn	A2	1	11	pizza pizzan pizzor
 44	9	ugn/nn	A2	1	7	ugnen ugn ugnar ugnarna
@@ -1212,12 +1211,13 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 44	9	jordgubbe/nn	A2	1	15	jordgubbar jordgubbarna jordgubben
 44	9	efterrätt/nn	A1	1	5	efterrätt efterrätten
 44	9	mätt/av	A2	1	5	mätt mätta mättare
+44	9	midsommar/nn	A1	0	31	midsommar midsommaren
 44	9	sked/nn	A1	1	3	sked skeden skedar skedarna
 44	9	meny/nn	A1	1	3	menyn meny
-44	9	midsommar/nn	A1	0	25	midsommar midsommaren
-44	9	fira/vb	A1	0	153	fira firar firade firas
-44	9	förrän/x	A2	0	38	förrän
+44	9	förrän/x	A2	0	39	förrän
 44	9	ända/x	A2	0	39	ända
+44	9	vara/nn	A2	0	43	varor vara varorna varan
+44	9	presentera/vb	A1	0	21	presenterade presentera presenterades presenterar
 44	9	sjua/nn	A1	0	20	sjua sjuan sjuans sjuor
 44	9	farlig/av	A2	0	254	farligt farliga farlig farligaste
 44	9	arbetsplats/nn	A1	0	22	arbetsplatser arbetsplats arbetsplatsen arbetsplatserna
@@ -1231,93 +1231,95 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 44	9	förskola/nn	A2	0	54	förskolor förskolan förskola förskolorna
 44	9	bär/nn	A1	0	17	bär bären
 44	9	legitimation/nn	A1	0	14	legitimation legitimationen legitimationer
-45	9	fyrtio/nl	A1	0	19	fyrtio
 45	9	lur/nn	A2	0	46	luren lurarna lur
-45	9	arbetslöshet/nn	A2	0	49	arbetslösheten arbetslöshet
+45	9	fyrtio/nl	A1	0	19	fyrtio
 45	9	ro/vb	A1	0	11	ro rodde ror rott
 45	9	fängelse/nn	A2	0	281	fängelse fängelset fängelser fängelserna
 45	9	djur/nn	A1	0	97	djur djuren djuret djurens
 45	9	vegetarian/nn	A2	1	5	vegetarianer vegetarian
 45	9	våt/av	A1	0	15	våta våt vått våtare
+45	9	arbetslöshet/nn	A2	0	49	arbetslösheten arbetslöshet
+45	9	politik/nn	A2	0	302	politik politiken politikens
+45	9	annons/nn	A1	0	20	annonser annons annonsen annonserna
 45	9	aning/nn	A2	0	29	aning aningen aningar
 45	9	macka/nn	A1	1	5	mackan macka mackor mackorna
+45	9	pigg/av	A1	0	19	pigg piggare pigga piggast
 45	9	gym/nn	A1	0	20	gym gymet
 45	9	arton/nl	A1	0	18	arton
 45	9	snacka/vb	A2	0	34	snacka snackar snackade snackat
+45	9	frisk/av	A1	0	109	frisk friska friskare friskt
 45	9	rymma/vb	A2	0	49	rymde rymma rymt rymmer
 45	9	par/nn	A1	0	110	par paret parets paren
-45	9	politik/nn	A2	0	290	politik politiken politikens
-45	9	annons/nn	A1	0	20	annonser annons annonsen annonserna
 45	9	dagis/nn	A1	0	20	dagis dagiset dagisen dagisets
 45	9	läsk/nn	A1	0	17	läsk läsken
 45	9	fjäll/nn	A1	0	30	fjällen fjäll fjället
 45	9	motorcykel/nn	A2	0	25	motorcykel motorcyklar motorcykeln motorcyklarna
-45	9	frisk/av	A1	0	108	frisk friska friskare friskt
-45	9	pigg/av	A1	0	20	pigg piggare pigga piggast
 45	9	spis/nn	A1	0	20	spisen spis spisar spisens
 45	9	falla/vb	A1	0	19	föll falla fallit faller
-45	9	fred/nn	A1	0	134	fred freden freds fredens
-45	9	skapa/vb	A2	0	50	skapa skapade skapat skapar
 45	9	katt/nn	A1	0	80	katt katten katter katterna
-46	10	resa/vb	B1	1	498	reste resa reser rest
+45	9	undan/x	A2	0	38	undan
+45	9	härlig/av	A2	0	35	härligt härlig härliga härligare
+46	10	resa/vb	B1	1	497	reste resa reser rest
 46	10	låt/nn	B1	1	255	låtar låten låt låtarna
-46	10	besviken/av	B1	1	131	besviken besvikna besviket
+46	10	besviken/av	B1	1	128	besviken besvikna besviket
 46	10	tår/nn	A2	1	43	tårar tårarna tår tåren
-46	10	spel/nn	B1	1	123	spel spelet spelen spelets
+46	10	dikt/nn	A2	1	51	dikter dikten dikt dikterna
+46	10	spel/nn	B1	1	122	spel spelet spelen spelets
 46	10	protestera/vb	B1	0	736	protesterar protesterade protesterat protestera
-46	10	hopp/nn	A2	1	40	hopp hoppet hoppen
+46	10	segla/vb	A1	1	18	seglar seglade segla seglat
+46	10	hopp/nn	A2	1	38	hopp hoppet hoppen
 46	10	berättelse/nn	A2	1	39	berättelser berättelsen berättelse berättelserna
 46	10	utställning/nn	A2	1	39	utställningen utställning utställningar utställningens
 46	10	tennis/nn	A1	1	24	tennis tennisen tennis- tennisens
 46	10	oro/nn	A2	1	30	oro oron
 46	10	protest/nn	B1	0	539	protesterna protester protest protesten
-46	10	publik/nn	B1	1	82	publiken publik publikens publiker
-46	10	lycka/nn	A2	1	24	lycka lyckan
 46	10	attack/nn	B1	0	444	attacken attacker attackerna attack
 46	10	militär/nn	B1	0	368	militärer militärerna militären militärernas
 46	10	domstol/nn	B1	0	324	domstolen domstol domstolar domstolarna
 46	10	medalj/nn	B1	0	353	medaljer medalj medaljerna medaljen
-46	10	samarbeta/vb	B1	0	294	samarbeta samarbetar samarbetat samarbetade
+46	10	samarbeta/vb	B1	0	293	samarbeta samarbetar samarbetat samarbetade
 46	10	moderat/nn	B1	0	357	moderaterna moderaternas moderaten moderater
-46	10	myndighet/nn	B1	0	293	myndigheten myndigheterna myndigheter myndighet
-46	10	snar/av	B1	0	302	snart snarare snarast snar
-46	10	våga/vb	B1	0	178	vågade vågar våga vågat
+46	10	myndighet/nn	B1	0	290	myndigheten myndigheterna myndigheter myndighet
+46	10	snar/av	B1	0	301	snart snarare snarast snar
+46	10	våga/vb	B1	0	177	vågade vågar våga vågat
 46	10	styra/vb	B1	0	287	styr styra styrde styrt
-46	10	organisation/nn	B1	0	287	organisationen organisation organisationer organisationerna
-46	10	lyckas/vb	B1	0	225	lyckades lyckats lyckas
-46	10	enda/av	B1	0	165	enda ende
-46	10	seger/nn	B1	0	216	seger segern segrar segrarna
+46	10	organisation/nn	B1	0	286	organisationen organisation organisationer organisationerna
+46	10	lyckas/vb	B1	0	224	lyckades lyckats lyckas
+46	10	enda/av	B1	0	163	enda ende
+46	10	seger/nn	B1	0	218	seger segern segrar segrarna
+47	10	publik/nn	B1	1	83	publiken publik publikens publiker
+47	10	lycka/nn	A2	1	26	lycka lyckan
 47	10	lugn/nn	A1	1	11	lugn lugnet
 47	10	leende/nn	A2	1	22	leende leendet leenden
 47	10	skämmas/vb	B1	1	44	skäms skämmas
-47	10	oroa/vb	B1	1	43	oroa oroade oroar oroande
 47	10	schack/nn	A1	1	10	schack
+47	10	oroa/vb	B1	1	43	oroa oroade oroar oroande
 47	10	olycklig/av	A2	1	21	olycklig olyckliga olyckligt olycklige
 47	10	roman/nn	A1	1	11	roman romaner romanen
 47	10	klättra/vb	A2	1	17	klättrade klättra klättrar klättrat
 47	10	poesi/nn	A1	1	7	poesi poesin
-47	10	känsla/nn	B1	1	44	känsla känslor känslan känslorna
-47	10	saga/nn	A2	1	21	sagor saga sagan sagorna
-47	10	skratt/nn	B1	1	24	skratt skrattet skratten
+47	10	känsla/nn	B1	1	45	känsla känslor känslan känslorna
 47	10	röra/vb	B1	0	201	rörde röra rör rört
 47	10	vägra/vb	B1	0	192	vägrade vägrar vägrat vägra
 47	10	leda/vb	B1	0	212	leder ledde leda ledande
 47	10	troligen/x	B1	0	205	troligen
-47	10	öka/vb	B1	0	163	ökar ökat ökade öka
+47	10	öka/vb	B1	0	162	ökar ökat ökade öka
 47	10	försvara/vb	A2	0	95	försvara försvarade försvarar försvarat
-47	10	översvämning/nn	B1	0	184	översvämningar översvämningarna översvämning översvämningen
-47	10	tvinga/vb	B1	0	171	tvingas tvingats tvingade tvingades
+47	10	översvämning/nn	B1	0	183	översvämningar översvämningarna översvämning översvämningen
+47	10	tvinga/vb	B1	0	167	tvingas tvingats tvingade tvingades
 47	10	stöd/nn	B1	0	149	stöd stödet
 47	10	lopp/nn	B1	0	171	loppet lopp loppen loppets
-47	10	strejk/nn	B1	0	162	strejken strejk strejker strejkerna
+47	10	strejk/nn	B1	0	161	strejken strejk strejker strejkerna
 47	10	blick/nn	B1	0	104	blick blicken blickar blickarna
 47	10	vaccin/nn	B1	0	198	vaccin vaccinet vaccinen vacciner
 47	10	demonstrera/vb	B1	0	161	demonstrerade demonstrera demonstrerat demonstrerar
-47	10	tävling/nn	B1	0	869	tävlingen tävling tävlingarna tävlingar
+47	10	tävling/nn	B1	0	870	tävlingen tävling tävlingarna tävlingar
 47	10	ringa/vb	B1	0	496	ringde ringer ringa ringt
 48	10	dialog/nn	A1	0	27	dialogen dialog dialogerna dialoger
 48	10	förlåta/vb	A1	0	46	förlåt förlåta förlåter förlät
 48	10	ruta/nn	A1	0	26	rutan rutor ruta rutorna
+48	10	skratt/nn	B1	1	26	skratt skrattet skratten
+48	10	saga/nn	A2	1	20	sagor saga sagan sagorna
 48	10	beskriva/vb	A1	0	26	beskriv beskriva beskrev beskriver
 48	10	tacksam/av	B1	1	26	tacksam tacksamt tacksamma
 48	10	njuta/vb	A2	1	9	njöt njuter njuta njut
@@ -1328,54 +1330,54 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 48	10	partner/nn	A1	0	15	partner partners partnern
 48	10	någonsin/x	B1	0	137	någonsin
 48	10	hänga/vb	B1	0	87	hängde hänger hänga hängande
+48	10	kasta/vb	A1	0	170	kastade kastar kastat kasta
 48	10	tillräcklig/av	B1	0	136	tillräckligt tillräcklig tillräckliga
-48	10	kasta/vb	A1	0	168	kastade kastar kastat kasta
 48	10	funktionshinder/nn	B1	0	45	funktionshinder funktionshindret
 48	10	mästare/nn	B1	0	150	mästare mästarna mästarnas mästaren
 48	10	deprimerad/av	A2	1	4	deprimerad deprimerade
 48	10	alternativ/nn	A1	0	14	alternativ alternativet alternativen
 48	10	böja/vb	A2	0	49	böjde böjer böjd böjda
 48	10	lek/nn	B1	1	22	lek leken lekar
-48	10	allihop/x	A1	0	29	allihop
-48	10	undan/x	A2	0	52	undan
 48	10	bomb/nn	B1	0	106	bomber bomben bomberna bomb
-48	10	förstöra/vb	B1	0	106	förstörda förstört förstöra förstörd
-48	10	bråk/nn	B1	0	747	bråk bråken bråket
+48	10	förstöra/vb	B1	0	105	förstörda förstört förstöra förstörd
+48	10	allihop/x	A1	0	29	allihop
 48	10	explodera/vb	B1	0	155	exploderade explodera exploderat exploderar
-48	10	fattas/vb	A1	0	27	fattas fattades fattats
+48	10	bråk/nn	B1	0	744	bråk bråken bråket
+49	10	fattas/vb	A1	0	27	fattas fattades fattats
 49	10	erkänna/vb	B1	0	109	erkänt erkänner erkände erkänna
 49	10	rektor/nn	A2	0	40	rektorn rektor rektorns rektorer
-49	10	fuska/vb	B1	0	129	fuskat fuskar fuska fuskade
+49	10	fuska/vb	B1	0	130	fuskat fuskar fuska fuskade
 49	10	kriga/vb	B1	0	138	krigar kriga krigat krigade
-49	10	rebell/nn	B1	0	163	rebellerna rebeller rebellernas rebellen
+49	10	rebell/nn	B1	0	159	rebellerna rebeller rebellernas rebellen
 49	10	utsläpp/nn	B1	0	149	utsläppen utsläpp utsläppet
 49	10	inför/x	A2	0	61	inför
+49	10	rasa/vb	B1	0	141	rasade rasat rasa rasar
 49	10	torka/vb	A2	0	40	torkade torka torkar torkat
 49	10	noga/x	A2	0	40	noga
 49	10	nazist/nn	A2	0	77	nazisterna nazister nazisternas nazist
-49	10	rasa/vb	B1	0	140	rasade rasat rasa rasar
-49	10	stödja/vb	A2	0	62	stöder stödjer stödja stödde
 49	10	varna/vb	B1	0	133	varnar varnade varnat varna
+49	10	stödja/vb	A2	0	61	stöder stödjer stödja stödde
+49	10	möjlighet/nn	A2	0	47	möjlighet möjligheter möjligheten möjligheterna
 49	10	ambassadör/nn	A1	0	35	ambassadör ambassadören ambassadörer ambassadörens
 49	10	irakisk/av	A1	0	19	irakiska irakisk irakiskt
 49	10	gripa/vb	A1	0	24	greps grep gripits gripit
+49	10	fred/nn	A1	0	159	fred freden freds fredens
 49	10	ro/nn	A1	0	21	ro ron rona
 49	10	självklar/av	A2	0	41	självklart självklar självklara
 49	10	ordentlig/av	A2	0	37	ordentligt ordentlig ordentliga ordentligaste
-49	10	möjlighet/nn	A2	0	47	möjlighet möjligheter möjligheten möjligheterna
 49	10	utom/x	A2	0	54	utom
 49	10	förbud/nn	A2	0	65	förbudet förbud förbuden
+49	10	igenom/x	A1	0	24	igenom
 49	10	fantasi/nn	A1	0	20	fantasi fantasier fantasin fantasierna
+49	10	osäker/av	B1	0	102	osäkert osäker osäkra osäkrare
 49	10	tröttna/vb	A2	0	51	tröttnat tröttnar tröttnade tröttna
-49	10	gömma/vb	B1	0	104	gömmer gömt gömma gömde
-49	10	tingsrätt/nn	B1	0	102	tingsrätten tingsrätt tingsrättens tingsrätterna
-49	10	kontroll/nn	B1	0	129	kontroll kontroller kontrollerna kontrollen
-49	10	stuga/nn	A1	0	29	stugan stuga stugor stugorna
-50	10	härlig/av	A2	0	39	härligt härlig härliga härligare
-50	10	osäker/av	B1	0	101	osäkert osäker osäkra osäkrare
+50	10	gömma/vb	B1	0	104	gömmer gömt gömma gömde
+50	10	tingsrätt/nn	B1	0	102	tingsrätten tingsrätt tingsrättens tingsrätterna
+50	10	kontroll/nn	B1	0	129	kontroll kontroller kontrollerna kontrollen
+50	10	stuga/nn	A1	0	29	stugan stuga stugor stugorna
+50	10	skapa/vb	A2	0	55	skapa skapade skapat skapar
 50	10	stövel/nn	A1	0	17	stövlarna stövlar stöveln stövel
 50	10	sanning/nn	A2	0	54	sanningen sanning sanningar sanningens
-50	10	märke/nn	A2	0	51	märke märken märket märkena
 50	10	larm/nn	A2	0	61	larm larmet larmen
 50	10	applådera/vb	A2	1	9	applåderade applåderar applådera
 50	10	rinna/vb	A1	0	19	rann rinner rinna runnit
@@ -1385,80 +1387,77 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 50	10	sjukvård/nn	B1	0	105	sjukvården sjukvård sjukvårdens
 50	10	spränga/vb	B1	0	119	sprängde sprängt spränga spränger
 50	10	taliban/nn	B1	0	139	talibanerna talibaner talibanernas taliban
+50	10	skjuta/vb	A1	0	139	sköt skjuten skjuta skjutna
+50	10	gäng/nn	B1	0	117	gäng gängen gänget gängets
+50	10	mur/nn	A1	0	28	muren mur murar murarna
+50	10	åter/x	A1	0	32	åter
+50	10	varuhus/nn	A1	0	19	varuhuset varuhus varuhusen varuhusets
 50	10	irriterad/av	A2	1	10	irriterad irriterat irriterade
 50	10	stall/nn	B1	0	42	stallet stall stallets stallarna
 50	10	trygg/av	B1	0	95	trygga trygg tryggare tryggt
-50	10	skjuta/vb	A1	0	137	sköt skjuten skjuta skjutna
-50	10	gäng/nn	B1	0	118	gäng gängen gänget gängets
-50	10	mur/nn	A1	0	28	muren mur murar murarna
-50	10	åter/x	A1	0	32	åter
 50	10	tvärtom/x	A2	0	50	tvärtom
+50	10	framåt/x	A2	0	34	framåt
 50	10	fransman/nn	A1	0	19	fransmännen fransmän fransmannen fransman
-50	10	framåt/x	A2	0	33	framåt
-50	10	igenom/x	A1	0	22	igenom
-50	10	varuhus/nn	A1	0	19	varuhuset varuhus varuhusen varuhusets
-50	10	forska/vb	A1	0	20	forskar forskande forskat forska
-50	10	säkerhet/nn	B1	0	124	säkerheten säkerhet säkerhets
-51	11	turist/nn	A1	1	139	turister turisterna turist turisten
+50	10	märke/nn	A2	0	51	märke märken märket märkena
+51	11	turist/nn	A1	1	140	turister turisterna turist turisten
 51	11	nära/av	A2	1	152	nära närmaste närmare närmast
-51	11	klimat/nn	A2	1	297	klimatet klimat klimatets
-51	11	stat/nn	A2	1	224	staten statens staterna stat
-51	11	rak/av	A1	1	80	rakt rak raka rakare
+51	11	stat/nn	A2	1	223	staten statens staterna stat
+51	11	klimat/nn	A2	1	293	klimatet klimat klimatets
 51	11	dam/nn	A2	1	277	damer damernas damerna damen
-51	11	bakom/x	A1	1	61	bakom
+51	11	bakom/x	A1	1	62	bakom
 51	11	herre/nn	A2	1	232	herrar herrarnas herrarna herre
 51	11	flygplan/nn	A2	1	152	flygplan flygplanet flygplanen flygplanens
 51	11	medlem/nn	A2	1	144	medlemmar medlem medlemmarna medlemmarnas
 51	11	gubbe/nn	A1	1	52	gubben gubbar gubbe gubbarna
 51	11	berg/nn	A1	1	46	berget bergen berg bergets
-51	11	biljett/nn	A1	1	54	biljetter biljetterna biljett biljetten
 51	11	norsk/av	A1	1	51	norska norsk norskt norske
-51	11	flygplats/nn	A2	1	115	flygplatsen flygplats flygplatser flygplatserna
+51	11	flygplats/nn	A2	1	113	flygplatsen flygplats flygplatser flygplatserna
 51	11	flickvän/nn	A1	1	26	flickvän flickvännen flickvännens flickväns
 51	11	pass/nn	A1	1	42	pass passet passen
 51	11	by/nn	A2	1	86	byn byar by byarna
 51	11	besöka/vb	A2	1	79	besöka besökte besöker besökt
 51	11	ambassad/nn	A1	1	42	ambassad ambassaden ambassader ambassaderna
 51	11	gäst/nn	A1	1	43	gäster gästerna gäst gästen
-51	11	vänster/nn	A1	1	25	vänster vänstern vänsterns
 51	11	kyssa/vb	A2	1	63	kysste kyssa kysst kysser
 51	11	gift/nn	A1	1	36	giftet gifter gift gifterna
 51	11	lita/vb	B1	1	131	litar lita litade litat
 51	11	hjälte/nn	A2	1	77	hjälte hjältar hjälten hjältarna
-51	11	kind/nn	A2	0	39	kinden kinderna kinder kind
+51	11	kind/nn	A2	0	40	kinden kinderna kinder kind
 51	11	härifrån/x	A2	1	40	härifrån
-52	11	parkera/vb	A1	1	18	parkerade parkera parkerad parkerar
+51	11	basket/nn	A1	0	40	basket basketen
+51	11	forska/vb	A1	0	24	forskar forskande forskat forska
+51	11	parkera/vb	A1	1	18	parkerade parkera parkerad parkerar
 52	11	hörn/nn	A1	1	15	hörnet hörn hörnen
 52	11	elak/av	A2	1	48	elaka elak elakt elakaste
 52	11	pojkvän/nn	A1	1	18	pojkvän pojkvännen pojkvänner pojkväns
 52	11	sällskap/nn	A2	1	38	sällskap sällskapet
-52	11	flyg/nn	A2	1	57	flyg flyget flygen flygens
+52	11	flyg/nn	A2	1	56	flyg flyget flygen flygens
+52	11	grekisk/av	A1	1	22	grekiska grekisk grekiske grekiskt
 52	11	utomlands/x	A2	1	33	utomlands
-52	11	höger/av	A1	1	11	högra höger
 52	11	väninna/nn	A1	1	10	väninna väninnor väninnan väninnas
 52	11	flod/nn	A2	1	38	floden floder flod floderna
 52	11	tysk/nn	A1	1	15	tyskarna tyskar tysken tyskarnas
 52	11	turkisk/av	A1	1	15	turkiska turkisk turkiske turkiskt
-52	11	basket/nn	A1	0	40	basket basketen
-52	11	ansvar/nn	B1	0	99	ansvar ansvaret
-52	11	nere/x	A2	0	47	nere
+52	11	blyg/av	A2	1	17	blyg blyga blygt blygare
+52	11	ansvar/nn	B1	0	96	ansvar ansvaret
+52	11	säkerhet/nn	B1	0	130	säkerheten säkerhet säkerhets
 52	11	minne/nn	A2	0	54	minne minnet minnen minnena
 52	11	strunta/vb	B1	0	76	struntar struntade strunta struntat
 52	11	affisch/nn	A1	0	29	affischer affischerna affisch affischen
 52	11	klubb/nn	A1	0	147	klubben klubb klubbar klubbens
+52	11	nere/x	A2	0	43	nere
 52	11	krocka/vb	A2	0	56	krockade krocka krockar krockat
 52	11	döda/vb	A2	0	292	dödades dödade dödats dödat
-52	11	sexton/nl	A1	0	25	sexton
-52	11	psykisk/av	B1	0	114	psykiskt psykisk psykiska
-52	11	sjunka/vb	A2	0	48	sjönk sjunker sjunka sjunkit
+52	11	sexton/nl	A1	0	26	sexton
 52	11	kräva/vb	B1	0	106	kräver krävde krävt kräva
+52	11	psykisk/av	B1	0	113	psykiskt psykisk psykiska
 52	11	sjätte/x	A2	0	50	sjätte
+52	11	sjunka/vb	A2	0	47	sjönk sjunker sjunka sjunkit
 52	11	försäkringskassa/nn	B1	0	69	försäkringskassan försäkringskassans försäkringskassorna
 52	11	barnbarn/nn	A1	0	12	barnbarn barnbarnen
-53	11	blyg/av	A2	1	18	blyg blyga blygt blygare
 53	11	fiende/nn	B1	1	73	fiender fiende fienden fiendens
+53	11	japansk/av	A1	1	10	japanska japansk japanskt japanske
 53	11	byggnad/nn	A2	1	26	byggnader byggnaden byggnad byggnads
-53	11	vänster/av	A1	1	7	vänstra vänster
 53	11	vänlig/av	B1	1	41	vänligt vänlig vänliga vänligare
 53	11	amerikan/nn	B1	1	60	amerikaner amerikanerna amerikanen amerikan
 53	11	grabb/nn	A2	1	18	grabben grabb grabbarna grabbar
@@ -1467,10 +1466,13 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 53	11	bröllop/nn	A2	1	18	bröllopet bröllop
 53	11	hamn/nn	B1	1	42	hamnen hamn hamnar hamnarna
 53	11	befolkning/nn	A2	1	19	befolkningen befolkning befolkningens
+53	11	söder/nn	A1	1	7	söder södern
 53	11	strejka/vb	B1	0	110	strejkar strejka strejkade strejkat
 53	11	kika/vb	A2	0	22	kikade kikar kika kikat
 53	11	aktivitet/nn	A1	0	15	aktiviteter aktivitet aktiviteten aktiviteterna
 53	11	anteckna/vb	A1	0	12	anteckna antecknade antecknat antecknar
+53	11	ålder/nn	A2	0	55	ålder åldern åldrar ålderns
+53	11	norr/nn	A1	0	23	norr
 53	11	datum/nn	A1	0	20	datum datumet datumen
 53	11	be/vb	A1	0	112	bad ber bett be
 53	11	knä/nn	A2	0	34	knä knäna knät knäet
@@ -1481,9 +1483,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 53	11	släkting/nn	A2	0	54	släktingar släkting släktingen släktingarna
 53	11	försök/nn	A2	0	33	försök försöket försöken
 53	11	karl/nn	A2	0	58	karl karlarna karlar karlen
-53	11	personlig/av	A1	0	10	personliga personlig personligt
-53	11	assistent/nn	A2	0	52	assistent assistenter assistenten assistenterna
-54	11	söder/nn	A1	1	7	söder södern
 54	11	gift/av	A1	1	2	gift gifta
 54	11	singel/nn	A1	1	3	singel singeln singlar
 54	11	ryss/nn	B1	1	35	ryssarna ryssar ryssen ryss
@@ -1493,8 +1492,9 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 54	11	polsk/av	A1	1	4	polska polskt
 54	11	ärlig/av	B1	1	19	ärlig ärliga ärligt
 54	11	klasskamrat/nn	A2	1	6	klasskamrater klasskamrat klasskamraten
-54	11	norr/nn	A1	0	23	norr
 54	11	resväska/nn	A1	1	5	resväska resväskan resväskor
+54	11	personlig/av	A1	0	10	personliga personlig personligt
+54	11	assistent/nn	A2	0	52	assistent assistenter assistenten assistenterna
 54	11	landskap/nn	A1	0	16	landskapet landskap landskapen landskapets
 54	11	riskera/vb	A2	0	43	riskerar riskera riskerade riskeras
 54	11	bidrag/nn	B1	0	84	bidrag bidraget bidragen
@@ -1515,6 +1515,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 55	11	demokrati/nn	A2	0	238	demokrati demokratin demokratier demokratierna
 55	11	fjorton/nl	A1	0	21	fjorton
 55	11	liknande/av	A1	0	8	liknande
+55	11	snus/nn	A2	0	51	snus snuset
 55	11	våning/nn	A2	0	38	våningen våning våningar våningarna
 55	11	skott/nn	B1	0	116	skott skottet skotten
 55	11	steg/nn	B1	0	74	steg stegen steget
@@ -1522,7 +1523,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 55	11	därifrån/x	B1	0	95	därifrån
 55	11	instruktion/nn	A1	0	9	instruktioner instruktionerna instruktionen instruktion
 55	11	händelse/nn	A2	0	44	händelsen händelser händelse händelserna
-55	11	snus/nn	A2	0	50	snus snuset
 55	11	långsam/av	A1	0	110	långsamt långsammare långsam långsamma
 55	11	sträcka/vb	B1	0	80	sträckte sträcker sträcka sträckt
 55	11	lina/nn	A2	0	26	lina linan linor
@@ -1531,16 +1531,16 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 55	11	lyfta/vb	B1	0	84	lyfte lyfter lyfta lyftes
 55	11	ena/x	B1	0	76	ena ene enes
 55	11	skydd/nn	B1	0	109	skydd skyddet
-55	11	orättvis/av	B1	0	78	orättvist orättvis orättvisa
 55	11	hemland/nn	A2	0	35	hemland hemländer hemlandet hemlandets
 55	11	miljövänlig/av	A2	0	24	miljövänliga miljövänligt miljövänlig miljövänligare
-55	11	störta/vb	B1	0	96	störtade störta störtat störtades
-55	11	hoppa/vb	A2	0	156	hoppade hoppa hoppar hoppat
 55	11	siffra/nn	A1	0	101	siffror siffrorna siffran siffra
 55	11	skilja/vb	A2	0	36	skiljer skilja skilde skilt
 55	11	gäspa/vb	A1	0	17	gäspade gäspar gäspa gäspande
+55	11	sömnig/av	A1	0	17	sömnig sömnigt sömniga
+55	11	orättvis/av	B1	0	77	orättvist orättvis orättvisa
+55	11	svälja/vb	A2	0	38	svalde sväljer svälja svälj
 56	12	bjuda/vb	A1	1	58	bjöd bjuda bjuder bjudna
-56	12	tacka/vb	A2	1	101	tackade tacka tackar tackat
+56	12	tacka/vb	A2	1	102	tackade tacka tackar tackat
 56	12	överraskning/nn	A2	1	95	överraskning överraskningar överraskningen överraskningarna
 56	12	tack/x	A1	1	28	tack
 56	12	välkommen/av	A1	1	25	välkommen välkomna välkommet
@@ -1551,8 +1551,8 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 56	12	överraska/vb	B1	1	49	överraskade överraskad överraskande överraskat
 56	12	nyårsafton/nn	A2	1	12	nyårsafton nyårsaftonen nyårsaftons
 56	12	uttrycka/vb	A2	1	12	uttryckte uttrycka uttrycker uttryckas
-56	12	sömnig/av	A1	0	17	sömnig sömnigt sömniga
-56	12	svälja/vb	A2	0	39	svalde sväljer svälja svälj
+56	12	störta/vb	B1	0	95	störtade störta störtat störtades
+56	12	hoppa/vb	A2	0	156	hoppade hoppa hoppar hoppat
 56	12	drunkna/vb	B1	0	102	drunknade drunknat drunknar drunkna
 56	12	skiljas/vb	A2	0	32	skiljas skildes skiljs skilts
 56	12	lov/nn	A2	0	42	lov lovet loven lovar
@@ -1579,21 +1579,21 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 57	12	verkstad/nn	A2	0	27	verkstaden verkstäder verkstad verkstan
 57	12	rulla/vb	A2	0	33	rullade rullar rulla rullande
 57	12	igång/x	B1	0	73	igång
-57	12	tanke/nn	B1	0	35	tanke tanken tankar tankarna
 57	12	hittills/x	B1	0	106	hittills
 57	12	stopp/nn	A2	0	46	stopp stoppet
-57	12	allvar/nn	B1	0	71	allvar allvaret allvarets
 57	12	orsak/nn	A1	0	16	orsaken orsak orsaker orsakerna
 57	12	reta/vb	A2	0	22	retat reta retade retar
 57	12	hamburgare/nn	A1	0	10	hamburgare hamburgaren hamburgarna
 57	12	luta/vb	B1	0	77	lutade lutar lutad luta
 57	12	panna/nn	A2	0	31	pannan panna pannor
 57	12	brygga/nn	A1	0	12	bryggan brygga bryggor bryggans
+57	12	allvar/nn	B1	0	70	allvar allvaret allvarets
 57	12	förändra/vb	A2	0	37	förändrats förändras förändra förändrades
 57	12	telefonsamtal/nn	A1	0	15	telefonsamtal telefonsamtalet telefonsamtalen
 57	12	period/nn	A2	0	36	perioden perioder period perioderna
 57	12	drömma/vb	A1	0	77	drömmer drömde drömt drömma
 57	12	religiös/av	A2	0	49	religiösa religiös religiöse religiöst
+57	12	tanke/nn	B1	0	34	tanke tanken tankar tankarna
 57	12	färja/nn	A2	0	46	färjan färja färjor färjans
 58	12	procent/nn	A1	0	115	procent procents
 58	12	faster/nn	A1	0	15	faster fastern fastrar
@@ -1610,11 +1610,11 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 58	12	åtminstone/x	B1	0	75	åtminstone
 58	12	region/nn	B1	0	94	regioner regionerna regionen region
 58	12	partiledare/nn	B1	0	69	partiledare partiledarna partiledaren partiledarnas
-58	12	lugna/vb	A2	0	40	lugna lugnande lugnade lugnat
 58	12	sekreterare/nn	A1	0	22	sekreterare sekreteraren sekreterarens sekreterares
 58	12	handel/nn	A2	0	43	handel handeln handels handelns
 58	12	fåtölj/nn	A1	0	10	fåtöljen fåtölj fåtöljer fåtöljerna
 58	12	bakterie/nn	A2	0	35	bakterier bakterierna bakterien bakterie
+58	12	lugna/vb	A2	0	40	lugna lugnande lugnade lugnat
 58	12	typ/nn	A2	0	25	typ typer typen typerna
 58	12	festival/nn	B1	0	112	festivalen festival festivaler festivalerna
 58	12	reagera/vb	A2	0	30	reagerade reagerar reagera reagerat
@@ -1647,18 +1647,18 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 59	12	lösning/nn	A2	0	36	lösning lösningar lösningen lösningarna
 59	12	rök/nn	A2	0	37	röken rök rökarna
 59	12	test/nn	B1	0	88	testerna tester test testet
-59	12	bröst/nn	A2	0	30	bröst bröstet brösten bröstens
-59	12	bred/av	A1	0	13	brett bred breda bredare
 59	12	bråkig/av	A2	0	41	bråkigt bråkig bråkiga
 59	12	åttonde/x	A2	0	33	åttonde
-60	12	botten/nn	A2	0	38	botten bottnen bottnar
-60	12	stressad/av	A2	1	2	stressade stressad
+59	12	botten/nn	A2	0	38	botten bottnen bottnar
+59	12	stressad/av	A2	1	2	stressade stressad
 60	12	tvåhundra/nl	A1	0	16	tvåhundra
 60	12	uppror/nn	A2	0	43	uppror upproret upproren
 60	12	europeisk/av	A2	0	14	europeiska europeisk europeiskt
 60	12	union/nn	A2	0	107	unionen unionens union unioner
 60	12	skandal/nn	A2	0	39	skandal skandalen skandaler skandalerna
 60	12	vänja/vb	A2	0	28	vänja vänjer vant vande
+60	12	bröst/nn	A2	0	29	bröst bröstet brösten bröstens
+60	12	bred/av	A1	0	13	brett bred breda bredare
 60	12	rusa/vb	B1	0	49	rusade rusar rusande rusa
 60	12	kafé/nn	A1	0	16	kafé kaféer kaféet kafét
 60	12	omöjlig/av	B1	0	63	omöjligt omöjlig omöjliga omöjligare
@@ -1666,13 +1666,13 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 60	12	odla/vb	A2	0	32	odla odlar odlas odlade
 60	12	åker/nn	A1	0	22	åkrar åkrarna åker åkern
 60	12	död/nn	A1	0	90	döds döden död dödens
-60	12	mark/nn	A2	0	151	marken mark marker markerna
-60	12	torr/av	A1	0	113	torrt torr torra torrare
-60	12	kraftig/av	B1	0	81	kraftigt kraftig kraftiga kraftigare
-60	12	jord/nn	A2	0	199	jorden jord jordens
 60	12	stil/nn	A1	0	19	stil stilen stilar
 60	12	tiga/vb	A2	0	42	teg tiger tiga tigande
 60	12	kommission/nn	A1	0	12	kommissionen kommissionens kommission
+60	12	mark/nn	A2	0	150	marken mark marker markerna
+60	12	torr/av	A1	0	113	torrt torr torra torrare
+60	12	kraftig/av	B1	0	81	kraftigt kraftig kraftiga kraftigare
+60	12	jord/nn	A2	0	197	jorden jord jordens
 60	12	solig/av	A1	0	19	soligt solig soliga soligaste
 60	12	reklam/nn	B1	0	62	reklam reklamen reklamens
 60	12	spruta/nn	A2	0	49	sprutor sprutan spruta sprutorna
@@ -1686,12 +1686,13 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 61	13	blåsa/vb	A2	1	149	blåste blåser blåst blåsa
 61	13	stjärna/nn	A2	1	144	stjärna stjärnor stjärnorna stjärnan
 61	13	värme/nn	A2	1	157	värmen värme
+61	13	djup/av	A1	1	61	djupt djup djupa djupare
 61	13	träd/nn	A2	1	118	träd träden trädet trädens
 61	13	skugga/nn	A1	1	40	skugga skuggan skuggor skuggorna
 61	13	tjock/av	A1	1	37	tjock tjocka tjockt tjockare
 61	13	vind/nn	A2	1	107	vinden vindar vind vindarna
-61	13	storm/nn	B1	1	204	stormen storm stormar stormarna
 61	13	finna/vb	A1	0	54	fann finna finner funnit
+61	13	storm/nn	B1	1	204	stormen storm stormar stormarna
 61	13	is/nn	A2	1	79	is isen isarna isar
 61	13	bita/vb	A1	1	21	bet biter bita bitit
 61	13	het/av	A1	1	38	hett het heta hetaste
@@ -1706,7 +1707,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 61	13	vild/av	A2	1	43	vilda vilt vild vildare
 61	13	blixt/nn	A1	0	22	blixten blixt blixtar blixtarna
 61	13	svära/vb	A2	0	40	svär svor svurit svära
-61	13	vrida/vb	A2	0	41	vred vrider vrida vreds
 62	13	grad/nn	A1	1	24	grader grad
 62	13	temperatur/nn	A1	1	29	temperaturen temperatur temperaturer temperaturerna
 62	13	måne/nn	A2	1	42	månen måne månens månar
@@ -1719,6 +1719,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 62	13	gran/nn	A2	1	33	granarna gran granen granar
 62	13	stig/nn	A2	1	12	stigen stig stigar stigarna
 62	13	kyla/nn	A2	1	27	kylan kyla
+62	13	vrida/vb	A2	0	41	vred vrider vrida vreds
 62	13	erbjuda/vb	A1	0	25	erbjöd erbjuda erbjuder erbjöds
 62	13	meter/nn	A1	0	99	meter meters metrarna
 62	13	flyta/vb	A1	0	24	flöt flyter flytande flutit
@@ -1734,11 +1735,10 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 62	13	opera/nn	A1	0	23	opera operan operor operans
 62	13	korridor/nn	A2	0	33	korridoren korridor korridorerna korridorer
 62	13	prick/nn	A1	0	14	prick pricken prickar
-62	13	inomhus/x	A2	0	42	inomhus
 63	13	smälta/vb	B1	1	59	smälter smält smälte smälta
 63	13	gräs/nn	B1	1	33	gräset gräs gräsen gräsets
 63	13	moln/nn	B1	1	42	moln molnen molnet molnens
-63	13	ko/nn	A2	1	30	kor korna ko kon
+63	13	ko/nn	A2	1	29	kor korna ko kon
 63	13	räv/nn	A1	1	10	räven räv rävar rävarna
 63	13	växt/nn	B1	1	59	växter växterna växten växt
 63	13	gris/nn	A2	1	27	grisar gris grisarna grisen
@@ -1747,6 +1747,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 63	13	apa/nn	A2	1	23	apan aporna apor apa
 63	13	orm/nn	A2	1	16	orm ormen ormar ormarna
 63	13	fluga/nn	A2	1	17	flugor fluga flugorna flugan
+63	13	inomhus/x	A2	0	43	inomhus
 63	13	omröstning/nn	B1	0	87	omröstningen omröstning omröstningar omröstningarna
 63	13	bulle/nn	A1	0	11	bullar bulle bullarna bullen
 63	13	saft/nn	A1	0	10	saft saften safter
@@ -1762,7 +1763,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 63	13	sovrum/nn	A1	0	20	sovrummet sovrum sovrummen
 63	13	giftig/av	A2	0	45	giftiga giftig giftigt giftigaste
 63	13	elda/vb	A1	0	18	elda eldar eldade eldat
-63	13	innehålla/vb	A2	0	34	innehåller innehöll innehålla innehållit
 64	13	elefant/nn	A2	1	15	elefanter elefanterna elefant elefanten
 64	13	råtta/nn	B1	1	31	råttor råttorna råttan råtta
 64	13	bur/nn	B1	1	17	buren bur burar burarna
@@ -1774,6 +1774,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 64	13	löv/nn	A2	1	11	löv löven lövens lövet
 64	13	myra/nn	A2	1	8	myrorna myra myror myrornas
 64	13	höna/nn	B1	1	9	hönan hönor hönorna höna
+64	13	innehålla/vb	A2	0	34	innehåller innehöll innehålla innehållit
 64	13	nå/vb	B1	0	72	nådde nå nått når
 64	13	reception/nn	A1	0	13	receptionen reception
 64	13	påve/nn	A2	0	51	påven påve påvens påvar
@@ -1790,7 +1791,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 64	13	parlament/nn	A2	0	45	parlamentet parlament parlamentets
 64	13	hindra/vb	B1	0	71	hindra hindrade hindrar hindrat
 64	13	influensa/nn	B1	0	69	influensa influensan
-64	13	kämpa/vb	A2	0	199	kämpade kämpar kämpa kämpat
+65	13	kämpa/vb	A2	0	199	kämpade kämpar kämpa kämpat
 65	13	gumma/nn	A1	0	15	gumman gumma gummor gummorna
 65	13	våld/nn	B1	0	444	våld våldet
 65	13	nämligen/x	A2	0	31	nämligen
@@ -1818,7 +1819,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 65	13	lera/nn	A1	0	14	lera leran
 65	13	styck/nn	A1	0	21	stycken stycket styckena
 65	13	lucka/nn	A2	0	20	luckan luckorna lucka luckor
-65	13	sjunde/x	A2	0	43	sjunde
 66	14	skada/vb	A2	1	1191	skadade skadades skadad skadats
 66	14	ben/nn	A2	1	150	ben benen benet benens
 66	14	öra/nn	A1	1	69	öronen öron örat öra
@@ -1899,10 +1899,11 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 68	14	punkt/nn	A1	0	19	punkt punkten punkter punkterna
 68	14	tunnel/nn	A2	0	40	tunneln tunnel tunnlar tunnlarna
 68	14	varannan/x	A2	0	29	varannan vartannat
+68	14	sjunde/x	A2	0	48	sjunde
 68	14	kräkas/vb	A2	0	40	kräkas kräktes kräks kräkts
 68	14	bekant/av	A1	0	18	bekant bekanta
 68	14	programledare/nn	A2	0	47	programledare programledaren programledarna
-68	14	tredjedel/nn	A2	0	39	tredjedel tredjedelar tredjedelarna
+69	14	tredjedel/nn	A2	0	39	tredjedel tredjedelar tredjedelarna
 69	14	liksom/x	B1	0	62	liksom
 69	14	biograf/nn	A1	0	21	biografer biograferna biografen biograf
 69	14	blunda/vb	B1	0	59	blundade blundar blunda blundande
@@ -1930,7 +1931,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 69	14	kliva/vb	B1	0	62	klev kliver kliva klivit
 69	14	presidentval/nn	B1	0	80	presidentvalet presidentval presidentvalen
 69	14	gräva/vb	A2	0	41	gräva grävde gräver grävt
-69	14	grav/nn	B1	0	70	graven grav gravar gravarna
+70	14	grav/nn	B1	0	70	graven grav gravar gravarna
 70	14	pressa/vb	A2	0	37	pressade pressa pressad pressades
 70	14	högst/x	A1	0	7	högst
 70	14	medborgare/nn	A1	0	92	medborgare medborgaren medborgarna
@@ -1958,7 +1959,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 70	14	nationaldag/nn	A2	0	35	nationaldagen nationaldag
 70	14	bekväm/av	A1	0	13	bekvämt bekväma bekvämare bekvämast
 70	14	placera/vb	A1	0	14	placerade placera placerat placerad
-70	14	sammanlagd/av	A2	0	31	sammanlagt
 71	15	anda/nn	A2	1	58	andan
 71	15	dröm/nn	A2	1	74	dröm drömmar drömmen drömmarna
 71	15	vampyr/nn	A1	1	35	vampyren vampyr vampyrer vampyrerna
@@ -1974,6 +1974,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 71	15	därefter/x	A2	0	26	därefter
 71	15	äcklig/av	A1	0	16	äckligt äcklig äckliga äckligare
 71	15	bränna/vb	B1	0	73	brände bränna bränt bränner
+71	15	sammanlagd/av	A2	0	31	sammanlagt
 71	15	nytta/nn	A2	0	34	nytta nyttan
 71	15	nöje/nn	A1	0	10	nöje nöjen nöjet nöjenas
 71	15	löjlig/av	A2	0	32	löjligt löjlig löjliga
@@ -1986,7 +1987,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 71	15	lös/av	A2	0	34	lös löst lösa
 71	15	närma/vb	B1	0	64	närmade närmar närma närmat
 71	15	bestå/vb	A1	0	15	består bestod bestående bestå
-71	15	parfym/nn	A1	0	11	parfym parfymer parfymen
 72	15	grilla/vb	A2	1	17	grilla grillad grillade grillar
 72	15	koka/vb	B1	1	31	koka kokade kokar kokande
 72	15	pannkaka/nn	A2	1	5	pannkaka pannkakor pannkakorna pannkakan
@@ -1999,6 +1999,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 72	15	måltid/nn	A2	1	14	måltiden måltid måltider måltiderna
 72	15	laga/av	A1	1	4	laga
 72	15	troll/nn	B1	1	11	troll trollen trollet
+72	15	parfym/nn	A1	0	11	parfym parfymer parfymen
 72	15	gemensam/av	A2	0	32	gemensamt gemensamma gemensam
 72	15	dessutom/x	A2	0	39	dessutom
 72	15	roa/vb	A2	0	34	road roade roat roa
@@ -2014,11 +2015,11 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 72	15	förlängning/nn	B1	0	72	förlängningen förlängning förlängningar
 72	15	morsa/nn	A2	0	42	morsan morsa morsans morsor
 72	15	tia/nn	A1	0	15	tia tian tior
-72	15	högskola/nn	A2	0	37	högskolor högskolan högskola högskolorna
 73	15	nota/nn	A2	1	6	notan nota
 73	15	gud/x	B1	1	20	gud
 73	15	djävul/nn	B1	1	15	djävulen djävul djävulens
 73	15	föredra/vb	A2	1	9	föredrar föredrog föredra föredragit
+73	15	högskola/nn	A2	0	37	högskolor högskolan högskola högskolorna
 73	15	kräfta/nn	A2	0	27	kräftor kräftorna kräftan kräfta
 73	15	skjutsa/vb	A2	0	19	skjutsa skjutsar skjutsade skjutsad
 73	15	intill/x	B1	0	49	intill
@@ -2042,7 +2043,7 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 73	15	miljard/nn	A2	0	203	miljarder miljard miljarderna
 73	15	invånare/nn	A1	0	7	invånare invånarna
 73	15	bolag/nn	A2	0	31	bolaget bolag bolagen bolagets
-73	15	dunka/vb	A2	0	30	dunkade dunkar dunka dunkande
+74	15	dunka/vb	A2	0	30	dunkade dunkar dunka dunkande
 74	15	hopplös/av	A2	0	29	hopplöst hopplös hopplösa
 74	15	teknisk/av	A1	0	17	tekniska teknisk tekniskt tekniske
 74	15	gymnasieskola/nn	A2	0	26	gymnasieskola gymnasieskolan gymnasieskolor gymnasieskolorna
@@ -2057,7 +2058,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 74	15	enorm/av	A2	0	29	enormt enorma enorm
 74	15	stycke/nn	A2	0	18	stycke stycken
 74	15	avdelning/nn	A2	0	31	avdelning avdelningar avdelningen avdelningarna
-74	15	kvart/nn	B1	0	44	kvart kvartar kvarts kvartarna
 74	15	häftig/av	B1	0	65	häftigt häftig häftiga häftigare
 74	15	äsch/x	A1	0	7	äsch
 74	15	spänna/vb	A2	0	30	spände spänner spändes spänn

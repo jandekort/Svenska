@@ -421,3 +421,5 @@
 {"id": "8s:0a4e721", "verdict": "ok", "en": ["The butterfly lives for about ten days.", "The butterfly lives for approximately ten days."]}
 {"id": "r1:a096d3dbf-a090342d9", "verdict": "reject", "reason": "needs context (unknown place, unclear addressee)"}
 {"id": "8s:0abab4f", "verdict": "ok", "en": ["This year the programme is about insects.", "This year the program is about insects."]}
+{"id": "lb:3285c70a0-325289b4e", "verdict": "reject", "reason": "unsuitable content (bomb) and needs context: which package"}
+{"id": "8s:0add51d", "verdict": "ok", "en": ["It was at the weekend that people saw the butterfly.", "It was this weekend that people saw the butterfly.", "It was over the weekend that people saw the butterfly."]}

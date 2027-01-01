@@ -410,3 +410,7 @@
 {"id": "8s:7b541b0", "verdict": "ok", "en": ["What do you do to avoid throwing away food?", "What do you do in order not to throw away food?"]}
 {"id": "8s:7b76b36", "verdict": "ok", "en": ["Most people get their sense of smell back after a few weeks.", "Most get their sense of smell back after a few weeks."]}
 {"id": "8s:7e7210d", "verdict": "ok", "en": ["Previously, people in Sweden threw away even more food.", "Earlier, people in Sweden threw away even more food."]}
+{"id": "r1:5e389eb50-5e3fc6b7b", "verdict": "ok", "en": ["It was a very black hole."]}
+{"id": "8s:7e4b001", "verdict": "ok", "en": ["There was water on the whole floor and holes in the house.", "There was water all over the floor and holes in the house."]}
+{"id": "lb:32beab4ee-321a6a379", "verdict": "reject", "reason": "needs context: 'de länderna', 'de nya lagarna' refer to unseen text"}
+{"id": "r1:e1c4e3478-e1c1152a7", "verdict": "ok", "en": ["He had seen our fire and smelled the smell of food.", "He had seen our fire and smelled food."]}

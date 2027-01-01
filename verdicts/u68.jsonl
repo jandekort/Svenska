@@ -390,3 +390,5 @@
 {"id": "8s:7249f95", "verdict": "ok", "en": ["There was a seventh and deciding match.", "There was a seventh and decisive match."]}
 {"id": "8s:72fb270", "verdict": "ok", "en": ["She bled from a wound in her head.", "She was bleeding from a wound in her head."]}
 {"id": "r1:5e3126cc2-5e33150c2", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "8s:4630050", "verdict": "ok", "en": ["She came in seventh place in the competition.", "She came seventh in the competition.", "She finished in seventh place in the competition."]}
+{"id": "lb:32e840d01-32e9fd6bf", "verdict": "reject", "reason": "needs context: unclear 'det' and 'i så fall'"}

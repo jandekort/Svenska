@@ -1,12 +1,13 @@
 {"id": "lb:32e828fc2-3246b1026", "unit": 9, "sv": "På onsdag spelar Sverige mot Island.", "en": ["On Wednesday Sweden plays against Iceland.", "On Wednesday Sweden plays Iceland.", "Sweden plays against Iceland on Wednesday."], "source": "LäSBarT", "targets": ["onsdag/nn"]}
 {"id": "ct:a2f1cc4-a2a8288", "unit": 9, "sv": "Det är söndag.", "en": ["It is Sunday."], "source": "COCTAILL", "targets": ["söndag/nn"]}
+{"id": "r1:7070bb913-70713741a", "unit": 9, "sv": "Det är höst.", "en": ["It is autumn.", "It is fall."], "source": "Bonnier novels", "targets": ["höst/nn"]}
+{"id": "ct:9d288d05-9dc06fe5", "unit": 9, "sv": "Jag hinner inte.", "en": ["I do not have time.", "I will not make it."], "source": "COCTAILL", "targets": ["hinna/vb"]}
 {"id": "ct:fabcfb0f-fa5306b4", "unit": 9, "sv": "Hej, jag kommer om en timme.", "en": ["Hi, I am coming in an hour.", "Hello, I am coming in an hour.", "Hi, I will come in an hour."], "source": "COCTAILL", "targets": ["hej/x"]}
-{"id": "r1:749033e9d-7497567a8", "unit": 9, "sv": "Natten blir sen.", "en": ["The night gets late.", "The night is getting late."], "source": "Bonnier novels", "targets": ["natt/nn"]}
+{"id": "ct:f0309927-f0326a3f", "unit": 9, "sv": "Det är natt.", "en": ["It is night."], "source": "COCTAILL", "targets": ["natt/nn"]}
 {"id": "8s:0a08fe7", "unit": 9, "sv": "Folket ska bestämma.", "en": ["The people shall decide.", "The people will decide.", "The people are going to decide."], "source": "8 Sidor", "targets": ["folk/nn"]}
 {"id": "8s:a4b06a5", "unit": 9, "sv": "Nu kommer vintern.", "en": ["Now winter is coming.", "Winter is coming now."], "source": "8 Sidor", "targets": ["vinter/nn"]}
 {"id": "ct:299fae5-298d743", "unit": 9, "sv": "Vi gör allt tillsammans.", "en": ["We do everything together."], "source": "COCTAILL", "targets": ["tillsammans/x"]}
 {"id": "ct:f0c43782-f0b96abc", "unit": 9, "sv": "Vi träffas på måndag!", "en": ["We will meet on Monday!", "We are meeting on Monday!", "See you on Monday!"], "source": "COCTAILL", "targets": ["måndag/nn", "träffas/vb"]}
-{"id": "ct:1af865f4-1acec954", "unit": 9, "sv": "Hon ser trevlig ut.", "en": ["She looks nice.", "She looks pleasant."], "source": "COCTAILL", "targets": ["trevlig/av"]}
 {"id": "ct:1ad6bbf8-1a07ffd7", "unit": 9, "sv": "Vad gör du en vanlig dag?", "en": ["What do you do on an ordinary day?", "What do you do on a normal day?", "What do you do on a typical day?"], "source": "COCTAILL", "targets": ["vanlig/av"]}
 {"id": "lb:2a9570fd-2ae8dac9", "unit": 9, "sv": "Det gör hon varje morgon.", "en": ["She does that every morning.", "She does it every morning."], "source": "LäSBarT", "targets": ["varje/x"]}
 {"id": "lb:b10c0f42a-b1e724c83", "unit": 9, "sv": "Förresten har jag inte tid att prata nu.", "en": ["By the way, I do not have time to talk now.", "Besides, I do not have time to talk now."], "source": "LäSBarT", "targets": ["förresten/x"]}
@@ -23,7 +24,7 @@
 {"id": "r1:ddc2d3470-ddc9a671e", "unit": 9, "sv": "Krisen är svår.", "en": ["The crisis is severe.", "The crisis is difficult."], "source": "Bonnier novels", "targets": ["kris/nn"]}
 {"id": "r1:0e9f979a3-0e955d6b2", "unit": 9, "sv": "På onsdag ska vi åka.", "en": ["On Wednesday we are going to leave.", "On Wednesday we will leave.", "On Wednesday we are going to go."], "source": "Bonnier novels", "targets": ["onsdag/nn"]}
 {"id": "lb:b16c3d17f-b14b23473", "unit": 9, "sv": "I morgon är det bara torsdag.", "en": ["Tomorrow it is only Thursday."], "source": "LäSBarT", "targets": ["torsdag/nn"]}
-{"id": "ct:9d288d05-9dc06fe5", "unit": 9, "sv": "Jag hinner inte.", "en": ["I do not have time.", "I will not make it."], "source": "COCTAILL", "targets": ["hinna/vb"]}
+{"id": "lb:2a49726d-2a92dff1", "unit": 9, "sv": "Det är höst nu.", "en": ["It is autumn now.", "It is fall now."], "source": "LäSBarT", "targets": ["höst/nn"]}
 {"id": "lb:100cf7c6-10ae4295", "unit": 9, "sv": "Hej, vem är du?", "en": ["Hi, who are you?", "Hello, who are you?"], "source": "LäSBarT", "targets": ["hej/x"]}
 {"id": "r1:353132392-353a6c45f", "unit": 9, "sv": "Är vi samma folk?", "en": ["Are we the same people?"], "source": "Bonnier novels", "targets": ["folk/nn", "samma/x"]}
 {"id": "r1:d39a47c0b-d39668a93", "unit": 9, "sv": "Vintern är över.", "en": ["The winter is over.", "Winter is over."], "source": "Bonnier novels", "targets": ["vinter/nn"]}
@@ -43,13 +44,12 @@
 {"id": "lb:8afd8fa65-8a9f96d6c", "unit": 9, "sv": "Vad är en kris?", "en": ["What is a crisis?"], "source": "LäSBarT", "targets": ["kris/nn"]}
 {"id": "8s:96602a5", "unit": 9, "sv": "Det börjar på onsdag.", "en": ["It starts on Wednesday.", "It begins on Wednesday."], "source": "8 Sidor", "targets": ["onsdag/nn"]}
 {"id": "ct:a2db85b-a24566d", "unit": 9, "sv": "Det är söndag idag.", "en": ["It is Sunday today.", "Today is Sunday."], "source": "COCTAILL", "targets": ["söndag/nn"]}
-{"id": "r1:0e993ff93-0e9aa2f09", "unit": 9, "sv": "Det hinner vi.", "en": ["We have time for that.", "We will have time for that."], "source": "Bonnier novels", "targets": ["hinna/vb"]}
+{"id": "8s:0ad28f9", "unit": 9, "sv": "Nu kommer hösten.", "en": ["Now autumn is coming.", "Now fall is coming.", "Autumn is coming now."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "ct:1a592a65-1a158489", "unit": 9, "sv": "Hinner du hjälpa mig?", "en": ["Do you have time to help me?"], "source": "COCTAILL", "targets": ["hinna/vb"]}
 {"id": "ct:9dab743e-9d9a749f", "unit": 9, "sv": "Hej, var är du?", "en": ["Hi, where are you?", "Hello, where are you?"], "source": "COCTAILL", "targets": ["hej/x"]}
 {"id": "ct:fa31dfc6-facfb374", "unit": 9, "sv": "Man får träffa mycket folk.", "en": ["You get to meet a lot of people.", "One gets to meet a lot of people.", "You get to meet many people."], "source": "COCTAILL", "targets": ["folk/nn"]}
 {"id": "ct:29564de-2910de5", "unit": 9, "sv": "Vem bor du tillsammans med?", "en": ["Who do you live together with?", "Who do you live with?"], "source": "COCTAILL", "targets": ["tillsammans/x"]}
-{"id": "r1:353bc8859-353d5501c", "unit": 9, "sv": "Hon gör det gärna.", "en": ["She gladly does it.", "She is happy to do it.", "She does it gladly."], "source": "Bonnier novels", "targets": ["gärna/x"]}
 {"id": "r1:b9dbaa225-b9d7ccf09", "unit": 9, "sv": "Får vi träffas i dag?", "en": ["May we meet today?", "Can we meet today?"], "source": "Bonnier novels", "targets": ["träffas/vb"]}
-{"id": "lb:2a41501f-2a542289", "unit": 9, "sv": "Alva är så trevlig.", "en": ["Alva is so nice.", "Alva is so pleasant."], "source": "LäSBarT", "targets": ["trevlig/av"]}
 {"id": "ct:d071233-d0f0dfb", "unit": 9, "sv": "När kommer de fram till Abisko?", "en": ["When do they arrive in Abisko?", "When do they get to Abisko?"], "source": "COCTAILL", "targets": ["fram/x"]}
 {"id": "ct:f083bc32-f015dbeb", "unit": 9, "sv": "Janne kommer också, förresten.", "en": ["Janne is coming too, by the way.", "Janne is also coming, by the way."], "source": "COCTAILL", "targets": ["förresten/x"]}
 {"id": "r1:149d37810-14987cf80", "unit": 9, "sv": "Ja, ja, tiden går fort.", "en": ["Yes, yes, time goes fast.", "Yes, yes, time passes quickly.", "Yes, yes, time flies."], "source": "Bonnier novels", "targets": ["fort/x"]}
@@ -61,33 +61,33 @@
 {"id": "ct:2983d5f-295dbab", "unit": 9, "sv": "Det går rätt bra.", "en": ["It is going quite well.", "It is going pretty well.", "It goes quite well."], "source": "COCTAILL", "targets": ["rätt/av"]}
 {"id": "8s:167bdb1", "unit": 9, "sv": "I Halland får nästan alla vård i tid.", "en": ["In Halland almost everyone gets care in time.", "In Halland nearly everyone gets care in time."], "source": "8 Sidor", "targets": ["vård/nn"]}
 {"id": "lb:10697d48-108209e7", "unit": 9, "sv": "Ja, du har rätt.", "en": ["Yes, you are right."], "source": "LäSBarT", "targets": ["rätt/x"]}
-{"id": "r1:00ef6ec9-00e16047", "unit": 9, "sv": "Stämmer det inte?", "en": ["Is that not right?", "Is that not correct?"], "source": "Bonnier novels", "targets": ["stämma/vb"]}
+{"id": "ct:d06019b-d055afa", "unit": 9, "sv": "Ja, det stämmer.", "en": ["Yes, that is right.", "Yes, that is correct."], "source": "COCTAILL", "targets": ["stämma/vb"]}
 {"id": "8s:9626e82", "unit": 9, "sv": "Det är kris.", "en": ["There is a crisis.", "It is a crisis."], "source": "8 Sidor", "targets": ["kris/nn"]}
 {"id": "8s:0a74e25", "unit": 9, "sv": "De ska träffas på onsdag.", "en": ["They are going to meet on Wednesday.", "They will meet on Wednesday."], "source": "8 Sidor", "targets": ["onsdag/nn", "träffas/vb"]}
 {"id": "8s:0adb45c", "unit": 9, "sv": "Det börjar på torsdag.", "en": ["It starts on Thursday.", "It begins on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
 {"id": "8s:0a3c208", "unit": 9, "sv": "OS slutar på söndag.", "en": ["The Olympics end on Sunday.", "The Olympic Games end on Sunday."], "source": "8 Sidor", "targets": ["söndag/nn"]}
-{"id": "ct:1a592a65-1a158489", "unit": 9, "sv": "Hinner du hjälpa mig?", "en": ["Do you have time to help me?"], "source": "COCTAILL", "targets": ["hinna/vb"]}
+{"id": "ct:1a9da88e-1ad0ce52", "unit": 9, "sv": "Hinner han göra allt?", "en": ["Does he have time to do everything?"], "source": "COCTAILL", "targets": ["hinna/vb"]}
 {"id": "lb:322734de3-324e0a5ff", "unit": 9, "sv": "På vintern ska de bo i Åre.", "en": ["In the winter they are going to live in Åre.", "In winter they will live in Åre."], "source": "LäSBarT", "targets": ["vinter/nn"]}
-{"id": "r1:5d91f0540-5d9884ff0", "unit": 9, "sv": "Jag vill gärna komma.", "en": ["I would like to come.", "I would love to come.", "I would gladly come."], "source": "Bonnier novels", "targets": ["gärna/x"]}
-{"id": "ct:f049f605-f04ff8bc", "unit": 9, "sv": "Det kan väl bli trevligt?", "en": ["That could be nice, couldn't it?", "Surely that can be nice?"], "source": "COCTAILL", "targets": ["trevlig/av"]}
+{"id": "r1:353bc8859-353d5501c", "unit": 9, "sv": "Hon gör det gärna.", "en": ["She gladly does it.", "She is happy to do it.", "She does it gladly."], "source": "Bonnier novels", "targets": ["gärna/x"]}
 {"id": "lb:8a556d0d2-8a1b1ef66", "unit": 9, "sv": "Hur vanligt är det?", "en": ["How common is it?", "How common is that?"], "source": "LäSBarT", "targets": ["vanlig/av"]}
 {"id": "ct:f0a9cb5c-f0b5a5a8", "unit": 9, "sv": "När kommer hon fram till skolan?", "en": ["When does she arrive at the school?", "When does she get to the school?", "When does she arrive at school?"], "source": "COCTAILL", "targets": ["fram/x"]}
 {"id": "lb:2a65025d-2a984503", "unit": 9, "sv": "Det går fort.", "en": ["It goes fast.", "It is going fast.", "It goes quickly."], "source": "LäSBarT", "targets": ["fort/x"]}
 {"id": "8s:c4a43d3", "unit": 9, "sv": "Man ska ha rätt att få vård i tid.", "en": ["One should have the right to get care in time.", "You should have the right to get care in time."], "source": "8 Sidor", "targets": ["rätt/x", "vård/nn"]}
 {"id": "ct:f0a6ca2e-f057bc38", "unit": 9, "sv": "Vi sitter alla i samma båt.", "en": ["We are all sitting in the same boat.", "We are all in the same boat."], "source": "COCTAILL", "targets": ["samma/x"]}
-{"id": "ct:d06019b-d055afa", "unit": 9, "sv": "Ja, det stämmer.", "en": ["Yes, that is right.", "Yes, that is correct."], "source": "COCTAILL", "targets": ["stämma/vb"]}
+{"id": "r1:00ef6ec9-00e16047", "unit": 9, "sv": "Stämmer det inte?", "en": ["Is that not right?", "Is that not correct?"], "source": "Bonnier novels", "targets": ["stämma/vb"]}
 {"id": "8s:4c1e2fd", "unit": 9, "sv": "På onsdag får vi veta.", "en": ["On Wednesday we will find out.", "On Wednesday we get to know.", "We will find out on Wednesday."], "source": "8 Sidor", "targets": ["onsdag/nn"]}
 {"id": "lb:10f273a2-10801639", "unit": 9, "sv": "Inte i morgon, men nästa dag, då är det torsdag.", "en": ["Not tomorrow, but the next day, then it is Thursday."], "source": "LäSBarT", "targets": ["torsdag/nn"]}
 {"id": "8s:be56baa", "unit": 9, "sv": "På söndag börjar VM.", "en": ["On Sunday the World Cup starts.", "The World Cup starts on Sunday.", "On Sunday the World Championship begins."], "source": "8 Sidor", "targets": ["söndag/nn"]}
-{"id": "ct:f0309927-f0326a3f", "unit": 9, "sv": "Det är natt.", "en": ["It is night."], "source": "COCTAILL", "targets": ["natt/nn"]}
+{"id": "r1:749033e9d-7497567a8", "unit": 9, "sv": "Natten blir sen.", "en": ["The night gets late.", "The night is getting late."], "source": "Bonnier novels", "targets": ["natt/nn"]}
+{"id": "r1:5d91f0540-5d9884ff0", "unit": 9, "sv": "Jag vill gärna komma.", "en": ["I would like to come.", "I would love to come.", "I would gladly come."], "source": "Bonnier novels", "targets": ["gärna/x"]}
 {"id": "lb:8aa8afc36-8ac112176", "unit": 9, "sv": "Varje dag händer mycket i Västra Götalandsregionen.", "en": ["Every day a lot happens in the Västra Götaland region.", "Every day much happens in the Västra Götaland region."], "source": "LäSBarT", "targets": ["varje/x"]}
 {"id": "8s:a4a7304", "unit": 9, "sv": "På måndag är vi tillbaka igen som vanligt.", "en": ["On Monday we are back again as usual.", "On Monday we will be back again as usual."], "source": "8 Sidor", "targets": ["måndag/nn", "vanlig/av"]}
-{"id": "8s:3e61700", "unit": 9, "sv": "Vi är tillbaka igen på måndag.", "en": ["We are back again on Monday.", "We will be back again on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
-{"id": "8s:4c9e16d", "unit": 9, "sv": "Sverige möter Danmark i kväll, måndag.", "en": ["Sweden meets Denmark tonight, Monday.", "Sweden plays Denmark tonight, Monday.", "Sweden meets Denmark this evening, Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
 {"id": "8s:880d8b9", "unit": 9, "sv": "I dag, måndag, möter Sverige Spanien.", "en": ["Today, Monday, Sweden meets Spain.", "Today, Monday, Sweden plays Spain."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "8s:88bb4c2", "unit": 9, "sv": "Idag, måndag, spelar Sverige mot Slovakien.", "en": ["Today, Monday, Sweden plays against Slovakia.", "Today, Monday, Sweden is playing against Slovakia.", "Today, Monday, Sweden plays Slovakia."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "8s:befa2e3", "unit": 9, "sv": "I kväll, måndag, möter Sverige Danmark.", "en": ["Tonight, Monday, Sweden meets Denmark.", "Tonight, Monday, Sweden plays Denmark.", "This evening, Monday, Sweden meets Denmark."], "source": "8 Sidor", "targets": ["måndag/nn"]}
 {"id": "lb:324365f3c-3288fe411", "unit": 9, "sv": "På tisdag möter Sverige Slovakien.", "en": ["On Tuesday Sweden meets Slovakia.", "On Tuesday Sweden plays Slovakia."], "source": "LäSBarT", "targets": ["tisdag/nn"]}
 {"id": "8s:3effbc5", "unit": 9, "sv": "På tisdag spelar Sverige mot Danmark.", "en": ["On Tuesday Sweden plays against Denmark.", "On Tuesday Sweden is playing against Denmark.", "On Tuesday Sweden plays Denmark."], "source": "8 Sidor", "targets": ["tisdag/nn"]}
-{"id": "8s:72cc084", "unit": 9, "sv": "Sverige spelar mot Slovakien på tisdag.", "en": ["Sweden plays against Slovakia on Tuesday.", "Sweden is playing against Slovakia on Tuesday.", "Sweden plays Slovakia on Tuesday."], "source": "8 Sidor", "targets": ["tisdag/nn"]}
+{"id": "8s:8823622", "unit": 9, "sv": "Sverige spelar mot Italien på tisdag.", "en": ["Sweden plays against Italy on Tuesday.", "Sweden is playing against Italy on Tuesday.", "Sweden plays Italy on Tuesday."], "source": "8 Sidor", "targets": ["tisdag/nn"]}
 {"id": "8s:dbfe841", "unit": 9, "sv": "På tisdagen spelar Sverige mot Island.", "en": ["On Tuesday Sweden plays against Iceland.", "On Tuesday Sweden is playing against Iceland.", "On the Tuesday Sweden plays against Iceland."], "source": "8 Sidor", "targets": ["tisdag/nn"]}
 {"id": "8s:06133fa", "unit": 9, "sv": "På tisdagen ska Sverige spela mot Norge.", "en": ["On Tuesday Sweden is going to play against Norway.", "On Tuesday Sweden will play against Norway.", "On the Tuesday Sweden will play against Norway."], "source": "8 Sidor", "targets": ["tisdag/nn"]}
 {"id": "8s:85adb11", "unit": 9, "sv": "På torsdagen fortsätter EM.", "en": ["On Thursday the European Championship continues.", "The European Championship continues on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}

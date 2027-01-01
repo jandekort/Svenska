@@ -490,3 +490,9 @@
 {"id": "8s:8562396", "verdict": "reject", "reason": "specific news event, violent"}
 {"id": "r1:4e01e66a8-4e0f597d0", "verdict": "reject", "reason": "colloquial spelling: Dom"}
 {"id": "lb:b19ef283d-b15900163", "verdict": "reject", "reason": "needs context: unclear 'han'"}
+{"id": "8s:f998211", "verdict": "ok", "en": ["Right now she is travelling across the Atlantic Ocean in a sailboat.", "Right now she is traveling across the Atlantic Ocean in a sailing boat."]}
+{"id": "r1:4b72af96c-4b7534170", "verdict": "reject", "reason": "needs context: a third of what is unclear"}
+{"id": "r1:4fe84f1dc-4fea43c2a", "verdict": "ok", "en": ["There was no reason to stay.", "There was no reason to remain."]}
+{"id": "r1:5e381408b-5e34483d1", "verdict": "reject", "reason": "needs context: unclear 'det', colloquial 'liksom'"}
+{"id": "r1:5e3aa4bc2-5e3b056c4", "verdict": "reject", "reason": "needs context: unclear 'den', colloquial 'liksom'"}
+{"id": "r1:61fe0cdcf-61f707353", "verdict": "ok", "en": ["Reine did not listen so carefully to the explanations.", "Reine did not listen very carefully to the explanations."]}

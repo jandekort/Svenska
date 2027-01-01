@@ -454,3 +454,16 @@
 {"id": "8s:962d5a8", "verdict": "ok", "en": ["Tomato is a vegetable.", "The tomato is a vegetable."]}
 {"id": "8s:c4ede8a", "verdict": "ok", "en": ["The shops buy cheaper vegetables from Holland.", "The stores buy cheaper vegetables from Holland.", "The shops are buying cheaper vegetables from Holland."]}
 {"id": "ct:9d03df31-9d9a7c0b", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:e1c3dfb07-e1cd0bae3", "verdict": "ok", "en": ["Slowly they came into calm water.", "They slowly came into calm water."]}
+{"id": "8s:7eee0e4", "verdict": "ok", "en": ["This year's season has just begun.", "This year's season has just started."]}
+{"id": "r1:a0e7546f7-a0e6388d7", "verdict": "ok", "en": ["He suddenly turns up again.", "He suddenly shows up again.", "He suddenly appears again."]}
+{"id": "r1:49cd21797-49cba564b", "verdict": "ok", "en": ["I pressed her closer to me.", "I pushed her closer to me."]}
+{"id": "8s:4c0dd0b", "verdict": "ok", "en": ["Butter has become more popular in Sweden in recent years."]}
+{"id": "8s:03c541d", "verdict": "reject", "reason": "needs context: unclear what scale the colours belong to"}
+{"id": "8s:069bf29", "verdict": "ok", "en": ["Many people no longer have anywhere to live.", "Many people do not have anywhere to live any longer."]}
+{"id": "8s:be1afa9", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:f3c5e96", "verdict": "ok", "en": ["He cannot play any more this season.", "He cannot play anymore this season."]}
+{"id": "8s:1385c09", "verdict": "reject", "reason": "needs context: unclear which young animals"}
+{"id": "8s:888d69e", "verdict": "reject", "reason": "needs context: unclear 'det' and which country"}
+{"id": "8s:a40441a", "verdict": "ok", "en": ["Many of the planes are more than thirty years old.", "Many of the planes are over thirty years old."]}
+{"id": "8s:cc1f3ee", "verdict": "ok", "en": ["Earlier this year he came out with his first record.", "Earlier this year he released his first record.", "Earlier this year he came out with his first album."]}

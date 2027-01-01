@@ -351,3 +351,16 @@
 {"id": "r1:749ca5ccf-7497a6e71", "verdict": "ok", "en": ["That afternoon they go to the sea together.", "That afternoon they walk to the sea together."]}
 {"id": "8s:beba777", "verdict": "ok", "en": ["The island of Cyprus is in the Mediterranean.", "The island of Cyprus is in the Mediterranean Sea.", "The island of Cyprus lies in the Mediterranean."]}
 {"id": "r1:4e0d18098-4e02a7579", "verdict": "ok", "en": ["What kind of people are there inside the hotel?", "What sort of people are in the hotel?", "What kind of people are in the hotel?"]}
+{"id": "8s:85be12a", "verdict": "ok", "en": ["In northern Sweden there is a lot of snow.", "There is a lot of snow in northern Sweden.", "In northern Sweden there is much snow."]}
+{"id": "8s:850a605", "verdict": "reject", "reason": "needs context: unclear 'det' and which country"}
+{"id": "8s:1347860", "verdict": "ok", "en": ["In northern Sweden there can be snow.", "In northern Sweden snow can come.", "There may be snow in northern Sweden."]}
+{"id": "r1:0e9db7576-0e9f7dba0", "verdict": "ok", "en": ["This does not work!", "This is not working!", "This will not do!"]}
+{"id": "r1:8328c8114-8321fa68a", "verdict": "ok", "en": ["How is this possible?"]}
+{"id": "lb:32deae84a-326b35572", "verdict": "ok", "en": ["He has a nice job at a university in Australia.", "He has a good job at a university in Australia."]}
+{"id": "8s:0651c77", "verdict": "ok", "en": ["She is in the capital Kabul.", "She is in the capital, Kabul."]}
+{"id": "8s:132e74c", "verdict": "ok", "en": ["He lives in the capital Madrid.", "He lives in the capital, Madrid."]}
+{"id": "ct:a231686-a2b8a2c", "verdict": "ok", "en": ["He eats breakfast at the hotel at half past seven in the morning.", "He has breakfast at the hotel at half past seven in the morning.", "He eats breakfast at the hotel at seven thirty in the morning."]}
+{"id": "8s:465b707", "verdict": "reject", "reason": "needs context: capital of an unnamed country"}
+{"id": "8s:72ed8f2", "verdict": "reject", "reason": "needs context: news event, unnamed capital"}
+{"id": "8s:7b2d77e", "verdict": "ok", "en": ["Erik Ralsgård works in the church.", "Erik Ralsgård works at the church."]}
+{"id": "r1:289d0a13a-289f726f5", "verdict": "ok", "en": ["She is staying at one hotel and he at another.", "She lives at one hotel and he at another.", "She is staying at a hotel and he at another."]}

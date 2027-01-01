@@ -432,3 +432,8 @@
 {"id": "8s:db86deb", "verdict": "ok", "en": ["In the middle of the match there was trouble.", "In the middle of the match there was a fight.", "There was trouble in the middle of the match."]}
 {"id": "r1:2df68f0e0-2df2a20bc", "verdict": "ok", "en": ["He got up and walked up to the stage.", "He stood up and went up to the stage."]}
 {"id": "8s:031025c", "verdict": "reject", "reason": "needs context: specific news item"}
+{"id": "8s:0644439", "verdict": "ok", "en": ["They did not get enough food.", "They were not given enough food."]}
+{"id": "lb:321101ced-32d510b30", "verdict": "reject", "reason": "unsuitable content: violent (bomb)"}
+{"id": "r1:cb41bebd9-cb411a302", "verdict": "ok", "en": ["She joined in his laughter.", "She joined in with his laughter."]}
+{"id": "r1:ed680d122-ed664071a", "verdict": "ok", "en": ["Philip tried to join in the laughter.", "Philip tried to join in with the laughter."]}
+{"id": "r1:2895b48c1-2896a66dc", "verdict": "ok", "en": ["He laughed again, a rather bitter laugh.", "He laughed again, a quite bitter laugh.", "He laughed again, a fairly bitter laugh."]}

@@ -408,3 +408,12 @@
 {"id": "8s:467f4b8", "verdict": "reject", "reason": "grammar: s-passive (behövs) not listed"}
 {"id": "8s:4783f4f", "verdict": "ok", "en": ["The people need food, clothes and medicines.", "The people need food, clothes and medicine."]}
 {"id": "r1:acb8d76cd-acb371259", "verdict": "ok", "en": ["His clothes were cheap."]}
+{"id": "8s:0a8e620", "verdict": "ok", "en": ["Last night there was an ice hockey match in the NHL league.", "Last night there was an ice hockey game in the NHL league."]}
+{"id": "r1:61f088dfb-61fc55b70", "verdict": "ok", "en": ["It was barely half past eight and he was hungry.", "It was just under half past eight and he was hungry."]}
+{"id": "8s:85dcb64", "verdict": "reject", "reason": "needs context; 'kommer' without 'att' is not a form to imitate"}
+{"id": "8s:cc14090", "verdict": "reject", "reason": "needs context: unclear 'det', specific news item"}
+{"id": "lb:153a117d-1515a9cc", "verdict": "ok", "en": ["We took along as many things as we could carry.", "We brought as many things as we could carry.", "We took as many things as we were able to carry."]}
+{"id": "r1:4fe483ad0-4fe5a768b", "verdict": "reject", "reason": "needs context; dated idiom 'se i synen'"}
+{"id": "8s:3ee4955", "verdict": "reject", "reason": "needs context: unclear 'de' and what the permit is for"}
+{"id": "8s:be87773", "verdict": "ok", "en": ["What a start he got at the new job.", "What a start he had at the new job."]}
+{"id": "8s:72f6393", "verdict": "ok", "en": ["What a start it was for Sweden in the junior world championships in skiing.", "What a start it was for Sweden at the junior world championships in skiing."]}

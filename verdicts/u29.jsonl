@@ -477,3 +477,12 @@
 {"id": "r1:35316ef7f-35376cd89", "verdict": "reject", "reason": "specific news person/event"}
 {"id": "lb:32448e8f6-32367dcab", "verdict": "reject", "reason": "needs context"}
 {"id": "ct:297343a-29e7dfe", "verdict": "ok", "en": ["What are you up to tonight?", "What are you doing tonight?", "What are you up to this evening?"]}
+{"id": "ct:a4ca088-a44e034", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:6e5ace9f7-6e56145f4", "verdict": "ok", "en": ["This song always made her cry."]}
+{"id": "r1:49c2f6ccd-49cff2f72", "verdict": "reject", "reason": "needs context; colloquial sen"}
+{"id": "r1:7490b8e48-749f75870", "verdict": "reject", "reason": "error in the Swedish: garbled fragment"}
+{"id": "r1:353a15938-353822367", "verdict": "ok", "en": ["Our girls must get an education.", "Our girls have to get an education.", "Our girls must get education."]}
+{"id": "lb:2a1ca0b1-2a08f12e", "verdict": "ok", "en": ["He thinks that they are in fifth grade.", "He thinks they are in the fifth grade.", "He believes that they are in fifth grade."]}
+{"id": "r1:4e003fe18-4e0ec0049", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8aa5363bf-8a31c97a1", "verdict": "ok", "en": ["Mikael began to like Elvis and his songs very much.", "Mikael started to like Elvis and his songs a lot."]}
+{"id": "r1:4e0cf6e27-4e02685bb", "verdict": "ok", "en": ["It looked terrible.", "It looked awful."]}

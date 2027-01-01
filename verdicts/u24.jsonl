@@ -382,3 +382,6 @@
 {"id": "8s:47b78fb", "verdict": "ok", "en": ["He also said something about a knife."]}
 {"id": "ct:f0f56922-f0409eae", "verdict": "ok", "en": ["The teacher points.", "The teacher is pointing."]}
 {"id": "lb:15234f2a-153c7274", "verdict": "ok", "en": ["He pointed up towards the bridge.", "He pointed up toward the bridge.", "He pointed up at the bridge."]}
+{"id": "ct:a280df6-a2641fe", "verdict": "ok", "en": ["What time was it four hours ago?"]}
+{"id": "ct:f023ad7f-f054b5cd", "verdict": "reject", "reason": "needs context: unclear 'they', question about an unseen text"}
+{"id": "ct:f0576c81-f05e57a4", "verdict": "reject", "reason": "needs context: unclear 'she', question about an unseen text"}

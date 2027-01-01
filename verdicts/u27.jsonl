@@ -423,3 +423,19 @@
 {"id": "r1:d39da32fa-d398c4fd9", "verdict": "ok", "en": ["Love was for the young."]}
 {"id": "lb:8ab30cfea-8a219a4da", "verdict": "ok", "en": ["How will it be for them in the future?", "How will things be for them in the future?"]}
 {"id": "8s:85c3930", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b126b0d71-b1f941910", "verdict": "ok", "en": ["It was a matter of seconds.", "It was a question of seconds."]}
+{"id": "r1:acbb9df96-acbca1f11", "verdict": "ok", "en": ["The day began to get warm.", "The day started to get warm.", "The day began to become warm."]}
+{"id": "lb:b1846928a-b1f06b533", "verdict": "ok", "en": ["The day was warm."]}
+{"id": "8s:4c067cd", "verdict": "reject", "reason": "needs context: 'det brottet' refers to an unseen news event"}
+{"id": "r1:01d817b20-01d2a43d0", "verdict": "ok", "en": ["The summer became long and warm.", "The summer was long and warm.", "The summer turned out long and warm."]}
+{"id": "8s:966f83c", "verdict": "ok", "en": ["Every year a survey about crime comes out.", "Every year there is a survey about crime.", "Every year a survey on crime is published."]}
+{"id": "lb:8ae88f125-8a4a019c1", "verdict": "ok", "en": ["Which issues do you think are important in the election this autumn?", "Which issues do you think are important in the election this fall?", "Which questions do you think are important in the election this autumn?"]}
+{"id": "lb:32b776a65-329e2c2ba", "verdict": "ok", "en": ["This winter began unusually warm.", "This winter started unusually warm.", "This winter began unusually warmly."]}
+{"id": "r1:56ccbe8db-56c92f020", "verdict": "reject", "reason": "needs context: fragmentary novel sentence, 'ovädret' refers to an unseen storm"}
+{"id": "r1:672e9af59-6720f1b2b", "verdict": "ok", "en": ["The girl had stopped screaming.", "The girl had stopped shouting."]}
+{"id": "lb:2a2b16d4-2a1eb59d", "verdict": "ok", "en": ["She has not been out since September.", "She has not been outside since September."]}
+{"id": "8s:966d55f", "verdict": "ok", "en": ["The boat arrives in May.", "The boat will arrive in May.", "The boat gets there in May."]}
+{"id": "lb:32822eff1-321f6a7d0", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:cca0a1e", "verdict": "ok", "en": ["In September there is an election.", "There is an election in September."]}
+{"id": "lb:8aef270dd-8a8005bd9", "verdict": "reject", "reason": "needs context: 'kärlek i vården' is unclear without the surrounding text"}
+{"id": "8s:f0ea31a", "verdict": "reject", "reason": "needs context: specific unseen trial, 'egentligen' answers earlier text"}

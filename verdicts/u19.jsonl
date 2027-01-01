@@ -366,3 +366,22 @@
 {"id": "ct:2c64d492-2c7eb3b7", "verdict": "reject", "reason": "exercise material: refers to a coursebook exercise"}
 {"id": "ct:4c8f6e5a-4c7351c6", "verdict": "ok", "en": ["I do not understand a word.", "I do not understand one word."]}
 {"id": "ct:9dfd6a40-9d1a3650", "verdict": "reject", "reason": "exercise material: sentence about a nonsense word"}
+{"id": "8s:f9641e1", "verdict": "ok", "en": ["All the tickets are sold out.", "All tickets are sold out.", "All the tickets are gone."]}
+{"id": "r1:0355fb1ab-03572ff9b", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a4f273f-a451595", "verdict": "ok", "en": ["It is a house.", "That is a house."]}
+{"id": "r1:a0973d7cc-a0999aa5c", "verdict": "reject", "reason": "needs context: fragment of dialogue"}
+{"id": "8s:0661031", "verdict": "reject", "reason": "needs context: unclear 'de' and problem"}
+{"id": "8s:06dddd9", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:cc9dd17", "verdict": "reject", "reason": "needs context: 'i så fall', specific organisation"}
+{"id": "8s:85b39fc", "verdict": "ok", "en": ["He will be at the station and work for several weeks.", "He is going to be at the station and work for several weeks."]}
+{"id": "8s:465b1db", "verdict": "ok", "en": ["They live in tents or out in nature.", "They are living in tents or out in nature."]}
+{"id": "8s:7e8225a", "verdict": "ok", "en": ["In several places people have to live in tents.", "In several places people must live in tents."]}
+{"id": "8s:857da61", "verdict": "ok", "en": ["Some even live in tents.", "Some people even live in tents."]}
+{"id": "8s:f327d87", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:f9aed5c", "verdict": "ok", "en": ["All the rain makes the water rise in the lake.", "All the rain is making the water rise in the lake."]}
+{"id": "8s:0a9e735", "verdict": "reject", "reason": "needs context: unclear who and which building"}
+{"id": "8s:16bd5ec", "verdict": "ok", "en": ["Tonight, Friday, something special is happening in the sky.", "This evening, Friday, something special is happening in the sky."]}
+{"id": "8s:7ea4787", "verdict": "ok", "en": ["She lives in a house in the countryside in Småland.", "She lives in a house in the country in Småland."]}
+{"id": "r1:56cb76df3-56c813a1c", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "r1:7e4da704e-7e4b80e5f", "verdict": "ok", "en": ["It is not the house.", "That is not the house."]}
+{"id": "r1:8d9803f0b-8d9b7cde8", "verdict": "reject", "reason": "needs context: unclear 'där'"}

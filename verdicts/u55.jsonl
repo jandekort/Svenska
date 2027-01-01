@@ -482,3 +482,17 @@
 {"id": "8s:1338a08", "verdict": "reject", "reason": "unplaced news claim, political"}
 {"id": "ct:4c8069c0-4c689afd", "verdict": "ok", "en": ["Are the figures correct?", "Are the numbers right?"]}
 {"id": "ct:4ce34678-4c2c4c8e", "verdict": "ok", "en": ["What do the figures say?", "What do the numbers say?"]}
+{"id": "r1:7e4bd6326-7e4096557", "verdict": "reject", "reason": "needs context: Snus is a nickname here, misleading for the new word snus"}
+{"id": "lb:8ace86830-8a535ce47", "verdict": "ok", "en": ["Many will probably get divorced in the future.", "Many people will probably divorce in the future."]}
+{"id": "8s:4767e8f", "verdict": "ok", "en": ["Environmentally friendly cars are what everyone wishes for.", "Environmentally friendly cars are what everyone wants."]}
+{"id": "8s:7b74eb4", "verdict": "reject", "reason": "needs context: unclear what figure 'det' refers to"}
+{"id": "8s:7e84bcc", "verdict": "ok", "en": ["Most of the countries in Europe are democracies.", "Most countries in Europe are democracies."]}
+{"id": "8s:7ee079a", "verdict": "ok", "en": ["Democracy is getting weaker in the world.", "Democracy is becoming weaker in the world."]}
+{"id": "8s:85514cd", "verdict": "ok", "en": ["Indonesia is counted as the world's third largest democracy.", "Indonesia is considered the world's third largest democracy."]}
+{"id": "8s:85951e0", "verdict": "reject", "reason": "needs context: unclear 'därifrån'"}
+{"id": "r1:49c9ccbe1-49c599805", "verdict": "reject", "reason": "needs context: unclear 'han' and 'därifrån'"}
+{"id": "r1:4e0dae636-4e0f00116", "verdict": "ok", "en": ["Slowly the old man lifts his head.", "Slowly the old man raises his head."]}
+{"id": "lb:2ad4ec0c-2a518f04", "verdict": "ok", "en": ["Felix likes to hang from ropes.", "Felix would like to hang from ropes."]}
+{"id": "r1:502d52226-502246828", "verdict": "ok", "en": ["Fourteen days later she was dead.", "Two weeks later she was dead."]}
+{"id": "lb:3239651a9-325285020", "verdict": "reject", "reason": "specific news event, unclear 'han'"}
+{"id": "ct:a206a3f-a27786d", "verdict": "reject", "reason": "coursebook instruction to the learner"}

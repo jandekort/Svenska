@@ -372,3 +372,10 @@
 {"id": "r1:3537789eb-353962d30", "verdict": "reject", "reason": "colloquial spelling: dom"}
 {"id": "r1:4e04e620c-4e08f9a73", "verdict": "ok", "en": ["The conversation dies away.", "The conversation is dying away.", "The conversation dies down."]}
 {"id": "ct:faab7765-faaf6cbb", "verdict": "ok", "en": ["May I borrow your phone?", "Can I borrow your phone?", "May I borrow your telephone?"]}
+{"id": "ct:d0be2a7-d0e693f", "verdict": "reject", "reason": "exercise instruction to the learner"}
+{"id": "lb:3251c297b-323ca1875", "verdict": "ok", "en": ["The problems are many and difficult to solve.", "The problems are many and hard to solve."]}
+{"id": "ct:2c97d511-2c604534", "verdict": "reject", "reason": "exercise instruction to the learner"}
+{"id": "8s:066d132", "verdict": "reject", "reason": "needs context: unclear 'sådana brott'"}
+{"id": "8s:ccbf1a2", "verdict": "reject", "reason": "needs context: unclear 'det', addressed to unseen politicians"}
+{"id": "r1:56cb0580d-56ceda2ee", "verdict": "ok", "en": ["She is going to have a lesson now.", "She will have a lesson now.", "She is going to have class now."]}
+{"id": "r1:5d928dbbd-5d9c0e36d", "verdict": "reject", "reason": "needs context: unclear 'det'"}

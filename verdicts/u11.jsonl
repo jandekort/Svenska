@@ -347,3 +347,4 @@
 {"id": "8s:13d4f2c", "verdict": "ok", "en": ["The company Tesla makes cars."]}
 {"id": "r1:4b76f4fe4-4b76a8c3f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
 {"id": "8s:13f45be", "verdict": "reject", "reason": "specific news person"}
+{"id": "ct:a2d08fc-a2f3087", "verdict": "ok", "en": ["Bosse comes home from work at a quarter past six in the morning.", "Bosse comes home from work at quarter past six in the morning.", "Bosse gets home from work at a quarter past six in the morning."]}

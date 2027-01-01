@@ -446,3 +446,5 @@
 {"id": "r1:7e4c23b10-7e4fe31a0", "verdict": "ok", "en": ["On the way out she meets Grandfather.", "On the way out she meets Grandpa.", "On her way out she meets Grandfather."]}
 {"id": "ct:f03ac4b7-f0ddc070", "verdict": "ok", "en": ["Why do some get everything?", "Why do some people get everything?"]}
 {"id": "ct:f0e41c7e-f01e902e", "verdict": "ok", "en": ["He arrives at seven o'clock.", "He arrives at seven.", "He gets there at seven o'clock."]}
+{"id": "r1:8e8abd421-8e899e779", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:4cf4a635-4cce72eb", "verdict": "reject", "reason": "needs context: 'förresten ... andra saker' refers to an unseen preceding statement"}

@@ -1337,7 +1337,8 @@
     "klocka/nn",
     "timme/nn",
     "minut/nn",
-    "halv/av"
+    "halv/av",
+    "kvart/nn"
    ],
    "words": [
     {
@@ -1357,6 +1358,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 2
+    },
+    {
+     "key": "kvart/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 3
     },
     {
      "key": "sakna/vb",
@@ -1407,12 +1414,6 @@
      "unlocks": 22
     },
     {
-     "key": "höst/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 29
-    },
-    {
      "key": "minnas/vb",
      "level": "A1",
      "theme": false,
@@ -1434,7 +1435,7 @@
      "key": "spela/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 187
+     "unlocks": 186
     },
     {
      "key": "tisdag/nn",
@@ -1509,7 +1510,7 @@
      "unlocks": 28
     }
    ],
-   "sentences": 922
+   "sentences": 895
   },
   {
    "unit": 9,
@@ -1549,6 +1550,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 31
+    },
+    {
+     "key": "höst/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 30
     },
     {
      "key": "hinna/vb",
@@ -1597,12 +1604,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 22
-    },
-    {
-     "key": "trevlig/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 13
     },
     {
      "key": "vanlig/av",
@@ -1701,7 +1702,7 @@
      "unlocks": 45
     }
    ],
-   "sentences": 788
+   "sentences": 805
   },
   {
    "unit": 10,
@@ -1725,6 +1726,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 18
+    },
+    {
+     "key": "trevlig/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 13
     },
     {
      "key": "kille/nn",
@@ -1787,12 +1794,6 @@
      "unlocks": 18
     },
     {
-     "key": "sedan/x",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 13
-    },
-    {
      "key": "hel/av",
      "level": "A1",
      "theme": false,
@@ -1838,7 +1839,7 @@
      "key": "hem/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 96
+     "unlocks": 95
     },
     {
      "key": "mycken/x",
@@ -1889,7 +1890,7 @@
      "unlocks": 22
     }
    ],
-   "sentences": 624
+   "sentences": 623
   },
   {
    "unit": 11,
@@ -1951,7 +1952,7 @@
      "key": "pappa/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 43
+     "unlocks": 44
     },
     {
      "key": "betala/vb",
@@ -2005,7 +2006,7 @@
      "key": "fler/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 65
+     "unlocks": 64
     },
     {
      "key": "fyra/nl",
@@ -2026,6 +2027,12 @@
      "unlocks": 58
     },
     {
+     "key": "sex/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 33
+    },
+    {
      "key": "pengar/nn",
      "level": "A1",
      "theme": false,
@@ -2036,12 +2043,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 23
-    },
-    {
-     "key": "sex/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 32
     },
     {
      "key": "tag/nn",
@@ -2071,7 +2072,7 @@
      "key": "tusen/nl",
      "level": "A1",
      "theme": false,
-     "unlocks": 38
+     "unlocks": 37
     }
    ],
    "sentences": 2097
@@ -2217,28 +2218,34 @@
      "unlocks": 29
     },
     {
-     "key": "vilket/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 32
-    },
-    {
-     "key": "program/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 41
-    },
-    {
      "key": "välja/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 22
+     "unlocks": 21
     },
     {
      "key": "därför/x",
      "level": "A1",
      "theme": false,
+     "unlocks": 32
+    },
+    {
+     "key": "vilket/x",
+     "level": "A1",
+     "theme": false,
      "unlocks": 33
+    },
+    {
+     "key": "program/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 40
+    },
+    {
+     "key": "visa/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 26
     },
     {
      "key": "alltså/x",
@@ -2251,15 +2258,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 120
-    },
-    {
-     "key": "match/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 240
     }
    ],
-   "sentences": 1742
+   "sentences": 1524
   },
   {
    "unit": 13,
@@ -2324,16 +2325,16 @@
      "unlocks": 13
     },
     {
-     "key": "förälder/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
      "key": "skådespelare/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 19
+    },
+    {
+     "key": "förälder/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
     },
     {
      "key": "efternamn/nn",
@@ -2348,10 +2349,10 @@
      "unlocks": 7
     },
     {
-     "key": "visa/vb",
+     "key": "match/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 29
+     "unlocks": 243
     },
     {
      "key": "sju/nl",
@@ -2444,7 +2445,7 @@
      "unlocks": 20
     }
    ],
-   "sentences": 887
+   "sentences": 1101
   },
   {
    "unit": 14,
@@ -2454,10 +2455,53 @@
     "family",
     "work"
    ],
-   "focus": "vocabulary",
+   "focus": "eating and drinking: bröd, mjölk, kaffe",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "bröd/nn",
+    "mjölk/nn",
+    "kaffe/nn",
+    "frukost/nn",
+    "te/nn",
+    "hungrig/av"
+   ],
    "words": [
+    {
+     "key": "bröd/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 6
+    },
+    {
+     "key": "mjölk/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 9
+    },
+    {
+     "key": "kaffe/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 10
+    },
+    {
+     "key": "frukost/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 5
+    },
+    {
+     "key": "te/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 2
+    },
+    {
+     "key": "hungrig/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 26
+    },
     {
      "key": "fru/nn",
      "level": "A1",
@@ -2534,13 +2578,31 @@
      "key": "äta/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 89
+     "unlocks": 97
+    },
+    {
+     "key": "åtta/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
     },
     {
      "key": "under/x",
      "level": "A1",
      "theme": false,
      "unlocks": 24
+    },
+    {
+     "key": "nio/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 22
+    },
+    {
+     "key": "saknas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 43
     },
     {
      "key": "inne/x",
@@ -2555,52 +2617,10 @@
      "unlocks": 28
     },
     {
-     "key": "saknas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 40
-    },
-    {
      "key": "äntligen/x",
      "level": "A1",
      "theme": false,
      "unlocks": 16
-    },
-    {
-     "key": "namn/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
-     "key": "åtta/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
-     "key": "nio/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 23
-    },
-    {
-     "key": "helt/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 8
-    },
-    {
-     "key": "klaga/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
-    },
-    {
-     "key": "dom/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 35
     },
     {
      "key": "sätta/vb",
@@ -2609,25 +2629,13 @@
      "unlocks": 14
     },
     {
-     "key": "lust/nn",
+     "key": "namn/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 17
-    },
-    {
-     "key": "skratta/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 90
-    },
-    {
-     "key": "sova/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 98
+     "unlocks": 19
     }
    ],
-   "sentences": 661
+   "sentences": 457
   },
   {
    "unit": 15,
@@ -2682,6 +2690,60 @@
      "unlocks": 3
     },
     {
+     "key": "paus/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
+     "key": "klaga/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
+    },
+    {
+     "key": "dom/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
+     "key": "helt/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 8
+    },
+    {
+     "key": "vakna/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
+     "key": "tolv/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
+     "key": "lust/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
+    },
+    {
+     "key": "skratta/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 90
+    },
+    {
+     "key": "sova/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 98
+    },
+    {
      "key": "höra/vb",
      "level": "A1",
      "theme": false,
@@ -2694,34 +2756,16 @@
      "unlocks": 25
     },
     {
-     "key": "paus/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 33
-    },
-    {
      "key": "kolla/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 15
     },
     {
-     "key": "tolv/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
-    },
-    {
      "key": "fantastisk/av",
      "level": "A1",
      "theme": false,
      "unlocks": 24
-    },
-    {
-     "key": "vakna/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
     },
     {
      "key": "spännande/av",
@@ -2742,10 +2786,22 @@
      "unlocks": 35
     },
     {
+     "key": "mat/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 107
+    },
+    {
+     "key": "lista/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 23
+    },
+    {
      "key": "krig/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 187
+     "unlocks": 185
     },
     {
      "key": "risk/nn",
@@ -2760,67 +2816,19 @@
      "unlocks": 22
     },
     {
-     "key": "lista/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 23
-    },
-    {
-     "key": "mat/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 106
-    },
-    {
-     "key": "sjuk/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 133
-    },
-    {
-     "key": "ekonomi/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 31
-    },
-    {
      "key": "lägga/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 16
     },
     {
-     "key": "skriva/vb",
+     "key": "sjuk/av",
      "level": "A1",
      "theme": false,
-     "unlocks": 76
-    },
-    {
-     "key": "varifrån/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 15
-    },
-    {
-     "key": "va/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 26
-    },
-    {
-     "key": "stad/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 144
-    },
-    {
-     "key": "ropa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 15
+     "unlocks": 133
     }
    ],
-   "sentences": 1173
+   "sentences": 1141
   },
   {
    "unit": 16,
@@ -2841,19 +2849,31 @@
      "key": "svensk/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 93
+     "unlocks": 91
+    },
+    {
+     "key": "stad/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 153
     },
     {
      "key": "läsa/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 81
+     "unlocks": 77
+    },
+    {
+     "key": "skriva/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 80
     },
     {
      "key": "film/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 141
+     "unlocks": 142
     },
     {
      "key": "bok/nn",
@@ -2871,13 +2891,13 @@
      "key": "värld/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 53
+     "unlocks": 52
     },
     {
      "key": "sjunga/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 39
+     "unlocks": 38
     },
     {
      "key": "dansa/vb",
@@ -2910,6 +2930,12 @@
      "unlocks": 20
     },
     {
+     "key": "ekonomi/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
      "key": "enkel/av",
      "level": "A1",
      "theme": false,
@@ -2940,10 +2966,28 @@
      "unlocks": 18
     },
     {
+     "key": "varifrån/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 15
+    },
+    {
      "key": "arg/av",
      "level": "A1",
      "theme": false,
      "unlocks": 121
+    },
+    {
+     "key": "dricka/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 67
+    },
+    {
+     "key": "gitarr/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 14
     },
     {
      "key": "södra/av",
@@ -2958,55 +3002,19 @@
      "unlocks": 29
     },
     {
-     "key": "norra/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 31
-    },
-    {
-     "key": "universitet/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 19
-    },
-    {
-     "key": "kyrka/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 20
-    },
-    {
-     "key": "huvudstad/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 31
-    },
-    {
-     "key": "resa/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 23
-    },
-    {
-     "key": "fylla/vb",
+     "key": "ropa/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 12
+     "unlocks": 16
     },
     {
-     "key": "mitt/x",
+     "key": "va/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 23
-    },
-    {
-     "key": "gitarr/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 13
+     "unlocks": 26
     }
    ],
-   "sentences": 1436
+   "sentences": 1653
   },
   {
    "unit": 17,
@@ -3024,16 +3032,52 @@
    "practise": [],
    "words": [
     {
-     "key": "ö/nn",
+     "key": "kyrka/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 24
+     "unlocks": 20
+    },
+    {
+     "key": "universitet/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 19
+    },
+    {
+     "key": "norra/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 30
+    },
+    {
+     "key": "huvudstad/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 31
+    },
+    {
+     "key": "resa/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 23
     },
     {
      "key": "snö/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 26
+     "unlocks": 25
+    },
+    {
+     "key": "ö/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 23
+    },
+    {
+     "key": "hotell/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 16
     },
     {
      "key": "hav/nn",
@@ -3048,12 +3092,6 @@
      "unlocks": 24
     },
     {
-     "key": "sten/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 11
-    },
-    {
      "key": "text/nn",
      "level": "A1",
      "theme": true,
@@ -3066,40 +3104,22 @@
      "unlocks": 16
     },
     {
-     "key": "hotell/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 14
-    },
-    {
-     "key": "gata/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 15
-    },
-    {
-     "key": "museum/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 23
-    },
-    {
-     "key": "bibliotek/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
-    },
-    {
-     "key": "simma/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 12
-    },
-    {
      "key": "denna/x",
      "level": "A1",
      "theme": false,
      "unlocks": 67
+    },
+    {
+     "key": "mitt/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
+    },
+    {
+     "key": "svara/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 73
     },
     {
      "key": "olycka/nn",
@@ -3108,10 +3128,10 @@
      "unlocks": 30
     },
     {
-     "key": "svara/vb",
+     "key": "fylla/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 73
+     "unlocks": 12
     },
     {
      "key": "försvinna/vb",
@@ -3178,21 +3198,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 13
-    },
-    {
-     "key": "kurs/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 14
-    },
-    {
-     "key": "oväder/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 37
     }
    ],
-   "sentences": 1153
+   "sentences": 1192
   },
   {
    "unit": 18,
@@ -3210,10 +3218,46 @@
    ],
    "words": [
     {
+     "key": "sten/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 10
+    },
+    {
      "key": "historia/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 18
+    },
+    {
+     "key": "sjö/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
+    },
+    {
+     "key": "simma/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 13
+    },
+    {
+     "key": "museum/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 23
+    },
+    {
+     "key": "gata/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 15
+    },
+    {
+     "key": "bibliotek/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
     },
     {
      "key": "tunnelbana/nn",
@@ -3226,12 +3270,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 12
-    },
-    {
-     "key": "sjö/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 8
     },
     {
      "key": "station/nn",
@@ -3252,34 +3290,16 @@
      "unlocks": 10
     },
     {
-     "key": "park/nn",
+     "key": "kurs/nn",
      "level": "A1",
-     "theme": true,
-     "unlocks": 9
+     "theme": false,
+     "unlocks": 14
     },
     {
-     "key": "tält/nn",
+     "key": "oväder/nn",
      "level": "A1",
-     "theme": true,
-     "unlocks": 11
-    },
-    {
-     "key": "tavla/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 7
-    },
-    {
-     "key": "måla/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
-    },
-    {
-     "key": "himmel/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 7
+     "theme": false,
+     "unlocks": 37
     },
     {
      "key": "spelare/nn",
@@ -3294,28 +3314,28 @@
      "unlocks": 13
     },
     {
+     "key": "ur/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
      "key": "släppa/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 20
     },
     {
-     "key": "ur/x",
+     "key": "tur/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 19
+     "unlocks": 15
     },
     {
      "key": "kort/av",
      "level": "A1",
      "theme": false,
      "unlocks": 17
-    },
-    {
-     "key": "tur/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 14
     },
     {
      "key": "sida/nn",
@@ -3351,7 +3371,7 @@
      "key": "elva/nl",
      "level": "A1",
      "theme": false,
-     "unlocks": 15
+     "unlocks": 14
     },
     {
      "key": "fråga/vb",
@@ -3360,25 +3380,13 @@
      "unlocks": 62
     },
     {
-     "key": "hus/nn",
+     "key": "köpa/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 70
-    },
-    {
-     "key": "strax/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 15
-    },
-    {
-     "key": "störa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
+     "unlocks": 68
     }
    ],
-   "sentences": 615
+   "sentences": 658
   },
   {
    "unit": 19,
@@ -3389,10 +3397,77 @@
     "geography",
     "arts"
    ],
-   "focus": "vocabulary",
+   "focus": "finding the way: vänster, höger, rakt fram",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "vänster/nn",
+    "vänster/av",
+    "höger/av",
+    "rak/av",
+    "biljett/nn",
+    "station/nn"
+   ],
    "words": [
+    {
+     "key": "vänster/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 2
+    },
+    {
+     "key": "vänster/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 1
+    },
+    {
+     "key": "höger/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 4
+    },
+    {
+     "key": "rak/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 6
+    },
+    {
+     "key": "biljett/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 8
+    },
+    {
+     "key": "park/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
+    },
+    {
+     "key": "tält/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 11
+    },
+    {
+     "key": "tavla/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 7
+    },
+    {
+     "key": "måla/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
+    },
+    {
+     "key": "himmel/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 7
+    },
     {
      "key": "amerikansk/av",
      "level": "A1",
@@ -3400,16 +3475,16 @@
      "unlocks": 10
     },
     {
-     "key": "bro/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 11
-    },
-    {
      "key": "karta/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 7
+    },
+    {
+     "key": "bro/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 11
     },
     {
      "key": "kinesisk/av",
@@ -3436,58 +3511,16 @@
      "unlocks": 6
     },
     {
-     "key": "spansk/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
-     "key": "kamera/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
-     "key": "slott/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 8
-    },
-    {
-     "key": "vandra/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 8
-    },
-    {
-     "key": "föreställning/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
-     "key": "köpa/vb",
+     "key": "hus/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 68
-    },
-    {
-     "key": "ifrån/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
-    },
-    {
-     "key": "fixa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 14
+     "unlocks": 73
     },
     {
      "key": "vatten/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 72
+     "unlocks": 76
     },
     {
      "key": "stiga/vb",
@@ -3496,10 +3529,22 @@
      "unlocks": 18
     },
     {
-     "key": "fel/nn",
+     "key": "ifrån/x",
      "level": "A1",
      "theme": false,
      "unlocks": 19
+    },
+    {
+     "key": "strax/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 15
+    },
+    {
+     "key": "fel/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
     },
     {
      "key": "naturligtvis/x",
@@ -3508,61 +3553,31 @@
      "unlocks": 25
     },
     {
-     "key": "tyvärr/x",
+     "key": "störa/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 10
+     "unlocks": 20
     },
     {
-     "key": "fet/av",
+     "key": "fixa/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 14
+    },
+    {
+     "key": "duscha/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 12
     },
     {
      "key": "ord/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 66
-    },
-    {
-     "key": "rolig/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 76
-    },
-    {
-     "key": "dö/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 101
-    },
-    {
-     "key": "kännas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 45
-    },
-    {
-     "key": "normal/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 12
-    },
-    {
-     "key": "lik/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 14
-    },
-    {
-     "key": "sjutton/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 10
     }
    ],
-   "sentences": 667
+   "sentences": 473
   },
   {
    "unit": 20,
@@ -3591,6 +3606,24 @@
      "unlocks": 63
     },
     {
+     "key": "kamera/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 7
+    },
+    {
+     "key": "spansk/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
+    },
+    {
+     "key": "slott/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 8
+    },
+    {
      "key": "fransk/av",
      "level": "A1",
      "theme": true,
@@ -3601,6 +3634,18 @@
      "level": "A1",
      "theme": true,
      "unlocks": 8
+    },
+    {
+     "key": "vandra/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 8
+    },
+    {
+     "key": "föreställning/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
     },
     {
      "key": "finsk/av",
@@ -3633,40 +3678,58 @@
      "unlocks": 2
     },
     {
-     "key": "sång/nn",
+     "key": "fet/av",
      "level": "A1",
-     "theme": true,
-     "unlocks": 6
+     "theme": false,
+     "unlocks": 14
     },
     {
-     "key": "djup/av",
+     "key": "rolig/av",
      "level": "A1",
-     "theme": true,
-     "unlocks": 2
+     "theme": false,
+     "unlocks": 76
     },
     {
-     "key": "grekisk/av",
+     "key": "tyvärr/x",
      "level": "A1",
-     "theme": true,
-     "unlocks": 3
+     "theme": false,
+     "unlocks": 10
     },
     {
-     "key": "japansk/av",
+     "key": "dö/vb",
      "level": "A1",
-     "theme": true,
-     "unlocks": 2
+     "theme": false,
+     "unlocks": 101
     },
     {
-     "key": "rita/vb",
+     "key": "kännas/vb",
      "level": "A1",
-     "theme": true,
-     "unlocks": 5
+     "theme": false,
+     "unlocks": 45
+    },
+    {
+     "key": "normal/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 12
+    },
+    {
+     "key": "lik/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 14
     },
     {
      "key": "resultat/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 23
+    },
+    {
+     "key": "sjutton/nl",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 10
     },
     {
      "key": "ett/x",
@@ -3690,7 +3753,7 @@
      "key": "lyssna/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 65
+     "unlocks": 64
     },
     {
      "key": "dela/vb",
@@ -3699,61 +3762,13 @@
      "unlocks": 11
     },
     {
-     "key": "duscha/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 11
-    },
-    {
-     "key": "dricka/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 37
-    },
-    {
      "key": "skina/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 11
-    },
-    {
-     "key": "samlas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 29
-    },
-    {
-     "key": "överens/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 21
-    },
-    {
-     "key": "apotek/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 9
-    },
-    {
-     "key": "skrika/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 10
-    },
-    {
-     "key": "pris/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 97
-    },
-    {
-     "key": "lösa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 22
     }
    ],
-   "sentences": 520
+   "sentences": 582
   },
   {
    "unit": 21,
@@ -3774,7 +3789,7 @@
      "key": "tidning/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 56
+     "unlocks": 52
     },
     {
      "key": "flytta/vb",
@@ -3810,7 +3825,7 @@
      "key": "säng/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 41
+     "unlocks": 42
     },
     {
      "key": "telefon/nn",
@@ -3828,25 +3843,25 @@
      "key": "dator/nn",
      "level": "A1",
      "theme": true,
+     "unlocks": 31
+    },
+    {
+     "key": "kök/nn",
+     "level": "A1",
+     "theme": true,
      "unlocks": 32
     },
     {
      "key": "dörr/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 32
-    },
-    {
-     "key": "stänga/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 57
+     "unlocks": 33
     },
     {
      "key": "viktig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 197
+     "unlocks": 194
     },
     {
      "key": "säker/av",
@@ -3870,13 +3885,13 @@
      "key": "parti/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 127
+     "unlocks": 123
     },
     {
      "key": "väldig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 124
+     "unlocks": 122
     },
     {
      "key": "rida/vb",
@@ -3888,19 +3903,19 @@
      "key": "riksdag/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 112
+     "unlocks": 111
     },
     {
      "key": "tävla/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 145
+     "unlocks": 141
     },
     {
      "key": "bero/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 103
+     "unlocks": 102
     },
     {
      "key": "verkligen/x",
@@ -3912,34 +3927,34 @@
      "key": "chans/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 102
-    },
-    {
-     "key": "kommun/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 97
+     "unlocks": 95
     },
     {
      "key": "alls/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 71
+     "unlocks": 72
+    },
+    {
+     "key": "kommun/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 95
+    },
+    {
+     "key": "stänga/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 58
     },
     {
      "key": "fast/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 74
-    },
-    {
-     "key": "fönster/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 23
+     "unlocks": 75
     }
    ],
-   "sentences": 3468
+   "sentences": 3425
   },
   {
    "unit": 22,
@@ -3962,10 +3977,10 @@
      "unlocks": 46
     },
     {
-     "key": "kök/nn",
+     "key": "fönster/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 48
+     "unlocks": 44
     },
     {
      "key": "full/av",
@@ -3998,12 +4013,6 @@
      "unlocks": 26
     },
     {
-     "key": "trädgård/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 24
-    },
-    {
      "key": "tung/av",
      "level": "A1",
      "theme": true,
@@ -4013,19 +4022,25 @@
      "key": "guld/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 99
+     "unlocks": 98
     },
     {
-     "key": "papper/nn",
+     "key": "trädgård/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 24
+     "unlocks": 23
     },
     {
      "key": "present/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 20
+    },
+    {
+     "key": "papper/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 23
     },
     {
      "key": "undersökning/nn",
@@ -4043,13 +4058,13 @@
      "key": "i_går/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 66
+     "unlocks": 64
     },
     {
      "key": "precis/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 110
+     "unlocks": 108
     },
     {
      "key": "verka/vb",
@@ -4061,19 +4076,19 @@
      "key": "stirra/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 144
-    },
-    {
-     "key": "sucka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 102
+     "unlocks": 145
     },
     {
      "key": "ändå/x",
      "level": "A2",
      "theme": false,
      "unlocks": 97
+    },
+    {
+     "key": "sucka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 93
     },
     {
      "key": "ens/x",
@@ -4091,13 +4106,7 @@
      "key": "stoppa/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 115
-    },
-    {
-     "key": "genom/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 38
+     "unlocks": 114
     },
     {
      "key": "tveka/vb",
@@ -4106,25 +4115,31 @@
      "unlocks": 56
     },
     {
+     "key": "genom/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 37
+    },
+    {
+     "key": "samlas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 77
+    },
+    {
      "key": "någonting/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 86
+     "unlocks": 85
     },
     {
-     "key": "regering/nn",
+     "key": "tvåa/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 598
-    },
-    {
-     "key": "minister/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 149
+     "unlocks": 125
     }
    ],
-   "sentences": 14282
+   "sentences": 13462
   },
   {
    "unit": 23,
@@ -4156,13 +4171,19 @@
      "key": "stol/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 22
+     "unlocks": 21
     },
     {
      "key": "boll/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 34
+     "unlocks": 33
+    },
+    {
+     "key": "teve/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 14
     },
     {
      "key": "städa/vb",
@@ -4175,12 +4196,6 @@
      "level": "A2",
      "theme": true,
      "unlocks": 63
-    },
-    {
-     "key": "teve/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 14
     },
     {
      "key": "tvätta/vb",
@@ -4210,13 +4225,19 @@
      "key": "silver/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 45
+     "unlocks": 49
     },
     {
-     "key": "tvåa/nn",
+     "key": "regering/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 130
+     "unlocks": 586
+    },
+    {
+     "key": "minister/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 149
     },
     {
      "key": "konstig/av",
@@ -4243,22 +4264,28 @@
      "unlocks": 70
     },
     {
+     "key": "både_och/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 89
+    },
+    {
      "key": "ovanlig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 115
+     "unlocks": 112
     },
     {
      "key": "plötslig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 77
+     "unlocks": 76
     },
     {
-     "key": "båda/x",
+     "key": "populär/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 75
+     "unlocks": 106
     },
     {
      "key": "brand/nn",
@@ -4267,16 +4294,10 @@
      "unlocks": 125
     },
     {
-     "key": "populär/av",
+     "key": "båda/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 105
-    },
-    {
-     "key": "både_och/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 89
+     "unlocks": 74
     },
     {
      "key": "leta/vb",
@@ -4288,28 +4309,22 @@
      "key": "brinna/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 117
+     "unlocks": 115
     },
     {
      "key": "allting/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 88
+     "unlocks": 87
     },
     {
      "key": "trea/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 121
-    },
-    {
-     "key": "röst/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 69
     }
    ],
-   "sentences": 1821
+   "sentences": 2352
   },
   {
    "unit": 24,
@@ -4333,7 +4348,13 @@
      "key": "hyra/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 21
+     "unlocks": 20
+    },
+    {
+     "key": "skrivbord/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 11
     },
     {
      "key": "vardagsrum/nn",
@@ -4366,28 +4387,22 @@
      "unlocks": 17
     },
     {
-     "key": "skrivbord/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 10
-    },
-    {
      "key": "ordbok/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 9
     },
     {
-     "key": "mobiltelefon/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 14
-    },
-    {
      "key": "paket/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 15
+    },
+    {
+     "key": "mobiltelefon/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 14
     },
     {
      "key": "toalett/nn",
@@ -4402,16 +4417,22 @@
      "unlocks": 45
     },
     {
-     "key": "makt/nn",
+     "key": "röst/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 90
+     "unlocks": 67
     },
     {
      "key": "statsminister/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 106
+    },
+    {
+     "key": "makt/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 88
     },
     {
      "key": "planera/vb",
@@ -4432,10 +4453,22 @@
      "unlocks": 51
     },
     {
+     "key": "pris/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 243
+    },
+    {
      "key": "vuxen/av",
      "level": "A2",
      "theme": false,
      "unlocks": 85
+    },
+    {
+     "key": "fundera/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 58
     },
     {
      "key": "tal/nn",
@@ -4444,10 +4477,10 @@
      "unlocks": 49
     },
     {
-     "key": "fundera/vb",
-     "level": "A2",
+     "key": "sedan/x",
+     "level": "A1",
      "theme": false,
-     "unlocks": 57
+     "unlocks": 193
     },
     {
      "key": "jämn/av",
@@ -4472,27 +4505,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 202
-    },
-    {
-     "key": "orka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 54
-    },
-    {
-     "key": "idé/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 58
-    },
-    {
-     "key": "förra/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 233
     }
    ],
-   "sentences": 1565
+   "sentences": 1722
   },
   {
    "unit": 25,
@@ -4537,6 +4552,12 @@
      "unlocks": 8
     },
     {
+     "key": "kopp/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
+    },
+    {
      "key": "frimärke/nn",
      "level": "A1",
      "theme": true,
@@ -4567,12 +4588,6 @@
      "unlocks": 5
     },
     {
-     "key": "spegel/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 8
-    },
-    {
      "key": "väckarklocka/nn",
      "level": "A1",
      "theme": true,
@@ -4585,28 +4600,52 @@
      "unlocks": 66
     },
     {
+     "key": "orka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 55
+    },
+    {
+     "key": "fröken/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 42
+    },
+    {
      "key": "råd/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 69
     },
     {
-     "key": "fröken/nn",
+     "key": "förra/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 231
+    },
+    {
+     "key": "idé/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 41
+     "unlocks": 58
     },
     {
      "key": "ledare/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 459
+     "unlocks": 456
     },
     {
      "key": "vänsterparti/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 103
+     "unlocks": 101
+    },
+    {
+     "key": "överens/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 44
     },
     {
      "key": "runt/x",
@@ -4624,13 +4663,13 @@
      "key": "vän/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 152
+     "unlocks": 153
     },
     {
      "key": "serie/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 95
+     "unlocks": 94
     },
     {
      "key": "ungdom/nn",
@@ -4639,43 +4678,19 @@
      "unlocks": 71
     },
     {
-     "key": "brott/nn",
-     "level": "A1",
+     "key": "ställe/nn",
+     "level": "A2",
      "theme": false,
-     "unlocks": 195
+     "unlocks": 66
     },
     {
      "key": "ryggsäck/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 13
-    },
-    {
-     "key": "ställe/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 65
-    },
-    {
-     "key": "spår/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 31
-    },
-    {
-     "key": "fråga/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 136
-    },
-    {
-     "key": "varm/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 160
     }
    ],
-   "sentences": 1824
+   "sentences": 1688
   },
   {
    "unit": 26,
@@ -4701,13 +4716,13 @@
      "key": "träna/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 103
+     "unlocks": 102
     },
     {
      "key": "gråta/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 95
+     "unlocks": 93
     },
     {
      "key": "mörk/av",
@@ -4731,7 +4746,7 @@
      "key": "vacker/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 100
+     "unlocks": 98
     },
     {
      "key": "ännu/x",
@@ -4752,28 +4767,28 @@
      "unlocks": 125
     },
     {
+     "key": "cykla/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 55
+    },
+    {
      "key": "fotboll/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 130
     },
     {
-     "key": "cykla/vb",
+     "key": "längta/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 54
+     "unlocks": 70
     },
     {
      "key": "öga/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 49
-    },
-    {
-     "key": "längta/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 70
+     "unlocks": 47
     },
     {
      "key": "tidig/av",
@@ -4785,13 +4800,13 @@
      "key": "början/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 69
+     "unlocks": 68
     },
     {
      "key": "slut/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 94
+     "unlocks": 95
     },
     {
      "key": "före/x",
@@ -4803,31 +4818,25 @@
      "key": "trivas/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 45
-    },
-    {
-     "key": "jul/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 68
-    },
-    {
-     "key": "röd/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 25
-    },
-    {
-     "key": "le/vb",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 69
+     "unlocks": 44
     },
     {
      "key": "hår/nn",
      "level": "A1",
      "theme": true,
+     "unlocks": 28
+    },
+    {
+     "key": "röd/av",
+     "level": "A1",
+     "theme": true,
      "unlocks": 27
+    },
+    {
+     "key": "jul/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 66
     },
     {
      "key": "ögonblick/nn",
@@ -4836,16 +4845,16 @@
      "unlocks": 51
     },
     {
+     "key": "le/vb",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 68
+    },
+    {
      "key": "blå/av",
      "level": "A1",
      "theme": true,
      "unlocks": 24
-    },
-    {
-     "key": "sekund/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 39
     },
     {
      "key": "förr/x",
@@ -4854,13 +4863,19 @@
      "unlocks": 45
     },
     {
+     "key": "sekund/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 38
+    },
+    {
      "key": "sista/av",
      "level": "A1",
      "theme": true,
      "unlocks": 16
     }
    ],
-   "sentences": 2193
+   "sentences": 2185
   },
   {
    "unit": 27,
@@ -4877,22 +4892,22 @@
    "practise": [],
    "words": [
     {
-     "key": "sport/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 36
-    },
-    {
      "key": "medan/x",
      "level": "A1",
      "theme": true,
      "unlocks": 30
     },
     {
+     "key": "sport/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 36
+    },
+    {
      "key": "svart/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 29
+     "unlocks": 28
     },
     {
      "key": "fritid/nn",
@@ -4907,12 +4922,6 @@
      "unlocks": 28
     },
     {
-     "key": "ljus/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 27
-    },
-    {
      "key": "kärlek/nn",
      "level": "A2",
      "theme": true,
@@ -4922,7 +4931,13 @@
      "key": "hata/vb",
      "level": "A2",
      "theme": true,
-     "unlocks": 59
+     "unlocks": 58
+    },
+    {
+     "key": "ljus/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 25
     },
     {
      "key": "nervös/av",
@@ -4931,34 +4946,64 @@
      "unlocks": 54
     },
     {
-     "key": "september/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 41
-    },
-    {
-     "key": "tidigare/x",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 12
-    },
-    {
      "key": "lycklig/av",
      "level": "A2",
      "theme": true,
      "unlocks": 67
     },
     {
+     "key": "september/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 38
+    },
+    {
+     "key": "tidigare/x",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 11
+    },
+    {
      "key": "ansikte/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 71
+     "unlocks": 73
+    },
+    {
+     "key": "varm/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 171
+    },
+    {
+     "key": "brott/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 193
+    },
+    {
+     "key": "spår/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 32
     },
     {
      "key": "hall/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 22
+    },
+    {
+     "key": "fråga/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 138
+    },
+    {
+     "key": "skrika/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 24
     },
     {
      "key": "sur/av",
@@ -4971,6 +5016,12 @@
      "level": "A2",
      "theme": false,
      "unlocks": 42
+    },
+    {
+     "key": "vit/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 24
     },
     {
      "key": "december/nn",
@@ -4991,61 +5042,25 @@
      "unlocks": 34
     },
     {
-     "key": "hamna/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 59
-    },
-    {
-     "key": "vit/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 24
-    },
-    {
-     "key": "rädda/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 63
-    },
-    {
-     "key": "skaka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 16
-    },
-    {
-     "key": "mål/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 353
-    },
-    {
-     "key": "tjugo/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 28
-    },
-    {
-     "key": "framtid/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 66
-    },
-    {
      "key": "grön/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 19
+     "unlocks": 20
     },
     {
      "key": "ljus/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 23
+    },
+    {
+     "key": "rädda/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 64
     }
    ],
-   "sentences": 1383
+   "sentences": 1415
   },
   {
    "unit": 28,
@@ -5073,22 +5088,16 @@
      "unlocks": 30
     },
     {
+     "key": "framtid/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 65
+    },
+    {
      "key": "januari/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 34
-    },
-    {
-     "key": "februari/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 38
-    },
-    {
-     "key": "mars/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 38
     },
     {
      "key": "humör/nn",
@@ -5097,16 +5106,28 @@
      "unlocks": 25
     },
     {
-     "key": "önska/vb",
-     "level": "A2",
+     "key": "februari/nn",
+     "level": "A1",
      "theme": true,
-     "unlocks": 45
+     "unlocks": 37
+    },
+    {
+     "key": "mars/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 38
     },
     {
      "key": "förut/x",
      "level": "A2",
      "theme": true,
-     "unlocks": 70
+     "unlocks": 71
+    },
+    {
+     "key": "önska/vb",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 46
     },
     {
      "key": "dagbok/nn",
@@ -5139,16 +5160,40 @@
      "unlocks": 26
     },
     {
-     "key": "gul/av",
+     "key": "hamna/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 59
+    },
+    {
+     "key": "mål/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 357
+    },
+    {
+     "key": "tjugo/nl",
      "level": "A1",
-     "theme": true,
+     "theme": false,
+     "unlocks": 28
+    },
+    {
+     "key": "skaka/vb",
+     "level": "A2",
+     "theme": false,
      "unlocks": 16
     },
     {
      "key": "kall/av",
      "level": "A1",
      "theme": false,
-     "unlocks": 151
+     "unlocks": 153
+    },
+    {
+     "key": "nummer/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
     },
     {
      "key": "ledning/nn",
@@ -5175,12 +5220,6 @@
      "unlocks": 74
     },
     {
-     "key": "nummer/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
-    },
-    {
      "key": "lapp/nn",
      "level": "A1",
      "theme": false,
@@ -5193,6 +5232,12 @@
      "unlocks": 378
     },
     {
+     "key": "trots/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 50
+    },
+    {
      "key": "fest/nn",
      "level": "A1",
      "theme": false,
@@ -5203,39 +5248,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 75
-    },
-    {
-     "key": "trots/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 50
-    },
-    {
-     "key": "räknas/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 37
-    },
-    {
-     "key": "direkt/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 42
-    },
-    {
-     "key": "sort/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 51
-    },
-    {
-     "key": "annorlunda/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 65
     }
    ],
-   "sentences": 1667
+   "sentences": 1984
   },
   {
    "unit": 29,
@@ -5251,6 +5266,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "gul/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 16
+    },
     {
      "key": "augusti/nn",
      "level": "A1",
@@ -5273,7 +5294,7 @@
      "key": "slut/x",
      "level": "A2",
      "theme": true,
-     "unlocks": 43
+     "unlocks": 42
     },
     {
      "key": "nyligen/x",
@@ -5286,6 +5307,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 28
+    },
+    {
+     "key": "sång/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 21
     },
     {
      "key": "tills/x",
@@ -5312,18 +5339,6 @@
      "unlocks": 29
     },
     {
-     "key": "ful/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 16
-    },
-    {
-     "key": "april/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 21
-    },
-    {
      "key": "växa/vb",
      "level": "A1",
      "theme": false,
@@ -5336,22 +5351,40 @@
      "unlocks": 136
     },
     {
-     "key": "utbildning/nn",
+     "key": "räknas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 37
+    },
+    {
+     "key": "direkt/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 42
+    },
+    {
+     "key": "sort/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 76
+     "unlocks": 51
+    },
+    {
+     "key": "annorlunda/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 65
     },
     {
      "key": "president/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 379
+     "unlocks": 378
     },
     {
-     "key": "läge/nn",
-     "level": "A1",
+     "key": "utbildning/nn",
+     "level": "A2",
      "theme": false,
-     "unlocks": 40
+     "unlocks": 75
     },
     {
      "key": "gruva/nn",
@@ -5366,22 +5399,16 @@
      "unlocks": 55
     },
     {
+     "key": "läge/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 39
+    },
+    {
      "key": "katastrof/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 32
-    },
-    {
-     "key": "märka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 43
-    },
-    {
-     "key": "låtsas/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 58
     },
     {
      "key": "förlora/vb",
@@ -5406,21 +5433,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 25
-    },
-    {
-     "key": "densamma/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 35
-    },
-    {
-     "key": "packa/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 18
     }
    ],
-   "sentences": 1762
+   "sentences": 1799
   },
   {
    "unit": 30,
@@ -5437,6 +5452,12 @@
    "practise": [],
    "words": [
     {
+     "key": "ful/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 17
+    },
+    {
      "key": "nöjd/av",
      "level": "A2",
      "theme": true,
@@ -5447,6 +5468,18 @@
      "level": "A1",
      "theme": true,
      "unlocks": 23
+    },
+    {
+     "key": "april/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 21
+    },
+    {
+     "key": "rita/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 15
     },
     {
      "key": "blek/av",
@@ -5461,16 +5494,16 @@
      "unlocks": 9
     },
     {
-     "key": "promenad/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 11
-    },
-    {
      "key": "födelsedag/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 18
+    },
+    {
+     "key": "promenad/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 11
     },
     {
      "key": "ångra/vb",
@@ -5491,34 +5524,34 @@
      "unlocks": 28
     },
     {
-     "key": "dikt/nn",
+     "key": "märka/vb",
      "level": "A2",
-     "theme": true,
-     "unlocks": 26
+     "theme": false,
+     "unlocks": 42
     },
     {
-     "key": "segla/vb",
+     "key": "låtsas/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 57
+    },
+    {
+     "key": "densamma/x",
      "level": "A1",
-     "theme": true,
-     "unlocks": 14
+     "theme": false,
+     "unlocks": 35
     },
     {
-     "key": "ålder/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 35
+     "key": "packa/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 18
     },
     {
      "key": "skämta/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 22
-    },
-    {
-     "key": "iväg/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 41
     },
     {
      "key": "låg/av",
@@ -5545,28 +5578,22 @@
      "unlocks": 20
     },
     {
-     "key": "kontrollera/vb",
+     "key": "iväg/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 41
+    },
+    {
+     "key": "förmiddag/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 28
-    },
-    {
-     "key": "vända/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 34
-    },
-    {
-     "key": "hemlig/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 45
+     "unlocks": 20
     },
     {
      "key": "mellan/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 129
+     "unlocks": 130
     },
     {
      "key": "skillnad/nn",
@@ -5591,21 +5618,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 35
-    },
-    {
-     "key": "dansk/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 26
-    },
-    {
-     "key": "krona/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 136
     }
    ],
-   "sentences": 1086
+   "sentences": 968
   },
   {
    "unit": 31,
@@ -5627,31 +5642,37 @@
      "key": "politiker/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 633
+     "unlocks": 624
     },
     {
      "key": "möte/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 376
+     "unlocks": 374
+    },
+    {
+     "key": "krona/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 142
     },
     {
      "key": "kosta/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 120
+     "unlocks": 123
     },
     {
      "key": "spara/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 165
+     "unlocks": 163
     },
     {
      "key": "låna/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 109
+     "unlocks": 110
     },
     {
      "key": "skicka/vb",
@@ -5663,25 +5684,25 @@
      "key": "skatt/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 88
-    },
-    {
-     "key": "expert/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 281
+     "unlocks": 87
     },
     {
      "key": "dyr/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 109
+     "unlocks": 112
+    },
+    {
+     "key": "expert/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 278
     },
     {
      "key": "internet/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 131
+     "unlocks": 128
     },
     {
      "key": "räkna/vb",
@@ -5699,7 +5720,7 @@
      "key": "socialdemokrat/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 279
+     "unlocks": 278
     },
     {
      "key": "soldat/nn",
@@ -5720,16 +5741,16 @@
      "unlocks": 51
     },
     {
-     "key": "artist/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 172
-    },
-    {
      "key": "fattig/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 143
+     "unlocks": 144
+    },
+    {
+     "key": "artist/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 171
     },
     {
      "key": "diskutera/vb",
@@ -5741,25 +5762,31 @@
      "key": "samtal/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 59
-    },
-    {
-     "key": "nyhet/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 125
-    },
-    {
-     "key": "ekonomisk/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 67
+     "unlocks": 58
     },
     {
      "key": "lektion/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 35
+     "unlocks": 36
+    },
+    {
+     "key": "nyhet/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 126
+    },
+    {
+     "key": "ekonomisk/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 66
+    },
+    {
+     "key": "lösa/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 60
     },
     {
      "key": "billig/av",
@@ -5768,31 +5795,19 @@
      "unlocks": 33
     },
     {
+     "key": "kontrollera/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 42
+    },
+    {
      "key": "fånge/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 88
-    },
-    {
-     "key": "rast/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 17
-    },
-    {
-     "key": "räkning/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 38
-    },
-    {
-     "key": "centerparti/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 99
     }
    ],
-   "sentences": 7640
+   "sentences": 7665
   },
   {
    "unit": 32,
@@ -5810,6 +5825,12 @@
     "detadj"
    ],
    "words": [
+    {
+     "key": "räkning/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 38
+    },
     {
      "key": "lära/vb",
      "level": "A2",
@@ -5832,7 +5853,7 @@
      "key": "värd/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 53
+     "unlocks": 55
     },
     {
      "key": "rik/av",
@@ -5850,13 +5871,13 @@
      "key": "adress/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 14
+     "unlocks": 13
     },
     {
      "key": "telefonnummer/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 14
+     "unlocks": 13
     },
     {
      "key": "prov/nn",
@@ -5877,10 +5898,16 @@
      "unlocks": 52
     },
     {
-     "key": "rapport/nn",
+     "key": "rast/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
+    },
+    {
+     "key": "centerparti/nn",
      "level": "A2",
-     "theme": true,
-     "unlocks": 43
+     "theme": false,
+     "unlocks": 99
     },
     {
      "key": "liberal/nn",
@@ -5892,7 +5919,7 @@
      "key": "minska/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 72
+     "unlocks": 70
     },
     {
      "key": "kristdemokrat/nn",
@@ -5919,10 +5946,10 @@
      "unlocks": 167
     },
     {
-     "key": "pensionär/nn",
+     "key": "skåp/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 26
+     "unlocks": 16
     },
     {
      "key": "ställa/vb",
@@ -5931,10 +5958,22 @@
      "unlocks": 66
     },
     {
-     "key": "skåp/nn",
+     "key": "pensionär/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 15
+     "unlocks": 25
+    },
+    {
+     "key": "dansk/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
+     "key": "hemlig/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 60
     },
     {
      "key": "regel/nn",
@@ -5953,33 +5992,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 42
-    },
-    {
-     "key": "kö/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 35
-    },
-    {
-     "key": "invandrare/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 62
-    },
-    {
-     "key": "bygga/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 56
-    },
-    {
-     "key": "rest/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 59
     }
    ],
-   "sentences": 1695
+   "sentences": 1686
   },
   {
    "unit": 33,
@@ -6001,6 +6016,12 @@
    ],
    "words": [
     {
+     "key": "rapport/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 43
+    },
+    {
      "key": "bonde/nn",
      "level": "A2",
      "theme": true,
@@ -6019,16 +6040,22 @@
      "unlocks": 36
     },
     {
-     "key": "uppgift/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 34
-    },
-    {
      "key": "mobil/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 46
+    },
+    {
+     "key": "uppgift/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 32
+    },
+    {
+     "key": "gratis/x",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 41
     },
     {
      "key": "kontakt/nn",
@@ -6037,22 +6064,10 @@
      "unlocks": 28
     },
     {
-     "key": "gratis/x",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 39
-    },
-    {
      "key": "öva/vb",
      "level": "A1",
      "theme": true,
      "unlocks": 13
-    },
-    {
-     "key": "pension/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 32
     },
     {
      "key": "meddelande/nn",
@@ -6061,10 +6076,10 @@
      "unlocks": 27
     },
     {
-     "key": "läxa/nn",
+     "key": "pension/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 18
+     "unlocks": 31
     },
     {
      "key": "mejl/nn",
@@ -6073,10 +6088,28 @@
      "unlocks": 13
     },
     {
+     "key": "kö/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 35
+    },
+    {
+     "key": "invandrare/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 62
+    },
+    {
+     "key": "bygga/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 56
+    },
+    {
      "key": "tuff/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 61
+     "unlocks": 60
     },
     {
      "key": "sänka/vb",
@@ -6091,10 +6124,22 @@
      "unlocks": 19
     },
     {
+     "key": "rest/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 58
+    },
+    {
      "key": "sköta/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 53
+    },
+    {
+     "key": "dans/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 33
     },
     {
      "key": "kalla/vb",
@@ -6109,10 +6154,16 @@
      "unlocks": 38
     },
     {
+     "key": "kamp/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 31
+    },
+    {
      "key": "lämna/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 352
+     "unlocks": 353
     },
     {
      "key": "ljud/nn",
@@ -6131,45 +6182,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 22
-    },
-    {
-     "key": "älg/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 26
-    },
-    {
-     "key": "område/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 350
-    },
-    {
-     "key": "palestinier/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 71
-    },
-    {
-     "key": "kamp/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 30
-    },
-    {
-     "key": "tips/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 37
-    },
-    {
-     "key": "hand/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 242
     }
    ],
-   "sentences": 1856
+   "sentences": 1399
   },
   {
    "unit": 34,
@@ -6191,7 +6206,7 @@
      "key": "första/x",
      "level": "A1",
      "theme": false,
-     "unlocks": 386
+     "unlocks": 387
     },
     {
      "key": "tredje/x",
@@ -6200,16 +6215,22 @@
      "unlocks": 144
     },
     {
-     "key": "andra/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 58
-    },
-    {
      "key": "ämne/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 26
+    },
+    {
+     "key": "andra/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 55
+    },
+    {
+     "key": "läxa/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 17
     },
     {
      "key": "gratis/av",
@@ -6221,7 +6242,7 @@
      "key": "butik/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 30
+     "unlocks": 31
     },
     {
      "key": "importera/vb",
@@ -6233,7 +6254,7 @@
      "key": "kunskap/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 8
+     "unlocks": 9
     },
     {
      "key": "affärsman/nn",
@@ -6272,28 +6293,40 @@
      "unlocks": 11
     },
     {
-     "key": "ordförande/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 15
-    },
-    {
      "key": "rad/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 45
     },
     {
-     "key": "förmiddag/nn",
-     "level": "A1",
+     "key": "vända/vb",
+     "level": "A2",
      "theme": false,
-     "unlocks": 22
+     "unlocks": 36
     },
     {
      "key": "betyg/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 63
+     "unlocks": 62
+    },
+    {
+     "key": "område/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 352
+    },
+    {
+     "key": "palestinier/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 71
+    },
+    {
+     "key": "älg/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 28
     },
     {
      "key": "missa/vb",
@@ -6302,10 +6335,16 @@
      "unlocks": 57
     },
     {
-     "key": "dans/nn",
+     "key": "tips/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 33
+     "unlocks": 37
+    },
+    {
+     "key": "hand/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 243
     },
     {
      "key": "våldsam/av",
@@ -6314,49 +6353,25 @@
      "unlocks": 58
     },
     {
-     "key": "synas/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 46
-    },
-    {
      "key": "framme/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 42
+     "unlocks": 43
     },
     {
-     "key": "bostad/nn",
+     "key": "synas/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 57
+     "unlocks": 45
     },
     {
-     "key": "bit/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
-     "key": "skolgård/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 12
-    },
-    {
-     "key": "skynda/vb",
+     "key": "ramla/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 38
-    },
-    {
-     "key": "medicin/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 128
+     "unlocks": 39
     }
    ],
-   "sentences": 1437
+   "sentences": 1934
   },
   {
    "unit": 35,
@@ -6372,6 +6387,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "ordförande/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 15
+    },
     {
      "key": "kvitto/nn",
      "level": "A1",
@@ -6427,12 +6448,6 @@
      "unlocks": 6
     },
     {
-     "key": "nobelpris/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 37
-    },
-    {
      "key": "video/nn",
      "level": "A2",
      "theme": true,
@@ -6445,16 +6460,58 @@
      "unlocks": 2
     },
     {
+     "key": "bostad/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 57
+    },
+    {
+     "key": "bit/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
+     "key": "apotek/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
+     "key": "skolgård/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 12
+    },
+    {
+     "key": "skynda/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 39
+    },
+    {
+     "key": "plocka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 30
+    },
+    {
+     "key": "medicin/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 128
+    },
+    {
+     "key": "nobelpris/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 37
+    },
+    {
      "key": "jaså/x",
      "level": "A1",
      "theme": false,
      "unlocks": 28
-    },
-    {
-     "key": "politisk/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 55
     },
     {
      "key": "åklagare/nn",
@@ -6481,67 +6538,25 @@
      "unlocks": 29
     },
     {
+     "key": "politisk/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 54
+    },
+    {
      "key": "eftersom/x",
      "level": "A1",
      "theme": false,
      "unlocks": 22
     },
     {
-     "key": "ramla/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 38
-    },
-    {
      "key": "besök/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 31
-    },
-    {
-     "key": "start/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 64
-    },
-    {
-     "key": "extra/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 52
-    },
-    {
-     "key": "liga/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 33
-    },
-    {
-     "key": "galen/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 58
-    },
-    {
-     "key": "konstnär/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 29
-    },
-    {
-     "key": "varg/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 35
-    },
-    {
-     "key": "samtidig/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 55
     }
    ],
-   "sentences": 742
+   "sentences": 697
   },
   {
    "unit": 36,
@@ -6564,13 +6579,13 @@
      "key": "passa/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 106
+     "unlocks": 104
     },
     {
      "key": "kläder/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 101
+     "unlocks": 100
     },
     {
      "key": "byta/vb",
@@ -6600,7 +6615,7 @@
      "key": "bära/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 35
+     "unlocks": 36
     },
     {
      "key": "sko/nn",
@@ -6612,7 +6627,7 @@
      "key": "smutsig/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 21
+     "unlocks": 22
     },
     {
      "key": "färg/nn",
@@ -6630,22 +6645,46 @@
      "key": "knapp/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 43
+     "unlocks": 45
     },
     {
      "key": "direkt/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 31
+     "unlocks": 32
     },
     {
-     "key": "plocka/vb",
+     "key": "start/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 30
+     "unlocks": 64
     },
     {
-     "key": "slippa/vb",
+     "key": "liga/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
+     "key": "extra/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 52
+    },
+    {
+     "key": "galen/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 58
+    },
+    {
+     "key": "konstnär/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 29
+    },
+    {
+     "key": "varg/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 35
@@ -6657,10 +6696,16 @@
      "unlocks": 67
     },
     {
-     "key": "syn/nn",
-     "level": "A1",
+     "key": "samtidig/av",
+     "level": "A2",
      "theme": false,
-     "unlocks": 23
+     "unlocks": 55
+    },
+    {
+     "key": "slippa/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 35
     },
     {
      "key": "stilla/x",
@@ -6669,16 +6714,10 @@
      "unlocks": 51
     },
     {
-     "key": "sällan/x",
+     "key": "syn/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 28
-    },
-    {
-     "key": "tjej/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 93
+     "unlocks": 22
     },
     {
      "key": "skaffa/vb",
@@ -6693,43 +6732,19 @@
      "unlocks": 59
     },
     {
+     "key": "tjej/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 93
+    },
+    {
      "key": "läger/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 70
-    },
-    {
-     "key": "recept/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 16
-    },
-    {
-     "key": "höja/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 54
-    },
-    {
-     "key": "istället/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 42
-    },
-    {
-     "key": "utländsk/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
-     "key": "tillhöra/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 56
     }
    ],
-   "sentences": 1269
+   "sentences": 1351
   },
   {
    "unit": 37,
@@ -6749,10 +6764,16 @@
    ],
    "words": [
     {
-     "key": "konst/nn",
+     "key": "spegel/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 14
+    },
+    {
+     "key": "grå/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 36
+     "unlocks": 23
     },
     {
      "key": "jacka/nn",
@@ -6767,10 +6788,10 @@
      "unlocks": 11
     },
     {
-     "key": "grå/av",
+     "key": "konst/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 22
+     "unlocks": 35
     },
     {
      "key": "mjuk/av",
@@ -6797,10 +6818,10 @@
      "unlocks": 11
     },
     {
-     "key": "hatt/nn",
-     "level": "A1",
+     "key": "prova/vb",
+     "level": "A2",
      "theme": true,
-     "unlocks": 12
+     "unlocks": 17
     },
     {
      "key": "brun/av",
@@ -6809,22 +6830,52 @@
      "unlocks": 7
     },
     {
-     "key": "prova/vb",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 17
-    },
-    {
-     "key": "banan/nn",
+     "key": "hatt/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 6
+     "unlocks": 11
     },
     {
      "key": "farbror/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 19
+    },
+    {
+     "key": "recept/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 16
+    },
+    {
+     "key": "tillhöra/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 57
+    },
+    {
+     "key": "sällan/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 27
+    },
+    {
+     "key": "utländsk/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
+     "key": "höja/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 53
+    },
+    {
+     "key": "istället/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 42
     },
     {
      "key": "död/av",
@@ -6845,6 +6896,12 @@
      "unlocks": 16
     },
     {
+     "key": "tant/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 15
+    },
+    {
      "key": "system/nn",
      "level": "A1",
      "theme": false,
@@ -6863,61 +6920,19 @@
      "unlocks": 27
     },
     {
-     "key": "bokhylla/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 12
-    },
-    {
-     "key": "internationell/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 16
-    },
-    {
-     "key": "lastbil/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 61
-    },
-    {
-     "key": "annars/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 40
-    },
-    {
      "key": "huvud/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 195
     },
     {
-     "key": "hållas/vb",
+     "key": "bokhylla/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 28
-    },
-    {
-     "key": "gymnasium/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 51
-    },
-    {
-     "key": "nyfiken/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 39
-    },
-    {
-     "key": "idrott/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 28
+     "unlocks": 12
     }
    ],
-   "sentences": 1102
+   "sentences": 1076
   },
   {
    "unit": 38,
@@ -6941,6 +6956,18 @@
      "unlocks": 209
     },
     {
+     "key": "banan/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 7
+    },
+    {
+     "key": "byxa/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 8
+    },
+    {
      "key": "flagga/nn",
      "level": "A2",
      "theme": true,
@@ -6962,19 +6989,7 @@
      "key": "klä/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 8
-    },
-    {
-     "key": "byxa/nn",
-     "level": "A1",
-     "theme": true,
      "unlocks": 7
-    },
-    {
-     "key": "kopp/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
     },
     {
      "key": "rycka/vb",
@@ -6986,13 +7001,7 @@
      "key": "axel/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 137
-    },
-    {
-     "key": "tomat/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
+     "unlocks": 138
     },
     {
      "key": "blond/av",
@@ -7005,6 +7014,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 4
+    },
+    {
+     "key": "tomat/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 5
     },
     {
      "key": "sy/vb",
@@ -7040,13 +7055,25 @@
      "key": "fart/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 28
+     "unlocks": 27
     },
     {
      "key": "cigarrett/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 41
+    },
+    {
+     "key": "lastbil/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 80
+    },
+    {
+     "key": "idrott/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 34
     },
     {
      "key": "västra/av",
@@ -7073,37 +7100,25 @@
      "unlocks": 32
     },
     {
-     "key": "torg/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 27
-    },
-    {
-     "key": "efteråt/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 51
-    },
-    {
-     "key": "knappt/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
      "key": "förbi/x",
      "level": "A2",
      "theme": false,
      "unlocks": 54
     },
     {
-     "key": "exakt/av",
+     "key": "efteråt/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 64
+     "unlocks": 52
+    },
+    {
+     "key": "torg/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 27
     }
    ],
-   "sentences": 7294
+   "sentences": 7326
   },
   {
    "unit": 39,
@@ -7121,16 +7136,16 @@
    "practise": [],
    "words": [
     {
-     "key": "slips/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
-    },
-    {
      "key": "rund/av",
      "level": "A2",
      "theme": true,
      "unlocks": 13
+    },
+    {
+     "key": "slips/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 9
     },
     {
      "key": "trasig/av",
@@ -7193,6 +7208,24 @@
      "unlocks": 11
     },
     {
+     "key": "knappt/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
+     "key": "gymnasium/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 58
+    },
+    {
+     "key": "exakt/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 64
+    },
+    {
      "key": "dröja/vb",
      "level": "A2",
      "theme": false,
@@ -7211,6 +7244,12 @@
      "unlocks": 112
     },
     {
+     "key": "lysa/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 37
+    },
+    {
      "key": "filma/vb",
      "level": "A1",
      "theme": false,
@@ -7223,16 +7262,16 @@
      "unlocks": 53
     },
     {
-     "key": "lysa/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 36
-    },
-    {
      "key": "betydelse/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 29
+    },
+    {
+     "key": "annars/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 41
     },
     {
      "key": "viska/vb",
@@ -7241,16 +7280,16 @@
      "unlocks": 22
     },
     {
+     "key": "uppe/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 38
+    },
+    {
      "key": "klippa/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 18
-    },
-    {
-     "key": "skrämma/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 46
     },
     {
      "key": "miljö/nn",
@@ -7259,37 +7298,13 @@
      "unlocks": 51
     },
     {
-     "key": "väder/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 129
-    },
-    {
-     "key": "anfall/nn",
+     "key": "skrämma/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 50
-    },
-    {
-     "key": "presentera/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 21
-    },
-    {
-     "key": "tydlig/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 59
-    },
-    {
-     "key": "tv-serie/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 54
+     "unlocks": 46
     }
    ],
-   "sentences": 1434
+   "sentences": 1341
   },
   {
    "unit": 40,
@@ -7331,7 +7346,7 @@
      "key": "handduk/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 7
+     "unlocks": 8
     },
     {
      "key": "burk/nn",
@@ -7370,16 +7385,46 @@
      "unlocks": 5
     },
     {
-     "key": "uppe/x",
+     "key": "väder/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 129
+    },
+    {
+     "key": "tydlig/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 38
+     "unlocks": 60
+    },
+    {
+     "key": "internationell/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 16
+    },
+    {
+     "key": "nyfiken/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 41
+    },
+    {
+     "key": "anfall/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 50
     },
     {
      "key": "femte/x",
      "level": "A2",
      "theme": false,
      "unlocks": 62
+    },
+    {
+     "key": "tv-serie/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 54
     },
     {
      "key": "tappa/vb",
@@ -7394,10 +7439,10 @@
      "unlocks": 9
     },
     {
-     "key": "tant/nn",
+     "key": "hållas/vb",
      "level": "A1",
      "theme": false,
-     "unlocks": 15
+     "unlocks": 28
     },
     {
      "key": "gåva/nn",
@@ -7424,6 +7469,12 @@
      "unlocks": 46
     },
     {
+     "key": "åh/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
      "key": "dataspel/nn",
      "level": "A1",
      "theme": false,
@@ -7440,45 +7491,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 56
-    },
-    {
-     "key": "snabb/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 218
-    },
-    {
-     "key": "bestämd/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 14
-    },
-    {
-     "key": "trycka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 39
-    },
-    {
-     "key": "någonstans/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 50
-    },
-    {
-     "key": "hål/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 24
-    },
-    {
-     "key": "sakta/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 34
     }
    ],
-   "sentences": 1073
+   "sentences": 1039
   },
   {
    "unit": 41,
@@ -7500,28 +7515,22 @@
      "unlocks": 928
     },
     {
-     "key": "kaffe/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 77
-    },
-    {
      "key": "lunch/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 62
+     "unlocks": 63
     },
     {
      "key": "laga/vb",
      "level": "A1",
      "theme": true,
-     "unlocks": 75
+     "unlocks": 74
     },
     {
      "key": "middag/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 57
+     "unlocks": 59
     },
     {
      "key": "fisk/nn",
@@ -7530,28 +7539,10 @@
      "unlocks": 49
     },
     {
-     "key": "frukost/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 37
-    },
-    {
-     "key": "hungrig/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 52
-    },
-    {
      "key": "söt/av",
      "level": "A1",
      "theme": true,
-     "unlocks": 38
-    },
-    {
-     "key": "mjölk/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 36
+     "unlocks": 39
     },
     {
      "key": "äpple/nn",
@@ -7566,10 +7557,34 @@
      "unlocks": 56
     },
     {
+     "key": "baka/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 22
+    },
+    {
      "key": "öl/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 29
+    },
+    {
+     "key": "vin/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 26
+    },
+    {
+     "key": "ägg/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 24
+    },
+    {
+     "key": "glass/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 22
     },
     {
      "key": "vid/av",
@@ -7581,13 +7596,7 @@
      "key": "allra/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 117
-    },
-    {
-     "key": "vin/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 27
+     "unlocks": 116
     },
     {
      "key": "sist/x",
@@ -7599,19 +7608,13 @@
      "key": "ond/av",
      "level": "A2",
      "theme": false,
-     "unlocks": 366
+     "unlocks": 364
     },
     {
-     "key": "baka/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 13
-    },
-    {
-     "key": "bröd/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 30
+     "key": "snabb/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 309
     },
     {
      "key": "vidare/x",
@@ -7624,12 +7627,6 @@
      "level": "A1",
      "theme": false,
      "unlocks": 38
-    },
-    {
-     "key": "glass/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 22
     },
     {
      "key": "alkohol/nn",
@@ -7656,13 +7653,31 @@
      "unlocks": 33
     },
     {
-     "key": "ägg/nn",
+     "key": "försvar/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 77
+    },
+    {
+     "key": "stark/av",
      "level": "A1",
-     "theme": true,
-     "unlocks": 24
+     "theme": false,
+     "unlocks": 125
+    },
+    {
+     "key": "tillåta/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 22
+    },
+    {
+     "key": "dubbel/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 68
     }
    ],
-   "sentences": 9694
+   "sentences": 9987
   },
   {
    "unit": 42,
@@ -7678,12 +7693,6 @@
    ],
    "words": [
     {
-     "key": "te/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 17
-    },
-    {
      "key": "potatis/nn",
      "level": "A1",
      "theme": true,
@@ -7693,7 +7702,7 @@
      "key": "smaka/vb",
      "level": "A2",
      "theme": true,
-     "unlocks": 37
+     "unlocks": 38
     },
     {
      "key": "godis/nn",
@@ -7726,12 +7735,6 @@
      "unlocks": 13
     },
     {
-     "key": "nyttig/av",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 25
-    },
-    {
      "key": "törstig/av",
      "level": "A1",
      "theme": true,
@@ -7744,28 +7747,22 @@
      "unlocks": 15
     },
     {
+     "key": "nyttig/av",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 24
+    },
+    {
      "key": "korv/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 14
     },
     {
-     "key": "försvar/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 77
-    },
-    {
-     "key": "stark/av",
+     "key": "smör/nn",
      "level": "A1",
-     "theme": false,
-     "unlocks": 126
-    },
-    {
-     "key": "dubbel/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 68
+     "theme": true,
+     "unlocks": 9
     },
     {
      "key": "östra/av",
@@ -7780,22 +7777,28 @@
      "unlocks": 71
     },
     {
+     "key": "dyka/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 13
+    },
+    {
      "key": "behålla/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 43
     },
     {
-     "key": "tillåta/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
      "key": "skiva/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 69
+     "unlocks": 68
+    },
+    {
+     "key": "trycka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 42
     },
     {
      "key": "träning/nn",
@@ -7804,16 +7807,16 @@
      "unlocks": 37
     },
     {
+     "key": "någonstans/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 53
+    },
+    {
      "key": "skydda/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 65
-    },
-    {
-     "key": "dyka/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 12
+     "unlocks": 64
     },
     {
      "key": "unge/nn",
@@ -7826,6 +7829,12 @@
      "level": "A2",
      "theme": false,
      "unlocks": 132
+    },
+    {
+     "key": "sakta/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 38
     },
     {
      "key": "trettio/nl",
@@ -7844,9 +7853,15 @@
      "level": "A2",
      "theme": false,
      "unlocks": 56
+    },
+    {
+     "key": "mitt/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 62
     }
    ],
-   "sentences": 1201
+   "sentences": 1096
   },
   {
    "unit": 43,
@@ -7862,18 +7877,6 @@
    ],
    "words": [
     {
-     "key": "smör/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 9
-    },
-    {
-     "key": "bitter/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 19
-    },
-    {
      "key": "socker/nn",
      "level": "A2",
      "theme": true,
@@ -7884,6 +7887,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 5
+    },
+    {
+     "key": "bitter/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 19
     },
     {
      "key": "lukt/nn",
@@ -7934,22 +7943,16 @@
      "unlocks": 3
     },
     {
-     "key": "åh/x",
+     "key": "päron/nn",
      "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
-     "key": "mitt/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 62
+     "theme": true,
+     "unlocks": 5
     },
     {
      "key": "kung/nn",
      "level": "A1",
      "theme": false,
-     "unlocks": 125
+     "unlocks": 124
     },
     {
      "key": "duktig/av",
@@ -7994,6 +7997,18 @@
      "unlocks": 14
     },
     {
+     "key": "hål/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 25
+    },
+    {
+     "key": "bestämd/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 14
+    },
+    {
      "key": "låsa/vb",
      "level": "A2",
      "theme": false,
@@ -8024,13 +8039,13 @@
      "unlocks": 63
     },
     {
-     "key": "vara/nn",
-     "level": "A2",
+     "key": "fira/vb",
+     "level": "A1",
      "theme": false,
-     "unlocks": 43
+     "unlocks": 148
     }
    ],
-   "sentences": 1184
+   "sentences": 1241
   },
   {
    "unit": 44,
@@ -8043,12 +8058,6 @@
    "opens": [],
    "practise": [],
    "words": [
-    {
-     "key": "päron/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 5
-    },
     {
      "key": "färsk/av",
      "level": "A1",
@@ -8098,6 +8107,12 @@
      "unlocks": 5
     },
     {
+     "key": "midsommar/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 31
+    },
+    {
      "key": "sked/nn",
      "level": "A1",
      "theme": true,
@@ -8110,28 +8125,28 @@
      "unlocks": 3
     },
     {
-     "key": "midsommar/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 25
-    },
-    {
-     "key": "fira/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 153
-    },
-    {
      "key": "förrän/x",
      "level": "A2",
      "theme": false,
-     "unlocks": 38
+     "unlocks": 39
     },
     {
      "key": "ända/x",
      "level": "A2",
      "theme": false,
      "unlocks": 39
+    },
+    {
+     "key": "vara/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 43
+    },
+    {
+     "key": "presentera/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 21
     },
     {
      "key": "sjua/nn",
@@ -8212,7 +8227,7 @@
      "unlocks": 14
     }
    ],
-   "sentences": 995
+   "sentences": 908
   },
   {
    "unit": 45,
@@ -8226,22 +8241,16 @@
    "practise": [],
    "words": [
     {
-     "key": "fyrtio/nl",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
      "key": "lur/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 46
     },
     {
-     "key": "arbetslöshet/nn",
-     "level": "A2",
+     "key": "fyrtio/nl",
+     "level": "A1",
      "theme": false,
-     "unlocks": 49
+     "unlocks": 19
     },
     {
      "key": "ro/vb",
@@ -8274,6 +8283,24 @@
      "unlocks": 15
     },
     {
+     "key": "arbetslöshet/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 49
+    },
+    {
+     "key": "politik/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 302
+    },
+    {
+     "key": "annons/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
      "key": "aning/nn",
      "level": "A2",
      "theme": false,
@@ -8284,6 +8311,12 @@
      "level": "A1",
      "theme": true,
      "unlocks": 5
+    },
+    {
+     "key": "pigg/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
     },
     {
      "key": "gym/nn",
@@ -8304,6 +8337,12 @@
      "unlocks": 34
     },
     {
+     "key": "frisk/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 109
+    },
+    {
      "key": "rymma/vb",
      "level": "A2",
      "theme": false,
@@ -8314,18 +8353,6 @@
      "level": "A1",
      "theme": false,
      "unlocks": 110
-    },
-    {
-     "key": "politik/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 290
-    },
-    {
-     "key": "annons/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
     },
     {
      "key": "dagis/nn",
@@ -8352,18 +8379,6 @@
      "unlocks": 25
     },
     {
-     "key": "frisk/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 108
-    },
-    {
-     "key": "pigg/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
      "key": "spis/nn",
      "level": "A1",
      "theme": false,
@@ -8376,25 +8391,25 @@
      "unlocks": 19
     },
     {
-     "key": "fred/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 134
-    },
-    {
-     "key": "skapa/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 50
-    },
-    {
      "key": "katt/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 80
+    },
+    {
+     "key": "undan/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 38
+    },
+    {
+     "key": "härlig/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 35
     }
    ],
-   "sentences": 1621
+   "sentences": 1522
   },
   {
    "unit": 46,
@@ -8415,7 +8430,7 @@
      "key": "resa/vb",
      "level": "B1",
      "theme": true,
-     "unlocks": 498
+     "unlocks": 497
     },
     {
      "key": "låt/nn",
@@ -8427,7 +8442,7 @@
      "key": "besviken/av",
      "level": "B1",
      "theme": true,
-     "unlocks": 131
+     "unlocks": 128
     },
     {
      "key": "tår/nn",
@@ -8436,10 +8451,16 @@
      "unlocks": 43
     },
     {
+     "key": "dikt/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 51
+    },
+    {
      "key": "spel/nn",
      "level": "B1",
      "theme": true,
-     "unlocks": 123
+     "unlocks": 122
     },
     {
      "key": "protestera/vb",
@@ -8448,10 +8469,16 @@
      "unlocks": 736
     },
     {
+     "key": "segla/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 18
+    },
+    {
      "key": "hopp/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 40
+     "unlocks": 38
     },
     {
      "key": "berättelse/nn",
@@ -8484,18 +8511,6 @@
      "unlocks": 539
     },
     {
-     "key": "publik/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 82
-    },
-    {
-     "key": "lycka/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 24
-    },
-    {
      "key": "attack/nn",
      "level": "B1",
      "theme": false,
@@ -8523,7 +8538,7 @@
      "key": "samarbeta/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 294
+     "unlocks": 293
     },
     {
      "key": "moderat/nn",
@@ -8535,19 +8550,19 @@
      "key": "myndighet/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 293
+     "unlocks": 290
     },
     {
      "key": "snar/av",
      "level": "B1",
      "theme": false,
-     "unlocks": 302
+     "unlocks": 301
     },
     {
      "key": "våga/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 178
+     "unlocks": 177
     },
     {
      "key": "styra/vb",
@@ -8559,28 +8574,28 @@
      "key": "organisation/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 287
+     "unlocks": 286
     },
     {
      "key": "lyckas/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 225
+     "unlocks": 224
     },
     {
      "key": "enda/av",
      "level": "B1",
      "theme": false,
-     "unlocks": 165
+     "unlocks": 163
     },
     {
      "key": "seger/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 216
+     "unlocks": 218
     }
    ],
-   "sentences": 8714
+   "sentences": 8674
   },
   {
    "unit": 47,
@@ -8597,6 +8612,18 @@
    ],
    "practise": [],
    "words": [
+    {
+     "key": "publik/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 83
+    },
+    {
+     "key": "lycka/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 26
+    },
     {
      "key": "lugn/nn",
      "level": "A1",
@@ -8616,16 +8643,16 @@
      "unlocks": 44
     },
     {
-     "key": "oroa/vb",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 43
-    },
-    {
      "key": "schack/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 10
+    },
+    {
+     "key": "oroa/vb",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 43
     },
     {
      "key": "olycklig/av",
@@ -8655,19 +8682,7 @@
      "key": "känsla/nn",
      "level": "B1",
      "theme": true,
-     "unlocks": 44
-    },
-    {
-     "key": "saga/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 21
-    },
-    {
-     "key": "skratt/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 24
+     "unlocks": 45
     },
     {
      "key": "röra/vb",
@@ -8697,7 +8712,7 @@
      "key": "öka/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 163
+     "unlocks": 162
     },
     {
      "key": "försvara/vb",
@@ -8709,13 +8724,13 @@
      "key": "översvämning/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 184
+     "unlocks": 183
     },
     {
      "key": "tvinga/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 171
+     "unlocks": 167
     },
     {
      "key": "stöd/nn",
@@ -8733,7 +8748,7 @@
      "key": "strejk/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 162
+     "unlocks": 161
     },
     {
      "key": "blick/nn",
@@ -8757,7 +8772,7 @@
      "key": "tävling/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 869
+     "unlocks": 870
     },
     {
      "key": "ringa/vb",
@@ -8766,7 +8781,7 @@
      "unlocks": 496
     }
    ],
-   "sentences": 6249
+   "sentences": 6311
   },
   {
    "unit": 48,
@@ -8800,6 +8815,18 @@
      "level": "A1",
      "theme": false,
      "unlocks": 26
+    },
+    {
+     "key": "skratt/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 26
+    },
+    {
+     "key": "saga/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 20
     },
     {
      "key": "beskriva/vb",
@@ -8862,16 +8889,16 @@
      "unlocks": 87
     },
     {
+     "key": "kasta/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 170
+    },
+    {
      "key": "tillräcklig/av",
      "level": "B1",
      "theme": false,
      "unlocks": 136
-    },
-    {
-     "key": "kasta/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 168
     },
     {
      "key": "funktionshinder/nn",
@@ -8910,18 +8937,6 @@
      "unlocks": 22
     },
     {
-     "key": "allihop/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 29
-    },
-    {
-     "key": "undan/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 52
-    },
-    {
      "key": "bomb/nn",
      "level": "B1",
      "theme": false,
@@ -8931,13 +8946,13 @@
      "key": "förstöra/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 106
+     "unlocks": 105
     },
     {
-     "key": "bråk/nn",
-     "level": "B1",
+     "key": "allihop/x",
+     "level": "A1",
      "theme": false,
-     "unlocks": 747
+     "unlocks": 29
     },
     {
      "key": "explodera/vb",
@@ -8946,13 +8961,13 @@
      "unlocks": 155
     },
     {
-     "key": "fattas/vb",
-     "level": "A1",
+     "key": "bråk/nn",
+     "level": "B1",
      "theme": false,
-     "unlocks": 27
+     "unlocks": 744
     }
    ],
-   "sentences": 4265
+   "sentences": 4235
   },
   {
    "unit": 49,
@@ -8971,6 +8986,12 @@
    ],
    "words": [
     {
+     "key": "fattas/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 27
+    },
+    {
      "key": "erkänna/vb",
      "level": "B1",
      "theme": false,
@@ -8986,7 +9007,7 @@
      "key": "fuska/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 129
+     "unlocks": 130
     },
     {
      "key": "kriga/vb",
@@ -8998,7 +9019,7 @@
      "key": "rebell/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 163
+     "unlocks": 159
     },
     {
      "key": "utsläpp/nn",
@@ -9011,6 +9032,12 @@
      "level": "A2",
      "theme": false,
      "unlocks": 61
+    },
+    {
+     "key": "rasa/vb",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 141
     },
     {
      "key": "torka/vb",
@@ -9031,22 +9058,22 @@
      "unlocks": 77
     },
     {
-     "key": "rasa/vb",
+     "key": "varna/vb",
      "level": "B1",
      "theme": false,
-     "unlocks": 140
+     "unlocks": 133
     },
     {
      "key": "stödja/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 62
+     "unlocks": 61
     },
     {
-     "key": "varna/vb",
-     "level": "B1",
+     "key": "möjlighet/nn",
+     "level": "A2",
      "theme": false,
-     "unlocks": 133
+     "unlocks": 47
     },
     {
      "key": "ambassadör/nn",
@@ -9067,6 +9094,12 @@
      "unlocks": 24
     },
     {
+     "key": "fred/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 159
+    },
+    {
      "key": "ro/nn",
      "level": "A1",
      "theme": false,
@@ -9085,12 +9118,6 @@
      "unlocks": 37
     },
     {
-     "key": "möjlighet/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 47
-    },
-    {
      "key": "utom/x",
      "level": "A2",
      "theme": false,
@@ -9103,17 +9130,48 @@
      "unlocks": 65
     },
     {
+     "key": "igenom/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 24
+    },
+    {
      "key": "fantasi/nn",
      "level": "A1",
      "theme": false,
      "unlocks": 20
     },
     {
+     "key": "osäker/av",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 102
+    },
+    {
      "key": "tröttna/vb",
      "level": "A2",
      "theme": false,
      "unlocks": 51
-    },
+    }
+   ],
+   "sentences": 2004
+  },
+  {
+   "unit": 50,
+   "chapter": 10,
+   "title": "Free Time and the Arts",
+   "themes": [
+    "hobbies",
+    "arts",
+    "feelings"
+   ],
+   "focus": "före and innan",
+   "opens": [],
+   "practise": [
+    "före/x",
+    "innan/x"
+   ],
+   "words": [
     {
      "key": "gömma/vb",
      "level": "B1",
@@ -9137,37 +9195,12 @@
      "level": "A1",
      "theme": false,
      "unlocks": 29
-    }
-   ],
-   "sentences": 2059
-  },
-  {
-   "unit": 50,
-   "chapter": 10,
-   "title": "Free Time and the Arts",
-   "themes": [
-    "hobbies",
-    "arts",
-    "feelings"
-   ],
-   "focus": "före and innan",
-   "opens": [],
-   "practise": [
-    "före/x",
-    "innan/x"
-   ],
-   "words": [
-    {
-     "key": "härlig/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 39
     },
     {
-     "key": "osäker/av",
-     "level": "B1",
+     "key": "skapa/vb",
+     "level": "A2",
      "theme": false,
-     "unlocks": 101
+     "unlocks": 55
     },
     {
      "key": "stövel/nn",
@@ -9180,12 +9213,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 54
-    },
-    {
-     "key": "märke/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 51
     },
     {
      "key": "larm/nn",
@@ -9242,6 +9269,36 @@
      "unlocks": 139
     },
     {
+     "key": "skjuta/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 139
+    },
+    {
+     "key": "gäng/nn",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 117
+    },
+    {
+     "key": "mur/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 28
+    },
+    {
+     "key": "åter/x",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 32
+    },
+    {
+     "key": "varuhus/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
      "key": "irriterad/av",
      "level": "A2",
      "theme": true,
@@ -9260,34 +9317,16 @@
      "unlocks": 95
     },
     {
-     "key": "skjuta/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 137
-    },
-    {
-     "key": "gäng/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 118
-    },
-    {
-     "key": "mur/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 28
-    },
-    {
-     "key": "åter/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 32
-    },
-    {
      "key": "tvärtom/x",
      "level": "A2",
      "theme": false,
      "unlocks": 50
+    },
+    {
+     "key": "framåt/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 34
     },
     {
      "key": "fransman/nn",
@@ -9296,37 +9335,13 @@
      "unlocks": 19
     },
     {
-     "key": "framåt/x",
+     "key": "märke/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 33
-    },
-    {
-     "key": "igenom/x",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 22
-    },
-    {
-     "key": "varuhus/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
-     "key": "forska/vb",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 20
-    },
-    {
-     "key": "säkerhet/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 124
+     "unlocks": 51
     }
    ],
-   "sentences": 1849
+   "sentences": 1964
   },
   {
    "unit": 51,
@@ -9347,7 +9362,7 @@
      "key": "turist/nn",
      "level": "A1",
      "theme": true,
-     "unlocks": 139
+     "unlocks": 140
     },
     {
      "key": "nära/av",
@@ -9356,22 +9371,16 @@
      "unlocks": 152
     },
     {
-     "key": "klimat/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 297
-    },
-    {
      "key": "stat/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 224
+     "unlocks": 223
     },
     {
-     "key": "rak/av",
-     "level": "A1",
+     "key": "klimat/nn",
+     "level": "A2",
      "theme": true,
-     "unlocks": 80
+     "unlocks": 293
     },
     {
      "key": "dam/nn",
@@ -9383,7 +9392,7 @@
      "key": "bakom/x",
      "level": "A1",
      "theme": true,
-     "unlocks": 61
+     "unlocks": 62
     },
     {
      "key": "herre/nn",
@@ -9416,12 +9425,6 @@
      "unlocks": 46
     },
     {
-     "key": "biljett/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 54
-    },
-    {
      "key": "norsk/av",
      "level": "A1",
      "theme": true,
@@ -9431,7 +9434,7 @@
      "key": "flygplats/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 115
+     "unlocks": 113
     },
     {
      "key": "flickvän/nn",
@@ -9470,12 +9473,6 @@
      "unlocks": 43
     },
     {
-     "key": "vänster/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 25
-    },
-    {
      "key": "kyssa/vb",
      "level": "A2",
      "theme": true,
@@ -9503,16 +9500,34 @@
      "key": "kind/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 39
+     "unlocks": 40
     },
     {
      "key": "härifrån/x",
      "level": "A2",
      "theme": true,
      "unlocks": 40
+    },
+    {
+     "key": "basket/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 40
+    },
+    {
+     "key": "forska/vb",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 24
+    },
+    {
+     "key": "parkera/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 18
     }
    ],
-   "sentences": 2805
+   "sentences": 2724
   },
   {
    "unit": 52,
@@ -9534,12 +9549,6 @@
     "ibland/x"
    ],
    "words": [
-    {
-     "key": "parkera/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 18
-    },
     {
      "key": "hörn/nn",
      "level": "A1",
@@ -9568,19 +9577,19 @@
      "key": "flyg/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 57
+     "unlocks": 56
+    },
+    {
+     "key": "grekisk/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 22
     },
     {
      "key": "utomlands/x",
      "level": "A2",
      "theme": true,
      "unlocks": 33
-    },
-    {
-     "key": "höger/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 11
     },
     {
      "key": "väninna/nn",
@@ -9607,22 +9616,22 @@
      "unlocks": 15
     },
     {
-     "key": "basket/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 40
+     "key": "blyg/av",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 17
     },
     {
      "key": "ansvar/nn",
      "level": "B1",
      "theme": false,
-     "unlocks": 99
+     "unlocks": 96
     },
     {
-     "key": "nere/x",
-     "level": "A2",
+     "key": "säkerhet/nn",
+     "level": "B1",
      "theme": false,
-     "unlocks": 47
+     "unlocks": 130
     },
     {
      "key": "minne/nn",
@@ -9649,6 +9658,12 @@
      "unlocks": 147
     },
     {
+     "key": "nere/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 43
+    },
+    {
      "key": "krocka/vb",
      "level": "A2",
      "theme": false,
@@ -9664,19 +9679,7 @@
      "key": "sexton/nl",
      "level": "A1",
      "theme": false,
-     "unlocks": 25
-    },
-    {
-     "key": "psykisk/av",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 114
-    },
-    {
-     "key": "sjunka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 48
+     "unlocks": 26
     },
     {
      "key": "kräva/vb",
@@ -9685,10 +9688,22 @@
      "unlocks": 106
     },
     {
+     "key": "psykisk/av",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 113
+    },
+    {
      "key": "sjätte/x",
      "level": "A2",
      "theme": false,
      "unlocks": 50
+    },
+    {
+     "key": "sjunka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 47
     },
     {
      "key": "försäkringskassa/nn",
@@ -9703,7 +9718,7 @@
      "unlocks": 12
     }
    ],
-   "sentences": 1580
+   "sentences": 1671
   },
   {
    "unit": 53,
@@ -9726,28 +9741,22 @@
    ],
    "words": [
     {
-     "key": "blyg/av",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 18
-    },
-    {
      "key": "fiende/nn",
      "level": "B1",
      "theme": true,
      "unlocks": 73
     },
     {
+     "key": "japansk/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 10
+    },
+    {
      "key": "byggnad/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 26
-    },
-    {
-     "key": "vänster/av",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 7
     },
     {
      "key": "vänlig/av",
@@ -9798,6 +9807,12 @@
      "unlocks": 19
     },
     {
+     "key": "söder/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 7
+    },
+    {
      "key": "strejka/vb",
      "level": "B1",
      "theme": false,
@@ -9820,6 +9835,18 @@
      "level": "A1",
      "theme": false,
      "unlocks": 12
+    },
+    {
+     "key": "ålder/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 55
+    },
+    {
+     "key": "norr/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 23
     },
     {
      "key": "datum/nn",
@@ -9880,21 +9907,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 58
-    },
-    {
-     "key": "personlig/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 10
-    },
-    {
-     "key": "assistent/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 52
     }
    ],
-   "sentences": 1099
+   "sentences": 1107
   },
   {
    "unit": 54,
@@ -9909,12 +9924,6 @@
    "opens": [],
    "practise": [],
    "words": [
-    {
-     "key": "söder/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 7
-    },
     {
      "key": "gift/av",
      "level": "A1",
@@ -9970,16 +9979,22 @@
      "unlocks": 6
     },
     {
-     "key": "norr/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 23
-    },
-    {
      "key": "resväska/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 5
+    },
+    {
+     "key": "personlig/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 10
+    },
+    {
+     "key": "assistent/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 52
     },
     {
      "key": "landskap/nn",
@@ -10078,7 +10093,7 @@
      "unlocks": 112
     }
    ],
-   "sentences": 726
+   "sentences": 758
   },
   {
    "unit": 55,
@@ -10116,6 +10131,12 @@
      "level": "A1",
      "theme": false,
      "unlocks": 8
+    },
+    {
+     "key": "snus/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 51
     },
     {
      "key": "våning/nn",
@@ -10158,12 +10179,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 44
-    },
-    {
-     "key": "snus/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 50
     },
     {
      "key": "långsam/av",
@@ -10214,12 +10229,6 @@
      "unlocks": 109
     },
     {
-     "key": "orättvis/av",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 78
-    },
-    {
      "key": "hemland/nn",
      "level": "A2",
      "theme": false,
@@ -10230,18 +10239,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 24
-    },
-    {
-     "key": "störta/vb",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 96
-    },
-    {
-     "key": "hoppa/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 156
     },
     {
      "key": "siffra/nn",
@@ -10260,9 +10257,27 @@
      "level": "A1",
      "theme": false,
      "unlocks": 17
+    },
+    {
+     "key": "sömnig/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 17
+    },
+    {
+     "key": "orättvis/av",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 77
+    },
+    {
+     "key": "svälja/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 38
     }
    ],
-   "sentences": 1795
+   "sentences": 1598
   },
   {
    "unit": 56,
@@ -10297,7 +10312,7 @@
      "key": "tacka/vb",
      "level": "A2",
      "theme": true,
-     "unlocks": 101
+     "unlocks": 102
     },
     {
      "key": "överraskning/nn",
@@ -10360,16 +10375,16 @@
      "unlocks": 12
     },
     {
-     "key": "sömnig/av",
-     "level": "A1",
+     "key": "störta/vb",
+     "level": "B1",
      "theme": false,
-     "unlocks": 17
+     "unlocks": 95
     },
     {
-     "key": "svälja/vb",
+     "key": "hoppa/vb",
      "level": "A2",
      "theme": false,
-     "unlocks": 39
+     "unlocks": 156
     },
     {
      "key": "drunkna/vb",
@@ -10456,7 +10471,7 @@
      "unlocks": 17
     }
    ],
-   "sentences": 1695
+   "sentences": 1891
   },
   {
    "unit": 57,
@@ -10548,12 +10563,6 @@
      "unlocks": 73
     },
     {
-     "key": "tanke/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 35
-    },
-    {
      "key": "hittills/x",
      "level": "B1",
      "theme": false,
@@ -10564,12 +10573,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 46
-    },
-    {
-     "key": "allvar/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 71
     },
     {
      "key": "orsak/nn",
@@ -10608,6 +10611,12 @@
      "unlocks": 12
     },
     {
+     "key": "allvar/nn",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 70
+    },
+    {
      "key": "förändra/vb",
      "level": "A2",
      "theme": false,
@@ -10638,13 +10647,19 @@
      "unlocks": 49
     },
     {
+     "key": "tanke/nn",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 34
+    },
+    {
      "key": "färja/nn",
      "level": "A2",
      "theme": false,
      "unlocks": 46
     }
    ],
-   "sentences": 1025
+   "sentences": 1023
   },
   {
    "unit": 58,
@@ -10753,12 +10768,6 @@
      "unlocks": 69
     },
     {
-     "key": "lugna/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 40
-    },
-    {
      "key": "sekreterare/nn",
      "level": "A1",
      "theme": false,
@@ -10781,6 +10790,12 @@
      "level": "A2",
      "theme": false,
      "unlocks": 35
+    },
+    {
+     "key": "lugna/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 40
     },
     {
      "key": "typ/nn",
@@ -10992,18 +11007,6 @@
      "unlocks": 88
     },
     {
-     "key": "bröst/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 30
-    },
-    {
-     "key": "bred/av",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 13
-    },
-    {
      "key": "bråkig/av",
      "level": "A2",
      "theme": false,
@@ -11014,9 +11017,21 @@
      "level": "A2",
      "theme": false,
      "unlocks": 33
+    },
+    {
+     "key": "botten/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 38
+    },
+    {
+     "key": "stressad/av",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 2
     }
    ],
-   "sentences": 1156
+   "sentences": 1153
   },
   {
    "unit": 60,
@@ -11032,18 +11047,6 @@
    "opens": [],
    "practise": [],
    "words": [
-    {
-     "key": "botten/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 38
-    },
-    {
-     "key": "stressad/av",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 2
-    },
     {
      "key": "tvåhundra/nl",
      "level": "A1",
@@ -11079,6 +11082,18 @@
      "level": "A2",
      "theme": false,
      "unlocks": 28
+    },
+    {
+     "key": "bröst/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 29
+    },
+    {
+     "key": "bred/av",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 13
     },
     {
      "key": "rusa/vb",
@@ -11123,10 +11138,28 @@
      "unlocks": 90
     },
     {
+     "key": "stil/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 19
+    },
+    {
+     "key": "tiga/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 42
+    },
+    {
+     "key": "kommission/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 12
+    },
+    {
      "key": "mark/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 151
+     "unlocks": 150
     },
     {
      "key": "torr/av",
@@ -11144,25 +11177,7 @@
      "key": "jord/nn",
      "level": "A2",
      "theme": false,
-     "unlocks": 199
-    },
-    {
-     "key": "stil/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 19
-    },
-    {
-     "key": "tiga/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 42
-    },
-    {
-     "key": "kommission/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 12
+     "unlocks": 197
     },
     {
      "key": "solig/av",
@@ -11201,7 +11216,7 @@
      "unlocks": 11
     }
    ],
-   "sentences": 1395
+   "sentences": 1394
   },
   {
    "unit": 61,
@@ -11261,6 +11276,12 @@
      "unlocks": 157
     },
     {
+     "key": "djup/av",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 61
+    },
+    {
      "key": "träd/nn",
      "level": "A2",
      "theme": true,
@@ -11285,16 +11306,16 @@
      "unlocks": 107
     },
     {
-     "key": "storm/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 204
-    },
-    {
      "key": "finna/vb",
      "level": "A1",
      "theme": false,
      "unlocks": 54
+    },
+    {
+     "key": "storm/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 204
     },
     {
      "key": "is/nn",
@@ -11379,15 +11400,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 40
-    },
-    {
-     "key": "vrida/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 41
     }
    ],
-   "sentences": 15931
+   "sentences": 15942
   },
   {
    "unit": 62,
@@ -11479,6 +11494,12 @@
      "unlocks": 27
     },
     {
+     "key": "vrida/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 41
+    },
+    {
      "key": "erbjuda/vb",
      "level": "A1",
      "theme": false,
@@ -11567,15 +11588,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 14
-    },
-    {
-     "key": "inomhus/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 42
     }
    ],
-   "sentences": 1547
+   "sentences": 1546
   },
   {
    "unit": 63,
@@ -11614,7 +11629,7 @@
      "key": "ko/nn",
      "level": "A2",
      "theme": true,
-     "unlocks": 30
+     "unlocks": 29
     },
     {
      "key": "räv/nn",
@@ -11663,6 +11678,12 @@
      "level": "A2",
      "theme": true,
      "unlocks": 17
+    },
+    {
+     "key": "inomhus/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 43
     },
     {
      "key": "omröstning/nn",
@@ -11753,15 +11774,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 18
-    },
-    {
-     "key": "innehålla/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 34
     }
    ],
-   "sentences": 1357
+   "sentences": 1365
   },
   {
    "unit": 64,
@@ -11841,6 +11856,12 @@
      "level": "B1",
      "theme": true,
      "unlocks": 9
+    },
+    {
+     "key": "innehålla/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 34
     },
     {
      "key": "nå/vb",
@@ -11937,15 +11958,9 @@
      "level": "B1",
      "theme": false,
      "unlocks": 69
-    },
-    {
-     "key": "kämpa/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 199
     }
    ],
-   "sentences": 1174
+   "sentences": 1009
   },
   {
    "unit": 65,
@@ -11960,6 +11975,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "kämpa/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 199
+    },
     {
      "key": "gumma/nn",
      "level": "A1",
@@ -12121,15 +12142,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 20
-    },
-    {
-     "key": "sjunde/x",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 43
     }
    ],
-   "sentences": 1834
+   "sentences": 1990
   },
   {
    "unit": 66,
@@ -12503,7 +12518,7 @@
      "unlocks": 100
     }
    ],
-   "sentences": 8027
+   "sentences": 8026
   },
   {
    "unit": 68,
@@ -12666,6 +12681,12 @@
      "unlocks": 29
     },
     {
+     "key": "sjunde/x",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 48
+    },
+    {
      "key": "kräkas/vb",
      "level": "A2",
      "theme": false,
@@ -12682,15 +12703,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 47
-    },
-    {
-     "key": "tredjedel/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 39
     }
    ],
-   "sentences": 1704
+   "sentences": 1710
   },
   {
    "unit": 69,
@@ -12706,6 +12721,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "tredjedel/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 39
+    },
     {
      "key": "liksom/x",
      "level": "B1",
@@ -12867,15 +12888,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 41
-    },
-    {
-     "key": "grav/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 70
     }
    ],
-   "sentences": 1627
+   "sentences": 1596
   },
   {
    "unit": 70,
@@ -12891,6 +12906,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "grav/nn",
+     "level": "B1",
+     "theme": false,
+     "unlocks": 70
+    },
     {
      "key": "pressa/vb",
      "level": "A2",
@@ -13052,15 +13073,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 14
-    },
-    {
-     "key": "sammanlagd/av",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 31
     }
    ],
-   "sentences": 977
+   "sentences": 1016
   },
   {
    "unit": 71,
@@ -13168,6 +13183,12 @@
      "unlocks": 73
     },
     {
+     "key": "sammanlagd/av",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 31
+    },
+    {
      "key": "nytta/nn",
      "level": "A2",
      "theme": false,
@@ -13238,15 +13259,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 15
-    },
-    {
-     "key": "parfym/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 11
     }
    ],
-   "sentences": 1535
+   "sentences": 1555
   },
   {
    "unit": 72,
@@ -13333,6 +13348,12 @@
      "key": "troll/nn",
      "level": "B1",
      "theme": true,
+     "unlocks": 11
+    },
+    {
+     "key": "parfym/nn",
+     "level": "A1",
+     "theme": false,
      "unlocks": 11
     },
     {
@@ -13424,15 +13445,9 @@
      "level": "A1",
      "theme": false,
      "unlocks": 15
-    },
-    {
-     "key": "högskola/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 37
     }
    ],
-   "sentences": 1106
+   "sentences": 1080
   },
   {
    "unit": 73,
@@ -13470,6 +13485,12 @@
      "level": "A2",
      "theme": true,
      "unlocks": 9
+    },
+    {
+     "key": "högskola/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 37
     },
     {
      "key": "kräfta/nn",
@@ -13608,15 +13629,9 @@
      "level": "A2",
      "theme": false,
      "unlocks": 31
-    },
-    {
-     "key": "dunka/vb",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 30
     }
    ],
-   "sentences": 1398
+   "sentences": 1405
   },
   {
    "unit": 74,
@@ -13631,6 +13646,12 @@
    "opens": [],
    "practise": [],
    "words": [
+    {
+     "key": "dunka/vb",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 30
+    },
     {
      "key": "hopplös/av",
      "level": "A2",
@@ -13716,12 +13737,6 @@
      "unlocks": 31
     },
     {
-     "key": "kvart/nn",
-     "level": "B1",
-     "theme": false,
-     "unlocks": 44
-    },
-    {
      "key": "häftig/av",
      "level": "B1",
      "theme": false,
@@ -13800,7 +13815,7 @@
      "unlocks": 16
     }
    ],
-   "sentences": 959
+   "sentences": 945
   },
   {
    "unit": 75,

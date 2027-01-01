@@ -382,3 +382,11 @@
 {"id": "8s:9669225", "verdict": "ok", "en": ["It is in my window.", "It stands in my window.", "It is standing in my window."]}
 {"id": "8s:96e7d70", "verdict": "ok", "en": ["Their parents tell the same thing.", "Their parents say the same thing."]}
 {"id": "lb:2aca1d9d-2a5ad47d", "verdict": "ok", "en": ["Inez goes into her room.", "Inez walks into her room.", "Inez is going into her room."]}
+{"id": "lb:2a143673-2a1a2491", "verdict": "ok", "en": ["Grandma Karolina sings in the kitchen.", "Grandma Karolina is singing in the kitchen.", "Grandmother Karolina sings in the kitchen."]}
+{"id": "lb:2a34ea1a-2a477650", "verdict": "ok", "en": ["Martin goes out into the kitchen.", "Martin is going out into the kitchen.", "Martin walks out into the kitchen."]}
+{"id": "r1:a590fecf7-a599b2875", "verdict": "ok", "en": ["Sybil opens the door.", "Sybil is opening the door."]}
+{"id": "8s:0a3b688", "verdict": "reject", "reason": "unclear without context: 'gång' as the sport race walking, reads like a news fragment"}
+{"id": "r1:d271c0cef-d2711101e", "verdict": "ok", "en": ["He closes the door.", "He is closing the door.", "He shuts the door."]}
+{"id": "ct:fa339e88-faee2f94", "verdict": "ok", "en": ["He has no computer.", "He does not have a computer."]}
+{"id": "r1:61faedfc4-61f08c4ab", "verdict": "ok", "en": ["He has to get into the apartment.", "He must get into the apartment.", "He has to get into the flat."]}
+{"id": "ct:fa3d6527-fa5f97db", "verdict": "ok", "en": ["Does he read no newspapers?", "Does he not read any newspapers?"]}

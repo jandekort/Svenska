@@ -29,7 +29,7 @@ themes = ["greetings", "people", "time"]
 units = [
   { focus = "definite singular: bilen, huset", opens = ["def"] },
   { focus = "personal pronouns, object forms: mig, dig, honom", opens = ["objpron"] },
-  { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av"] },
+  { focus = "telling time", opens = [], practise = ["klocka/nn", "timme/nn", "minut/nn", "halv/av", "kvart/nn"] },
   { focus = "days of the week", opens = [], practise = ["måndag/nn", "tisdag/nn", "onsdag/nn", "torsdag/nn", "fredag/nn", "lördag/nn", "söndag/nn"] },
   { focus = "och, men, eller", opens = [], practise = ["och/x", "men/x", "eller/x"] },
 ]
@@ -41,7 +41,7 @@ units = [
   { focus = "indefinite plural: bilar, hus", opens = ["plur"] },
   { focus = "the relative pronoun som", opens = ["rel"] },
   { focus = "placement of adverbs: inte, alltid", opens = [], practise = ["advpos"] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "eating and drinking: bröd, mjölk, kaffe", opens = [], practise = ["bröd/nn", "mjölk/nn", "kaffe/nn", "frukost/nn", "te/nn", "hungrig/av"] },
   { focus = "numbers", opens = [], practise = ["två/nl", "tre/nl", "fyra/nl", "fem/nl", "sex/nl", "sju/nl", "åtta/nl", "nio/nl", "tio/nl"] },
 ]
 
@@ -52,7 +52,7 @@ units = [
   { focus = "adjectives ending in -a, plural and definite: trötta, den stora bilen", opens = ["adjdef"] },
   { focus = "demonstratives: den här, det där, denna", opens = ["demo"] },
   { focus = "den, det, de as pronouns", opens = [], practise = ["pron3"] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "finding the way: vänster, höger, rakt fram", opens = [], practise = ["vänster/nn", "vänster/av", "höger/av", "rak/av", "biljett/nn", "station/nn"] },
   { focus = "verbs ending in -s: finns, hoppas", opens = [], practise = ["finnas/vb", "hoppas/vb", "träffas/vb", "minnas/vb", "saknas/vb", "behövas/vb"] },
 ]
 

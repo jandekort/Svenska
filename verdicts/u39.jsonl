@@ -367,3 +367,8 @@
 {"id": "r1:7c3a0e2e-7c32077a", "verdict": "ok", "en": ["I turned off all the lights.", "I put out all the lights.", "I switched off all the lights."]}
 {"id": "r1:9a719037a-9a7fe112e", "verdict": "ok", "en": ["Do you want to carry the bag?"]}
 {"id": "ct:f09fb32b-f0b8e645", "verdict": "ok", "en": ["How is the weather today?", "What is the weather like today?"]}
+{"id": "ct:f0de3e4c-f06cf7aa", "verdict": "ok", "en": ["One should eat, otherwise one dies.", "You should eat, otherwise you die.", "One ought to eat, otherwise one dies."]}
+{"id": "8s:06c04ff", "verdict": "reject", "reason": "needs context: a specific glove from a news story"}
+{"id": "ct:f04f3252-f00f787d", "verdict": "ok", "en": ["He has lived there for several years, hasn't he?", "He has lived there for several years, right?"]}
+{"id": "8s:f38ca6d", "verdict": "reject", "reason": "needs context: unclear what happens 'then'"}
+{"id": "8s:06a9101", "verdict": "ok", "en": ["All the lights usually light up the dark autumn.", "All the lights usually light up the dark fall.", "All the candles usually light up the dark autumn."]}

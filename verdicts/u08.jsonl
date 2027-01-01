@@ -417,3 +417,12 @@
 {"id": "8s:0aa9e18", "verdict": "reject", "reason": "specific news event or person"}
 {"id": "8s:163555f", "verdict": "reject", "reason": "specific news event or person"}
 {"id": "8s:16a459b", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "r1:4b7a75759-4b7eb32b0", "verdict": "reject", "reason": "needs context: hon refers to the clock, colloquial usage a learner would misread as she"}
+{"id": "r1:8da536c24-8da685e41", "verdict": "ok", "en": ["She will be here in a quarter of an hour.", "She is here in a quarter of an hour.", "She will be here in fifteen minutes."]}
+{"id": "r1:ed6e8ffa5-ed6f286a5", "verdict": "ok", "en": ["I will be back in a quarter of an hour.", "I am back in a quarter of an hour.", "I will be back in fifteen minutes."]}
+{"id": "8s:3e0e6ba", "verdict": "reject", "reason": "needs context: unclear det and hon"}
+{"id": "lb:10d3dc4a-101199d1", "verdict": "reject", "reason": "needs context: unclear what goes wrong"}
+{"id": "ct:1a0ad5da-1a8cddc5", "verdict": "ok", "en": ["It is also tasty.", "That is also tasty.", "It is also good."]}
+{"id": "8s:720b719", "verdict": "ok", "en": ["Next week the Ice Hockey World Championship begins in Switzerland.", "Next week the Ice Hockey World Championship starts in Switzerland."]}
+{"id": "r1:5d93f9c2f-5d9da4fd6", "verdict": "ok", "en": ["Now I remember."]}
+{"id": "r1:67289fe67-6729ad3a2", "verdict": "ok", "en": ["I remember her."]}

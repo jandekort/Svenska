@@ -431,3 +431,13 @@
 {"id": "ct:4cc33ae9-4ccc8701", "verdict": "reject", "reason": "needs context: literary fragment"}
 {"id": "r1:42dd6772e-42d1e8a89", "verdict": "reject", "reason": "needs context: capitalised 'Mössor' is a reference a learner cannot place"}
 {"id": "lb:10c0d9c0-106c5e85", "verdict": "ok", "en": ["Erik shook his head again."]}
+{"id": "lb:2ac23d45-2aa7045c", "verdict": "ok", "en": ["The hair stands straight up on the head.", "The hair is standing straight up on the head."]}
+{"id": "r1:672890b50-672a06128", "verdict": "ok", "en": ["I saw his face in the mirror."]}
+{"id": "r1:acb64d394-acbc96273", "verdict": "reject", "reason": "abbreviated name 'E.' needs the novel's context"}
+{"id": "ct:d09e3ff-d0c259c", "verdict": "ok", "en": ["First you come into a narrow hall.", "First one comes into a narrow hall.", "First you come into a narrow hallway."]}
+{"id": "lb:321bccbf5-32f2a4060", "verdict": "reject", "reason": "needs context: 'med' refers to an unseen government"}
+{"id": "8s:f0aba80", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "r1:749e769db-74978a322", "verdict": "reject", "reason": "unsuitable and obscure: literary line about dead children"}
+{"id": "8s:db8f461", "verdict": "reject", "reason": "needs context: unclear 'all three', about deaths"}
+{"id": "r1:4e07b14f9-4e0c9624f", "verdict": "reject", "reason": "colloquial spelling 'dom'; needs context"}
+{"id": "lb:10428cd1-1023b9c3", "verdict": "ok", "en": ["She looks at me in the mirror without smiling.", "She is looking at me in the mirror without smiling."]}

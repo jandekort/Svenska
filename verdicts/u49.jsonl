@@ -536,3 +536,12 @@
 {"id": "8s:8512cf4", "verdict": "ok", "en": ["Sweden's team has problems ahead of the football World Cup.", "Sweden's team has problems before the World Cup in soccer."]}
 {"id": "lb:103ef97e-10703cf6", "verdict": "ok", "en": ["The dream team was in the match again.", "The dream team was back in the match."]}
 {"id": "8s:03097f8", "verdict": "ok", "en": ["Sweden's next matches are in September.", "Sweden's next games are in September."]}
+{"id": "8s:3ea42a5", "verdict": "ok", "en": ["The hope of peace in Syria seems to be over.", "The hope for peace in Syria seems to be over.", "The hope of peace in Syria appears to be over."]}
+{"id": "lb:32fc37149-32cd59063", "verdict": "reject", "reason": "needs context: tired of what is not said"}
+{"id": "8s:bebca1f", "verdict": "ok", "en": ["The hope of peace in Israel is getting smaller and smaller.", "The hope for peace in Israel is getting smaller and smaller.", "The hope of peace in Israel is becoming smaller and smaller."]}
+{"id": "lb:3226d1447-32eb4b10d", "verdict": "ok", "en": ["The rich countries are going to reduce their emissions the most.", "The rich countries will reduce their emissions the most.", "The rich countries shall reduce their emissions the most."]}
+{"id": "lb:32100bfcb-32fdfbc86", "verdict": "reject", "reason": "needs context: unclear who she is and which ban"}
+{"id": "r1:7e45a4aae-7e4abda46", "verdict": "reject", "reason": "needs context: Budapest used as a person's nickname"}
+{"id": "8s:0ad4f9a", "verdict": "ok", "en": ["How will there be peace in the world then?", "How is there going to be peace in the world then?"]}
+{"id": "8s:859733e", "verdict": "ok", "en": ["It is only then that there can be peace.", "Only then can there be peace."]}
+{"id": "8s:db053a2", "verdict": "reject", "reason": "specific person and news event; needs context"}

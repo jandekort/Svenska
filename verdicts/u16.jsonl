@@ -378,3 +378,15 @@
 {"id": "r1:a0e4e6463-a0e434a68", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:32424fbb6-3279325da", "verdict": "ok", "en": ["Now she is working on a book about four women.", "Now she works on a book about four women."]}
 {"id": "r1:ac55cc77-ac5550cd", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b12c04033-b1660a5b0", "verdict": "reject", "reason": "fragment without a subject; needs context"}
+{"id": "8s:962d618", "verdict": "ok", "en": ["The economy is bad in the country."]}
+{"id": "ct:a405c73-a46bc40", "verdict": "ok", "en": ["Can you hear where in the country someone comes from?", "Can one hear where in the country someone comes from?", "Can you hear where in the country somebody comes from?"]}
+{"id": "ct:a4dfe8c-a430654", "verdict": "ok", "en": ["Everyone who lives in the country speaks Swedish.", "Everybody who lives in the country speaks Swedish."]}
+{"id": "r1:7c3e0221-7c3c8695", "verdict": "ok", "en": ["Mounaki is in town.", "Mounaki is in the city."]}
+{"id": "ct:f0ab5e3c-f08afba4", "verdict": "ok", "en": ["Where are you from, Sunhi?"]}
+{"id": "lb:2a808b94-2a5ba9b9", "verdict": "ok", "en": ["The film starts at a quarter to seven.", "The movie starts at a quarter to seven.", "The film begins at a quarter to seven."]}
+{"id": "lb:b1734a77b-b155e3487", "verdict": "ok", "en": ["Do you never dance?", "Don't you ever dance?"]}
+{"id": "r1:acb7976c8-acb3a3ace", "verdict": "ok", "en": ["They keep the economy going.", "They are keeping the economy going."]}
+{"id": "r1:00e63d94-00e909e1", "verdict": "ok", "en": ["No one knows where it comes from.", "Nobody knows where it comes from.", "No one knows where it is coming from."]}
+{"id": "r1:ae892717f-ae84fd8a9", "verdict": "ok", "en": ["Everyone is in town.", "Everybody is in town.", "Everyone is in the city."]}
+{"id": "r1:7c3202cf-7c3c48f4", "verdict": "ok", "en": ["How is it in town?", "How are things in town?", "How is it in the city?"]}

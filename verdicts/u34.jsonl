@@ -414,3 +414,14 @@
 {"id": "r1:7e6c93b3d-7e620d87d", "verdict": "reject", "reason": "fragment, needs context"}
 {"id": "r1:8da655e9f-8da4b3adc", "verdict": "ok", "en": ["They hurried into the house."]}
 {"id": "ct:f07bd372-f006807a", "verdict": "ok", "en": ["Just before seven they are in Farsta.", "Just before seven they arrive in Farsta.", "Shortly before seven they are in Farsta."]}
+{"id": "ct:2c963063-2c4e331c", "verdict": "ok", "en": ["It is the second time I am seeing the film.", "It is the second time I see the film.", "It is the second time I am seeing the movie."]}
+{"id": "ct:9dc0f19b-9d72464b", "verdict": "ok", "en": ["On the first day he also wants to know a little about the country itself.", "The first day he also wants to know a little about the country itself."]}
+{"id": "r1:b9d6ecef6-b9d19ce93", "verdict": "ok", "en": ["I looked down at the paper in my hand."]}
+{"id": "r1:cb4519bdf-cb4d681d0", "verdict": "reject", "reason": "needs context: unclear which lesson"}
+{"id": "r1:8d9a25cd0-8d95c30ce", "verdict": "reject", "reason": "needs context: unclear what it refers to"}
+{"id": "lb:1027b410-10eb0ac1", "verdict": "ok", "en": ["I take her by the hand.", "I am taking her by the hand.", "I take her hand."]}
+{"id": "lb:2aab0608-2a63df55", "verdict": "ok", "en": ["She is holding something in her hand.", "She holds something in her hand."]}
+{"id": "r1:289eac824-289792456", "verdict": "ok", "en": ["Her hands squeezed each other nervously."]}
+{"id": "r1:353f2e8ba-353f7e4f7", "verdict": "ok", "en": ["They laughed and shook hands."]}
+{"id": "lb:2ad51761-2a5f7918", "verdict": "ok", "en": ["She is holding the stone in her hand.", "She holds the stone in her hand."]}
+{"id": "ct:fa2d07ce-fa1bcc07", "verdict": "ok", "en": ["Bosse comes with a package in his hand.", "Bosse is coming with a package in his hand.", "Bosse comes with a parcel in his hand."]}

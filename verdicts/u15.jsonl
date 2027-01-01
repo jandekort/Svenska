@@ -415,3 +415,14 @@
 {"id": "8s:4c738dc", "verdict": "reject", "reason": "specific news event a learner cannot place"}
 {"id": "8s:7b28649", "verdict": "ok", "en": ["Many who work at the school are also ill.", "Many who work at the school are also sick.", "Many people who work at the school are also ill."]}
 {"id": "8s:7b64211", "verdict": "ok", "en": ["The city of Eskilstuna is going to get a new big factory.", "The city of Eskilstuna will get a new big factory.", "The city of Eskilstuna is going to get a big new factory."]}
+{"id": "8s:7eda20f", "verdict": "reject", "reason": "needs context: which money; specific news event"}
+{"id": "ct:f0b92202-f079c191", "verdict": "ok", "en": ["I have no desire to come along.", "I do not feel like coming along.", "I do not feel like coming with you."]}
+{"id": "8s:859f14b", "verdict": "ok", "en": ["Many children feel bad because of the war in Ukraine.", "Many children are feeling bad because of the war in Ukraine.", "Many children are doing badly because of the war in Ukraine."]}
+{"id": "ct:f0eeed28-f0d2215f", "verdict": "ok", "en": ["I have no desire to go to the cinema.", "I do not feel like going to the cinema.", "I do not feel like going to the movies."]}
+{"id": "ct:a45b9c0-a4aa397", "verdict": "ok", "en": ["It is so exciting, after all.", "It is so exciting, you know.", "It is so exciting."]}
+{"id": "8s:88ec740", "verdict": "reject", "reason": "specific news context: sports team a learner cannot place"}
+{"id": "ct:f06ae302-f07787b2", "verdict": "ok", "en": ["It is two o'clock at night and Lasse and Mona are sleeping.", "It is two in the morning and Lasse and Mona are sleeping.", "It is two o'clock at night and Lasse and Mona are asleep."]}
+{"id": "r1:4e042be04-4e0d7e8c0", "verdict": "ok", "en": ["Seven of them are sleeping.", "Seven of them sleep.", "Seven of them are asleep."]}
+{"id": "r1:dd099d724-dd058437f", "verdict": "ok", "en": ["I sleep until after eight.", "I am sleeping until after eight."]}
+{"id": "8s:035c3e6", "verdict": "ok", "en": ["At school, children can get food and meet friends.", "In school, children can get food and meet friends."]}
+{"id": "8s:0a70b7e", "verdict": "ok", "en": ["No one may be at school if they are sick.", "Nobody is allowed to be at school if they are ill.", "No one is allowed to be in school if they are sick."]}

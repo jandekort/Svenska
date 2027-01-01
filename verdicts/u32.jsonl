@@ -421,3 +421,7 @@
 {"id": "8s:85a8570", "verdict": "ok", "en": ["People in healthcare took samples.", "People in health care took tests."]}
 {"id": "r1:d27618de9-d2710dab5", "verdict": "reject", "reason": "needs context: fragment, subordinate clause only"}
 {"id": "8s:c4e1d83", "verdict": "ok", "en": ["Politicians often use difficult words.", "Politicians often use hard words."]}
+{"id": "8s:032d88b", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "8s:beca53a", "verdict": "reject", "reason": "needs context: \"det gjorde ... också\" refers to an unseen sentence"}
+{"id": "8s:47200dd", "verdict": "reject", "reason": "specific news event and organisation a learner cannot place"}
+{"id": "8s:03869c3", "verdict": "ok", "en": ["The secret investigation is many thousand pages.", "The secret investigation is many thousands of pages.", "The secret inquiry is many thousand pages."]}

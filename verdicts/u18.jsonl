@@ -371,3 +371,8 @@
 {"id": "8s:038eb99", "verdict": "reject", "reason": "specific TV series plot a learner cannot place"}
 {"id": "ct:f004cc49-f08a1525", "verdict": "ok", "en": ["What is she going to ask about?", "What will she ask about?"]}
 {"id": "ct:f0c35ced-f036b576", "verdict": "ok", "en": ["What are you going to ask about?", "What will you ask about?"]}
+{"id": "r1:61fb2203d-61f59307a", "verdict": "reject", "reason": "fragment without subject, needs context"}
+{"id": "r1:07782fd11-077597bf6", "verdict": "ok", "en": ["Anna and Dan are standing in the street together with two police officers.", "Anna and Dan stand in the street together with two police officers.", "Anna and Dan are standing on the street together with two policemen."]}
+{"id": "8s:7e943b4", "verdict": "ok", "en": ["The museum is new in several ways.", "The museum is new in many ways."]}
+{"id": "r1:fbc4e0b32-fbce0378e", "verdict": "reject", "reason": "needs context: unclear 'de' and 'hon'"}
+{"id": "8s:8591b5b", "verdict": "reject", "reason": "needs context: unclear which place 'platsen' is"}

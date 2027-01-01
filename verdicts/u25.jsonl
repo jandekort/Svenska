@@ -451,3 +451,13 @@
 {"id": "lb:32d5b23e4-324b741d6", "verdict": "ok", "en": ["They cannot afford it."]}
 {"id": "8s:854b6d3", "verdict": "ok", "en": ["We arrange presents and meet relatives and friends.", "We arrange gifts and meet relatives and friends."]}
 {"id": "8s:8580f4c", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:10e2213d-1014fd58", "verdict": "ok", "en": ["They were completely in agreement.", "They agreed completely.", "They were in complete agreement."]}
+{"id": "r1:2dfd581db-2df890385", "verdict": "ok", "en": ["I understand that we agree on the matter.", "I understand that we are in agreement on the matter.", "I understand that we agree about the matter."]}
+{"id": "8s:85ef6c8", "verdict": "ok", "en": ["She won two golds at the last World Championships.", "She took two golds at the last World Championships.", "She won two gold medals at the last World Championship."]}
+{"id": "8s:be814c1", "verdict": "reject", "reason": "specific news event and persons (Bush, Putin); needs context"}
+{"id": "8s:cc7c702", "verdict": "ok", "en": ["Last year Sweden won silver at the European Championships.", "Last year Sweden took silver at the European Championships.", "Last year Sweden won silver in the European Championship."]}
+{"id": "8s:46117ab", "verdict": "ok", "en": ["There are also many things they do not agree on.", "There are also many things that they do not agree on.", "There are also many things they do not agree about."]}
+{"id": "8s:f398976", "verdict": "reject", "reason": "specific news person (Stefan Löfven); needs context"}
+{"id": "r1:d39be1522-d3901c346", "verdict": "reject", "reason": "needs context: 'likadant' refers to an unseen action"}
+{"id": "r1:f78f077d-f7855865", "verdict": "reject", "reason": "fragment without subject; needs context"}
+{"id": "r1:4e0b4da45-4e0c24cf3", "verdict": "ok", "en": ["Will you be able to sleep here on the bench?", "Are you going to be able to sleep here on the bench?"]}

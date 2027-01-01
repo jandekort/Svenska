@@ -386,3 +386,7 @@
 {"id": "ct:f0f86d0c-f01926a0", "verdict": "ok", "en": ["How can one fish in the winter in Sweden?", "How can you fish in the winter in Sweden?", "How can you fish in winter in Sweden?"]}
 {"id": "8s:3e62668", "verdict": "reject", "reason": "Swedish error: misspelt 'Slovienien'; unclear 'de'"}
 {"id": "r1:61fee8771-61fc84df8", "verdict": "ok", "en": ["I never have time.", "I never make it in time."]}
+{"id": "ct:fa2af4cf-fab2e03e", "verdict": "ok", "en": ["Jonas sometimes fishes together with Bosse.", "Jonas sometimes fishes with Bosse.", "Jonas sometimes goes fishing with Bosse."]}
+{"id": "8s:3e1c72f", "verdict": "ok", "en": ["The EU is in crisis.", "The EU is in a crisis."]}
+{"id": "8s:befa2e3", "verdict": "ok", "en": ["Tonight, Monday, Sweden meets Denmark.", "Tonight, Monday, Sweden plays Denmark.", "This evening, Monday, Sweden meets Denmark."]}
+{"id": "8s:8823622", "verdict": "ok", "en": ["Sweden plays against Italy on Tuesday.", "Sweden is playing against Italy on Tuesday.", "Sweden plays Italy on Tuesday."]}

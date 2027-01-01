@@ -528,3 +528,8 @@
 {"id": "lb:32d066554-32eb8be16", "verdict": "reject", "reason": "specific person a learner cannot place"}
 {"id": "ct:f0f7c9fa-f071daeb", "verdict": "ok", "en": ["We are standing at the hatch.", "We stand at the hatch.", "We are standing at the counter."]}
 {"id": "r1:7dc9324ea-7dca6941b", "verdict": "ok", "en": ["We fell asleep without having crawled into bed.", "We fell asleep without having crawled under the covers."]}
+{"id": "r1:01d1c36cd-01d9a3cdb", "verdict": "ok", "en": ["We are still fighting, the battle is not lost.", "We still fight, the battle is not lost."]}
+{"id": "8s:7b97032", "verdict": "ok", "en": ["She has fought for the climate for a long time.", "She has been fighting for the climate for a long time."]}
+{"id": "8s:96802ce", "verdict": "reject", "reason": "spelling: Mocambique is not the standard Swedish spelling (Moçambique)"}
+{"id": "r1:01dca04ea-01dab9dbf", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:4e0ceb763-4e07944d7", "verdict": "ok", "en": ["I fought back as hard as I could.", "I resisted as hard as I could.", "I fought against it as hard as I could."]}

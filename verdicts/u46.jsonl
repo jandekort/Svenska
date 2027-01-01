@@ -386,3 +386,6 @@
 {"id": "8s:1396409", "verdict": "reject", "reason": "specific person/product a learner cannot place"}
 {"id": "lb:b1afcd93c-b120c6ed8", "verdict": "reject", "reason": "poetic impersonal construction, no plain literal translation"}
 {"id": "lb:3259e9283-3257048bd", "verdict": "ok", "en": ["It is his highest jump this year.", "That is his highest jump this year."]}
+{"id": "r1:0f93efc04-0f97cc59c", "verdict": "reject", "reason": "colloquial spelling (dar) and needs context"}
+{"id": "r1:d023d9b4-d023bcf2", "verdict": "ok", "en": ["She is disappointed that the story is already over."]}
+{"id": "ct:2cf7d923-2c9019a0", "verdict": "ok", "en": ["No one can decide.", "Nobody can decide.", "No one can make up their mind."]}

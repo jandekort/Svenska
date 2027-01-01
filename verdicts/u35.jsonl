@@ -432,3 +432,20 @@
 {"id": "lb:10f99477-105751c0", "verdict": "ok", "en": ["Jenny and I finish almost at the same time.", "Jenny and I are done almost at the same time."]}
 {"id": "r1:a09981325-a0987c9db", "verdict": "reject", "reason": "fragment: subordinate clause only"}
 {"id": "r1:a592715ca-a599f0ad9", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b17565c9c-b1a798ddc", "verdict": "ok", "en": ["You were not allowed to pick things yourself in this strange shop.", "One was not allowed to pick things oneself in this strange store."]}
+{"id": "r1:4fe812c5d-4feda1067", "verdict": "reject", "reason": "needs context: 'plocka av' without object"}
+{"id": "r1:8e806e18b-8e88133da", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:f917040", "verdict": "ok", "en": ["The advice comes from experts in medicine.", "The advice comes from experts on medicine."]}
+{"id": "8s:0a0720a", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:727db54", "verdict": "ok", "en": ["The Swedes pay a lot of money for their home.", "Swedes pay a lot of money for their housing."]}
+{"id": "8s:be4a931", "verdict": "ok", "en": ["Right now the Netherlands is the chair of the EU.", "Right now the Netherlands holds the presidency of the EU."]}
+{"id": "r1:8e8867d62-8e83e7f16", "verdict": "ok", "en": ["Now I am going to hurry.", "Now I will hurry.", "Now I have to hurry."]}
+{"id": "r1:8e88e8ec8-8e8e5f973", "verdict": "ok", "en": ["They hurried up to the house.", "They hurried over to the house."]}
+{"id": "r1:a096f5a4a-a09f04122", "verdict": "ok", "en": ["I hurried away towards the door.", "I hurried off towards the door."]}
+{"id": "r1:a593ea17c-a590326cf", "verdict": "reject", "reason": "needs context: odd on its own"}
+{"id": "r1:fbc2f6446-fbc4d0150", "verdict": "reject", "reason": "needs context: metaphor, unclear 'hon'"}
+{"id": "r1:0355f9e86-0358a79a2", "verdict": "ok", "en": ["I hurried back to the window."]}
+{"id": "lb:8a8a9c9c8-8ac66b194", "verdict": "ok", "en": ["Can you get sick from the medicine?", "Can you become ill from the medicine?"]}
+{"id": "r1:5e3578c5b-5e3cfae1e", "verdict": "reject", "reason": "needs context: 'plockade' without object"}
+{"id": "lb:b18007b03-b1b4bd14c", "verdict": "ok", "en": ["It was his medicine.", "That was his medicine."]}
+{"id": "r1:6940a381d-69410fe49", "verdict": "reject", "reason": "colloquial spelling: mej"}

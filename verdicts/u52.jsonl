@@ -495,3 +495,13 @@
 {"id": "8s:4782f89", "verdict": "ok", "en": ["The water is still rising in several rivers.", "The water still rises in several rivers."]}
 {"id": "r1:83976fd81-839096a88", "verdict": "ok", "en": ["There he parked the car and stopped the engine.", "He parked the car there and stopped the engine."]}
 {"id": "8s:4c70243", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0a4da4c", "verdict": "ok", "en": ["Security in the world has become worse.", "Security in the world has gotten worse.", "Safety in the world has become worse."]}
+{"id": "8s:be12bb9", "verdict": "ok", "en": ["They met in the Greek city of Thessaloniki.", "They met in the Greek city Thessaloniki."]}
+{"id": "8s:f0d86f0", "verdict": "ok", "en": ["Safety on big boats is important.", "Safety on large boats is important.", "The safety on big boats is important."]}
+{"id": "r1:b9d67323a-b9d79710f", "verdict": "ok", "en": ["Ariadne was a girl in the Greek tales.", "Ariadne was a girl in the Greek fairy tales.", "Ariadne was a girl in the Greek legends."]}
+{"id": "8s:f9e6331", "verdict": "reject", "reason": "needs context: unspecified attacks and area from a news event; violent content"}
+{"id": "r1:4e02932b6-4e0e5efd3", "verdict": "ok", "en": ["The month of September is a dear memory.", "The month of September is a fond memory."]}
+{"id": "lb:3285028c8-32492ed3c", "verdict": "reject", "reason": "specific news event; needs context (which two countries, which tests)"}
+{"id": "r1:56c6d660b-56c307bff", "verdict": "ok", "en": ["Now he should surely feel his responsibility.", "Now he ought to feel his responsibility, surely.", "Surely he should feel his responsibility now."]}
+{"id": "8s:be08346", "verdict": "ok", "en": ["Safety is often bad in the mines.", "Safety is often poor in the mines.", "The safety is often bad in the mines."]}
+{"id": "r1:56c612a6a-56c88a2a1", "verdict": "ok", "en": ["The children have always been such good friends."]}

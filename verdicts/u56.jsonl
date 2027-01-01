@@ -413,3 +413,8 @@
 {"id": "8s:4c974c0", "verdict": "ok", "en": ["The differences between the people in the country are increasing.", "The differences between the people in the country increase."]}
 {"id": "8s:0acdf01", "verdict": "ok", "en": ["More than a million have fled to the countries next to Ukraine.", "Over a million have fled to the countries next to Ukraine."]}
 {"id": "r1:61f383da4-61fedb5a4", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:2df743e38-2dfda2b6a", "verdict": "ok", "en": ["Suddenly the words poured out of him.", "Suddenly the words rushed out of him."]}
+{"id": "ct:d0a6ea8-d0a2286", "verdict": "ok", "en": ["Thanks, I am just looking.", "Thank you, I am just looking.", "Thanks, I am only looking."]}
+{"id": "r1:61f5adc5a-61f111503", "verdict": "ok", "en": ["He was welcome when he came.", "He was welcome when he arrived."]}
+{"id": "8s:723cd44", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "r1:4b2146dcd-4b2d32891", "verdict": "ok", "en": ["Jaromil jumped out of bed and rushed into the room next door.", "Jaromil jumped out of the bed and rushed into the next room."]}

@@ -1,5 +1,5 @@
 {"id": "r1:b9d19a36a-b9d63b389", "unit": 10, "sv": "Får jag komma och hälsa på i morgon?", "en": ["May I come and visit tomorrow?", "Can I come and visit tomorrow?"], "source": "Bonnier novels", "targets": ["hälsa/vb", "och/x"]}
-{"id": "lb:10037ec7-1039f7de", "unit": 10, "sv": "Det är en kille!", "en": ["It is a guy!", "It is a boy!"], "source": "LäSBarT", "targets": ["kille/nn"]}
+{"id": "ct:a2c9d14-a2182f3", "unit": 10, "sv": "Dimitris är en trevlig kille.", "en": ["Dimitris is a nice guy."], "source": "COCTAILL", "targets": ["kille/nn", "trevlig/av"]}
 {"id": "8s:068dfcc", "unit": 10, "sv": "Sommaren är slut.", "en": ["The summer is over.", "Summer is over."], "source": "8 Sidor", "targets": ["slut/av"]}
 {"id": "ct:d0ef5ee-d0f87fc", "unit": 10, "sv": "Det är kvällen innan Daniel åker på semester.", "en": ["It is the evening before Daniel goes on holiday.", "It is the evening before Daniel goes on vacation.", "It is the evening before Daniel leaves on holiday."], "source": "COCTAILL", "targets": ["innan/x"]}
 {"id": "r1:707c6ae11-70703ff9c", "unit": 10, "sv": "Var är personen?", "en": ["Where is the person?"], "source": "Bonnier novels", "targets": ["person/nn"]}
@@ -8,7 +8,6 @@
 {"id": "ct:2c8d6d84-2cffccd2", "unit": 10, "sv": "Är det okej om du får det nästa vecka?", "en": ["Is it okay if you get it next week?"], "source": "COCTAILL", "targets": ["okej/av"]}
 {"id": "8s:4c1d87f", "unit": 10, "sv": "Våren är här.", "en": ["Spring is here.", "The spring is here."], "source": "8 Sidor", "targets": ["vår/nn"]}
 {"id": "lb:b10462c3d-b1fe71366", "unit": 10, "sv": "Blir det bra på eftermiddagen?", "en": ["Will it be fine in the afternoon?", "Will it be good in the afternoon?", "Will it be all right in the afternoon?"], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
-{"id": "ct:a209fca-a264b20", "unit": 10, "sv": "Vi kommer sedan.", "en": ["We will come later.", "We are coming later.", "We will come afterwards."], "source": "COCTAILL", "targets": ["sedan/x"]}
 {"id": "r1:4e0739c76-4e005f336", "unit": 10, "sv": "Vi har ett helt år framför oss.", "en": ["We have a whole year ahead of us.", "We have an entire year ahead of us."], "source": "Bonnier novels", "targets": ["hel/av"]}
 {"id": "r1:7dca45545-7dc854505", "unit": 10, "sv": "Varje människa är fri.", "en": ["Every person is free.", "Every human being is free.", "Each person is free."], "source": "Bonnier novels", "targets": ["fri/av"]}
 {"id": "lb:106cbc4b-10ca993a", "unit": 10, "sv": "Det behövs inte!", "en": ["It is not needed!", "That is not needed!", "That is not necessary!"], "source": "LäSBarT", "targets": ["behövas/vb"]}
@@ -32,7 +31,6 @@
 {"id": "ct:a25a60e-a286261", "unit": 10, "sv": "Vad är det för månad nu?", "en": ["What month is it now?"], "source": "COCTAILL", "targets": ["månad/nn"]}
 {"id": "lb:10eae1d3-10392758", "unit": 10, "sv": "Är du okej?", "en": ["Are you okay?", "Are you OK?"], "source": "LäSBarT", "targets": ["okej/av"]}
 {"id": "ct:4c7a0cdb-4cd4534d", "unit": 10, "sv": "När börjar våren i Göteborg?", "en": ["When does spring begin in Göteborg?", "When does spring start in Göteborg?", "When does spring begin in Gothenburg?"], "source": "COCTAILL", "targets": ["vår/nn"]}
-{"id": "ct:d098d74-d00f41a", "unit": 10, "sv": "Jag gör det sedan.", "en": ["I will do it later.", "I will do it afterwards.", "I will do that later."], "source": "COCTAILL", "targets": ["sedan/x"]}
 {"id": "r1:4e0389b7a-4e0ab3e19", "unit": 10, "sv": "De går ner.", "en": ["They go down.", "They are going down.", "They walk down."], "source": "Bonnier novels", "targets": ["ner/x"]}
 {"id": "ct:f03c692c-f0b52a62", "unit": 10, "sv": "Jag har ett problem.", "en": ["I have a problem."], "source": "COCTAILL", "targets": ["problem/nn"]}
 {"id": "ct:a4e59df-a4fb4a7", "unit": 10, "sv": "Vem har rätt?", "en": ["Who is right?"], "source": "COCTAILL", "targets": ["rätt/nn"]}
@@ -44,13 +42,13 @@
 {"id": "8s:cc4944f", "unit": 10, "sv": "Förslaget kan börja gälla nästa år.", "en": ["The proposal can start to apply next year.", "The proposal can begin to apply next year.", "The proposal can take effect next year."], "source": "8 Sidor", "targets": ["förslag/nn"]}
 {"id": "r1:7e459aef0-7e4b40e92", "unit": 10, "sv": "Bilen väntar utanför.", "en": ["The car is waiting outside.", "The car waits outside."], "source": "Bonnier novels", "targets": ["utanför/x"]}
 {"id": "ct:d0fd34e-d0baa58", "unit": 10, "sv": "Jonas hälsar.", "en": ["Jonas says hello.", "Jonas sends his regards."], "source": "COCTAILL", "targets": ["hälsa/vb"]}
-{"id": "lb:2af37443-2ad0ac3b", "unit": 10, "sv": "Killen tittar på henne.", "en": ["The guy looks at her.", "The guy is looking at her.", "The boy looks at her.", "The boy is looking at her."], "source": "LäSBarT", "targets": ["kille/nn"]}
+{"id": "ct:1af865f4-1acec954", "unit": 10, "sv": "Hon ser trevlig ut.", "en": ["She looks nice.", "She looks pleasant."], "source": "COCTAILL", "targets": ["trevlig/av"]}
+{"id": "lb:10037ec7-1039f7de", "unit": 10, "sv": "Det är en kille!", "en": ["It is a guy!", "It is a boy!"], "source": "LäSBarT", "targets": ["kille/nn"]}
 {"id": "8s:0377c2f", "unit": 10, "sv": "På söndag är VM slut.", "en": ["On Sunday the World Cup is over.", "The World Cup is over on Sunday.", "On Sunday the World Championship is over."], "source": "8 Sidor", "targets": ["slut/av"]}
 {"id": "lb:b10eb6458-b173fa6b6", "unit": 10, "sv": "Du är ju kompis med Kajsa.", "en": ["You are friends with Kajsa, after all.", "You are friends with Kajsa, you know."], "source": "LäSBarT", "targets": ["kompis/nn"]}
 {"id": "ct:1a7516ca-1ad2a665", "unit": 10, "sv": "De kan stanna borta i en månad.", "en": ["They can stay away for a month."], "source": "COCTAILL", "targets": ["månad/nn"]}
 {"id": "lb:b1c598488-b1bd8eade", "unit": 10, "sv": "Är det okej?", "en": ["Is it okay?", "Is that okay?", "Is it OK?"], "source": "LäSBarT", "targets": ["okej/av"]}
 {"id": "8s:7eacd6c", "unit": 10, "sv": "Nu är våren här.", "en": ["Now spring is here.", "Spring is here now.", "Now the spring is here."], "source": "8 Sidor", "targets": ["vår/nn"]}
-{"id": "8s:038a128", "unit": 10, "sv": "Sverige är sedan en tid med i Nato.", "en": ["Sweden has been in NATO for some time.", "Sweden has been a member of NATO for some time."], "source": "8 Sidor", "targets": ["sedan/x"]}
 {"id": "r1:a09ca24b1-a09324dd7", "unit": 10, "sv": "Ibland får vi till och med en hel vecka tillsammans.", "en": ["Sometimes we even get a whole week together.", "Sometimes we even get an entire week together."], "source": "Bonnier novels", "targets": ["hel/av", "och/x"]}
 {"id": "r1:42da3bce3-42dd635e6", "unit": 10, "sv": "Draken är fri!", "en": ["The dragon is free!"], "source": "Bonnier novels", "targets": ["fri/av"]}
 {"id": "lb:2acd6597-2a1cc5ae", "unit": 10, "sv": "Det behövs ingenting.", "en": ["Nothing is needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
@@ -65,13 +63,14 @@
 {"id": "lb:b10a4c0cf-b1b2c581c", "unit": 10, "sv": "Mår du illa?", "en": ["Do you feel sick?", "Are you feeling sick?", "Do you feel ill?"], "source": "LäSBarT", "targets": ["illa/x"]}
 {"id": "r1:a0ee07051-a0e4629e9", "unit": 10, "sv": "Jag är utanför.", "en": ["I am outside."], "source": "Bonnier novels", "targets": ["utanför/x"]}
 {"id": "r1:7c3b3d41-7c36bdc1", "unit": 10, "sv": "Jag är alltid här en månad eller så på våren.", "en": ["I am always here for a month or so in the spring.", "I am always here for a month or so in spring."], "source": "Bonnier novels", "targets": ["eller/x", "månad/nn", "vår/nn"]}
-{"id": "ct:a2e3737-a21fc80", "unit": 10, "sv": "Han tar sedan taxi hem.", "en": ["He then takes a taxi home.", "Then he takes a taxi home.", "He takes a taxi home afterwards."], "source": "COCTAILL", "targets": ["hem/x", "sedan/x"]}
 {"id": "8s:3e70a24", "unit": 10, "sv": "Fotbolls-EM håller på en hel månad.", "en": ["The European Football Championship goes on for a whole month.", "The European Football Championship lasts a whole month."], "source": "8 Sidor", "targets": ["hel/av", "månad/nn"]}
 {"id": "r1:4e0f44547-4e09caebc", "unit": 10, "sv": "Man är fri.", "en": ["One is free.", "You are free."], "source": "Bonnier novels", "targets": ["fri/av"]}
 {"id": "ct:f00be07f-f0aa8c37", "unit": 10, "sv": "Nej, det behövs inte.", "en": ["No, that is not necessary.", "No, it is not needed.", "No, that is not needed."], "source": "COCTAILL", "targets": ["behövas/vb"]}
+{"id": "lb:154616da-15c4af92", "unit": 10, "sv": "Är det tid att komma hem nu?", "en": ["Is it time to come home now?"], "source": "LäSBarT", "targets": ["hem/x"]}
 {"id": "ct:f0b23a5b-f0748423", "unit": 10, "sv": "Jag somnar.", "en": ["I fall asleep.", "I am falling asleep."], "source": "COCTAILL", "targets": ["somna/vb"]}
 {"id": "lb:b1cdcdb53-b13259b8d", "unit": 10, "sv": "Jag mår illa.", "en": ["I feel sick.", "I am feeling sick.", "I feel ill."], "source": "LäSBarT", "targets": ["illa/x"]}
 {"id": "ct:f0360fc8-f06f084e", "unit": 10, "sv": "Vi har ett förslag.", "en": ["We have a proposal.", "We have a suggestion."], "source": "COCTAILL", "targets": ["förslag/nn"]}
+{"id": "lb:2a41501f-2a542289", "unit": 10, "sv": "Alva är så trevlig.", "en": ["Alva is so nice.", "Alva is so pleasant."], "source": "LäSBarT", "targets": ["trevlig/av"]}
 {"id": "8s:036b262", "unit": 10, "sv": "I dag slutar många på SFI innan de är klara.", "en": ["Today many people quit SFI before they are finished.", "Today many quit SFI before they are done."], "source": "8 Sidor", "targets": ["innan/x"]}
 {"id": "8s:db4f1fb", "unit": 10, "sv": "Nu är det helg.", "en": ["Now it is the weekend.", "It is the weekend now."], "source": "8 Sidor", "targets": ["helg/nn"]}
 {"id": "lb:109c023e-10eac362", "unit": 10, "sv": "Hon sitter ner.", "en": ["She is sitting down.", "She sits down."], "source": "LäSBarT", "targets": ["ner/x"]}
@@ -98,3 +97,4 @@
 {"id": "ct:d00a04f-d0ead6d", "unit": 10, "sv": "Är du från England eller Holland?", "en": ["Are you from England or Holland?", "Are you from England or the Netherlands?"], "source": "COCTAILL", "targets": ["eller/x"]}
 {"id": "ct:a217bd6-a21f59f", "unit": 10, "sv": "Ibland åker han bil med Jonas eller Ellen.", "en": ["Sometimes he goes by car with Jonas or Ellen.", "Sometimes he rides in a car with Jonas or Ellen.", "Sometimes he travels by car with Jonas or Ellen."], "source": "COCTAILL", "targets": ["eller/x"]}
 {"id": "lb:2a2cdb65-2a1c5600", "unit": 10, "sv": "Säger du ja eller nej?", "en": ["Do you say yes or no?", "Are you saying yes or no?"], "source": "LäSBarT", "targets": ["eller/x"]}
+{"id": "lb:b18f34beb-b10f55d95", "unit": 10, "sv": "Det finns inget rätt eller fel.", "en": ["There is no right or wrong."], "source": "LäSBarT", "targets": ["eller/x"]}

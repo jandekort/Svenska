@@ -361,3 +361,5 @@
 {"id": "8s:85f654b", "verdict": "ok", "en": ["The girl lives in the Netherlands."]}
 {"id": "r1:8d990706d-8d947cd5e", "verdict": "reject", "reason": "not to imitate: colloquial dislocation with doubled subject"}
 {"id": "r1:a591fb8ef-a5953c5a1", "verdict": "ok", "en": ["I already understand that girl."]}
+{"id": "r1:ce25107f8-ce23e0602", "verdict": "ok", "en": ["It is a teacher.", "That is a teacher."]}
+{"id": "r1:4fee76415-4fec90709", "verdict": "reject", "reason": "colloquial spelling: dom"}

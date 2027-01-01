@@ -423,3 +423,10 @@
 {"id": "r1:a095a33bc-a09239dc1", "verdict": "ok", "en": ["Her smile lit up the whole room.", "Her smile lit up the entire room."]}
 {"id": "ct:f06841c2-f0117500", "verdict": "ok", "en": ["By the way, did Eva call you?", "By the way, did Eva ring you?", "By the way, did Eva phone you?"]}
 {"id": "r1:acbba7d03-acb5af888", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "r1:4feca87a5-4fe179980", "verdict": "ok", "en": ["This summer he was going to read thirty big novels.", "This summer he would read thirty big novels.", "This summer he was going to read thirty long novels."]}
+{"id": "ct:faf71823-fa5bdcdb", "verdict": "ok", "en": ["She is probably coming.", "She will probably come.", "She probably comes."]}
+{"id": "lb:32d373825-3219d8ad9", "verdict": "ok", "en": ["In Great Britain the problems with floods continue.", "In Great Britain the problems with floods are continuing.", "In Britain the problems with flooding continue."]}
+{"id": "8s:88e0a2f", "verdict": "reject", "reason": "needs context: unclear what the audience is not enough for"}
+{"id": "8s:a4a2531", "verdict": "ok", "en": ["The audience did not believe their eyes.", "The audience could not believe their eyes."]}
+{"id": "8s:be9d053", "verdict": "ok", "en": ["The audience must also behave.", "The audience also has to behave.", "The audience must behave too."]}
+{"id": "8s:c45507d", "verdict": "ok", "en": ["He talked directly to the audience.", "He spoke directly to the audience."]}

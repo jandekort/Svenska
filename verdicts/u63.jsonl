@@ -420,3 +420,4 @@
 {"id": "r1:5e3f1835a-5e37e95bb", "verdict": "ok", "en": ["There are such dark clouds.", "They are such dark clouds."]}
 {"id": "r1:6945d3fb3-694018843", "verdict": "reject", "reason": "needs context: unclear what 'everything else' refers to"}
 {"id": "lb:2aa9a6ae-2a0c9ce7", "verdict": "reject", "reason": "confusing name: 'Hoppsan' reads as the interjection"}
+{"id": "8s:c4759e2", "verdict": "ok", "en": ["The damage in the forests has become great.", "The damage in the forests has become extensive.", "The damage in the forests has become large."]}

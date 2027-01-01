@@ -382,3 +382,28 @@
 {"id": "8s:c4f1a59", "verdict": "ok", "en": ["That is a lot of money for many students.", "It is a lot of money for many students."]}
 {"id": "r1:13964d449-139fd9d98", "verdict": "ok", "en": ["Do you sleep well?", "Are you sleeping well?"]}
 {"id": "ct:a201dde-a2e3130", "verdict": "ok", "en": ["Is he sleeping?", "Does he sleep?"]}
+{"id": "r1:56cdf491f-56c9bae4a", "verdict": "reject", "reason": "needs context; idiomatic 'väl få gå med' too hard to read alone"}
+{"id": "lb:b1214d8c6-b142f33fe", "verdict": "ok", "en": ["Are you hungry, child?"]}
+{"id": "8s:7ef2aaf", "verdict": "ok", "en": ["Many children are hungry."]}
+{"id": "ct:f0934317-f0fe8049", "verdict": "ok", "en": ["I like milk!"]}
+{"id": "lb:2a562dca-2a075b59", "verdict": "ok", "en": ["Felix is hungry."]}
+{"id": "r1:4e0a50155-4e0f70f6f", "verdict": "ok", "en": ["Is the coffee ready?", "Is the coffee done?"]}
+{"id": "8s:f0cff54", "verdict": "ok", "en": ["Many children eat too poor a breakfast.", "Many children eat a breakfast that is too poor."]}
+{"id": "r1:5d9c85e7c-5d95a3956", "verdict": "reject", "reason": "question without question mark; needs context (honom, eller något)"}
+{"id": "ct:a2b9c9a-a243984", "verdict": "ok", "en": ["Are you hungry?"]}
+{"id": "8s:f9d4f32", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:723b279", "verdict": "ok", "en": ["They have difficulty making money from selling milk.", "They find it hard to make money from selling milk.", "They find it hard to earn money by selling milk."]}
+{"id": "ct:a2f8b3e-a264550", "verdict": "ok", "en": ["When does Hassan eat breakfast?", "When does Hassan have breakfast?"]}
+{"id": "ct:f0615f48-f0b40cff", "verdict": "ok", "en": ["Are you hungry?"]}
+{"id": "ct:f0a9b7c8-f00af341", "verdict": "ok", "en": ["I am hungry!"]}
+{"id": "r1:8d9269526-8d905fe41", "verdict": "ok", "en": ["She is hungry, so she comes along home.", "She is hungry, so she is coming along home."]}
+{"id": "ct:a22a76f-a24fd21", "verdict": "ok", "en": ["He eats.", "He is eating."]}
+{"id": "ct:a22b33e-a2276c9", "verdict": "ok", "en": ["Ellen eats.", "Ellen is eating."]}
+{"id": "ct:a22ff2b-a265c65", "verdict": "ok", "en": ["Are you not going to eat?", "Will you not eat?"]}
+{"id": "ct:a25255a-a2a63bd", "verdict": "ok", "en": ["He does not want to eat."]}
+{"id": "lb:2a3167cb-2a8f62ba", "verdict": "ok", "en": ["Tonight we are going to eat out!", "This evening we are going to eat out!", "Tonight we will eat out!"]}
+{"id": "ct:a26cf75-a2ccd02", "verdict": "ok", "en": ["She eats.", "She is eating."]}
+{"id": "ct:a2a5033-a2d1837", "verdict": "ok", "en": ["What do you want to eat?"]}
+{"id": "ct:a2a76e1-a2dd352", "verdict": "ok", "en": ["Is she eating?", "Does she eat?"]}
+{"id": "r1:acbfd4b1b-acbef30e0", "verdict": "ok", "en": ["Is she inside?", "Is she in?"]}
+{"id": "8s:72d0304", "verdict": "ok", "en": ["Electrolux has factories and offices in several countries."]}

@@ -459,3 +459,5 @@
 {"id": "8s:3eabcbf", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:8a3400ec1-8a7f0f81e", "verdict": "ok", "en": ["In Sweden there are many different religions.", "There are many different religions in Sweden."]}
 {"id": "lb:b10777e13-b19e22b9f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:327408d23-32df25f27", "verdict": "ok", "en": ["They are worth more than a million kronor in total.", "They are worth more than a million kronor altogether.", "They are worth more than one million kronor in total."]}
+{"id": "8s:470bebe", "verdict": "reject", "reason": "specific news event and persons a learner cannot place (sports standings); name misspelled"}

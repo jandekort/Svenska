@@ -416,3 +416,31 @@
 {"id": "r1:acbb4b1ce-acb4df8f5", "verdict": "ok", "en": ["His father's eyes were clear, quick, nervous.", "His dad's eyes were clear, quick, nervous."]}
 {"id": "r1:cb436f8b5-cb431c8bc", "verdict": "reject", "reason": "unsuitable: sexual undertone, needs context"}
 {"id": "ct:2c6365cb-2c220f32", "verdict": "ok", "en": ["Slowly but surely he will become like before.", "Slowly but surely he will be like before."]}
+{"id": "r1:d39d65afe-d393adbe4", "verdict": "ok", "en": ["Jonathan looked at his wristwatch.", "Jonathan looked at his watch."]}
+{"id": "lb:32bfcef85-32fa300c7", "verdict": "reject", "reason": "specific politician and party; needs context"}
+{"id": "r1:4feb0c212-4fef5eb66", "verdict": "ok", "en": ["He had a black shirt with red buttons."]}
+{"id": "lb:32371de5e-32f2fa727", "verdict": "ok", "en": ["She came in fifth place.", "She finished in fifth place."]}
+{"id": "ct:faf482e3-fa806b2e", "verdict": "ok", "en": ["The man thinks that the TV series is bad.", "The man believes that the TV series is bad."]}
+{"id": "lb:328b1de21-32126888d", "verdict": "ok", "en": ["In Finland the laws are different."]}
+{"id": "8s:96a61ab", "verdict": "reject", "reason": "needs context: specific news item, unclear button"}
+{"id": "r1:d27655b02-d27f0c751", "verdict": "reject", "reason": "needs context: unclear who and what"}
+{"id": "8s:965fc80", "verdict": "reject", "reason": "needs context: unclear what is evident"}
+{"id": "r1:a593f337f-a59b896a2", "verdict": "ok", "en": ["Now that he was not here, it was different."]}
+{"id": "r1:5e35f8a70-5e3afb3a4", "verdict": "ok", "en": ["Actually, he had already lost interest in this place.", "Really, he had already lost interest in this place."]}
+{"id": "ct:faf5b0c3-fab02b3d", "verdict": "ok", "en": ["By the way, we have seen you in that TV series."]}
+{"id": "r1:67214400d-672565282", "verdict": "ok", "en": ["Why were they not there when I got there?", "Why were they not there when I came there?", "Why were they not there when I arrived?"]}
+{"id": "r1:6e51feeae-6e5782468", "verdict": "ok", "en": ["Oh, I will never be able to forget that!"]}
+{"id": "8s:1321c45", "verdict": "ok", "en": ["There has been very bad weather there.", "The weather has been very bad there."]}
+{"id": "r1:ed6c7bd1b-ed640829b", "verdict": "ok", "en": ["James Chorley was still there when he got there.", "James Chorley was still there when he came there.", "James Chorley was still there when he arrived."]}
+{"id": "r1:ab8aca0c-ab871f9d", "verdict": "reject", "reason": "colloquial spelling: såna"}
+{"id": "r1:de026454b-de03435d2", "verdict": "ok", "en": ["He sees me drop the knife on the floor.", "He sees me dropping the knife on the floor."]}
+{"id": "r1:ddcb16488-ddc55ff73", "verdict": "reject", "reason": "needs context: echo of an unseen question, fragment"}
+{"id": "r1:5e3dccbda-5e3b3ae5e", "verdict": "reject", "reason": "literary omitted auxiliary (blivit without hade); not to imitate"}
+{"id": "ct:f0b8e075-f04703e1", "verdict": "ok", "en": ["What will the weather be like tonight?", "What will the weather be like this evening?"]}
+{"id": "ct:f0e3516a-f0965d45", "verdict": "ok", "en": ["What was the weather actually like?", "How was the weather, actually?", "How was the weather really?"]}
+{"id": "ct:f0e572af-f0486e3d", "verdict": "ok", "en": ["What is the weather like today?", "How is the weather today?"]}
+{"id": "ct:faf565d9-fad4d81b", "verdict": "ok", "en": ["Frida has seen the TV series."]}
+{"id": "ct:1aed2f71-1a192606", "verdict": "ok", "en": ["What was the weather like yesterday?", "How was the weather yesterday?"]}
+{"id": "ct:a21f709-a2c2fe8", "verdict": "ok", "en": ["I am going to be in a TV series.", "I will be in a TV series."]}
+{"id": "lb:b10fa8c83-b1485effa", "verdict": "ok", "en": ["I dropped them in the forest.", "I lost them in the forest.", "I dropped them in the woods."]}
+{"id": "ct:a239c87-a29677f", "verdict": "ok", "en": ["What is the weather like today?", "How is the weather today?"]}
