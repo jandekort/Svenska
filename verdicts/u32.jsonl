@@ -213,3 +213,142 @@
 {"id": "lb:10614fa6-10ae0c6a", "verdict": "ok", "en": ["We are standing and looking at the horses.", "We stand and look at the horses.", "We are standing looking at the horses."]}
 {"id": "lb:10bfacc8-102014e0", "verdict": "ok", "en": ["Is it the horse that it is about?", "Is it the horse this is about?", "Is this about the horse?"]}
 {"id": "lb:3214b5d2c-32aadda4f", "verdict": "ok", "en": ["You should not keep horses alone.", "One should not keep horses alone.", "Horses should not be kept alone."]}
+{"id": "ct:9d5cb89c-9de604b8", "verdict": "ok", "en": ["How does he explain it?", "How does he explain that?"]}
+{"id": "ct:2cdb6fe3-2ccaa44e", "verdict": "ok", "en": ["Carl Larsson became very rich.", "Carl Larsson got very rich."]}
+{"id": "ct:1aa5259f-1a2d1b05", "verdict": "ok", "en": ["What is your telephone number?", "What is your phone number?", "What phone number do you have?"]}
+{"id": "r1:8321b63cb-832e7b9f1", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2caaf26b-2c8950b2", "verdict": "ok", "en": ["It went well on the test.", "The test went well."]}
+{"id": "ct:32c8aaa-321d0ae", "verdict": "ok", "en": ["Where can I find information about it?", "Where can I find information about that?"]}
+{"id": "8s:0ae4f53", "verdict": "ok", "en": ["What do the Liberals think about taxes?", "What do the Liberals think of taxes?"]}
+{"id": "8s:f393299", "verdict": "ok", "en": ["The Christian Democrats did not answer the question."]}
+{"id": "ct:2c956629-2cfe17c7", "verdict": "ok", "en": ["It will be a great disaster.", "It will be a big disaster.", "It will be a great catastrophe."]}
+{"id": "ct:a26309b-a2d7d90", "verdict": "ok", "en": ["The cupboard and the wall are yellow.", "The cabinet and the wall are yellow."]}
+{"id": "8s:46f1b0c", "verdict": "ok", "en": ["The politicians had missed one thing.", "The politicians had missed a thing."]}
+{"id": "8s:06ddb6a", "verdict": "reject", "reason": "news event without context"}
+{"id": "r1:0f94f1173-0f9861fc2", "verdict": "ok", "en": ["I know thousands of people, thousands."]}
+{"id": "lb:322e25254-320ceb81c", "verdict": "ok", "en": ["The police officers break their own rules.", "The police officers are breaking their own rules."]}
+{"id": "lb:32100e221-32a1c1ba9", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1abb9277-1aeb40db", "verdict": "ok", "en": ["Robert and Anja are artists."]}
+{"id": "ct:1aa4f57d-1a453532", "verdict": "ok", "en": ["They see no moose.", "They do not see any moose.", "They see no elk."]}
+{"id": "ct:9dded633-9dab5ecf", "verdict": "ok", "en": ["How does one explain this?", "How do you explain this?"]}
+{"id": "ct:fab60fed-fa17d54f", "verdict": "ok", "en": ["A whole home is worth a lot of money.", "An entire home is worth a lot of money."]}
+{"id": "ct:f019ede7-f0ed6590", "verdict": "ok", "en": ["Sweden is not a rich country.", "Sweden is no rich country."]}
+{"id": "ct:a2bafc7-a2f6f1a", "verdict": "ok", "en": ["Can I have your new address?", "Can I get your new address?", "May I have your new address?"]}
+{"id": "ct:d01161c-d029e06", "verdict": "ok", "en": ["What is mum's telephone number?", "What is mum's phone number?", "What is mom's phone number?"]}
+{"id": "r1:4fe95c44a-4fe73a03b", "verdict": "ok", "en": ["Was it not Johan's class?", "Was that not Johan's class?"]}
+{"id": "r1:8d99beda6-8d94bb55e", "verdict": "reject", "reason": "needs context: skuld ambiguous"}
+{"id": "ct:2ce07ea6-2c552bdf", "verdict": "ok", "en": ["I have studied a lot for the test.", "I have studied a lot for the exam."]}
+{"id": "r1:acbe5eff1-acb719190", "verdict": "ok", "en": ["He had rehearsed several answers to that question.", "He had practised several answers to that question."]}
+{"id": "8s:163c02e", "verdict": "ok", "en": ["The Liberals want to lower several taxes.", "The Liberals want to reduce several taxes."]}
+{"id": "8s:f3b2549", "verdict": "ok", "en": ["The Christian Democrats did not answer the questions."]}
+{"id": "8s:883ce69", "verdict": "ok", "en": ["Several young people were taken by the police officers.", "Several youths were taken by the police officers."]}
+{"id": "ct:299c91e-2938115", "verdict": "ok", "en": ["It is a disaster.", "It is a catastrophe.", "That is a disaster."]}
+{"id": "ct:f0d1975c-f069d5ca", "verdict": "ok", "en": ["There are some cupboards too.", "There are also some cupboards.", "There are some cabinets too."]}
+{"id": "8s:8873178", "verdict": "ok", "en": ["Three politicians missed voting.", "Three politicians failed to vote."]}
+{"id": "r1:d27f904ae-d27cdc2ce", "verdict": "ok", "en": ["Pamela Smith left the book behind."]}
+{"id": "ct:9d0074fd-9dfe2612", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:00e52573-00e1f1cd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e943e0b0-0e913d7fc", "verdict": "reject", "reason": "colloquial spelling: va"}
+{"id": "ct:f07a5e38-f0ee69cf", "verdict": "ok", "en": ["Is Astrid Lindgren not an artist?"]}
+{"id": "ct:1a494e26-1a31710e", "verdict": "ok", "en": ["They look for moose on the road, but see none.", "They are looking for moose on the road, but see none.", "They look for elk on the road, but see none."]}
+{"id": "ct:4c7942d5-4c736890", "verdict": "ok", "en": ["We can perhaps start with arithmetic.", "Maybe we can start with arithmetic.", "We can perhaps begin with arithmetic."]}
+{"id": "ct:a21dbae-a2bc533", "verdict": "ok", "en": ["Hassan explains to her.", "Hassan is explaining to her."]}
+{"id": "ct:4ca1c2a2-4cf7bde1", "verdict": "reject", "reason": "Swedish error: agreement (Sverige var värda)"}
+{"id": "ct:f03b312c-f0f3cc55", "verdict": "ok", "en": ["I am young, rich and beautiful."]}
+{"id": "r1:f78aedaf-f781fbfe", "verdict": "ok", "en": ["I had no address, after all.", "I did not have an address, after all.", "I had no address, you know."]}
+{"id": "ct:d08dad9-d0e7937", "verdict": "ok", "en": ["What is the man's telephone number?", "What is the man's phone number?"]}
+{"id": "r1:cb4cb1bee-cb499c348", "verdict": "ok", "en": ["How big were his debts?", "How large were his debts?"]}
+{"id": "ct:4cb3c47a-4cbf2174", "verdict": "ok", "en": ["The test was too difficult.", "The test was too hard.", "The exam was too difficult."]}
+{"id": "ct:f05dc556-f0bc5386", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7ea21de", "verdict": "ok", "en": ["The government also wants to lower the taxes.", "The government also wants to lower taxes.", "The government wants to lower the taxes too."]}
+{"id": "8s:3e4d46b", "verdict": "ok", "en": ["The Christian Democrats have not answered the question."]}
+{"id": "r1:749000d5a-7497f7d34", "verdict": "ok", "en": ["It was a disaster.", "It was a catastrophe.", "That was a disaster."]}
+{"id": "ct:a29e3eb-a2d01ec", "verdict": "ok", "en": ["Emil has a cupboard.", "Emil has a cabinet."]}
+{"id": "ct:9df2d6b6-9d55de5d", "verdict": "ok", "en": ["I have missed that.", "I missed that."]}
+{"id": "r1:0e98f8c5b-0e9c419c3", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "ct:2cb519bc-2c449f51", "verdict": "ok", "en": ["They understand Danish and Swedish well."]}
+{"id": "8s:7bf5ff0", "verdict": "ok", "en": ["The rents must follow certain rules.", "The rents are to follow certain rules.", "The rents shall follow certain rules."]}
+{"id": "r1:9a70df15e-9a754e85a", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:839b8c7d3-839b95ef6", "verdict": "ok", "en": ["I like artists."]}
+{"id": "ct:2c1245b2-2c6d6622", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:facc0eba-fa07fbff", "verdict": "ok", "en": ["He picked up the medicine at the pharmacy.", "He collected the medicine at the pharmacy.", "He fetched the medicine at the pharmacy."]}
+{"id": "r1:01d8a0d9a-01dddbbcd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:00e33230-00ed3aa3", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:fbc723743-fbc987fba", "verdict": "ok", "en": ["Am I not worth an answer?", "Do I not deserve an answer?"]}
+{"id": "ct:5156aa75-5164eabd", "verdict": "ok", "en": ["There is a difference between rich and poor."]}
+{"id": "lb:8ae582f9d-8a361fa0d", "verdict": "ok", "en": ["You must pay back the loan.", "You have to pay back the loan.", "You must repay the loan."]}
+{"id": "r1:fbca28056-fbce6e280", "verdict": "ok", "en": ["How did you find out the address?", "How did you get to know the address?"]}
+{"id": "ct:d0ab717-d092185", "verdict": "ok", "en": ["What is the woman's telephone number?", "What is the woman's phone number?"]}
+{"id": "r1:ce233e58b-ce23f6930", "verdict": "ok", "en": ["He stared out over the class."]}
+{"id": "r1:ce2d53fec-ce2ec04d0", "verdict": "ok", "en": ["It was always someone's fault.", "It was always somebody's fault."]}
+{"id": "ct:f04a0422-f016cfed", "verdict": "ok", "en": ["I am going to take a test today.", "I will take a test today.", "I am going to write a test today."]}
+{"id": "ct:f063bb91-f0535f15", "verdict": "ok", "en": ["What did they practise?", "What did they practice?", "What were they practising?"]}
+{"id": "8s:4c48286", "verdict": "ok", "en": ["The Liberals have not answered the question."]}
+{"id": "8s:72f96ed", "verdict": "ok", "en": ["The Christian Democrats want to lower the tax for pensioners.", "The Christian Democrats want to reduce the tax for pensioners."]}
+{"id": "r1:a591e63b7-a59abcf84", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a250df9-a2354b0", "verdict": "ok", "en": ["The cupboard is yellow.", "The cabinet is yellow."]}
+{"id": "r1:2891a7b04-289050607", "verdict": "ok", "en": ["She gave back the newspaper.", "She returned the newspaper.", "She handed back the newspaper."]}
+{"id": "ct:2c388422-2c101e97", "verdict": "ok", "en": ["French, Danish and Swedish films were popular.", "French, Danish and Swedish movies were popular."]}
+{"id": "8s:c46e709", "verdict": "ok", "en": ["Sveriges Radio has new rules.", "Swedish Radio has new rules."]}
+{"id": "r1:0f96d74bf-0f915a721", "verdict": "reject", "reason": "needs context; unsuitable content"}
+{"id": "ct:fae120dd-fa62e346", "verdict": "ok", "en": ["Why did she not take any medicine?", "Why did she take no medicine?"]}
+{"id": "r1:ed6ad2018-ed6ef828e", "verdict": "ok", "en": ["I am putting it on the bill.", "I will put it on the bill.", "I put it on the bill."]}
+{"id": "r1:149a49bc7-149a29af5", "verdict": "ok", "en": ["I cannot explain it.", "I cannot explain that."]}
+{"id": "8s:db5a1e8", "verdict": "ok", "en": ["It is worth a lot of money.", "That is worth a lot of money."]}
+{"id": "ct:fa35d51c-faae3c65", "verdict": "ok", "en": ["He is rich."]}
+{"id": "8s:3e86091", "verdict": "ok", "en": ["The loans are already very cheap."]}
+{"id": "ct:a40d472-a4fc42a", "verdict": "reject", "reason": "question about an unseen text"}
+{"id": "r1:d27972b22-d27b083ac", "verdict": "ok", "en": ["It is Sandra Ribert's telephone number.", "It is Sandra Ribert's phone number.", "That is Sandra Ribert's phone number."]}
+{"id": "r1:d2706b738-d279d06d9", "verdict": "ok", "en": ["The class sent cards to him.", "The class sent him cards."]}
+{"id": "8s:0a2d4d4", "verdict": "ok", "en": ["Which other issues are important to the Liberals?", "Which other questions are important to the Liberals?", "What other issues are important for the Liberals?"]}
+{"id": "8s:7e7f89c", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:8a289546d-8a05da558", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d004445-d04534e", "verdict": "ok", "en": ["Oskar has a cupboard with many glasses.", "Oskar has a cabinet with many glasses."]}
+{"id": "8s:46bebec", "verdict": "ok", "en": ["The politicians had missed an important thing.", "The politicians had missed one important thing."]}
+{"id": "8s:7289189", "verdict": "reject", "reason": "news event without context"}
+{"id": "8s:db03c71", "verdict": "ok", "en": ["The companies want to change certain rules.", "The companies want to change some rules."]}
+{"id": "r1:7e4e2b089-7e4392703", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d27f2e036-d27e056fb", "verdict": "ok", "en": ["All artists are crazy.", "All artists are mad."]}
+{"id": "8s:06eb1d1", "verdict": "ok", "en": ["The moose came through the window and into the hospital.", "The elk came through the window and into the hospital."]}
+{"id": "ct:1a400ec4-1ac9fa5f", "verdict": "ok", "en": ["Do you take any medicine?", "Are you taking any medicine?"]}
+{"id": "lb:32889050a-323a4b9c8", "verdict": "ok", "en": ["It is a great disaster for the poor country.", "It is a big disaster for the poor country.", "It is a great catastrophe for the poor country."]}
+{"id": "lb:328f17104-329d3bad2", "verdict": "ok", "en": ["The government thinks that the old rules are too bad.", "The government thinks the old rules are too poor."]}
+{"id": "r1:a09e720ae-a09bc9023", "verdict": "ok", "en": ["He gave the card back to the little girl.", "He returned the card to the little girl."]}
+{"id": "8s:7bc0cbc", "verdict": "ok", "en": ["The Swedish rules have been good for the companies.", "The Swedish rules have been good for companies."]}
+{"id": "8s:bea1c55", "verdict": "ok", "en": ["The EU saves no money on the new rules.", "The EU does not save any money on the new rules."]}
+{"id": "8s:854ee24", "verdict": "ok", "en": ["One of the young men has been allowed to leave the hospital."]}
+{"id": "8s:cc8b8ea", "verdict": "reject", "reason": "news event without context"}
+{"id": "8s:0a4b83d", "verdict": "reject", "reason": "needs context: räkningen"}
+{"id": "8s:3ebd97d", "verdict": "ok", "en": ["The government says that the new rules give more people jobs.", "The government says the new rules give more people work."]}
+{"id": "8s:85e7b0f", "verdict": "ok", "en": ["It is ordinary people who have to pay the expensive loans.", "It is ordinary people who must pay the expensive loans."]}
+{"id": "8s:960ddf0", "verdict": "ok", "en": ["Both pupils and parents are angry about the new rules.", "Both students and parents are angry about the new rules."]}
+{"id": "8s:4cafaf6", "verdict": "ok", "en": ["The Swedes like the new rules."]}
+{"id": "8s:dbf040d", "verdict": "ok", "en": ["The new rule applies to adults."]}
+{"id": "8s:477b7b7", "verdict": "reject", "reason": "news event without context"}
+{"id": "8s:7bb4e53", "verdict": "ok", "en": ["The Left Party does not like the new rules."]}
+{"id": "8s:dba52a9", "verdict": "ok", "en": ["The Left Party is against the new rules.", "The Left Party is opposed to the new rules."]}
+{"id": "8s:3edfb58", "verdict": "ok", "en": ["Some are happy about the new rules.", "Some people are happy about the new rules.", "Some are glad about the new rules."]}
+{"id": "8s:7b74dae", "verdict": "ok", "en": ["The new rules start to apply on Wednesday.", "The new rules begin to apply on Wednesday.", "The new rules come into force on Wednesday."]}
+{"id": "8s:7bdcc40", "verdict": "ok", "en": ["The new rules apply from next week."]}
+{"id": "8s:967cf8b", "verdict": "ok", "en": ["She has worked on the new rules.", "She has worked with the new rules."]}
+{"id": "8s:96e6e3a", "verdict": "reject", "reason": "headline-like"}
+{"id": "8s:0a6b196", "verdict": "ok", "en": ["She does not think the new rules are good.", "She does not think that the new rules are good."]}
+{"id": "8s:3e6d282", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e90d1c", "verdict": "ok", "en": ["The new rules receive harsh criticism from many.", "The new rules get harsh criticism from many.", "The new rules are getting harsh criticism from many people."]}
+{"id": "8s:3ee947f", "verdict": "ok", "en": ["The new rules do not apply to families with children."]}
+{"id": "8s:4725bd8", "verdict": "ok", "en": ["When the new rules came, they became sad.", "When the new rules came, they got sad."]}
+{"id": "ct:1afa2575-1a3d56f9", "verdict": "ok", "en": ["I am going to take some samples from you.", "I will take some samples from you.", "I am going to do some tests on you."]}
+{"id": "ct:29a04ba-29d892b", "verdict": "ok", "en": ["You pay and pay but the debts just grow anyway.", "One pays and pays but the debts just grow anyway.", "You pay and pay but the debts only grow anyway."]}
+{"id": "r1:49c7f0909-49c1450f5", "verdict": "ok", "en": ["She left the room without a word."]}
+{"id": "r1:5e3296ea9-5e3bd8700", "verdict": "ok", "en": ["Is it not their fault, perhaps?", "Is it not their fault, maybe?"]}
+{"id": "lb:8a59f3968-8aa77995b", "verdict": "ok", "en": ["When should I pay back the loan?", "When shall I pay back the loan?", "When should I repay the loan?"]}
+{"id": "r1:6e54ce182-6e511e7c8", "verdict": "ok", "en": ["With these words he left the kitchen.", "With those words he left the kitchen."]}
+{"id": "r1:8e8699112-8e8e48d1f", "verdict": "ok", "en": ["I have his name and telephone number.", "I have his name and phone number."]}
+{"id": "8s:be08a12", "verdict": "ok", "en": ["Now nobody may leave the hospital.", "Now no one is allowed to leave the hospital.", "Now nobody is allowed to leave the hospital."]}
+{"id": "r1:a5983f199-a59f119a7", "verdict": "ok", "en": ["I stared at the lists of telephone numbers.", "I stared at the lists of phone numbers.", "I stared at the lists with phone numbers."]}
+{"id": "r1:a59fb4acb-a590f90e4", "verdict": "ok", "en": ["It was a test.", "That was a test."]}
+{"id": "r1:d27436a16-d2723dccf", "verdict": "ok", "en": ["He leaves his telephone number.", "He leaves his phone number.", "He is leaving his phone number."]}
+{"id": "r1:ed611f7ab-ed65fb61d", "verdict": "ok", "en": ["Penny found Susan's telephone number.", "Penny looked up Susan's phone number.", "Penny found Susan's phone number."]}
+{"id": "8s:cc843c7", "verdict": "ok", "en": ["All soldiers are to leave the city.", "All soldiers must leave the city.", "All soldiers are to leave the town."]}
+{"id": "8s:db3a038", "verdict": "ok", "en": ["They also want to lower the taxes.", "They also want to lower taxes.", "They want to lower the taxes too."]}
+{"id": "r1:149fa5b5a-149d1605d", "verdict": "ok", "en": ["I can give you the address of the hospital.", "I can give you the address to the hospital."]}

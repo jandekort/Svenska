@@ -190,3 +190,130 @@
 {"id": "lb:b15c70c55-b177dffb5", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:0a4d2b1", "verdict": "ok", "en": ["The areas are close to each other.", "The areas lie close to each other.", "The areas are near each other."]}
 {"id": "8s:0a9fae9", "verdict": "ok", "en": ["Nobody believed in us.", "No one believed in us.", "Nobody believed us."]}
+{"id": "8s:47331cf", "verdict": "reject", "reason": "needs context: unclear 'de', 'bilden'"}
+{"id": "r1:1498b61c5-1499e7180", "verdict": "ok", "en": ["He looked at his wristwatch.", "He looked at his watch."]}
+{"id": "r1:7e44e8a89-7e478a317", "verdict": "ok", "en": ["The roses are from Leif's parents."]}
+{"id": "r1:61fc3b1cc-61fadd36b", "verdict": "ok", "en": ["He pressed the button lightly.", "He pushed the button lightly.", "He lightly pressed the button."]}
+{"id": "ct:fa700377-fa1f9d51", "verdict": "reject", "reason": "needs context: unclear 'den', same as what"}
+{"id": "ct:a252c14-a2733b1", "verdict": "ok", "en": ["What has he done with the laundry?", "What has he done with the washing?"]}
+{"id": "ct:4c74e229-4c23ec8e", "verdict": "reject", "reason": "exercise material: sentence about words"}
+{"id": "ct:2c8c9d30-2ccf9d87", "verdict": "ok", "en": ["When should one change workplace?", "When should you change workplace?", "When should you change workplaces?"]}
+{"id": "r1:0350760c1-0352ee9ba", "verdict": "ok", "en": ["It is eighteen minutes past three.", "The time is eighteen minutes past three."]}
+{"id": "r1:5d938730d-5d9912065", "verdict": "ok", "en": ["Viveca slowly put down the phone.", "Viveca slowly put the phone down.", "Viveca slowly put down the telephone."]}
+{"id": "8s:f04f5bc", "verdict": "reject", "reason": "needs context: unclear 'de', news event"}
+{"id": "r1:2df2f8637-2df09135b", "verdict": "ok", "en": ["She put the letters in front of him.", "She laid the letters in front of him."]}
+{"id": "8s:883389f", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "r1:4e0b49986-4e0eefb9b", "verdict": "ok", "en": ["He looks at his wristwatch.", "He is looking at his wristwatch.", "He looks at his watch."]}
+{"id": "r1:fbceac0ae-fbc724a7d", "verdict": "reject", "reason": "needs context: fragment-like, unclear 'hon'"}
+{"id": "ct:9dd5212a-9d5039be", "verdict": "ok", "en": ["We have identical shoes and the same size too.", "We have the same kind of shoes and the same size too.", "We have identical shoes and the same size as well."]}
+{"id": "ct:4cac8eda-4c3acf47", "verdict": "ok", "en": ["Can't you take care of the laundry?", "Can you not take care of the laundry?", "Can't you take care of the washing?"]}
+{"id": "ct:1a473b5f-1ad3fe14", "verdict": "ok", "en": ["If you want a receipt, you press here.", "If you want a receipt, press here."]}
+{"id": "lb:b1837f25f-b106aa97e", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:2c7a313f-2cf1234c", "verdict": "ok", "en": ["We do not start eating until everyone has come.", "We do not start eating until everyone has arrived.", "We do not begin to eat until everyone has come."]}
+{"id": "8s:7b31222", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:bb9881f05-bb9c35174", "verdict": "ok", "en": ["Nobody else on the farm has blue eyes.", "No one else on the farm has blue eyes.", "Nobody else in the yard has blue eyes."]}
+{"id": "ct:faa2551a-fa6fb3d9", "verdict": "ok", "en": ["Is Emil eighteen years old?", "Is Emil eighteen?"]}
+{"id": "lb:15c7eeac-1549d1b2", "verdict": "ok", "en": ["He walked slowly up to the blackboard.", "He slowly walked up to the blackboard.", "He went slowly up to the blackboard."]}
+{"id": "8s:bed108f", "verdict": "reject", "reason": "specific news event (disaster)"}
+{"id": "8s:72bd51b", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:4c5725b", "verdict": "reject", "reason": "specific news event, unclear 'det'"}
+{"id": "r1:0e976843e-0e9cb1521", "verdict": "ok", "en": ["That was really a welcome visit!", "That was truly a welcome visit!"]}
+{"id": "ct:fa69db48-faf5cbe9", "verdict": "reject", "reason": "exercise material: fragment about words"}
+{"id": "8s:0a73dff", "verdict": "ok", "en": ["The king handed out the prizes.", "The king gave out the prizes.", "The king presented the prizes."]}
+{"id": "r1:8395ef18b-839ee3490", "verdict": "ok", "en": ["The sea lies like a mirror.", "The sea is like a mirror."]}
+{"id": "r1:035604a0b-03578f365", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:b107f53d2-b1cd40472", "verdict": "ok", "en": ["Felix looked at his wristwatch.", "Felix looked at his watch."]}
+{"id": "r1:ddc8d3dfc-ddc7753bf", "verdict": "ok", "en": ["I go home to Alexandra and give her the roses.", "I go to Alexandra's home and give her the roses.", "I am going home to Alexandra and giving her the roses."]}
+{"id": "8s:969eee5", "verdict": "ok", "en": ["Many children sit in front of screens for a long time.", "Many children sit for a long time in front of screens."]}
+{"id": "lb:8a6632290-8abeee1f5", "verdict": "ok", "en": ["You can choose the size of the text.", "You can choose the text size."]}
+{"id": "lb:32514439b-3204f0090", "verdict": "ok", "en": ["Many people would like to have help with the laundry.", "Many people would like help with the laundry.", "Many would like to have help with the laundry."]}
+{"id": "ct:f0d5c659-f0a7375f", "verdict": "ok", "en": ["He does not notice it until late in the evening.", "He does not notice it until late at night."]}
+{"id": "ct:fac876b3-fadcdf7f", "verdict": "ok", "en": ["I think that it is an exciting workplace.", "I think it is an exciting workplace.", "I believe that it is an exciting workplace."]}
+{"id": "ct:a259cb8-a2e3c75", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "ct:fabd9e4d-fa9c1a73", "verdict": "ok", "en": ["He is turning eighteen.", "He turns eighteen.", "He is turning eighteen years old."]}
+{"id": "ct:9dcf7df0-9daeab78", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:fa1a2180-fa9ab0d5", "verdict": "ok", "en": ["The man has not seen the TV series."]}
+{"id": "lb:32a8e36a8-3247978d6", "verdict": "ok", "en": ["A car drove into the square.", "A car drove onto the square."]}
+{"id": "r1:8e8bdc797-8e8bab9f5", "verdict": "ok", "en": ["I intend to dive for a while.", "I am going to dive for a while.", "I am planning to dive for a bit."]}
+{"id": "ct:4cc3a0e5-4c9f4d6a", "verdict": "ok", "en": ["The country needed a new king."]}
+{"id": "lb:2a8415c5-2a3930db", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:56c7d0cdc-56c7c9510", "verdict": "reject", "reason": "needs context: unclear 'de', unclear meaning"}
+{"id": "r1:8d93cfa61-8d9b08358", "verdict": "ok", "en": ["It feels as if the furniture is naked.", "It feels like the furniture is naked."]}
+{"id": "r1:22c6428bc-22cc12764", "verdict": "ok", "en": ["He looked at his cheap wristwatch.", "He looked at his cheap watch."]}
+{"id": "r1:d39e8c409-d396e2297", "verdict": "ok", "en": ["He looked over towards the screen.", "He looked over toward the screen.", "He looked away towards the screen."]}
+{"id": "8s:0ad65de", "verdict": "ok", "en": ["I have almost the same size as the children.", "I am almost the same size as the children."]}
+{"id": "r1:fbc904bb3-fbcbe7f5f", "verdict": "ok", "en": ["Mrs Jansson takes care of the laundry, doesn't she?", "I suppose Mrs Jansson takes care of the laundry?", "Mrs Jansson looks after the laundry, doesn't she?"]}
+{"id": "r1:749206431-749b68842", "verdict": "ok", "en": ["Not until four o'clock in the morning did they leave.", "They did not leave until four o'clock in the morning.", "They did not leave until four in the morning."]}
+{"id": "r1:077a54d03-0771c3051", "verdict": "ok", "en": ["Out in the yard the children are waiting.", "The children are waiting out in the yard.", "Out in the yard the children wait."]}
+{"id": "r1:ddc8c0e30-ddcceaea4", "verdict": "ok", "en": ["Dennis Silk lowers his eyes.", "Dennis Silk casts down his eyes.", "Dennis Silk looks down."]}
+{"id": "ct:a200702-a2f83b4", "verdict": "ok", "en": ["I was eighteen years old and he was twenty.", "I was eighteen and he was twenty."]}
+{"id": "ct:a469f00-a49aed4", "verdict": "ok", "en": ["Why are the young men driving so slowly?", "Why do the young men drive so slowly?"]}
+{"id": "r1:6941fddc3-69463a685", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0aa2e2b", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:56ce7cc82-56cfb26c1", "verdict": "reject", "reason": "needs context: 'just därför' refers to unseen reason"}
+{"id": "8s:cc62adf", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "r1:9a702ec51-9a70ab362", "verdict": "reject", "reason": "colloquial spelling 'sej', no subject"}
+{"id": "r1:5e394af9f-5e3985560", "verdict": "ok", "en": ["Birgitta's round, white face was so serious."]}
+{"id": "r1:0353d1270-0351b91af", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "r1:4b7a2a878-4b78dbffe", "verdict": "ok", "en": ["She looked at the wristwatch.", "She looked at the watch."]}
+{"id": "r1:56c0096e3-56ce7c5d5", "verdict": "ok", "en": ["Kind children are a gift from God.", "Good children are a gift from God.", "Kind children are a gift of God."]}
+{"id": "r1:acbee281d-acbdff077", "verdict": "reject", "reason": "needs context: person named only by the initial 'E.'"}
+{"id": "r1:5e358c667-5e37cf9df", "verdict": "ok", "en": ["The yard was full of people.", "The courtyard was full of people.", "The farm was full of people."]}
+{"id": "r1:1394e1dd2-139564ed1", "verdict": "ok", "en": ["I did not need to open the newspaper.", "I did not have to open the newspaper."]}
+{"id": "ct:32c9910-3203465", "verdict": "ok", "en": ["It can easily get lonely in front of the computer.", "It can easily become lonely in front of the computer."]}
+{"id": "8s:cc7b676", "verdict": "ok", "en": ["Now the book has become a TV series on Netflix.", "The book has now become a TV series on Netflix."]}
+{"id": "r1:45702fd3-45701c2d", "verdict": "ok", "en": ["I looked out over the square.", "I looked out across the square."]}
+{"id": "r1:ac5ed653-ac54f598", "verdict": "ok", "en": ["I am only visiting.", "I am just visiting.", "I am only here on a visit."]}
+{"id": "ct:f0141fa3-f03a48ea", "verdict": "ok", "en": ["The king belongs to an international family."]}
+{"id": "r1:6e55e2c06-6e522ac62", "verdict": "ok", "en": ["I did not believe my eyes.", "I could not believe my eyes."]}
+{"id": "8s:a492d61", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:bb93638d3-bb98b8ff2", "verdict": "ok", "en": ["She hardly believed her eyes.", "She could hardly believe her eyes.", "She barely believed her eyes."]}
+{"id": "ct:f009c2c7-f078228b", "verdict": "ok", "en": ["Have you lived here long?", "Have you lived here for a long time?"]}
+{"id": "ct:fa16da21-fa7df973", "verdict": "ok", "en": ["Who has lived there before?", "Who have lived there before?"]}
+{"id": "ct:fa4bfc36-fa3fa85f", "verdict": "ok", "en": ["Did you stay at a hotel then?", "Did you live in a hotel then?", "Did you stay in a hotel then?"]}
+{"id": "ct:1a2f3499-1a30d84f", "verdict": "ok", "en": ["Eva and I lived close to each other.", "Eva and I lived near each other."]}
+{"id": "ct:2931b18-293eb8c", "verdict": "ok", "en": ["How long has Valter lived alone?", "How long has Valter been living alone?"]}
+{"id": "ct:4ca27d67-4c5d1431", "verdict": "reject", "reason": "colloquial spelling 'dom'"}
+{"id": "r1:5199e058-51928ed6", "verdict": "ok", "en": ["I thought that the matter was settled.", "I thought the matter was settled.", "I believed that the matter was settled."]}
+{"id": "8s:1333a20", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a2cdd38-a26c05a", "verdict": "ok", "en": ["How long has he lived here?", "How long has he been living here?"]}
+{"id": "lb:2a1cadb5-2a669464", "verdict": "ok", "en": ["When he came back, I did not believe my eyes.", "When he came back, I could not believe my eyes.", "When he returned, I did not believe my eyes."]}
+{"id": "r1:6728a3e36-672cc6e3c", "verdict": "ok", "en": ["At first I did not believe my eyes.", "At first I could not believe my eyes.", "First I did not believe my eyes."]}
+{"id": "ct:f0f3c01c-f0a17d58", "verdict": "ok", "en": ["Pernilla has felt bad.", "Pernilla has been feeling bad.", "Pernilla has been feeling unwell."]}
+{"id": "ct:fa45b1af-fa1e3ca1", "verdict": "ok", "en": ["Why did she think that?", "Why did she believe that?"]}
+{"id": "r1:bb9390060-bb9b37990", "verdict": "ok", "en": ["He still believed in his cause."]}
+{"id": "ct:fa8e38b6-fa758007", "verdict": "ok", "en": ["What did she think that he was?", "What did she think he was?", "What did she believe that he was?"]}
+{"id": "ct:a2e2444-a2c2faf", "verdict": "reject", "reason": "doubtful: 'mil' (10 km) has no plain English translation"}
+{"id": "ct:f02bb53f-f0eb8ff7", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:f03474e6-f09029c9", "verdict": "ok", "en": ["How did they live?"]}
+{"id": "ct:fa5bfd07-fa2c3e0d", "verdict": "ok", "en": ["What did Hanna think?", "What did Hanna believe?"]}
+{"id": "ct:4c2fc74d-4cecbf46", "verdict": "ok", "en": ["I thought you and Anita were doing well together.", "I thought you and Anita were happy together.", "I thought that you and Anita were doing well together."]}
+{"id": "ct:4cfd158d-4cdd8538", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0ad824e", "verdict": "ok", "en": ["We sit in front of computers.", "We are sitting in front of computers."]}
+{"id": "8s:7e3b466", "verdict": "reject", "reason": "doubtful: ambiguous 'glas' and 'tavlan' without context"}
+{"id": "8s:3e2a0a0", "verdict": "reject", "reason": "needs context: unclear 'honom'"}
+{"id": "8s:7bf677b", "verdict": "ok", "en": ["The king is not allowed to hand out any prizes.", "The king may not hand out any prizes.", "The king is not allowed to give out any prizes."]}
+{"id": "lb:1072f631-10dcc9b7", "verdict": "ok", "en": ["I see Joel with his green sweater in front of me.", "I can see Joel with his green sweater in front of me.", "I see Joel with his green sweater before me."]}
+{"id": "lb:1079ab3b-10bb94ea", "verdict": "ok", "en": ["The teacher pressed his watch and helped John up.", "The teacher pressed her watch and helped John up."]}
+{"id": "r1:4fe12f6f3-4fe24f637", "verdict": "ok", "en": ["The wristwatches showed nine.", "The watches showed nine."]}
+{"id": "r1:61fa67d5e-61fcc1652", "verdict": "ok", "en": ["He looked at the wristwatch.", "He looked at the watch."]}
+{"id": "ct:9d837f2e-9d686540", "verdict": "ok", "en": ["What do I see in front of me?", "What do I see before me?"]}
+{"id": "ct:9df94b51-9d8f9de8", "verdict": "reject", "reason": "fragment without subject, unclear 'honom'"}
+{"id": "ct:2c35b84d-2cfa4ffb", "verdict": "ok", "en": ["The king has no political power, after all.", "After all, the king has no political power.", "The king has no political power, you know."]}
+{"id": "ct:9d0b98b8-9d0a1cdc", "verdict": "reject", "reason": "needs context: unclear 'denne', 'hans'"}
+{"id": "ct:a2d71a6-a2570ec", "verdict": "ok", "en": ["Sweden's king has no political power.", "The king of Sweden has no political power."]}
+{"id": "ct:a2d8593-a2fc6b6", "verdict": "reject", "reason": "unsuitable content: violence"}
+{"id": "lb:32ea4480c-328b9621e", "verdict": "ok", "en": ["It is the Swedish king who hands out the prizes.", "It is the Swedish king who gives out the prizes.", "It is the Swedish king who presents the prizes."]}
+{"id": "ct:f0356d67-f099c17d", "verdict": "ok", "en": ["The table stands in front of the window.", "The table is in front of the window.", "The table is standing in front of the window."]}
+{"id": "r1:707981a58-7078e96f0", "verdict": "reject", "reason": "dated language ('sköna böcker')"}
+{"id": "8s:9630c3b", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:f0363cc7-f07adf01", "verdict": "ok", "en": ["The king has his birthday today!", "It is the king's birthday today!", "The king has a birthday today!"]}
+{"id": "r1:74917fef9-7495a920d", "verdict": "ok", "en": ["Mari fell asleep in front of the TV.", "In front of the TV, Mari fell asleep.", "Mari fell asleep in front of the television."]}
+{"id": "lb:8a3763925-8aa32074a", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:96edaf7", "verdict": "ok", "en": ["The screens make ordinary life feel boring.", "The screens make the ordinary life feel boring.", "The screens make normal life feel boring."]}
+{"id": "r1:7e600e8f9-7e61208d2", "verdict": "ok", "en": ["It was a gift.", "It was a present."]}
+{"id": "r1:7e668149d-7e647b5cb", "verdict": "ok", "en": ["It was his wristwatch.", "It was his watch."]}
+{"id": "ct:fa57db75-fa0354a0", "verdict": "ok", "en": ["A small table stands in front of the sofa.", "A small table is in front of the sofa.", "A little table stands in front of the sofa."]}
+{"id": "r1:d026929c-d024b6b4", "verdict": "ok", "en": ["Grandfather shuts the book.", "Grandpa shuts the book.", "Grandfather closes the book."]}
+{"id": "r1:d278efff4-d27c5971c", "verdict": "ok", "en": ["He puts the blanket over Pamela Smith.", "He lays the blanket over Pamela Smith.", "He is putting the blanket over Pamela Smith."]}
+{"id": "8s:060c45f", "verdict": "ok", "en": ["The books about Alfons also exist as films and TV series.", "The books about Alfons are also available as films and TV series.", "The books about Alfons also exist as movies and TV series."]}

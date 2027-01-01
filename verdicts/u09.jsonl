@@ -218,3 +218,121 @@
 {"id": "8s:852fd10", "verdict": "ok", "en": ["Sweden meets Germany on Wednesday.", "Sweden plays Germany on Wednesday.", "Sweden faces Germany on Wednesday."]}
 {"id": "lb:b15bba26b-b1e1ee3da", "verdict": "ok", "en": ["Which one do you think I should take?", "Which do you think I should take?", "Which one do you think that I should take?"]}
 {"id": "lb:b1d52d815-b1c1d8f03", "verdict": "ok", "en": ["I cannot help laughing.", "I cannot help but laugh."]}
+{"id": "r1:8d914216c-8d9293ba4", "verdict": "ok", "en": ["The next day Elisabeth leaves.", "Elisabeth leaves the next day.", "The next day Elisabeth goes."]}
+{"id": "r1:ac54ea99-ac58ee32", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a291484-a2a5448", "verdict": "ok", "en": ["He is back next week.", "He will be back next week."]}
+{"id": "ct:f0cc6123-f0c0a739", "verdict": "ok", "en": ["She says hello, by the way.", "She sends her regards, by the way."]}
+{"id": "r1:a09ca24b1-a09324dd7", "verdict": "ok", "en": ["Sometimes we even get a whole week together.", "Sometimes we even get an entire week together."]}
+{"id": "ct:a2f1cc4-a2a8288", "verdict": "ok", "en": ["It is Sunday."]}
+{"id": "ct:d0ef5ee-d0f87fc", "verdict": "ok", "en": ["It is the evening before Daniel goes on holiday.", "It is the evening before Daniel goes on vacation.", "It is the evening before Daniel leaves on holiday."]}
+{"id": "ct:f01ea299-f0138507", "verdict": "ok", "en": ["What is it like at your home in the morning?", "How is it at your place in the morning?", "What is it like at your place in the morning?"]}
+{"id": "r1:22c1e8edf-22cb2a830", "verdict": "ok", "en": ["Van Delden is no ordinary person.", "Van Delden is not an ordinary person.", "Van Delden is no ordinary human being."]}
+{"id": "r1:0e96f9d66-0e93d08a0", "verdict": "reject", "reason": "not to imitate: colloquial tag without comma"}
+{"id": "r1:4e0d9edb9-4e0a9c2df", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:acb1d7b9d-acb64f1fe", "verdict": "ok", "en": ["It is not the right time."]}
+{"id": "r1:0e946c02c-0e97fb229", "verdict": "ok", "en": ["We have to go down.", "We must go down.", "We have to get down."]}
+{"id": "r1:07715a54d-07709af54", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "ct:32c9d1c-326b9f7", "verdict": "ok", "en": ["You feel sick.", "One feels sick.", "You feel ill."]}
+{"id": "r1:fbc99e319-fbc3f3eba", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "ct:a2912b0-a2f5969", "verdict": "ok", "en": ["He finishes at five o'clock.", "He finishes at five.", "He stops at five o'clock."]}
+{"id": "r1:01daf12e5-01de77d88", "verdict": "ok", "en": ["We forget it.", "We will forget it.", "Let us forget it."]}
+{"id": "r1:ac577001-ac55d871", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:077e53c89-077d138b1", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:299fae5-298d743", "verdict": "ok", "en": ["We do everything together."]}
+{"id": "ct:a2db85b-a24566d", "verdict": "ok", "en": ["It is Sunday today.", "Today is Sunday."]}
+{"id": "r1:353f125b1-35329d24b", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:01d9ca388-01d6970d8", "verdict": "ok", "en": ["That time is over!"]}
+{"id": "ct:1ad6bbf8-1a07ffd7", "verdict": "ok", "en": ["What do you do on an ordinary day?", "What do you do on a normal day?", "What do you do on a typical day?"]}
+{"id": "r1:7dca45545-7dc854505", "verdict": "ok", "en": ["Every person is free.", "Every human being is free.", "Each person is free."]}
+{"id": "ct:2983d5f-295dbab", "verdict": "ok", "en": ["It is going quite well.", "It is going pretty well.", "It goes quite well."]}
+{"id": "ct:f03c692c-f0b52a62", "verdict": "ok", "en": ["I have a problem."]}
+{"id": "r1:22cf0707e-22c4a5bd2", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:4b7f35f66-4b7af30b5", "verdict": "ok", "en": ["Then we leave.", "Then we take off.", "Then we are leaving."]}
+{"id": "r1:7e4bfce45-7e47284d9", "verdict": "reject", "reason": "error in the Swedish: misspelt name"}
+{"id": "ct:a2bf961-a2a636b", "verdict": "ok", "en": ["At five o'clock he finishes.", "He finishes at five o'clock.", "At five he finishes."]}
+{"id": "ct:a4e59df-a4fb4a7", "verdict": "ok", "en": ["Who is right?"]}
+{"id": "ct:f0fedb86-f03db9c4", "verdict": "ok", "en": ["They are going away next week.", "They go away next week."]}
+{"id": "ct:d0fd34e-d0baa58", "verdict": "ok", "en": ["Jonas says hello.", "Jonas sends his regards."]}
+{"id": "ct:faa56208-fad644a9", "verdict": "ok", "en": ["We can go together.", "We can walk together."]}
+{"id": "ct:a2e200c-a224b93", "verdict": "ok", "en": ["It is Monday morning."]}
+{"id": "ct:fa31dfc6-facfb374", "verdict": "ok", "en": ["You get to meet a lot of people.", "One gets to meet a lot of people.", "You get to meet many people."]}
+{"id": "ct:1af41c94-1a855cc3", "verdict": "ok", "en": ["A long day in the country is over.", "A long day in the countryside is over."]}
+{"id": "r1:01d8bedbe-01daba63b", "verdict": "reject", "reason": "foreign word, needs context"}
+{"id": "r1:4b712e272-4b7ae420c", "verdict": "reject", "reason": "idiom with no plain literal translation"}
+{"id": "r1:4e0389b7a-4e0ab3e19", "verdict": "ok", "en": ["They go down.", "They are going down.", "They walk down."]}
+{"id": "ct:297a525-297c735", "verdict": "ok", "en": ["The problem is to find them.", "The problem is finding them."]}
+{"id": "r1:289a7b447-289643187", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0f506e8-f074169a", "verdict": "ok", "en": ["It is half past four.", "It is four thirty.", "The time is half past four."]}
+{"id": "r1:353e6b72d-353739cf4", "verdict": "ok", "en": ["We do not forget you.", "We will not forget you."]}
+{"id": "r1:70736142e-70752f78f", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7e434a438-7e4a76e07", "verdict": "ok", "en": ["We are going to be together.", "We will be together.", "We shall be together."]}
+{"id": "ct:a2ec88c-a28d27d", "verdict": "ok", "en": ["I am at Nelson's home.", "I am at Nelson's place.", "I am at Nelson's."]}
+{"id": "ct:a49f8db-a4b7065", "verdict": "ok", "en": ["No, it does not matter.", "No, that does not matter."]}
+{"id": "r1:707eb506d-70780c68e", "verdict": "reject", "reason": "not to imitate: colloquial doubled det"}
+{"id": "r1:4e048f48e-4e0fa3e5c", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "lb:8a4bd3ac5-8abb80713", "verdict": "ok", "en": ["Many find it hard to talk to each other about the problem.", "Many people find it hard to talk to each other about the problem.", "Many find it difficult to talk with each other about the problem."]}
+{"id": "ct:f000a718-f0497710", "verdict": "ok", "en": ["What are you doing right now?", "What are you doing just now?"]}
+{"id": "ct:1a0a3364-1abcf7c3", "verdict": "ok", "en": ["Can you come at five o'clock on Friday?", "Can you come at five on Friday?"]}
+{"id": "r1:4e0b4a2f4-4e0799f3b", "verdict": "ok", "en": ["I never forget them.", "I will never forget them."]}
+{"id": "r1:acb99b6b1-acb65c642", "verdict": "ok", "en": ["Am I right?"]}
+{"id": "r1:4e0b317c2-4e089e1cd", "verdict": "reject", "reason": "colloquial or dated Swedish"}
+{"id": "ct:f0e0dcac-f087cca0", "verdict": "ok", "en": ["Sweden has no summer.", "Sweden does not have a summer."]}
+{"id": "ct:4cf93d24-4cf6f73c", "verdict": "ok", "en": ["Is there any time next week?", "Is there a time next week?"]}
+{"id": "ct:a2d02ec-a2e088c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c30f216-7c34399e", "verdict": "ok", "en": ["The guy there is called Gotthard.", "The guy over there is called Gotthard.", "The guy there is named Gotthard."]}
+{"id": "r1:a09976e35-a09107e17", "verdict": "ok", "en": ["We are often together."]}
+{"id": "r1:acbb590dd-acbe437c7", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:a0e11d1c4-a0e491412", "verdict": "ok", "en": ["Is Jean at their place?", "Is Jean with them?"]}
+{"id": "r1:7c3d00cc-7c368b8c", "verdict": "ok", "en": ["I drive as usual.", "I am driving as usual."]}
+{"id": "ct:a2ea36f-a248e47", "verdict": "ok", "en": ["Lisa wants to play a big role at the theatre.", "Lisa wants to do a big role at the theatre.", "Lisa wants to play a big part at the theatre."]}
+{"id": "r1:7c34c360-7c339030", "verdict": "ok", "en": ["She is quite bad.", "She is pretty bad.", "She is quite ill."]}
+{"id": "r1:4e09e17a0-4e01cff28", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:a09227e29-a092fde57", "verdict": "ok", "en": ["Marcie has a small problem.", "Marcie has a little problem."]}
+{"id": "r1:5d9869909-5d9fd9ee1", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e997bfa3-0e93215ac", "verdict": "ok", "en": ["Are you leaving?", "Are you taking off?"]}
+{"id": "ct:f04e91e5-f0103b6b", "verdict": "ok", "en": ["It is five o'clock and Lasse goes home.", "It is five o'clock and Lasse is going home.", "It is five and Lasse goes home."]}
+{"id": "r1:acba702ea-acbb9dc10", "verdict": "reject", "reason": "fragment / subjectless sentence"}
+{"id": "r1:ce2de167b-ce24a3993", "verdict": "ok", "en": ["Nik is right!"]}
+{"id": "lb:b16704ece-b122baa91", "verdict": "ok", "en": ["Is it a guy?", "Is it a boy?"]}
+{"id": "ct:a268deb-a268681", "verdict": "ok", "en": ["In the morning he takes the bus.", "In the morning he goes by bus.", "He takes the bus in the morning."]}
+{"id": "r1:0e96e14db-0e91cb309", "verdict": "ok", "en": ["How are you after the summer?", "How do you feel after the summer?", "How are you feeling after the summer?"]}
+{"id": "ct:a2c9d14-a2182f3", "verdict": "ok", "en": ["Dimitris is a nice guy."]}
+{"id": "ct:f0912ab0-f07af486", "verdict": "ok", "en": ["What does he do in the morning?", "What is he doing in the morning?"]}
+{"id": "r1:ac50c9fe-ac547ae0", "verdict": "ok", "en": ["How long is it until summer?", "How far is it to summer?", "How long is it until the summer?"]}
+{"id": "ct:1a16bba9-1a025603", "verdict": "ok", "en": ["What are we going to do next summer?", "What shall we do next summer?", "What will we do next summer?"]}
+{"id": "r1:c4d0acc2d-c4db3b356", "verdict": "ok", "en": ["I am going to do that next year.", "I will do that next year.", "I shall do that next year."]}
+{"id": "ct:1a2329a5-1a922a64", "verdict": "reject", "reason": "exercise question about an unseen text"}
+{"id": "ct:1ab2923d-1a29ad25", "verdict": "ok", "en": ["Renate goes to Sweden every summer.", "Renate travels to Sweden every summer."]}
+{"id": "r1:61ffdf5b3-61f49ed3d", "verdict": "reject", "reason": "colloquial or dated Swedish"}
+{"id": "r1:ec89f4298-ec8f3b2ca", "verdict": "ok", "en": ["The next day he has to go back to Karlskrona.", "The next day he must go back to Karlskrona.", "The next day he has to return to Karlskrona."]}
+{"id": "r1:4e0d12b44-4e0ec65a1", "verdict": "ok", "en": ["There are more and more of us every day.", "There are more and more of us with each day.", "We are becoming more and more every day."]}
+{"id": "ct:a29016b-a2830a8", "verdict": "ok", "en": ["What year is it now?"]}
+{"id": "r1:ec8cc41ff-ec88d91b0", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f01d82cf-f0825201", "verdict": "ok", "en": ["Every summer I go to the country.", "Every summer I go to the countryside.", "I go to the country every summer."]}
+{"id": "lb:b166f9108-b1a150fc6", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ab9f7c0-2a3a1e25", "verdict": "ok", "en": ["Now she gets to see Love every day again.", "Now she gets to meet Love every day again.", "Now she can see Love every day again."]}
+{"id": "lb:b1d65c5f7-b12315715", "verdict": "ok", "en": ["On Sunday morning I get up at five o'clock already.", "On Sunday morning I get up as early as five o'clock.", "Sunday morning I get up already at five o'clock."]}
+{"id": "ct:1abc2679-1ad01e00", "verdict": "ok", "en": ["I cannot go to the theatre next week."]}
+{"id": "lb:10aeaa2f-104877d6", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29e3d1d-29287dd", "verdict": "ok", "en": ["Why do you think people say that they do not have time?", "Why do you think people say they do not have time?"]}
+{"id": "r1:077af2e9a-077dcd4e0", "verdict": "ok", "en": ["Patty goes home.", "Patty is going home.", "Patty walks home."]}
+{"id": "r1:1494f5431-14909ff7f", "verdict": "ok", "en": ["He flies home.", "He is flying home."]}
+{"id": "r1:4b797a970-4b7f5a6a1", "verdict": "ok", "en": ["I want to go home."]}
+{"id": "ct:a2c4de2-a2e8909", "verdict": "ok", "en": ["What do you think he is going to do on Sunday?", "What do you think he will do on Sunday?", "What do you think that he is going to do on Sunday?"]}
+{"id": "ct:a2e31d9-a26794d", "verdict": "ok", "en": ["He does not play.", "He is not playing."]}
+{"id": "ct:a41e9f3-a457a28", "verdict": "ok", "en": ["Why does one play?", "Why do you play?", "Why do people play?"]}
+{"id": "ct:d0db2b5-d089152", "verdict": "ok", "en": ["I have five."]}
+{"id": "ct:1a42c753-1ae7f71e", "verdict": "ok", "en": ["Who is playing?", "Who plays?"]}
+{"id": "ct:1a69aba7-1a7fc0b0", "verdict": "ok", "en": ["Shall we go home?", "Should we go home?", "Are we going to go home?"]}
+{"id": "r1:d275b43c5-d27f0296a", "verdict": "ok", "en": ["He drives home.", "He is driving home."]}
+{"id": "ct:2cdcd5e1-2cdc408e", "verdict": "ok", "en": ["The dish is from Gotland.", "The dish comes from Gotland."]}
+{"id": "r1:00ebdeb2-00e38e93", "verdict": "ok", "en": ["Yes, you are right."]}
+{"id": "ct:a2114c6-a2d612f", "verdict": "ok", "en": ["When does she come home?", "When is she coming home?"]}
+{"id": "ct:a214b20-a24da4a", "verdict": "ok", "en": ["We have to go home.", "We must go home."]}
+{"id": "r1:07774d37e-077cd4ee1", "verdict": "ok", "en": ["I drive Anna home.", "I am driving Anna home.", "I will drive Anna home."]}
+{"id": "ct:a2aac00-a2a483f", "verdict": "ok", "en": ["Emil plays.", "Emil is playing."]}
+{"id": "r1:694584ade-6944064b7", "verdict": "reject", "reason": "needs context: elliptical 'bara man får ...' fragment"}
+{"id": "8s:85a985f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:a0e6d6f40-a0e5ef8a7", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:f0b23a5b-f0748423", "verdict": "ok", "en": ["I fall asleep.", "I am falling asleep."]}
+{"id": "r1:139539b1f-1394f9ea2", "verdict": "ok", "en": ["I am sitting and knitting.", "I sit and knit.", "I am knitting."]}

@@ -1,56 +1,100 @@
+{"id": "ct:a2b23c9-a257eed", "unit": 7, "sv": "Han träffar henne på kvällen.", "en": ["He meets her in the evening.", "He is meeting her in the evening."], "source": "COCTAILL", "targets": ["kväll/nn", "objpron", "träffa/vb"]}
 {"id": "lb:15bc69be-15a848a6", "unit": 7, "sv": "Saknar du henne?", "en": ["Do you miss her?"], "source": "LäSBarT", "targets": ["objpron", "sakna/vb"]}
 {"id": "lb:2a2dd912-2a41ddc8", "unit": 7, "sv": "Klockan är mycket.", "en": ["It is late.", "It is getting late."], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "r1:0f920b1d8-0f933a4d9", "unit": 7, "sv": "Det är dags nu.", "en": ["It is time now.", "Now it is time."], "source": "Bonnier novels", "targets": ["dag/nn"]}
 {"id": "lb:b109c4e77-b127582c2", "unit": 7, "sv": "Majsan är snäll.", "en": ["Majsan is kind.", "Majsan is nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
 {"id": "lb:2af2deae-2aeccdf2", "unit": 7, "sv": "Jag kommer snart.", "en": ["I am coming soon.", "I will come soon.", "I will be there soon."], "source": "LäSBarT", "targets": ["snart/x"]}
+{"id": "r1:fbce34ea2-fbc777c24", "unit": 7, "sv": "Det blir en sen kväll.", "en": ["It will be a late evening.", "It is going to be a late evening."], "source": "Bonnier novels", "targets": ["kväll/nn", "sen/av"]}
 {"id": "8s:f9149a2", "unit": 7, "sv": "Nästan ingen flyger.", "en": ["Almost no one flies.", "Almost nobody flies.", "Almost no one is flying."], "source": "8 Sidor", "targets": ["nästan/x"]}
+{"id": "8s:8542c14", "unit": 7, "sv": "Det kan ta lång tid att bestämma.", "en": ["It can take a long time to decide."], "source": "8 Sidor", "targets": ["bestämma/vb", "lång/av"]}
 {"id": "8s:cc60dd7", "unit": 7, "sv": "Hon minns mycket av språket.", "en": ["She remembers a lot of the language.", "She remembers much of the language."], "source": "8 Sidor", "targets": ["minnas/vb"]}
+{"id": "r1:4b28028af-4b2af06d5", "unit": 7, "sv": "Vad finns egentligen kvar från en tid så långt borta?", "en": ["What is actually left from a time so far away?", "What actually remains from a time so far away?"], "source": "Bonnier novels", "targets": ["borta/x", "lång/av"]}
+{"id": "ct:2c35bd9f-2c4f69e4", "unit": 7, "sv": "Det är faktiskt så.", "en": ["It is actually so.", "That is actually how it is.", "It is actually like that."], "source": "COCTAILL", "targets": ["faktisk/av"]}
 {"id": "lb:2a4e0d5f-2a849e51", "unit": 7, "sv": "Allt är fel.", "en": ["Everything is wrong."], "source": "LäSBarT", "targets": ["fel/av"]}
 {"id": "8s:7ba623a", "unit": 7, "sv": "Den ändrar ingenting.", "en": ["It changes nothing.", "It does not change anything.", "That changes nothing."], "source": "8 Sidor", "targets": ["ändra/vb"]}
 {"id": "8s:474bdd2", "unit": 7, "sv": "Det låter förstås bra.", "en": ["That sounds good, of course.", "It sounds good, of course.", "Of course that sounds good.", "Of course it sounds good."], "source": "8 Sidor", "targets": ["förstås/x"]}
 {"id": "lb:102dfbd9-107a20f3", "unit": 7, "sv": "Jag ger upp.", "en": ["I give up.", "I am giving up."], "source": "LäSBarT", "targets": ["ge/vb"]}
+{"id": "ct:a2c675c-a2acf3a", "unit": 7, "sv": "På kvällen träffar hon Marie-Louise.", "en": ["In the evening she meets Marie-Louise.", "She meets Marie-Louise in the evening.", "In the evening she is meeting Marie-Louise."], "source": "COCTAILL", "targets": ["kväll/nn", "träffa/vb"]}
 {"id": "lb:2a479c3d-2a49ee31", "unit": 7, "sv": "Hon saknar Filippa.", "en": ["She misses Filippa."], "source": "LäSBarT", "targets": ["sakna/vb"]}
 {"id": "lb:2aeca5fd-2a3100ed", "unit": 7, "sv": "Vad är klockan?", "en": ["What time is it?", "What is the time?"], "source": "LäSBarT", "targets": ["klocka/nn"]}
 {"id": "8s:13f4dab", "unit": 7, "sv": "Är det dags nu?", "en": ["Is it time now?"], "source": "8 Sidor", "targets": ["dag/nn"]}
+{"id": "lb:15dc6437-15536f9c", "unit": 7, "sv": "Vet du vad det är för dag idag?", "en": ["Do you know what day it is today?"], "source": "LäSBarT", "targets": ["dag/nn", "idag/x"]}
 {"id": "lb:b19c1696c-b1dd62e56", "unit": 7, "sv": "Han är snäll.", "en": ["He is kind.", "He is nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
 {"id": "lb:10fa67a1-10dd958f", "unit": 7, "sv": "Det är sent.", "en": ["It is late."], "source": "LäSBarT", "targets": ["sen/av"]}
 {"id": "8s:036af3e", "unit": 7, "sv": "Det är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "lb:2a57b695-2a659a3d", "unit": 7, "sv": "Den är god.", "en": ["It is good.", "It is tasty."], "source": "LäSBarT", "targets": ["god/av"]}
+{"id": "ct:1a115c8d-1aae1d75", "unit": 7, "sv": "Jag älskar dig.", "en": ["I love you."], "source": "COCTAILL", "targets": ["objpron", "älska/vb"]}
 {"id": "8s:3e4319d", "unit": 7, "sv": "Han bestämmer allt.", "en": ["He decides everything."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
+{"id": "r1:00e2374a-00efa1c5", "unit": 7, "sv": "Vem minns något?", "en": ["Who remembers anything?", "Who remembers something?"], "source": "Bonnier novels", "targets": ["minnas/vb"]}
 {"id": "lb:2a9d8bcf-2ae8004b", "unit": 7, "sv": "Det går lika bra.", "en": ["It works just as well.", "It goes just as well.", "That works just as well."], "source": "LäSBarT", "targets": ["lika/x"]}
 {"id": "lb:2a2cf0af-2ace39d4", "unit": 7, "sv": "Han är borta.", "en": ["He is gone.", "He is away."], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "ct:a26bec8-a225c7e", "unit": 7, "sv": "Det är fel!", "en": ["That is wrong!", "It is wrong!"], "source": "COCTAILL", "targets": ["fel/av"]}
+{"id": "ct:f0e45bc0-f0df0304", "unit": 7, "sv": "Det är inte heller bra.", "en": ["That is not good either.", "It is not good either."], "source": "COCTAILL", "targets": ["heller/x"]}
 {"id": "8s:be09f33", "unit": 7, "sv": "Det går förstås inte.", "en": ["That is not possible, of course.", "Of course that is not possible.", "That does not work, of course."], "source": "8 Sidor", "targets": ["förstås/x"]}
+{"id": "r1:e1cdba73e-e1cd0720f", "unit": 7, "sv": "Det är dags att vi ger oss av.", "en": ["It is time for us to leave.", "It is time that we leave.", "It is time for us to set off."], "source": "Bonnier novels", "targets": ["dag/nn", "ge/vb", "objpron"]}
+{"id": "ct:9d65b313-9d17fc74", "unit": 7, "sv": "Nu gäller det!", "en": ["Now it counts!", "This is it!"], "source": "COCTAILL", "targets": ["gälla/vb"]}
+{"id": "ct:a286455-a2adff8", "unit": 7, "sv": "Är du ihop med honom?", "en": ["Are you together with him?", "Are you going out with him?"], "source": "COCTAILL", "targets": ["ihop/x", "objpron"]}
+{"id": "ct:a2e3e5e-a2298b0", "unit": 7, "sv": "På kvällen träffar han henne.", "en": ["In the evening he meets her.", "He meets her in the evening.", "In the evening he is meeting her."], "source": "COCTAILL", "targets": ["kväll/nn", "objpron", "träffa/vb"]}
+{"id": "ct:a29ac1d-a20920a", "unit": 7, "sv": "Han saknar dem.", "en": ["He misses them."], "source": "COCTAILL", "targets": ["objpron", "sakna/vb"]}
+{"id": "ct:fa074b0b-fa961b68", "unit": 7, "sv": "Var är klockan?", "en": ["Where is the clock?", "Where is the watch?"], "source": "COCTAILL", "targets": ["klocka/nn"]}
+{"id": "ct:a297870-a240bbc", "unit": 7, "sv": "Vad är det för dag idag?", "en": ["What day is it today?"], "source": "COCTAILL", "targets": ["dag/nn", "idag/x"]}
+{"id": "ct:1abaedb3-1a1c53ed", "unit": 7, "sv": "Snälla, kan du hjälpa mig?", "en": ["Please, can you help me?"], "source": "COCTAILL", "targets": ["objpron", "snäll/av"]}
 {"id": "lb:10d53fee-103d3184", "unit": 7, "sv": "Jag kommer snart ut.", "en": ["I am coming out soon.", "I will come out soon."], "source": "LäSBarT", "targets": ["snart/x"]}
+{"id": "8s:96f857a", "unit": 7, "sv": "Sent på kvällen får vi veta hur det går.", "en": ["Late in the evening we will find out how it goes.", "Late in the evening we find out how it goes."], "source": "8 Sidor", "targets": ["kväll/nn", "sen/av"]}
+{"id": "ct:f0e64da6-f04dbd55", "unit": 7, "sv": "Det låter gott.", "en": ["That sounds good.", "It sounds good.", "That sounds tasty."], "source": "COCTAILL", "targets": ["god/av"]}
 {"id": "lb:2a2e0bd2-2a1daae9", "unit": 7, "sv": "Hon kan nästan allt.", "en": ["She knows almost everything.", "She can do almost everything."], "source": "LäSBarT", "targets": ["nästan/x"]}
 {"id": "8s:9647c62", "unit": 7, "sv": "Hon bestämmer själv.", "en": ["She decides herself.", "She decides for herself."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
 {"id": "lb:b1c56d566-b1a2f5193", "unit": 7, "sv": "Klarar du dig?", "en": ["Will you manage?", "Are you managing?", "Do you manage?", "Will you be okay?"], "source": "LäSBarT", "targets": ["klara/vb", "objpron"]}
 {"id": "lb:2a64ce60-2afa6297", "unit": 7, "sv": "Minns du ingenting?", "en": ["Do you remember nothing?", "Do you not remember anything?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
 {"id": "lb:2a821ba2-2a75d5c2", "unit": 7, "sv": "Det tar lång tid.", "en": ["It takes a long time.", "That takes a long time."], "source": "LäSBarT", "targets": ["lång/av"]}
+{"id": "r1:707e8f984-7074ab985", "unit": 7, "sv": "Är det fel?", "en": ["Is it wrong?", "Is that wrong?"], "source": "Bonnier novels", "targets": ["fel/av"]}
+{"id": "lb:2a537a87-2a0b0d59", "unit": 7, "sv": "Jag ändrar mig inte.", "en": ["I do not change my mind.", "I am not changing my mind."], "source": "LäSBarT", "targets": ["objpron", "ändra/vb"]}
+{"id": "r1:00efc58c-00e17fe2", "unit": 7, "sv": "Ger du dig?", "en": ["Do you give up?", "Are you giving up?"], "source": "Bonnier novels", "targets": ["ge/vb", "objpron"]}
 {"id": "lb:b1407088c-b1354da94", "unit": 7, "sv": "Är ni ihop nu?", "en": ["Are you together now?", "Are you a couple now?"], "source": "LäSBarT", "targets": ["ihop/x"]}
+{"id": "r1:dd0a3626e-dd0bfd3ef", "unit": 7, "sv": "Jag ska träffa Peter klockan ett.", "en": ["I am going to meet Peter at one o'clock.", "I will meet Peter at one o'clock.", "I am meeting Peter at one o'clock."], "source": "Bonnier novels", "targets": ["klocka/nn", "träffa/vb"]}
 {"id": "8s:06ab2c6", "unit": 7, "sv": "Grekland går alltid först.", "en": ["Greece always goes first."], "source": "8 Sidor", "targets": ["alltid/x"]}
-{"id": "lb:2a77eb1d-2a3d7ea1", "unit": 7, "sv": "Vad snäll du är!", "en": ["How kind you are!", "How nice you are!"], "source": "LäSBarT", "targets": ["snäll/av"]}
+{"id": "lb:2a5d0e0e-2aae4e8c", "unit": 7, "sv": "Snart hittar vi honom.", "en": ["Soon we will find him.", "We will find him soon.", "Soon we find him."], "source": "LäSBarT", "targets": ["objpron", "snart/x"]}
 {"id": "8s:3e7eb0c", "unit": 7, "sv": "Den kommer på fredag.", "en": ["It comes on Friday.", "It is coming on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "ct:1a5fa367-1a3d4a53", "unit": 7, "sv": "Det ser gott ut!", "en": ["It looks good!", "That looks good!", "It looks tasty!"], "source": "COCTAILL", "targets": ["god/av"]}
+{"id": "ct:1af84443-1a61f57f", "unit": 7, "sv": "De älskar Sverige.", "en": ["They love Sweden."], "source": "COCTAILL", "targets": ["älska/vb"]}
 {"id": "8s:852ab8f", "unit": 7, "sv": "Nästan alla tror det.", "en": ["Almost everyone thinks so.", "Almost everybody thinks so.", "Almost everyone believes that."], "source": "8 Sidor", "targets": ["nästan/x"]}
-{"id": "8s:96fa801", "unit": 7, "sv": "EU bestämmer mycket.", "en": ["The EU decides a lot.", "EU decides a lot."], "source": "8 Sidor", "targets": ["bestämma/vb"]}
 {"id": "lb:b1f965da0-b124fb04c", "unit": 7, "sv": "Du klarar det.", "en": ["You can do it.", "You will manage it.", "You can manage it."], "source": "LäSBarT", "targets": ["klara/vb"]}
+{"id": "ct:1a6ddc78-1a23debf", "unit": 7, "sv": "Sophia och Therese är lika långa.", "en": ["Sophia and Therese are equally tall.", "Sophia and Therese are the same height."], "source": "COCTAILL", "targets": ["lika/x", "lång/av"]}
 {"id": "lb:b13ebb610-b1284fdf4", "unit": 7, "sv": "Staffan är borta.", "en": ["Staffan is gone.", "Staffan is away."], "source": "LäSBarT", "targets": ["borta/x"]}
+{"id": "ct:fa223da4-fa5fe439", "unit": 7, "sv": "Det kan faktiskt vara bra.", "en": ["It can actually be good.", "That can actually be good."], "source": "COCTAILL", "targets": ["faktisk/av"]}
 {"id": "lb:b104a1dd3-b13782f84", "unit": 7, "sv": "Kajsa gillar inte mig heller.", "en": ["Kajsa does not like me either."], "source": "LäSBarT", "targets": ["heller/x", "objpron"]}
-{"id": "8s:4cdb4c8", "unit": 7, "sv": "Han ger inte upp.", "en": ["He does not give up.", "He is not giving up."], "source": "8 Sidor", "targets": ["ge/vb"]}
+{"id": "8s:06d34e1", "unit": 7, "sv": "Vi måste alla ändra oss.", "en": ["We all have to change.", "We must all change."], "source": "8 Sidor", "targets": ["objpron", "ändra/vb"]}
+{"id": "ct:fa5a7b66-fa4647bd", "unit": 7, "sv": "De är förstås inte hemma.", "en": ["They are of course not at home.", "Of course they are not at home.", "They are not at home, of course."], "source": "COCTAILL", "targets": ["förstås/x"]}
+{"id": "ct:d02fce7-d07d200", "unit": 7, "sv": "Vad gäller det?", "en": ["What is it about?", "What does it concern?"], "source": "COCTAILL", "targets": ["gälla/vb"]}
 {"id": "lb:2a06d8bf-2a0c8767", "unit": 7, "sv": "Det får alltid Uffe.", "en": ["Uffe always gets that.", "Uffe always gets it."], "source": "LäSBarT", "targets": ["alltid/x"]}
-{"id": "lb:b14147b1a-b15d203ed", "unit": 7, "sv": "Han är snart här!", "en": ["He is here soon!", "He will be here soon!"], "source": "LäSBarT", "targets": ["snart/x"]}
-{"id": "lb:32a202e83-3292099d6", "unit": 7, "sv": "Han bestämmer nästan allt.", "en": ["He decides almost everything."], "source": "LäSBarT", "targets": ["bestämma/vb", "nästan/x"]}
+{"id": "ct:f0c992e9-f05dfde5", "unit": 7, "sv": "Jag saknar dig!", "en": ["I miss you!"], "source": "COCTAILL", "targets": ["objpron", "sakna/vb"]}
+{"id": "r1:7e4833acf-7e4bbe705", "unit": 7, "sv": "Hon ser på klockan.", "en": ["She looks at the clock.", "She is looking at the clock.", "She looks at her watch."], "source": "Bonnier novels", "targets": ["klocka/nn"]}
+{"id": "ct:4c5338ce-4c510ace", "unit": 7, "sv": "Jag älskar henne.", "en": ["I love her."], "source": "COCTAILL", "targets": ["objpron", "älska/vb"]}
 {"id": "lb:10423df8-1088beb1", "unit": 7, "sv": "Jag klarar det inte.", "en": ["I cannot manage it.", "I cannot do it.", "I cannot handle it."], "source": "LäSBarT", "targets": ["klara/vb"]}
+{"id": "r1:4b7f4dc5b-4b7dde0d0", "unit": 7, "sv": "Jag minns er.", "en": ["I remember you."], "source": "Bonnier novels", "targets": ["minnas/vb", "objpron"]}
+{"id": "ct:d0c5a0a-d04ed0d", "unit": 7, "sv": "Hur lång semester har man?", "en": ["How long a holiday does one have?", "How long a vacation does one have?", "How long a holiday do you have?"], "source": "COCTAILL", "targets": ["lång/av"]}
 {"id": "lb:b1821b8f7-b1b6d33c4", "unit": 7, "sv": "Jag vet faktiskt inte.", "en": ["I actually do not know.", "I really do not know."], "source": "LäSBarT", "targets": ["faktisk/av"]}
-{"id": "8s:4c99b11", "unit": 7, "sv": "Ibland blir det fel.", "en": ["Sometimes it goes wrong.", "Sometimes things go wrong."], "source": "8 Sidor", "targets": ["fel/av"]}
 {"id": "lb:2a44d38d-2a46a55e", "unit": 7, "sv": "Love tycker inte heller om Marie-Louise.", "en": ["Love does not like Marie-Louise either."], "source": "LäSBarT", "targets": ["heller/x"]}
-{"id": "8s:0a69241", "unit": 7, "sv": "Vi vill ändra på det.", "en": ["We want to change that.", "We want to change it."], "source": "8 Sidor", "targets": ["ändra/vb"]}
+{"id": "r1:cb46b562b-cb468b14e", "unit": 7, "sv": "Jag ger mig.", "en": ["I give up.", "I am giving up."], "source": "Bonnier novels", "targets": ["ge/vb", "objpron"]}
 {"id": "8s:3e2a864", "unit": 7, "sv": "Det gäller alla.", "en": ["It applies to everyone.", "That applies to everyone.", "It applies to all."], "source": "8 Sidor", "targets": ["gälla/vb"]}
 {"id": "8s:85ddc94", "unit": 7, "sv": "Fredrik är ihop med Nina.", "en": ["Fredrik is together with Nina.", "Fredrik is going out with Nina."], "source": "8 Sidor", "targets": ["ihop/x"]}
+{"id": "lb:b1c08202e-b1ef3251c", "unit": 7, "sv": "Jag har inte tid med dem nu.", "en": ["I do not have time for them now."], "source": "LäSBarT", "targets": ["objpron"]}
+{"id": "lb:b1a9970fb-b1c87d578", "unit": 7, "sv": "Nu har jag inte tid att prata med honom.", "en": ["Now I do not have time to talk to him.", "I do not have time to talk to him now.", "Now I do not have time to talk with him."], "source": "LäSBarT", "targets": ["objpron"]}
+{"id": "r1:acb495054-acbb79c27", "unit": 7, "sv": "Jag har inte tid med dem.", "en": ["I do not have time for them."], "source": "Bonnier novels", "targets": ["objpron"]}
 {"id": "lb:1532a804-15bf2b80", "unit": 7, "sv": "Känner du honom?", "en": ["Do you know him?"], "source": "LäSBarT", "targets": ["objpron"]}
+{"id": "r1:035d48b7f-0356c078a", "unit": 7, "sv": "Jag väntar mig inte att få igen tiden.", "en": ["I do not expect to get the time back."], "source": "Bonnier novels", "targets": ["objpron"]}
 {"id": "lb:2a2318a0-2a7aadd1", "unit": 7, "sv": "Gillar du henne?", "en": ["Do you like her?"], "source": "LäSBarT", "targets": ["objpron"]}
+{"id": "r1:bb9a00fcf-bb9f25bfd", "unit": 7, "sv": "Vem vet hur lång tid ni har på er?", "en": ["Who knows how much time you have?", "Who knows how long you have?"], "source": "Bonnier novels", "targets": ["lång/av", "objpron"]}
 {"id": "lb:2a4a73d1-2a6ec04d", "unit": 7, "sv": "Hon ser honom.", "en": ["She sees him."], "source": "LäSBarT", "targets": ["objpron"]}
+{"id": "r1:01d3991a1-01d3e5387", "unit": 7, "sv": "Hon behöver dig.", "en": ["She needs you."], "source": "Bonnier novels", "targets": ["objpron"]}
+{"id": "ct:a2226e3-a221f7e", "unit": 7, "sv": "De hjälper mig.", "en": ["They help me.", "They are helping me."], "source": "COCTAILL", "targets": ["objpron"]}
+{"id": "r1:01dbced41-01d2fda4f", "unit": 7, "sv": "Jag tror honom.", "en": ["I believe him."], "source": "Bonnier novels", "targets": ["objpron"]}
+{"id": "r1:a59f9ad46-a5918dd28", "unit": 7, "sv": "Hon behöver ingen klocka.", "en": ["She does not need a clock.", "She needs no clock.", "She does not need a watch."], "source": "Bonnier novels", "targets": ["klocka/nn"]}
 {"id": "lb:b154aab67-b1d9b65f0", "unit": 7, "sv": "En dag händer det.", "en": ["One day it happens.", "One day it will happen."], "source": "LäSBarT", "targets": ["dag/nn"]}
 {"id": "lb:b1c7caf31-b15160814", "unit": 7, "sv": "Jag ser på klockan.", "en": ["I look at the clock.", "I am looking at the clock.", "I look at the watch."], "source": "LäSBarT", "targets": ["klocka/nn"]}
 {"id": "8s:857027d", "unit": 7, "sv": "Den är på fredag.", "en": ["It is on Friday."], "source": "8 Sidor", "targets": ["fredag/nn"]}
+{"id": "ct:f0504f03-f0d55376", "unit": 7, "sv": "Varför går inte klockan?", "en": ["Why is the clock not working?", "Why is the clock not running?", "Why does the clock not work?"], "source": "COCTAILL", "targets": ["klocka/nn"]}
 {"id": "lb:2a11a220-2a6e11bc", "unit": 7, "sv": "Vet du vad klockan är?", "en": ["Do you know what time it is?"], "source": "LäSBarT", "targets": ["klocka/nn"]}
+{"id": "ct:f0f5075b-f039195b", "unit": 7, "sv": "Har du en klocka?", "en": ["Do you have a clock?", "Do you have a watch?"], "source": "COCTAILL", "targets": ["klocka/nn"]}
+{"id": "r1:8e8396582-8e8a7a69e", "unit": 7, "sv": "Vet ni vad klockan är?", "en": ["Do you know what time it is?"], "source": "Bonnier novels", "targets": ["klocka/nn"]}
 {"id": "lb:32a6f745c-32f849371", "unit": 7, "sv": "Jag tar det dag för dag.", "en": ["I take it day by day.", "I am taking it day by day.", "I take it one day at a time."], "source": "LäSBarT", "targets": ["dag/nn"]}
-{"id": "8s:ccf040f", "unit": 7, "sv": "De väntar till kvällen.", "en": ["They wait until the evening.", "They are waiting until the evening.", "They wait until evening."], "source": "8 Sidor", "targets": ["kväll/nn"]}
-{"id": "8s:476c6f2", "unit": 7, "sv": "Kanske är det dags nu?", "en": ["Maybe it is time now?", "Perhaps it is time now?"], "source": "8 Sidor", "targets": ["dag/nn"]}

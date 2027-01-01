@@ -214,3 +214,114 @@
 {"id": "8s:062c539", "verdict": "ok", "en": ["They can use ordinary money too.", "They can also use ordinary money.", "They can use regular money too."]}
 {"id": "8s:0676f46", "verdict": "ok", "en": ["It is about many millions of people.", "It concerns many millions of people."]}
 {"id": "8s:0a66bf0", "verdict": "ok", "en": ["Everyone can watch the speech there.", "There everyone can watch the speech."]}
+{"id": "ct:1af0ae0f-1a5ed704", "verdict": "ok", "en": ["Peter wants to see a Chinese film.", "Peter wants to see a Chinese movie."]}
+{"id": "ct:1aa3207b-1a170aa8", "verdict": "ok", "en": ["Sweden has fantastic nature.", "Sweden has wonderful nature."]}
+{"id": "r1:8e82ef0f6-8e8862830", "verdict": "ok", "en": ["Where do you have the map?", "Where have you got the map?"]}
+{"id": "ct:1a296601-1a7896f5", "verdict": "ok", "en": ["Mia wants to see a French film.", "Mia wants to see a French movie."]}
+{"id": "r1:4b73a59da-4b7f61717", "verdict": "ok", "en": ["Do you speak German?"]}
+{"id": "ct:a240921-a2024c6", "verdict": "reject", "reason": "needs context: step in unseen directions (Sen)"}
+{"id": "ct:2c3c8624-2c90226d", "verdict": "ok", "en": ["It is normal for us.", "That is normal for us."]}
+{"id": "ct:1a5ba5c0-1ac42934", "verdict": "ok", "en": ["The question is whether he will look for a job after the trip.", "The question is if he is going to look for a job after the trip."]}
+{"id": "r1:0777e1e54-077556fc1", "verdict": "ok", "en": ["I shout at Satu.", "I am shouting at Satu.", "I yell at Satu."]}
+{"id": "r1:b9dc238dd-b9d4fafa7", "verdict": "ok", "en": ["No, I am not joking.", "No, I am not kidding."]}
+{"id": "r1:dd0d889c9-dd0159dfb", "verdict": "ok", "en": ["Of course we agree.", "Naturally we agree.", "Of course we are in agreement."]}
+{"id": "8s:db782dc", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "r1:dd00b30d8-dd0a23818", "verdict": "reject", "reason": "error: question without question mark"}
+{"id": "r1:149e41c80-149c93251", "verdict": "ok", "en": ["I am not a psychologist."]}
+{"id": "ct:1ae053a9-1a682024", "verdict": "ok", "en": ["Do you know anyone who speaks Chinese?", "Do you know someone who speaks Chinese?"]}
+{"id": "r1:7c32f631-7c3ecf85", "verdict": "ok", "en": ["The bridge does not hold.", "The bridge will not hold."]}
+{"id": "ct:a27d6ea-a29e846", "verdict": "ok", "en": ["Is he a neighbour of Bosse?", "Is he Bosse's neighbour?", "Is he Bosse's neighbor?"]}
+{"id": "r1:4e0c962d8-4e0d2c671", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:f0089ab2-f08c4d8e", "verdict": "ok", "en": ["I play the piano.", "I play piano.", "I am playing the piano."]}
+{"id": "r1:b9ddc8c19-b9da4b04c", "verdict": "ok", "en": ["Yes, it must be the map.", "Yes, that must be the map."]}
+{"id": "ct:f0963eb9-f019fe95", "verdict": "ok", "en": ["She loves to speak French.", "She loves speaking French."]}
+{"id": "ct:9dc3374c-9d8057da", "verdict": "ok", "en": ["Of course they also need German and French.", "Naturally they also need German and French."]}
+{"id": "ct:fa07cc8c-faf0ccfa", "verdict": "ok", "en": ["On which street is the pharmacy?", "Which street is the pharmacy on?"]}
+{"id": "ct:d02f874-d02168c", "verdict": "reject", "reason": "about a word; no natural literal translation"}
+{"id": "ct:a2d0239-a2ca8a7", "verdict": "ok", "en": ["I am only joking with you.", "I am just joking with you.", "I am just kidding with you."]}
+{"id": "8s:c428e01", "verdict": "ok", "en": ["Sweden is one of the countries that help.", "Sweden is one of the countries that are helping.", "Sweden is one of the countries that help out."]}
+{"id": "ct:f0031414-f0d3d5aa", "verdict": "ok", "en": ["Bodil does not hesitate.", "Bodil is not hesitating."]}
+{"id": "ct:1a1b5fdb-1a0bff87", "verdict": "ok", "en": ["She is a psychologist."]}
+{"id": "ct:a2029d3-a21f1c6", "verdict": "ok", "en": ["It is eleven."]}
+{"id": "r1:4e00f7978-4e014ea74", "verdict": "ok", "en": ["They are going to move.", "They will move."]}
+{"id": "8s:dbaef73", "verdict": "ok", "en": ["Now people also share films with each other.", "Now people also share movies with each other.", "Now people also share films with one another."]}
+{"id": "r1:7c3b3546-7c3f64f8", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "ct:f023d033-f0605c29", "verdict": "ok", "en": ["Who plays the piano?", "Who is playing the piano?", "Who plays piano?"]}
+{"id": "ct:1a7fa362-1a5ad9b2", "verdict": "ok", "en": ["He stops and looks at the map."]}
+{"id": "ct:f097263d-f02f3478", "verdict": "ok", "en": ["I speak English, German and a little Swedish.", "I speak English, German and some Swedish."]}
+{"id": "r1:b9d356c28-b9d787119", "verdict": "reject", "reason": "needs context: exclamation with trailing ellipsis, unclear 'dem'"}
+{"id": "r1:7c39a2be-7c336934", "verdict": "ok", "en": ["What is left of the bridge is under water.", "What remains of the bridge is under water."]}
+{"id": "r1:0e9f74394-0e93e8cfa", "verdict": "ok", "en": ["I think I am dying.", "I think I am going to die."]}
+{"id": "ct:fabaf4e8-fa0d4e25", "verdict": "ok", "en": ["The pharmacy is on Nygatan.", "The pharmacy is located on Nygatan."]}
+{"id": "8s:8591aac", "verdict": "ok", "en": ["Many countries agree on that.", "Many countries agree about that.", "Many countries agree on it."]}
+{"id": "r1:4e0134ee3-4e0672217", "verdict": "ok", "en": ["The woman is still hesitating.", "The woman still hesitates."]}
+{"id": "8s:96b7a03", "verdict": "ok", "en": ["South Africa has big problems that the country must solve.", "South Africa has big problems that the country has to solve.", "South Africa has major problems that the country must solve."]}
+{"id": "r1:14904380d-149ea9b80", "verdict": "ok", "en": ["It always happens at half past ten.", "That always happens at half past ten."]}
+{"id": "ct:f0130004-f0bc9517", "verdict": "ok", "en": ["Why do you not move?", "Why are you not moving?"]}
+{"id": "8s:f37144b", "verdict": "ok", "en": ["Many people share funny films that are meant to make others laugh.", "Many share funny movies that are supposed to make others laugh."]}
+{"id": "ct:f0e66f0e-f0da3fa5", "verdict": "ok", "en": ["Do you play the piano?", "Do you play piano?", "Are you playing the piano?"]}
+{"id": "ct:2c1ddd65-2cdcbd77", "verdict": "ok", "en": ["The man does not die, but he has to go to hospital.", "The man does not die, but he must go to the hospital."]}
+{"id": "r1:4e0bb94d7-4e072e71d", "verdict": "ok", "en": ["Mrs Menzel is at the pharmacy!", "Mrs. Menzel is at the pharmacy!"]}
+{"id": "ct:a2faef0-a22b8df", "verdict": "ok", "en": ["Why are you shouting?", "Why are you screaming?", "Why do you shout?"]}
+{"id": "ct:a2777b5-a2810b4", "verdict": "ok", "en": ["The teacher jokes with Emil and Hanna.", "The teacher is joking with Emil and Hanna."]}
+{"id": "r1:4b72aaa33-4b7a7218a", "verdict": "ok", "en": ["Do we agree?", "Are we agreed?", "Are we in agreement?"]}
+{"id": "8s:3e3b9c1", "verdict": "reject", "reason": "needs context: unclear 'dem', news"}
+{"id": "ct:f02fa926-f030a7cb", "verdict": "reject", "reason": "needs context: unclear 'då'"}
+{"id": "r1:7495be47f-7495e826d", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:7c37459b-7c323454", "verdict": "ok", "en": ["The bridge holds.", "The bridge is holding."]}
+{"id": "ct:faad4b5d-fa6ed710", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "8s:db424ee", "verdict": "ok", "en": ["There will also be music and singing.", "There is also going to be music and singing.", "There will also be music and song."]}
+{"id": "r1:56ca97fc9-56ca38b95", "verdict": "reject", "reason": "grammar: s-passive (behövs)"}
+{"id": "r1:4576e956-4575b7fd", "verdict": "reject", "reason": "unsuitable: dying"}
+{"id": "ct:fa8a1c50-fafc29ce", "verdict": "ok", "en": ["What is Rickard going to do at the pharmacy?", "What will Rickard do at the pharmacy?"]}
+{"id": "r1:7c356410-7c3a1ed3", "verdict": "ok", "en": ["Who should I shout at?", "Who am I going to shout at?", "Who should I yell at?"]}
+{"id": "ct:a289944-a29f69d", "verdict": "ok", "en": ["Are you joking?", "Are you kidding?"]}
+{"id": "lb:8a24fb391-8aae17544", "verdict": "reject", "reason": "idiom 'räcker inte till' with a person; no natural literal translation"}
+{"id": "ct:f0c52551-f0f4c32b", "verdict": "ok", "en": ["It is eleven o'clock.", "The time is eleven."]}
+{"id": "8s:037311f", "verdict": "reject", "reason": "needs context: news event (moving the church)"}
+{"id": "8s:7ea2406", "verdict": "ok", "en": ["Other places have too little water."]}
+{"id": "8s:cc508eb", "verdict": "ok", "en": ["Some move to other countries.", "Some people move to other countries."]}
+{"id": "8s:cc51f4e", "verdict": "reject", "reason": "book title a learner cannot place"}
+{"id": "8s:06ab9e0", "verdict": "ok", "en": ["Many move to cities to study.", "Many people move to cities to study.", "Many move to cities in order to study."]}
+{"id": "8s:16c4400", "verdict": "ok", "en": ["They move from small towns in the countryside.", "They are moving from small towns in the countryside.", "They move from small towns in the country."]}
+{"id": "8s:4c78f0f", "verdict": "ok", "en": ["Many companies will move from the country.", "Many companies are going to move from the country.", "Many companies will move out of the country."]}
+{"id": "8s:dbe885d", "verdict": "reject", "reason": "specific news event (football transfer)"}
+{"id": "8s:47a1d9e", "verdict": "reject", "reason": "specific news event (Sinuiju flood)"}
+{"id": "8s:8536029", "verdict": "ok", "en": ["In several places there is still a lot of water.", "In several places there is still much water."]}
+{"id": "8s:beff508", "verdict": "ok", "en": ["Large parts of the city are still under water.", "Big parts of the city are still under water.", "Large parts of the town are still under water."]}
+{"id": "8s:db00eb6", "verdict": "ok", "en": ["They do not need to move to another city.", "They do not have to move to another city.", "They do not need to move to another town."]}
+{"id": "8s:f0b1150", "verdict": "reject", "reason": "specific news event (Bangkok flood)"}
+{"id": "8s:16917d9", "verdict": "ok", "en": ["It is a programme with a lot of music and singing.", "It is a program with a lot of music and singing.", "It is a programme with a lot of music and song."]}
+{"id": "8s:4c8c3aa", "verdict": "ok", "en": ["Everyone thinks that it is bad that the bank is moving.", "Everybody thinks it is bad that the bank is moving."]}
+{"id": "8s:7eb2c80", "verdict": "ok", "en": ["It can answer questions and write long texts."]}
+{"id": "8s:f930e42", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:03954e0", "verdict": "ok", "en": ["They are going to answer questions about different cities and countries.", "They will answer questions about different cities and countries.", "They are going to answer questions about various cities and countries."]}
+{"id": "8s:03dd13b", "verdict": "ok", "en": ["If you want to drive a car across the bridge, you have to pay.", "If you want to drive over the bridge, you must pay."]}
+{"id": "8s:1322d91", "verdict": "ok", "en": ["The program answers questions and helps to write texts.", "The programme answers questions and helps to write texts."]}
+{"id": "8s:c4e098a", "verdict": "ok", "en": ["More young people have to move to countries where there are jobs.", "More young people must move to countries where there are jobs."]}
+{"id": "8s:db4f540", "verdict": "ok", "en": ["Many also want to move from Stockholm and other big cities.", "Many people also want to move from Stockholm and other large cities."]}
+{"id": "8s:f924d14", "verdict": "ok", "en": ["They move to other countries to study and work.", "They are moving to other countries to study and work.", "They move to other countries in order to study and work."]}
+{"id": "8s:0696c55", "verdict": "ok", "en": ["The film is called King Richard.", "The movie is called King Richard."]}
+{"id": "ct:a213d7e-a26b8b4", "verdict": "ok", "en": ["They eat at a restaurant.", "They are eating at a restaurant."]}
+{"id": "r1:7e452dc1e-7e45de060", "verdict": "ok", "en": ["I have to go to school.", "I must go to school.", "I have to get to school."]}
+{"id": "lb:328b4d7c1-32dfb03a4", "verdict": "ok", "en": ["We never go to the cinema.", "We never go to the movies."]}
+{"id": "ct:d0bb320-d0cb34b", "verdict": "ok", "en": ["Pelle has a guitar."]}
+{"id": "r1:9a7e9e98b-9a76a3c42", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:1a1229fd-1afc3a31", "verdict": "ok", "en": ["I never go to the cinema.", "I never go to the movies."]}
+{"id": "r1:01df824cc-01d537503", "verdict": "ok", "en": ["It is a good deal.", "That is a good deal.", "It is good business."]}
+{"id": "8s:168052e", "verdict": "ok", "en": ["Many do not manage school.", "Many people do not cope with school.", "Many do not get through school."]}
+{"id": "r1:672a1f4e1-672b26db9", "verdict": "reject", "reason": "unsuitable: wish to die"}
+{"id": "r1:694970450-694f5ba6a", "verdict": "ok", "en": ["Surely no one wants to die!", "Surely nobody wants to die!"]}
+{"id": "r1:6cced429-6cc23759", "verdict": "reject", "reason": "fragment; unsuitable: death of a named person"}
+{"id": "r1:8d93213c3-8d92d9574", "verdict": "reject", "reason": "needs context; unsuitable: dying"}
+{"id": "ct:1a43600c-1a2ec52e", "verdict": "ok", "en": ["Pernilla moves often.", "Pernilla often moves."]}
+{"id": "ct:29a03fa-290d562", "verdict": "ok", "en": ["I intend to move.", "I am planning to move.", "I am going to move."]}
+{"id": "ct:2cb87f11-2c48bea7", "verdict": "ok", "en": ["Sofie intends to move to London.", "Sofie is planning to move to London.", "Sofie is going to move to London."]}
+{"id": "r1:ebcfec560-ebcc6450e", "verdict": "ok", "en": ["So they have to move.", "Therefore they must move.", "Thus they have to move."]}
+{"id": "r1:fbc121212-fbca5beb5", "verdict": "reject", "reason": "unsuitable: dying"}
+{"id": "ct:a251791-a29151e", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:00ee1d7e-00e4c32d", "verdict": "reject", "reason": "unsuitable: bleak statement about dying"}
+{"id": "ct:a27cd9f-a2a9690", "verdict": "ok", "en": ["Hassan and Linda drink water.", "Hassan and Linda are drinking water."]}
+{"id": "r1:0e9ba2b30-0e982a25b", "verdict": "ok", "en": ["Should you or I move?", "Shall you or I move?"]}
+{"id": "ct:a2cb04f-a2e56e3", "verdict": "ok", "en": ["Where can I drink water?"]}
+{"id": "r1:1490e289e-14916e8d6", "verdict": "ok", "en": ["The water is on.", "The water is running."]}

@@ -1,66 +1,100 @@
+{"id": "r1:0e9904c55-0e9a33d9a", "unit": 11, "sv": "Jag jobbar på sjukhuset här.", "en": ["I work at the hospital here.", "I am working at the hospital here."], "source": "Bonnier novels", "targets": ["jobba/vb"]}
 {"id": "8s:168fb03", "unit": 11, "sv": "Många är barn.", "en": ["Many are children.", "Many of them are children."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
 {"id": "lb:1068913a-10d87af6", "unit": 11, "sv": "Det är mamma.", "en": ["It is Mom.", "It is Mum.", "That is Mom."], "source": "LäSBarT", "targets": ["mamma/nn"]}
+{"id": "r1:0e9eb45e8-0e97d79b6", "unit": 11, "sv": "Har du pengar?", "en": ["Do you have money?", "Have you got money?"], "source": "Bonnier novels", "targets": ["peng/nn", "plur"]}
 {"id": "lb:10dfb1cd-10580df0", "unit": 11, "sv": "Skolan börjar idag.", "en": ["School starts today.", "The school starts today.", "School begins today."], "source": "LäSBarT", "targets": ["skola/nn"]}
 {"id": "8s:96aaf90", "unit": 11, "sv": "Det finns jobb.", "en": ["There are jobs."], "source": "8 Sidor", "targets": ["jobb/nn", "plur"]}
 {"id": "lb:109fc9fc-10f71247", "unit": 11, "sv": "Mannen säger något.", "en": ["The man says something.", "The man is saying something."], "source": "LäSBarT", "targets": ["man/nn"]}
 {"id": "8s:3ef3be6", "unit": 11, "sv": "Andra måste betala pengar.", "en": ["Others have to pay money.", "Others must pay money."], "source": "8 Sidor", "targets": ["betala/vb", "peng/nn", "plur"]}
 {"id": "lb:2a1f1c32-2a51dd98", "unit": 11, "sv": "Mamma låter trött.", "en": ["Mom sounds tired.", "Mum sounds tired.", "Mother sounds tired."], "source": "LäSBarT", "targets": ["mamma/nn", "trött/av"]}
+{"id": "ct:2924d8f-29c88af", "unit": 11, "sv": "Vad gör polisen?", "en": ["What are the police doing?", "What do the police do?"], "source": "COCTAILL", "targets": ["polis/nn"]}
+{"id": "8s:96f29e7", "unit": 11, "sv": "De har tre barn.", "en": ["They have three children.", "They have three kids."], "source": "8 Sidor", "targets": ["barn/nn", "plur", "tre/nl"]}
 {"id": "8s:032f587", "unit": 11, "sv": "Alla är kvinnor.", "en": ["All of them are women.", "All are women.", "They are all women."], "source": "8 Sidor", "targets": ["kvinna/nn", "plur"]}
 {"id": "8s:4cfdb22", "unit": 11, "sv": "Det gör andra företag.", "en": ["Other companies do that."], "source": "8 Sidor", "targets": ["andra/av", "företag/nn", "plur"]}
+{"id": "ct:9d698971-9d5ec453", "unit": 11, "sv": "Från Storbritannien kommer fler män än kvinnor.", "en": ["More men than women come from Great Britain.", "From Great Britain come more men than women."], "source": "COCTAILL", "targets": ["fler/x", "kvinna/nn", "man/nn", "plur"]}
+{"id": "ct:a21a748-a267641", "unit": 11, "sv": "Vill ni tjäna pengar?", "en": ["Do you want to earn money?", "Do you want to make money?"], "source": "COCTAILL", "targets": ["peng/nn", "plur", "tjäna/vb"]}
 {"id": "lb:b1a340c33-b16445be8", "unit": 11, "sv": "Vad menar mormor?", "en": ["What does Grandma mean?", "What does Grandmother mean?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "ct:f026d1a4-f050187a", "unit": 11, "sv": "Vad studerar hon på för skola?", "en": ["What kind of school does she study at?", "What kind of school is she studying at?"], "source": "COCTAILL", "targets": ["skola/nn", "studera/vb"]}
+{"id": "ct:f081edf9-f01452f5", "unit": 11, "sv": "Peter har en chef.", "en": ["Peter has a boss."], "source": "COCTAILL", "targets": ["chef/nn"]}
+{"id": "ct:a25fb89-a2d5fb5", "unit": 11, "sv": "Vi har fyra barn.", "en": ["We have four children.", "We have four kids."], "source": "COCTAILL", "targets": ["barn/nn", "fyra/nl", "plur"]}
+{"id": "ct:fa300ae8-fa9bad26", "unit": 11, "sv": "Kvinnan har redan sex barn.", "en": ["The woman already has six children.", "The woman already has six kids."], "source": "COCTAILL", "targets": ["barn/nn", "kvinna/nn", "plur", "sex/nl"]}
+{"id": "ct:2cdc3bc6-2c7dcf82", "unit": 11, "sv": "Cecilia och Göran har inga egna barn.", "en": ["Cecilia and Göran have no children of their own.", "Cecilia and Göran do not have any children of their own."], "source": "COCTAILL", "targets": ["barn/nn", "egen/av", "plur"]}
+{"id": "ct:1af4abfb-1a87e640", "unit": 11, "sv": "Jag jobbar inte.", "en": ["I do not work.", "I am not working."], "source": "COCTAILL", "targets": ["jobba/vb"]}
+{"id": "ct:1a6c5e15-1a2827f1", "unit": 11, "sv": "Renate arbetar inte.", "en": ["Renate does not work.", "Renate is not working."], "source": "COCTAILL", "targets": ["arbeta/vb"]}
+{"id": "ct:1a318093-1ad8cb37", "unit": 11, "sv": "Kan vi betala?", "en": ["Can we pay?"], "source": "COCTAILL", "targets": ["betala/vb"]}
+{"id": "ct:fa5bd92f-fa021205", "unit": 11, "sv": "Kvinnan är trött.", "en": ["The woman is tired."], "source": "COCTAILL", "targets": ["kvinna/nn", "trött/av"]}
+{"id": "r1:353cc66cf-353c0cf1c", "unit": 11, "sv": "Polisen är där.", "en": ["The police are there."], "source": "Bonnier novels", "targets": ["polis/nn"]}
+{"id": "8s:96dd2c3", "unit": 11, "sv": "Hon har flera barn.", "en": ["She has several children.", "She has several kids."], "source": "8 Sidor", "targets": ["barn/nn", "flera/x", "plur"]}
+{"id": "r1:3755d8d53-375f75f62", "unit": 11, "sv": "Han är som alla andra pappor, Edit.", "en": ["He is like all other dads, Edit.", "He is like all other fathers, Edit."], "source": "Bonnier novels", "targets": ["andra/av", "pappa/nn", "plur"]}
 {"id": "8s:c4afc21", "unit": 11, "sv": "Det ger fler jobb.", "en": ["It gives more jobs.", "That gives more jobs.", "It creates more jobs."], "source": "8 Sidor", "targets": ["fler/x", "jobb/nn", "plur"]}
 {"id": "lb:2a53ed2c-2a378283", "unit": 11, "sv": "Det är mycket pengar.", "en": ["That is a lot of money.", "It is a lot of money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
 {"id": "lb:b1ae4f0f1-b11bd6928", "unit": 11, "sv": "Vad säger mormor?", "en": ["What does Grandma say?", "What is Grandma saying?", "What does Grandmother say?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
+{"id": "ct:a4ed630-a45f5a3", "unit": 11, "sv": "Vad studerar du?", "en": ["What do you study?", "What are you studying?"], "source": "COCTAILL", "targets": ["studera/vb"]}
+{"id": "r1:4e095dc32-4e093894f", "unit": 11, "sv": "Andra gör arbetet.", "en": ["Others do the work.", "Others are doing the work."], "source": "Bonnier novels", "targets": ["arbete/nn"]}
+{"id": "ct:fa765323-fac0740f", "unit": 11, "sv": "Vem är chef här?", "en": ["Who is the boss here?", "Who is boss here?"], "source": "COCTAILL", "targets": ["chef/nn"]}
 {"id": "lb:2a27baf9-2a6031ac", "unit": 11, "sv": "Klockan är fyra.", "en": ["It is four o'clock.", "The time is four."], "source": "LäSBarT", "targets": ["fyra/nl"]}
+{"id": "ct:9d699d63-9d16dc91", "unit": 11, "sv": "Vi talar samma språk.", "en": ["We speak the same language.", "We are speaking the same language."], "source": "COCTAILL", "targets": ["samma/x"]}
 {"id": "lb:b1d40f8ac-b15985103", "unit": 11, "sv": "Hon är bara sex år.", "en": ["She is only six years old.", "She is only six."], "source": "LäSBarT", "targets": ["plur", "sex/nl"]}
 {"id": "lb:321fb6dfb-32900a4b3", "unit": 11, "sv": "De vill ha ett eget land.", "en": ["They want a country of their own.", "They want their own country.", "They want to have their own country."], "source": "LäSBarT", "targets": ["egen/av", "plur"]}
+{"id": "ct:a2065da-a2e141e", "unit": 11, "sv": "Jag jobbar här.", "en": ["I work here.", "I am working here."], "source": "COCTAILL", "targets": ["jobba/vb"]}
+{"id": "ct:9d32e688-9dabc7c8", "unit": 11, "sv": "Mamma kommer ut.", "en": ["Mom comes out.", "Mom is coming out.", "Mum comes out."], "source": "COCTAILL", "targets": ["mamma/nn"]}
+{"id": "ct:a29bd28-a28a9a3", "unit": 11, "sv": "De arbetar här.", "en": ["They work here.", "They are working here."], "source": "COCTAILL", "targets": ["arbeta/vb"]}
+{"id": "ct:1a6c4a65-1a921f91", "unit": 11, "sv": "Ska vi betala?", "en": ["Shall we pay?", "Should we pay?", "Are we going to pay?"], "source": "COCTAILL", "targets": ["betala/vb"]}
+{"id": "ct:a29e01f-a2b770e", "unit": 11, "sv": "Han är trött på skolan.", "en": ["He is tired of school.", "He is tired of the school."], "source": "COCTAILL", "targets": ["skola/nn", "trött/av"]}
 {"id": "8s:3e9cc04", "unit": 11, "sv": "Många poliser slutar.", "en": ["Many police officers quit.", "Many police officers are quitting."], "source": "8 Sidor", "targets": ["plur", "polis/nn"]}
+{"id": "ct:4c1dc0f6-4c4d8849", "unit": 11, "sv": "Har du några andra förslag?", "en": ["Do you have any other suggestions?", "Have you got any other suggestions?"], "source": "COCTAILL", "targets": ["andra/av", "plur"]}
+{"id": "ct:a2ee2d0-a2e0fa4", "unit": 11, "sv": "Emil behöver tjäna pengar.", "en": ["Emil needs to earn money.", "Emil needs to make money."], "source": "COCTAILL", "targets": ["peng/nn", "plur", "tjäna/vb"]}
 {"id": "lb:10dff614-10e89f77", "unit": 11, "sv": "Nu får du inga pengar.", "en": ["Now you get no money.", "Now you do not get any money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
+{"id": "r1:749ecb7f6-749158fc9", "unit": 11, "sv": "Det är mormor!", "en": ["It is Grandma!", "It is Grandmother!"], "source": "Bonnier novels", "targets": ["mormor/nn"]}
 {"id": "lb:8a248e90a-8af8c3db5", "unit": 11, "sv": "Ska du studera?", "en": ["Are you going to study?", "Will you study?"], "source": "LäSBarT", "targets": ["studera/vb"]}
 {"id": "8s:16e7e4e", "unit": 11, "sv": "Arbetet är svårt.", "en": ["The work is difficult.", "The work is hard."], "source": "8 Sidor", "targets": ["arbete/nn"]}
+{"id": "8s:16370cc", "unit": 11, "sv": "Fyra av dem är poliser.", "en": ["Four of them are police officers.", "Four of them are policemen."], "source": "8 Sidor", "targets": ["fyra/nl", "plur", "polis/nn"]}
+{"id": "ct:510c454f-51481326", "unit": 11, "sv": "Han slutar arbeta klockan sex.", "en": ["He stops working at six o'clock.", "He finishes work at six o'clock.", "He stops working at six."], "source": "COCTAILL", "targets": ["arbeta/vb", "sex/nl"]}
+{"id": "r1:4e0f01c71-4e0d69d4d", "unit": 11, "sv": "Är mamma hemma?", "en": ["Is Mom at home?", "Is Mom home?", "Is Mum at home?"], "source": "Bonnier novels", "targets": ["mamma/nn"]}
+{"id": "r1:a0959d891-a09cf2955", "unit": 11, "sv": "Jobbet går bra.", "en": ["The job is going well.", "Work is going well."], "source": "Bonnier novels", "targets": ["jobb/nn"]}
 {"id": "lb:b18bfcc07-b1bef08ee", "unit": 11, "sv": "Mannen skrattar igen.", "en": ["The man laughs again.", "The man is laughing again."], "source": "LäSBarT", "targets": ["man/nn"]}
+{"id": "r1:7e4bf070f-7e47f9eb4", "unit": 11, "sv": "Pappa är också trött.", "en": ["Dad is also tired.", "Dad is tired too."], "source": "Bonnier novels", "targets": ["pappa/nn", "trött/av"]}
+{"id": "ct:f0c12598-f06301f9", "unit": 11, "sv": "Jag har flera förslag.", "en": ["I have several suggestions."], "source": "COCTAILL", "targets": ["flera/x", "plur"]}
+{"id": "ct:f0fa6cd6-f06b5dec", "unit": 11, "sv": "Jag slutar tre idag.", "en": ["I finish at three today.", "I stop at three today."], "source": "COCTAILL", "targets": ["tre/nl"]}
 {"id": "8s:4cceb26", "unit": 11, "sv": "Fler företag ger fler jobb.", "en": ["More companies give more jobs.", "More companies create more jobs."], "source": "8 Sidor", "targets": ["fler/x", "företag/nn", "jobb/nn", "plur"]}
+{"id": "r1:fbc917338-fbc15f1ec", "unit": 11, "sv": "Jag tjänar pengar.", "en": ["I earn money.", "I am earning money.", "I make money."], "source": "Bonnier novels", "targets": ["peng/nn", "plur", "tjäna/vb"]}
 {"id": "8s:a4443ce", "unit": 11, "sv": "Nu har hon sex barn.", "en": ["Now she has six children.", "She now has six children."], "source": "8 Sidor", "targets": ["barn/nn", "plur", "sex/nl"]}
 {"id": "lb:2ac565df-2aa81e6a", "unit": 11, "sv": "Mamma bara skrattar.", "en": ["Mom just laughs.", "Mom is just laughing.", "Mum just laughs."], "source": "LäSBarT", "targets": ["mamma/nn"]}
 {"id": "lb:2a36071d-2ac5ac12", "unit": 11, "sv": "Skolan är stor.", "en": ["The school is big.", "The school is large."], "source": "LäSBarT", "targets": ["skola/nn"]}
 {"id": "8s:0325abd", "unit": 11, "sv": "Många poliser arbetar vid skolan.", "en": ["Many police officers work at the school.", "Many police officers are working at the school.", "Many policemen work at the school."], "source": "8 Sidor", "targets": ["arbeta/vb", "plur", "polis/nn", "skola/nn"]}
+{"id": "ct:f058c82a-f065d811", "unit": 11, "sv": "Jag börjar bli lite trött på jobbet.", "en": ["I am starting to get a little tired of the job.", "I am beginning to get a little tired of the job.", "I am starting to get a little tired of work."], "source": "COCTAILL", "targets": ["jobb/nn", "trött/av"]}
+{"id": "8s:7e88257", "unit": 11, "sv": "Tre av dem är barn.", "en": ["Three of them are children.", "Three of them are kids."], "source": "8 Sidor", "targets": ["barn/nn", "plur", "tre/nl"]}
 {"id": "8s:4cd84d0", "unit": 11, "sv": "Hon är kvinna.", "en": ["She is a woman."], "source": "8 Sidor", "targets": ["kvinna/nn"]}
+{"id": "r1:749596624-74995ad91", "unit": 11, "sv": "Det är andra tider nu.", "en": ["Times are different now.", "These are different times now.", "It is different times now."], "source": "Bonnier novels", "targets": ["andra/av", "plur"]}
 {"id": "lb:326d1cbe3-3231473d2", "unit": 11, "sv": "Det handlar om mycket pengar.", "en": ["It is about a lot of money.", "It concerns a lot of money."], "source": "LäSBarT", "targets": ["pengar/nn", "plur"]}
+{"id": "r1:7e432514b-7e47f3997", "unit": 11, "sv": "Mormor håller barnet.", "en": ["Grandma is holding the child.", "Grandma holds the child.", "Grandmother is holding the child."], "source": "Bonnier novels", "targets": ["barn/nn", "mormor/nn"]}
 {"id": "lb:8ae44a710-8a1b01978", "unit": 11, "sv": "Idag saknar många arbete.", "en": ["Today many lack work.", "Today many people lack work.", "Today many people are without work."], "source": "LäSBarT", "targets": ["arbete/nn"]}
 {"id": "8s:4c95ffe", "unit": 11, "sv": "Magnus Larsson är chef.", "en": ["Magnus Larsson is the boss.", "Magnus Larsson is the manager.", "Magnus Larsson is a manager."], "source": "8 Sidor", "targets": ["chef/nn"]}
+{"id": "8s:47b8155", "unit": 11, "sv": "Flera av dem har egna barn.", "en": ["Several of them have children of their own.", "Several of them have their own children."], "source": "8 Sidor", "targets": ["barn/nn", "egen/av", "flera/x", "plur"]}
+{"id": "ct:a21f81c-a2f0d8f", "unit": 11, "sv": "Har Jonas barn?", "en": ["Does Jonas have children?", "Does Jonas have kids?"], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
+{"id": "r1:4e0d40866-4e056c2f8", "unit": 11, "sv": "Jag har pengar.", "en": ["I have money."], "source": "Bonnier novels", "targets": ["peng/nn", "plur"]}
+{"id": "ct:a294be8-a27cb87", "unit": 11, "sv": "Väntar hon barn?", "en": ["Is she expecting a child?", "Is she expecting a baby?"], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
+{"id": "ct:a2b9986-a29bd15", "unit": 11, "sv": "Har han barn?", "en": ["Does he have children?", "Does he have kids?"], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
+{"id": "r1:56c20b8a8-56cda8f0c", "unit": 11, "sv": "Minns mamma det?", "en": ["Does Mom remember that?", "Does Mom remember it?", "Does Mum remember that?"], "source": "Bonnier novels", "targets": ["mamma/nn"]}
 {"id": "lb:b12970d22-b1fd96932", "unit": 11, "sv": "Han är polis.", "en": ["He is a police officer.", "He is a policeman."], "source": "LäSBarT", "targets": ["polis/nn"]}
+{"id": "ct:d01c095-d0caff1", "unit": 11, "sv": "Vad säger kvinnan?", "en": ["What does the woman say?", "What is the woman saying?"], "source": "COCTAILL", "targets": ["kvinna/nn"]}
+{"id": "r1:56c5e3e3d-56c49a971", "unit": 11, "sv": "Mamma väntar barn.", "en": ["Mom is expecting a child.", "Mom is expecting a baby.", "Mum is expecting a child."], "source": "Bonnier novels", "targets": ["barn/nn", "mamma/nn", "plur"]}
+{"id": "ct:d0db957-d046105", "unit": 11, "sv": "Vad säger polisen?", "en": ["What do the police say?", "What are the police saying?"], "source": "COCTAILL", "targets": ["polis/nn"]}
+{"id": "ct:f002af85-f05bfa2b", "unit": 11, "sv": "Har hon barn?", "en": ["Does she have children?", "Does she have kids?"], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
+{"id": "r1:74973a7e3-749ba8388", "unit": 11, "sv": "Barn är kloka.", "en": ["Children are wise.", "Children are smart."], "source": "Bonnier novels", "targets": ["barn/nn", "plur"]}
+{"id": "ct:f0af9a85-f0adae97", "unit": 11, "sv": "Kajsa är polis.", "en": ["Kajsa is a police officer."], "source": "COCTAILL", "targets": ["polis/nn"]}
 {"id": "8s:7e722dc", "unit": 11, "sv": "Fler klarar skolan.", "en": ["More people get through school.", "More people manage school."], "source": "8 Sidor", "targets": ["skola/nn"]}
+{"id": "ct:f0d4b72b-f015b9ea", "unit": 11, "sv": "Har du barn?", "en": ["Do you have children?", "Do you have kids?"], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
+{"id": "r1:7e4086480-7e403113f", "unit": 11, "sv": "Mamma kommer in.", "en": ["Mom comes in.", "Mom is coming in.", "Mum comes in."], "source": "Bonnier novels", "targets": ["mamma/nn"]}
 {"id": "lb:10a71759-106fe0b4", "unit": 11, "sv": "Det är en man.", "en": ["It is a man.", "That is a man."], "source": "LäSBarT", "targets": ["man/nn", "plur"]}
+{"id": "r1:7e40f3d65-7e40ea38a", "unit": 11, "sv": "Var är pappa?", "en": ["Where is Dad?"], "source": "Bonnier novels", "targets": ["pappa/nn"]}
 {"id": "lb:10ef1595-105538bf", "unit": 11, "sv": "Går han på skolan?", "en": ["Does he go to the school?", "Does he attend the school?"], "source": "LäSBarT", "targets": ["skola/nn"]}
 {"id": "8s:85481fb", "unit": 11, "sv": "Företaget gör bilar.", "en": ["The company makes cars."], "source": "8 Sidor", "targets": ["företag/nn", "plur"]}
+{"id": "ct:1af68931-1aff08fc", "unit": 11, "sv": "De har inte barn.", "en": ["They do not have children.", "They do not have kids."], "source": "COCTAILL", "targets": ["barn/nn", "plur"]}
 {"id": "lb:1529f0a8-15d96fe9", "unit": 11, "sv": "Polisen är där ute.", "en": ["The police are out there.", "The police officer is out there."], "source": "LäSBarT", "targets": ["polis/nn"]}
+{"id": "r1:7e4abf179-7e4e72b22", "unit": 11, "sv": "Mamma har rätt.", "en": ["Mom is right.", "Mum is right."], "source": "Bonnier novels", "targets": ["mamma/nn"]}
 {"id": "lb:2a4e26c6-2a881f3f", "unit": 11, "sv": "Efter skolan kommer Alva.", "en": ["After school, Alva comes.", "Alva comes after school."], "source": "LäSBarT", "targets": ["skola/nn"]}
+{"id": "ct:a20f812-a21f647", "unit": 11, "sv": "Emil har en mamma.", "en": ["Emil has a mom.", "Emil has a mother.", "Emil has a mum."], "source": "COCTAILL", "targets": ["mamma/nn"]}
+{"id": "r1:7e4aef308-7e4054db0", "unit": 11, "sv": "Mamma säger ingenting.", "en": ["Mom says nothing.", "Mom does not say anything.", "Mum says nothing."], "source": "Bonnier novels", "targets": ["mamma/nn"]}
 {"id": "lb:2a6e27d6-2a81b3fc", "unit": 11, "sv": "Det är mormor Karolina.", "en": ["It is Grandma Karolina.", "That is Grandma Karolina."], "source": "LäSBarT", "targets": ["mormor/nn"]}
 {"id": "8s:db6a19d", "unit": 11, "sv": "Företag går dåligt.", "en": ["Companies are doing badly.", "Companies do badly."], "source": "8 Sidor", "targets": ["företag/nn", "plur"]}
-{"id": "lb:2a703102-2a4a3de5", "unit": 11, "sv": "Nästa dag börjar skolan.", "en": ["The next day school starts.", "School starts the next day."], "source": "LäSBarT", "targets": ["skola/nn"]}
-{"id": "8s:dbaf74f", "unit": 11, "sv": "Barn älskar det.", "en": ["Children love it.", "Children love that.", "Kids love it."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
-{"id": "lb:2aa69693-2a46cce0", "unit": 11, "sv": "Mamma brukar säga så.", "en": ["Mom usually says so.", "Mom usually says that.", "Mum usually says so."], "source": "LäSBarT", "targets": ["mamma/nn"]}
-{"id": "8s:0355081", "unit": 11, "sv": "Per Engström är polis.", "en": ["Per Engström is a police officer.", "Per Engström is a policeman."], "source": "8 Sidor", "targets": ["polis/nn"]}
-{"id": "lb:32c6e3b71-3271f4d13", "unit": 11, "sv": "Kvinnan är från Stockholm.", "en": ["The woman is from Stockholm."], "source": "LäSBarT", "targets": ["kvinna/nn"]}
-{"id": "8s:035d6a2", "unit": 11, "sv": "Gruppen vill ha pengar.", "en": ["The group wants money.", "The group wants to have money."], "source": "8 Sidor", "targets": ["peng/nn", "plur"]}
-{"id": "lb:32dc4eccb-32120d11c", "unit": 11, "sv": "Mannen får inte stanna.", "en": ["The man is not allowed to stay.", "The man may not stay."], "source": "LäSBarT", "targets": ["man/nn"]}
-{"id": "8s:0376aae", "unit": 11, "sv": "Människor kan ge pengar.", "en": ["People can give money."], "source": "8 Sidor", "targets": ["peng/nn", "plur"]}
-{"id": "8s:0615895", "unit": 11, "sv": "Fler ska få jobb.", "en": ["More people will get jobs.", "More people are going to get jobs.", "More will get jobs."], "source": "8 Sidor", "targets": ["jobb/nn"]}
-{"id": "8s:0645c11", "unit": 11, "sv": "Alla andra är män.", "en": ["All the others are men.", "All others are men."], "source": "8 Sidor", "targets": ["man/nn", "plur"]}
-{"id": "lb:b10432f9e-b1b1f1465", "unit": 11, "sv": "Är det så, mormor?", "en": ["Is that so, Grandma?", "Is it so, Grandma?"], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "8s:06d393e", "unit": 11, "sv": "Jag har barn nu.", "en": ["I have children now.", "I have kids now."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
-{"id": "lb:b114d914b-b12853f57", "unit": 11, "sv": "Mormor väntar.", "en": ["Grandma is waiting.", "Grandma waits.", "Grandmother is waiting."], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "8s:06de0ba", "unit": 11, "sv": "Mannen är från Danmark.", "en": ["The man is from Denmark."], "source": "8 Sidor", "targets": ["man/nn"]}
-{"id": "lb:b13fac38a-b10e35222", "unit": 11, "sv": "Tror du polisen kommer?", "en": ["Do you think the police are coming?", "Do you think the police will come?"], "source": "LäSBarT", "targets": ["polis/nn"]}
-{"id": "8s:0ae2932", "unit": 11, "sv": "Mamman är ledsen nu.", "en": ["The mother is sad now.", "The mom is sad now."], "source": "8 Sidor", "targets": ["mamma/nn"]}
-{"id": "lb:b15336674-b17b9ceb8", "unit": 11, "sv": "Mannen skrattar.", "en": ["The man laughs.", "The man is laughing."], "source": "LäSBarT", "targets": ["man/nn"]}
-{"id": "lb:b15529724-b176bcd5f", "unit": 11, "sv": "Anton tittar på mormor.", "en": ["Anton looks at Grandma.", "Anton is looking at Grandma."], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "8s:1314273", "unit": 11, "sv": "De får pengar tillbaka.", "en": ["They get money back.", "They are getting money back."], "source": "8 Sidor", "targets": ["peng/nn", "plur"]}
-{"id": "lb:b17614920-b1576b8aa", "unit": 11, "sv": "Hon ser på mormor.", "en": ["She looks at Grandma.", "She is looking at Grandma."], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "lb:b1bf6d60a-b145ca4c7", "unit": 11, "sv": "Vet mamma om det?", "en": ["Does Mom know about it?", "Does Mum know about it?", "Does Mom know about that?"], "source": "LäSBarT", "targets": ["mamma/nn"]}
-{"id": "8s:1381f16", "unit": 11, "sv": "Kvinnan kommer från Gävle.", "en": ["The woman comes from Gävle.", "The woman is from Gävle."], "source": "8 Sidor", "targets": ["kvinna/nn"]}
-{"id": "lb:b1ea943fb-b1cdca26b", "unit": 11, "sv": "Honom känner ju mormor.", "en": ["Grandma knows him, you know.", "Grandma knows him, after all."], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "8s:1388afa", "unit": 11, "sv": "Mannen är på sjukhuset.", "en": ["The man is in the hospital.", "The man is at the hospital."], "source": "8 Sidor", "targets": ["man/nn"]}
-{"id": "lb:b1f7f150e-b1c325a35", "unit": 11, "sv": "Vi går nu, mormor!", "en": ["We are going now, Grandma!", "We are leaving now, Grandma!"], "source": "LäSBarT", "targets": ["mormor/nn"]}
-{"id": "lb:104a752f-10a3ad4e", "unit": 11, "sv": "Pappa ska till Storgård imorgon.", "en": ["Dad is going to Storgård tomorrow.", "Dad will go to Storgård tomorrow."], "source": "LäSBarT", "targets": ["pappa/nn"]}
-{"id": "8s:13af8c4", "unit": 11, "sv": "Han saknar inte skolan.", "en": ["He does not miss school.", "He does not miss the school."], "source": "8 Sidor", "targets": ["skola/nn"]}

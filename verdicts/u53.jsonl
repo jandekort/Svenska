@@ -228,3 +228,115 @@
 {"id": "lb:3286476b5-3281da9e3", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:db141ca", "verdict": "ok", "en": ["It was over three meters long.", "It was over three metres long.", "It was more than three meters long."]}
 {"id": "lb:32963fb9c-32dfde61c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:01de0ce5d-01d82f0e0", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:2cae6f64-2ccef359", "verdict": "reject", "reason": "odd Swedish, not something to imitate"}
+{"id": "r1:0f974be58-0f9f3ddfe", "verdict": "ok", "en": ["From her corner Margaret Macomber looked at them.", "From her corner Margaret Macomber was looking at them."]}
+{"id": "r1:67209d8e5-6720d8acb", "verdict": "ok", "en": ["I also looked out over the river.", "I looked out over the river too."]}
+{"id": "r1:2898deaa0-289de9d8b", "verdict": "ok", "en": ["The Americans are so cold, aren't they?", "The Americans are so cold, right?"]}
+{"id": "ct:2927cd2-29b423f", "verdict": "ok", "en": ["Yes, they are fine lads.", "Yes, they are nice boys.", "Yes, they are nice guys."]}
+{"id": "r1:1390a9efc-13927d434", "verdict": "ok", "en": ["He wondered where he had seen that tower."]}
+{"id": "ct:2949243-294d11b", "verdict": "ok", "en": ["I am single."]}
+{"id": "r1:7dc4b147d-7dce16938", "verdict": "ok", "en": ["It was a pleasant, cool evening.", "It was a nice, cool evening."]}
+{"id": "r1:dd0e18923-dd0ca163f", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "ct:a4b07ba-a4c0b2b", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:fa70905d-fa04cb13", "verdict": "ok", "en": ["The wolf is an animal that arouses strong feelings.", "The wolf is an animal that stirs up strong feelings."]}
+{"id": "ct:f0b21594-f01edcfc", "verdict": "ok", "en": ["Sweden has no unemployment."]}
+{"id": "ct:f0cb6340-f0effc31", "verdict": "ok", "en": ["Why are you shaking your head?", "Why do you shake your head?"]}
+{"id": "ct:9d187e82-9d853c1d", "verdict": "ok", "en": ["Do you have the strength to lift the table?", "Can you manage to lift the table?"]}
+{"id": "ct:320d63a-320aa46", "verdict": "ok", "en": ["Make an attempt.", "Give it a try."]}
+{"id": "lb:32d10e4d4-32054db10", "verdict": "ok", "en": ["Many people saw the fight.", "Many people saw the quarrel."]}
+{"id": "ct:d09dc04-d0e2af3", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:2cf33177-2ca35031", "verdict": "ok", "en": ["It was nice and people who were cycling were friendly.", "It was nice and people who cycled were friendly."]}
+{"id": "8s:f3ba47d", "verdict": "ok", "en": ["The refugees were on their way from northern Africa to Italy.", "The refugees were on their way from North Africa to Italy."]}
+{"id": "r1:ddcf1e093-ddca23dd8", "verdict": "ok", "en": ["Americans were not popular with him."]}
+{"id": "r1:4fe6a4a78-4fe2ff09e", "verdict": "ok", "en": ["They seemed to be good lads, by the way.", "They seemed to be good boys, by the way.", "They seemed to be good guys, by the way."]}
+{"id": "ct:2c0c5675-2c3edddd", "verdict": "ok", "en": ["Anna is single."]}
+{"id": "r1:f789b471-f78ae591", "verdict": "reject", "reason": "unsuitable: swearing"}
+{"id": "ct:4cb13484-4c81b6d7", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:f0b34190-f0efb36d", "verdict": "ok", "en": ["Then I wake the girls and make breakfast for them.", "Then I wake up the girls and make breakfast for them."]}
+{"id": "lb:328c616ed-323b389c3", "verdict": "ok", "en": ["Unemployment is high and many people are poor."]}
+{"id": "ct:9d3e9fb1-9d6a5c90", "verdict": "ok", "en": ["He shakes his head and pulls on his jacket.", "He shakes his head and puts on his jacket."]}
+{"id": "r1:01d2550da-01d3a04c1", "verdict": "ok", "en": ["One of the men lifted his pen.", "One of the men raised his pen."]}
+{"id": "8s:3e49822", "verdict": "ok", "en": ["The dispute between the countries makes many people worried.", "The quarrel between the countries is making many people worried."]}
+{"id": "r1:7c3cd3ba-7c338a59", "verdict": "reject", "reason": "needs context: fragment-like answer"}
+{"id": "r1:acb984ad2-acbe57fb0", "verdict": "ok", "en": ["He was not a kind person.", "He was not a friendly person."]}
+{"id": "8s:163a7bf", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "8s:88789b1", "verdict": "ok", "en": ["Right now many people are fleeing from Syria to northern Iraq."]}
+{"id": "r1:4fea46f3f-4feecf954", "verdict": "ok", "en": ["What would the boy think of him?", "What would the lad think of him?"]}
+{"id": "lb:10626114-10b9a601", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:f085ab0f-f0bc4462", "verdict": "ok", "en": ["How do you react?", "How are you reacting?"]}
+{"id": "lb:32c3857ac-32389bc3a", "verdict": "reject", "reason": "error: two sentences run together without punctuation"}
+{"id": "r1:7493ad368-7497c95cc", "verdict": "ok", "en": ["He smiles and shakes his head.", "He is smiling and shaking his head."]}
+{"id": "r1:01d716869-01da15559", "verdict": "ok", "en": ["She stopped, but did not raise her eyes.", "She stopped, but did not lift her eyes."]}
+{"id": "r1:7e497b934-7e41fb435", "verdict": "reject", "reason": "odd Swedish, needs context"}
+{"id": "8s:139e39c", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:b9d897beb-b9dbd8e5e", "verdict": "ok", "en": ["I once made an attempt.", "I made an attempt once."]}
+{"id": "8s:bef39b4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:ae8497287-ae8f17d4b", "verdict": "ok", "en": ["Make your way to the river.", "Get to the river."]}
+{"id": "r1:61fccdc5d-61f008596", "verdict": "ok", "en": ["This is her boy, Reine.", "This is her lad, Reine."]}
+{"id": "r1:2df4718c9-2df18dee2", "verdict": "ok", "en": ["Dane's voice was dangerously soft and cool."]}
+{"id": "r1:2892b8f38-2896e7367", "verdict": "ok", "en": ["He reacted to the last words.", "He reacted against the last words."]}
+{"id": "r1:7e47d86bd-7e41bf268", "verdict": "ok", "en": ["Getrud thinks that the whole house is shaking.", "Getrud thinks the whole house shakes."]}
+{"id": "ct:f0a7f45a-f0edda12", "verdict": "reject", "reason": "needs context: 'Fjorton' used as a name"}
+{"id": "r1:4b75f6cdd-4b79f279e", "verdict": "ok", "en": ["Finally Edi raised his head.", "Finally Edi raised her head.", "In the end Edi lifted his head.", "In the end Edi lifted her head."]}
+{"id": "r1:dd03a9ffc-dd05b8647", "verdict": "ok", "en": ["A kind elderly lady serves me coffee and a cookie.", "A friendly elderly lady serves me coffee and a cake.", "A kind older lady is serving me coffee and a biscuit."]}
+{"id": "8s:f91b383", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:6e59b8979-6e5cabe35", "verdict": "ok", "en": ["There is always something waiting for you around the next corner.", "There is always something that awaits one around the next corner."]}
+{"id": "r1:e1c165afe-e1c596c26", "verdict": "reject", "reason": "odd Swedish, not something to imitate"}
+{"id": "r1:4fec2af6d-4fe2ce658", "verdict": "ok", "en": ["He is a good lad.", "He is a good boy.", "That is a good lad."]}
+{"id": "8s:0ad4f92", "verdict": "ok", "en": ["There are many shops and historic buildings there.", "There are many shops and historical buildings there."]}
+{"id": "r1:4b7ed0f50-4b77c234f", "verdict": "ok", "en": ["It will be cool and nice in a moment."]}
+{"id": "8s:0af16da", "verdict": "ok", "en": ["It was two cars that collided.", "Two cars collided.", "There were two cars that crashed."]}
+{"id": "8s:dbb71b3", "verdict": "reject", "reason": "grammar: passive"}
+{"id": "r1:56c7dbe2c-56ce49737", "verdict": "reject", "reason": "dated expression, needs context"}
+{"id": "8s:f96cd49", "verdict": "ok", "en": ["Unemployment is rising for many different groups.", "Unemployment rises for many different groups."]}
+{"id": "r1:8e8e9b9ae-8e83ff79e", "verdict": "ok", "en": ["She raised her head and waited.", "She lifted her head and waited."]}
+{"id": "lb:3236d27f2-326bc9fb8", "verdict": "ok", "en": ["Thousands of people have already fled from Mogadishu."]}
+{"id": "lb:32696e4eb-327f49719", "verdict": "ok", "en": ["Some of those who are fleeing are Swedes.", "Some of those who flee are Swedes."]}
+{"id": "lb:32b58ac60-32b59332b", "verdict": "ok", "en": ["Many people are trying to flee from Gaza.", "Many people try to flee from Gaza."]}
+{"id": "r1:7c3f8493-7c3dfd7b", "verdict": "reject", "reason": "needs context: unclear 'en annan'"}
+{"id": "r1:a095cbf28-a09893eee", "verdict": "ok", "en": ["I was a boy once.", "I was a lad once."]}
+{"id": "lb:3271e5282-329579f36", "verdict": "ok", "en": ["Nearly two million people have fled from the storm.", "Almost two million people have fled the storm."]}
+{"id": "lb:32ca8e4cc-32aec00af", "verdict": "ok", "en": ["Several thousand people have fled away from the fire.", "Several thousand people have fled from the fire."]}
+{"id": "r1:fbc6b52cc-fbc3bcc52", "verdict": "reject", "reason": "colloquial spelling: såna"}
+{"id": "lb:32f398a7f-3245ffcb7", "verdict": "ok", "en": ["The three Swedes were among those who fled."]}
+{"id": "r1:4feb76bcc-4fe184bef", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:8d96ec64d-8d99054dd", "verdict": "ok", "en": ["I don't think he really wants to be a boy.", "I don't think he wants to be a boy, really."]}
+{"id": "r1:e1c401d47-e1cfc581a", "verdict": "ok", "en": ["No one has ever made it across the river here.", "Nobody has ever got across the river here."]}
+{"id": "lb:3208f03b4-3266cc5bb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:4e0b9f815-4e02a629c", "verdict": "reject", "reason": "needs context: 'flod' as tide, unclear alone"}
+{"id": "r1:4fe164ecf-4fe0f7c88", "verdict": "ok", "en": ["Of course, I have Elsa and the boys.", "Of course, I have Elsa and the lads."]}
+{"id": "r1:839877026-839d5475f", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "r1:ae8f4e6c9-ae8252d19", "verdict": "ok", "en": ["We will need it on the other side of the river.", "We are going to need it on the other side of the river."]}
+{"id": "r1:4fea1e694-4fecbe993", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "8s:464c410", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:cb41ae5f0-cb4bf9076", "verdict": "ok", "en": ["He did not look back until he came to the corner.", "He did not look around until he got to the corner."]}
+{"id": "8s:4721bb6", "verdict": "ok", "en": ["Thousands of people are fleeing from the country of Tunisia.", "Thousands of people flee from the country of Tunisia."]}
+{"id": "r1:01d53a1f3-01d139542", "verdict": "ok", "en": ["Carefully he touched her head.", "He carefully touched her head."]}
+{"id": "8s:4cc9242", "verdict": "ok", "en": ["They have fled from the country of Azerbaijan."]}
+{"id": "8s:7296f63", "verdict": "ok", "en": ["Ordinary people are now fleeing from the city.", "Ordinary people are now fleeing from the town."]}
+{"id": "r1:0777836b0-077da493f", "verdict": "ok", "en": ["Am I trying to flee from myself?", "Am I trying to escape from myself?"]}
+{"id": "r1:0f987e571-0f950e29b", "verdict": "reject", "reason": "needs context: unclear what is meant"}
+{"id": "8s:7b5f3f3", "verdict": "ok", "en": ["It was two trains that collided.", "Two trains collided.", "There were two trains that crashed."]}
+{"id": "r1:1498b726f-149db84ed", "verdict": "ok", "en": ["He has always been so kind.", "He has always been so friendly."]}
+{"id": "8s:7bf6f5f", "verdict": "ok", "en": ["Millions of people have fled from the war.", "Millions of people have fled the war."]}
+{"id": "8s:7ebed66", "verdict": "ok", "en": ["People have to flee from their homes.", "People must flee from their homes."]}
+{"id": "r1:2dfc898ba-2df5b2420", "verdict": "ok", "en": ["Only the head felt clear and cold."]}
+{"id": "8s:7ef6106", "verdict": "ok", "en": ["It was several trains that collided.", "Several trains collided.", "There were several trains that crashed."]}
+{"id": "r1:457eeaea-457d053a", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "8s:8545b38", "verdict": "ok", "en": ["One million people fled from Chile.", "A million people fled from Chile."]}
+{"id": "r1:4b23d5ab3-4b2d5fecf", "verdict": "ok", "en": ["Arthur will never flee again.", "Arthur is never going to flee again."]}
+{"id": "8s:854bee6", "verdict": "ok", "en": ["Several people saw the fight between the boys.", "Several people saw the quarrel between the boys."]}
+{"id": "8s:85773c6", "verdict": "ok", "en": ["People cannot flee from Gaza."]}
+{"id": "r1:4b77a3a5d-4b72abd4c", "verdict": "ok", "en": ["His voice was loud and friendly.", "His voice was loud and kind."]}
+{"id": "8s:85c3f67", "verdict": "ok", "en": ["Many people have fled from Ukraine.", "Many people have fled Ukraine."]}
+{"id": "8s:85c6896", "verdict": "ok", "en": ["He then collided with a bus.", "Then he crashed into a bus."]}
+{"id": "r1:61f8305dd-61f9f5d25", "verdict": "ok", "en": ["One had to expect a bit of trouble.", "You had to expect a little trouble."]}
+{"id": "8s:85e0ea4", "verdict": "ok", "en": ["People are trying to flee from Gaza.", "People try to flee from Gaza."]}
+{"id": "8s:8857d6f", "verdict": "ok", "en": ["More and more people are fleeing to Sweden.", "More and more people flee to Sweden."]}
+{"id": "r1:749f8a55b-749c27616", "verdict": "ok", "en": ["She turns her head halfway towards him.", "She is turning her head halfway towards him."]}
+{"id": "8s:8877141", "verdict": "ok", "en": ["Some fled to other countries."]}
+{"id": "lb:32c748954-327e82811", "verdict": "ok", "en": ["The risk of trouble is increasing.", "The risk of trouble increases.", "The risk of fights is increasing."]}
+{"id": "r1:cb4e43c02-cb49fd283", "verdict": "ok", "en": ["What Hudson intended to do was illegal.", "What Hudson was planning to do was illegal."]}
+{"id": "r1:8e80b6f3f-8e8864a1d", "verdict": "ok", "en": ["I can stretch the strawberries with ice cream.", "I can eke out the strawberries with ice cream."]}
+{"id": "lb:109e6dd8-1058eb2d", "verdict": "ok", "en": ["We increase the speed.", "We are increasing the speed.", "We speed up."]}

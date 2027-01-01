@@ -252,3 +252,120 @@
 {"id": "8s:162430b", "verdict": "ok", "en": ["He was going to see a doctor.", "He would see a doctor.", "He was going to meet a doctor."]}
 {"id": "lb:b1cf17a5f-b113b9207", "verdict": "ok", "en": ["Would it not be fun?", "Would that not be fun?"]}
 {"id": "lb:b1e44ee8b-b1546ac63", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "lb:3212271f5-321ad75e5", "verdict": "ok", "en": ["Stockholm's water is like poetry.", "The water of Stockholm is like poetry."]}
+{"id": "r1:035f09e8e-03541dafe", "verdict": "ok", "en": ["This is of course a fairy tale.", "This is naturally a fairy tale.", "Of course this is a fairy tale."]}
+{"id": "8s:ccc9fb3", "verdict": "ok", "en": ["After half the match, Alingsås was leading.", "After half the match, Alingsås led.", "After half the game, Alingsås was leading."]}
+{"id": "lb:320749ede-32a9a6cbb", "verdict": "reject", "reason": "specific news event: club a learner cannot place"}
+{"id": "lb:32f044473-32eafe32e", "verdict": "reject", "reason": "needs context: better than what"}
+{"id": "8s:db90bea", "verdict": "ok", "en": ["It is probably Sweden's smallest theatre.", "It is probably the smallest theatre in Sweden."]}
+{"id": "ct:a4ef22d-a40f032", "verdict": "ok", "en": ["Daniel wonders if it is convenient to call after the film.", "Daniel wonders whether it is all right to call after the film.", "Daniel wonders if it is convenient to call after the movie."]}
+{"id": "ct:9d4e300d-9db2f7b0", "verdict": "reject", "reason": "needs context: unclear 'deras'"}
+{"id": "lb:321070885-321c15992", "verdict": "ok", "en": ["We had fantastic support from the Swedish audience.", "We had fantastic support from the Swedish crowd."]}
+{"id": "ct:9d1da351-9d7ba929", "verdict": "ok", "en": ["Was the love enough?", "Was the love sufficient?", "Was love enough?"]}
+{"id": "ct:29bb837-29f2c6e", "verdict": "ok", "en": ["The politicians must take their responsibility.", "The politicians have to take their responsibility.", "The politicians must take responsibility."]}
+{"id": "ct:9da03da2-9de2572d", "verdict": "ok", "en": ["He read a lot and also tried to write poetry himself.", "He read a lot and even tried to write poetry himself."]}
+{"id": "r1:289ff8e1d-28933d182", "verdict": "ok", "en": ["Are you going to play tennis?", "Will you play tennis?"]}
+{"id": "r1:6726faf4e-672a80678", "verdict": "ok", "en": ["I did not like the laughter.", "I did not like the laugh."]}
+{"id": "8s:0a5a722", "verdict": "ok", "en": ["We are so grateful for your love and your support.", "We are so thankful for your love and your support."]}
+{"id": "8s:f3c2f03", "verdict": "ok", "en": ["Sweden led almost the whole match.", "Sweden was leading almost the whole match.", "Sweden led almost the entire game."]}
+{"id": "8s:f37ca42", "verdict": "ok", "en": ["Liechtenstein had to defend itself the whole match.", "Liechtenstein had to defend itself for the entire game."]}
+{"id": "8s:039a6f8", "verdict": "ok", "en": ["He will probably miss all the matches.", "He will probably miss all matches.", "He will probably miss all the games."]}
+{"id": "r1:42d6fddab-42d7afcf4", "verdict": "ok", "en": ["He seemed to enjoy it."]}
+{"id": "ct:1a1b043e-1a170907", "verdict": "ok", "en": ["We call each other sometimes.", "We sometimes call each other.", "We phone each other sometimes."]}
+{"id": "r1:7491704c3-749a7bf68", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:f9652c1", "verdict": "ok", "en": ["The film shows how the war destroys people.", "The film shows how war destroys people.", "The movie shows how the war destroys people."]}
+{"id": "8s:4c4f99f", "verdict": "ok", "en": ["The worry is worst among women.", "The concern is worst among women."]}
+{"id": "r1:83225fd86-8326e214d", "verdict": "ok", "en": ["Feelings always go somewhere.", "Feelings always end up somewhere."]}
+{"id": "r1:7dce5f546-7dc4d6ca6", "verdict": "ok", "en": ["It is a beautiful fairy tale.", "That is a beautiful fairy tale."]}
+{"id": "r1:7074d0372-7071cd4e5", "verdict": "ok", "en": ["It is not a kind laugh.", "That is not a kind laugh."]}
+{"id": "ct:2c8884fb-2c20ce28", "verdict": "ok", "en": ["People moved around and worked hard.", "One moved and worked hard.", "You moved around and worked hard."]}
+{"id": "8s:061392f", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:3e3e7f8", "verdict": "ok", "en": ["Iceland defended itself fantastically well."]}
+{"id": "ct:29860c6-29be4d1", "verdict": "ok", "en": ["I called you, several times.", "I phoned you, several times."]}
+{"id": "lb:8ac0ca2c9-8affea66c", "verdict": "reject", "reason": "not to imitate: awkward mix of perfect and past tense"}
+{"id": "r1:d39c4ab7c-d395ac281", "verdict": "reject", "reason": "needs context: unknown persons"}
+{"id": "ct:a48cb28-a47b794", "verdict": "ok", "en": ["It would never occur to me to play."]}
+{"id": "r1:ab82795d-ab82fc72", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:4c9f0c18-4c5a1edd", "verdict": "ok", "en": ["Have you ever washed any clothes?"]}
+{"id": "r1:01d3effac-01d2fa067", "verdict": "ok", "en": ["She got tasks and responsibility.", "She was given tasks and responsibility."]}
+{"id": "r1:bb9c38b60-bb99180df", "verdict": "ok", "en": ["What had she said that had destroyed their love?", "What had she said that destroyed their love?"]}
+{"id": "8s:db53e3d", "verdict": "ok", "en": ["Now the worry has become smaller.", "Now the worry has decreased.", "Now the concern has become smaller."]}
+{"id": "r1:4e0151ebb-4e0c03861", "verdict": "ok", "en": ["Together they climb up towards the town.", "Together they are climbing up towards the town.", "Together they climb up towards the city."]}
+{"id": "ct:d0b2d0e-d020127", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
+{"id": "ct:9da6158a-9d2578d6", "verdict": "reject", "reason": "needs context: idiomatic, unclear who"}
+{"id": "r1:01d8e09e6-01d8c0eac", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:3ea1319", "verdict": "ok", "en": ["Luleå led the whole match.", "Luleå was leading the whole match.", "Luleå led the entire game."]}
+{"id": "lb:32593b8b2-32ee70b9e", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "8s:f3586c4", "verdict": "ok", "en": ["The picture will probably make some people angry.", "The picture is probably going to make some people angry."]}
+{"id": "ct:51f7b2dc-51e88305", "verdict": "ok", "en": ["She wonders who is calling.", "She is wondering who is calling."]}
+{"id": "8s:0ac5607", "verdict": "ok", "en": ["We got good support from the audience.", "We got good support from the crowd."]}
+{"id": "r1:2df2c9ad6-2df811f26", "verdict": "ok", "en": ["Everything they did seemed like games.", "All they did seemed like games."]}
+{"id": "ct:9df1ae4d-9ddffb02", "verdict": "ok", "en": ["More people than ever before understand each other.", "More people than ever before understand one another."]}
+{"id": "r1:7e48d7e9d-7e41222c7", "verdict": "ok", "en": ["I write poetry.", "I am writing poetry."]}
+{"id": "r1:6e52d90fe-6e52d1b1a", "verdict": "ok", "en": ["She felt sick with worry.", "She felt ill with worry."]}
+{"id": "r1:0771265aa-077fcfc94", "verdict": "reject", "reason": "fragment: note style without subject"}
+{"id": "lb:103c027e-10e7eef5", "verdict": "ok", "en": ["I get a feeling that it is something else.", "I am getting a feeling that it is something else."]}
+{"id": "lb:10c82953-1027a332", "verdict": "ok", "en": ["When he did not get an answer, he climbed down.", "When he did not get any answer, he climbed down."]}
+{"id": "r1:707cc67fa-7078026be", "verdict": "ok", "en": ["Who wants to listen to such fairy tales?", "Who wants to listen to fairy tales like that?"]}
+{"id": "ct:9d37d313-9d5de970", "verdict": "ok", "en": ["We move completely freely between the subjects.", "We move quite freely between the subjects."]}
+{"id": "8s:96f0698", "verdict": "ok", "en": ["Turkey led the match for a long time.", "Turkey was leading the match for a long time."]}
+{"id": "8s:72a2b79", "verdict": "ok", "en": ["It will probably be an even match with a lot of struggle.", "It will probably be a close match with a lot of fight."]}
+{"id": "ct:9db9faf6-9dfc188a", "verdict": "ok", "en": ["I wonder who is calling.", "I am wondering who is calling."]}
+{"id": "8s:3e56846", "verdict": "ok", "en": ["The team can get good support from the audience.", "The team can get good support from the crowd."]}
+{"id": "ct:9d9e1b84-9d9ec822", "verdict": "ok", "en": ["Do I love enough and does my partner love enough?", "Do I love sufficiently and does my partner love sufficiently?"]}
+{"id": "r1:6726b7950-67210b5e1", "verdict": "ok", "en": ["I felt my eyes fall shut.", "I felt my eyes closing."]}
+{"id": "8s:88cb41f", "verdict": "reject", "reason": "specific news event; unclear 'honom'"}
+{"id": "r1:2dfc1e9f8-2df536c85", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "ct:a42fe43-a49fe70", "verdict": "ok", "en": ["I would like us to share the responsibility at home.", "I would really like us to share the responsibility at home."]}
+{"id": "ct:fa359222-fae5dedf", "verdict": "ok", "en": ["Was she going to go to the theatre?", "Would she go to the theatre?"]}
+{"id": "ct:1a177b2b-1add7c8e", "verdict": "ok", "en": ["Which of the trips would you choose?", "Which of the journeys would you choose?"]}
+{"id": "r1:2df3c38e4-2dfc92382", "verdict": "ok", "en": ["He was going to buy a theatre.", "He would buy a theatre."]}
+{"id": "lb:10cb3fee-10b54fa4", "verdict": "ok", "en": ["Was he going to play a match?", "Would he play a match?"]}
+{"id": "ct:291b442-294fd83", "verdict": "ok", "en": ["How would you like to live?"]}
+{"id": "r1:c4df1c2e7-c4db11365", "verdict": "ok", "en": ["The great actor was going to come.", "The great actor would come."]}
+{"id": "lb:10651021-1052d8c1", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:ed65486c6-ed66fa864", "verdict": "ok", "en": ["She was going to go to the cinema.", "She would go to the cinema.", "She was going to go to the movies."]}
+{"id": "ct:2c592d89-2cebe1ac", "verdict": "reject", "reason": "error in the Swedish: 'dar'"}
+{"id": "ct:2ccb9d2b-2c1cb5bd", "verdict": "ok", "en": ["Which alternative would you choose?", "Which option would you choose?"]}
+{"id": "ct:4c52cf7a-4c8667bb", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "r1:5e315ee68-5e361cd54", "verdict": "reject", "reason": "dated language: måtte"}
+{"id": "r1:61f32b3b4-61f7ccc33", "verdict": "ok", "en": ["The audience would never have time to understand anything.", "The audience would never manage to grasp anything."]}
+{"id": "r1:61f96de42-61f0b31db", "verdict": "reject", "reason": "needs context: unclear 'band'"}
+{"id": "8s:f9d1ece", "verdict": "ok", "en": ["The trip would take a few hours.", "The journey would take a few hours.", "The trip was going to take a few hours."]}
+{"id": "ct:9da7aec4-9ddaa0f8", "verdict": "reject", "reason": "needs context: unclear 'veckan efter'"}
+{"id": "ct:9da90e4d-9d57f9cc", "verdict": "ok", "en": ["What would it look like?", "How would it look?"]}
+{"id": "r1:7c3e8311-7c339e72", "verdict": "ok", "en": ["I could make a book.", "I would be able to make a book."]}
+{"id": "lb:b16758070-b19e82951", "verdict": "ok", "en": ["Joakim wondered if he should put on some music.", "Joakim was wondering whether he should put on some music."]}
+{"id": "ct:a4288cf-a4cef47", "verdict": "ok", "en": ["How would you answer her?"]}
+{"id": "ct:d03caf0-d0c022b", "verdict": "ok", "en": ["What would they like to do?"]}
+{"id": "ct:f07ab505-f0e073b4", "verdict": "ok", "en": ["How nice it would be!", "How lovely it would be!"]}
+{"id": "r1:dd0ecef3a-dd0bbaa1f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:f08f32c6-f0f3c01b", "verdict": "ok", "en": ["What would they do first?", "What were they going to do first?"]}
+{"id": "ct:f0cd291a-f0652612", "verdict": "ok", "en": ["What would you do then?"]}
+{"id": "r1:22c41cc07-22c2c95dc", "verdict": "ok", "en": ["I would very much like to see that book.", "I would really like to see that book.", "I would love to see that book."]}
+{"id": "ct:fa5a0f0f-fab3661d", "verdict": "ok", "en": ["Was Lisa going to meet her mother?", "Would Lisa meet her mother?", "Was Lisa going to meet her mum?"]}
+{"id": "ct:fa6ddd3f-fa032f14", "verdict": "ok", "en": ["Who was going to get a new job?", "Who would get a new job?"]}
+{"id": "r1:4fedd6b96-4fea0bec3", "verdict": "ok", "en": ["The game would continue!", "The game was going to continue!"]}
+{"id": "ct:faad71b0-fa511a50", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "r1:519c0bf7-51914ce4", "verdict": "ok", "en": ["I thought I would die of happiness.", "I thought I was going to die of happiness."]}
+{"id": "ct:fae46bb0-faa3c129", "verdict": "ok", "en": ["Was Frida going to go to the doctor?", "Would Frida go to the doctor?"]}
+{"id": "lb:b1d3b55d1-b1202ab0a", "verdict": "ok", "en": ["It looked like the beginning of a laugh.", "It looked like the start of a laugh."]}
+{"id": "lb:106d906a-104dc1e5", "verdict": "ok", "en": ["Lisa and Maja collapse on the floor with laughter.", "Lisa and Maja fall in a heap on the floor with laughter."]}
+{"id": "lb:2aafca6b-2af13648", "verdict": "reject", "reason": "not to imitate: odd figurative expression"}
+{"id": "r1:61fddac3a-61f74e9c1", "verdict": "ok", "en": ["It was not just a game.", "It was not only a game."]}
+{"id": "r1:6724ef7e1-67230dd95", "verdict": "ok", "en": ["He was afraid of that feeling.", "He was scared of that feeling."]}
+{"id": "lb:10572062-102dc659", "verdict": "ok", "en": ["It was a wonderful feeling to be back on the pitch.", "It was a wonderful feeling to be back on the field."]}
+{"id": "r1:7dc7a92cc-7dcc0fe1e", "verdict": "ok", "en": ["I understand your feelings."]}
+{"id": "r1:ab83336b-ab88896b", "verdict": "ok", "en": ["It was a completely different feeling.", "It was an entirely different feeling."]}
+{"id": "r1:b9d34018f-b9dbd9df2", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:72d089e", "verdict": "ok", "en": ["The worry is great at Volvo's factories.", "There is great concern at Volvo's factories."]}
+{"id": "r1:bb989b8a6-bb9748065", "verdict": "ok", "en": ["Do you have no feelings?", "Do you not have any feelings?"]}
+{"id": "r1:dd0322da4-dd0e8dc1c", "verdict": "ok", "en": ["He knows that game."]}
+{"id": "8s:7bc297c", "verdict": "ok", "en": ["They must listen to people's worry.", "They have to listen to people's worries.", "They must listen to people's concern."]}
+{"id": "r1:ebc9ba51e-ebcbbd3ee", "verdict": "ok", "en": ["Two days later the worry came back.", "Two days later the worry returned."]}
+{"id": "r1:ebce702fd-ebcb3f3d1", "verdict": "ok", "en": ["They lost all sense of time.", "They lost all feeling for time."]}
+{"id": "8s:961f225", "verdict": "ok", "en": ["There were a lot of feelings after the matches.", "There were a lot of emotions after the matches.", "There were a lot of feelings after the games."]}
+{"id": "ct:a281d92-a2a493c", "verdict": "ok", "en": ["After a while the telephone rings.", "After a while the phone rings."]}
+{"id": "ct:a2a7b27-a286a0a", "verdict": "ok", "en": ["Bosse calls and Klara answers.", "Bosse phones and Klara answers."]}
+{"id": "ct:a2b8793-a2976f3", "verdict": "ok", "en": ["Emil calls Ellen at home.", "Emil phones Ellen at home."]}
+{"id": "lb:1023d68a-1053750c", "verdict": "ok", "en": ["Early the next day Maja calls.", "Early the next day Maja phones."]}

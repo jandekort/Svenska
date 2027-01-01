@@ -226,3 +226,149 @@
 {"id": "8s:0a5693a", "verdict": "reject", "reason": "needs context: worse than what, and when"}
 {"id": "8s:0a82ad3", "verdict": "ok", "en": ["Someone is lying and wants to spread false information.", "Somebody is lying and wants to spread false information.", "Someone lies and wants to spread false information."]}
 {"id": "8s:0ae60d2", "verdict": "reject", "reason": "specific news event: an unidentified fire"}
+{"id": "ct:1a68f1a8-1aa3add8", "verdict": "ok", "en": ["I want to become a presenter.", "I want to be a presenter.", "I want to become a host."]}
+{"id": "ct:1a6e5121-1a7c7cb6", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:a246708-a28ce4c", "verdict": "ok", "en": ["He has a nice café.", "He has a pleasant café."]}
+{"id": "r1:ed6701253-ed69564e0", "verdict": "ok", "en": ["That woman was his friend's wife."]}
+{"id": "8s:857a231", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9de735c2-9dae06a4", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:2cdebb75-2cec0586", "verdict": "ok", "en": ["Most people guess right about every other time.", "Most people guess correctly about every other time."]}
+{"id": "ct:9dbabda6-9dd505d0", "verdict": "ok", "en": ["His pleasure was a piano.", "His amusement was a piano."]}
+{"id": "ct:1ae148c5-1ac09dc1", "verdict": "ok", "en": ["I am also tired of the pub.", "I am tired of the pub too."]}
+{"id": "ct:296f728-2959f68", "verdict": "ok", "en": ["I was thinking of having a coffee.", "I thought I would have a coffee break."]}
+{"id": "ct:f00862c3-f0381b2c", "verdict": "ok", "en": ["We only have two hundred kronor!", "We only have two hundred crowns!"]}
+{"id": "ct:f00bc1da-f00c9cb2", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:353585f6e-3535acb33", "verdict": "ok", "en": ["It was lucky that she closed her eyes.", "It was lucky that she had her eyes closed."]}
+{"id": "r1:353207e6b-3538508cc", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:61f5ddd8c-61f997946", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32c406bc6-322224988", "verdict": "ok", "en": ["Next week the discussions about North Korea's nuclear weapons and nuclear power continue.", "Next week the discussions about North Korea's nuclear weapons and nuclear power will continue."]}
+{"id": "ct:f0aac6eb-f020e82e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:49c93dcc5-49c2aa81a", "verdict": "ok", "en": ["She would never dare to stop me.", "She would never dare to hinder me."]}
+{"id": "lb:323499a8b-32687f2e7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:3ee85fa", "verdict": "ok", "en": ["Now many people are hoping for peace.", "Now many people hope for peace."]}
+{"id": "lb:32e715e0e-320bf77f6", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:1ab7a85a-1ae51473", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:a2b41cf-a2068c6", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "r1:8e8966e76-8e8b52e1d", "verdict": "ok", "en": ["He had enough to worry about with his wife and children.", "He had enough with the worry about his wife and children."]}
+{"id": "r1:694aecec7-6944a0bdf", "verdict": "ok", "en": ["Not long afterwards the explanation came.", "Not long afterwards came the explanation."]}
+{"id": "ct:a2ca2b7-a2c658c", "verdict": "ok", "en": ["Now he only sees them every other week.", "Now he only meets them every other week."]}
+{"id": "8s:3ec5c1c", "verdict": "ok", "en": ["He was an opponent of Saudi Arabia's leader.", "He was an opponent of Saudi Arabia's leaders."]}
+{"id": "8s:722b994", "verdict": "ok", "en": ["Fewer and fewer people fly with the airline SAS.", "Fewer and fewer people are flying with the airline SAS."]}
+{"id": "ct:f0d10d63-f0f208ad", "verdict": "ok", "en": ["We hope you get a lot of pleasure from the book.", "We hope you will get much enjoyment from the book."]}
+{"id": "8s:96f46ec", "verdict": "ok", "en": ["The police officers also helped people leave the pub.", "The police officers also helped people to leave the bar."]}
+{"id": "ct:2c6c7a07-2c9f0ce5", "verdict": "ok", "en": ["Shall we have a coffee after the lessons?", "Should we have a coffee break after the lessons?"]}
+{"id": "ct:f08ff750-f0284a40", "verdict": "ok", "en": ["How much do we get for two hundred kronor?", "How much do we get for two hundred crowns?"]}
+{"id": "r1:4fea4235a-4fe686432", "verdict": "ok", "en": ["She closed her eyes and continued to smoke.", "She closed her eyes and kept smoking."]}
+{"id": "8s:06dab42", "verdict": "ok", "en": ["The doctor did tests on the people.", "The doctor carried out tests on the people."]}
+{"id": "r1:4e0181d87-4e06debe4", "verdict": "reject", "reason": "colloquial spelling or style"}
+{"id": "8s:0365182", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85df9c8", "verdict": "ok", "en": ["Only four percent do not use the internet at all."]}
+{"id": "r1:7e4786613-7e465f285", "verdict": "reject", "reason": "non-standard form (kafét)"}
+{"id": "r1:01d221716-01dfb1d41", "verdict": "ok", "en": ["No wife awaits us, no children.", "No wife is waiting for us, no children."]}
+{"id": "lb:3298b2743-32670a563", "verdict": "ok", "en": ["There are several explanations for why more people die at Christmas."]}
+{"id": "8s:cc64d8b", "verdict": "ok", "en": ["People all over the world are going to strike.", "People all over the world will go on strike."]}
+{"id": "r1:ddc284e20-ddc542882", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a96fddb5-8aefb7463", "verdict": "ok", "en": ["The states are responsible for people with disabilities having security.", "The states have a responsibility for ensuring that people with disabilities have security."]}
+{"id": "r1:5027024b6-50210d723", "verdict": "ok", "en": ["I was probably an unusually childish child."]}
+{"id": "ct:1a75dfbe-1a381be1", "verdict": "ok", "en": ["At three o'clock there will be a coffee break with coffee and buns.", "At three o'clock there is a coffee break with coffee and buns."]}
+{"id": "r1:61f67b879-61f7d31bf", "verdict": "reject", "reason": "colloquial spelling or style"}
+{"id": "r1:694bb7ab2-6949ca007", "verdict": "ok", "en": ["It was of no use whatsoever.", "It did no good whatsoever."]}
+{"id": "r1:4e0fd328b-4e023dac5", "verdict": "ok", "en": ["Who will be able to stop him?", "Who is going to be able to stop him?"]}
+{"id": "8s:cc7832e", "verdict": "ok", "en": ["Now there will be talks about peace.", "Now there are going to be talks about peace."]}
+{"id": "8s:3ee0798", "verdict": "ok", "en": ["Every year the presenters go to some town and make radio.", "Every year the presenters travel to some city and make radio."]}
+{"id": "r1:4e00692b1-4e03bc42d", "verdict": "ok", "en": ["The wife normally gets up at six o'clock."]}
+{"id": "ct:4c6cef73-4c1ec1d2", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:1afed51d-1aa8f08c", "verdict": "ok", "en": ["I have two children who live with me every other week."]}
+{"id": "8s:7b7d203", "verdict": "ok", "en": ["They were opponents of the country's leader.", "They were opponents of the country's leaders."]}
+{"id": "8s:88a302b", "verdict": "ok", "en": ["SAS must get more people to travel with the airline.", "SAS has to get more people to travel with the airline."]}
+{"id": "8s:f909a25", "verdict": "ok", "en": ["Many who went on strike are young people.", "Many of those who went on strike are young people."]}
+{"id": "8s:f9b675c", "verdict": "ok", "en": ["People are not out at the pub as much.", "People do not go out to the bar as much."]}
+{"id": "r1:56ce3098b-56cd8aee5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e26e83", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:6e569dc4f-6e513b235", "verdict": "ok", "en": ["Was it something she turned a blind eye to?", "Was there something she was turning a blind eye to?"]}
+{"id": "lb:8acb7dd22-8a9fedef0", "verdict": "ok", "en": ["More people with disabilities should be able to benefit from it.", "More people with disabilities will be able to benefit from it."]}
+{"id": "8s:7bd3ce0", "verdict": "ok", "en": ["The person did a test.", "The person took a test."]}
+{"id": "8s:160415a", "verdict": "ok", "en": ["There have been talks about North Korea's nuclear weapons before."]}
+{"id": "8s:f9e40be", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e05ab04b-4e097a89a", "verdict": "ok", "en": ["He seemed to be a nice fellow.", "He looked like a nice guy."]}
+{"id": "r1:01dd7feef-01dfabcb8", "verdict": "ok", "en": ["Peace also came to Samoa.", "Peace came to Samoa too."]}
+{"id": "8s:1376ccd", "verdict": "ok", "en": ["Former presenters will take part.", "Former presenters are going to take part."]}
+{"id": "r1:dd0e039ac-dd0f401ca", "verdict": "ok", "en": ["I look around, try to describe the café to myself.", "I look around, trying to describe the café to myself."]}
+{"id": "r1:56c6ef596-56c8b4dbc", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:9d07cc32-9d5b665b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c440dc6", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:2c01f8d9-2cc6425b", "verdict": "ok", "en": ["I thought that the only thing people did was have coffee breaks.", "I thought that the only thing one did was have coffee."]}
+{"id": "8s:c488f5d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8daeac5e0-8da98b9e4", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:74928bc70-749ce842d", "verdict": "ok", "en": ["He closed his eyes, shut his eyes tightly.", "He closed his eyes, shut his eyes hard."]}
+{"id": "r1:8e89f9198-8e8e9e446", "verdict": "ok", "en": ["Do we have any use for it?", "Is it of any use to us?"]}
+{"id": "8s:065edfa", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7229514", "verdict": "ok", "en": ["Iran's leader says that the country does not want to build nuclear weapons.", "Iran's leaders say that the country does not want to build nuclear weapons."]}
+{"id": "8s:034d884", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:ed6a06c13-ed6500275", "verdict": "ok", "en": ["It required some explanations.", "That required a fair amount of explanation."]}
+{"id": "8s:4c4fc52", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:4e0514a71-4e05d493d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8da114fdf-8dabe4d55", "verdict": "ok", "en": ["What good do you think you are doing, really?", "What use do you think you are actually being?"]}
+{"id": "r1:a098ec1b5-a0900bf1b", "verdict": "ok", "en": ["Once his daughter Jenny was my wife.", "At one time his daughter Jenny was my wife."]}
+{"id": "r1:acb15db98-acb6e7cbd", "verdict": "ok", "en": ["What use would he have for that?", "What good would that do him?"]}
+{"id": "r1:149cd43eb-149a7e7ac", "verdict": "ok", "en": ["I myself have no explanation for those phone calls.", "I have no explanation for those telephone calls myself."]}
+{"id": "8s:3e6a262", "verdict": "ok", "en": ["The president's opponents are protesting against various proposals.", "The president's opponents protest against different proposals."]}
+{"id": "lb:b19b7e91f-b17f7104f", "verdict": "reject", "reason": "colloquial spelling or style"}
+{"id": "r1:353c20a0d-35376dd49", "verdict": "ok", "en": ["It is with this that I can be of use.", "It is with this that I can do some good."]}
+{"id": "r1:42d01f9f5-42d77f395", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:69448a593-6940cd22a", "verdict": "reject", "reason": "colloquial spelling or style"}
+{"id": "r1:4fe5c3bc4-4fe8586a1", "verdict": "ok", "en": ["He closed his eyes and saw as much or as little as before."]}
+{"id": "r1:56cd3fc9e-56cb49635", "verdict": "ok", "en": ["Carl Adam would have to defend his wife if it was needed, I suppose.", "Carl Adam would presumably have to defend his wife if necessary."]}
+{"id": "r1:a599fd5af-a59040e50", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ce2c4450b-ce20c4d50", "verdict": "ok", "en": ["He would close his eyes and just stand like that for a long, long time."]}
+{"id": "8s:a4a4e36", "verdict": "ok", "en": ["Right now seven thousand nurses are on strike.", "Right now seven thousand nurses are striking."]}
+{"id": "r1:ed69e03c4-ed61e84d8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:fbc466a90-fbc0965c8", "verdict": "ok", "en": ["I noticed at once that you are far too childish.", "I noticed immediately that you are much too childish."]}
+{"id": "8s:cc82293", "verdict": "ok", "en": ["The airlines think that the proposal is good."]}
+{"id": "8s:f0906fa", "verdict": "ok", "en": ["England are the opponents this time.", "England is the opponent this time."]}
+{"id": "8s:3eebaff", "verdict": "ok", "en": ["They work for the airline SAS, among others.", "Among other things, they work for the airline SAS."]}
+{"id": "8s:722ce34", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db9e3ee", "verdict": "ok", "en": ["The government's opponents think that the proposal is good."]}
+{"id": "8s:f3aa73b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:f92ba2a", "verdict": "ok", "en": ["Many airlines are losing a lot of money right now.", "Many airlines lose a lot of money right now."]}
+{"id": "8s:f9cbbf1", "verdict": "ok", "en": ["Many airlines are having a hard time right now.", "Many airlines are having a difficult time right now."]}
+{"id": "8s:13dc734", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:13ded6b", "verdict": "ok", "en": ["People everywhere are struggling to get by.", "People are struggling everywhere to manage."]}
+{"id": "8s:3ead040", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:72fa9ab", "verdict": "ok", "en": ["Two large political groups are fighting against each other.", "Two big political groups fight against each other."]}
+{"id": "8s:7baf602", "verdict": "ok", "en": ["He is an opponent of the leader Vladimir Putin."]}
+{"id": "8s:7bd466c", "verdict": "ok", "en": ["The stories say that Valentin fought for love."]}
+{"id": "8s:7e0bfa2", "verdict": "ok", "en": ["Half a million people went on strike.", "Half a million people were on strike."]}
+{"id": "8s:7eb04c1", "verdict": "ok", "en": ["A group that fights for the climate protested.", "A group that is fighting for the climate protested."]}
+{"id": "8s:85d5984", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8806c49", "verdict": "ok", "en": ["The companies can prevent people from working.", "The companies can stop people from working."]}
+{"id": "8s:887b0aa", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "8s:969199f", "verdict": "ok", "en": ["There are two thousand people who are on strike.", "It is two thousand people who are striking."]}
+{"id": "8s:db45af9", "verdict": "ok", "en": ["Our opponents are not enemies."]}
+{"id": "8s:f95a6e9", "verdict": "ok", "en": ["People all over the world went on strike.", "People all over the world were on strike."]}
+{"id": "8s:0399dd9", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:06ab9cc", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:0ac869e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16a73ee", "verdict": "ok", "en": ["Spanish police officers tried to prevent people from voting.", "Spanish police tried to stop people from voting."]}
+{"id": "8s:3ed88ce", "verdict": "ok", "en": ["People are struggling to make the money last.", "People struggle to make the money last."]}
+{"id": "8s:477472f", "verdict": "ok", "en": ["People are striking and protesting.", "People strike and protest."]}
+{"id": "8s:7219d63", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:725b842", "verdict": "ok", "en": ["They are to prevent people from committing crimes.", "They are going to stop people from committing crimes."]}
+{"id": "8s:7ea2221", "verdict": "ok", "en": ["He is one of the leader Putin's biggest opponents.", "He is one of the leader Putin's greatest opponents."]}
+{"id": "8s:8548f61", "verdict": "ok", "en": ["He also wants to reduce people's right to strike."]}
+{"id": "8s:85c36a3", "verdict": "ok", "en": ["North Korea's leader has a great interest in rockets.", "North Korea's leader has a big interest in rockets."]}
+{"id": "8s:9643228", "verdict": "ok", "en": ["They are going to help the enemies talk about peace.", "They will help the enemies to talk about peace."]}
+{"id": "r1:bb9c76203-bb91299c2", "verdict": "ok", "en": ["Finally Eva waved them forward.", "At last Eva waved them forward.", "In the end Eva waved them forward."]}
+{"id": "r1:694ad1372-69435ceda", "verdict": "reject", "reason": "needs context: unclear 'det'; dated colloquial 'bra synd'"}
+{"id": "r1:7066962b1-7060f3821", "verdict": "ok", "en": ["Berger waved Sturm over to him.", "Berger beckoned Sturm over to him.", "Berger waved Sturm over."]}
+{"id": "r1:70725a624-7074895a4", "verdict": "ok", "en": ["He waved me over to him.", "He beckoned me over to him.", "He waved me over."]}
+{"id": "r1:ec8692e75-ec88807c6", "verdict": "ok", "en": ["One simply felt sorry for him.", "You simply felt sorry for him.", "He was simply to be pitied."]}
+{"id": "r1:502524e1d-50291269f", "verdict": "ok", "en": ["Suddenly Auntie got it into her head that she should wave too.", "Suddenly Auntie got it into her head that she should also wave.", "Suddenly my aunt got it into her head that she should wave too."]}
+{"id": "8s:0a462cc", "verdict": "reject", "reason": "needs context: unclear 'de', specific news event"}
+{"id": "8s:966a970", "verdict": "ok", "en": ["People waved flags.", "People were waving flags."]}
+{"id": "8s:c4183b7", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:cc95bfc", "verdict": "reject", "reason": "specific news person"}
+{"id": "8s:dbb8cb5", "verdict": "reject", "reason": "specific news person; unclear 'han'"}
+{"id": "8s:f0b6654", "verdict": "reject", "reason": "needs context: which law; specific news event"}
+{"id": "8s:f94c9be", "verdict": "reject", "reason": "needs context: explanation of what"}
+{"id": "8s:0391792", "verdict": "reject", "reason": "specific news event; unclear 'de'; violent/political content"}

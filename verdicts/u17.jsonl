@@ -196,3 +196,111 @@
 {"id": "lb:32b088e1f-32d29e8cf", "verdict": "reject", "reason": "ambiguous without context: 'ska man'"}
 {"id": "8s:06e5480", "verdict": "reject", "reason": "news: radio programme 'Sommar' a learner cannot place"}
 {"id": "8s:0a0c083", "verdict": "reject", "reason": "news: specific organisation (SAS)"}
+{"id": "ct:1a9d35fe-1ae998fb", "verdict": "reject", "reason": "needs context: odd statement on its own"}
+{"id": "ct:1a4e6304-1a569c42", "verdict": "ok", "en": ["Olle studies at the university.", "Olle is studying at the university.", "Olle studies at university."]}
+{"id": "r1:4e0655c8b-4e0ab395f", "verdict": "ok", "en": ["That is the whole story.", "It is the whole story."]}
+{"id": "ct:a292d41-a255045", "verdict": "ok", "en": ["He cannot swim."]}
+{"id": "r1:4e07d64cb-4e0bac877", "verdict": "ok", "en": ["The bus stops outside the hotel.", "Outside the hotel the bus stops."]}
+{"id": "r1:a0e8a36bb-a0e797e24", "verdict": "ok", "en": ["The whole world is there.", "The entire world is there."]}
+{"id": "r1:7dc3fd49c-7dcd32fd4", "verdict": "ok", "en": ["This does not concern business.", "This is not about business."]}
+{"id": "ct:1ae959e4-1a91b6b5", "verdict": "ok", "en": ["What does he do on the subway?", "What is he doing on the subway?", "What is he doing on the underground?"]}
+{"id": "r1:4fe8a9091-4fe3cf92d", "verdict": "ok", "en": ["Maybe the food is ready.", "The food may be ready.", "Perhaps the food is ready."]}
+{"id": "8s:3ec8c3d", "verdict": "reject", "reason": "needs context: 'another country' refers to earlier text"}
+{"id": "ct:1a5bcc19-1abde8d9", "verdict": "ok", "en": ["Researchers from all over the world work here.", "Researchers from the whole world work here."]}
+{"id": "ct:1ab82dae-1aae9631", "verdict": "ok", "en": ["He asks a man on the street.", "He is asking a man on the street.", "He asks a man in the street."]}
+{"id": "8s:0a73e66", "verdict": "reject", "reason": "needs context: unclear which country"}
+{"id": "ct:d02eaa4-d0a1e99", "verdict": "ok", "en": ["Where do they come from?", "Where are they from?"]}
+{"id": "ct:f006bedf-f01611e4", "verdict": "ok", "en": ["When does she get up?"]}
+{"id": "ct:1a6687b9-1a2a9da6", "verdict": "ok", "en": ["They talk about the university.", "They are talking about the university."]}
+{"id": "ct:faf177b7-fafb6792", "verdict": "ok", "en": ["The man cannot swim."]}
+{"id": "ct:d0414a7-d019749", "verdict": "ok", "en": ["Pierre has a hotel."]}
+{"id": "r1:fbcaac220-fbcb68465", "verdict": "ok", "en": ["Here are flowers too!", "There are flowers here too!"]}
+{"id": "ct:d0a7673-d04786a", "verdict": "ok", "en": ["I take the subway.", "I am taking the subway.", "I go by subway.", "I take the underground."]}
+{"id": "8s:c404502", "verdict": "reject", "reason": "specific news event: film about Jönssonligan"}
+{"id": "lb:32b25514d-329d335f6", "verdict": "ok", "en": ["This is not an accident.", "This is no accident."]}
+{"id": "ct:f0539520-f097ce26", "verdict": "ok", "en": ["Just after eight they go to a restaurant and eat.", "Shortly after eight they go to a restaurant and eat."]}
+{"id": "8s:0aa3cec", "verdict": "ok", "en": ["There is a crisis in several places."]}
+{"id": "ct:d0b9c2e-d0b6fbf", "verdict": "reject", "reason": "exercise material: question about an unseen task"}
+{"id": "ct:d035c93-d055dee", "verdict": "ok", "en": ["Where are you from?"]}
+{"id": "r1:4e05ea613-4e0b2b48d", "verdict": "ok", "en": ["May I come in?", "Can I come in?"]}
+{"id": "ct:1a736bac-1a69eba2", "verdict": "ok", "en": ["I do not like fatty food.", "Fatty food I do not like."]}
+{"id": "ct:a2d4309-a23a8eb", "verdict": "ok", "en": ["Does Linda study at the university?", "Is Linda studying at the university?", "Does Linda study at university?"]}
+{"id": "ct:1a26c468-1a3cadc2", "verdict": "ok", "en": ["Which street do you live on?", "What street do you live on?"]}
+{"id": "ct:fa9e7ba4-fa084206", "verdict": "ok", "en": ["Where is the church?", "Where is the church located?"]}
+{"id": "r1:4e0e698a0-4e046aa32", "verdict": "reject", "reason": "needs context: odd on its own"}
+{"id": "r1:01d3dcb3a-01d0ef8e5", "verdict": "ok", "en": ["Samoa is not the whole world."]}
+{"id": "r1:01d7ebaf9-01da25496", "verdict": "ok", "en": ["This is another world.", "This is a different world."]}
+{"id": "ct:1a42e777-1a8a4e7e", "verdict": "ok", "en": ["I will be finished in two years.", "I will be done in two years.", "I am finished in two years."]}
+{"id": "ct:a217932-a2d39a0", "verdict": "ok", "en": ["Does the teacher usually ask you?"]}
+{"id": "8s:7eab010", "verdict": "ok", "en": ["There is a crisis at many hospitals.", "There is a crisis in many hospitals."]}
+{"id": "ct:f01433da-f081006f", "verdict": "ok", "en": ["I do not understand the word!"]}
+{"id": "r1:4e0d88d9e-4e0a9f197", "verdict": "ok", "en": ["You are the one who comes from the city, aren't you?", "It is you who comes from the city, right?", "You are the one who comes from the town, aren't you?"]}
+{"id": "ct:f0857e17-f05cdff1", "verdict": "ok", "en": ["Is there any special Swedish food?"]}
+{"id": "r1:56c720b32-56c75fb57", "verdict": "reject", "reason": "needs context: odd on its own"}
+{"id": "ct:fa2f411f-faac58f6", "verdict": "ok", "en": ["I know a man who cannot swim."]}
+{"id": "ct:1a40f7f7-1af86db6", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:8d9de1c5b-8d9a178b1", "verdict": "ok", "en": ["They are already finished.", "They are already done.", "They are already ready."]}
+{"id": "ct:f069232c-f090a8b1", "verdict": "reject", "reason": "needs context: ambiguous, 'hon' may be the clock or a girl"}
+{"id": "r1:8da255518-8dadba4a3", "verdict": "ok", "en": ["I am disturbing you, after all!", "I am disturbing you, you know!"]}
+{"id": "r1:4e0125cc8-4e028eaed", "verdict": "reject", "reason": "needs context: unclear what is being left"}
+{"id": "ct:d086a3e-d00ec3b", "verdict": "ok", "en": ["Daniel gets up.", "Daniel is getting up."]}
+{"id": "ct:d0be311-d09cc65", "verdict": "ok", "en": ["Åsa is watching a funny film.", "Åsa watches a funny film.", "Åsa is watching a funny movie.", "Åsa is watching a fun film."]}
+{"id": "r1:a599437af-a599f635c", "verdict": "ok", "en": ["New York is only stone.", "New York is just stone."]}
+{"id": "ct:d08b320-d00d313", "verdict": "ok", "en": ["He studies at the university.", "He is studying at the university.", "He studies at university."]}
+{"id": "ct:a436047-a4495b7", "verdict": "reject", "reason": "not something to imitate: awkward coursebook sentence about a study technique"}
+{"id": "r1:de0ef2a0f-de00813f0", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "ct:fa4de3cc-fa0951f4", "verdict": "ok", "en": ["What is the name of the hotel that she works at?", "What is the hotel that she works at called?"]}
+{"id": "r1:d27dd0720-d27fdd449", "verdict": "ok", "en": ["She is at the library.", "She is in the library."]}
+{"id": "r1:8e8f1426a-8e87b19d7", "verdict": "ok", "en": ["It does not have to be this church.", "It does not need to be this church."]}
+{"id": "lb:b194259c6-b12b37bf6", "verdict": "ok", "en": ["This is an accident, after all.", "This is an accident, you know."]}
+{"id": "ct:a21984e-a25232d", "verdict": "ok", "en": ["Who can I ask?", "Whom can I ask?"]}
+{"id": "8s:03c4bbf", "verdict": "ok", "en": ["A new book can help us get through a crisis.", "A new book can help us to cope with a crisis.", "A new book can help us handle a crisis."]}
+{"id": "r1:a0e390421-a0e6f5403", "verdict": "ok", "en": ["Nobody may disturb me.", "No one may disturb me.", "Nobody is allowed to disturb me."]}
+{"id": "r1:7dc4159dd-7dc4dac98", "verdict": "reject", "reason": "idiom beyond the unit: 'innan vi vet ordet av'"}
+{"id": "r1:749799ddc-74949cfe7", "verdict": "ok", "en": ["He walks away from her.", "He leaves her.", "He goes away from her."]}
+{"id": "r1:7e42ce7a3-7e4c8f40a", "verdict": "ok", "en": ["I am going to get up.", "I will get up."]}
+{"id": "ct:a4d7435-a4429ff", "verdict": "ok", "en": ["Oskar knows a lot of funny stories about Bellman.", "Oskar knows lots of funny stories about Bellman."]}
+{"id": "r1:4e031dbae-4e0de4977", "verdict": "ok", "en": ["Now he is fat, of course."]}
+{"id": "ct:f023858a-f02a727e", "verdict": "ok", "en": ["Is this seat free?", "Is this place free?", "Is this seat available?"]}
+{"id": "r1:3538be7ac-353272185", "verdict": "ok", "en": ["Is that cinema good?", "Is that movie theater good?"]}
+{"id": "lb:3241e5750-32a5ae620", "verdict": "reject", "reason": "needs context: 'in this way' refers to earlier text"}
+{"id": "r1:03598fdb3-035ab2433", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "8s:886ec7a", "verdict": "ok", "en": ["This picture is from Stockholm.", "This image is from Stockholm."]}
+{"id": "ct:29fa6be-29b1003", "verdict": "ok", "en": ["How can this happen?"]}
+{"id": "ct:2c2cbf89-2cd2c21b", "verdict": "ok", "en": ["I like this one.", "This one I like."]}
+{"id": "r1:4b7b45b25-4b7369c52", "verdict": "reject", "reason": "not something to imitate: colloquial dislocated word order"}
+{"id": "r1:502676913-5026f4447", "verdict": "reject", "reason": "idiom with modal particle 'väl'; needs context"}
+{"id": "r1:d024ecf4-d02b9d6a", "verdict": "ok", "en": ["This is no place for children.", "This is not a place for children."]}
+{"id": "8s:3e5f191", "verdict": "reject", "reason": "headline-like: sentence built around a book title"}
+{"id": "r1:353b9e3e9-3536d1f6a", "verdict": "reject", "reason": "specific organisation a learner cannot place (FFP); needs context"}
+{"id": "ct:f007d6c7-f0914574", "verdict": "ok", "en": ["This is Pernilla."]}
+{"id": "r1:dd0e75fc2-dd08d33c1", "verdict": "reject", "reason": "needs context: unclear which picture"}
+{"id": "8s:8530747", "verdict": "ok", "en": ["The rain may continue this week too.", "The rain can continue this week as well.", "The rain may continue this week as well."]}
+{"id": "r1:4e0288f0b-4e045a0a0", "verdict": "reject", "reason": "not something to imitate: colloquial tag construction; future with 'kommer att'"}
+{"id": "ct:f0e6eb23-f0ea90b8", "verdict": "ok", "en": ["We know this.", "This we know."]}
+{"id": "r1:00eb28b6-00e6735e", "verdict": "reject", "reason": "needs context: ambiguous"}
+{"id": "r1:01de50485-01d9735d3", "verdict": "reject", "reason": "needs context: literary and ambiguous"}
+{"id": "ct:1a100745-1a87ddd7", "verdict": "ok", "en": ["I do not understand this."]}
+{"id": "r1:07734152e-077469ef7", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:f02e077d-f06f99dc", "verdict": "ok", "en": ["We have flowers."]}
+{"id": "r1:4fe2801dd-4fe4e38e8", "verdict": "ok", "en": ["A woman is not a flower.", "A woman is no flower."]}
+{"id": "ct:fa86ee82-fa208c64", "verdict": "ok", "en": ["Linda comes home from the university.", "Linda is coming home from the university."]}
+{"id": "r1:4fe7c5a51-4fe20ebcb", "verdict": "ok", "en": ["Yes, there are many stories."]}
+{"id": "r1:83981600e-839a19b4e", "verdict": "reject", "reason": "needs context: ambiguous 'historier'"}
+{"id": "r1:acba97069-acb7cecc8", "verdict": "reject", "reason": "fragment with colloquial spelling: såna"}
+{"id": "ct:2cee906e-2c9efc6a", "verdict": "ok", "en": ["What do you know about Swedish history?"]}
+{"id": "r1:d0257a6d-d02ec11a", "verdict": "reject", "reason": "not something to imitate: poetic inverted word order"}
+{"id": "r1:d02aafe5-d0287062", "verdict": "ok", "en": ["The priest also talks about the world.", "The priest talks about the world too.", "The priest also speaks about the world."]}
+{"id": "ct:fa83548a-fa3c0ca9", "verdict": "ok", "en": ["What is he going to do at the library?", "What will he do at the library?"]}
+{"id": "ct:fafbc60a-fa54e88f", "verdict": "ok", "en": ["I am going to meet her outside the library.", "I will meet her outside the library."]}
+{"id": "lb:2ad2a45c-2a8e1e90", "verdict": "ok", "en": ["Mom looks at the stone and then she looks at Inez.", "Mum looks at the stone and then she looks at Inez.", "Mother looks at the stone and then she looks at Inez."]}
+{"id": "r1:e1c56c68a-e1c60840f", "verdict": "ok", "en": ["I do not know the whole story."]}
+{"id": "ct:d02e05c-d02d1d0", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:2ceaf0ab-2cc6759c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:0f98a4f07-0f9230c56", "verdict": "reject", "reason": "idiom beyond the unit: 'ur världen'"}
+{"id": "r1:139400f10-1396f147a", "verdict": "reject", "reason": "needs context: dislocated question about an unknown street"}
+{"id": "ct:4c65d8ac-4cd6fb01", "verdict": "ok", "en": ["What do you usually do when you are going to write a text?", "How do you usually go about it when you are going to write a text?"]}
+{"id": "r1:2df04d9d5-2df73cb1d", "verdict": "ok", "en": ["I know the text, but nothing happens.", "I know the text, but nothing is happening."]}
+{"id": "r1:9a7f84d13-9a747c75a", "verdict": "ok", "en": ["Here you have money for the subway.", "Here is money for the subway.", "Here is money for the underground."]}
+{"id": "r1:a0e8f2991-a0e7f0104", "verdict": "ok", "en": ["There are only boys on the street.", "There are only boys in the street."]}
+{"id": "r1:bb95e6e58-bb9614aa3", "verdict": "ok", "en": ["Are you finished with the university now?", "Are you done with university now?", "Are you finished with university now?"]}

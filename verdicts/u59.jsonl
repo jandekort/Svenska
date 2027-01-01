@@ -232,3 +232,153 @@
 {"id": "8s:16e73fb", "verdict": "reject", "reason": "specific political party; non-standard spelling (Europeiska Unionen with capital U)"}
 {"id": "8s:16fd54e", "verdict": "reject", "reason": "specific news event (Brexit), dated"}
 {"id": "lb:b1dfb62c4-b14c280a7", "verdict": "ok", "en": ["I promise, I plead.", "I promise, I beg."]}
+{"id": "r1:839fb4c0c-839cdf506", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2ceb79b3-2c44a03a", "verdict": "ok", "en": ["Mostly people from our neighbouring countries and Germany come to Sweden.", "Mostly people from our neighboring countries and Germany come to Sweden."]}
+{"id": "ct:2cbfbbd7-2c9578bb", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:7c36fbd2-7c347610", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "ct:2c1c5540-2cfd2ec4", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:61f008794-61f33d204", "verdict": "ok", "en": ["Their love was a mistake."]}
+{"id": "r1:139561126-1392d157a", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c279d67-4c1282b2", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c7871da-2c3df111", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:d27f59ad9-d27ed2d78", "verdict": "ok", "en": ["He has had a couple of injections.", "He has had a couple of shots.", "He has got a couple of injections."]}
+{"id": "lb:8a2b95eae-8a333d4e8", "verdict": "ok", "en": ["Old people can get very ill from the flu.", "Old people can become very sick from the flu."]}
+{"id": "r1:cb406d88b-cb46f779b", "verdict": "ok", "en": ["They are going to spread the rumour.", "They will spread the rumour.", "They are going to spread the rumor."]}
+{"id": "ct:2c877338-2c5b7837", "verdict": "ok", "en": ["They prepare very carefully for the wedding.", "They are preparing very carefully for the wedding."]}
+{"id": "ct:2c8cfd50-2c4b7643", "verdict": "ok", "en": ["Yesterday I caught an enormous fish.", "Yesterday I pulled up an enormous fish.", "Yesterday I landed an enormous fish."]}
+{"id": "ct:9d8d1234-9d8ce075", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d974877-9dea9cd0", "verdict": "ok", "en": ["I wave back and go in.", "I am waving back and going in."]}
+{"id": "8s:f917cb4", "verdict": "ok", "en": ["North Korea is an enemy of the neighbouring country South Korea.", "North Korea is an enemy of its neighbouring country South Korea.", "North Korea is an enemy of the neighboring country South Korea."]}
+{"id": "r1:01debbf1e-01d8fc726", "verdict": "reject", "reason": "dated language"}
+{"id": "8s:9689dd9", "verdict": "ok", "en": ["The people have voted for the winner.", "The people have chosen the winner by vote."]}
+{"id": "ct:2991a9c-29fea64", "verdict": "ok", "en": ["Where is the line between advertising and information?", "Where does the line go between advertising and information?"]}
+{"id": "ct:4c1dafc6-4cae30c4", "verdict": "ok", "en": ["The whole thing was a big mistake.", "It was all a big mistake."]}
+{"id": "r1:29ebd8eae-29e4de08d", "verdict": "ok", "en": ["Did she have a reason for it?", "Did she have a reason for that?"]}
+{"id": "ct:2c3f3176-2c2a1867", "verdict": "ok", "en": ["I am a librarian."]}
+{"id": "r1:d27b885e8-d27907b9e", "verdict": "ok", "en": ["He walks a couple of metres from Betty.", "He is walking a couple of metres from Betty.", "He walks a couple of meters from Betty."]}
+{"id": "ct:2ccdd4dd-2c2c573b", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:0773b26ff-077f9474f", "verdict": "reject", "reason": "dated language"}
+{"id": "ct:2ca22074-2c0c0e77", "verdict": "ok", "en": ["He has probably prepared carefully.", "He has probably prepared himself carefully."]}
+{"id": "8s:4705765", "verdict": "ok", "en": ["The people went by bus to a religious festival.", "The people took the bus to a religious festival.", "The people went by bus to a religious celebration."]}
+{"id": "8s:db1ce46", "verdict": "ok", "en": ["Hate on the internet is common.", "Hatred on the internet is common."]}
+{"id": "r1:a09cab0a7-a09f9092b", "verdict": "ok", "en": ["I had an enormously hard time choosing.", "I found it enormously hard to choose.", "I found it enormously difficult to choose."]}
+{"id": "ct:2cd4f942-2cbff4d1", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:3750b9591-3755b6c0e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e9fed8fe-0e9c8c623", "verdict": "ok", "en": ["The women waved us off from the steps.", "The women waved us off from the stairs."]}
+{"id": "8s:47cfa8a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e9dfb51a-0e95d504a", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "8s:134938e", "verdict": "ok", "en": ["At Easter people eat even more eggs."]}
+{"id": "r1:749abd9bf-7494abf33", "verdict": "ok", "en": ["I had reached a person.", "I had got through to a person."]}
+{"id": "8s:f92a9f8", "verdict": "ok", "en": ["The Swedish people vote for the winner.", "The Swedish people choose the winner by vote.", "The Swedish people are voting for the winner."]}
+{"id": "ct:295bb6e-290c112", "verdict": "ok", "en": ["You cannot find the news for all the advertising.", "One cannot find the news for all the advertising.", "You cannot find the news for all the adverts."]}
+{"id": "ct:fa71e9cc-fa447569", "verdict": "ok", "en": ["Where is the employment office?", "Where is the job centre?", "Where is the employment service?"]}
+{"id": "r1:d27181897-d27769335", "verdict": "ok", "en": ["There he made one more mistake.", "There he made another mistake."]}
+{"id": "r1:672bb374a-67219323d", "verdict": "ok", "en": ["I have hated him for the wrong reason."]}
+{"id": "ct:4c0ab89c-4c82c1a3", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:a097974c5-a09ace8cc", "verdict": "ok", "en": ["Old Jonas handed the case over to me.", "Old Jonas left the case to me."]}
+{"id": "r1:ac58e3cf-ac5518d8", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "8s:0699a73", "verdict": "ok", "en": ["Almost four million people have had two injections.", "Almost four million people have had two shots.", "Nearly four million people have got two injections."]}
+{"id": "8s:46a9a9c", "verdict": "ok", "en": ["Many people are now buying medicine for the flu.", "Many people now buy medicine for the flu.", "Many people are now buying medicine against the flu."]}
+{"id": "8s:4783771", "verdict": "ok", "en": ["Worry is spreading among the immigrants.", "Anxiety is spreading among the immigrants."]}
+{"id": "ct:2c028c10-2cae6a8b", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:7b10b27", "verdict": "ok", "en": ["The Taliban are still carrying out attacks on people.", "The Taliban still carry out attacks on people."]}
+{"id": "8s:72da6f4", "verdict": "ok", "en": ["The Taliban are a religious group."]}
+{"id": "8s:db6b3f9", "verdict": "ok", "en": ["Hate on the internet is common.", "It is common to see hate on the internet.", "Hatred on the internet is common."]}
+{"id": "r1:bb9a26709-bb9f50309", "verdict": "ok", "en": ["I have been lucky, enormously lucky.", "I have had luck, enormous luck."]}
+{"id": "lb:b1771e26b-b141959b9", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:375d4cddd-3755f2540", "verdict": "ok", "en": ["Dad waved at her to go.", "Dad waved to her to go.", "Dad waved at her to leave."]}
+{"id": "r1:1492d8b4d-14928a00e", "verdict": "ok", "en": ["He really felt sorry for her."]}
+{"id": "8s:727356e", "verdict": "ok", "en": ["Easter is a time when people usually shop a lot.", "Easter is a time when people usually buy a lot."]}
+{"id": "lb:8a33eeba4-8a0d982c1", "verdict": "ok", "en": ["They have a mobile phone so that you can reach them quickly.", "They have a cell phone so that you can reach them quickly."]}
+{"id": "8s:7e53f45", "verdict": "ok", "en": ["The people voted for the parliament, the regions and the municipalities.", "The people voted for the Riksdag, the regions and the municipalities."]}
+{"id": "8s:137ebc7", "verdict": "ok", "en": ["The employment office helps people who do not have a job.", "The employment service helps people who do not have a job.", "The job centre helps people who do not have a job."]}
+{"id": "8s:4cd7b4c", "verdict": "ok", "en": ["Boats sink and many people drown.", "Boats are sinking and many people are drowning."]}
+{"id": "r1:1394a5058-1397d32b0", "verdict": "ok", "en": ["How long does the case take?", "How long will the case take?"]}
+{"id": "ct:2c6b3d4e-2c8b19ff", "verdict": "ok", "en": ["He has several diseases.", "He has several illnesses."]}
+{"id": "lb:8abe0ba38-8ad83f7d8", "verdict": "ok", "en": ["The animal should have had injections against certain diseases.", "The animal must have had injections against certain diseases.", "The animal should have had shots against certain diseases."]}
+{"id": "ct:9d58d19c-9dddc1b8", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:4791fe9", "verdict": "ok", "en": ["Indonesia has big problems with violent religious groups.", "Indonesia has major problems with violent religious groups."]}
+{"id": "r1:0e9498d3a-0e90a533a", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "lb:b1d38c5fd-b1c8c701a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8e8a3685c-8e8d1ec3b", "verdict": "ok", "en": ["Do not bother waving.", "Do not bother to wave."]}
+{"id": "r1:375e21fd7-37576a378", "verdict": "ok", "en": ["He almost felt sorry for her."]}
+{"id": "8s:0ac031b", "verdict": "reject", "reason": "specific news event or name a learner cannot place"}
+{"id": "r1:e1c588f6a-e1ce8808b", "verdict": "reject", "reason": "specific news event or name a learner cannot place"}
+{"id": "8s:728287d", "verdict": "ok", "en": ["A group of municipalities can form a region."]}
+{"id": "ct:29919bc-295353e", "verdict": "ok", "en": ["What is good and bad advertising?"]}
+{"id": "8s:16250a2", "verdict": "ok", "en": ["The employment office is supposed to help people get jobs.", "The employment service should help people to get jobs.", "The job centre is supposed to help people get a job."]}
+{"id": "r1:2df9e9e8b-2df6ff60e", "verdict": "ok", "en": ["She must not make any mistakes here.", "She is not allowed to make any mistakes here."]}
+{"id": "r1:ac50b1ea-ac51ea3d", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:acb1bc374-acbee936c", "verdict": "ok", "en": ["Sometimes Elena heard afterwards that people had drowned.", "Sometimes Elena heard afterward that people had drowned."]}
+{"id": "r1:61f1d53e7-61faf856e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:01d303ba2-01d0e6472", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:035ae8296-035e43fde", "verdict": "ok", "en": ["It was the syringe's fault.", "It was the injection's fault."]}
+{"id": "8s:968c804", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4b75e0c2f-4b70b700e", "verdict": "ok", "en": ["We are just going to prepare an examination.", "We are only going to prepare an examination.", "We are just going to prepare an investigation."]}
+{"id": "8s:069d907", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c459f21", "verdict": "ok", "en": ["They force people to follow strict religious rules.", "They force people to follow harsh religious rules."]}
+{"id": "8s:bea2582", "verdict": "ok", "en": ["The referendum was supposed to have been next year.", "The referendum should have been next year."]}
+{"id": "8s:13b07ca", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "r1:ebc9da03c-ebcc37cc9", "verdict": "reject", "reason": "specific news event or name a learner cannot place"}
+{"id": "r1:c4de355f5-c4db8fa88", "verdict": "ok", "en": ["She did not get a beating.", "She was not beaten."]}
+{"id": "r1:83289840a-832c07b0a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:a41272e", "verdict": "ok", "en": ["About fifteen people got minor injuries.", "Around fifteen people received minor injuries.", "About fifteen people suffered minor injuries."]}
+{"id": "8s:f3e1dec", "verdict": "ok", "en": ["More than a thousand people have drowned.", "More than one thousand people have drowned."]}
+{"id": "8s:06fdc21", "verdict": "ok", "en": ["People thought that someone might have drowned.", "People thought that someone had perhaps drowned."]}
+{"id": "8s:0a319b0", "verdict": "ok", "en": ["People do not need to be worried about the disease.", "People do not need to be worried about the illness."]}
+{"id": "8s:3e51292", "verdict": "ok", "en": ["Two people got minor injuries.", "Two people received minor injuries.", "Two people suffered minor injuries."]}
+{"id": "8s:3e83f85", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3eb7609", "verdict": "ok", "en": ["Many of the boats sink and people drown.", "Many of the boats are sinking and people are drowning."]}
+{"id": "8s:4c988a8", "verdict": "ok", "en": ["The boats sink and people drown.", "The boats are sinking and people are drowning."]}
+{"id": "8s:72adb06", "verdict": "ok", "en": ["No person got any injuries.", "Nobody got any injuries.", "No one was injured."]}
+{"id": "8s:7b97dae", "verdict": "ok", "en": ["The risk is great that the person has drowned.", "There is a great risk that the person has drowned."]}
+{"id": "8s:7e0d857", "verdict": "ok", "en": ["Two people got serious injuries.", "Two people received serious injuries.", "Two people suffered serious injuries."]}
+{"id": "8s:7e7ca15", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8583151", "verdict": "ok", "en": ["No person got serious injuries.", "Nobody got serious injuries.", "No one received serious injuries."]}
+{"id": "8s:88f9d56", "verdict": "ok", "en": ["People with some mental illness live there.", "People with some kind of mental illness live there."]}
+{"id": "8s:96a0f73", "verdict": "ok", "en": ["Three people got small injuries.", "Three people got minor injuries.", "Three people received minor injuries."]}
+{"id": "8s:cc526b3", "verdict": "ok", "en": ["The two neighbouring countries have been enemies for a long time.", "The two neighboring countries have been enemies for a long time."]}
+{"id": "8s:f0f804e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f349cff", "verdict": "ok", "en": ["Now many people are angry about the advertisement.", "Now many people are angry about the advertising.", "Many people are now angry about the advert."]}
+{"id": "8s:f37e6bd", "verdict": "ok", "en": ["The employment office is supposed to help people find jobs.", "The employment service should help people to find jobs.", "The job centre is supposed to help people find a job."]}
+{"id": "8s:f3f443b", "verdict": "ok", "en": ["Many boats sink and thousands of people drown.", "Many boats are sinking and thousands of people are drowning."]}
+{"id": "8s:f99ea36", "verdict": "ok", "en": ["The Taliban want to stop people from voting."]}
+{"id": "8s:0337f4e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:130cf61", "verdict": "ok", "en": ["The employment office is supposed to help people who lack a job.", "The employment service should help people who do not have a job.", "The job centre is supposed to help people who lack a job."]}
+{"id": "8s:16835e4", "verdict": "ok", "en": ["About three thousand people a year get the disease.", "Around three thousand people per year get the disease.", "About three thousand people a year get the illness."]}
+{"id": "8s:47ecded", "verdict": "reject", "reason": "specific news event or name a learner cannot place"}
+{"id": "8s:4c07769", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "8s:4c43b2c", "verdict": "ok", "en": ["Unusually few people have drowned this summer."]}
+{"id": "8s:4cf856f", "verdict": "ok", "en": ["Five people have drowned."]}
+{"id": "8s:7b28885", "verdict": "ok", "en": ["It is the Swedish people who vote for the winner.", "It is the Swedish people who choose the winner by vote."]}
+{"id": "8s:7b50a5d", "verdict": "ok", "en": ["The employment office is supposed to help people get a new job.", "The employment service should help people to get a new job.", "The job centre is supposed to help people get a new job."]}
+{"id": "8s:7ba4de3", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "8s:8511e37", "verdict": "ok", "en": ["People from the company are now examining the damage to the factory.", "People from the company are now investigating the damage to the factory."]}
+{"id": "ct:2974eb1-297d28c", "verdict": "reject", "reason": "error or not Swedish to imitate"}
+{"id": "ct:f0d674c1-f0f83803", "verdict": "ok", "en": ["Where is one allowed to advertise alcohol?", "Where are you allowed to advertise alcohol?", "Where may one advertise alcohol?"]}
+{"id": "r1:42d4a400c-42d4acbfa", "verdict": "ok", "en": ["The war did not reach us that winter."]}
+{"id": "r1:45747c37-45721c62", "verdict": "ok", "en": ["I suddenly felt sorry for her.", "Suddenly I felt sorry for her."]}
+{"id": "r1:457f4175-4579e41e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa5ed21a-fa209295", "verdict": "ok", "en": ["I was going to talk to you about my illnesses.", "I thought I would talk to you about my illnesses.", "I was going to talk with you about my diseases."]}
+{"id": "lb:32ac6f145-3272f6ffe", "verdict": "reject", "reason": "specific news event or name a learner cannot place"}
+{"id": "r1:5e3d55350-5e3e3ac15", "verdict": "ok", "en": ["Suddenly he felt sorry for Dad.", "He suddenly felt sorry for Dad."]}
+{"id": "ct:2cf3cd21-2cede100", "verdict": "ok", "en": ["In any case, you must prepare the dog properly.", "Anyway, one has to prepare the dog properly.", "In any case, you have to prepare the dog properly."]}
+{"id": "r1:61f0a5436-61fe355ff", "verdict": "ok", "en": ["Aunt Olga was to be pitied.", "One felt sorry for Aunt Olga."]}
+{"id": "r1:69448fe91-6947f63d5", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7498d350c-749ae4fc0", "verdict": "ok", "en": ["I almost feel sorry for her."]}
+{"id": "r1:8d9d782dd-8d9b16baf", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "ct:fab9873b-fa1c9bd6", "verdict": "ok", "en": ["Lisa went to the employment office when she did not have a job.", "Lisa went to the employment service when she did not have any job.", "Lisa went to the job centre when she had no job."]}
+{"id": "r1:61ff78fe8-61f65390c", "verdict": "ok", "en": ["We only bet on winners.", "We bet only on winners.", "We only invest in winners."]}
+{"id": "r1:672bd0840-672c5e553", "verdict": "ok", "en": ["It had nothing to do with hate.", "It had nothing to do with hatred."]}
+{"id": "r1:d27e18708-d2779eeeb", "verdict": "ok", "en": ["I took the bus down to the employment office.", "I took the bus down to the job centre."]}
+{"id": "r1:8d94d5fa3-8d9d72179", "verdict": "ok", "en": ["It spreads so easily."]}
+{"id": "r1:c4d2746f6-c4da58d83", "verdict": "ok", "en": ["She baked for Easter.", "She was baking for Easter."]}
+{"id": "r1:d27dda0b4-d27820cbb", "verdict": "ok", "en": ["She has no reason to believe him."]}
+{"id": "r1:4e0fb5b0c-4e0a4cf78", "verdict": "ok", "en": ["Give him an injection.", "Give him a shot."]}
+{"id": "r1:d274cd066-d27c74209", "verdict": "ok", "en": ["Maybe he is getting the flu.", "Perhaps he is getting the flu.", "Maybe he is coming down with the flu."]}
+{"id": "r1:56cac134c-56cddafac", "verdict": "reject", "reason": "needs context: unclear 'dem' and 'nu'"}
+{"id": "ct:2c669e24-2c2e5664", "verdict": "ok", "en": ["That wolf had never learned to hunt.", "That wolf had never learnt to hunt."]}
+{"id": "r1:a0e064429-a0ec5965d", "verdict": "ok", "en": ["There are two meters between them.", "There are two metres between them.", "It is two meters between them."]}
+{"id": "r1:a0e67435e-a0eba5710", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
+{"id": "r1:a0eb1dc2c-a0e51c70c", "verdict": "ok", "en": ["It is about fifty meters long.", "It is about fifty metres long.", "It is approximately fifty meters long."]}
+{"id": "r1:b9dba56a8-b9d1d113a", "verdict": "ok", "en": ["So I had managed to reach him.", "I had thus managed to reach him.", "So I had succeeded in reaching him."]}

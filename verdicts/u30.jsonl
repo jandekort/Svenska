@@ -212,3 +212,134 @@
 {"id": "8s:16d44b6", "verdict": "ok", "en": ["He is an expert on medicine.", "He is an expert in medicine."]}
 {"id": "lb:8a300c14d-8a2cb3423", "verdict": "ok", "en": ["Swedish politicians were at the meeting.", "Swedish politicians took part in the meeting.", "Swedish politicians were present at the meeting."]}
 {"id": "8s:16fca9c", "verdict": "reject", "reason": "political campaigning"}
+{"id": "ct:a2a6eef-a2050c6", "verdict": "ok", "en": ["Bosse likes walks, but Gunilla does not like to walk.", "Bosse likes walks, but Gunilla does not like walking."]}
+{"id": "r1:2df746e2c-2dfc084be", "verdict": "ok", "en": ["This is art, Henry!"]}
+{"id": "ct:faca27ff-faefb4a7", "verdict": "ok", "en": ["Klara eats a banana.", "Klara is eating a banana."]}
+{"id": "ct:f0ba3c0c-f0a79ed4", "verdict": "ok", "en": ["The father becomes unhappy and starts to drink.", "The father becomes unhappy and starts drinking.", "The dad becomes unhappy and starts to drink."]}
+{"id": "r1:acb987b83-acb664310", "verdict": "ok", "en": ["He was very calm."]}
+{"id": "r1:ac591312-ac5ebfc5", "verdict": "reject", "reason": "needs context: unclear what 'färg' refers to"}
+{"id": "ct:a292e74-a2e2483", "verdict": "ok", "en": ["They are sitting and playing chess.", "They sit and play chess."]}
+{"id": "ct:f0afb220-f0184d55", "verdict": "ok", "en": ["Now he is working on a novel.", "Now he works on a novel."]}
+{"id": "ct:f052d2e9-f0953b0b", "verdict": "ok", "en": ["There is a red light up ahead.", "There is a red light ahead."]}
+{"id": "ct:f026b095-f0b469f7", "verdict": "reject", "reason": "exercise material: false statement for a true/false task"}
+{"id": "ct:29d43b3-2990576", "verdict": "ok", "en": ["What do you use your free time for?", "What do you use your spare time for?"]}
+{"id": "ct:f0831a6b-f05049ef", "verdict": "reject", "reason": "not to imitate: rhyme with doubled subject (Den som viskar han ljuger)"}
+{"id": "lb:b15ad2794-b1b76c320", "verdict": "reject", "reason": "colloquial spelling: dan"}
+{"id": "r1:ac5fe6a4-ac5d6fe1", "verdict": "reject", "reason": "dated language: synes"}
+{"id": "ct:d00a4b5-d03c540", "verdict": "ok", "en": ["Daniel's grandfather is a pensioner.", "Daniel's grandfather is retired.", "Daniel's paternal grandfather is a pensioner."]}
+{"id": "8s:13d3630", "verdict": "ok", "en": ["He becomes president next year.", "He will be president next year.", "He will become president next year."]}
+{"id": "8s:032f1af", "verdict": "ok", "en": ["They will vote next spring.", "They are going to vote next spring."]}
+{"id": "r1:7e44d16e0-7e49fd35f", "verdict": "ok", "en": ["The girl is fifteen years old.", "The girl is fifteen."]}
+{"id": "8s:db46d33", "verdict": "ok", "en": ["The proposal originally comes from the Centre Party.", "The proposal originally comes from the Center Party."]}
+{"id": "r1:c4ded148a-c4df57aae", "verdict": "ok", "en": ["Did she usually go for a walk at this time of day?", "Did she usually walk at this time of day?", "Did she use to go for a walk at this hour?"]}
+{"id": "ct:f08b7037-f02558d3", "verdict": "ok", "en": ["What a beautiful dress you have!", "What a beautiful dress you are wearing!"]}
+{"id": "ct:fa47dc1b-fa12ff28", "verdict": "ok", "en": ["We have to buy a few more bananas.", "We must buy a few more bananas.", "We have to buy some more bananas."]}
+{"id": "r1:bb9b90e01-bb95ddb3d", "verdict": "ok", "en": ["She was unhappy too, but not at the moment.", "She was also unhappy, but not at the moment."]}
+{"id": "r1:ebcf6d862-ebc01ef56", "verdict": "ok", "en": ["All hope was gone.", "All hope was lost."]}
+{"id": "ct:f04feb2c-f03e3e3f", "verdict": "ok", "en": ["What does Sweden's flag look like?", "What does the Swedish flag look like?", "What does the flag of Sweden look like?"]}
+{"id": "ct:a2fb059-a2e78a6", "verdict": "ok", "en": ["We are sitting and playing chess and listening to music.", "We sit and play chess and listen to music."]}
+{"id": "r1:4b279c9a9-4b26dd074", "verdict": "reject", "reason": "needs context: obscure without the novel"}
+{"id": "lb:10e0f209-106a4ece", "verdict": "ok", "en": ["There was an hour left before we arrived.", "There was one hour left before we arrived.", "There was an hour left before we were there."]}
+{"id": "r1:5193632a-519ed6fb", "verdict": "ok", "en": ["It was a bit into the autumn of the same year.", "It was a bit into the fall of the same year."]}
+{"id": "ct:f0cf6ae8-f075e176", "verdict": "ok", "en": ["How many immigrants are there?"]}
+{"id": "ct:1a9ba6e4-1ac308f6", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:f0e2167f-f0c50ec0", "verdict": "ok", "en": ["The TV is opposite the sofa.", "The TV stands opposite the sofa.", "The television is opposite the sofa."]}
+{"id": "r1:01db3e87c-01de6aa40", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:d09525b-d0b4165", "verdict": "ok", "en": ["They are both pensioners.", "They are both retired."]}
+{"id": "ct:f0ac0365-f0098069", "verdict": "ok", "en": ["Sweden has no president.", "Sweden does not have a president."]}
+{"id": "8s:06606c7", "verdict": "ok", "en": ["The Riksdag will vote on Monday.", "The Riksdag is going to vote on Monday.", "Parliament will vote on Monday."]}
+{"id": "r1:2dfb08e3b-2df20056f", "verdict": "ok", "en": ["Fifteen minutes passed.", "Fifteen minutes went by."]}
+{"id": "8s:0398297", "verdict": "ok", "en": ["On Thursday the Centre Party will choose a new leader.", "On Thursday the Centre Party is going to choose a new leader.", "On Thursday the Center Party will elect a new leader."]}
+{"id": "ct:fa56c3d9-fa90c1ec", "verdict": "ok", "en": ["Who walked with Lisa in the street?", "Who walked with Lisa on the street?"]}
+{"id": "ct:d08c904-d0b0fa8", "verdict": "reject", "reason": "error: missing comma before the name"}
+{"id": "r1:672aa00fc-67223bb9e", "verdict": "ok", "en": ["Armand made a fire.", "Armand lit a fire."]}
+{"id": "ct:fa6e2929-fa2fbaa9", "verdict": "ok", "en": ["Do you not have any other bananas?"]}
+{"id": "r1:0e9f84a81-0e957eef0", "verdict": "ok", "en": ["He looked unhappy."]}
+{"id": "r1:67294aa53-6721847a5", "verdict": "ok", "en": ["His voice was completely calm.", "His voice was entirely calm."]}
+{"id": "r1:139008ae9-139c9486a", "verdict": "ok", "en": ["What do colours matter?", "What do colors matter?", "What difference do colours make?"]}
+{"id": "lb:b1812f292-b1c97eaab", "verdict": "ok", "en": ["In just a few seconds he has reached me.", "In only a few seconds he has reached me.", "In just a few seconds he is with me."]}
+{"id": "ct:9d1ae57b-9de13b43", "verdict": "reject", "reason": "exercise material: question about an unseen word"}
+{"id": "8s:851a03e", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "lb:b11705eb7-b1aa13c69", "verdict": "ok", "en": ["It feels as if time stands still here.", "It feels as if time is standing still here.", "It feels as though time stands still here."]}
+{"id": "ct:f04b401d-f0435f0c", "verdict": "ok", "en": ["By the way, I am a pensioner.", "By the way, I am retired."]}
+{"id": "ct:4c4a72b2-4c32af03", "verdict": "ok", "en": ["Are you allowed to fish everywhere?", "Is one allowed to fish everywhere?", "May you fish everywhere?"]}
+{"id": "8s:0a2e8a7", "verdict": "ok", "en": ["Different schools vote on different days."]}
+{"id": "8s:3e6054e", "verdict": "reject", "reason": "specific person and news event"}
+{"id": "ct:fad57116-fac6033a", "verdict": "ok", "en": ["We wonder who walked with Lisa in the street.", "We wonder who walked with Lisa on the street."]}
+{"id": "r1:29e835698-29e7f76e4", "verdict": "ok", "en": ["You only become unhappy.", "You just become unhappy.", "One only becomes unhappy."]}
+{"id": "r1:4fe93298c-4fe13349b", "verdict": "ok", "en": ["He was not exactly calmness itself.", "He was not exactly calm itself."]}
+{"id": "r1:07709e03b-0776d5eb7", "verdict": "ok", "en": ["Is there really any hope?"]}
+{"id": "r1:5e3891c77-5e3fd1abc", "verdict": "ok", "en": ["He looked up at the flag."]}
+{"id": "r1:139e1a086-139b7f1a6", "verdict": "ok", "en": ["Red is also the colour of love.", "Red is also the color of love."]}
+{"id": "r1:4e0114820-4e0eae0ae", "verdict": "ok", "en": ["The sun was out.", "The sun had come out."]}
+{"id": "lb:3255c6b42-3222f3dc8", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:fa6b975d-fa8c6dca", "verdict": "ok", "en": ["I do not use it.", "I am not using it."]}
+{"id": "r1:42d280752-42ddb0bd0", "verdict": "reject", "reason": "needs context: elliptical 'mitt'"}
+{"id": "ct:1a1922c0-1a76f4b1", "verdict": "ok", "en": ["I am a pensioner.", "I am retired."]}
+{"id": "8s:be7f563", "verdict": "ok", "en": ["On Wednesday the Riksdag voted no.", "On Wednesday parliament voted no."]}
+{"id": "lb:8a6e93c86-8aaa112f4", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8d91beb5e-8d97b681d", "verdict": "reject", "reason": "needs context: unclear what is fifteen"}
+{"id": "r1:7c3ea9cf-7c375ca4", "verdict": "ok", "en": ["We can walk.", "We can go for a walk."]}
+{"id": "r1:ddcaf75a1-ddcee1679", "verdict": "reject", "reason": "needs context: unclear 'det', idiom"}
+{"id": "r1:d02c98f8-d025d6af", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:457a4f5f-4575a931", "verdict": "ok", "en": ["Many people are unhappy."]}
+{"id": "r1:56c9446ab-56cb12a2e", "verdict": "ok", "en": ["He looked at his mother, pale but very calm."]}
+{"id": "r1:8d9b9b4de-8d9d36601", "verdict": "reject", "reason": "needs context: obscure without the novel"}
+{"id": "r1:8d966a115-8d997bdaa", "verdict": "ok", "en": ["In the morning I was there.", "In the morning I had arrived."]}
+{"id": "lb:8af3df6c4-8a6fd7c46", "verdict": "ok", "en": ["We want to help immigrants to get work.", "We want to help immigrants get work.", "We want to help immigrants to find work."]}
+{"id": "8s:167e003", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:0f97d4e03-0f9c2ff84", "verdict": "ok", "en": ["Now they are starting to whisper!", "Now they start to whisper!", "Now they are beginning to whisper!"]}
+{"id": "r1:4fe74560b-4fe26f411", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:1a2ecbfd-1a557633", "verdict": "ok", "en": ["She is a pensioner.", "She is retired."]}
+{"id": "r1:d27686492-d27c33d34", "verdict": "ok", "en": ["You get to see a picture of the former president.", "One gets to see a picture of the former president."]}
+{"id": "8s:cc32b18", "verdict": "ok", "en": ["Next week the Riksdag will vote.", "Next week the Riksdag is going to vote.", "Next week parliament will vote."]}
+{"id": "r1:707742888-707fff319", "verdict": "reject", "reason": "needs context: half of what"}
+{"id": "r1:4e07b6ba5-4e023eb20", "verdict": "ok", "en": ["She looked down at the fire."]}
+{"id": "8s:963f6f4", "verdict": "reject", "reason": "needs context: vague without the article"}
+{"id": "r1:5e39b0790-5e36ba78b", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "8s:9680db1", "verdict": "ok", "en": ["There is art in many places.", "Art can be found in many places.", "Art exists in many places."]}
+{"id": "r1:69454620c-694935e07", "verdict": "ok", "en": ["It caught fire."]}
+{"id": "8s:06775b3", "verdict": "ok", "en": ["The Riksdag voted on the proposal on Wednesday.", "Parliament voted on the proposal on Wednesday."]}
+{"id": "r1:a0e7b7979-a0e864b02", "verdict": "reject", "reason": "needs context: unclear 'det', idiom"}
+{"id": "r1:ac554e29-ac5af2a7", "verdict": "ok", "en": ["Time passes, time stands still.", "Time goes by, time stands still."]}
+{"id": "r1:ac5cbc4a-ac576ac6", "verdict": "reject", "reason": "needs context: unclear what 'färg' refers to"}
+{"id": "8s:13f1e59", "verdict": "ok", "en": ["She was hope, light and love."]}
+{"id": "r1:b9de70209-b9d70b5a5", "verdict": "ok", "en": ["The evening was quiet and still.", "The evening was silent and still.", "The evening was quiet and calm."]}
+{"id": "ct:2ca29597-2ce0a387", "verdict": "ok", "en": ["Which party did you vote for?", "What party did you vote for?"]}
+{"id": "ct:1a483d77-1abdc3e9", "verdict": "ok", "en": ["Brian wonders when they will be there.", "Brian wonders when they will arrive.", "Brian wonders when they are there."]}
+{"id": "8s:3e61742", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:2cff8eda-2cf58c0a", "verdict": "reject", "reason": "specific political event (EMU referendum) a learner cannot place"}
+{"id": "8s:3ed52f1", "verdict": "reject", "reason": "needs context: 'andra' refers to unseen text"}
+{"id": "ct:9d69bf8e-9dd8bccc", "verdict": "ok", "en": ["Which words do you want to use today?", "What words do you want to use today?"]}
+{"id": "8s:72a44c6", "verdict": "reject", "reason": "specific news event"}
+{"id": "ct:d01a12c-d0f406c", "verdict": "reject", "reason": "fragment: coursebook preface heading"}
+{"id": "r1:56c890229-56c6fb0ef", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7be717e", "verdict": "ok", "en": ["Of course art should be allowed to be free.", "Certainly art should be allowed to be free."]}
+{"id": "ct:f087ae80-f03adaba", "verdict": "ok", "en": ["That is why they vote yes.", "That is why they are voting yes."]}
+{"id": "8s:8555948", "verdict": "ok", "en": ["It can be music or art.", "It may be music or art."]}
+{"id": "r1:03575d9ae-0353eb904", "verdict": "reject", "reason": "needs context: obscure without the novel"}
+{"id": "r1:149d925ce-149323e8c", "verdict": "ok", "en": ["It must be about fifteen years ago.", "It must be around fifteen years ago."]}
+{"id": "8s:96de0f8", "verdict": "ok", "en": ["They had their countries' flags with them.", "They brought their countries' flags."]}
+{"id": "ct:1acc6acf-1a0ce088", "verdict": "ok", "en": ["Unfortunately, there were only pensioners on the course.", "Unfortunately, there were only pensioners in the course.", "Unfortunately, there were only retired people on the course."]}
+{"id": "r1:4b2acf353-4b29413cd", "verdict": "ok", "en": ["He was fifteen years and seven months old.", "He was fifteen years and seven months."]}
+{"id": "8s:be27c09", "verdict": "ok", "en": ["Many people voted early in the morning."]}
+{"id": "ct:326e74f-32cd714", "verdict": "reject", "reason": "exercise material: sentence about a word"}
+{"id": "r1:519614c9-519744dc", "verdict": "ok", "en": ["It was not hard to do it.", "It was not difficult to do that.", "It was no great feat to do it."]}
+{"id": "8s:c4f91e3", "verdict": "ok", "en": ["On Sunday the Swedish people will vote.", "On Sunday the Swedish people are going to vote."]}
+{"id": "ct:a2da406-a2a1aca", "verdict": "ok", "en": ["Five times three equals fifteen.", "Five times three is equal to fifteen.", "Five times three is fifteen."]}
+{"id": "r1:56c66349f-56caa590d", "verdict": "ok", "en": ["He was, after all, only fifteen years old.", "After all, he was only fifteen years old.", "He was, after all, only fifteen."]}
+{"id": "8s:cc130c3", "verdict": "ok", "en": ["Almost everyone uses it every day.", "Almost everybody uses it every day.", "Nearly everyone uses it every day."]}
+{"id": "ct:f0906563-f0f54277", "verdict": "reject", "reason": "error: missing space between the sentences"}
+{"id": "r1:5d9990801-5d9b70c07", "verdict": "reject", "reason": "needs context: figurative 'tog eld' about a person"}
+{"id": "8s:db08d47", "verdict": "ok", "en": ["They will vote this week.", "They are going to vote this week."]}
+{"id": "ct:4c69ef34-4cfe1d4c", "verdict": "reject", "reason": "fragment: heading, no finite main clause"}
+{"id": "r1:5e372d492-5e3f2c83b", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "lb:b1f286b27-b16a4b2d8", "verdict": "ok", "en": ["No one can be seen.", "Nobody can be seen.", "No one is in sight."]}
+{"id": "r1:5e3ac7eca-5e30f0813", "verdict": "reject", "reason": "needs context: obscure without the novel"}
+{"id": "lb:104edf7b-10dfce1a", "verdict": "ok", "en": ["Maja and Jenny cannot be seen.", "Maja and Jenny are nowhere to be seen."]}
+{"id": "8s:dbb2bd7", "verdict": "ok", "en": ["On Tuesday evening they will vote.", "On Tuesday evening they are going to vote.", "On Tuesday night they will vote."]}
+{"id": "ct:2cf0355f-2c103dcf", "verdict": "ok", "en": ["Sometimes you can use other words that mean the same thing.", "Sometimes one can use other words that mean the same thing."]}
+{"id": "r1:672212a37-6728d3fca", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "lb:10636f5f-1017fb4a", "verdict": "ok", "en": ["It shows.", "It is visible.", "You can see it."]}
+{"id": "8s:f91d739", "verdict": "ok", "en": ["On Wednesday the Riksdag voted on the proposal.", "On Wednesday parliament voted on the proposal."]}
+{"id": "ct:a4f01a7-a40149b", "verdict": "ok", "en": ["Grandma thinks that young people use their money for the wrong things.", "Grandmother thinks that young people use their money for the wrong things.", "Grandma thinks that young people spend their money on the wrong things."]}

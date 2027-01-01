@@ -201,3 +201,136 @@
 {"id": "lb:10ee79b8-106045af", "verdict": "ok", "en": ["Yes, I think so.", "Yes, I believe so."]}
 {"id": "8s:0a998af", "verdict": "ok", "en": ["Not everyone likes that.", "Not everyone likes it.", "Not everybody likes that.", "Not everybody likes it."]}
 {"id": "lb:10f70320-101d01b2", "verdict": "ok", "en": ["They are talking about Raja.", "They talk about Raja."]}
+{"id": "lb:8a1683d14-8a32f147e", "verdict": "ok", "en": ["You do not have much time to say what you want."]}
+{"id": "r1:3538d8215-353864955", "verdict": "ok", "en": ["No, I am going.", "No, I am leaving.", "No, I go."]}
+{"id": "r1:4b7a3b5c9-4b7b79312", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:1a4db434-1a401361", "verdict": "ok", "en": ["What language do they speak?", "What languages do they speak?"]}
+{"id": "ct:1a2cb15d-1ac663a5", "verdict": "ok", "en": ["I feel good!", "I am fine!", "I am well!"]}
+{"id": "r1:56cf39bd8-56c73805f", "verdict": "ok", "en": ["It is high time, I suppose.", "I suppose it is high time.", "It is probably high time."]}
+{"id": "ct:a2f57d7-a21c593", "verdict": "ok", "en": ["They like each other.", "They like one another."]}
+{"id": "ct:f09db707-f00da5bd", "verdict": "ok", "en": ["I fish sometimes.", "I sometimes fish.", "Sometimes I fish."]}
+{"id": "8s:85d6a29", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:4b766a441-4b7e5beeb", "verdict": "ok", "en": ["I often think about that time.", "I often think of that time."]}
+{"id": "ct:2c5a8d63-2cc41676", "verdict": "ok", "en": ["What is it about?"]}
+{"id": "r1:7490e98bb-749751566", "verdict": "ok", "en": ["It is Saturday."]}
+{"id": "r1:bb9e9cef4-bb9792363", "verdict": "ok", "en": ["We do not have much time left, Kati."]}
+{"id": "ct:1a0a2fd1-1afe80ff", "verdict": "ok", "en": ["She comes from Spain.", "She is from Spain."]}
+{"id": "ct:f0def924-f04fe445", "verdict": "ok", "en": ["What language do you speak?", "What languages do you speak?"]}
+{"id": "r1:00e6552d-00e4c841", "verdict": "ok", "en": ["They are happy.", "They are glad."]}
+{"id": "r1:4e0c5eb5f-4e0fa71df", "verdict": "reject", "reason": "ambiguous 'väl' (well / I suppose); not clear on its own"}
+{"id": "r1:ac5489f4-ac54f51f", "verdict": "ok", "en": ["Then he leaves.", "Then he goes.", "Then he walks."]}
+{"id": "ct:f0ff5e55-f081739b", "verdict": "ok", "en": ["Sweden is a part of Europe.", "Sweden is part of Europe."]}
+{"id": "ct:f0589aef-f02fa9e0", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:f0e2fead-f00214ab", "verdict": "ok", "en": ["What do you often do?", "What do you do often?"]}
+{"id": "ct:a435a53-a49d3d2", "verdict": "ok", "en": ["What are they about?"]}
+{"id": "8s:887e02e", "verdict": "ok", "en": ["There is not much time left to do anything.", "There is not much time left to do something."]}
+{"id": "ct:1aeabd6c-1a6d0bf8", "verdict": "ok", "en": ["Do you not understand?"]}
+{"id": "r1:5e39af5cf-5e3eafe8f", "verdict": "reject", "reason": "colloquial spelling: säjer"}
+{"id": "ct:1a0a6faa-1a4e89bb", "verdict": "ok", "en": ["Do you come from Italy?", "Are you from Italy?"]}
+{"id": "ct:a2f56f5-a241190", "verdict": "ok", "en": ["He talks a lot.", "He is talking a lot.", "He talks much."]}
+{"id": "ct:a232f0b-a2e25ac", "verdict": "ok", "en": ["What language do you speak, then?", "What languages do you speak, then?"]}
+{"id": "r1:01d7580f9-01dc5e7b2", "verdict": "ok", "en": ["We are alone.", "We are lonely."]}
+{"id": "ct:4cb68e2f-4c781d04", "verdict": "ok", "en": ["Surely you understand that!", "You understand that, surely!", "Surely you get that!"]}
+{"id": "ct:f0ce23f1-f0fe137d", "verdict": "ok", "en": ["We help each other.", "We are helping each other.", "We help one another."]}
+{"id": "ct:1a31102f-1a523472", "verdict": "ok", "en": ["I go to the cinema sometimes.", "I sometimes go to the cinema.", "I go to the movies sometimes."]}
+{"id": "8s:96cbd62", "verdict": "reject", "reason": "needs context: news statement, unclear who"}
+{"id": "ct:f0291bc7-f046fa3e", "verdict": "ok", "en": ["How often do you take a taxi?", "How often do you go by taxi?"]}
+{"id": "lb:3281e8263-323d851e2", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:1afc8675-1a4113f2", "verdict": "ok", "en": ["What do you understand?"]}
+{"id": "ct:1a461ff3-1a5508f6", "verdict": "ok", "en": ["I come from Italy.", "I am from Italy."]}
+{"id": "ct:a2aa8e0-a2cec46", "verdict": "ok", "en": ["He does not speak.", "He is not speaking.", "He does not talk."]}
+{"id": "r1:4fe00b8e0-4fe5eb183", "verdict": "ok", "en": ["Ulla is never at home nowadays.", "Ulla is never home these days."]}
+{"id": "ct:a27469d-a208b02", "verdict": "ok", "en": ["Does Bosse know Linda?"]}
+{"id": "r1:4e0188ef5-4e0f86a22", "verdict": "reject", "reason": "needs context: unclear who and after what"}
+{"id": "r1:74937ab4f-7493a10f8", "verdict": "ok", "en": ["It is lonely."]}
+{"id": "r1:0e942df40-0e9cbf0b5", "verdict": "ok", "en": ["That is good, isn't it?", "It is good, isn't it?", "Surely that is good?"]}
+{"id": "r1:9a709f0e1-9a72c305f", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:1a617d3d-1a54f9f4", "verdict": "ok", "en": ["Sometimes I go to the cinema.", "Sometimes I go to the movies."]}
+{"id": "ct:fa64fe51-fa49d667", "verdict": "ok", "en": ["It is nice.", "It is fine.", "It is pretty."]}
+{"id": "8s:cc79131", "verdict": "ok", "en": ["Some are lonely.", "Some are alone.", "Some people are lonely."]}
+{"id": "r1:4e06f95d1-4e09e64af", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:f0792922-f043eee4", "verdict": "ok", "en": ["Do you often go to the theatre?", "Do you go to the theatre often?", "Do you often go to the theater?"]}
+{"id": "ct:a2b4484-a262744", "verdict": "ok", "en": ["He smokes a lot.", "He smokes much."]}
+{"id": "ct:a21bbf5-a2999a2", "verdict": "ok", "en": ["Can you understand?"]}
+{"id": "ct:d02e80e-d0db9a9", "verdict": "ok", "en": ["I am from Sweden."]}
+{"id": "ct:d04061b-d0676a4", "verdict": "reject", "reason": "needs context: incomplete question without 'för språk'"}
+{"id": "ct:1af54257-1aea0e76", "verdict": "ok", "en": ["Can you say it again?", "Can you say that again?"]}
+{"id": "r1:e1ca9753a-e1cb0b65a", "verdict": "ok", "en": ["You never know.", "One never knows."]}
+{"id": "ct:a2d8682-a2b421e", "verdict": "ok", "en": ["Klara knows Bosse."]}
+{"id": "ct:f08c42bd-f07245c0", "verdict": "ok", "en": ["I am sad!", "I am sorry!"]}
+{"id": "r1:0e950a454-0e9ab6fb2", "verdict": "ok", "en": ["You understand that, don't you?", "Surely you understand that?"]}
+{"id": "ct:fadd804b-fab0aa91", "verdict": "ok", "en": ["They are standing next to each other.", "They stand next to each other.", "They are standing beside each other."]}
+{"id": "ct:a22787e-a27c80a", "verdict": "reject", "reason": "colloquial doubling (det ... det); not something to imitate"}
+{"id": "r1:4e02874eb-4e0980e8c", "verdict": "ok", "en": ["Sometimes I do not understand.", "Sometimes I do not get it."]}
+{"id": "r1:a099a4378-a09bf5189", "verdict": "ok", "en": ["I feel fine.", "I am fine."]}
+{"id": "8s:db36de4", "verdict": "ok", "en": ["Some are happy.", "Some people are happy.", "Some are glad."]}
+{"id": "ct:f0c89484-f02dfe1a", "verdict": "ok", "en": ["I often go to the cinema.", "I often go to the movies."]}
+{"id": "r1:7c34f96a-7c384ddf", "verdict": "ok", "en": ["We shop.", "We are shopping."]}
+{"id": "r1:0f9bc9145-0f9439f3f", "verdict": "ok", "en": ["How time passes!", "How time flies!"]}
+{"id": "r1:c4d486aa2-c4d8c29cc", "verdict": "ok", "en": ["Yes, time passes.", "Yes, time goes by.", "Yes, time flies."]}
+{"id": "r1:839e41bc7-83975d999", "verdict": "ok", "en": ["Time passes.", "Time goes by.", "Time is passing."]}
+{"id": "ct:1a87345a-1a845fdb", "verdict": "ok", "en": ["What are you going to do on the holiday?", "What will you do during the holidays?", "What are you going to do on vacation?"]}
+{"id": "ct:1a89cf62-1a9a970f", "verdict": "ok", "en": ["What time does the train to Malmö leave?", "What time does the train leave for Malmö?", "What time does the train go to Malmö?"]}
+{"id": "8s:7b26d19", "verdict": "ok", "en": ["What are we going to do on the holiday?", "What shall we do during the holidays?", "What are we going to do on vacation?"]}
+{"id": "r1:8d99d966d-8d9d89168", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "r1:de0b8137a-de05d7c87", "verdict": "reject", "reason": "needs context: 'ju också' refers to earlier talk"}
+{"id": "ct:4c3968c1-4c0f8f7c", "verdict": "ok", "en": ["When does the train leave?", "When does the train go?"]}
+{"id": "ct:a217881-a2b4879", "verdict": "ok", "en": ["Is the boat called Simba?", "Is the boat's name Simba?"]}
+{"id": "r1:ac53b1b1-ac5c2079", "verdict": "ok", "en": ["I am just trying to make the time pass.", "I am only trying to make the time pass.", "I am just trying to pass the time."]}
+{"id": "r1:0e965f1fe-0e9f99c9a", "verdict": "ok", "en": ["We need the place.", "We need the space.", "We need the seat."]}
+{"id": "r1:0e9b60671-0e933208c", "verdict": "ok", "en": ["I am taking the car.", "I take the car.", "I will take the car."]}
+{"id": "ct:a2f5d2b-a2d4ec4", "verdict": "ok", "en": ["The boat is called Tora.", "The boat's name is Tora."]}
+{"id": "r1:149997475-149ee13ed", "verdict": "ok", "en": ["We are taking the car.", "We take the car.", "We will take the car."]}
+{"id": "8s:0a10168", "verdict": "ok", "en": ["The taxi drives itself.", "The taxi drives by itself."]}
+{"id": "ct:f042e463-f0c459b2", "verdict": "ok", "en": ["When does the bus leave?", "When does the bus go?"]}
+{"id": "ct:f072efd8-f00876fc", "verdict": "ok", "en": ["When does the train come?", "When is the train coming?", "When does the train arrive?"]}
+{"id": "ct:f096e9c3-f09a6ac1", "verdict": "ok", "en": ["I find the way!", "I can find the way!", "I will find the way!"]}
+{"id": "r1:5d9591877-5d98ed55d", "verdict": "ok", "en": ["Are you taking the car?", "Do you take the car?", "Will you take the car?"]}
+{"id": "ct:fa42b25a-fad75026", "verdict": "ok", "en": ["When does the bus come?", "When is the bus coming?", "When does the bus arrive?"]}
+{"id": "r1:6cc06471-6cc1e6db", "verdict": "ok", "en": ["Now the car is coming.", "The car is coming now.", "Here comes the car."]}
+{"id": "ct:4c63c5bb-4c93cfb8", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:a259db4-a244261", "verdict": "ok", "en": ["The taxi is waiting.", "The taxi waits."]}
+{"id": "r1:ac58fa80-ac5f6018", "verdict": "ok", "en": ["The bus is not coming.", "The bus does not come."]}
+{"id": "r1:0f9516a3b-0f9adb63f", "verdict": "ok", "en": ["Where is he going?", "Where does he go?", "Where is he off to?"]}
+{"id": "ct:1a578cb9-1a604db7", "verdict": "ok", "en": ["Brian and Sara are taking the car.", "Brian and Sara take the car."]}
+{"id": "r1:4e0a3b312-4e0d454c8", "verdict": "ok", "en": ["Do we have to take the bus?", "Must we take the bus?"]}
+{"id": "r1:4e0cb7976-4e09192a6", "verdict": "ok", "en": ["The bus is on its way.", "The bus is on the way."]}
+{"id": "ct:9df64937-9d233712", "verdict": "reject", "reason": "exercise material: sentence about a word"}
+{"id": "ct:a229c23-a229609", "verdict": "ok", "en": ["Do you have time?"]}
+{"id": "lb:2afbe262-2ab314e2", "verdict": "reject", "reason": "needs context: unclear name 'Sistan'"}
+{"id": "ct:f026b073-f0198d48", "verdict": "ok", "en": ["Does he have time?"]}
+{"id": "ct:f054f265-f0994b46", "verdict": "ok", "en": ["He has time."]}
+{"id": "r1:d0246b5e-d028c7a9", "verdict": "ok", "en": ["Everything takes time."]}
+{"id": "ct:f0e30941-f001b21f", "verdict": "ok", "en": ["Do you have time?"]}
+{"id": "r1:d02cc153-d02a8c70", "verdict": "ok", "en": ["No one has time.", "Nobody has time."]}
+{"id": "ct:51791517-51cb38d2", "verdict": "ok", "en": ["I do not have time."]}
+{"id": "r1:139e0abef-1397e5e72", "verdict": "ok", "en": ["There is still time."]}
+{"id": "lb:32f91557f-3287efec3", "verdict": "ok", "en": ["He thinks that it will take time.", "He believes that it is going to take time.", "He thinks it will take time."]}
+{"id": "8s:f92975c", "verdict": "ok", "en": ["They do not have time."]}
+{"id": "ct:a206404-a2589d3", "verdict": "ok", "en": ["Are you coming on Saturday?", "Will you come on Saturday?"]}
+{"id": "r1:61f686be3-61ff525d4", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "ct:a269b25-a2bfb92", "verdict": "ok", "en": ["They are going on Saturday.", "They are leaving on Saturday.", "They leave on Saturday."]}
+{"id": "8s:85fb2f0", "verdict": "ok", "en": ["It will take time.", "It is going to take time."]}
+{"id": "ct:a235b8f-a200277", "verdict": "ok", "en": ["They intend to go on Saturday.", "They plan to go on Saturday.", "They are planning to leave on Saturday."]}
+{"id": "r1:9a74550a3-9a70ae9ec", "verdict": "ok", "en": ["She does not have time."]}
+{"id": "8s:88c4bf9", "verdict": "ok", "en": ["On Saturday Sweden meets France.", "Sweden meets France on Saturday.", "On Saturday Sweden plays France."]}
+{"id": "ct:a2750a9-a2ca3d2", "verdict": "reject", "reason": "colloquial: 'kommer' without 'att'; not something to imitate"}
+{"id": "r1:acb0c1cfc-acb4c5465", "verdict": "ok", "en": ["Shall we say Saturday?"]}
+{"id": "ct:a2edf37-a2da2e4", "verdict": "ok", "en": ["They are going to go on Saturday.", "They are going to leave on Saturday.", "They will go on Saturday."]}
+{"id": "r1:cb4130657-cb498d768", "verdict": "ok", "en": ["We have no time.", "We do not have any time."]}
+{"id": "8s:be11228", "verdict": "reject", "reason": "specific news event: Karjala Cup"}
+{"id": "r1:ec8a43a7b-ec8f7017f", "verdict": "reject", "reason": "dated/literary phrasing; doubtful to imitate"}
+{"id": "8s:4cf4fdc", "verdict": "ok", "en": ["He does not have time to come."]}
+{"id": "ct:a204886-a26e83d", "verdict": "ok", "en": ["Are Peter and Pia coming on Saturday?", "Will Peter and Pia come on Saturday?"]}
+{"id": "r1:5e395d59c-5e3ae98c3", "verdict": "ok", "en": ["Why do you not have time?"]}
+{"id": "8s:7e04e1f", "verdict": "ok", "en": ["Now it is time for Halloween.", "It is now time for Halloween."]}
+{"id": "ct:a205ff4-a222c59", "verdict": "ok", "en": ["They will go on Saturday.", "They are going to go on Saturday.", "They are going to leave on Saturday."]}
+{"id": "r1:7c3e7f38-7c323913", "verdict": "reject", "reason": "colloquial spelling: dom; fragment"}
+{"id": "8s:be71be6", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:c41980e", "verdict": "ok", "en": ["On Saturday it is the Stockholm Marathon.", "The Stockholm Marathon is on Saturday."]}
+{"id": "ct:fa3aad8d-fafce100", "verdict": "ok", "en": ["What are we going to do on Saturday?", "What shall we do on Saturday?", "What will we do on Saturday?"]}
+{"id": "8s:f0db17f", "verdict": "reject", "reason": "specific organisation a learner cannot place: KU"}
+{"id": "r1:4e032f65b-4e0d68413", "verdict": "reject", "reason": "fragment: needs the preceding sentence"}
+{"id": "8s:13aa753", "verdict": "ok", "en": ["Others say that they do not have time.", "Others say they do not have time."]}
+{"id": "r1:74977924c-749e9c379", "verdict": "ok", "en": ["Do you have time for that, then?", "Do you have time for it, then?"]}
+{"id": "8s:85b2e31", "verdict": "reject", "reason": "specific news event"}

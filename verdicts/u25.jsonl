@@ -209,3 +209,122 @@
 {"id": "lb:2a33bf06-2a49f33c", "verdict": "ok", "en": ["Now she notices that the backpack is heavy.", "Now she notices the backpack is heavy."]}
 {"id": "lb:2a4eeaee-2ad260d3", "verdict": "ok", "en": ["In the summer you can hardly see the house.", "In summer you can barely see the house.", "In the summer one can hardly see the house."]}
 {"id": "8s:7eb0c69", "verdict": "ok", "en": ["Everyone else voted yes.", "All the others voted yes."]}
+{"id": "r1:9a7bc89da-9a75dc9d7", "verdict": "ok", "en": ["I have no key.", "I do not have a key."]}
+{"id": "r1:b9dcfc67d-b9d988218", "verdict": "ok", "en": ["I pointed at the wall.", "I pointed to the wall."]}
+{"id": "ct:1a1482a7-1a8c7f5b", "verdict": "ok", "en": ["We have no shower.", "We do not have a shower."]}
+{"id": "ct:1a70c0dc-1ad47f39", "verdict": "ok", "en": ["The table is on the rug.", "The table stands on the rug.", "The table is on the carpet."]}
+{"id": "ct:1a2ee9b3-1a899b09", "verdict": "ok", "en": ["How often do you clean the bathroom?"]}
+{"id": "r1:7c306133-7c3e9cd6", "verdict": "ok", "en": ["I have no lamp.", "I do not have a lamp."]}
+{"id": "r1:c4db47650-c4d73b0c9", "verdict": "ok", "en": ["She took a cup of coffee.", "She had a cup of coffee."]}
+{"id": "r1:a090bc820-a09b3648a", "verdict": "ok", "en": ["Her voice was soft."]}
+{"id": "r1:acbe9f6f6-acbd8df43", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:135c908", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:7bce13c", "verdict": "ok", "en": ["The Left Party does not like a new proposal about rents."]}
+{"id": "ct:1a26ff83-1a13953c", "verdict": "reject", "reason": "exercise material"}
+{"id": "lb:8abca33e9-8a0920af2", "verdict": "ok", "en": ["Some papers are about how the police should be able to stop crimes.", "Certain papers are about how the police will be able to stop crime."]}
+{"id": "ct:9d7a2b8c-9d8c4446", "verdict": "ok", "en": ["He pretended to be ill.", "He pretended to be sick."]}
+{"id": "lb:8ae606db3-8a0520f2c", "verdict": "ok", "en": ["Kajsa gets many different kinds of books by different authors.", "Kajsa gets many different sorts of books by different authors."]}
+{"id": "ct:a482af3-a4e4c96", "verdict": "ok", "en": ["The book was very, very interesting."]}
+{"id": "ct:1aba829e-1a6552b8", "verdict": "ok", "en": ["Do you have a shower?", "Do you have any shower?"]}
+{"id": "ct:f06ec556-f0964bae", "verdict": "ok", "en": ["The rug is on the floor.", "The rug lies on the floor.", "The carpet is on the floor."]}
+{"id": "ct:fa348210-fa07f261", "verdict": "ok", "en": ["The bathroom is as big as the kitchen.", "The bathroom is as large as the kitchen."]}
+{"id": "ct:fa660f45-fad23b36", "verdict": "ok", "en": ["Can I have another cup?", "May I have another cup?", "Can I get another cup?"]}
+{"id": "r1:5e3f4c282-5e33e9cd6", "verdict": "ok", "en": ["It looked so soft."]}
+{"id": "ct:294c711-29bd853", "verdict": "ok", "en": ["What should a good leader be like?", "How should a good leader be?"]}
+{"id": "8s:7b248fe", "verdict": "ok", "en": ["It was not possible to save the house.", "The house could not be saved."]}
+{"id": "ct:292c19d-29232c2", "verdict": "ok", "en": ["It is the same with my wife."]}
+{"id": "ct:2cba228a-2c9bd15d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:01dba9937-01db977aa", "verdict": "reject", "reason": "unplaceable name"}
+{"id": "8s:06b2f44", "verdict": "ok", "en": ["Some young people like to listen to books.", "Some young people like listening to books."]}
+{"id": "r1:acbfd4c7a-acb7481d3", "verdict": "ok", "en": ["Other women at the table pretend not to hear.", "Other women at the table are pretending not to hear."]}
+{"id": "lb:8a7fbd82f-8ac36ef2d", "verdict": "ok", "en": ["At the library there are different kinds of books and many different newspapers.", "In the library there are different kinds of books and many different newspapers."]}
+{"id": "ct:d07049c-d02ef36", "verdict": "ok", "en": ["The backpack was not light.", "The rucksack was not light."]}
+{"id": "ct:f08aab41-f034d603", "verdict": "ok", "en": ["There is nothing interesting on TV.", "There is nothing interesting on television."]}
+{"id": "8s:cc08b59", "verdict": "ok", "en": ["Many houses were left without electricity.", "Many houses ended up without electricity.", "Many houses were left without power."]}
+{"id": "ct:fa90cfa5-fa953bee", "verdict": "ok", "en": ["Do you not have a key?", "Do you have no key?"]}
+{"id": "r1:4e05b4fc8-4e0d7cb8d", "verdict": "ok", "en": ["There was someone on the stairs.", "There was somebody on the stairs."]}
+{"id": "r1:a59929fe9-a59488f38", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c3ff8e1-7c3fda2e", "verdict": "ok", "en": ["It is a pretty good rug.", "It is quite a good rug.", "It is a pretty good carpet."]}
+{"id": "ct:1ab5ff69-1a7e31ac", "verdict": "ok", "en": ["The kitchen was big but the bathroom was small.", "The kitchen was large but the bathroom was small."]}
+{"id": "ct:d0de571-d031ec7", "verdict": "ok", "en": ["Erik has a sofa and many lamps.", "Erik has a couch and many lamps."]}
+{"id": "ct:fae06ab2-fa697bac", "verdict": "ok", "en": ["Can I have one more cup of coffee?", "Can I have another cup of coffee?", "May I have one more cup of coffee?"]}
+{"id": "r1:6722ec90b-67257e8cc", "verdict": "ok", "en": ["Claudia laughed softly."]}
+{"id": "r1:bb9b6b0eb-bb9624754", "verdict": "ok", "en": ["He was a machine."]}
+{"id": "8s:db578de", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:139f2d39e-139320462", "verdict": "reject", "reason": "marked literary word order"}
+{"id": "8s:f90f5e1", "verdict": "reject", "reason": "specific news event"}
+{"id": "ct:2918ff4-29d3319", "verdict": "ok", "en": ["Why does one always have to change everything?", "Why do you always have to change everything?", "Why must one always change everything?"]}
+{"id": "8s:7b34603", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85108ed", "verdict": "ok", "en": ["It can be hard to get young people to read books.", "It can be difficult to get young people to read books."]}
+{"id": "r1:61fb15836-61f916f02", "verdict": "ok", "en": ["He has to pretend as if he had received the letter.", "He had to pretend as if he had received the letter.", "He must pretend as if he had got the letter."]}
+{"id": "8s:722dda4", "verdict": "ok", "en": ["Now a new kind of camera has arrived.", "Now a new kind of camera has come.", "Now a new sort of camera has arrived."]}
+{"id": "ct:d0b1752-d0f3802", "verdict": "ok", "en": ["He had a guitar but no backpack.", "He had a guitar but no rucksack."]}
+{"id": "ct:f03bee0f-f0379ef0", "verdict": "ok", "en": ["Did you do anything interesting?", "Did you do something interesting?"]}
+{"id": "8s:4c5296a", "verdict": "ok", "en": ["Many houses were also left without electricity.", "Many houses also ended up without electricity.", "Many houses were also left without power."]}
+{"id": "r1:a595248e2-a5980e03f", "verdict": "ok", "en": ["We got the key.", "We received the key."]}
+{"id": "r1:8d9742cb8-8d9cbe748", "verdict": "reject", "reason": "odd usage (väntar oss)"}
+{"id": "ct:1a49a73c-1aee9b25", "verdict": "ok", "en": ["We have no shower here.", "We do not have a shower here."]}
+{"id": "r1:839c1b636-839fbd068", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ed665339f-ed68dd92d", "verdict": "ok", "en": ["The bathroom was empty, too.", "The bathroom was empty as well."]}
+{"id": "r1:139851e74-139441097", "verdict": "reject", "reason": "punctuation error"}
+{"id": "r1:2dfcbf76e-2df04ab6a", "verdict": "reject", "reason": "literary figurative"}
+{"id": "ct:1ad8de35-1a6654a2", "verdict": "ok", "en": ["They walk around and look at the apartment.", "They are walking around and looking at the apartment.", "They walk around and look at the flat."]}
+{"id": "r1:56cc2eee1-56c24317d", "verdict": "ok", "en": ["It was time for Georg's speech."]}
+{"id": "ct:a296949-a2c9681", "verdict": "ok", "en": ["The boss was almost always angry with him.", "The boss was almost always angry at him."]}
+{"id": "r1:4e0d9f467-4e0ea4090", "verdict": "ok", "en": ["His youth is gone."]}
+{"id": "ct:1a811cd4-1aca0b8d", "verdict": "ok", "en": ["His job is very interesting."]}
+{"id": "8s:132eb8c", "verdict": "ok", "en": ["Several hundred thousand homes were left without electricity.", "Several hundred thousand homes ended up without electricity.", "Several hundred thousand homes were left without power."]}
+{"id": "8s:7b040f2", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:fbc9fb40a-fbc7c0c41", "verdict": "ok", "en": ["This was the key."]}
+{"id": "r1:d271cca3c-d27cc1eb1", "verdict": "ok", "en": ["They go up two floors.", "They go two floors up.", "They go two flights up."]}
+{"id": "8s:f98590b", "verdict": "ok", "en": ["Toilets and showers are missing.", "There is a lack of toilets and showers.", "There are no toilets and showers."]}
+{"id": "r1:0f99d9f53-0f9d6da65", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e9c23ded-0e95768e4", "verdict": "ok", "en": ["Nobody had a bathroom like ours!", "No one had a bathroom like ours!", "No one had such a bathroom as we did!"]}
+{"id": "r1:49c59ebca-49cb35983", "verdict": "ok", "en": ["Mandy came in with my cup."]}
+{"id": "r1:694788447-69409da3a", "verdict": "ok", "en": ["He stopped and looked up at the ceiling.", "He stopped and looked up towards the ceiling.", "He stopped and looked up at the roof."]}
+{"id": "r1:519c6cb4-519f493f", "verdict": "ok", "en": ["It was nice to sit and type.", "It was pleasant to sit and type."]}
+{"id": "8s:f347aed", "verdict": "ok", "en": ["They have to say the same thing as the country's leader.", "They must say the same thing as the country's leader.", "They have to say the same thing as the country's leaders."]}
+{"id": "r1:2df50f4a3-2dfca532d", "verdict": "ok", "en": ["I do the same myself.", "I do the same thing myself."]}
+{"id": "8s:f9ca277", "verdict": "ok", "en": ["There is water around his whole house.", "There is water around his entire house."]}
+{"id": "r1:42d8667bd-42d01a34e", "verdict": "ok", "en": ["I pretended not to hear."]}
+{"id": "8s:3eea789", "verdict": "ok", "en": ["Nearly ten thousand homes were left without electricity.", "Almost ten thousand homes ended up without electricity.", "Nearly ten thousand homes were left without power."]}
+{"id": "r1:d27f3ec5d-d2790942b", "verdict": "ok", "en": ["He can take a shower.", "He can have a shower."]}
+{"id": "8s:47be52b", "verdict": "ok", "en": ["Saab is going to buy engines from BMW.", "Saab will buy engines from BMW."]}
+{"id": "r1:01d4dbadf-01def7595", "verdict": "ok", "en": ["The engine sighed."]}
+{"id": "ct:2c6a8a99-2c4da772", "verdict": "ok", "en": ["Has anyone seen my keys?", "Is there anyone who has seen my keys?", "Has anybody seen my keys?"]}
+{"id": "lb:15152ea8-15f02e4b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c3b2629-7c32d378", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:a0ea4eec7-a0ecb5d31", "verdict": "ok", "en": ["Sometimes I walk up two floors.", "Sometimes I go two floors up.", "Sometimes I walk two flights up."]}
+{"id": "r1:ac56f998-ac5a3d64", "verdict": "ok", "en": ["The staircase is simply too small.", "The stairs are simply too small."]}
+{"id": "r1:ddc4a68a4-ddc499735", "verdict": "ok", "en": ["The engine is running.", "The engine runs."]}
+{"id": "8s:061084a", "verdict": "ok", "en": ["Some drive cars that run on electricity.", "Some people drive cars that run on electricity."]}
+{"id": "r1:7e626a56a-7e63ac11c", "verdict": "ok", "en": ["Her mother sits staring at the rug.", "Her mother is sitting and staring at the rug.", "Her mother sits and stares at the carpet."]}
+{"id": "8s:168157a", "verdict": "ok", "en": ["More cars and buses are going to run on electricity.", "More cars and buses will run on electricity.", "More cars and buses should run on electricity."]}
+{"id": "ct:f054de1b-f0eabe8e", "verdict": "ok", "en": ["When you did it is not so interesting.", "When you did it is not that interesting."]}
+{"id": "8s:16a0c9b", "verdict": "ok", "en": ["It is interesting to read books about history."]}
+{"id": "8s:7b06053", "verdict": "ok", "en": ["There can be problems with electricity and telephones.", "There may be problems with electricity and phones."]}
+{"id": "r1:a0e4e9606-a0e5bd186", "verdict": "ok", "en": ["What is that key doing on his bed?"]}
+{"id": "r1:d2735bc5e-d2789237b", "verdict": "ok", "en": ["He walks around the car and opens his door.", "He goes around the car and opens his door."]}
+{"id": "r1:1390e5da5-139f42105", "verdict": "ok", "en": ["Why must I always see things that nobody else sees?", "Why do I always have to see things that no one else sees?"]}
+{"id": "r1:8da376ff6-8da30ace5", "verdict": "reject", "reason": "colloquial spelling (dej)"}
+{"id": "r1:d271dbb1d-d27dd36b9", "verdict": "ok", "en": ["It means that he has time to take a shower.", "That means that he has time to take a shower.", "It means that he has time to have a shower."]}
+{"id": "8s:db33b87", "verdict": "ok", "en": ["The plan is that more cars will run on electricity.", "The plan is that more cars are going to run on electricity.", "The plan is for more cars to run on electricity."]}
+{"id": "r1:d27cfdbb1-d27e99c95", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e98b5c6d-0e9454c8b", "verdict": "ok", "en": ["He works all the time, after all.", "He is always working, after all.", "He is always working, you know."]}
+{"id": "r1:3531c1c2b-3531227e6", "verdict": "ok", "en": ["All countries are the same.", "All countries are alike."]}
+{"id": "8s:7b48250", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7e3f395", "verdict": "ok", "en": ["I notice that every time I read a good book."]}
+{"id": "r1:457f5df1-45784ea9", "verdict": "ok", "en": ["Agnetha acted as if nothing had happened.", "Agnetha pretended that nothing had happened."]}
+{"id": "r1:56c724da0-56c1c4d12", "verdict": "ok", "en": ["He saved your life."]}
+{"id": "r1:6949e1c80-694eca56a", "verdict": "ok", "en": ["Grandmother pretended not to hear.", "Grandma pretended not to hear."]}
+{"id": "8s:9698aec", "verdict": "ok", "en": ["The machine must also have a lot of electricity to be able to work.", "The machine also needs to have a lot of electricity in order to be able to work."]}
+{"id": "r1:70649a1cd-706fc7b4e", "verdict": "ok", "en": ["Jago walked around the boat.", "Jago went around the boat."]}
+{"id": "r1:749646df5-749f6f923", "verdict": "ok", "en": ["She does not notice him."]}
+{"id": "8s:f92f1e9", "verdict": "ok", "en": ["More and more people want to drive a car that runs on electricity."]}
+{"id": "r1:749bf31be-7499c9297", "verdict": "ok", "en": ["She still notices nothing.", "She still does not notice anything."]}
+{"id": "r1:7e4f6b09c-7e4a6135e", "verdict": "ok", "en": ["Stig pretends not to hear.", "Stig is pretending not to hear."]}
+{"id": "r1:7e68a4e4c-7e646a319", "verdict": "ok", "en": ["He pretended to be sad."]}
+{"id": "lb:322aaaa89-32da01584", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8d9475a09-8d9acbb91", "verdict": "ok", "en": ["My aunts always laugh.", "My aunts are always laughing.", "My aunts laugh all the time."]}
+{"id": "lb:3271485ce-32cf224aa", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8d9df8dbd-8d9c8d163", "verdict": "ok", "en": ["I act as if nothing has happened.", "I pretend that nothing has happened."]}

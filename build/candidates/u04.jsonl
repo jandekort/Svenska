@@ -11,8 +11,8 @@
 {"id": "ct:a2f1fa4-a26ca48", "unit": 4, "sv": "Vem går på restaurang?", "source": "COCTAILL", "nw": 4, "targets": ["restaurang/nn"], "keys": ["gå/vb", "på/x", "restaurang/nn", "vem/x"], "grammar": ["compound", "question"], "theme": true}
 {"id": "r1:01d422bca-01d2a3121", "unit": 4, "sv": "Säger han något?", "source": "Bonnier novels", "nw": 3, "targets": ["säga/vb"], "keys": ["han/x", "någon/x", "säga/vb"], "grammar": ["question"], "theme": false}
 {"id": "8s:7bfd5b8", "unit": 4, "sv": "Det är svårt.", "source": "8 Sidor", "nw": 3, "targets": ["svår/av"], "keys": ["den/x", "svår/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
-{"id": "lb:1042a690-10b6c056", "unit": 4, "sv": "Maria börjar om.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb"], "keys": ["börja/vb", "om/x"], "grammar": ["partverb"], "theme": false}
 {"id": "lb:1008c2fe-1017bad0", "unit": 4, "sv": "Alla ser det.", "source": "LäSBarT", "nw": 3, "targets": ["se/vb"], "keys": ["all/x", "den/x", "se/vb"], "grammar": ["pron3"], "theme": false}
+{"id": "lb:1042a690-10b6c056", "unit": 4, "sv": "Maria börjar om.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb"], "keys": ["börja/vb", "om/x"], "grammar": ["partverb"], "theme": false}
 {"id": "lb:106a5506-10d5b312", "unit": 4, "sv": "Maja bara fortsätter.", "source": "LäSBarT", "nw": 3, "targets": ["fortsätta/vb"], "keys": ["bara/x", "fortsätta/vb"], "grammar": [], "theme": false}
 {"id": "r1:4e08eedd9-4e0daf571", "unit": 4, "sv": "Är dom kvar?", "source": "Bonnier novels", "nw": 3, "targets": ["kvar/x"], "keys": ["de/x", "kvar/x", "vara/vb"], "grammar": ["question"], "theme": false}
 {"id": "lb:1074f5ee-108557ee", "unit": 4, "sv": "Sitter du här?", "source": "LäSBarT", "nw": 3, "targets": ["sitta/vb"], "keys": ["du/x", "här/x", "sitta/vb"], "grammar": ["question"], "theme": false}
@@ -34,8 +34,8 @@
 {"id": "ct:1aa2d558-1a5d42fa", "unit": 4, "sv": "Ska du gå på restaurang?", "source": "COCTAILL", "nw": 5, "targets": ["inf", "restaurang/nn"], "keys": ["du/x", "gå/vb", "på/x", "restaurang/nn", "skola/vb"], "grammar": ["compound", "inf", "question"], "theme": true}
 {"id": "r1:077e50778-07790e99b", "unit": 4, "sv": "Anna säger ingenting.", "source": "Bonnier novels", "nw": 3, "targets": ["säga/vb"], "keys": ["ingenting/x", "säga/vb"], "grammar": [], "theme": false}
 {"id": "r1:61ffd6103-61fc8c494", "unit": 4, "sv": "Han är svår.", "source": "Bonnier novels", "nw": 3, "targets": ["svår/av"], "keys": ["han/x", "svår/av", "vara/vb"], "grammar": [], "theme": false}
-{"id": "lb:10a3830d-10d0aea5", "unit": 4, "sv": "Hon börjar gå.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "gå/vb", "hon/x"], "grammar": ["inf"], "theme": false}
 {"id": "r1:0f9b27306-0f920a13f", "unit": 4, "sv": "Jag ser inte.", "source": "Bonnier novels", "nw": 3, "targets": ["se/vb"], "keys": ["inte/x", "jag/x", "se/vb"], "grammar": ["advpos"], "theme": false}
+{"id": "lb:10a3830d-10d0aea5", "unit": 4, "sv": "Hon börjar gå.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "gå/vb", "hon/x"], "grammar": ["inf"], "theme": false}
 {"id": "8s:7ef0664", "unit": 4, "sv": "Cementa kan fortsätta.", "source": "8 Sidor", "nw": 3, "targets": ["fortsätta/vb", "inf"], "keys": ["fortsätta/vb", "kunna/vb"], "grammar": ["inf"], "theme": false}
 {"id": "r1:4e0f24f06-4e0394d43", "unit": 4, "sv": "Anthony är kvar.", "source": "Bonnier novels", "nw": 3, "targets": ["kvar/x"], "keys": ["kvar/x", "vara/vb"], "grammar": [], "theme": false}
 {"id": "lb:2a192225-2a7d1aae", "unit": 4, "sv": "Här sitter Alva.", "source": "LäSBarT", "nw": 3, "targets": ["sitta/vb"], "keys": ["här/x", "sitta/vb"], "grammar": [], "theme": false}
@@ -80,8 +80,8 @@
 {"id": "r1:7c33f282-7c32db4e", "unit": 4, "sv": "Jag är själv.", "source": "Bonnier novels", "nw": 3, "targets": ["själv/x"], "keys": ["jag/x", "själv/x", "vara/vb"], "grammar": [], "theme": false}
 {"id": "r1:1498e0949-149ae5e69", "unit": 4, "sv": "Säger ni Indien?", "source": "Bonnier novels", "nw": 3, "targets": ["säga/vb"], "keys": ["ni/x", "säga/vb"], "grammar": ["question"], "theme": false}
 {"id": "8s:06a6c5a", "unit": 4, "sv": "De har det svårt.", "source": "8 Sidor", "nw": 4, "targets": ["svår/av"], "keys": ["de/x", "den/x", "ha/vb", "svår/av"], "grammar": ["pron3"], "theme": false}
-{"id": "r1:4e053455e-4e021ed80", "unit": 4, "sv": "Han börjar gå.", "source": "Bonnier novels", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "gå/vb", "han/x"], "grammar": ["inf"], "theme": false}
 {"id": "lb:103deec2-10e2ca82", "unit": 4, "sv": "Där ser du!", "source": "LäSBarT", "nw": 3, "targets": ["se/vb"], "keys": ["du/x", "där/x", "se/vb"], "grammar": [], "theme": false}
+{"id": "r1:4e053455e-4e021ed80", "unit": 4, "sv": "Han börjar gå.", "source": "Bonnier novels", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "gå/vb", "han/x"], "grammar": ["inf"], "theme": false}
 {"id": "8s:85e1b8e", "unit": 4, "sv": "Hon ska fortsätta.", "source": "8 Sidor", "nw": 3, "targets": ["fortsätta/vb", "inf"], "keys": ["fortsätta/vb", "hon/x", "skola/vb"], "grammar": ["inf"], "theme": false}
 {"id": "8s:7ea3ffe", "unit": 4, "sv": "De är kvar.", "source": "8 Sidor", "nw": 3, "targets": ["kvar/x"], "keys": ["de/x", "kvar/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "ct:a2c471c-a2a041f", "unit": 4, "sv": "Vill du sitta?", "source": "COCTAILL", "nw": 3, "targets": ["inf", "sitta/vb"], "keys": ["du/x", "sitta/vb", "vilja/vb"], "grammar": ["inf", "question"], "theme": false}
@@ -104,8 +104,8 @@
 {"id": "lb:b12c088b4-b1e2dc54f", "unit": 4, "sv": "Det hjälper inte.", "source": "LäSBarT", "nw": 3, "targets": ["hjälpa/vb"], "keys": ["den/x", "hjälpa/vb", "inte/x"], "grammar": ["advpos", "pron3"], "theme": false}
 {"id": "lb:10240165-1087856c", "unit": 4, "sv": "Själv tar jag Sunny.", "source": "LäSBarT", "nw": 4, "targets": ["själv/x", "ta/vb"], "keys": ["jag/x", "själv/x", "ta/vb"], "grammar": [], "theme": false}
 {"id": "ct:2c64fca7-2cd0df78", "unit": 4, "sv": "Är det så svårt?", "source": "COCTAILL", "nw": 4, "targets": ["svår/av"], "keys": ["den/x", "svår/av", "så/x", "vara/vb"], "grammar": ["pron3", "question"], "theme": false}
-{"id": "lb:2a5cb0db-2a6b5178", "unit": 4, "sv": "De börjar gå.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "de/x", "gå/vb"], "grammar": ["inf", "pron3"], "theme": false}
 {"id": "8s:856c869", "unit": 4, "sv": "Den går att se på bio.", "source": "8 Sidor", "nw": 6, "targets": ["bio/nn", "inf", "se/vb"], "keys": ["att/x", "bio/nn", "den/x", "gå/vb", "på/x", "se/vb"], "grammar": ["inf", "pron3"], "theme": true}
+{"id": "lb:2a5cb0db-2a6b5178", "unit": 4, "sv": "De börjar gå.", "source": "LäSBarT", "nw": 3, "targets": ["börja/vb", "inf"], "keys": ["börja/vb", "de/x", "gå/vb"], "grammar": ["inf", "pron3"], "theme": false}
 {"id": "8s:88431da", "unit": 4, "sv": "Jessica Gedin fortsätter.", "source": "8 Sidor", "nw": 3, "targets": ["fortsätta/vb"], "keys": ["fortsätta/vb"], "grammar": [], "theme": false}
 {"id": "lb:b15c45a76-b1af658b7", "unit": 4, "sv": "Är du kvar?", "source": "LäSBarT", "nw": 3, "targets": ["kvar/x"], "keys": ["du/x", "kvar/x", "vara/vb"], "grammar": ["question"], "theme": false}
 {"id": "8s:dbcaee0", "unit": 4, "sv": "Alla måste sitta.", "source": "8 Sidor", "nw": 3, "targets": ["inf", "sitta/vb"], "keys": ["all/x", "måste/vb", "sitta/vb"], "grammar": ["inf"], "theme": false}

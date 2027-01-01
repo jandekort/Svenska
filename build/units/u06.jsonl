@@ -1,19 +1,33 @@
+{"id": "lb:8a1683d14-8a32f147e", "unit": 6, "sv": "Du har inte mycket tid att säga det du vill.", "en": ["You do not have much time to say what you want."], "source": "LäSBarT", "targets": ["mycket/x", "tid/nn"]}
 {"id": "lb:106d56b3-10c1f62b", "unit": 6, "sv": "Milo förstår inte.", "en": ["Milo does not understand."], "source": "LäSBarT", "targets": ["förstå/vb"]}
+{"id": "r1:3538d8215-353864955", "unit": 6, "sv": "Nej, jag går.", "en": ["No, I am going.", "No, I am leaving.", "No, I go."], "source": "Bonnier novels", "targets": ["nej/x"]}
 {"id": "lb:1026c662-109e4517", "unit": 6, "sv": "Oliver pratar på.", "en": ["Oliver keeps talking.", "Oliver goes on talking.", "Oliver keeps on talking."], "source": "LäSBarT", "targets": ["prata/vb"]}
+{"id": "ct:1a4db434-1a401361", "unit": 6, "sv": "Vad talar de för språk?", "en": ["What language do they speak?", "What languages do they speak?"], "source": "COCTAILL", "targets": ["tala/vb"]}
 {"id": "lb:10c8aa9f-10bbae19", "unit": 6, "sv": "Det är jag igen.", "en": ["It is me again.", "It is I again."], "source": "LäSBarT", "targets": ["igen/x"]}
 {"id": "lb:2a2ffb97-2ae72fbe", "unit": 6, "sv": "Han är glad.", "en": ["He is happy.", "He is glad."], "source": "LäSBarT", "targets": ["glad/av"]}
 {"id": "lb:b17c47508-b12206097", "unit": 6, "sv": "Du är ju aldrig hemma nu för tiden.", "en": ["You are never at home these days, after all.", "You are never home these days, you know.", "You are never at home nowadays, after all."], "source": "LäSBarT", "targets": ["aldrig/x", "def", "tid/nn"]}
 {"id": "lb:10b12213-10ba579a", "unit": 6, "sv": "Maria låter ledsen.", "en": ["Maria sounds sad."], "source": "LäSBarT", "targets": ["ledsen/av"]}
 {"id": "lb:1038ddd4-1000cdf1", "unit": 6, "sv": "Vi följer efter.", "en": ["We follow.", "We are following.", "We follow behind."], "source": "LäSBarT", "targets": ["efter/x"]}
+{"id": "ct:1a2cb15d-1ac663a5", "unit": 6, "sv": "Jag mår bra!", "en": ["I feel good!", "I am fine!", "I am well!"], "source": "COCTAILL", "targets": ["må/vb"]}
 {"id": "lb:15fc3bab-15370d22", "unit": 6, "sv": "Jag är ensam.", "en": ["I am alone.", "I am lonely."], "source": "LäSBarT", "targets": ["ensam/av"]}
 {"id": "8s:135d852", "unit": 6, "sv": "Hon ser dåligt.", "en": ["She sees poorly.", "She sees badly.", "She has poor eyesight."], "source": "8 Sidor", "targets": ["dålig/av"]}
+{"id": "r1:56cf39bd8-56c73805f", "unit": 6, "sv": "Det är väl hög tid.", "en": ["It is high time, I suppose.", "I suppose it is high time.", "It is probably high time."], "source": "Bonnier novels", "targets": ["tid/nn", "väl/x"]}
+{"id": "ct:a2f57d7-a21c593", "unit": 6, "sv": "De gillar varandra.", "en": ["They like each other.", "They like one another."], "source": "COCTAILL", "targets": ["gilla/vb", "varandra/x"]}
 {"id": "8s:162c26b", "unit": 6, "sv": "Alla mår bra.", "en": ["Everyone is well.", "Everyone is feeling well.", "Everybody is well."], "source": "8 Sidor", "targets": ["bra/x", "må/vb"]}
+{"id": "ct:f09db707-f00da5bd", "unit": 6, "sv": "Jag fiskar ibland.", "en": ["I fish sometimes.", "I sometimes fish.", "Sometimes I fish."], "source": "COCTAILL", "targets": ["ibland/x"]}
 {"id": "lb:10523470-109ed78b", "unit": 6, "sv": "Det är fint.", "en": ["It is nice.", "It is beautiful.", "It is fine."], "source": "LäSBarT", "targets": ["fin/av"]}
 {"id": "8s:96c6a0a", "unit": 6, "sv": "En del slutar.", "en": ["Some quit.", "Some people quit.", "Some stop.", "Some people stop."], "source": "8 Sidor", "targets": ["del/nn"]}
+{"id": "r1:4b766a441-4b7e5beeb", "unit": 6, "sv": "Jag tänker ofta på den tiden.", "en": ["I often think about that time.", "I often think of that time."], "source": "Bonnier novels", "targets": ["def", "ofta/x", "tid/nn"]}
+{"id": "ct:2c5a8d63-2cc41676", "unit": 6, "sv": "Vad handlar den om?", "en": ["What is it about?"], "source": "COCTAILL", "targets": ["handla/vb"]}
+{"id": "r1:7490e98bb-749751566", "unit": 6, "sv": "Det är lördag.", "en": ["It is Saturday."], "source": "Bonnier novels", "targets": ["lördag/nn"]}
+{"id": "r1:bb9e9cef4-bb9792363", "unit": 6, "sv": "Vi har inte mycket tid kvar, Kati.", "en": ["We do not have much time left, Kati."], "source": "Bonnier novels", "targets": ["mycket/x", "tid/nn"]}
 {"id": "lb:106f8413-107a4eb7", "unit": 6, "sv": "Bara Maria förstår.", "en": ["Only Maria understands."], "source": "LäSBarT", "targets": ["förstå/vb"]}
 {"id": "8s:0ae5d44", "unit": 6, "sv": "Turkiet säger nej.", "en": ["Turkey says no.", "Turkey is saying no."], "source": "8 Sidor", "targets": ["nej/x"]}
+{"id": "ct:1a0a2fd1-1afe80ff", "unit": 6, "sv": "Hon kommer från Spanien.", "en": ["She comes from Spain.", "She is from Spain."], "source": "COCTAILL", "targets": ["från/x"]}
 {"id": "lb:109e71c4-10f0829b", "unit": 6, "sv": "Pratar ni aldrig?", "en": ["Do you never talk?", "Do you never speak?"], "source": "LäSBarT", "targets": ["aldrig/x", "prata/vb"]}
+{"id": "ct:f0def924-f04fe445", "unit": 6, "sv": "Vad talar du för språk?", "en": ["What language do you speak?", "What languages do you speak?"], "source": "COCTAILL", "targets": ["tala/vb"]}
 {"id": "8s:0310f05", "unit": 6, "sv": "Han mår bra igen.", "en": ["He is feeling well again.", "He feels well again.", "He is well again."], "source": "8 Sidor", "targets": ["bra/x", "igen/x", "må/vb"]}
+{"id": "r1:00e6552d-00e4c841", "unit": 6, "sv": "De är glada.", "en": ["They are happy.", "They are glad."], "source": "Bonnier novels", "targets": ["glad/av"]}
 {"id": "lb:10d1b391-108d3841", "unit": 6, "sv": "De känner Elias.", "en": ["They know Elias."], "source": "LäSBarT", "targets": ["känna/vb"]}
 {"id": "lb:10b9e12b-10bc863a", "unit": 6, "sv": "Han låter ledsen.", "en": ["He sounds sad."], "source": "LäSBarT", "targets": ["ledsen/av"]}
 {"id": "lb:2a1342e3-2a131639", "unit": 6, "sv": "Han är ensam.", "en": ["He is alone.", "He is lonely."], "source": "LäSBarT", "targets": ["ensam/av"]}
@@ -21,37 +35,66 @@
 {"id": "8s:0ab7ed9", "unit": 6, "sv": "Vi behöver varandra.", "en": ["We need each other.", "We need one another."], "source": "8 Sidor", "targets": ["varandra/x"]}
 {"id": "8s:03f6fac", "unit": 6, "sv": "Det gillar jag.", "en": ["I like that.", "I like it."], "source": "8 Sidor", "targets": ["gilla/vb"]}
 {"id": "lb:2a59aa30-2ae2343c", "unit": 6, "sv": "Jonas är fin.", "en": ["Jonas is nice.", "Jonas is fine."], "source": "LäSBarT", "targets": ["fin/av"]}
+{"id": "r1:ac5489f4-ac54f51f", "unit": 6, "sv": "Sen går han.", "en": ["Then he leaves.", "Then he goes.", "Then he walks."], "source": "Bonnier novels", "targets": ["sen/x"]}
+{"id": "ct:f0ff5e55-f081739b", "unit": 6, "sv": "Sverige är en del av Europa.", "en": ["Sweden is a part of Europe.", "Sweden is part of Europe."], "source": "COCTAILL", "targets": ["del/nn"]}
+{"id": "ct:f0e2fead-f00214ab", "unit": 6, "sv": "Vad gör du ofta?", "en": ["What do you often do?", "What do you do often?"], "source": "COCTAILL", "targets": ["ofta/x"]}
+{"id": "ct:a435a53-a49d3d2", "unit": 6, "sv": "Vad handlar de om?", "en": ["What are they about?"], "source": "COCTAILL", "targets": ["handla/vb"]}
+{"id": "8s:887e02e", "unit": 6, "sv": "Det är inte mycket tid kvar att göra något.", "en": ["There is not much time left to do anything.", "There is not much time left to do something."], "source": "8 Sidor", "targets": ["mycket/x", "tid/nn"]}
+{"id": "ct:1aeabd6c-1a6d0bf8", "unit": 6, "sv": "Förstår du inte?", "en": ["Do you not understand?"], "source": "COCTAILL", "targets": ["förstå/vb"]}
+{"id": "ct:1a0a6faa-1a4e89bb", "unit": 6, "sv": "Kommer du från Italien?", "en": ["Do you come from Italy?", "Are you from Italy?"], "source": "COCTAILL", "targets": ["från/x"]}
+{"id": "ct:a2f56f5-a241190", "unit": 6, "sv": "Han pratar mycket.", "en": ["He talks a lot.", "He is talking a lot.", "He talks much."], "source": "COCTAILL", "targets": ["mycket/x", "prata/vb"]}
+{"id": "ct:a232f0b-a2e25ac", "unit": 6, "sv": "Vad talar du för språk då?", "en": ["What language do you speak, then?", "What languages do you speak, then?"], "source": "COCTAILL", "targets": ["tala/vb"]}
 {"id": "lb:2afa4f9e-2affa5bd", "unit": 6, "sv": "Hon känner igen det.", "en": ["She recognizes it.", "She recognises it.", "She recognizes that.", "She recognises that."], "source": "LäSBarT", "targets": ["igen/x", "känna/vb"]}
 {"id": "8s:0609a88", "unit": 6, "sv": "Jag blir glad.", "en": ["I become happy.", "I get happy.", "I am getting happy."], "source": "8 Sidor", "targets": ["glad/av"]}
 {"id": "lb:2a0d0405-2a62b539", "unit": 6, "sv": "Varför är du aldrig med Filippa nu för tiden?", "en": ["Why are you never with Filippa these days?", "Why are you never with Filippa nowadays?"], "source": "LäSBarT", "targets": ["aldrig/x", "def", "tid/nn"]}
 {"id": "lb:2a358d9b-2ac3f4bf", "unit": 6, "sv": "Är du ledsen?", "en": ["Are you sad?"], "source": "LäSBarT", "targets": ["ledsen/av"]}
 {"id": "lb:2a471dd4-2a5db73b", "unit": 6, "sv": "Love följer efter.", "en": ["Love follows.", "Love follows behind.", "Love is following."], "source": "LäSBarT", "targets": ["efter/x"]}
+{"id": "r1:01d7580f9-01dc5e7b2", "unit": 6, "sv": "Vi är ensamma.", "en": ["We are alone.", "We are lonely."], "source": "Bonnier novels", "targets": ["ensam/av"]}
 {"id": "8s:16be2a6", "unit": 6, "sv": "Många mår dåligt.", "en": ["Many feel bad.", "Many people feel bad.", "Many people are unwell."], "source": "8 Sidor", "targets": ["dålig/av", "må/vb"]}
+{"id": "ct:4cb68e2f-4c781d04", "unit": 6, "sv": "Det fattar du väl!", "en": ["Surely you understand that!", "You understand that, surely!", "Surely you get that!"], "source": "COCTAILL", "targets": ["väl/x"]}
+{"id": "ct:f0ce23f1-f0fe137d", "unit": 6, "sv": "Vi hjälper varandra.", "en": ["We help each other.", "We are helping each other.", "We help one another."], "source": "COCTAILL", "targets": ["varandra/x"]}
 {"id": "8s:0603539", "unit": 6, "sv": "Många gillar det.", "en": ["Many like it.", "Many people like it.", "Many people like that."], "source": "8 Sidor", "targets": ["gilla/vb"]}
 {"id": "8s:7bbe09a", "unit": 6, "sv": "Hon mår bra.", "en": ["She is well.", "She is feeling well.", "She feels well."], "source": "8 Sidor", "targets": ["bra/x", "må/vb"]}
+{"id": "ct:1a31102f-1a523472", "unit": 6, "sv": "Jag går på bio ibland.", "en": ["I go to the cinema sometimes.", "I sometimes go to the cinema.", "I go to the movies sometimes."], "source": "COCTAILL", "targets": ["ibland/x"]}
 {"id": "lb:2ab2b57f-2a48ef08", "unit": 6, "sv": "Du får den sen.", "en": ["You will get it later.", "You get it later."], "source": "LäSBarT", "targets": ["sen/x"]}
 {"id": "lb:32820873b-324275f5d", "unit": 6, "sv": "Ingen vet hur länge.", "en": ["No one knows how long.", "Nobody knows how long."], "source": "LäSBarT", "targets": ["länge/x"]}
+{"id": "ct:f0291bc7-f046fa3e", "unit": 6, "sv": "Hur ofta åker du taxi?", "en": ["How often do you take a taxi?", "How often do you go by taxi?"], "source": "COCTAILL", "targets": ["ofta/x"]}
 {"id": "8s:03a8797", "unit": 6, "sv": "Den handlar om Zara.", "en": ["It is about Zara."], "source": "8 Sidor", "targets": ["handla/vb"]}
 {"id": "8s:7b4ee7e", "unit": 6, "sv": "Många får nej.", "en": ["Many get a no.", "Many people get a no.", "Many are told no."], "source": "8 Sidor", "targets": ["nej/x"]}
-{"id": "lb:b10c42890-b16c4abf4", "unit": 6, "sv": "Vi måste prata.", "en": ["We must talk.", "We have to talk.", "We need to talk."], "source": "LäSBarT", "targets": ["prata/vb"]}
-{"id": "8s:0af81fd", "unit": 6, "sv": "De ska prata igen.", "en": ["They will talk again.", "They are going to talk again."], "source": "8 Sidor", "targets": ["igen/x", "prata/vb"]}
-{"id": "lb:2a8bb304-2a669feb", "unit": 6, "sv": "Hon låter glad.", "en": ["She sounds happy.", "She sounds glad."], "source": "LäSBarT", "targets": ["glad/av"]}
-{"id": "8s:06ea66f", "unit": 6, "sv": "Hon är ledsen.", "en": ["She is sad."], "source": "8 Sidor", "targets": ["ledsen/av"]}
-{"id": "8s:4c3d925", "unit": 6, "sv": "Allt är dåligt.", "en": ["Everything is bad."], "source": "8 Sidor", "targets": ["dålig/av"]}
-{"id": "lb:1006b8c2-10c7b836", "unit": 6, "sv": "Vi ser på varandra.", "en": ["We look at each other.", "We are looking at each other."], "source": "LäSBarT", "targets": ["varandra/x"]}
+{"id": "ct:1a461ff3-1a5508f6", "unit": 6, "sv": "Jag kommer från Italien.", "en": ["I come from Italy.", "I am from Italy."], "source": "COCTAILL", "targets": ["från/x"]}
+{"id": "r1:4fe00b8e0-4fe5eb183", "unit": 6, "sv": "Ulla är aldrig hemma nu för tiden.", "en": ["Ulla is never at home nowadays.", "Ulla is never home these days."], "source": "Bonnier novels", "targets": ["aldrig/x", "def", "tid/nn"]}
+{"id": "ct:a27469d-a208b02", "unit": 6, "sv": "Känner Bosse Linda?", "en": ["Does Bosse know Linda?"], "source": "COCTAILL", "targets": ["känna/vb"]}
+{"id": "r1:0e942df40-0e9cbf0b5", "unit": 6, "sv": "Det är väl bra?", "en": ["That is good, isn't it?", "It is good, isn't it?", "Surely that is good?"], "source": "Bonnier novels", "targets": ["väl/x"]}
+{"id": "ct:1a617d3d-1a54f9f4", "unit": 6, "sv": "Ibland går jag på bio.", "en": ["Sometimes I go to the cinema.", "Sometimes I go to the movies."], "source": "COCTAILL", "targets": ["ibland/x"]}
+{"id": "ct:fa64fe51-fa49d667", "unit": 6, "sv": "Den är fin.", "en": ["It is nice.", "It is fine.", "It is pretty."], "source": "COCTAILL", "targets": ["fin/av"]}
+{"id": "8s:cc79131", "unit": 6, "sv": "En del är ensamma.", "en": ["Some are lonely.", "Some are alone.", "Some people are lonely."], "source": "8 Sidor", "targets": ["del/nn", "ensam/av"]}
 {"id": "8s:7b59d28", "unit": 6, "sv": "Den är på lördag.", "en": ["It is on Saturday."], "source": "8 Sidor", "targets": ["lördag/nn"]}
-{"id": "8s:7b5f86c", "unit": 6, "sv": "De får nej.", "en": ["They get a no.", "They are told no."], "source": "8 Sidor", "targets": ["nej/x"]}
-{"id": "8s:4c1012b", "unit": 6, "sv": "Jag är glad.", "en": ["I am happy.", "I am glad."], "source": "8 Sidor", "targets": ["glad/av"]}
 {"id": "lb:2ac669be-2a1a1502", "unit": 6, "sv": "Love tänker efter.", "en": ["Love thinks it over.", "Love thinks about it.", "Love reflects."], "source": "LäSBarT", "targets": ["efter/x"]}
-{"id": "8s:9677b79", "unit": 6, "sv": "Han mår dåligt.", "en": ["He feels bad.", "He is feeling bad.", "He is not feeling well.", "He feels unwell."], "source": "8 Sidor", "targets": ["dålig/av", "må/vb"]}
-{"id": "8s:1326924", "unit": 6, "sv": "Det gillar många.", "en": ["Many like that.", "Many people like that.", "Many people like it."], "source": "8 Sidor", "targets": ["gilla/vb"]}
 {"id": "lb:b148f1834-b1947c527", "unit": 6, "sv": "Vi får prata sen.", "en": ["We can talk later.", "We will have to talk later.", "We may talk later."], "source": "LäSBarT", "targets": ["prata/vb", "sen/x"]}
 {"id": "lb:2a8bcd40-2aebd954", "unit": 6, "sv": "De ser länge på varandra.", "en": ["They look at each other for a long time.", "They are looking at each other for a long time."], "source": "LäSBarT", "targets": ["länge/x", "varandra/x"]}
 {"id": "8s:7e57a0f", "unit": 6, "sv": "Tiden stannar inte.", "en": ["Time does not stop.", "The time does not stop."], "source": "8 Sidor", "targets": ["def", "tid/nn"]}
+{"id": "r1:0f9bc9145-0f9439f3f", "unit": 6, "sv": "Vad tiden går!", "en": ["How time passes!", "How time flies!"], "source": "Bonnier novels", "targets": ["def", "tid/nn"]}
+{"id": "r1:c4d486aa2-c4d8c29cc", "unit": 6, "sv": "Ja, tiden går.", "en": ["Yes, time passes.", "Yes, time goes by.", "Yes, time flies."], "source": "Bonnier novels", "targets": ["def", "tid/nn"]}
 {"id": "lb:2a3659de-2ad5a4fb", "unit": 6, "sv": "Vart tar egentligen tiden vägen när den går?", "en": ["Where does time actually go when it passes?", "Where does the time really go when it passes?", "Where does time really go when it passes?"], "source": "LäSBarT", "targets": ["def", "tid/nn"]}
+{"id": "r1:839e41bc7-83975d999", "unit": 6, "sv": "Tiden går.", "en": ["Time passes.", "Time goes by.", "Time is passing."], "source": "Bonnier novels", "targets": ["def", "tid/nn"]}
+{"id": "ct:1a87345a-1a845fdb", "unit": 6, "sv": "Vad ska ni göra på semestern?", "en": ["What are you going to do on the holiday?", "What will you do during the holidays?", "What are you going to do on vacation?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "ct:1a89cf62-1a9a970f", "unit": 6, "sv": "Vilken tid går tåget till Malmö?", "en": ["What time does the train to Malmö leave?", "What time does the train leave for Malmö?", "What time does the train go to Malmö?"], "source": "COCTAILL", "targets": ["def", "tid/nn"]}
+{"id": "8s:7b26d19", "unit": 6, "sv": "Vad ska vi göra på semestern?", "en": ["What are we going to do on the holiday?", "What shall we do during the holidays?", "What are we going to do on vacation?"], "source": "8 Sidor", "targets": ["def"]}
+{"id": "ct:4c3968c1-4c0f8f7c", "unit": 6, "sv": "När går tåget?", "en": ["When does the train leave?", "When does the train go?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "ct:a217881-a2b4879", "unit": 6, "sv": "Heter båten Simba?", "en": ["Is the boat called Simba?", "Is the boat's name Simba?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "r1:ac53b1b1-ac5c2079", "unit": 6, "sv": "Jag försöker bara få tiden att gå.", "en": ["I am just trying to make the time pass.", "I am only trying to make the time pass.", "I am just trying to pass the time."], "source": "Bonnier novels", "targets": ["def", "tid/nn"]}
+{"id": "r1:0e965f1fe-0e9f99c9a", "unit": 6, "sv": "Vi behöver platsen.", "en": ["We need the place.", "We need the space.", "We need the seat."], "source": "Bonnier novels", "targets": ["def"]}
+{"id": "r1:0e9b60671-0e933208c", "unit": 6, "sv": "Jag tar bilen.", "en": ["I am taking the car.", "I take the car.", "I will take the car."], "source": "Bonnier novels", "targets": ["def"]}
+{"id": "ct:a2f5d2b-a2d4ec4", "unit": 6, "sv": "Båten heter Tora.", "en": ["The boat is called Tora.", "The boat's name is Tora."], "source": "COCTAILL", "targets": ["def"]}
+{"id": "r1:149997475-149ee13ed", "unit": 6, "sv": "Vi tar bilen.", "en": ["We are taking the car.", "We take the car.", "We will take the car."], "source": "Bonnier novels", "targets": ["def"]}
+{"id": "8s:0a10168", "unit": 6, "sv": "Taxin kör själv.", "en": ["The taxi drives itself.", "The taxi drives by itself."], "source": "8 Sidor", "targets": ["def"]}
+{"id": "ct:f042e463-f0c459b2", "unit": 6, "sv": "När går bussen?", "en": ["When does the bus leave?", "When does the bus go?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "ct:f072efd8-f00876fc", "unit": 6, "sv": "När kommer tåget?", "en": ["When does the train come?", "When is the train coming?", "When does the train arrive?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "ct:f096e9c3-f09a6ac1", "unit": 6, "sv": "Jag hittar vägen!", "en": ["I find the way!", "I can find the way!", "I will find the way!"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "r1:5d9591877-5d98ed55d", "unit": 6, "sv": "Tar du bilen?", "en": ["Are you taking the car?", "Do you take the car?", "Will you take the car?"], "source": "Bonnier novels", "targets": ["def"]}
 {"id": "lb:8a797af09-8a0b2e20a", "unit": 6, "sv": "Platsen heter Clab.", "en": ["The place is called Clab.", "The place is named Clab."], "source": "LäSBarT", "targets": ["def"]}
+{"id": "ct:fa42b25a-fad75026", "unit": 6, "sv": "När kommer bussen?", "en": ["When does the bus come?", "When is the bus coming?", "When does the bus arrive?"], "source": "COCTAILL", "targets": ["def"]}
+{"id": "r1:6cc06471-6cc1e6db", "unit": 6, "sv": "Nu kommer bilen.", "en": ["Now the car is coming.", "The car is coming now.", "Here comes the car."], "source": "Bonnier novels", "targets": ["def"]}
 {"id": "8s:46592ea", "unit": 6, "sv": "Landet är Bosnien.", "en": ["The country is Bosnia."], "source": "8 Sidor", "targets": ["def"]}
-{"id": "lb:8a4952447-8aa50dc83", "unit": 6, "sv": "Jag behöver lite tid.", "en": ["I need a little time.", "I need some time.", "I need a bit of time."], "source": "LäSBarT", "targets": ["tid/nn"]}
-{"id": "8s:7e9591b", "unit": 6, "sv": "Det tar tid.", "en": ["It takes time."], "source": "8 Sidor", "targets": ["tid/nn"]}
-{"id": "8s:cc2b9db", "unit": 6, "sv": "Det kan ta tid.", "en": ["It can take time.", "That can take time.", "It may take time."], "source": "8 Sidor", "targets": ["tid/nn"]}
-{"id": "8s:3e89546", "unit": 6, "sv": "Sverige möter Schweiz på lördag.", "en": ["Sweden meets Switzerland on Saturday.", "Sweden is meeting Switzerland on Saturday.", "Sweden faces Switzerland on Saturday.", "Sweden plays Switzerland on Saturday."], "source": "8 Sidor", "targets": ["lördag/nn"]}
+{"id": "ct:a259db4-a244261", "unit": 6, "sv": "Taxin väntar.", "en": ["The taxi is waiting.", "The taxi waits."], "source": "COCTAILL", "targets": ["def"]}
+{"id": "r1:ac58fa80-ac5f6018", "unit": 6, "sv": "Bussen kommer inte.", "en": ["The bus is not coming.", "The bus does not come."], "source": "Bonnier novels", "targets": ["def"]}

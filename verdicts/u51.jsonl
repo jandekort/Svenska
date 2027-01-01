@@ -220,3 +220,111 @@
 {"id": "lb:10553edc-103f0e77", "verdict": "ok", "en": ["He is coming straight towards me.", "He comes straight toward me."]}
 {"id": "lb:327164a9b-32be98d05", "verdict": "ok", "en": ["Many towns and villages ended up under water.", "Many cities and villages ended up under water."]}
 {"id": "lb:32c4f1cb3-3248c7177", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:7e659a561-7e6deba8b", "verdict": "ok", "en": ["People came and went behind them."]}
+{"id": "r1:4b722797a-4b7e79c8f", "verdict": "ok", "en": ["She had tickets to the Davis Cup final.", "She had tickets for the Davis Cup final."]}
+{"id": "ct:9db549e9-9d00a183", "verdict": "ok", "en": ["May I dance with the lady?", "Can I dance with the lady?"]}
+{"id": "r1:01d3752ed-01df658fb", "verdict": "ok", "en": ["The gentlemen's bottles are empty, I see."]}
+{"id": "ct:4c5212d2-4c4296a8", "verdict": "reject", "reason": "exercise: question about an unseen text"}
+{"id": "ct:d0d01a9-d02f185", "verdict": "ok", "en": ["Swedish tourists visit Stockholm.", "Swedish tourists are visiting Stockholm."]}
+{"id": "ct:2c5aad43-2cc5947e", "verdict": "reject", "reason": "exercise: sentence about words"}
+{"id": "ct:1a5d4a83-1a4c7487", "verdict": "ok", "en": ["It is between the airport and the town.", "It lies between the airport and the town.", "It is located between the airport and the city."]}
+{"id": "ct:1a52f304-1afce484", "verdict": "ok", "en": ["Sara parks and they get out of the car."]}
+{"id": "ct:1ab93558-1a6501b0", "verdict": "ok", "en": ["I have to meet my boyfriend's parents.", "I must meet my boyfriend's parents."]}
+{"id": "r1:1497fccfa-1491c55ae", "verdict": "ok", "en": ["She is grown up now and married.", "She is an adult now and married."]}
+{"id": "r1:5d9f33892-5d9407d9d", "verdict": "ok", "en": ["They had got lunch on the flight.", "They had been given lunch on the flight.", "They had had lunch on the plane."]}
+{"id": "ct:3285315-3213e14", "verdict": "ok", "en": ["What do you do if it starts to burn?", "What do you do if a fire starts?"]}
+{"id": "ct:a2bee58-a24433b", "verdict": "ok", "en": ["Why are they going to get divorced?", "Why are they getting divorced?"]}
+{"id": "8s:060cef8", "verdict": "ok", "en": ["Soon the schools start again after the holiday.", "Soon the schools begin again after the break."]}
+{"id": "r1:4fe3fc3a6-4fefca3a0", "verdict": "ok", "en": ["Maybe this was where the old man lived?", "Perhaps it was here the old man lived?"]}
+{"id": "ct:fa5c1724-fac0dfbe", "verdict": "ok", "en": ["There are no tickets left."]}
+{"id": "ct:9d53cedc-9d4ab815", "verdict": "reject", "reason": "dated language: min herre"}
+{"id": "ct:a2b2994-a29de45", "verdict": "ok", "en": ["There are mountains, big forests and narrow lakes there.", "There are mountains, large forests and narrow lakes there."]}
+{"id": "ct:4ca690a3-4c95db2f", "verdict": "ok", "en": ["He kissed her carefully on the cheek.", "He kissed her gently on the cheek."]}
+{"id": "ct:f06f7af8-f05fbc28", "verdict": "ok", "en": ["I have no passport.", "I do not have a passport."]}
+{"id": "r1:49cb1dd86-49c7bb581", "verdict": "ok", "en": ["He was a member of our church."]}
+{"id": "ct:1a265e4a-1aac079a", "verdict": "ok", "en": ["I am going to start studying Norwegian in a year.", "I will start studying Norwegian in a year."]}
+{"id": "r1:4e09184f0-4e06782c6", "verdict": "reject", "reason": "not to imitate: colloquial, missing punctuation"}
+{"id": "r1:353b5d32e-35397d392", "verdict": "reject", "reason": "not to imitate: colloquial, missing punctuation"}
+{"id": "8s:c4c6af9", "verdict": "ok", "en": ["People shout mean things after them.", "People scream nasty things after them."]}
+{"id": "ct:a2f06ce-a25515a", "verdict": "ok", "en": ["Is one allowed to park the car wherever one wants?", "Are you allowed to park the car wherever you want?", "Can you park the car wherever you want?"]}
+{"id": "ct:1a452be8-1af9eb08", "verdict": "ok", "en": ["My boyfriend and I eat at about seven o'clock.", "My boyfriend and I eat at around seven."]}
+{"id": "r1:0f973b422-0f9e3d524", "verdict": "ok", "en": ["They take the road past the village of Lubki.", "They take the road past the village Lubki."]}
+{"id": "r1:01de8a268-01d759726", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a001af1-1a6c45f8", "verdict": "ok", "en": ["It is nice, but what if it starts to burn.", "It is nice, but what if a fire starts."]}
+{"id": "ct:f05c019a-f0845aca", "verdict": "ok", "en": ["Why does she not get divorced?", "Why does she not get a divorce?"]}
+{"id": "ct:f05704ea-f0264d22", "verdict": "ok", "en": ["How many holidays do you have?", "How many school breaks do you have?"]}
+{"id": "ct:a249618-a23e272", "verdict": "ok", "en": ["Hanna sits behind and hugs him.", "Hanna is sitting behind and hugging him."]}
+{"id": "r1:61f51d937-61f5b69d5", "verdict": "ok", "en": ["The old man drove, Reine got to sit next to him.", "The old man drove, Reine had to sit beside him."]}
+{"id": "ct:1afba264-1a652159", "verdict": "ok", "en": ["Buy and sell tickets."]}
+{"id": "r1:56ceca983-56cbbac97", "verdict": "ok", "en": ["The little one was going to become a lady.", "The little one would become a lady."]}
+{"id": "ct:4c5c0ad0-4c34ab57", "verdict": "reject", "reason": "exercise: question about an unseen text"}
+{"id": "r1:7dccc6d5c-7dc24834d", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:2caf13ef-2c9e4f91", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c1c663b-2c6d5565", "verdict": "ok", "en": ["Norwegian, Swedish and Danish are quite close to each other.", "Norwegian, Swedish and Danish are fairly close to one another."]}
+{"id": "r1:ed6b42e62-ed6b26ed1", "verdict": "ok", "en": ["I was still a Hero of the Soviet Union."]}
+{"id": "ct:f0b8fc5a-f01a085c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ed68fd06e-ed6bfeb13", "verdict": "ok", "en": ["She has to call Susan's boyfriend.", "She must phone Susan's boyfriend."]}
+{"id": "r1:694c08210-694bc7989", "verdict": "ok", "en": ["They went from village to village.", "They travelled from village to village."]}
+{"id": "r1:149056bb6-149806de1", "verdict": "ok", "en": ["I know that it was some kind of poison.", "I know that it was some sort of poison."]}
+{"id": "ct:fa264312-fa123167", "verdict": "ok", "en": ["If there is a fire, everything can burn up.", "If there is a fire, everything can burn down, after all."]}
+{"id": "ct:f0eb092c-f0f2a644", "verdict": "ok", "en": ["More and more people get divorced.", "More and more people are getting divorced."]}
+{"id": "lb:b199eb0d1-b11118eb7", "verdict": "ok", "en": ["The bus starts and the school disappears behind us."]}
+{"id": "ct:f0096dfb-f092966e", "verdict": "ok", "en": ["May I borrow the ticket again, then I will check.", "Can I borrow the ticket again, and I will check."]}
+{"id": "r1:70614daa8-70657c6a2", "verdict": "ok", "en": ["I am very grateful, ladies.", "I am very grateful, my ladies."]}
+{"id": "ct:faa541e2-fa41d8cf", "verdict": "ok", "en": ["Lisa immediately went up the mountain and fetched the others.", "Lisa went up the mountain at once and got the others."]}
+{"id": "ct:4c12b011-4cef3fbb", "verdict": "reject", "reason": "not to imitate: dated comma before att"}
+{"id": "ct:a22b43d-a2dddfc", "verdict": "ok", "en": ["Do you also have only one hour left of your shift?", "Do you also have just one hour left of your shift?"]}
+{"id": "ct:fa751d74-fa58f549", "verdict": "ok", "en": ["It was them he visited.", "It was them that he visited."]}
+{"id": "ct:2c9708ed-2cfe3177", "verdict": "ok", "en": ["The one you trust does not let go of your hand.", "The person you trust does not let go of your hand."]}
+{"id": "r1:01d67dd15-01df3ad2d", "verdict": "ok", "en": ["A war like this gives birth to many heroes.", "A war like this produces many heroes."]}
+{"id": "r1:56c5bc6c9-56c971f85", "verdict": "ok", "en": ["She looked around at her guests."]}
+{"id": "r1:077e1174c-077913279", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:85dd05d", "verdict": "ok", "en": ["There are also fires near the capital Athens.", "It is also burning near the capital, Athens."]}
+{"id": "ct:3270684-32c377e", "verdict": "reject", "reason": "exercise: sentence about unseen texts"}
+{"id": "lb:100eb0f5-10355b63", "verdict": "ok", "en": ["Some old men are standing behind us talking about Joel.", "There are some old men standing behind us talking about Joel."]}
+{"id": "ct:f055a3ad-f065538d", "verdict": "ok", "en": ["He asks to look at your ticket again.", "He is asking to look at your ticket again."]}
+{"id": "r1:7c36a69e-7c3d2321", "verdict": "ok", "en": ["I looked at the short lady."]}
+{"id": "r1:01d21f900-01dcbb881", "verdict": "ok", "en": ["They came closer and closer to the forest and the mountains.", "They came ever closer to the forest and the mountains."]}
+{"id": "ct:a267299-a23fba2", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:d279a79ca-d27e837b7", "verdict": "ok", "en": ["It actually came in handy.", "It actually came in very useful."]}
+{"id": "lb:8a6c66a7e-8a1989738", "verdict": "ok", "en": ["Many people no longer trust the health care system.", "Many people no longer trust health care."]}
+{"id": "r1:5d97b03e4-5d92ebfd2", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:a236430-a284d0d", "verdict": "ok", "en": ["You are not allowed to park here.", "One may not park here.", "You cannot park here."]}
+{"id": "r1:7dc09d074-7dc00e9af", "verdict": "ok", "en": ["Juapala is a very nice village.", "Juapala is a very pleasant village."]}
+{"id": "r1:5e3cec0b7-5e35887c2", "verdict": "reject", "reason": "error in the Swedish: och for att"}
+{"id": "ct:a2ffa38-a20e1a7", "verdict": "ok", "en": ["You have to drive straight ahead.", "One must drive straight ahead."]}
+{"id": "ct:a2ca9e8-a291fe3", "verdict": "ok", "en": ["You are allowed to park here.", "One may park here.", "You can park here."]}
+{"id": "r1:6e502a300-6e58ee325", "verdict": "ok", "en": ["You seldom see rich old men laugh, do you?", "One rarely sees rich old men laugh, right?"]}
+{"id": "r1:9a7bd8792-9a764275b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:149dd05df-149937619", "verdict": "ok", "en": ["You can always rely on Storkleg.", "One can always trust Storkleg."]}
+{"id": "r1:de0c04dc6-de0fc5764", "verdict": "reject", "reason": "unsuitable: disparaging generalisation"}
+{"id": "r1:289196176-289570186", "verdict": "ok", "en": ["You can never trust the newspapers' information.", "One can never rely on the information in the newspapers."]}
+{"id": "r1:4b7af53f2-4b792aa24", "verdict": "ok", "en": ["You can see it from here.", "One can see it from here."]}
+{"id": "r1:61f01a4a6-61fb0e42a", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:a59f85272-a590c255c", "verdict": "ok", "en": ["How is one supposed to be able to tell them apart?", "How are you supposed to be able to tell them apart?"]}
+{"id": "r1:56ca20f3b-56c733049", "verdict": "ok", "en": ["One has to be grateful as long as he stays away from here.", "You have to be grateful as long as he stays away from here."]}
+{"id": "8s:96cf899", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:8584947", "verdict": "ok", "en": ["Rhodes is one of the places where there are fires.", "Rhodes is one of the places where it is burning."]}
+{"id": "8s:c43b821", "verdict": "ok", "en": ["You may build it without asking the municipality for permission.", "One is allowed to build it without asking the municipality for permission."]}
+{"id": "r1:42d04f60a-42db3ad2e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a792e48-1a9d1e26", "verdict": "reject", "reason": "exercise: question to the learner about language"}
+{"id": "ct:299388d-29471d4", "verdict": "ok", "en": ["You can even lose your driving licence.", "One can even lose the driving licence.", "You can even lose your driver's license."]}
+{"id": "ct:f04ce85b-f06bd476", "verdict": "ok", "en": ["Are you allowed to drink alcohol out in town?", "Is one allowed to drink alcohol out in town?", "Can you drink alcohol out in town?"]}
+{"id": "r1:c4d57b1e4-c4d9d1e7d", "verdict": "reject", "reason": "not to imitate: colloquial, missing punctuation"}
+{"id": "8s:06f415e", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:29448f5-2943b06", "verdict": "ok", "en": ["People no longer save as much at the bank.", "One no longer saves as much at the bank."]}
+{"id": "r1:01d99bb83-01d926442", "verdict": "ok", "en": ["One must have responsibility for one's people.", "You have to take responsibility for your people."]}
+{"id": "ct:2ceab4c8-2c1d8584", "verdict": "ok", "en": ["You can make friends in many different ways.", "One can make friends in many different ways."]}
+{"id": "ct:2c644466-2c0b28b7", "verdict": "ok", "en": ["One can see three groups among the foreign tourists.", "You can see three groups among the foreign tourists."]}
+{"id": "ct:9d6dd6e6-9d12c90a", "verdict": "ok", "en": ["When the police stop you, you have to show your driving licence.", "When the police stop one, one must show one's driving licence.", "When the police stop you, you must show your driver's license."]}
+{"id": "lb:8a22782ad-8a530a921", "verdict": "ok", "en": ["From Trollhättan you take the bus to Lidköping.", "From Trollhättan one goes by bus to Lidköping."]}
+{"id": "8s:0ab498b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:b9dd1bae7-b9d0efda4", "verdict": "ok", "en": ["A plane left at eight o'clock.", "There was a plane leaving at eight o'clock."]}
+{"id": "ct:f0e8acd6-f0b3d3e3", "verdict": "ok", "en": ["She takes out the airplane's magazine and looks at a map.", "She takes out the plane's magazine and looks at a map."]}
+{"id": "r1:d273c3fb3-d27923540", "verdict": "ok", "en": ["The old man worked quietly and very quickly.", "The old man worked silently and very fast."]}
+{"id": "r1:ed67a9cbb-ed628ef4b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16a23d5", "verdict": "ok", "en": ["The area had previously belonged to the country of Yugoslavia.", "The area had earlier belonged to the country Yugoslavia."]}
+{"id": "8s:16bcba4", "verdict": "ok", "en": ["They are areas with a lot of crime.", "These are areas with many crimes."]}
+{"id": "r1:0e94bedba-0e949f325", "verdict": "reject", "reason": "not to imitate: colloquial, missing punctuation"}
+{"id": "r1:0f9473183-0f9d81516", "verdict": "ok", "en": ["Straight ahead, you cannot go wrong.", "Straight on, you cannot miss it."]}
+{"id": "r1:149a57a6c-1496ebc92", "verdict": "ok", "en": ["Giles looked curiously at the old lady."]}

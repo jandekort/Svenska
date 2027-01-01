@@ -1,51 +1,100 @@
+{"id": "ct:fa3f4a63-fa768b2e", "unit": 15, "sv": "Lisa är skådespelerska.", "en": ["Lisa is an actress."], "source": "COCTAILL", "targets": ["skådespelerska/nn"]}
 {"id": "8s:f9c0e41", "unit": 15, "sv": "Fanny Ponce är frisör.", "en": ["Fanny Ponce is a hairdresser."], "source": "8 Sidor", "targets": ["frisör/nn"]}
+{"id": "8s:dbe57fe", "unit": 15, "sv": "Flera kvinnor är med på listan.", "en": ["Several women are on the list."], "source": "8 Sidor", "targets": ["lista/nn"]}
 {"id": "lb:8ae340695-8a44f8ce9", "unit": 15, "sv": "De kanske har släkt här.", "en": ["They may have relatives here.", "Maybe they have relatives here.", "Perhaps they have relatives here."], "source": "LäSBarT", "targets": ["släkt/nn"]}
+{"id": "r1:0f99bc272-0f9784771", "unit": 15, "sv": "Varifrån kommer ni?", "en": ["Where do you come from?", "Where are you from?"], "source": "Bonnier novels", "targets": ["varifrån/x"]}
 {"id": "lb:2aefa9cf-2a0a97b7", "unit": 15, "sv": "Pappa svarar.", "en": ["Dad answers.", "Dad is answering.", "Dad replies."], "source": "LäSBarT", "targets": ["svara/vb"]}
+{"id": "r1:d024f327-d02bd71f", "unit": 15, "sv": "Morfar fortsätter att läsa.", "en": ["Grandfather continues to read.", "Grandpa continues to read.", "Grandfather keeps reading."], "source": "Bonnier novels", "targets": ["läsa/vb"]}
+{"id": "r1:ebc1b426f-ebc040945", "unit": 15, "sv": "Man tar risker.", "en": ["One takes risks.", "You take risks."], "source": "Bonnier novels", "targets": ["risk/nn"]}
+{"id": "8s:96919c2", "unit": 15, "sv": "Nu blir barn sjuka.", "en": ["Now children are getting sick.", "Now children get sick.", "Now children are getting ill."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "ct:f0b5395a-f049082d", "unit": 15, "sv": "Gör jag fel?", "en": ["Am I doing something wrong?", "Am I making a mistake?", "Am I doing it wrong?"], "source": "COCTAILL", "targets": ["fel/x"]}
+{"id": "8s:96afb5e", "unit": 15, "sv": "Kusinen heter Dilan.", "en": ["The cousin is called Dilan.", "The cousin's name is Dilan."], "source": "8 Sidor", "targets": ["kusin/nn"]}
+{"id": "8s:061439d", "unit": 15, "sv": "Tolv personer får nu vård på sjukhus.", "en": ["Twelve people are now receiving care in hospital.", "Twelve people are now getting care in the hospital."], "source": "8 Sidor", "targets": ["tolv/nl"]}
 {"id": "lb:2a3ccb11-2a48135a", "unit": 15, "sv": "Vi brukar bada, pappa och jag.", "en": ["We usually swim, Dad and I.", "We usually go swimming, Dad and I."], "source": "LäSBarT", "targets": ["bada/vb"]}
 {"id": "8s:dbab1e0", "unit": 15, "sv": "Många företag kanske måste lägga ner.", "en": ["Many companies may have to close down.", "Many companies might have to shut down.", "Many companies may have to shut down."], "source": "8 Sidor", "targets": ["lägga/vb"]}
+{"id": "r1:61f8b0321-61f3dfa30", "unit": 15, "sv": "Är maten bra på sjukhuset?", "en": ["Is the food good at the hospital?", "Is the food good in the hospital?"], "source": "Bonnier novels", "targets": ["mat/nn"]}
+{"id": "8s:132161f", "unit": 15, "sv": "Språket är enkelt.", "en": ["The language is simple.", "The language is easy."], "source": "8 Sidor", "targets": ["enkel/av"]}
+{"id": "ct:a208ea7-a237a82", "unit": 15, "sv": "Är läraren arg?", "en": ["Is the teacher angry?"], "source": "COCTAILL", "targets": ["arg/av"]}
 {"id": "8s:13a759c", "unit": 15, "sv": "Jag har ett barnbarn också.", "en": ["I have a grandchild too.", "I also have a grandchild."], "source": "8 Sidor", "targets": ["barnbarn/nn"]}
+{"id": "ct:1a6dd2d7-1a64f70a", "unit": 15, "sv": "Han har en flickvän som heter Kajsa.", "en": ["He has a girlfriend who is called Kajsa.", "He has a girlfriend named Kajsa.", "He has a girlfriend whose name is Kajsa."], "source": "COCTAILL", "targets": ["flickvän/nn"]}
 {"id": "lb:10fdde90-10362159", "unit": 15, "sv": "De får duga.", "en": ["They will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
+{"id": "r1:6e5082590-6e5446201", "unit": 15, "sv": "Jag är rädd, moster.", "en": ["I am afraid, Aunt.", "I am scared, Aunt."], "source": "Bonnier novels", "targets": ["moster/nn", "rädd/av"]}
+{"id": "ct:a2ccc3c-a24a2da", "unit": 15, "sv": "Är hon journalist?", "en": ["Is she a journalist?"], "source": "COCTAILL", "targets": ["journalist/nn"]}
 {"id": "lb:10c49aae-109a35c2", "unit": 15, "sv": "Det är inte tråkigt.", "en": ["It is not boring.", "That is not boring."], "source": "LäSBarT", "targets": ["tråkig/av"]}
+{"id": "ct:f0ee1941-f06b0894", "unit": 15, "sv": "Kalle har en underbar fru.", "en": ["Kalle has a wonderful wife."], "source": "COCTAILL", "targets": ["underbar/av"]}
+{"id": "ct:9de0fc48-9d678cb2", "unit": 15, "sv": "Jag är affärsman.", "en": ["I am a businessman."], "source": "COCTAILL", "targets": ["affärsman/nn"]}
+{"id": "ct:a2aea4a-a24ed06", "unit": 15, "sv": "Lisa Sylvén är skådespelerska.", "en": ["Lisa Sylvén is an actress."], "source": "COCTAILL", "targets": ["skådespelerska/nn"]}
+{"id": "ct:1a695505-1a441ca9", "unit": 15, "sv": "Jag studerar till tandläkare.", "en": ["I am studying to become a dentist.", "I am studying to be a dentist."], "source": "COCTAILL", "targets": ["tandläkare/nn"]}
 {"id": "8s:7efc521", "unit": 15, "sv": "Många träffar släkt och familj.", "en": ["Many meet relatives and family.", "Many people meet relatives and family."], "source": "8 Sidor", "targets": ["släkt/nn"]}
+{"id": "ct:d0e3e12-d047ca9", "unit": 15, "sv": "Varifrån kommer de?", "en": ["Where do they come from?", "Where are they from?"], "source": "COCTAILL", "targets": ["varifrån/x"]}
+{"id": "r1:7e456896e-7e458af57", "unit": 15, "sv": "Mannen svarar inte.", "en": ["The man does not answer.", "The man is not answering."], "source": "Bonnier novels", "targets": ["svara/vb"]}
 {"id": "lb:2a1f15df-2a6b6bc8", "unit": 15, "sv": "Jag kan läsa!", "en": ["I can read!"], "source": "LäSBarT", "targets": ["läsa/vb"]}
+{"id": "r1:2895c1687-28986e4ee", "unit": 15, "sv": "Han tar inga risker.", "en": ["He takes no risks.", "He does not take any risks.", "He is not taking any risks."], "source": "Bonnier novels", "targets": ["risk/nn"]}
+{"id": "ct:a4a55e1-a4e6c00", "unit": 15, "sv": "Läraren är ofta sjuk.", "en": ["The teacher is often sick.", "The teacher is often ill."], "source": "COCTAILL", "targets": ["sjuk/av"]}
+{"id": "r1:ae8139f12-ae89a797e", "unit": 15, "sv": "Vi är ju kusiner.", "en": ["We are cousins, after all.", "We are cousins, you know."], "source": "Bonnier novels", "targets": ["kusin/nn"]}
+{"id": "r1:749685788-749c8a407", "unit": 15, "sv": "Pappa ska bada med Peter.", "en": ["Dad is going to bathe with Peter.", "Dad is going to go swimming with Peter.", "Dad will bathe with Peter."], "source": "Bonnier novels", "targets": ["bada/vb"]}
 {"id": "lb:10a1f178-10e9368e", "unit": 15, "sv": "Nu lägger han på.", "en": ["Now he hangs up.", "Now he is hanging up."], "source": "LäSBarT", "targets": ["lägga/vb"]}
 {"id": "8s:7e92988", "unit": 15, "sv": "Lagen är enkel.", "en": ["The law is simple."], "source": "8 Sidor", "targets": ["enkel/av"]}
+{"id": "r1:d0269acc-d023b9aa", "unit": 15, "sv": "Pappa blir arg.", "en": ["Dad gets angry.", "Dad is getting angry."], "source": "Bonnier novels", "targets": ["arg/av"]}
+{"id": "ct:a2879a8-a2a9f24", "unit": 15, "sv": "Hur många barnbarn har Lisa?", "en": ["How many grandchildren does Lisa have?"], "source": "COCTAILL", "targets": ["barnbarn/nn"]}
+{"id": "8s:7e7acc6", "unit": 15, "sv": "Han har en flickvän som heter Sofia Roos.", "en": ["He has a girlfriend who is called Sofia Roos.", "He has a girlfriend named Sofia Roos.", "He has a girlfriend whose name is Sofia Roos."], "source": "8 Sidor", "targets": ["flickvän/nn"]}
 {"id": "lb:2acb5104-2a8fbb1e", "unit": 15, "sv": "Kan det duga?", "en": ["Will it do?", "Can it do?", "Will that do?"], "source": "LäSBarT", "targets": ["duga/vb"]}
+{"id": "ct:f08e7783-f03270d0", "unit": 15, "sv": "Jag har en moster som är advokat.", "en": ["I have an aunt who is a lawyer."], "source": "COCTAILL", "targets": ["moster/nn"]}
+{"id": "8s:7eb6ce5", "unit": 15, "sv": "Hon jobbar som journalist och hon har barn.", "en": ["She works as a journalist and she has children."], "source": "8 Sidor", "targets": ["journalist/nn"]}
 {"id": "8s:166474d", "unit": 15, "sv": "Det är tråkigt.", "en": ["It is boring.", "That is boring.", "It is sad."], "source": "8 Sidor", "targets": ["tråkig/av"]}
 {"id": "lb:102604a9-10af3fe3", "unit": 15, "sv": "Det är underbart.", "en": ["It is wonderful.", "That is wonderful."], "source": "LäSBarT", "targets": ["underbar/av"]}
+{"id": "r1:2df0d1fe4-2df04e8ab", "unit": 15, "sv": "Jag är skådespelerska, förstår ni.", "en": ["I am an actress, you see.", "I am an actress, you understand."], "source": "Bonnier novels", "targets": ["skådespelerska/nn"]}
 {"id": "lb:b19388ac0-b178fbf08", "unit": 15, "sv": "Du måste tänka på att pappa är tandläkare.", "en": ["You must keep in mind that Dad is a dentist.", "You have to remember that Dad is a dentist.", "You must remember that Dad is a dentist."], "source": "LäSBarT", "targets": ["tandläkare/nn"]}
+{"id": "ct:a2c7799-a2e9677", "unit": 15, "sv": "Klockan fyra går han till frisören.", "en": ["At four o'clock he goes to the hairdresser.", "At four o'clock he is going to the hairdresser."], "source": "COCTAILL", "targets": ["frisör/nn"]}
+{"id": "ct:f0313722-f091ac90", "unit": 15, "sv": "Varifrån är de?", "en": ["Where are they from?"], "source": "COCTAILL", "targets": ["varifrån/x"]}
+{"id": "r1:d021ce3e-d023c643", "unit": 15, "sv": "Pappa svarar inte.", "en": ["Dad does not answer.", "Dad is not answering."], "source": "Bonnier novels", "targets": ["svara/vb"]}
+{"id": "ct:1a545504-1aa95e94", "unit": 15, "sv": "Jag läser den.", "en": ["I am reading it.", "I read it."], "source": "COCTAILL", "targets": ["läsa/vb"]}
+{"id": "8s:131d393", "unit": 15, "sv": "Fler kvinnor är sjuka länge.", "en": ["More women are sick for a long time.", "More women are ill for a long time."], "source": "8 Sidor", "targets": ["sjuk/av"]}
 {"id": "8s:0a0eff9", "unit": 15, "sv": "Någon kan göra fel.", "en": ["Someone can make a mistake.", "Somebody can make a mistake."], "source": "8 Sidor", "targets": ["fel/x"]}
+{"id": "ct:faae2ac4-fadebcf5", "unit": 15, "sv": "Hassan har två kusiner och det har Linda också.", "en": ["Hassan has two cousins and so does Linda.", "Hassan has two cousins and Linda does too."], "source": "COCTAILL", "targets": ["kusin/nn"]}
+{"id": "ct:a20a0a5-a2d6b56", "unit": 15, "sv": "Klockan är tolv.", "en": ["It is twelve o'clock.", "The time is twelve."], "source": "COCTAILL", "targets": ["tolv/nl"]}
 {"id": "lb:101fbb1c-106d9101", "unit": 15, "sv": "När ska vi bada?", "en": ["When shall we swim?", "When are we going to swim?", "When are we going swimming?"], "source": "LäSBarT", "targets": ["bada/vb"]}
+{"id": "r1:d27041645-d27786b0f", "unit": 15, "sv": "Pete lägger på.", "en": ["Pete hangs up.", "Pete is hanging up."], "source": "Bonnier novels", "targets": ["lägga/vb"]}
+{"id": "lb:2a7e90a0-2ac10dbc", "unit": 15, "sv": "Nu kommer mamma att bli arg också.", "en": ["Now Mom is going to get angry too.", "Now Mum is going to get angry too.", "Now Mom will get angry too."], "source": "LäSBarT", "targets": ["arg/av"]}
+{"id": "8s:7b3eb0b", "unit": 15, "sv": "De har två barnbarn som bor nära dem.", "en": ["They have two grandchildren who live near them.", "They have two grandchildren who live close to them."], "source": "8 Sidor", "targets": ["barnbarn/nn"]}
+{"id": "r1:4fee9e416-4fec12472", "unit": 15, "sv": "Det får duga!", "en": ["That will have to do!", "It will have to do!"], "source": "Bonnier novels", "targets": ["duga/vb"]}
+{"id": "r1:56ca4a2e3-56cbe81b3", "unit": 15, "sv": "Vet hon om att hon ska bli moster?", "en": ["Does she know that she is going to be an aunt?", "Does she know that she is going to become an aunt?"], "source": "Bonnier novels", "targets": ["moster/nn"]}
 {"id": "8s:136e51c", "unit": 15, "sv": "Han är journalist.", "en": ["He is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
+{"id": "r1:d02a959b-d02cab60", "unit": 15, "sv": "Farfar är mycket rädd.", "en": ["Grandfather is very afraid.", "Grandpa is very scared.", "Grandfather is very scared."], "source": "Bonnier novels", "targets": ["rädd/av"]}
+{"id": "ct:a414a8b-a41adca", "unit": 15, "sv": "Det är så tråkigt.", "en": ["It is so boring.", "It is so sad."], "source": "COCTAILL", "targets": ["tråkig/av"]}
+{"id": "r1:289d3da09-28991376c", "unit": 15, "sv": "De är underbara!", "en": ["They are wonderful!"], "source": "Bonnier novels", "targets": ["underbar/av"]}
 {"id": "8s:7b5c4ef", "unit": 15, "sv": "Frisörer får ha öppet igen.", "en": ["Hairdressers are allowed to be open again.", "Hairdressers may be open again."], "source": "8 Sidor", "targets": ["frisör/nn"]}
+{"id": "ct:d09bc03-d0ce206", "unit": 15, "sv": "Vad står det på listan?", "en": ["What does it say on the list?", "What is on the list?"], "source": "COCTAILL", "targets": ["lista/nn"]}
 {"id": "lb:2a2fe349-2a5cd009", "unit": 15, "sv": "Hon fortsätter att prata och pappa svarar.", "en": ["She continues to talk and Dad answers.", "She keeps talking and Dad answers."], "source": "LäSBarT", "targets": ["svara/vb"]}
 {"id": "8s:06669b2", "unit": 15, "sv": "Risken är mycket liten.", "en": ["The risk is very small."], "source": "8 Sidor", "targets": ["risk/nn"]}
-{"id": "8s:0ab1d35", "unit": 15, "sv": "Många vill bada.", "en": ["Many want to swim.", "Many people want to swim.", "Many want to go swimming."], "source": "8 Sidor", "targets": ["bada/vb"]}
+{"id": "ct:faac8199-fab9ea11", "unit": 15, "sv": "Läraren är aldrig sjuk.", "en": ["The teacher is never sick.", "The teacher is never ill."], "source": "COCTAILL", "targets": ["sjuk/av"]}
+{"id": "8s:7223027", "unit": 15, "sv": "Människor saknar mat, jobb och pengar.", "en": ["People lack food, jobs and money.", "People are lacking food, jobs and money."], "source": "8 Sidor", "targets": ["mat/nn"]}
 {"id": "lb:b1d764063-b1d8b7fef", "unit": 15, "sv": "Jag undrar bara varför farfar alltid är så arg.", "en": ["I just wonder why Grandpa is always so angry.", "I am just wondering why Grandpa is always so angry."], "source": "LäSBarT", "targets": ["arg/av"]}
-{"id": "lb:108993c4-1099eabe", "unit": 15, "sv": "Ja, det får duga.", "en": ["Yes, it will have to do.", "Yes, that will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
-{"id": "8s:7bdf755", "unit": 15, "sv": "Hon är journalist.", "en": ["She is a journalist."], "source": "8 Sidor", "targets": ["journalist/nn"]}
+{"id": "r1:d0245e7b-d021870f", "unit": 15, "sv": "Mormor är rädd och arg.", "en": ["Grandmother is afraid and angry.", "Grandma is scared and angry.", "Grandmother is scared and angry."], "source": "Bonnier novels", "targets": ["arg/av", "rädd/av"]}
+{"id": "r1:61feab8b8-61faef6ee", "unit": 15, "sv": "Där har vi felet.", "en": ["There we have the error.", "There we have the fault.", "There is the fault."], "source": "Bonnier novels", "targets": ["fel/nn"]}
 {"id": "8s:7b8e0ec", "unit": 15, "sv": "De kan också gå till frisören.", "en": ["They can also go to the hairdresser.", "They can go to the hairdresser too."], "source": "8 Sidor", "targets": ["frisör/nn"]}
-{"id": "lb:328e76832-323e65804", "unit": 15, "sv": "De tar en stor risk.", "en": ["They are taking a big risk.", "They take a big risk.", "They are taking a great risk."], "source": "LäSBarT", "targets": ["risk/nn"]}
+{"id": "r1:d02ab265-d029959e", "unit": 15, "sv": "Morfar svarar inte.", "en": ["Grandfather does not answer.", "Grandpa does not answer.", "Grandfather is not answering."], "source": "Bonnier novels", "targets": ["svara/vb"]}
+{"id": "ct:a21d5e5-a2d98a3", "unit": 15, "sv": "Mamman stannar hemma, när pojken är sjuk.", "en": ["The mother stays at home when the boy is sick.", "The mother stays home when the boy is ill."], "source": "COCTAILL", "targets": ["sjuk/av"]}
 {"id": "lb:2aa7c788-2a635aed", "unit": 15, "sv": "Det måste vara fel på den.", "en": ["There must be something wrong with it."], "source": "LäSBarT", "targets": ["fel/x"]}
 {"id": "8s:f9a2c2e", "unit": 15, "sv": "Maten kommer från affärer och restauranger.", "en": ["The food comes from shops and restaurants.", "The food comes from stores and restaurants."], "source": "8 Sidor", "targets": ["mat/nn"]}
+{"id": "ct:2c756d41-2c28e8c3", "unit": 15, "sv": "Ingenting är så enkelt som man tror.", "en": ["Nothing is as simple as one thinks.", "Nothing is as simple as you think.", "Nothing is as easy as you think."], "source": "COCTAILL", "targets": ["enkel/av"]}
+{"id": "r1:7e457d79f-7e4ec38ca", "unit": 15, "sv": "Leif är rädd för att träffa mamma.", "en": ["Leif is afraid to meet Mom.", "Leif is afraid of meeting Mom.", "Leif is scared to meet Mum."], "source": "Bonnier novels", "targets": ["rädd/av"]}
 {"id": "lb:2a517019-2ab862f9", "unit": 15, "sv": "Vad är det för fel?", "en": ["What is wrong?", "What is the matter?", "What is the problem?"], "source": "LäSBarT", "targets": ["fel/nn"]}
 {"id": "lb:2aeb713c-2a5af13d", "unit": 15, "sv": "Maria ser länge på morfar innan hon svarar.", "en": ["Maria looks at grandfather for a long time before she answers.", "Maria looks at Grandpa for a long time before she answers."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:b1e0f33a4-b1dd3a480", "unit": 15, "sv": "Det är en peng.", "en": ["It is a coin.", "That is a coin."], "source": "LäSBarT", "targets": []}
-{"id": "lb:10a7e3aa-10207a2e", "unit": 15, "sv": "Mamma och Rina håller ihop.", "en": ["Mom and Rina stick together.", "Mum and Rina stick together."], "source": "LäSBarT", "targets": []}
-{"id": "lb:2ab788f0-2afbd9a9", "unit": 15, "sv": "Alla andra barn är ute.", "en": ["All the other children are outside.", "All the other children are out."], "source": "LäSBarT", "targets": []}
-{"id": "lb:2aee6304-2a620832", "unit": 15, "sv": "Mamma och pappa säger det.", "en": ["Mom and Dad say it.", "Mom and Dad say so.", "Mom and Dad say that."], "source": "LäSBarT", "targets": []}
-{"id": "lb:101578d8-102627c9", "unit": 15, "sv": "Milo svarar inte.", "en": ["Milo does not answer.", "Milo is not answering.", "Milo does not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:2a25345b-2af7b63d", "unit": 15, "sv": "Hon är sjuk.", "en": ["She is sick.", "She is ill."], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:2a7624e9-2a21bef0", "unit": 15, "sv": "Är han sjuk?", "en": ["Is he sick?", "Is he ill?"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:2a775d5c-2af9b046", "unit": 15, "sv": "Han svarar inte.", "en": ["He does not answer.", "He is not answering.", "He does not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:2a89ca2d-2a9f19fb", "unit": 15, "sv": "Jag är sjuk.", "en": ["I am sick.", "I am ill."], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:2a8c38d5-2a04a5af", "unit": 15, "sv": "Vad läser du?", "en": ["What are you reading?", "What do you read?"], "source": "LäSBarT", "targets": ["läsa/vb"]}
-{"id": "lb:2aa7a4de-2a39048d", "unit": 15, "sv": "Johan blir rädd.", "en": ["Johan gets scared.", "Johan becomes afraid.", "Johan gets frightened."], "source": "LäSBarT", "targets": ["rädd/av"]}
-{"id": "lb:2ac2770c-2ad8ab58", "unit": 15, "sv": "Felix är rädd.", "en": ["Felix is afraid.", "Felix is scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
-{"id": "lb:324efd5f0-327bfbfb5", "unit": 15, "sv": "Jag är arg.", "en": ["I am angry."], "source": "LäSBarT", "targets": ["arg/av"]}
-{"id": "lb:b110aa2cb-b1c6147fb", "unit": 15, "sv": "Är du sjuk?", "en": ["Are you sick?", "Are you ill?"], "source": "LäSBarT", "targets": ["sjuk/av"]}
-{"id": "lb:b17c814b6-b1b55c6c9", "unit": 15, "sv": "Är du arg?", "en": ["Are you angry?"], "source": "LäSBarT", "targets": ["arg/av"]}
-{"id": "lb:b189d4c25-b1c540523", "unit": 15, "sv": "Jag svarar inte.", "en": ["I do not answer.", "I am not answering.", "I do not reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
-{"id": "lb:105175f4-10cab0dd", "unit": 15, "sv": "Jag är inte rädd.", "en": ["I am not afraid.", "I am not scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
-{"id": "lb:109892aa-106bb63b", "unit": 15, "sv": "Han ser rädd ut.", "en": ["He looks scared.", "He looks afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}
-{"id": "lb:10ef4949-10de1637", "unit": 15, "sv": "Ingen av oss svarar.", "en": ["None of us answers.", "None of us answer.", "None of us is answering."], "source": "LäSBarT", "targets": ["svara/vb"]}
+{"id": "8s:13f7055", "unit": 15, "sv": "Många på sjukhuset är arga.", "en": ["Many at the hospital are angry.", "Many people at the hospital are angry."], "source": "8 Sidor", "targets": ["arg/av"]}
+{"id": "8s:72e9ff5", "unit": 15, "sv": "Många på skolan är arga.", "en": ["Many at the school are angry.", "Many people at the school are angry."], "source": "8 Sidor", "targets": ["arg/av"]}
+{"id": "ct:a2d2981-a230227", "unit": 15, "sv": "Mannen är arg, därför att kvinnan kommer för sent.", "en": ["The man is angry because the woman comes too late.", "The man is angry because the woman is late.", "The man is angry because the woman arrives too late."], "source": "COCTAILL", "targets": ["arg/av"]}
+{"id": "r1:fbc835fc3-fbc970801", "unit": 15, "sv": "Inte är väl du frisör?", "en": ["Surely you are not a hairdresser?", "You are not a hairdresser, are you?"], "source": "Bonnier novels", "targets": ["frisör/nn"]}
+{"id": "8s:c4e510c", "unit": 15, "sv": "Hur mycket pengar ska sjuka få?", "en": ["How much money should sick people get?", "How much money should the sick get?", "How much money will sick people get?"], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "r1:0e9c9c0d3-0e9cefc43", "unit": 15, "sv": "Mormor är sjuk och behöver hjälp.", "en": ["Grandmother is sick and needs help.", "Grandma is ill and needs help.", "Grandmother is ill and needs help."], "source": "Bonnier novels", "targets": ["sjuk/av"]}
+{"id": "r1:fbcd794c6-fbc77ded0", "unit": 15, "sv": "Det är klart han är frisör.", "en": ["Of course he is a hairdresser.", "It is obvious that he is a hairdresser."], "source": "Bonnier novels", "targets": ["frisör/nn"]}
+{"id": "8s:0a356ce", "unit": 15, "sv": "Män och kvinnor handlar mat lika ofta.", "en": ["Men and women shop for food equally often.", "Men and women buy food equally often.", "Men and women buy food just as often."], "source": "8 Sidor", "targets": ["mat/nn"]}
+{"id": "8s:0ad9cf9", "unit": 15, "sv": "Fler behöver hjälp med mat och pengar.", "en": ["More people need help with food and money.", "More need help with food and money."], "source": "8 Sidor", "targets": ["mat/nn"]}
+{"id": "8s:7b101d2", "unit": 15, "sv": "Många barn är dåliga på att läsa.", "en": ["Many children are bad at reading."], "source": "8 Sidor", "targets": ["läsa/vb"]}
+{"id": "8s:7b5b4a0", "unit": 15, "sv": "Många blir sjuka och behöver vård på sjukhus.", "en": ["Many get sick and need care in hospital.", "Many people become ill and need hospital care.", "Many are getting sick and need care in the hospital."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "8s:ccb3069", "unit": 15, "sv": "Många är rädda och vill ha fler poliser.", "en": ["Many are afraid and want more police officers.", "Many people are scared and want more police officers."], "source": "8 Sidor", "targets": ["rädd/av"]}
+{"id": "8s:db1350f", "unit": 15, "sv": "Ungefär åtta tusen kvinnor blir sjuka varje år.", "en": ["About eight thousand women get sick every year.", "Approximately eight thousand women become ill every year."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "8s:0610ab5", "unit": 15, "sv": "Sjukhuset ska ha plats för nästan två tusen sjuka.", "en": ["The hospital is going to have room for almost two thousand sick people.", "The hospital will have room for almost two thousand sick people.", "The hospital is to have space for nearly two thousand sick people."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "8s:0a7a9f6", "unit": 15, "sv": "Fler blir sjuka och kan behöva vård på sjukhus.", "en": ["More people get sick and may need care in hospital.", "More are getting sick and may need hospital care.", "More people become ill and can need care in the hospital."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "8s:7bfe8b5", "unit": 15, "sv": "Fler blir svårt sjuka och behöver vård på sjukhus.", "en": ["More people get seriously ill and need care in hospital.", "More are becoming seriously ill and need hospital care.", "More people are getting seriously sick and need care in the hospital."], "source": "8 Sidor", "targets": ["sjuk/av"]}
+{"id": "ct:a2aad6f-a2bf06f", "unit": 15, "sv": "Hon är tolv.", "en": ["She is twelve.", "She is twelve years old."], "source": "COCTAILL", "targets": ["tolv/nl"]}

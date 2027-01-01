@@ -241,3 +241,120 @@
 {"id": "lb:b117b125f-b157b11a9", "verdict": "ok", "en": ["She clutched her heart.", "She held her hand over her heart."]}
 {"id": "8s:965da6e", "verdict": "ok", "en": ["The hunt for moose is every autumn.", "The hunt for moose is every fall.", "The hunt for elk is every autumn."]}
 {"id": "lb:b182d3682-b1a963b35", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:13917d4af-139e3cb96", "verdict": "ok", "en": ["A path went in to the right.", "A trail went in to the right."]}
+{"id": "ct:4c69122a-4c6249f2", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:0f95960bd-0f9ed1b53", "verdict": "ok", "en": ["Soon we will have the darkness over us.", "Soon we have the darkness over us."]}
+{"id": "ct:fa6a4175-fa7a86aa", "verdict": "ok", "en": ["Lisa said that they would go to the zoo.", "Lisa said that they were going to go to the zoo."]}
+{"id": "r1:22c6cfc7d-22cd1062e", "verdict": "ok", "en": ["I cannot write about elephants."]}
+{"id": "8s:bec4b3d", "verdict": "reject", "reason": "political or violent content"}
+{"id": "r1:832f82de7-832c30cd4", "verdict": "ok", "en": ["Maria was now about sixty years old.", "Maria was now around sixty years old."]}
+{"id": "ct:f008d754-f0158676", "verdict": "ok", "en": ["I photographed Birgit when she was swimming.", "I photographed Birgit when she swam."]}
+{"id": "lb:b1ad5388a-b17f99256", "verdict": "ok", "en": ["I saw the green shadow against the bottom."]}
+{"id": "ct:9d73b51d-9d5250b8", "verdict": "ok", "en": ["What does that mean for you?", "What does it mean for you?"]}
+{"id": "r1:a0e0b3aa1-a0efe7c83", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a4689a0-a466e0e", "verdict": "ok", "en": ["On the other hand, she offered to drive half the way.", "However, she offered to drive half the way."]}
+{"id": "ct:a4be149-a47b372", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f017c233-f0bfc697", "verdict": "ok", "en": ["They find a small path and follow it.", "They find a little path and follow it."]}
+{"id": "r1:0f91040bb-0f96ba69f", "verdict": "reject", "reason": "nickname/name needs context"}
+{"id": "ct:4cca8d38-4c59f676", "verdict": "ok", "en": ["His voice comes from the darkness.", "His voice is coming from the darkness."]}
+{"id": "ct:f0898af3-f0e56e8f", "verdict": "ok", "en": ["It is an elephant!", "That is an elephant!"]}
+{"id": "ct:f011e980-f0360cbc", "verdict": "ok", "en": ["Is it a lion?", "Is that a lion?"]}
+{"id": "r1:0f9f068e7-0f9699726", "verdict": "ok", "en": ["He turned into the field, away from the road."]}
+{"id": "ct:fac24b82-fa505583", "verdict": "ok", "en": ["I read signs and advertisements outside.", "I read signs and advertising outside."]}
+{"id": "8s:f3213d0", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:329b8a28d-3286a64b1", "verdict": "ok", "en": ["The family tried to make a fire to keep warm.", "The family tried to light a fire to keep warm."]}
+{"id": "8s:bed0879", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:2c61eb21-2c39a844", "verdict": "ok", "en": ["You are not allowed to take photographs here.", "One is not allowed to photograph here.", "You may not take photographs here."]}
+{"id": "lb:32df78ed6-3249f19dd", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d819425-9d2a6991", "verdict": "reject", "reason": "exercise question about unseen text"}
+{"id": "r1:ebcafbf07-ebcdaf0d7", "verdict": "ok", "en": ["He rushed away to the right.", "He rushed off to the right."]}
+{"id": "ct:fa28c9d7-fa8242f0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:502695ebe-5023013c4", "verdict": "ok", "en": ["I walked home on small clouds.", "I went home on small clouds."]}
+{"id": "ct:4cdfef04-4cc6f357", "verdict": "ok", "en": ["There was only darkness everywhere.", "There was just darkness everywhere."]}
+{"id": "r1:ce20c413a-ce2828c2a", "verdict": "reject", "reason": "nickname/name needs context"}
+{"id": "ct:f0f3dc7d-f0bdfa73", "verdict": "ok", "en": ["It is a lion.", "That is a lion."]}
+{"id": "r1:289768a0c-2899fe662", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "ct:2cf33d78-2c4df8fa", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a286adc-a2a319b", "verdict": "ok", "en": ["Hanna had not seen the new sign."]}
+{"id": "8s:0635667", "verdict": "ok", "en": ["People have been able to buy tickets to the competitions.", "People have been able to buy tickets for the competitions."]}
+{"id": "lb:329ab48ef-3266b366d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:5e385a879-5e355adbd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:c4d70ea8d-c4dc45921", "verdict": "ok", "en": ["It was almost sixty years ago.", "It was soon sixty years ago."]}
+{"id": "ct:fa1126ad-faca71e8", "verdict": "ok", "en": ["Did Gustav photograph any moose?", "Did Gustav photograph any elk?"]}
+{"id": "8s:db21d7c", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:2907933-29e0d50", "verdict": "ok", "en": ["Shopping economically can mean many different things.", "To shop economically can mean many different things."]}
+{"id": "r1:8e80a64c7-8e8b42bcb", "verdict": "ok", "en": ["She pointed at a point on the map.", "She pointed to a point on the map."]}
+{"id": "r1:ed6a78926-ed64595d4", "verdict": "ok", "en": ["James Chorley rushed up to his car.", "James Chorley rushed to his car."]}
+{"id": "r1:8d9882bd8-8d9ffb3c7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:56cc68b7c-56cefd7ca", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "r1:707eaaf73-70786b082", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4b226c7ac-4b2f93f0b", "verdict": "ok", "en": ["He was still shaking with cold.", "He was still shaking from cold.", "He still shook with cold."]}
+{"id": "r1:ce2689189-ce2fc0c63", "verdict": "reject", "reason": "nickname/name needs context"}
+{"id": "r1:22cac2ad8-22cf10e34", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:6947c52fd-694804a8d", "verdict": "reject", "reason": "nickname/name needs context"}
+{"id": "r1:7c33cefb-7c3bf2e5", "verdict": "ok", "en": ["The bridge has not floated away."]}
+{"id": "lb:32aed40a6-32d3a7eaa", "verdict": "ok", "en": ["In the fields, things grew much worse than usual.", "In the fields, it grew much worse than usual."]}
+{"id": "ct:a25f8e9-a2850da", "verdict": "ok", "en": ["Did you not see the sign?"]}
+{"id": "8s:be62633", "verdict": "reject", "reason": "political or violent content"}
+{"id": "r1:0359e674a-0351b0dac", "verdict": "ok", "en": ["My father was already over sixty years old.", "My father was already more than sixty years old."]}
+{"id": "ct:29351db-29ebcec", "verdict": "reject", "reason": "exercise question about unseen text"}
+{"id": "ct:9d264661-9d056cda", "verdict": "reject", "reason": "exercise question about unseen text"}
+{"id": "ct:fa99aa6d-fa29b475", "verdict": "ok", "en": ["They are wet."]}
+{"id": "r1:694d894e5-694f94f28", "verdict": "ok", "en": ["A black cloud of smoke came."]}
+{"id": "r1:01d7c9e98-01df9be8e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ce2e35ac4-ce2ca7c68", "verdict": "reject", "reason": "nickname/name needs context"}
+{"id": "r1:22cfcb356-22c373ea1", "verdict": "ok", "en": ["The elephants had also stopped.", "The elephants had stopped too."]}
+{"id": "r1:0f914d8ee-0f984d218", "verdict": "ok", "en": ["Macomber saw the lion now.", "Macomber now saw the lion."]}
+{"id": "r1:d395114cb-d391d272c", "verdict": "ok", "en": ["Her tone was completely calm again.", "Her tone was quite calm again."]}
+{"id": "r1:6947fa42e-694bb87fd", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "8s:88bc1a0", "verdict": "ok", "en": ["The water has destroyed roads, houses and fields."]}
+{"id": "lb:3276d6310-32432f1b0", "verdict": "ok", "en": ["She has not won a competition all winter.", "She has not won a competition the whole winter."]}
+{"id": "r1:7c39070c-7c3751bb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:beb8ac9", "verdict": "reject", "reason": "political or violent content"}
+{"id": "r1:01da44fef-01d4ecddb", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "8s:96d09a8", "verdict": "reject", "reason": "headline-like fragment"}
+{"id": "ct:9d360cdb-9dacf1d8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8d981d617-8d9a9fb68", "verdict": "ok", "en": ["He did not lie on any point."]}
+{"id": "r1:4b76cac3b-4b76d3d4d", "verdict": "ok", "en": ["I know a place where you can come in out of the cold.", "I know a place where one comes in out of the cold."]}
+{"id": "8s:be787ed", "verdict": "reject", "reason": "political or violent content"}
+{"id": "8s:1682477", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a830cfd-1a445e40", "verdict": "ok", "en": ["The city where I live is called Malmö.", "The town where I live is called Malmö."]}
+{"id": "ct:29588b7-29b6c84", "verdict": "reject", "reason": "exercise question about unseen text"}
+{"id": "r1:4b7f57cda-4b7f39996", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:32a7bd5-321027d", "verdict": "ok", "en": ["Those ideas are not new."]}
+{"id": "r1:56c494922-56c341e55", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:ce205827c-ce2032c2c", "verdict": "ok", "en": ["The station where they got off was called Jamsmokk."]}
+{"id": "ct:2c87d879-2cb275ba", "verdict": "ok", "en": ["Come to Skåne, the place where everything happens."]}
+{"id": "r1:ce244fa82-ce2b589a4", "verdict": "ok", "en": ["The street was quite wide just where they were standing.", "The street was quite wide right where they stood."]}
+{"id": "r1:acbdd128c-acb2aa7b2", "verdict": "ok", "en": ["Elena took a taxi to the house where the Morrisseys lived."]}
+{"id": "ct:f0d8fcbb-f0fa4203", "verdict": "ok", "en": ["When were you there last?", "When were you last there?"]}
+{"id": "r1:4b75f7d6d-4b7a03e2a", "verdict": "ok", "en": ["Sometimes foreign newspapers blew along the beach where he had walked."]}
+{"id": "r1:f78851ea-f78ffaba", "verdict": "ok", "en": ["On the way home, Helena walked past the house where Lennart lived.", "On the way home, Helena went past the house where Lennart lived."]}
+{"id": "r1:2dfe61117-2dfe14b82", "verdict": "ok", "en": ["That is where I come in.", "It is there that I come in."]}
+{"id": "8s:be3539e", "verdict": "ok", "en": ["It is a school where the children live."]}
+{"id": "r1:4fee426ee-4fe7c8d2f", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e330c9af-5e3ee4e80", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:61fa8bf7b-61f193653", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7e65f7af1-7e6176974", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8d9a7f5b1-8d9aa87ed", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a09149616-a0915f0a1", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:850c6f9", "verdict": "ok", "en": ["NATO is an organisation where countries' militaries cooperate.", "NATO is an organization where countries' militaries work together."]}
+{"id": "r1:ae8ba25bd-ae83b9c7c", "verdict": "ok", "en": ["They were going to stay where they were.", "They would stay where they were."]}
+{"id": "8s:bed95dd", "verdict": "ok", "en": ["Many flee from countries where there is war.", "Many people flee from countries where there is war."]}
+{"id": "8s:c422cd4", "verdict": "reject", "reason": "political or violent content"}
+{"id": "r1:b9dd88d2a-b9d1fb243", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03831af", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ebc8454db-ebce11fc7", "verdict": "ok", "en": ["He had to stay where he was."]}
+{"id": "8s:13d2608", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:8d97bc0bb-8d9e0ad36", "verdict": "ok", "en": ["The moon peeked out through ragged clouds.", "The moon peeped out through torn clouds."]}
+{"id": "r1:01df797b7-01dcffb52", "verdict": "ok", "en": ["They saw the sun rise over the clouds.", "They saw the sun come up over the clouds."]}
+{"id": "ct:fa8ed66b-fab4406e", "verdict": "ok", "en": ["I am going to cut grass.", "I am going to mow grass.", "I will cut grass."]}
+{"id": "r1:139121281-139e45bcc", "verdict": "ok", "en": ["The sun broke through between the clouds.", "The sun broke out between the clouds."]}
+{"id": "r1:13922251a-139962e69", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "r1:1399aeb0b-1396020fd", "verdict": "ok", "en": ["Outside, the darkness had begun to fall.", "Outside, the darkness had started to fall."]}
+{"id": "r1:139ee1c91-139185656", "verdict": "ok", "en": ["Outside, the darkness was on its way.", "Outside, darkness was on its way."]}
+{"id": "r1:3753964a6-375de2118", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "r1:3755c32ab-375650ed6", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:375c4c8ef-375d49fc9", "verdict": "reject", "reason": "odd or literary Swedish, not to imitate"}
+{"id": "r1:502e2ba42-50222b324", "verdict": "ok", "en": ["I walked as if on clouds.", "I walked as though on clouds."]}
+{"id": "r1:5e3bd6bf9-5e3c67876", "verdict": "ok", "en": ["The white clouds flew low.", "The white clouds were flying low."]}

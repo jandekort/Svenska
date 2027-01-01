@@ -203,3 +203,114 @@
 {"id": "lb:8a495da11-8a81c8320", "verdict": "ok", "en": ["What does it cost to be in hospital?", "How much does it cost to be in hospital?", "What does it cost to stay in hospital?"]}
 {"id": "8s:f96cff5", "verdict": "reject", "reason": "needs context: comparison with something unseen"}
 {"id": "8s:f9d0b88", "verdict": "ok", "en": ["Many young people move.", "Many young people are moving."]}
+{"id": "r1:8da20f506-8da15c658", "verdict": "ok", "en": ["Can you find your way to the station?", "Do you find your way to the station?"]}
+{"id": "r1:4b790557f-4b7d2d137", "verdict": "ok", "en": ["The sun rises.", "The sun is rising.", "The sun comes up.", "The sun is coming up."]}
+{"id": "ct:a20c34b-a2f3f31", "verdict": "ok", "en": ["Emil writes on the board.", "Emil is writing on the board."]}
+{"id": "r1:4b7839d26-4b7da0c58", "verdict": "ok", "en": ["Is there too much snow?", "Is it too much snow?"]}
+{"id": "r1:4e027712f-4e059687f", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:3e1b8ca", "verdict": "ok", "en": ["Swedish hospitals often have too little staff.", "Swedish hospitals often have too few staff."]}
+{"id": "ct:1a0ff315-1accaeee", "verdict": "ok", "en": ["When is your birthday?", "When do you have your birthday?"]}
+{"id": "ct:a26265d-a25f94c", "verdict": "ok", "en": ["How often do you shower?", "How often do you take a shower?"]}
+{"id": "r1:4e041ebc2-4e0d76a67", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:4b2e4b5a8-4b250fbfd", "verdict": "ok", "en": ["I am seventeen years old.", "I am seventeen."]}
+{"id": "ct:326c8b0-32c716c", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:d07badc-d0a04f8", "verdict": "ok", "en": ["They eat, drink, sing, and Jonas plays guitar.", "They eat, drink, sing, and Jonas plays the guitar.", "They are eating, drinking, singing, and Jonas is playing the guitar."]}
+{"id": "r1:4e0e2c488-4e037b9d7", "verdict": "ok", "en": ["Do I have any choice?", "Do I have a choice?"]}
+{"id": "r1:149a2c0a4-149f19a5d", "verdict": "ok", "en": ["Is that the station?", "Is it the station?"]}
+{"id": "r1:2df84faa9-2df9cf82a", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:f08c1669-f0ee7789", "verdict": "ok", "en": ["Do you like the painting?", "Do you like the picture?"]}
+{"id": "r1:ac5f6a9a-ac557a76", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:9db51329-9d3aaf1e", "verdict": "ok", "en": ["I stay on the beach.", "I remain sitting on the beach.", "I am staying on the beach."]}
+{"id": "ct:f037ee99-f099d477", "verdict": "ok", "en": ["Who loves classical music?"]}
+{"id": "r1:7dc70a985-7dce8d41e", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:1399f40", "verdict": "reject", "reason": "needs context: news sentence"}
+{"id": "ct:2c42f9e8-2c7499b0", "verdict": "ok", "en": ["Now I cannot shower.", "Now I cannot take a shower."]}
+{"id": "ct:a296cbd-a21111b", "verdict": "ok", "en": ["Emil listens to music.", "Emil is listening to music."]}
+{"id": "r1:0f9fc5921-0f92750b9", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8d9076ccb-8d9e64ab7", "verdict": "reject", "reason": "needs context: other side of what"}
+{"id": "r1:4fe9c9d4e-4fe40618e", "verdict": "ok", "en": ["Do you feel like working extra?", "Would you like to work extra?"]}
+{"id": "r1:2dfb721d0-2dfaae628", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:fa5bc655-fa0d86b1", "verdict": "ok", "en": ["Unfortunately, we cannot help you.", "We unfortunately cannot help you."]}
+{"id": "ct:1a7ced15-1a76d9a3", "verdict": "ok", "en": ["What do you want to drink?", "What would you like to drink?"]}
+{"id": "ct:d03cca6-d0b7fa9", "verdict": "ok", "en": ["Jonas meets Daniel at the station.", "Jonas is meeting Daniel at the station."]}
+{"id": "r1:ac57023c-ac5c460d", "verdict": "ok", "en": ["Maybe it will be sunny.", "Perhaps it will be sunny.", "Maybe there will be sun."]}
+{"id": "ct:1ac6bf70-1a2c404d", "verdict": "ok", "en": ["We often go to the theatre or to a concert.", "We often go to the theater or a concert."]}
+{"id": "r1:0f9334bb6-0f9759027", "verdict": "ok", "en": ["There are so many forests.", "There are so many woods."]}
+{"id": "r1:7c3dd231-7c311f45", "verdict": "ok", "en": ["Now there will probably be snow.", "Now it will probably snow."]}
+{"id": "ct:f0549508-f012c42e", "verdict": "ok", "en": ["Do you love classical music?"]}
+{"id": "ct:f063969d-f0a9163e", "verdict": "ok", "en": ["How often do you buy flowers?"]}
+{"id": "8s:9699102", "verdict": "ok", "en": ["The staff decide together which books the library will buy.", "The staff decides together which books the library is going to buy."]}
+{"id": "ct:f03ac79f-f0073fc2", "verdict": "ok", "en": ["It is my birthday today.", "I have my birthday today."]}
+{"id": "ct:d07ec9c-d05fbe4", "verdict": "ok", "en": ["Do you usually shower in the morning?", "Do you usually take a shower in the morning?"]}
+{"id": "r1:a59266912-a59d5891d", "verdict": "ok", "en": ["Do you want to know a secret?"]}
+{"id": "r1:acbcf157d-acb4c07a3", "verdict": "ok", "en": ["We are on the same side.", "We stand on the same side."]}
+{"id": "8s:db59b56", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:7e6490fb8-7e6583ba9", "verdict": "ok", "en": ["What do I live for?", "What am I living for?"]}
+{"id": "r1:4e0da3135-4e0704c09", "verdict": "ok", "en": ["He is seventeen years old."]}
+{"id": "ct:2c01dded-2cc3ffc8", "verdict": "ok", "en": ["Unfortunately, there is nothing we can do."]}
+{"id": "r1:74907166c-749c33a87", "verdict": "ok", "en": ["What do you want to drink?", "What would you like to drink?"]}
+{"id": "r1:139a8418b-139f84ac0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ac577475-ac530d5d", "verdict": "ok", "en": ["I do understand that everyone misses the sun.", "I certainly understand that everyone misses the sun."]}
+{"id": "ct:d006651-d049409", "verdict": "ok", "en": ["They meet people from two countries at the concert.", "They are meeting people from two countries at the concert."]}
+{"id": "ct:f0415379-f0b08315", "verdict": "reject", "reason": "exercise material: deliberately false statement"}
+{"id": "r1:ac57def0-ac59869e", "verdict": "ok", "en": ["Then the snow comes.", "Then comes the snow."]}
+{"id": "r1:8d9c25b52-8d9c9b344", "verdict": "ok", "en": ["You are not allowed to swim at the beach.", "One may not swim at the beach.", "At the beach you are not allowed to swim."]}
+{"id": "ct:f0aafd98-f0571d8d", "verdict": "ok", "en": ["Does she like classical music?"]}
+{"id": "r1:8dac56152-8dae0e445", "verdict": "ok", "en": ["They fix everything themselves.", "They take care of everything themselves."]}
+{"id": "ct:297bb4a-29d2bda", "verdict": "reject", "reason": "exercise material: speaker label in sentence"}
+{"id": "ct:fa3dc112-fad8f12b", "verdict": "ok", "en": ["It is Emil's birthday.", "Emil has his birthday."]}
+{"id": "ct:d0ecac2-d0cf1af", "verdict": "ok", "en": ["I never shower in the morning!", "I never take a shower in the morning!"]}
+{"id": "ct:f06efa8f-f003446d", "verdict": "ok", "en": ["He listens to music.", "He is listening to music."]}
+{"id": "ct:f034a165-f0398116", "verdict": "ok", "en": ["No, it is a secret.", "No, that is a secret."]}
+{"id": "ct:f095321f-f0ba12bc", "verdict": "reject", "reason": "needs context: 'också' refers to unseen text"}
+{"id": "ct:d09ef9e-d04655f", "verdict": "ok", "en": ["Unfortunately, he is not in right now.", "He is unfortunately not in right now."]}
+{"id": "ct:faeec074-fa6b187d", "verdict": "ok", "en": ["We eat and drink.", "We are eating and drinking."]}
+{"id": "r1:fbc0cb65e-fbc12ea9d", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8d911150a-8d959afce", "verdict": "ok", "en": ["Harald knows the forest.", "Harald knows the woods."]}
+{"id": "ct:f01e85f6-f01a8692", "verdict": "ok", "en": ["Do you paint?", "Are you painting?"]}
+{"id": "r1:5e3f7e700-5e3f74883", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:db73138", "verdict": "reject", "reason": "needs context: unclear 'hon', news sentence"}
+{"id": "r1:d278ac6c5-d27c493d4", "verdict": "ok", "en": ["She is taking a shower.", "She is showering."]}
+{"id": "lb:2aa8f8a9-2a5f668f", "verdict": "ok", "en": ["Inez looks and listens in all directions.", "Inez is looking and listening in all directions."]}
+{"id": "ct:f037ceb4-f005500c", "verdict": "ok", "en": ["Do you have secrets?", "Do you have any secrets?"]}
+{"id": "ct:4ccb0c50-4cb418e3", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:ac553c49-ac525dfe", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29050e3-29eb9bd", "verdict": "ok", "en": ["Unfortunately, luck is not quite on your side.", "Unfortunately, you do not quite have luck on your side."]}
+{"id": "r1:139178eae-139786392", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:f0ae917a-f094d949", "verdict": "ok", "en": ["From the station she takes a taxi home.", "She takes a taxi home from the station."]}
+{"id": "ct:fae861bc-fa4c133e", "verdict": "ok", "en": ["I can drive you to the station."]}
+{"id": "ct:1a53a5d9-1a49a983", "verdict": "ok", "en": ["How often do you listen to Swedish music?"]}
+{"id": "ct:29ef2fc-29311d7", "verdict": "ok", "en": ["I like to go out and listen to music.", "I like going out and listening to music."]}
+{"id": "r1:fbc7c8ce0-fbc0f7904", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c39e1f4-7c32ca1e", "verdict": "ok", "en": ["I mean that I like to look at paintings.", "I mean that I like looking at paintings."]}
+{"id": "8s:cc19279", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:cc4098c", "verdict": "reject", "reason": "error in the Swedish: 'är är'"}
+{"id": "8s:f952ccf", "verdict": "ok", "en": ["We can still see the concert."]}
+{"id": "8s:0325cd8", "verdict": "ok", "en": ["Many thousands will go to the concert.", "Many thousands are going to go to the concert."]}
+{"id": "8s:03bd979", "verdict": "ok", "en": ["The city of Fastiv is located near the capital Kiev.", "The city of Fastiv lies near the capital Kiev.", "The city of Fastiv is near the capital Kiev."]}
+{"id": "8s:0a19c36", "verdict": "reject", "reason": "specific organisation and event a learner cannot place"}
+{"id": "ct:2ca7fffe-2cb07cb3", "verdict": "ok", "en": ["What do you want to buy?"]}
+{"id": "ct:a2e3337-a2e74bc", "verdict": "ok", "en": ["Why do you not listen?", "Why are you not listening?"]}
+{"id": "r1:7e4b8e791-7e4476f04", "verdict": "ok", "en": ["It just feels that way.", "It just feels like that."]}
+{"id": "ct:fa35fd39-faf58fed", "verdict": "ok", "en": ["They buy and sell.", "They are buying and selling."]}
+{"id": "ct:facb87e3-fa1c273e", "verdict": "ok", "en": ["What are you going to buy?", "What will you buy?"]}
+{"id": "r1:acbe293f3-acb0e4c51", "verdict": "reject", "reason": "needs context: 'då' refers to unseen text"}
+{"id": "r1:ae84bba5d-ae8387bed", "verdict": "ok", "en": ["He listens to Gizi.", "He is listening to Gizi."]}
+{"id": "ct:1afd598f-1adf3c9d", "verdict": "ok", "en": ["I will take care of the food!", "I will fix the food!"]}
+{"id": "r1:d02b5eb8-d02f6a66", "verdict": "ok", "en": ["Dad stops and listens.", "Daddy stops and listens."]}
+{"id": "ct:29ec8a3-2934c32", "verdict": "reject", "reason": "exercise material: speaker label in sentence"}
+{"id": "r1:d27c3a328-d2759bdae", "verdict": "ok", "en": ["It feels very nice.", "It feels very good."]}
+{"id": "ct:9d02b594-9dde1c9b", "verdict": "ok", "en": ["It feels that way.", "It feels like that."]}
+{"id": "ct:a201fb9-a2d67e5", "verdict": "ok", "en": ["What do they drink?", "What are they drinking?"]}
+{"id": "r1:1399dd9ca-139dc005f", "verdict": "ok", "en": ["We too have to live, after all.", "Even we have to live, after all.", "We too must live."]}
+{"id": "ct:a2091fb-a2480cb", "verdict": "ok", "en": ["What do they buy?", "What are they buying?"]}
+{"id": "ct:a20f7b3-a233e08", "verdict": "ok", "en": ["What do they drink with the food?", "What do they drink with the meal?", "What are they drinking with the food?"]}
+{"id": "ct:a212220-a219afc", "verdict": "ok", "en": ["What do you drink?", "What are you drinking?"]}
+{"id": "r1:5e38eface-5e3508d66", "verdict": "reject", "reason": "colloquial doubled subject, not to imitate"}
+{"id": "ct:a224681-a20c81a", "verdict": "ok", "en": ["What does Bosse drink?", "What is Bosse drinking?"]}
+{"id": "r1:67230e813-6720e6415", "verdict": "ok", "en": ["The child is alive, Louis.", "The child lives, Louis."]}
+{"id": "ct:a22c636-a2e8e81", "verdict": "ok", "en": ["He does not drink.", "He is not drinking."]}
+{"id": "r1:749392c0c-7491e5a0e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a24c498-a236d97", "verdict": "ok", "en": ["Who does Hassan want to live with?", "With whom does Hassan want to live?"]}
+{"id": "r1:7494839a2-749fd8ed7", "verdict": "ok", "en": ["We can buy ourselves things.", "We can buy things for ourselves."]}
+{"id": "r1:749574785-74956d56f", "verdict": "ok", "en": ["I will fix that.", "I will take care of that.", "I will sort that out."]}

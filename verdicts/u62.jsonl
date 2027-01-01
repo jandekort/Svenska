@@ -245,3 +245,142 @@
 {"id": "lb:b1c762cad-b16939b66", "verdict": "ok", "en": ["Do you know how many were on board?", "Do you know how many people were on board?"]}
 {"id": "8s:0629f37", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:06b62b3", "verdict": "ok", "en": ["She scolded the world's leaders.", "She told off the world's leaders.", "She scolded the leaders of the world."]}
+{"id": "ct:4c136a52-4cc7dad4", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d36a1af-9d6ad218", "verdict": "ok", "en": ["Check the temperature of the one who is sick.", "Check the temperature of the one who is ill."]}
+{"id": "ct:d0374cf-d0d6d4e", "verdict": "ok", "en": ["I am freezing like a dog.", "I am as cold as a dog."]}
+{"id": "r1:01dd17bd9-01dea07f4", "verdict": "ok", "en": ["This became too much for the mouse.", "This was too much for the mouse."]}
+{"id": "lb:1036d6f2-106298c0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d2707aeaa-d2755c6de", "verdict": "ok", "en": ["The three are on a boat, it seems.", "The three of them are on a boat, it seems."]}
+{"id": "ct:f04259c9-f00b29bb", "verdict": "ok", "en": ["We rolled out onto Nygatan."]}
+{"id": "ct:2c834363-2c834c3d", "verdict": "ok", "en": ["Do you dream of a red cottage by a lake?", "Are you dreaming of a red cottage by a lake?"]}
+{"id": "ct:9d080bfb-9d37100e", "verdict": "ok", "en": ["I answer yes and suggest twelve o'clock.", "I answer yes and propose twelve o'clock."]}
+{"id": "r1:5e332556d-5e3e50d2c", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:2cf771d2-2c4cdea7", "verdict": "ok", "en": ["There are a lot of dishes standing everywhere here, you know.", "There are a lot of dirty dishes everywhere here."]}
+{"id": "ct:3256c57-320f882", "verdict": "ok", "en": ["Ban mobile phones on trains and buses.", "Forbid mobile phones on trains and buses.", "Ban cell phones on trains and buses."]}
+{"id": "ct:4c4667dc-4cbe8cb6", "verdict": "ok", "en": ["He put his arm around her."]}
+{"id": "ct:f0b24915-f036be3c", "verdict": "ok", "en": ["Every province has its own flower and its own song.", "All provinces have their own flower and their own song."]}
+{"id": "ct:f09c8820-f0a05f49", "verdict": "ok", "en": ["Do the birds not freeze in the winter?", "Are the birds not cold in the winter?"]}
+{"id": "r1:35397ba2a-3534f99b2", "verdict": "ok", "en": ["He heard the dogs bark when she came.", "He heard the dogs barking when she came."]}
+{"id": "r1:8d9398f61-8d922cfee", "verdict": "ok", "en": ["At night the fox eats up the young.", "At night the fox eats the cubs."]}
+{"id": "r1:ac5b3bad-ac521971", "verdict": "ok", "en": ["I understand, the cow seems to want to say."]}
+{"id": "8s:465fd63", "verdict": "reject", "reason": "unsuitable: violent news"}
+{"id": "ct:f01f7c2a-f04b0059", "verdict": "ok", "en": ["We are going to go and demonstrate then, you know.", "We are going to go and demonstrate then, after all."]}
+{"id": "lb:2a32efc1-2afd73f7", "verdict": "ok", "en": ["The train begins to roll.", "The train starts to roll.", "The train is starting to roll."]}
+{"id": "lb:32d301014-3231dcbe8", "verdict": "ok", "en": ["It was a powerful earthquake.", "It was a strong earthquake."]}
+{"id": "ct:f0a17a19-f01960d7", "verdict": "ok", "en": ["He suggested a plan to the king.", "He proposed a plan to the king."]}
+{"id": "lb:15e25eb3-152c082c", "verdict": "ok", "en": ["There was smoke, and the whole plane shook.", "It was smoking, and the whole plane shook."]}
+{"id": "r1:d39621218-d39089222", "verdict": "ok", "en": ["They walked through the shop over to the counter.", "They went through the shop over to the counter."]}
+{"id": "ct:9d9f13c1-9d8394e3", "verdict": "ok", "en": ["I throw out my arms.", "I spread my arms."]}
+{"id": "ct:f0028739-f0aadf63", "verdict": "ok", "en": ["Is there water on the moon?"]}
+{"id": "r1:ebc064b7f-ebcebaf23", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:cb4791563-cb4da916a", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aed82cd-2a36114f", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:ac5b44d2-ac55c4c5", "verdict": "ok", "en": ["One slowly begins to walk away from the cow.", "You slowly start to walk away from the cow."]}
+{"id": "lb:2aff0379-2ad807b1", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:139ae196f-139868329", "verdict": "ok", "en": ["He had collapsed under a spruce.", "He had collapsed under a fir tree."]}
+{"id": "8s:729b517", "verdict": "reject", "reason": "unsuitable: violent news"}
+{"id": "r1:2df8749bc-2df1658fa", "verdict": "ok", "en": ["He forgot where he was."]}
+{"id": "r1:56ccf2e6d-56c7cfd3f", "verdict": "ok", "en": ["It was Manda's cottage that was burning.", "It was Manda's cottage that was on fire."]}
+{"id": "lb:b1e2e3fc3-b1541a5ef", "verdict": "ok", "en": ["With a few powerful strokes the boat glided out from the jetty.", "With a few strong strokes the boat glided out from the dock."]}
+{"id": "r1:a0932aa39-a09e4cd9f", "verdict": "ok", "en": ["She suggested lunch at the hospital.", "She proposed lunch at the hospital."]}
+{"id": "ct:2c690d4c-2c5cd7c4", "verdict": "ok", "en": ["So far I have not received any answers at all.", "So far I have not gotten any answers at all."]}
+{"id": "r1:4e0be8f0e-4e065ccef", "verdict": "ok", "en": ["Her father walks up to the counter.", "Her father goes up to the counter.", "Her father is walking up to the counter."]}
+{"id": "ct:f0b3ec10-f01ecc1b", "verdict": "ok", "en": ["They have forbidden it.", "They have banned it.", "It has been banned."]}
+{"id": "r1:672d7fa57-67290c5d2", "verdict": "ok", "en": ["He raised his arms towards the sky.", "He lifted his arms towards the sky."]}
+{"id": "r1:4e0dbdfd0-4e0c2200c", "verdict": "ok", "en": ["The landscape, the trees, the rocks, the sky, everything was grey.", "The landscape, the trees, the cliffs, the sky, everything was gray."]}
+{"id": "r1:07729ae1d-0771d25d8", "verdict": "ok", "en": ["I went down to the beach with the children.", "I drove down to the beach with the children."]}
+{"id": "ct:f0ade79f-f005bbe2", "verdict": "ok", "en": ["There are people on the moon."]}
+{"id": "r1:4b7e5f2d1-4b7d039e4", "verdict": "ok", "en": ["Outside, the temperature had begun to drop again.", "Outside, the temperature had started to fall again."]}
+{"id": "ct:fa1b3f8f-fab5f691", "verdict": "ok", "en": ["Suddenly he felt that he was cold.", "Suddenly he felt that he was freezing."]}
+{"id": "r1:d27723109-d2770c432", "verdict": "ok", "en": ["It is two degrees below zero.", "It is minus two degrees."]}
+{"id": "r1:ed6bdb00c-ed671f8e0", "verdict": "ok", "en": ["The dog continued to bark.", "The dog kept barking."]}
+{"id": "r1:c4d2d08d6-c4d7286da", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ac525505-ac557578", "verdict": "ok", "en": ["The cow comes along a few steps but stops.", "The cow follows for a few steps but stops."]}
+{"id": "lb:3282b4eec-32cceb18b", "verdict": "ok", "en": ["Germany won its group by a wide margin.", "Germany won its group convincingly."]}
+{"id": "ct:f09c2c7c-f0355600", "verdict": "ok", "en": ["Several thousand soldiers attacked the king and his men."]}
+{"id": "8s:4cccef0", "verdict": "ok", "en": ["Several hundred thousand demonstrated in the streets.", "Several hundred thousand people demonstrated in the streets."]}
+{"id": "r1:9a717a133-9a7b5591e", "verdict": "ok", "en": ["Lightning shot from Boel's eyes.", "Lightning flashed from Boel's eyes."]}
+{"id": "r1:839c3aeb4-83961275b", "verdict": "ok", "en": ["The car rolled slowly away along the quiet street.", "The car slowly rolled off along the silent street."]}
+{"id": "r1:4e08bbb02-4e0193887", "verdict": "ok", "en": ["We walked down towards the cottage.", "We went down towards the cottage."]}
+{"id": "8s:881d0ce", "verdict": "ok", "en": ["It was an unusually powerful earthquake.", "It was an unusually strong earthquake."]}
+{"id": "lb:b165611e6-b19f80c68", "verdict": "ok", "en": ["We can fish instead, suggested Joakim.", "We can go fishing instead, Joakim suggested."]}
+{"id": "8s:729bdcb", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:61f69c597-61f1fb427", "verdict": "ok", "en": ["Behind the counter stood a young girl.", "A young girl stood behind the counter."]}
+{"id": "ct:2945432-290e148", "verdict": "ok", "en": ["Ban all sports!", "Forbid all sport!"]}
+{"id": "ct:4cfc66b9-4ccc23b9", "verdict": "ok", "en": ["The arms begin at the shoulders.", "The arms start at the shoulders."]}
+{"id": "ct:f058d21d-f0c50b37", "verdict": "ok", "en": ["How many provinces are there?"]}
+{"id": "lb:2a7ae3ee-2aa1e87c", "verdict": "ok", "en": ["Finally he is sitting on the branch next to us.", "In the end he sits on the branch beside us."]}
+{"id": "r1:b9d130a32-b9dc83717", "verdict": "ok", "en": ["The moon was rising.", "The moon was about to rise."]}
+{"id": "r1:61f12d36d-61f4ae429", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:42dab6d91-42d87910e", "verdict": "ok", "en": ["As every winter, the harbour froze.", "Like every winter, the harbor froze."]}
+{"id": "r1:61f3ffc81-61f1aab3b", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:7c3d0fd7-7c370814", "verdict": "ok", "en": ["We must think of the fox.", "We have to think about the fox."]}
+{"id": "r1:c4d6f06f6-c4dfc4921", "verdict": "reject", "reason": "unsuitable: crude, needs context"}
+{"id": "lb:32173f2c3-323158a46", "verdict": "ok", "en": ["The ice on Antarctica will melt completely in the summer.", "The ice in Antarctica is going to melt completely in the summer."]}
+{"id": "lb:32a19330d-32cc3233b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:320fcff16-323d5d272", "verdict": "reject", "reason": "unsuitable: violent news"}
+{"id": "8s:7217a8e", "verdict": "ok", "en": ["Many people demonstrate in the streets of Copenhagen.", "Many people are demonstrating in the streets of Copenhagen."]}
+{"id": "r1:61fea7b9c-61f13de3c", "verdict": "ok", "en": ["How high up was he?"]}
+{"id": "r1:4e0e3fe90-4e0226a39", "verdict": "ok", "en": ["At first they thought that the cottage was empty.", "At first they believed that the cottage was empty."]}
+{"id": "8s:bedd85f", "verdict": "ok", "en": ["It ended with a powerful earthquake.", "It ended with a strong earthquake."]}
+{"id": "lb:10f98e35-10ce3c08", "verdict": "ok", "en": ["We can talk to Anita, I suggested.", "We can speak with Anita, I suggested."]}
+{"id": "lb:324f56992-32fcc52a8", "verdict": "ok", "en": ["So far forty houses have burned down.", "Forty houses have burned down so far."]}
+{"id": "r1:6cc2c84b-6cc17630", "verdict": "ok", "en": ["I will do the dishes before I go.", "I will do the washing-up before I leave."]}
+{"id": "ct:f00f3ac0-f086abce", "verdict": "ok", "en": ["Put your arms on your chest!", "Lay your arms on your chest!"]}
+{"id": "ct:f075f975-f0833407", "verdict": "ok", "en": ["Småland is a province."]}
+{"id": "r1:4fe4ce1e0-4fe5faaf2", "verdict": "ok", "en": ["After the coffee they went down to town.", "After coffee they drove down to town."]}
+{"id": "r1:d3995d10a-d39c4bc8e", "verdict": "ok", "en": ["I like cows."]}
+{"id": "r1:a09d4d296-a09f69dd7", "verdict": "ok", "en": ["I liked getting Christmas presents and decorating the tree.", "I liked to get Christmas presents and decorate the Christmas tree."]}
+{"id": "r1:0e9b8b74e-0e97db3e2", "verdict": "ok", "en": ["Actually, I did not like demonstrating at all.", "Really, I did not like to demonstrate at all."]}
+{"id": "8s:dba6b3f", "verdict": "ok", "en": ["He thinks that people should demonstrate in some other way.", "He thinks people should demonstrate in another way."]}
+{"id": "r1:375975c71-375e03383", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:06296ae", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a48864d-a4047bd", "verdict": "ok", "en": ["Åsa likes fish better than meat.", "Åsa likes fish more than meat."]}
+{"id": "ct:d0e7dbd-d0178ad", "verdict": "ok", "en": ["Who likes nature best?", "Who likes nature the most?"]}
+{"id": "lb:b1770dbee-b13b9217f", "verdict": "ok", "en": ["I thought I heard a car."]}
+{"id": "ct:f08c8746-f0a06a87", "verdict": "ok", "en": ["I do not like school!"]}
+{"id": "ct:f09579b8-f019c5ee", "verdict": "ok", "en": ["They like their car."]}
+{"id": "ct:f05a38b6-f0de8346", "verdict": "ok", "en": ["I like cars!"]}
+{"id": "r1:ebc87fc2d-ebc29f02a", "verdict": "ok", "en": ["Two foxes, he thought."]}
+{"id": "r1:502e5c172-502c95c7d", "verdict": "ok", "en": ["Imagine if I had ended up behind a counter!", "What if I had ended up behind a counter!"]}
+{"id": "r1:d39b0b805-d3973d1dc", "verdict": "ok", "en": ["She forbade herself to think about Dan.", "She forbade herself from thinking of Dan."]}
+{"id": "r1:4fe91266b-4fe0a1c32", "verdict": "ok", "en": ["She had intended to suggest it earlier, but always forgotten.", "She had meant to suggest it earlier, but had always forgotten."]}
+{"id": "r1:69472145d-694d21e93", "verdict": "ok", "en": ["Did you not think of that when the lightning struck?", "Did you not think about that when the lightning struck?"]}
+{"id": "r1:d39bd8024-d392ea064", "verdict": "ok", "en": ["I intend to take the job that Dad has suggested.", "I am going to take the job that Dad has suggested."]}
+{"id": "r1:7067e8eca-706c90ce1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:880ee5f", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:3757cec26-375dea320", "verdict": "reject", "reason": "not Swedish to imitate"}
+{"id": "ct:f0abfd9d-f051a022", "verdict": "ok", "en": ["Ali Benachem intends to open a restaurant.", "Ali Benachem is planning to open a restaurant."]}
+{"id": "r1:4e093c35a-4e0b168a7", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:9da50336-9d958789", "verdict": "ok", "en": ["I am thinking of the right to drive a car.", "I am thinking about the right to drive."]}
+{"id": "lb:b1395c130-b1de30e46", "verdict": "ok", "en": ["He had not intended to go by boat.", "He had not planned to go by boat."]}
+{"id": "lb:326bede81-32c406558", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:85a9e0f", "verdict": "ok", "en": ["At first I thought that it was an earthquake.", "I first thought it was an earthquake."]}
+{"id": "8s:f3503fc", "verdict": "reject", "reason": "unsuitable: violent news"}
+{"id": "8s:16a66d8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:cb4d2468e-cb4512f09", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:be89c8d", "verdict": "ok", "en": ["Many believe that it will be the most difficult match so far.", "Many think that it will be the hardest match so far."]}
+{"id": "r1:0e9d58147-0e918348c", "verdict": "reject", "reason": "not Swedish to imitate"}
+{"id": "ct:2cee4387-2c100034", "verdict": "reject", "reason": "exercise material"}
+{"id": "ct:2cf009a3-2c75f2ff", "verdict": "ok", "en": ["People believed that the animal would come if you said the name.", "They thought that the animal would come if one said the name."]}
+{"id": "ct:a4bf8ec-a4cfb9a", "verdict": "ok", "en": ["I think that you will have a pleasant journey!", "I think you are going to have a nice trip!"]}
+{"id": "8s:3e06a92", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fadb1902-fa18fd1e", "verdict": "ok", "en": ["The temperature is lower at night than during the day.", "The temperature is lower at night than in the daytime."]}
+{"id": "r1:b9dfcf4b2-b9dee2294", "verdict": "ok", "en": ["Look, the moon has almost set.", "Look, the moon has almost gone down."]}
+{"id": "r1:00e5abe8-00ec0744", "verdict": "reject", "reason": "not Swedish to imitate"}
+{"id": "lb:32f37bee9-32fb20e25", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "lb:b17f83b27-b1ce6702e", "verdict": "ok", "en": ["The moon had not risen.", "The moon had not come up."]}
+{"id": "r1:672da4ae7-672be401d", "verdict": "ok", "en": ["She cast a glance down towards the street.", "She threw a glance down at the street."]}
+{"id": "lb:10288ce8-106bc970", "verdict": "ok", "en": ["Up at the blackboard the teacher is talking about earthquakes.", "At the blackboard the teacher talks about earthquakes."]}
+{"id": "r1:8e814af18-8e8ba86fc", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:10e1abac-10968ce7", "verdict": "ok", "en": ["There they bought a yellow moon made of paper.", "There they bought a yellow paper moon."]}
+{"id": "r1:8e8cb6d78-8e8dabe8a", "verdict": "ok", "en": ["Sven looked down at the ground."]}
+{"id": "r1:8e8dd88a2-8e8cb357c", "verdict": "ok", "en": ["He ran all the way down to the car."]}
+{"id": "8s:72f9b8f", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa186dd3-faa7d655", "verdict": "ok", "en": ["Helena and Lisa were cold.", "Helena and Lisa were freezing."]}
+{"id": "r1:a59255f97-a5976d8d2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b10cb7", "verdict": "ok", "en": ["The accident began with a big earthquake.", "The disaster started with a large earthquake."]}
+{"id": "ct:fa58874b-faaaf24d", "verdict": "ok", "en": ["I fell and broke my arm in two places."]}
+{"id": "lb:32b5b8302-3202b4b85", "verdict": "ok", "en": ["It was an earthquake."]}
+{"id": "8s:7e98215", "verdict": "ok", "en": ["Several earthquakes shook the ground in the meantime.", "Several earthquakes shook the ground meanwhile."]}
+{"id": "r1:ac531c21-ac503940", "verdict": "ok", "en": ["I scared the fox when I stood up.", "I frightened the fox when I got up."]}

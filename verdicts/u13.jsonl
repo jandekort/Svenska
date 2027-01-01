@@ -291,3 +291,117 @@
 {"id": "8s:7bb31f3", "verdict": "ok", "en": ["No one is allowed to live there.", "Nobody is allowed to live there.", "No one may live there."]}
 {"id": "lb:2aef386d-2a8db7ad", "verdict": "ok", "en": ["How are they going to be able to live here?", "How will they be able to live here?"]}
 {"id": "8s:7bf0440", "verdict": "reject", "reason": "specific person or organisation a learner cannot place"}
+{"id": "ct:1a719e00-1aa461fd", "verdict": "ok", "en": ["I have a sister."]}
+{"id": "ct:1a10b69b-1a054943", "verdict": "ok", "en": ["She is a lawyer."]}
+{"id": "ct:2c308aaf-2c50d07a", "verdict": "ok", "en": ["I am looking for a job because I am unemployed.", "I am looking for work because I am unemployed."]}
+{"id": "r1:7e49f7872-7e483e397", "verdict": "ok", "en": ["Grandma does not hear.", "Grandmother does not hear.", "Grandma cannot hear."]}
+{"id": "ct:f03c7f8f-f0f57e4b", "verdict": "ok", "en": ["Peter has a wife."]}
+{"id": "ct:1aab8b9b-1a6f5a1a", "verdict": "ok", "en": ["I have a brother."]}
+{"id": "lb:b145168d8-b19bb323a", "verdict": "ok", "en": ["The job takes far too much time.", "Work takes far too much time."]}
+{"id": "ct:f093f79f-f06f4739", "verdict": "ok", "en": ["A dear child has many names.", "A beloved child has many names."]}
+{"id": "r1:4575c503-457255dd", "verdict": "ok", "en": ["Mom always complains.", "Mom is always complaining.", "Mum always complains."]}
+{"id": "8s:88a6e2e", "verdict": "reject", "reason": "needs context: news item about a specific verdict"}
+{"id": "ct:1a7070d4-1ac0da61", "verdict": "ok", "en": ["You start school when you are six or seven years old.", "One starts school when one is six or seven years old."]}
+{"id": "ct:f001b8f7-f0efe6e3", "verdict": "ok", "en": ["We see a lot of shops.", "We see a lot of stores."]}
+{"id": "ct:2c7dd1e7-2cc07fe2", "verdict": "ok", "en": ["I am unemployed, so I have to look for a job.", "I am unemployed, so I must look for work."]}
+{"id": "ct:290ce1f-29579b5", "verdict": "ok", "en": ["Do you agree with Grandma?", "Do you agree with Grandmother?"]}
+{"id": "ct:1af35205-1a3bc2f5", "verdict": "ok", "en": ["I have to go to the bank.", "I must go to the bank."]}
+{"id": "r1:a59154e87-a594b2b54", "verdict": "reject", "reason": "needs context: odd line from a novel"}
+{"id": "ct:a2ad0d0-a2fb5bc", "verdict": "ok", "en": ["Klara has a brother."]}
+{"id": "r1:bb977a1e9-bb9b0baa8", "verdict": "ok", "en": ["Dad is absolutely right.", "Dad is completely right."]}
+{"id": "ct:a2332af-a298279", "verdict": "ok", "en": ["Emil has a new teacher."]}
+{"id": "r1:7e44d0d0b-7e4d94aaa", "verdict": "ok", "en": ["The child gets the name Ernst Mikael.", "The child is given the name Ernst Mikael."]}
+{"id": "r1:4e0a4ee89-4e02676f8", "verdict": "ok", "en": ["He is in with Mom.", "He is inside with Mom.", "He is in with Mum."]}
+{"id": "8s:ccb7ba8", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7ed6f51", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "r1:fbcf1f244-fbcc5df81", "verdict": "ok", "en": ["The boy is sleeping.", "The boy sleeps.", "The boy is asleep."]}
+{"id": "r1:ae83f4b03-ae819fcc6", "verdict": "ok", "en": ["Lots of girls are taking jobs now.", "Lots of girls take jobs now."]}
+{"id": "ct:1a960700-1a1fc1ca", "verdict": "ok", "en": ["He is a lawyer."]}
+{"id": "r1:70729c006-7077f67ce", "verdict": "reject", "reason": "error: comma missing before the vocative"}
+{"id": "ct:f0ad83f4-f0950506", "verdict": "ok", "en": ["Do you have money in the bank?"]}
+{"id": "r1:0e9499adb-0e9aa8f9d", "verdict": "reject", "reason": "colloquial spelling: nåt"}
+{"id": "r1:4b73277eb-4b753f14d", "verdict": "ok", "en": ["Johan is going to be an actor.", "Johan is going to become an actor.", "Johan will become an actor."]}
+{"id": "ct:f02ecf90-f071e882", "verdict": "ok", "en": ["Mrs Gustavsson is not happy.", "Mrs Gustavsson is not glad."]}
+{"id": "r1:ddc9b7396-ddcc0e65b", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:f0e2dfb8-f054379b", "verdict": "ok", "en": ["We have to find new customers!", "We must find new customers!"]}
+{"id": "lb:b1241b789-b130af1c8", "verdict": "reject", "reason": "error: comma missing before the vocative; line of dialogue"}
+{"id": "8s:ccb6fc8", "verdict": "reject", "reason": "needs context: news item about a specific verdict"}
+{"id": "ct:d0c984b-d0d6d7e", "verdict": "ok", "en": ["Is Annika in?", "Is Annika inside?"]}
+{"id": "ct:fa2d6123-fa567b86", "verdict": "ok", "en": ["Is it open now?"]}
+{"id": "8s:db485e4", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:2ac99b57-2a9d7093", "verdict": "ok", "en": ["She does not hear Grandma Karolina and Grandma Hedvig.", "She does not hear Grandmother Karolina and Grandmother Hedvig.", "She cannot hear Grandma Karolina and Grandma Hedvig."]}
+{"id": "r1:0e9df8ce5-0e9b3f389", "verdict": "reject", "reason": "not to imitate: colloquial trailing 'kanske'"}
+{"id": "r1:56c6dde40-56cb7038d", "verdict": "reject", "reason": "needs context: whose sister"}
+{"id": "ct:f001daf7-f0fc6211", "verdict": "ok", "en": ["I do not need a lawyer.", "I need no lawyer."]}
+{"id": "8s:c4026ec", "verdict": "reject", "reason": "headline fragment fused with the sentence"}
+{"id": "r1:6e53972bc-6e5fada3e", "verdict": "ok", "en": ["He has money in the bank."]}
+{"id": "r1:0e9da5b21-0e9ae1890", "verdict": "reject", "reason": "dated form of address: bror Lars"}
+{"id": "ct:51adbd69-51e7b9b3", "verdict": "reject", "reason": "exercise material: stray letter before the sentence"}
+{"id": "ct:9dbd8418-9d63c1de", "verdict": "ok", "en": ["Which names are common?", "What names are common?"]}
+{"id": "ct:fa5cf83f-fac74d95", "verdict": "reject", "reason": "needs context: unclear 'ett annat'"}
+{"id": "r1:4b7f45e94-4b7671ebe", "verdict": "reject", "reason": "needs context: correction of an unseen statement"}
+{"id": "ct:1a5622d6-1a6cdff9", "verdict": "ok", "en": ["He has to check that.", "He must check that.", "He has to check that out."]}
+{"id": "ct:f06e770a-f0136bf6", "verdict": "ok", "en": ["I never wake up."]}
+{"id": "8s:9636cc4", "verdict": "ok", "en": ["More and more people are without a job.", "More and more people are without jobs.", "More and more are without a job."]}
+{"id": "r1:4e0cd620d-4e07ac583", "verdict": "ok", "en": ["Do you mean that he does not really have a lot of money?", "Do you mean that he does not actually have a lot of money?"]}
+{"id": "ct:a23d6f9-a2731fb", "verdict": "ok", "en": ["She is unemployed sometimes.", "She is sometimes unemployed."]}
+{"id": "r1:7e40f9018-7e412461c", "verdict": "reject", "reason": "needs context: ambiguous 'står över'"}
+{"id": "ct:a2e75e9-a2166c2", "verdict": "ok", "en": ["What is he going to do at the bank on Tuesday?", "What will he do at the bank on Tuesday?"]}
+{"id": "r1:56c07cbd3-56cce276b", "verdict": "ok", "en": ["We cannot pay them any salary.", "We cannot pay them any wages."]}
+{"id": "r1:4fee58f30-4fe09feb4", "verdict": "ok", "en": ["She has such kind parents, after all.", "She has such nice parents, after all."]}
+{"id": "r1:56c968be2-56c2fbaa6", "verdict": "reject", "reason": "needs context: answer to an unseen remark"}
+{"id": "ct:d0e6cdb-d027b56", "verdict": "ok", "en": ["Åsa has a sister and a brother."]}
+{"id": "ct:f0166608-f0bd3212", "verdict": "ok", "en": ["The mother meets a new man.", "The mother is meeting a new man."]}
+{"id": "r1:4b2d8e205-4b2998e56", "verdict": "reject", "reason": "ambiguous idiom: 'sitter inne' (is in prison)"}
+{"id": "8s:cc50582", "verdict": "ok", "en": ["The school is open as usual again on Friday."]}
+{"id": "8s:96fb73b", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "ct:a2f61d9-a25df24", "verdict": "ok", "en": ["Linda wakes up at half past six.", "Linda wakes at half past six."]}
+{"id": "8s:3eee78f", "verdict": "reject", "reason": "needs context: unclear 'så här'"}
+{"id": "8s:3e6520c", "verdict": "ok", "en": ["Lots of people are without a job.", "Lots of people are without jobs.", "Lots of people are out of work."]}
+{"id": "ct:a24639d-a299caa", "verdict": "ok", "en": ["He also wants to meet a new woman.", "He wants to meet a new woman too."]}
+{"id": "r1:7e409470c-7e43b2921", "verdict": "ok", "en": ["Grandpa and Grandma are not coming back.", "Grandpa and Grandma do not come back.", "Grandfather and Grandmother are not coming back."]}
+{"id": "ct:a24e47e-a23edd7", "verdict": "ok", "en": ["Klara is not sleeping.", "Klara does not sleep.", "Klara is not asleep."]}
+{"id": "r1:2df13db2e-2df3cafa5", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:4fe1139fc-4fe314b48", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:fa4b5d9b-fad97631", "verdict": "ok", "en": ["Are they already sleeping?", "Are they sleeping already?", "Are they already asleep?"]}
+{"id": "r1:56cb4552a-56c84cdd2", "verdict": "reject", "reason": "dated, not to imitate: 'kan inte tänka att'"}
+{"id": "r1:00efee49-00ef8d25", "verdict": "ok", "en": ["I do not hear.", "I cannot hear."]}
+{"id": "r1:07763398c-077a509f4", "verdict": "ok", "en": ["Thomas is already sleeping.", "Thomas is already asleep.", "Thomas is sleeping already."]}
+{"id": "ct:a20f018-a2b50b2", "verdict": "ok", "en": ["He cannot sleep."]}
+{"id": "ct:a273909-a289642", "verdict": "ok", "en": ["Can you not sleep?", "Are you not able to sleep?"]}
+{"id": "r1:7e4941f69-7e45141c6", "verdict": "ok", "en": ["Stig does not hear.", "Stig cannot hear."]}
+{"id": "r1:7e4ac427e-7e4d9fb71", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:8d9615ce2-8d9b7374d", "verdict": "ok", "en": ["She never sleeps."]}
+{"id": "r1:acb377e4e-acb02f97e", "verdict": "ok", "en": ["She never complains."]}
+{"id": "8s:16a3e21", "verdict": "ok", "en": ["She does not think that the salary is okay.", "She does not think the pay is okay.", "She does not think that the wages are okay."]}
+{"id": "r1:acbe443cb-acb8d7615", "verdict": "ok", "en": ["I am not complaining.", "I do not complain."]}
+{"id": "r1:7e42359d4-7e43ada41", "verdict": "ok", "en": ["She looks at Grandma.", "She is looking at Grandma.", "She looks at Grandmother."]}
+{"id": "ct:fa6a58a7-fac2509a", "verdict": "ok", "en": ["I have two sisters."]}
+{"id": "r1:7e4c4fde2-7e4c49f5b", "verdict": "ok", "en": ["Grandma looks at Grandpa.", "Grandma is looking at Grandpa.", "Grandmother looks at Grandfather."]}
+{"id": "r1:d0254294-d0230d3b", "verdict": "ok", "en": ["He looks at Grandma.", "He is looking at Grandma.", "He looks at Grandmother."]}
+{"id": "r1:077dd6e38-07725ab3e", "verdict": "ok", "en": ["Sister Jane is coming with us.", "Sister Jane comes with us."]}
+{"id": "lb:32efb4690-324e2ab70", "verdict": "reject", "reason": "specific person a learner cannot place (Posener)"}
+{"id": "ct:290cb8e-2910177", "verdict": "ok", "en": ["Does Andreas want a new job?", "Does Andreas want to have a new job?"]}
+{"id": "r1:d023f73c-d0271ad2", "verdict": "ok", "en": ["Grandma and Grandpa live there.", "Grandmother and Grandfather live there."]}
+{"id": "8s:c4508d1", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1ab4956e-1aea2911", "verdict": "ok", "en": ["I have a sister who is a lawyer."]}
+{"id": "r1:01dc5a64e-01d8af754", "verdict": "reject", "reason": "needs context: unclear 'här', dated form of address"}
+{"id": "ct:a26b276-a2b351d", "verdict": "ok", "en": ["Why does Bosse want a new job?", "Why does Bosse want to have a new job?"]}
+{"id": "ct:f0912025-f0dd3daa", "verdict": "ok", "en": ["I have a brother who is a police officer.", "I have a brother who is a policeman."]}
+{"id": "r1:56cade7b3-56c6b0977", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "r1:5d9693cf8-5d9f77b1b", "verdict": "ok", "en": ["He is a lawyer, as you know."]}
+{"id": "8s:7b157be", "verdict": "reject", "reason": "specific person a learner cannot place (Ica-Stig)"}
+{"id": "ct:f0e8e953-f0223e96", "verdict": "ok", "en": ["Even IKEA has its own bank.", "Even IKEA has a bank of its own."]}
+{"id": "r1:a096217b6-a09632fc2", "verdict": "reject", "reason": "unsuitable content: sexist statement"}
+{"id": "8s:7e04eaf", "verdict": "ok", "en": ["He is new at work.", "He is new at the job.", "He is new on the job."]}
+{"id": "ct:a22e90c-a2fcabf", "verdict": "ok", "en": ["He wants to have a new job and earn a lot of money.", "He wants a new job and to earn a lot of money."]}
+{"id": "r1:0e91a9969-0e9f06dcc", "verdict": "ok", "en": ["I will check with the hospital on Monday.", "I am going to check with the hospital on Monday.", "I will ask the hospital on Monday."]}
+{"id": "ct:4c5eed68-4c8239cd", "verdict": "reject", "reason": "exercise material: question about something the learner cannot hear"}
+{"id": "r1:2dfbdbddf-2df6adf09", "verdict": "ok", "en": ["You need a theatre and some actors.", "One needs a theatre and some actors.", "You need a theater and a few actors."]}
+{"id": "ct:a21ee05-a27ffc4", "verdict": "ok", "en": ["He wants to sleep."]}
+{"id": "r1:70752ce26-707d30c61", "verdict": "reject", "reason": "needs context: idiom 'går igen' (haunts), unknown person"}
+{"id": "8s:9636ed0", "verdict": "ok", "en": ["Gina Samaan works as a lawyer."]}
+{"id": "ct:a26857d-a25654c", "verdict": "ok", "en": ["Where do they sleep?", "Where are they sleeping?"]}
+{"id": "r1:d27e90a6b-d279934a4", "verdict": "ok", "en": ["That is a nice sister he has.", "It is a nice sister he has."]}
+{"id": "8s:9647bbc", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:a27f506-a20f4e0", "verdict": "ok", "en": ["Emil wants to sleep."]}

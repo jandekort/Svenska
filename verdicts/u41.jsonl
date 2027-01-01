@@ -203,3 +203,130 @@
 {"id": "lb:322aee991-321800cde", "verdict": "ok", "en": ["The team has the best defence in the world.", "The team has the world's best defence."]}
 {"id": "8s:06c3323", "verdict": "reject", "reason": "unclear 'den södra', needs context"}
 {"id": "lb:322afd898-32827ba59", "verdict": "reject", "reason": "contrast with unseen sentence, needs context"}
+{"id": "r1:ebc072793-ebcd5c714", "verdict": "ok", "en": ["They did not need more meat.", "They did not need any more meat."]}
+{"id": "ct:1a90bce0-1a61f161", "verdict": "ok", "en": ["I love to cook!", "I love cooking!"]}
+{"id": "r1:22c190cef-22cbd6239", "verdict": "ok", "en": ["He eats breakfast with us.", "He is eating breakfast with us.", "He has breakfast with us."]}
+{"id": "r1:5e3620b8e-5e3de520d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a218fc4-a2eb25c", "verdict": "ok", "en": ["Ellen drinks milk or beer."]}
+{"id": "ct:1a678a3b-1a5b06e3", "verdict": "ok", "en": ["Wine is more expensive than water."]}
+{"id": "ct:a20ae98-a22ef10", "verdict": "ok", "en": ["Can you bake bread?"]}
+{"id": "r1:29e1b05f2-29ebaafd8", "verdict": "ok", "en": ["Dad was very strong too.", "Dad was also very strong."]}
+{"id": "r1:ac5d2c24-ac550b78", "verdict": "ok", "en": ["There is a shortage of water.", "Water is scarce."]}
+{"id": "ct:f0378c98-f0afbfd3", "verdict": "ok", "en": ["My doctor does not allow alcohol.", "My doctor does not permit alcohol."]}
+{"id": "lb:100e68e0-102f2fec", "verdict": "ok", "en": ["We share a bottle of water and hurry on."]}
+{"id": "ct:4c634321-4c721918", "verdict": "ok", "en": ["Lennart's father never cooked.", "Lennart's father never cooked food."]}
+{"id": "ct:1abd6a36-1a60d17e", "verdict": "ok", "en": ["At nine o'clock I eat breakfast.", "I eat breakfast at nine o'clock."]}
+{"id": "r1:353c2ffef-3533858fe", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4b7a5ce72-4b777130a", "verdict": "ok", "en": ["Tom walked around with the wine.", "Tom went around with the wine."]}
+{"id": "ct:a2a28b6-a2d4966", "verdict": "ok", "en": ["Do you usually bake bread?"]}
+{"id": "ct:fac21f15-fa633b07", "verdict": "ok", "en": ["We did not have any white wine.", "We had no white wine."]}
+{"id": "r1:42d188000-42d4e94e4", "verdict": "ok", "en": ["They are many and strong."]}
+{"id": "8s:db4e9db", "verdict": "ok", "en": ["There is a shortage of food.", "Food is scarce."]}
+{"id": "lb:8ae53951c-8a7686548", "verdict": "ok", "en": ["How can there be more research?"]}
+{"id": "ct:f03ceee3-f06c6a34", "verdict": "ok", "en": ["Where is one allowed to sell alcohol?", "Where are you allowed to sell alcohol?", "Where may one sell alcohol?"]}
+{"id": "ct:f09c9d17-f06f0237", "verdict": "reject", "reason": "error: comma before att-clause, not to imitate"}
+{"id": "ct:a227862-a210237", "verdict": "ok", "en": ["When do they usually eat dinner?", "When do they usually have dinner?"]}
+{"id": "r1:a5939f362-a59ea3fd7", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:47503f3", "verdict": "ok", "en": ["The food has run out and many have to go hungry.", "The food is gone and many have to go hungry."]}
+{"id": "r1:6e5a02b67-6e52170ad", "verdict": "ok", "en": ["It must have been that sweet wine."]}
+{"id": "ct:a2348f5-a23aa6e", "verdict": "ok", "en": ["How much milk does she buy?", "How much milk is she buying?"]}
+{"id": "ct:a2dd232-a21fbfd", "verdict": "ok", "en": ["There are five apples on the table.", "Five apples are lying on the table.", "On the table there are five apples."]}
+{"id": "r1:749de62d2-749e38065", "verdict": "ok", "en": ["Do you want a beer?", "Would you like a beer?"]}
+{"id": "ct:a2cb15c-a2afdca", "verdict": "ok", "en": ["How often do you usually bake bread?"]}
+{"id": "ct:fabf0192-fa625d17", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29ec35c-299111d", "verdict": "ok", "en": ["I like watching films most of all.", "I like watching movies most of all.", "Most of all I like to watch films."]}
+{"id": "r1:4b7e7b6d2-4b79ba3eb", "verdict": "reject", "reason": "marked word order, doubtful as a model"}
+{"id": "lb:32c98ebe5-32dfebd6b", "verdict": "ok", "en": ["Most people are short of food and money."]}
+{"id": "r1:4e059657e-4e04aa2e5", "verdict": "ok", "en": ["It was thirty years ago.", "That was thirty years ago.", "It has been thirty years."]}
+{"id": "8s:7ee8b52", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d9f47f2-9d73ebdb", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8e81d8c07-8e870cd2d", "verdict": "ok", "en": ["We are getting a nice dinner.", "We will get a nice dinner."]}
+{"id": "r1:7e63aa405-7e6758d28", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1aaa6343-1a5c2151", "verdict": "ok", "en": ["Many think the meat is good.", "Many people think the meat is good.", "Many think the meat is tasty."]}
+{"id": "r1:7dcf01ec9-7dc81164e", "verdict": "ok", "en": ["I stick to beer.", "I am sticking to beer."]}
+{"id": "ct:a2e0e5e-a2dd062", "verdict": "ok", "en": ["He does not bake bread.", "He is not baking bread."]}
+{"id": "ct:2c5b4ebf-2c2512f0", "verdict": "ok", "en": ["Nothing is black or white."]}
+{"id": "r1:0e9bfb7ef-0e9c96202", "verdict": "ok", "en": ["Mother and I were last.", "Mum and I were last."]}
+{"id": "ct:f057ba96-f08aaf4e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88e5565", "verdict": "ok", "en": ["Many have been short of food.", "Many people have been short of food."]}
+{"id": "lb:32e1bbc59-32f33e9af", "verdict": "reject", "reason": "specific person"}
+{"id": "8s:965a5c3", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2af1f2-a24237b", "verdict": "ok", "en": ["He is always hungry."]}
+{"id": "r1:d390ad5d6-d39cfd7d9", "verdict": "ok", "en": ["Does Lawrence want some milk?", "Does Lawrence want a little milk?", "Would Lawrence like some milk?"]}
+{"id": "r1:ebc02fdda-ebc007afd", "verdict": "ok", "en": ["They did not really need the meat.", "They did not actually need the meat."]}
+{"id": "r1:d2749ed1f-d27303590", "verdict": "ok", "en": ["Laura bakes bread.", "Laura is baking bread."]}
+{"id": "r1:4e0c9145d-4e031a6e3", "verdict": "ok", "en": ["I cannot go on.", "I cannot move on.", "I cannot go further."]}
+{"id": "ct:9db53518-9d2098e7", "verdict": "ok", "en": ["What is the very best thing about your profession?", "What is the very best thing about your job?"]}
+{"id": "ct:f0dac829-f0eb999e", "verdict": "ok", "en": ["I am stronger than you."]}
+{"id": "8s:96b6132", "verdict": "ok", "en": ["Maybe you like the same ice creams?", "Perhaps you like the same ice creams?"]}
+{"id": "8s:f90bca7", "verdict": "ok", "en": ["Food has become scarce.", "There has come to be a shortage of food."]}
+{"id": "r1:0e9a67c3f-0e9a4c86d", "verdict": "ok", "en": ["The bus to town took thirty minutes."]}
+{"id": "8s:f97b040", "verdict": "ok", "en": ["More and more people want to drink beer without alcohol.", "More and more want to drink beer without alcohol."]}
+{"id": "8s:0a416a0", "verdict": "ok", "en": ["Food and other things are becoming more expensive.", "Food and other things are getting more expensive."]}
+{"id": "lb:3235de8bd-320c6695f", "verdict": "ok", "en": ["The water is going to become dirtier.", "The water will become dirtier.", "The water will get dirtier."]}
+{"id": "lb:325f49c2b-324599e2c", "verdict": "ok", "en": ["The food is most important for the family.", "Food is the most important thing for the family."]}
+{"id": "8s:0ae244e", "verdict": "ok", "en": ["Food is becoming more and more expensive.", "The food is getting more and more expensive."]}
+{"id": "8s:4666368", "verdict": "ok", "en": ["Food has become a little cheaper.", "The food has become a little cheaper."]}
+{"id": "8s:7e67f7a", "verdict": "ok", "en": ["Mothers usually take care of the food.", "Mums usually take care of the food."]}
+{"id": "8s:96f122c", "verdict": "ok", "en": ["Other food has become more expensive."]}
+{"id": "8s:f96549a", "verdict": "ok", "en": ["We must eat less meat.", "We have to eat less meat."]}
+{"id": "8s:f98f5c4", "verdict": "ok", "en": ["Swedes are eating less and less meat.", "The Swedes eat less and less meat."]}
+{"id": "8s:039f518", "verdict": "ok", "en": ["The best thing is to drink water.", "It is best to drink water."]}
+{"id": "8s:03b030b", "verdict": "ok", "en": ["Some food became cheaper than other food.", "Certain food became cheaper than other food."]}
+{"id": "8s:0a1e504", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c08c743-4cd763bc", "verdict": "reject", "reason": "ambiguous: till"}
+{"id": "r1:69495436f-6941d5c6a", "verdict": "ok", "en": ["I am going to go and get bread.", "I will go and get bread.", "I am going to fetch bread."]}
+{"id": "r1:749f90d5c-749eec9f6", "verdict": "ok", "en": ["The food and the wine do their part.", "The food and the wine are doing their part."]}
+{"id": "ct:a230f86-a2f699c", "verdict": "ok", "en": ["With the food he drinks beer.", "He drinks beer with his food.", "He drinks beer with the food."]}
+{"id": "ct:a235188-a22fc99", "verdict": "ok", "en": ["He is not allowed to buy wine.", "He may not buy wine."]}
+{"id": "ct:a24f7e9-a254a51", "verdict": "ok", "en": ["At five o'clock we eat dinner.", "We eat dinner at five o'clock."]}
+{"id": "r1:d274f95c6-d27fcba2d", "verdict": "ok", "en": ["He opens another beer.", "He is opening another beer.", "He opens one more beer."]}
+{"id": "ct:a26915e-a25bb61", "verdict": "ok", "en": ["He drinks a glass of beer.", "He is drinking a glass of beer."]}
+{"id": "ct:a275a6c-a2b1066", "verdict": "ok", "en": ["He drinks beer with his food.", "He drinks beer with the food.", "He is drinking beer with his food."]}
+{"id": "r1:dd0433078-dd063cf4b", "verdict": "reject", "reason": "odd wording, not to imitate"}
+{"id": "ct:a28b3db-a265ffd", "verdict": "ok", "en": ["Ellen eats breakfast in the morning.", "Ellen has breakfast in the morning."]}
+{"id": "ct:a294805-a2b5bd7", "verdict": "ok", "en": ["Klara drinks milk with her food.", "Klara drinks milk with the food.", "Klara is drinking milk with her food."]}
+{"id": "ct:a2bf1d4-a2980e6", "verdict": "ok", "en": ["He does not want ice cream.", "He does not want any ice cream."]}
+{"id": "r1:ec8ca6328-ec8c260dc", "verdict": "ok", "en": ["She cannot cook."]}
+{"id": "lb:b15ad78d5-b13a82e99", "verdict": "ok", "en": ["Sometimes he barely has time to eat dinner.", "Sometimes he hardly has time to eat dinner."]}
+{"id": "r1:2896251ca-289fc43d8", "verdict": "ok", "en": ["The dinner was very nice.", "The dinner turned out very nice."]}
+{"id": "ct:a2e1f2e-a290e26", "verdict": "ok", "en": ["She eats dinner in the evening.", "She has dinner in the evening."]}
+{"id": "r1:49cd85561-49c1f2a15", "verdict": "ok", "en": ["I was at a dinner at the Armitages'.", "I was at dinner at the Armitages'."]}
+{"id": "ct:a438ea6-a40197c", "verdict": "ok", "en": ["Kristina had many big dinners.", "Kristina had many large dinners."]}
+{"id": "r1:4b744241f-4b70e4542", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f015bb91-f080b526", "verdict": "ok", "en": ["I give him a little milk.", "I give him some milk.", "I am giving him a little milk."]}
+{"id": "r1:4b7795a86-4b74f001b", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:f061d6cf-f00ed867", "verdict": "ok", "en": ["What did she do after breakfast?"]}
+{"id": "r1:4e0d9370b-4e087f790", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2aaaf5d4-2ac49262", "verdict": "reject", "reason": "error: dela for delar"}
+{"id": "ct:f0ad8158-f01ea8ab", "verdict": "ok", "en": ["At eight o'clock he eats breakfast.", "He eats breakfast at eight o'clock."]}
+{"id": "r1:56c115fd7-56cb0cb3e", "verdict": "ok", "en": ["I will get some milk.", "I am getting some milk.", "I will get a little milk."]}
+{"id": "8s:0653223", "verdict": "ok", "en": ["I like to eat meat.", "I like eating meat."]}
+{"id": "ct:f0d81c70-f041344d", "verdict": "ok", "en": ["I have no milk at home.", "I do not have any milk at home."]}
+{"id": "r1:56cd6fed7-56c85449f", "verdict": "ok", "en": ["He has to earn his bread, after all.", "He must earn his bread, after all."]}
+{"id": "8s:066560d", "verdict": "ok", "en": ["Do you eat a lot of ice cream?", "Do you eat much ice cream?"]}
+{"id": "ct:f0e62df1-f0e03d40", "verdict": "ok", "en": ["I do not like beer!"]}
+{"id": "r1:61f6712fd-61f4a9d66", "verdict": "ok", "en": ["The bread had also run out.", "The bread was also gone."]}
+{"id": "ct:fa3a3fe6-fa306863", "verdict": "ok", "en": ["Matti was not allowed to drink wine."]}
+{"id": "r1:694f6c9e3-6941147c7", "verdict": "ok", "en": ["He always got coffee and bread."]}
+{"id": "ct:fae2e1fa-fa75cfe4", "verdict": "ok", "en": ["Does she not like fish?"]}
+{"id": "r1:7dc7a050d-7dcfaff9e", "verdict": "ok", "en": ["We were always quiet during dinner.", "We were always silent during dinner."]}
+{"id": "lb:b141cbb0b-b11391533", "verdict": "ok", "en": ["Dinner is ready!", "The dinner is ready!"]}
+{"id": "ct:1a1a1603-1a1d4b9e", "verdict": "ok", "en": ["Jonas showers before he eats breakfast.", "Jonas takes a shower before he eats breakfast."]}
+{"id": "r1:839c72932-839bf57cc", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b16913f42-b19a41139", "verdict": "ok", "en": ["I have made some breakfast for us.", "I have fixed a little breakfast for us."]}
+{"id": "ct:1a388575-1ab0dbd6", "verdict": "ok", "en": ["At half past six she eats breakfast.", "She eats breakfast at half past six."]}
+{"id": "r1:a090eedba-a0920e49c", "verdict": "ok", "en": ["He has to let her cook the food.", "He must let her cook the food."]}
+{"id": "lb:1059efa6-1072aaab", "verdict": "ok", "en": ["Now we drive to the beach and buy ice cream.", "Now we are driving to the beach and buying ice cream."]}
+{"id": "8s:0a3885a", "verdict": "ok", "en": ["Food has become more expensive.", "The food has become more expensive."]}
+{"id": "ct:1a6d09a6-1ae93890", "verdict": "reject", "reason": "unsuitable: stereotype"}
+{"id": "r1:d2700216b-d274848e2", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "lb:32654295f-326e02106", "verdict": "ok", "en": ["It is getting harder to get hold of food.", "It is becoming more difficult to get hold of food."]}
+{"id": "ct:1a6e0e1d-1aa603a4", "verdict": "ok", "en": ["I cannot cook either."]}
+{"id": "r1:d2765b3f7-d278dabb5", "verdict": "ok", "en": ["He wants to drink that beer."]}
+{"id": "lb:3293ff74c-32ceded4a", "verdict": "ok", "en": ["In most places the water is no longer rising.", "In most places the water does not rise any more."]}
+{"id": "8s:0ab3468", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1ae6b3cc-1a28fe10", "verdict": "ok", "en": ["At half past seven Renate eats dinner.", "Renate eats dinner at half past seven."]}
+{"id": "r1:d27ef8557-d27970678", "verdict": "ok", "en": ["Laura likes to cook.", "Laura likes cooking."]}
+{"id": "lb:329b3b20a-32811ca7d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1345c62", "verdict": "ok", "en": ["Food is going to become even more expensive.", "The food will become even more expensive.", "Food is going to get even more expensive."]}

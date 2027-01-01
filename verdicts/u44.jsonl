@@ -232,3 +232,121 @@
 {"id": "8s:f3b5078", "verdict": "ok", "en": ["Fourteen people had to go to hospital.", "Fourteen people had to go to the hospital."]}
 {"id": "8s:03cf820", "verdict": "ok", "en": ["That nine percent are unemployed is a lot."]}
 {"id": "8s:03fe295", "verdict": "ok", "en": ["The children are between six and fourteen years old.", "The children are between six and fourteen."]}
+{"id": "ct:1afa24c9-1a03e6c3", "verdict": "ok", "en": ["Which pizza does he take?", "Which pizza is he having?"]}
+{"id": "ct:2c9218ac-2cbce495", "verdict": "ok", "en": ["There is a dessert."]}
+{"id": "r1:8d9f9199c-8d9732868", "verdict": "ok", "en": ["People talk about fresh bread.", "People are talking about fresh bread."]}
+{"id": "r1:7e61abcd9-7e6e00f99", "verdict": "ok", "en": ["She mixed a couple of drinks.", "She mixed a few drinks."]}
+{"id": "ct:a4231ee-a4f2a62", "verdict": "reject", "reason": "needs context: postscript of an unseen letter"}
+{"id": "ct:1aadd119-1a04d412", "verdict": "ok", "en": ["What does the menu cost?", "How much does the menu cost?", "How much is the menu?"]}
+{"id": "lb:8ac9ee708-8af389c15", "verdict": "ok", "en": ["We think it is obvious that we have water.", "We take it for granted that we have water."]}
+{"id": "ct:f0e9c1e4-f0752bee", "verdict": "ok", "en": ["Kalle is a photographer."]}
+{"id": "ct:1a70cf0d-1ac38bd8", "verdict": "ok", "en": ["She got the tip from a colleague."]}
+{"id": "ct:9d2aa784-9dccb083", "verdict": "ok", "en": ["I am going to check the email.", "I will check the email."]}
+{"id": "ct:f0b62628-f04bd8fe", "verdict": "ok", "en": ["Am I too strict?"]}
+{"id": "8s:db5dbb6", "verdict": "ok", "en": ["Nobody knew about the hole before.", "No one knew about the hole earlier."]}
+{"id": "ct:a2f13a2-a26103a", "verdict": "ok", "en": ["I am never sleepy."]}
+{"id": "ct:3208d08-3219f82", "verdict": "ok", "en": ["It gives more people the opportunity to study.", "It gives more people the chance to study."]}
+{"id": "ct:9d868214-9d38ac93", "verdict": "reject", "reason": "needs context: question about an unseen text"}
+{"id": "r1:3531ee3f9-353b3b3b1", "verdict": "ok", "en": ["Shinza poured beer.", "Shinza poured out beer."]}
+{"id": "ct:a2793d8-a2b5dd1", "verdict": "ok", "en": ["Does he want to eat pizza?"]}
+{"id": "r1:8d9606859-8d9ca8012", "verdict": "ok", "en": ["Then there will be dessert.", "Then there is dessert."]}
+{"id": "r1:49ca7eaa5-49c8e6c44", "verdict": "ok", "en": ["Her mother mixed a salad.", "Her mother made a salad."]}
+{"id": "ct:1a6df3b2-1afe8e2a", "verdict": "ok", "en": ["I am a vegetarian.", "I am vegetarian."]}
+{"id": "r1:7e4335579-7e435bef5", "verdict": "ok", "en": ["I have the menu ready."]}
+{"id": "r1:4b76f7ddf-4b7676ba2", "verdict": "ok", "en": ["He longed for a drink.", "He was longing for a drink."]}
+{"id": "r1:7dc5b5940-7dcfd2c89", "verdict": "ok", "en": ["I had a couple of drinks.", "I took a couple of drinks."]}
+{"id": "ct:2c71551c-2cde2998", "verdict": "ok", "en": ["Of course there are big differences.", "Obviously there are big differences."]}
+{"id": "ct:fabecc15-fa6e0dd6", "verdict": "ok", "en": ["The photographer is good-looking.", "The photographer is handsome."]}
+{"id": "ct:a4db0e3-a4e99eb", "verdict": "ok", "en": ["I came a little after my colleague.", "I arrived a little after my colleague."]}
+{"id": "ct:a29b7b7-a2376e3", "verdict": "ok", "en": ["She will be fourteen in five years.", "She is fourteen in five years."]}
+{"id": "ct:a2a8c80-a27a39f", "verdict": "ok", "en": ["I am sleepy."]}
+{"id": "r1:01db7b1c9-01d1d7951", "verdict": "ok", "en": ["The truth is never just one.", "The truth is never only one."]}
+{"id": "ct:a4709e2-a41440a", "verdict": "reject", "reason": "needs context: question about an unseen text"}
+{"id": "r1:ac5b5cd6-ac5f4575", "verdict": "ok", "en": ["The farmer pours a cup of coffee.", "The farmer is pouring a cup of coffee."]}
+{"id": "lb:8a15910c6-8a9ce47f5", "verdict": "ok", "en": ["Many young people are vegetarians because they want to protect the animals.", "Many young people are vegetarians because they want to protect animals."]}
+{"id": "r1:2df635d5f-2df1d1438", "verdict": "ok", "en": ["She had already picked up the menu and was studying it.", "She had already taken up the menu and studied it."]}
+{"id": "lb:b1b87892b-b1c2b3eec", "verdict": "reject", "reason": "needs context: unclear what 'ett par till' refers to"}
+{"id": "ct:9db6222a-9d24d2e5", "verdict": "reject", "reason": "needs context: unclear 'fler'"}
+{"id": "ct:fa0a58ea-fa7dfc6c", "verdict": "ok", "en": ["What are you doing together with that photographer?", "What are you doing with that photographer?"]}
+{"id": "ct:1a7f7791-1ac53738", "verdict": "ok", "en": ["Roine tells how he and his colleagues live.", "Roine describes how he and his colleagues live."]}
+{"id": "r1:61f9cec17-61ff36934", "verdict": "ok", "en": ["A while after lunch, Reine became terribly sleepy.", "A while after lunch, Reine got extremely sleepy."]}
+{"id": "ct:4cdefc4e-4ce72d9c", "verdict": "reject", "reason": "exercise material: broken sentence"}
+{"id": "r1:01de41f7f-01da6b5d8", "verdict": "reject", "reason": "needs context: unclear 'detta'"}
+{"id": "8s:a48461a", "verdict": "ok", "en": ["The bad weather and the cold water may be a cause.", "The bad weather and the cold water can be a cause.", "The bad weather and the cold water may be a reason."]}
+{"id": "r1:7c348e1d-7c3979ee", "verdict": "ok", "en": ["I poured a cup for him.", "I poured him a cup."]}
+{"id": "r1:6cc5dcfb-6cc768b2", "verdict": "ok", "en": ["Do you think it will be a good dessert?"]}
+{"id": "8s:f9bc215", "verdict": "ok", "en": ["They want more people to stop eating meat and become vegetarians."]}
+{"id": "ct:1aec06d3-1a98232b", "verdict": "ok", "en": ["Do you want a drink before the food?", "Would you like a drink before the meal?"]}
+{"id": "r1:49c09e1c2-49c5f0850", "verdict": "ok", "en": ["She took out a couple of tomatoes.", "She took out a few tomatoes."]}
+{"id": "r1:ac5a671d-ac5ce0e7", "verdict": "reject", "reason": "unsuitable: about turning to drink, idiom unclear without context"}
+{"id": "ct:1aa4a4dc-1a75350a", "verdict": "ok", "en": ["Brian is sitting and talking with a colleague, Lisa.", "Brian is sitting talking to a colleague, Lisa."]}
+{"id": "r1:7e6139b63-7e61eecd3", "verdict": "reject", "reason": "needs context: obscure literary metaphor"}
+{"id": "r1:0774d3d0d-077946cf6", "verdict": "ok", "en": ["I feel very sleepy.", "I am feeling very sleepy."]}
+{"id": "8s:f380699", "verdict": "ok", "en": ["The municipalities always have the possibility to give a little money for food.", "The municipalities always have the option of giving some money for food."]}
+{"id": "r1:37560841a-3758ea2b6", "verdict": "reject", "reason": "idiom that cannot be translated plainly; needs context"}
+{"id": "r1:7c37fe3b-7c3cb57c", "verdict": "ok", "en": ["We each poured a glass of wine.", "We poured a glass of wine each."]}
+{"id": "r1:d2775e923-d273d837d", "verdict": "ok", "en": ["He will never get that dessert again.", "He is never going to get that dessert again."]}
+{"id": "8s:72bffe5", "verdict": "ok", "en": ["They buy strawberries from other countries.", "They are buying strawberries from other countries."]}
+{"id": "r1:4b79032c3-4b7efb453", "verdict": "ok", "en": ["Maybe we will finally get a drink.", "Perhaps we will finally get a drink."]}
+{"id": "ct:2c5a7cad-2c9bba90", "verdict": "reject", "reason": "specific persons a learner cannot place"}
+{"id": "ct:2cf6e128-2c6c6441", "verdict": "reject", "reason": "needs context: ironic statement, misleading on its own"}
+{"id": "r1:0f930b6f0-0f9bd896d", "verdict": "ok", "en": ["I am so very sleepy."]}
+{"id": "ct:2c7a9998-2c1d3cef", "verdict": "ok", "en": ["There are also opportunities for you who want to study.", "There are opportunities for you who want to study too."]}
+{"id": "r1:077cd60b4-0778c0e2b", "verdict": "ok", "en": ["Anna longs for strawberries!", "Anna is longing for strawberries!"]}
+{"id": "8s:dba9725", "verdict": "ok", "en": ["Many people want strawberries for Midsummer.", "Many want strawberries for Midsummer."]}
+{"id": "8s:033a9a2", "verdict": "ok", "en": ["Strawberries are healthy.", "Strawberries are good for you."]}
+{"id": "8s:7e96b66", "verdict": "ok", "en": ["The price of the strawberries will be different.", "The price of the strawberries will vary."]}
+{"id": "r1:d2739a487-d27da7bd3", "verdict": "ok", "en": ["She comes in again with the drink.", "She comes back in with the drink."]}
+{"id": "8s:f309914", "verdict": "ok", "en": ["Picking strawberries is a hard job.", "Picking strawberries is hard work.", "To pick strawberries is a hard job."]}
+{"id": "r1:d27608815-d2724f40c", "verdict": "ok", "en": ["The pizza is very hot.", "The pizza is very warm."]}
+{"id": "r1:d2791810c-d270f0cb9", "verdict": "ok", "en": ["Pete takes the last piece of pizza.", "Pete takes the last slice of pizza."]}
+{"id": "r1:d279bc9c7-d27360891", "verdict": "ok", "en": ["The pizza is very good.", "The pizza is very tasty."]}
+{"id": "r1:0778a4789-0775d59af", "verdict": "ok", "en": ["I say that I can get strawberries."]}
+{"id": "8s:7b69a90", "verdict": "ok", "en": ["Midsummer is an important holiday for everyone who sells strawberries.", "Midsummer is an important holiday for all who sell strawberries."]}
+{"id": "8s:85645da", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:8da29e5f9-8da409e6e", "verdict": "ok", "en": ["She poured coffee for them both.", "She poured coffee for both of them."]}
+{"id": "r1:ac59e44e-ac55307c", "verdict": "reject", "reason": "error: question without question mark"}
+{"id": "8s:f3c34e1", "verdict": "ok", "en": ["It will be difficult to buy Swedish strawberries for Midsummer.", "It is going to be hard to buy Swedish strawberries for Midsummer."]}
+{"id": "r1:d275f129a-d273ab256", "verdict": "ok", "en": ["The drink is yellow."]}
+{"id": "r1:d276d1741-d27992cb5", "verdict": "ok", "en": ["Charles pours another glass of beer.", "Charles pours one more glass of beer."]}
+{"id": "r1:3538f9086-353998aca", "verdict": "reject", "reason": "needs context: unclear 'Bayleys'"}
+{"id": "r1:4fe86c6de-4fe434e7d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a5952135d-a59ae0210", "verdict": "ok", "en": ["I actually had a couple of receipts to show.", "I actually had a few receipts to show."]}
+{"id": "r1:d2784a7e5-d27386cf4", "verdict": "ok", "en": ["Charles fetches a glass and pours a little wine.", "Charles gets a glass and pours some wine."]}
+{"id": "r1:c4daa4698-c4d437c5b", "verdict": "ok", "en": ["Frida had taken away the plates but not wiped the table.", "Frida had removed the plates but had not wiped the table."]}
+{"id": "ct:a207415-a25e21f", "verdict": "ok", "en": ["Where can you drink coffee?", "Where can one drink coffee?"]}
+{"id": "r1:4b725c6c7-4b732f85f", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:0339c95", "verdict": "reject", "reason": "needs context: vague"}
+{"id": "ct:a2e0c86-a28f678", "verdict": "ok", "en": ["When do you want to drink coffee?"]}
+{"id": "r1:4e0000636-4e093b805", "verdict": "ok", "en": ["The water is clear and green."]}
+{"id": "ct:a2fc320-a2e72ee", "verdict": "ok", "en": ["He does not eat at restaurants.", "He does not eat at a restaurant.", "He is not eating at a restaurant."]}
+{"id": "r1:56c1157f5-56c3fe88d", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "lb:8a9edb1db-8a9d64a87", "verdict": "ok", "en": ["Water is fun.", "It is fun with water."]}
+{"id": "8s:0a1dcd5", "verdict": "ok", "en": ["Laleh often sings about water."]}
+{"id": "ct:f093de41-f039b5b6", "verdict": "ok", "en": ["He intends to open a restaurant.", "He is planning to open a restaurant."]}
+{"id": "r1:706f5cfcd-7066c075b", "verdict": "reject", "reason": "needs context: ambiguous"}
+{"id": "lb:b195a275b-b1d191bde", "verdict": "ok", "en": ["Do we have any water left?"]}
+{"id": "8s:0a32251", "verdict": "ok", "en": ["People lack water and food.", "People are lacking water and food."]}
+{"id": "ct:f09c27d0-f076fe20", "verdict": "ok", "en": ["How much coffee does he drink?", "How much coffee is he drinking?"]}
+{"id": "r1:7c37a360-7c3b9b95", "verdict": "ok", "en": ["No, the coffee is still warm.", "No, the coffee is still hot."]}
+{"id": "lb:b1bac500e-b17375af1", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:0a49356", "verdict": "ok", "en": ["The rules do not apply to food."]}
+{"id": "ct:f0b24b83-f014fb5b", "verdict": "ok", "en": ["We have forgotten the food at home!", "We have left the food at home!"]}
+{"id": "r1:8d90deb3f-8d9513a0f", "verdict": "ok", "en": ["I do not need to eat the food.", "I do not have to eat the food."]}
+{"id": "8s:0abf9d0", "verdict": "ok", "en": ["The restaurants need people who work."]}
+{"id": "ct:fa114d8b-faacafaa", "verdict": "ok", "en": ["Do you have food with you?"]}
+{"id": "r1:8e8d1cb7a-8e86cd57d", "verdict": "ok", "en": ["The food is enough for two more."]}
+{"id": "ct:1a65a805-1ae78860", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:9da6f1b0-9dc1b1ff", "verdict": "ok", "en": ["After a couple of minutes he shows up.", "After a few minutes he turns up."]}
+{"id": "ct:9dac0a55-9dd792d8", "verdict": "ok", "en": ["Almost half of the couples already had children.", "Nearly half of the couples already had children."]}
+{"id": "8s:13f4a0b", "verdict": "ok", "en": ["Of course everyone has a hard time.", "Of course everyone has it hard."]}
+{"id": "ct:2c13badd-2c59fbd1", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:2c1a314b-2ce51101", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "8s:96d2947", "verdict": "ok", "en": ["It will be the couple's fourth child."]}
+{"id": "ct:9d0dea19-9dd79d85", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1ad87c17-1a7966e8", "verdict": "ok", "en": ["He moved to Kiruna a couple of years ago.", "He moved to Kiruna a few years ago."]}
+{"id": "r1:01d104edb-01dc4ce42", "verdict": "ok", "en": ["I also have other possibilities.", "I also have other options.", "I have other opportunities too."]}
+{"id": "ct:4c7d77bc-4c44df7b", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:2c4cd751-2cec7321", "verdict": "ok", "en": ["Siri said that we can of course stay at her place.", "Siri said that of course we can stay at her home."]}
+{"id": "ct:a20334c-a232f33", "verdict": "ok", "en": ["It only takes a couple of minutes to walk to Konsum.", "It takes just a few minutes to walk to Konsum."]}
+{"id": "ct:a43b50f-a4ee3ad", "verdict": "ok", "en": ["Luckily, a younger couple came by just then.", "Fortunately, a younger couple passed by just then."]}

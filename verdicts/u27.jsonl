@@ -211,3 +211,128 @@
 {"id": "lb:b1deef2ca-b1fef51bd", "verdict": "ok", "en": ["Did you get scared of something?", "Did you get scared of anything?", "Were you frightened by something?"]}
 {"id": "8s:c49bb98", "verdict": "ok", "en": ["I am proud of them."]}
 {"id": "lb:b1f146261-b1e5af0e5", "verdict": "ok", "en": ["Not a person is to be seen.", "Not a person can be seen.", "Not a soul is in sight."]}
+{"id": "ct:2cc9abbb-2cc117d7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a7ebae9-1ae48bed", "verdict": "ok", "en": ["Irina listens to music while she studies.", "Irina listens to music while she is studying."]}
+{"id": "r1:01dbda81b-01d15efd2", "verdict": "ok", "en": ["For a moment Schuld hesitated.", "Schuld hesitated for a moment."]}
+{"id": "r1:3752c5a9e-3753836c2", "verdict": "reject", "reason": "error: not Swedish to imitate"}
+{"id": "ct:2c148c05-2c119cd2", "verdict": "ok", "en": ["One was not allowed to work and children were not allowed to play.", "You were not allowed to work and children were not allowed to play.", "People were not allowed to work and children were not allowed to play."]}
+{"id": "ct:1ab3ef5b-1af6d2eb", "verdict": "ok", "en": ["I do not have much free time.", "I do not have much spare time."]}
+{"id": "ct:1ad031ed-1a6207f0", "verdict": "ok", "en": ["I hate sports too!", "I also hate sports!", "I hate sport too!"]}
+{"id": "ct:29b6fbe-29c18e3", "verdict": "ok", "en": ["Does it count?", "Does that count?"]}
+{"id": "r1:01d4d6938-01d2b6315", "verdict": "ok", "en": ["Such was the time before the war.", "That is what the time before the war was like."]}
+{"id": "lb:2abe2a69-2a0791b1", "verdict": "ok", "en": ["He must find a place to sleep for the night.", "He has to find a place to sleep for the night."]}
+{"id": "ct:1ab9274b-1aff539e", "verdict": "ok", "en": ["John is sleeping, so Pia writes a note to him.", "John is asleep, so Pia writes him a note.", "John is sleeping, so Pia is writing a note to him."]}
+{"id": "ct:9df2145e-9defda2f", "verdict": "ok", "en": ["I am in a good mood."]}
+{"id": "ct:fa1971d9-fa5f2128", "verdict": "ok", "en": ["Linda packs her bag.", "Linda is packing her bag."]}
+{"id": "r1:4b7c422e7-4b721b96d", "verdict": "ok", "en": ["The day was bright.", "The day was light."]}
+{"id": "ct:fa1f446e-fabac80d", "verdict": "ok", "en": ["Had you seen the film before?", "Had you seen the movie before?"]}
+{"id": "lb:b1e944b46-b1f4bcca5", "verdict": "ok", "en": ["He called me into the office one evening."]}
+{"id": "ct:2cb4ca87-2c463bda", "verdict": "ok", "en": ["Ludvig listens to music while he studies.", "Ludvig listens to music while he is studying."]}
+{"id": "r1:149c0f6c1-149927bf6", "verdict": "ok", "en": ["He hesitated for a moment.", "He hesitated a moment."]}
+{"id": "r1:375eadc23-3754cdccb", "verdict": "ok", "en": ["Now her eyes turned black.", "Now her eyes became black."]}
+{"id": "r1:8da505e17-8daa9a070", "verdict": "ok", "en": ["The whole morning she was happy.", "All morning she was happy.", "She was happy all morning."]}
+{"id": "ct:4cf0462f-4c21ef89", "verdict": "ok", "en": ["Besides, she hated him.", "Anyway, she hated him."]}
+{"id": "8s:c49bf13", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8502a8a", "verdict": "reject", "reason": "awkward Swedish, not to imitate"}
+{"id": "r1:4b234f536-4b24d188f", "verdict": "ok", "en": ["It was a terrible moment.", "It was a horrible moment.", "It was an awful moment."]}
+{"id": "ct:4cb224b9-4ce8545a", "verdict": "reject", "reason": "song-like repetition, not a model sentence"}
+{"id": "ct:fa6d84c9-fac3a752", "verdict": "ok", "en": ["They found a nice place.", "They found a lovely place."]}
+{"id": "ct:1ac22af8-1acb098e", "verdict": "ok", "en": ["She has my number."]}
+{"id": "ct:f00a0c39-f03f4bdf", "verdict": "ok", "en": ["Everyone gets a note with things that they are to buy.", "Everyone gets a note with things that they should buy.", "Everybody gets a note with things that they are going to buy."]}
+{"id": "r1:4e089b180-4e0fda830", "verdict": "ok", "en": ["The evening is bright.", "The evening is light."]}
+{"id": "lb:10dfa5f6-10b88772", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d08ad1a-d0766c3", "verdict": "ok", "en": ["What do they do in their free time?", "What do they do in their spare time?"]}
+{"id": "ct:4c808f69-4c842f0f", "verdict": "ok", "en": ["We are probably quite happy anyway.", "We are probably pretty happy anyway."]}
+{"id": "ct:2941af5-29c4c81", "verdict": "ok", "en": ["Do you usually watch sports?", "Do you usually watch sport?"]}
+{"id": "r1:6e5349798-6e5538498", "verdict": "ok", "en": ["She hated snow."]}
+{"id": "r1:0e9e100b4-0e986a39f", "verdict": "ok", "en": ["Before we were off, it was three o'clock.", "By the time we were off, it was three o'clock."]}
+{"id": "8s:f3e4b10", "verdict": "ok", "en": ["Now Lucia is counted as the beginning of Christmas.", "Now Lucia counts as the start of Christmas."]}
+{"id": "r1:4e019a008-4e06a0328", "verdict": "ok", "en": ["It is a terrible night.", "It is a horrible night.", "It is an awful night."]}
+{"id": "ct:fa9d76ad-fafbf8e5", "verdict": "ok", "en": ["We do not have to go to the same place, after all.", "We do not need to go to the same place, after all."]}
+{"id": "ct:f069b382-f0914ffd", "verdict": "ok", "en": ["What number is it?", "What kind of number is it?", "What number is that?"]}
+{"id": "ct:d0560b5-d09b864", "verdict": "reject", "reason": "exercise: question about unseen text"}
+{"id": "ct:fa8b27fc-fa5cefef", "verdict": "ok", "en": ["Hassan is not at home, so she packs his bag too.", "Hassan is not home, so she is packing his bag too.", "Hassan is not at home, so she packs his bag as well."]}
+{"id": "ct:29143ad-29174ff", "verdict": "ok", "en": ["It looks bright.", "It looks light."]}
+{"id": "ct:2c347e65-2cc1bca0", "verdict": "ok", "en": ["Before, it did not cost as much.", "It did not cost as much before.", "It did not use to cost as much."]}
+{"id": "8s:f00ae91", "verdict": "reject", "reason": "specific news event/person/organisation"}
+{"id": "lb:8a4c7c848-8a9375cc5", "verdict": "ok", "en": ["A red flower means that I long for you.", "A red flower means that I am longing for you."]}
+{"id": "ct:f08c313b-f0f7c0cb", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:2894eb9b3-28990b96d", "verdict": "ok", "en": ["Knighton hesitated for a moment.", "Knighton hesitated a moment."]}
+{"id": "ct:a2c7cbf-a22862b", "verdict": "ok", "en": ["It is black."]}
+{"id": "lb:2a42d8e7-2a9a6e5a", "verdict": "reject", "reason": "error: doubled subject"}
+{"id": "ct:f0307183-f00d6a14", "verdict": "ok", "en": ["What did they do in their free time?", "What did they do in their spare time?"]}
+{"id": "8s:f93774a", "verdict": "reject", "reason": "specific news event/person/organisation"}
+{"id": "ct:2c6ab4bd-2c706fad", "verdict": "ok", "en": ["I have never liked sports.", "I have never liked sport."]}
+{"id": "ct:f0d5ad7f-f012d657", "verdict": "ok", "en": ["I hate cleaning.", "I hate to clean.", "I hate tidying up."]}
+{"id": "8s:96bc5bb", "verdict": "reject", "reason": "specific news event/person/organisation"}
+{"id": "8s:13069ea", "verdict": "ok", "en": ["Three years of war is a long time.", "Three years with war is a long time."]}
+{"id": "r1:5e3848b55-5e3e3c532", "verdict": "ok", "en": ["It was a terrible moment.", "It was a horrible moment.", "It was an awful while."]}
+{"id": "8s:c4698b2", "verdict": "ok", "en": ["There was snow in many places.", "It snowed in many places."]}
+{"id": "ct:a41fd5a-a48e862", "verdict": "ok", "en": ["There are some who are always in a good mood.", "There are some people who are always in a good mood."]}
+{"id": "lb:105b1afe-1022ff9a", "verdict": "ok", "en": ["Have you packed your things?"]}
+{"id": "r1:0f92eec57-0f98829df", "verdict": "reject", "reason": "colloquial spelling: dan"}
+{"id": "ct:fae8e875-fa4c7df8", "verdict": "ok", "en": ["Before, she worked at a bank.", "She used to work at a bank.", "Previously she worked at a bank."]}
+{"id": "8s:851c93d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d088f2b-d0bc72f", "verdict": "ok", "en": ["While they eat, they plan what they are going to do.", "While they are eating, they plan what they will do.", "While they eat, they plan what to do."]}
+{"id": "r1:de0f65344-de01c8132", "verdict": "ok", "en": ["Never before had two hours gone so fast.", "Never before had two hours passed so quickly."]}
+{"id": "r1:49c876a8b-49c77669b", "verdict": "ok", "en": ["I must start from the beginning.", "I have to start from the beginning.", "I have to begin from the beginning."]}
+{"id": "ct:1abd2e35-1a89b002", "verdict": "ok", "en": ["One moment, let us see.", "Just a moment, let us see."]}
+{"id": "r1:a0e471805-a0e6b8b70", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2ac1dc9b-2a0ae7ff", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:9da4ce14-9dd9cc79", "verdict": "ok", "en": ["The love ended, I suppose.", "The love probably ran out.", "I suppose the love came to an end."]}
+{"id": "lb:101ad943-1013f757", "verdict": "ok", "en": ["On the last day Grandpa and Lisa walked around and looked.", "On the last day Grandfather and Lisa walked around and looked.", "The last day Grandpa and Lisa went around and looked."]}
+{"id": "ct:1a784ae1-1a764d2c", "verdict": "reject", "reason": "exercise material: answer label"}
+{"id": "ct:2c361662-2c096d45", "verdict": "reject", "reason": "exercise: question about unseen text"}
+{"id": "8s:c43a5ca", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13b6d7c", "verdict": "ok", "en": ["She thinks about the war every day.", "She thinks of the war every day."]}
+{"id": "ct:4cc85629-4c220697", "verdict": "ok", "en": ["Everything was terrible.", "Everything was horrible.", "Everything was awful."]}
+{"id": "8s:7bc6bc1", "verdict": "ok", "en": ["The prime minister wished all people a nice Christmas.", "The prime minister wished everyone a nice Christmas.", "The prime minister wished all people a lovely Christmas."]}
+{"id": "r1:ebc1a2aa9-ebc5b7b28", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c3d5480-2c0558b2", "verdict": "ok", "en": ["I saved a lot before, but now I save nothing.", "I used to save a lot, but now I save nothing.", "I saved a lot before, but now I do not save anything."]}
+{"id": "r1:bb90127e5-bb94dacc3", "verdict": "ok", "en": ["Adam called him home a few days ago.", "Adam called him home some days ago."]}
+{"id": "r1:22cb0d976-22c3394b6", "verdict": "ok", "en": ["It was not love."]}
+{"id": "ct:f08fd957-f0238217", "verdict": "ok", "en": ["Love comes, love goes."]}
+{"id": "r1:45716cfd-4578e687", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:49cf71bcd-49caeb379", "verdict": "ok", "en": ["She hesitated for a moment.", "She hesitated a moment."]}
+{"id": "r1:6e5b4bbf5-6e5b37332", "verdict": "ok", "en": ["She thought for a moment.", "She pondered for a moment."]}
+{"id": "r1:7496a86e5-74942e258", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a09fe32ba-a0903d10c", "verdict": "ok", "en": ["I waited for a moment.", "I waited a moment."]}
+{"id": "r1:a59f736a3-a590ac24c", "verdict": "ok", "en": ["She gets no love.", "She does not get any love."]}
+{"id": "r1:c4d36dc6b-c4d825c3e", "verdict": "ok", "en": ["I am coming this instant.", "I am coming at once.", "I will come this instant."]}
+{"id": "r1:cb4c9397b-cb4a23393", "verdict": "ok", "en": ["She hesitated for a few moments.", "She hesitated a few moments."]}
+{"id": "r1:d026fea3-d02d6a73", "verdict": "ok", "en": ["She hesitates for a moment.", "She hesitates a moment."]}
+{"id": "ct:2c47cdb1-2c15b7c1", "verdict": "reject", "reason": "punctuation: missing comma, not to imitate"}
+{"id": "r1:ed644f4d1-ed6c09359", "verdict": "ok", "en": ["He listened for a moment.", "He listened a moment."]}
+{"id": "lb:10467ee7-10347999", "verdict": "ok", "en": ["I am going to pick up Emil at the after-school club.", "I will pick up Emil from the after-school club.", "I am going to fetch Emil at after-school care."]}
+{"id": "ct:2cafac0b-2c02ac55", "verdict": "reject", "reason": "exercise material: odd one out"}
+{"id": "r1:077f239b6-077484dcb", "verdict": "ok", "en": ["I did not hesitate for a moment.", "I did not hesitate a moment."]}
+{"id": "lb:32bf5318c-32421b54c", "verdict": "ok", "en": ["Can you do something in your free time?", "Can you do anything in your free time?", "Can you do something in your spare time?"]}
+{"id": "ct:d0e0216-d0a1234", "verdict": "ok", "en": ["What do you do in your free time?", "What do you do in your spare time?"]}
+{"id": "r1:289d0c6e1-289878b0b", "verdict": "ok", "en": ["It became quiet for a moment.", "It went quiet for a moment.", "It was silent for a moment."]}
+{"id": "ct:2943fa0-297b9d1", "verdict": "ok", "en": ["I never watch sports on TV.", "I never watch sport on TV.", "I never watch sports on television."]}
+{"id": "ct:2902f4d-297f35b", "verdict": "ok", "en": ["We are there practically every weekend.", "We are there almost every weekend.", "We are there nearly every weekend."]}
+{"id": "lb:2aa721f9-2ac5cb89", "verdict": "ok", "en": ["Love comes without one knowing why.", "Love comes without you knowing why."]}
+{"id": "ct:2941ef9-29bc326", "verdict": "ok", "en": ["There is far too much sport on TV.", "There are far too many sports on TV.", "There is way too much sport on television."]}
+{"id": "lb:8a64380bf-8a37b9cb8", "verdict": "reject", "reason": "specific news event/person/organisation"}
+{"id": "8s:f9ac55c", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa02ff73-fa834069", "verdict": "ok", "en": ["Is he the one who is your new love?", "Is it he who is your new love?", "Is he your new love?"]}
+{"id": "lb:8a7a92cc2-8af9191d4", "verdict": "ok", "en": ["Perhaps love already exists all around us.", "Maybe love is already all around us.", "Perhaps love is already all around us."]}
+{"id": "ct:298e688-29622ef", "verdict": "ok", "en": ["There is nothing to do in the evenings and at weekends.", "There is nothing to do on evenings and weekends."]}
+{"id": "r1:4e072343a-4e02cdb3a", "verdict": "ok", "en": ["She is quiet for a moment.", "She is silent for a moment."]}
+{"id": "8s:03438cd", "verdict": "ok", "en": ["It is the beginning of something new.", "It is the start of something new."]}
+{"id": "ct:2c77db40-2c19ef06", "verdict": "ok", "en": ["Do you know what is happening here at home next weekend?", "Do you know what happens here at home next weekend?"]}
+{"id": "lb:103bb172-106877ce", "verdict": "ok", "en": ["This is going to be a good weekend.", "This will be a good weekend."]}
+{"id": "8s:068c075", "verdict": "ok", "en": ["Who do you want to give love to?", "To whom do you want to give love?"]}
+{"id": "r1:4e0cd48a4-4e030097b", "verdict": "ok", "en": ["They are quiet for a moment.", "They are silent for a moment."]}
+{"id": "r1:5d97153eb-5d9ed73f8", "verdict": "ok", "en": ["Both were in a good mood.", "Both of them were in a good mood."]}
+{"id": "8s:0adaa07", "verdict": "ok", "en": ["The staff cannot plan their free time.", "The staff cannot plan their spare time."]}
+{"id": "lb:2a7e80c7-2a7f7d95", "verdict": "ok", "en": ["Maybe they went in the wrong direction from the beginning.", "Perhaps they went the wrong way from the start."]}
+{"id": "8s:133cfa3", "verdict": "ok", "en": ["Love makes him feel good.", "Love makes him feel well."]}
+{"id": "r1:707a4221c-707afc1b2", "verdict": "ok", "en": ["What do I know about love?"]}
+{"id": "lb:8a5687dc8-8a682a222", "verdict": "ok", "en": ["I can feel love for an old house."]}
+{"id": "r1:74935be0e-7497e177f", "verdict": "ok", "en": ["No, love is not like that!"]}
+{"id": "lb:b106a1c12-b1fb2db24", "verdict": "ok", "en": ["I will take the whole story from beginning to end.", "I am taking the whole story from start to finish."]}
+{"id": "r1:7c386539-7c363c4e", "verdict": "ok", "en": ["It was the weekend.", "It was a holiday."]}
+{"id": "8s:3e8c4b5", "verdict": "ok", "en": ["The family originally comes from Afghanistan.", "The family is originally from Afghanistan."]}
+{"id": "r1:7e60037d6-7e68c759b", "verdict": "ok", "en": ["He was quiet for a moment.", "He was silent for a moment."]}
+{"id": "8s:3e8ecd7", "verdict": "reject", "reason": "specific news event/person/organisation"}

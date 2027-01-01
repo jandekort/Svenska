@@ -207,3 +207,129 @@
 {"id": "8s:0632afd", "verdict": "reject", "reason": "fragment, needs context"}
 {"id": "lb:327ba2387-321ce5011", "verdict": "ok", "en": ["The man is very shocked and the police are keeping him hidden.", "The man is very shocked and the police keep him hidden."]}
 {"id": "lb:106856c5-10a85b49", "verdict": "reject", "reason": "needs context: answer to an unseen question, unclear \"det\""}
+{"id": "r1:01d75bc1a-01d1bf60e", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "ct:a2d29a5-a2328e1", "verdict": "ok", "en": ["I have to call for an ambulance and the police.", "I must call for an ambulance and the police."]}
+{"id": "ct:4c7f7255-4c99699a", "verdict": "ok", "en": ["The heart beats only a few beats every minute.", "The heart only beats a few times every minute."]}
+{"id": "ct:f0ce3014-f0c796dd", "verdict": "ok", "en": ["I brushed my teeth when I had eaten."]}
+{"id": "8s:06f9fe4", "verdict": "reject", "reason": "grammar: bli-passive"}
+{"id": "ct:fa0774a3-fa2b44f8", "verdict": "ok", "en": ["I have a cold but I do not have a fever."]}
+{"id": "r1:0e9c579ff-0e917ead8", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "ct:2cdf8e90-2ce1e1b4", "verdict": "reject", "reason": "exercise: question about an unseen text"}
+{"id": "r1:0e909fb3e-0e9e55c27", "verdict": "ok", "en": ["She has to have the sofa for the patients.", "She must have the sofa for the patients."]}
+{"id": "8s:856ca7b", "verdict": "reject", "reason": "specific news event or organisation"}
+{"id": "ct:2c7ee11d-2c4aa695", "verdict": "ok", "en": ["Emma was very interested in Anders's art.", "Emma was very interested in Anders' art."]}
+{"id": "r1:01d9404ef-01d0df189", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a4d04f2-a4bd70d", "verdict": "ok", "en": ["They had a mobile phone and called for an ambulance.", "They had a cell phone and called for an ambulance."]}
+{"id": "r1:00e66bd4-00e7cc67", "verdict": "ok", "en": ["We do not have the strength to stand on our legs any longer.", "We cannot manage to stand on our legs any longer."]}
+{"id": "r1:42df13a51-42d429ee3", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:326a734-32047ab", "verdict": "reject", "reason": "odd idiom, not to imitate"}
+{"id": "r1:4b2825e63-4b266e48e", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:46bdaa8", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4caf2cda-4c497d70", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:32f5426-32ef78a", "verdict": "ok", "en": ["I have a cold and cannot sing."]}
+{"id": "ct:a4cde47-a464162", "verdict": "reject", "reason": "exercise: question about an unseen text"}
+{"id": "8s:3eae601", "verdict": "reject", "reason": "specific news event or organisation"}
+{"id": "8s:0637b5b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1383eda", "verdict": "ok", "en": ["Fewer and fewer animals and plants survive.", "Fewer and fewer animals and plants are surviving."]}
+{"id": "r1:077df1ab1-0773042be", "verdict": "ok", "en": ["She gets a fever again in the middle of the day."]}
+{"id": "r1:0e94df3d9-0e9306cfa", "verdict": "ok", "en": ["The patients did not know what he thought of them.", "The patients did not know what he thought about them."]}
+{"id": "8s:85c5ef6", "verdict": "ok", "en": ["She felt unfairly treated by the doctor."]}
+{"id": "ct:1ae879af-1a00d57d", "verdict": "ok", "en": ["Pernilla and Ylva are very interested in culture."]}
+{"id": "lb:b15ab57d5-b11195cc2", "verdict": "reject", "reason": "idiom, unclear on its own"}
+{"id": "ct:f0e6e11c-f0dfcd58", "verdict": "ok", "en": ["Mattias gets up and brushes off his trousers.", "Mattias stands up and brushes off his pants."]}
+{"id": "r1:139261ff3-1396ab72e", "verdict": "ok", "en": ["Fredrik felt how heavy his body was."]}
+{"id": "ct:4cdbcef4-4c784d04", "verdict": "reject", "reason": "Swedish garbled or erroneous"}
+{"id": "r1:0f900b335-0f9c23ae1", "verdict": "ok", "en": ["I love him with all my heart.", "I love him with my whole heart."]}
+{"id": "r1:4e0245cb5-4e058982e", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "lb:32b97c3fc-3266d3493", "verdict": "ok", "en": ["They have lived on farms with infected birds."]}
+{"id": "ct:a4bc1e6-a41d3d4", "verdict": "ok", "en": ["What does work have to do with health?", "What does the job have to do with health?"]}
+{"id": "ct:d0797e5-d0b4e0e", "verdict": "ok", "en": ["Ingmar Bergman is a well-known Swedish person.", "Ingmar Bergman is a famous Swedish person."]}
+{"id": "8s:469949a", "verdict": "ok", "en": ["The two doctors are no longer suspected.", "The two doctors are not suspected any longer."]}
+{"id": "8s:13fbee1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a82f48", "verdict": "ok", "en": ["The one who comes last gets one point.", "Whoever comes last gets one point."]}
+{"id": "8s:16d3f71", "verdict": "ok", "en": ["The doctors say that he will survive.", "The doctors say that he is going to survive."]}
+{"id": "ct:1a3baf33-1aef7407", "verdict": "ok", "en": ["I am going home now because I have a fever."]}
+{"id": "r1:42de687cb-42d4c1766", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:9d16cf04-9d6e273a", "verdict": "ok", "en": ["It is as if we pretended to be surprised.", "It is as if we were pretending to be surprised."]}
+{"id": "lb:8ae032ace-8a1b2e9d0", "verdict": "ok", "en": ["The countries' laws and courts shall treat all people equally.", "The countries' laws and courts must treat all people equally."]}
+{"id": "ct:a2a4a30-a2789f4", "verdict": "ok", "en": ["Gunilla is not interested in Bosse."]}
+{"id": "8s:03f525a", "verdict": "reject", "reason": "specific news event or organisation"}
+{"id": "ct:29964c4-29f1245", "verdict": "ok", "en": ["The teacher stood with her back to the class.", "The teacher stood with her back towards the class."]}
+{"id": "8s:479d386", "verdict": "ok", "en": ["The doctor knew that he was infected."]}
+{"id": "ct:f08ab00c-f0647882", "verdict": "ok", "en": ["How often do you get a cold?", "How often do you catch a cold?"]}
+{"id": "ct:d05e307-d021e0e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:299ecf9-292f584", "verdict": "ok", "en": ["I have always suspected that not everything was as it should be.", "I have always suspected that something was not right."]}
+{"id": "lb:320b7397a-32505cceb", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "8s:0ad42a0", "verdict": "ok", "en": ["Great Britain got a lead of three points.", "Great Britain got a three-point lead."]}
+{"id": "8s:0a7cef3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16e40c7", "verdict": "ok", "en": ["The doctors say that she will survive.", "The doctors say that she is going to survive."]}
+{"id": "ct:1a862155-1af25f7c", "verdict": "ok", "en": ["I have a fever so I am going home now."]}
+{"id": "r1:4fe778780-4fe9fb641", "verdict": "reject", "reason": "colloquial fragment (sen)"}
+{"id": "ct:d08a7be-d020850", "verdict": "ok", "en": ["Many are surprised when they see white boats.", "Many people are surprised when they see white boats."]}
+{"id": "ct:2c4d7518-2c92a93a", "verdict": "ok", "en": ["I am also interested in art and in painting.", "I am also interested in art and painting."]}
+{"id": "r1:353565dad-3531b391f", "verdict": "ok", "en": ["How is the leg, by the way?", "How is your leg, by the way?"]}
+{"id": "r1:4e0910c25-4e0fe8cb7", "verdict": "ok", "en": ["His feet go forward by themselves.", "His feet move forward on their own."]}
+{"id": "ct:f0912c44-f06df695", "verdict": "reject", "reason": "proverb, not to imitate"}
+{"id": "ct:a41eb85-a431b80", "verdict": "ok", "en": ["Friends laugh at the same things; laughter is contagious, they say.", "Friends laugh at the same things; laughter is contagious, people say."]}
+{"id": "ct:a4ea454-a44c0ca", "verdict": "ok", "en": ["What significance does laughter have for health?", "What importance does laughter have for health?"]}
+{"id": "ct:fa293843-fa1e445d", "verdict": "ok", "en": ["I really do not want to catch a cold now, he thought.", "I really do not want to get a cold now, he thought."]}
+{"id": "ct:4cad0621-4cf34dde", "verdict": "ok", "en": ["What is he known for?", "What is he famous for?"]}
+{"id": "lb:324a6b40b-32951df95", "verdict": "reject", "reason": "specific news event or organisation"}
+{"id": "r1:ce27c3e1c-ce289f126", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a81dec", "verdict": "ok", "en": ["It is a new Swedish record indoors.", "That is a new Swedish indoor record."]}
+{"id": "ct:4c97c650-4ccbb5fe", "verdict": "ok", "en": ["After all, it is a matter of surviving the coldest season.", "After all, you have to survive the coldest season."]}
+{"id": "ct:d0993f5-d0c5572", "verdict": "ok", "en": ["How long have you had a fever?"]}
+{"id": "r1:61fefa124-61f0eb019", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "r1:50269102b-502efa01c", "verdict": "ok", "en": ["I could have thrown my arms around his neck.", "I could have fallen on his neck."]}
+{"id": "r1:149e488da-149ea67bc", "verdict": "ok", "en": ["Doctor Kennedy looked a little surprised.", "Doctor Kennedy looked a bit surprised."]}
+{"id": "lb:8aeae8ffd-8a94188d6", "verdict": "reject", "reason": "grammar: bli-passive"}
+{"id": "ct:a2337c6-a2bc0c9", "verdict": "ok", "en": ["He is interested in you."]}
+{"id": "ct:299073b-29070a4", "verdict": "ok", "en": ["On the whole, large animals scare me.", "On the whole, big animals frighten me."]}
+{"id": "ct:4cd0c155-4c0a067b", "verdict": "ok", "en": ["Many Swedish surnames are taken from nature.", "Many Swedish last names are taken from nature."]}
+{"id": "r1:0f95b3ce4-0f9c54f38", "verdict": "ok", "en": ["He had hardly seen milk and eggs.", "Milk and eggs he had hardly seen."]}
+{"id": "ct:f0995df0-f0c58a43", "verdict": "ok", "en": ["It is forbidden to fish in the spring.", "It is prohibited to fish in spring."]}
+{"id": "8s:0677640", "verdict": "reject", "reason": "specific news event or organisation"}
+{"id": "r1:3751399f2-3757e9b1c", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c47edd8-4ca444f7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4b7ed5ea4-4b7f2c11f", "verdict": "ok", "en": ["His arms and back began to hurt.", "His arms and back started to hurt."]}
+{"id": "r1:4e0368acb-4e0ab9323", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "r1:4fe379390-4fe0683fa", "verdict": "ok", "en": ["He had so often seen her back."]}
+{"id": "ct:2914730-290a711", "verdict": "ok", "en": ["After all, nobody wants to risk their own and their children's health.", "After all, no one wants to risk their own and their children's health."]}
+{"id": "ct:2c5162e3-2cffafa2", "verdict": "reject", "reason": "jargon, not to imitate"}
+{"id": "r1:56c71db3c-56c504324", "verdict": "ok", "en": ["Harriet opened her mouth but closed it again.", "Harriet opened her mouth but shut it again."]}
+{"id": "8s:06a9c2d", "verdict": "reject", "reason": "grammar: bli-passive"}
+{"id": "ct:2ca4c251-2cd4ca9f", "verdict": "ok", "en": ["I am going to fix a tooth.", "I am going to have a tooth fixed."]}
+{"id": "r1:56cd9d04a-56caf09a9", "verdict": "ok", "en": ["Julia opened her mouth but closed it again.", "Julia opened her mouth but shut it again."]}
+{"id": "8s:06b5d83", "verdict": "reject", "reason": "grammar: bli-passive"}
+{"id": "ct:2ca80b28-2c0da69b", "verdict": "ok", "en": ["I am ashamed of my body."]}
+{"id": "r1:56cfa184d-56c40b04c", "verdict": "ok", "en": ["Louise opened her mouth and closed it again.", "Louise opened her mouth and shut it again."]}
+{"id": "ct:32ef5a1-3214d06", "verdict": "ok", "en": ["My right leg has fallen asleep.", "My right leg has gone to sleep."]}
+{"id": "r1:61f6ddb64-61fb6efba", "verdict": "ok", "en": ["Nora sat down with her back to them.", "Nora sat down with her back towards them."]}
+{"id": "8s:06db1a9", "verdict": "reject", "reason": "grammar: bli-passive"}
+{"id": "ct:f089b65b-f00da25a", "verdict": "ok", "en": ["Arms and legs were intact.", "Arms and legs were unbroken."]}
+{"id": "r1:61f996834-61f46dd3d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0a24771-f0327629", "verdict": "ok", "en": ["On her feet she has white socks and black shoes.", "On her feet she is wearing white socks and black shoes."]}
+{"id": "r1:61fc8c241-61f27abba", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0c3ace3-f0c0d06b", "verdict": "ok", "en": ["He is blue around the mouth."]}
+{"id": "ct:fa15fbb3-fa6b3c6b", "verdict": "ok", "en": ["Swedes often have surnames that are taken from nature.", "Swedes often have last names that are taken from nature."]}
+{"id": "r1:672393ccb-672dcdee2", "verdict": "ok", "en": ["He struggled to get to his feet.", "He fought to get to his feet."]}
+{"id": "ct:fab64d90-fad401b7", "verdict": "ok", "en": ["He had only seen trees."]}
+{"id": "r1:672d7cdc0-6721e1b25", "verdict": "ok", "en": ["I laughed and laughed at the top of my voice.", "I laughed and laughed at the top of my lungs."]}
+{"id": "ct:2c2f647a-2c5bce12", "verdict": "ok", "en": ["I have a bad back."]}
+{"id": "r1:69427792a-694aefda5", "verdict": "ok", "en": ["She was capable and had good health.", "She was capable and was in good health."]}
+{"id": "8s:0a9e46a", "verdict": "ok", "en": ["Sometimes the dog can get sick or injured.", "Sometimes the dog can become ill or injured."]}
+{"id": "ct:4c194194-4ccba8bc", "verdict": "reject", "reason": "non-standard Swedish (där var inte mörkt)"}
+{"id": "r1:6946897f3-694683778", "verdict": "ok", "en": ["With a heavy heart she gave back the ring.", "With a heavy heart she returned the ring."]}
+{"id": "8s:0aa8350", "verdict": "ok", "en": ["Sitting a lot is bad for the body.", "To sit a lot is bad for the body."]}
+{"id": "ct:9d48eb69-9dd5719e", "verdict": "ok", "en": ["It was culture and politics that were closest to her heart.", "It was culture and politics that lay closest to her heart."]}
+{"id": "r1:694bcfcff-6945d9582", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ab78b2", "verdict": "ok", "en": ["We will see how long the body holds out.", "We will see how long the body can cope."]}
+{"id": "ct:9d75a30c-9df82cc1", "verdict": "ok", "en": ["She has closed her mouth.", "She has shut her mouth."]}
+{"id": "r1:6e5758831-6e59734b8", "verdict": "ok", "en": ["John Kennedy stared at his daughter's back."]}
+{"id": "8s:0abf9e7", "verdict": "ok", "en": ["So far the hospital is not damaged.", "As yet the hospital is not damaged."]}
+{"id": "ct:f085b3bd-f06e8a3d", "verdict": "ok", "en": ["Stand on one leg!"]}
+{"id": "r1:6e58aadc0-6e5e924e5", "verdict": "ok", "en": ["His glances slid down towards her feet.", "His gaze slid down toward her feet."]}
+{"id": "ct:1a40c0ef-1acd7bc1", "verdict": "ok", "en": ["I have a fever."]}
+{"id": "r1:749fbe15f-7498e65ad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0ae24ef", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:3230bf5-3296f18", "verdict": "reject", "reason": "needs context"}

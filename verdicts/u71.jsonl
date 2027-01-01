@@ -238,3 +238,129 @@
 {"id": "8s:7b6fb2d", "verdict": "ok", "en": ["People burn forest in order to be able to grow things.", "People burn forest to be able to grow things.", "People are burning forest in order to be able to grow things."]}
 {"id": "lb:b1ef37b3a-b150b5e4f", "verdict": "reject", "reason": "unsuitable content: buried alive"}
 {"id": "lb:8acec2a63-8aefc80d3", "verdict": "ok", "en": ["That department helps companies that trade with other countries.", "That department helps companies which trade with other countries.", "That department helps businesses that trade with other countries."]}
+{"id": "ct:fa64d382-fa5f0af7", "verdict": "ok", "en": ["Do you have no dreams of some exciting profession?", "Don't you have any dreams of some exciting profession?", "Do you have no dreams of some exciting occupation?"]}
+{"id": "ct:2cb8b8d6-2cd6075d", "verdict": "ok", "en": ["Do not mind that he smells.", "Do not care that he smells."]}
+{"id": "r1:6723fe0c1-672e165dc", "verdict": "ok", "en": ["The vampire turned his head slightly towards him.", "The vampire turned its head slightly towards him.", "The vampire turned his head a little towards him."]}
+{"id": "r1:29e0cd559-29e9ce045", "verdict": "reject", "reason": "unsuitable content: swearing"}
+{"id": "ct:4c3de73e-4ceffda3", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:2cbf11a1-2c02725d", "verdict": "ok", "en": ["The books contain poems about gods and heroes."]}
+{"id": "r1:49cc841a3-49cef3f66", "verdict": "ok", "en": ["I ought to feel sorry for her too.", "I should feel sorry for her too.", "I ought to feel sorry for her as well."]}
+{"id": "lb:b1f6c2066-b10b7894c", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:61fde4153-61f476af8", "verdict": "ok", "en": ["Reine held his breath and drove through the fog."]}
+{"id": "8s:1611bb7", "verdict": "ok", "en": ["Surely many young people will discover her music.", "Many young people will surely discover her music."]}
+{"id": "ct:2c8c1f9d-2c35efe0", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:1381926", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:2cead657-2c5afb29", "verdict": "ok", "en": ["Who brought the habit of drinking coffee to Sweden?", "Who took the habit of drinking coffee to Sweden?"]}
+{"id": "ct:4c313009-4c7a3e53", "verdict": "ok", "en": ["She sighed and felt the headache creeping up.", "She sighed and felt the headache come creeping."]}
+{"id": "ct:f0b1fe8e-f0fa7ce0", "verdict": "ok", "en": ["He decided that they would capture the king.", "He decided that they should capture the king.", "He decided that they would catch the king."]}
+{"id": "ct:2ce80bb8-2c43c85b", "verdict": "ok", "en": ["My parents are usually very tired after the party.", "My parents tend to be very tired after the party."]}
+{"id": "r1:3533f28e2-3530f0f6d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:322afa1-32e7700", "verdict": "ok", "en": ["My cat detests going by car.", "My cat detests riding in a car.", "My cat loathes going by car."]}
+{"id": "ct:a29353c-a2edeeb", "verdict": "ok", "en": ["Emil is allowed to ride a moped.", "Emil gets to ride a moped.", "Emil may ride a moped."]}
+{"id": "ct:a25673c-a25156c", "verdict": "ok", "en": ["Jonas is at a party with some colleagues.", "Jonas is at a party with some coworkers."]}
+{"id": "ct:a4a67cb-a400c37", "verdict": "ok", "en": ["Why are we so afraid of smelling?", "Why are we so afraid to smell?"]}
+{"id": "r1:672f27187-6723ecbf9", "verdict": "ok", "en": ["The vampire stared blankly at him for a moment."]}
+{"id": "r1:4e0168c23-4e01d9d48", "verdict": "reject", "reason": "unsuitable content: swearing"}
+{"id": "r1:0f9602d96-0f9e5e425", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:5196e091-519b36da", "verdict": "ok", "en": ["I began to feel sorry for myself.", "I started to feel sorry for myself.", "I started feeling sorry for myself."]}
+{"id": "ct:9db9f898-9d0e9e73", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:2cbad3c4-2c9d4be1", "verdict": "ok", "en": ["Do you have experiences of your own of Swedish workplaces?", "Do you have your own experiences of Swedish workplaces?"]}
+{"id": "8s:7ec3efb", "verdict": "ok", "en": ["The problems with the violence increased after Christmas."]}
+{"id": "ct:29223e9-296225d", "verdict": "ok", "en": ["Sometimes the whole family may have to change their habits.", "Sometimes the whole family may have to change its habits.", "Sometimes the whole family perhaps has to change their habits."]}
+{"id": "lb:b1adcea1c-b19faca4d", "verdict": "ok", "en": ["I sneak up close and give him a hug.", "I creep up close and give him a hug."]}
+{"id": "8s:728a393", "verdict": "ok", "en": ["The government will continue to allow religious independent schools.", "The government is going to continue to allow religious independent schools.", "The government will continue to allow religious free schools."]}
+{"id": "ct:2c7ac31e-2c118504", "verdict": "ok", "en": ["One can say that the government proposes and the parliament decides.", "You can say that the government proposes and the parliament decides."]}
+{"id": "8s:9638eb1", "verdict": "ok", "en": ["On the birthday there was a party.", "There was a party on the birthday."]}
+{"id": "lb:2aac4257-2a4b4419", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d07a65b-d09a4be", "verdict": "ok", "en": ["Why does one always get such boring presents from one's colleagues?", "Why do you always get such boring presents from your colleagues?", "Why does one always get such boring gifts from one's coworkers?"]}
+{"id": "ct:f07a647c-f031c4e8", "verdict": "ok", "en": ["Bodil holds her breath.", "Bodil is holding her breath."]}
+{"id": "r1:56c6fe933-56c6fecf2", "verdict": "ok", "en": ["She saw Andreas's dream and understood it.", "She saw Andreas' dream and understood it."]}
+{"id": "ct:1a090562-1a07ddb9", "verdict": "ok", "en": ["It smells good.", "It smells nice."]}
+{"id": "r1:61f33222b-61f7869d6", "verdict": "reject", "reason": "unsuitable content: swearing"}
+{"id": "ct:2cc91dc1-2c9a2370", "verdict": "ok", "en": ["The Swedish population seems to be divided when it comes to religion.", "The Swedish population appears to be divided when it comes to religion."]}
+{"id": "8s:163a1e6", "verdict": "reject", "reason": "unsuitable content: violence or death"}
+{"id": "ct:4cc88843-4c115eb0", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:3297dbb-322773d", "verdict": "ok", "en": ["Where does all the violence come from so suddenly?", "Where is all the violence coming from so suddenly?"]}
+{"id": "ct:2ca44b95-2ccf73c8", "verdict": "ok", "en": ["Almost all people have habits of various kinds.", "Nearly all people have habits of different kinds.", "Almost everyone has habits of various kinds."]}
+{"id": "ct:2995fb9-299e32e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:320704a29-3216b2c8e", "verdict": "ok", "en": ["The survey shows that the independent schools are better at almost everything.", "The study shows that the independent schools are better at almost everything.", "The survey shows that the free schools are better at almost everything."]}
+{"id": "ct:f0fee461-f071c1ea", "verdict": "ok", "en": ["He decided to help the king."]}
+{"id": "lb:2a679eb3-2ace352f", "verdict": "ok", "en": ["She has been here at a party once.", "She has been here for a party once."]}
+{"id": "r1:a599d34a5-a59ef61c2", "verdict": "ok", "en": ["He also detested being left alone.", "He also loathed being left alone."]}
+{"id": "8s:13f4bf5", "verdict": "ok", "en": ["After his round Sweden was in seventh place.", "After his round Sweden was seventh."]}
+{"id": "ct:a43e99c-a4c8044", "verdict": "ok", "en": ["Åsa likes her colleagues.", "Åsa likes her coworkers."]}
+{"id": "ct:a45f7e1-a4e238e", "verdict": "ok", "en": ["It is my dream.", "That is my dream."]}
+{"id": "ct:2c9ee35d-2c7225f9", "verdict": "ok", "en": ["Snus smells bad."]}
+{"id": "r1:a0e42dca2-a0e0469aa", "verdict": "reject", "reason": "unsuitable content: swearing"}
+{"id": "r1:694ee8f16-694af0378", "verdict": "ok", "en": ["The wages of sin is death, he had read.", "The wages of sin are death, he had read."]}
+{"id": "8s:f9da2c6", "verdict": "ok", "en": ["Easter is an important holiday for all Christians."]}
+{"id": "8s:966849d", "verdict": "ok", "en": ["Now the apples are starting to get ripe.", "Now the apples are beginning to ripen.", "Now the apples are starting to become ripe."]}
+{"id": "lb:b1ef5b442-b130943d2", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:9d567f61-9d980d61", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85eef57", "verdict": "reject", "reason": "unsuitable content: violence or death"}
+{"id": "8s:03ce450", "verdict": "ok", "en": ["Many people promise to start new habits on New Year's Eve.", "Many promise to start new habits on New Year's Eve."]}
+{"id": "lb:321a70790-324fa138b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:035971e4c-035b2d3e1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:067da75", "verdict": "ok", "en": ["We should not have parties that are too big.", "We are not going to have parties that are too big.", "We shall not have parties that are too big."]}
+{"id": "r1:acb283503-acb7ce1d0", "verdict": "ok", "en": ["Even my wife detests me.", "Even my wife loathes me."]}
+{"id": "r1:de0f5e0f2-de079a90e", "verdict": "reject", "reason": "garbled or oddly punctuated Swedish"}
+{"id": "8s:3e9e662", "verdict": "reject", "reason": "unsuitable content: violence or death"}
+{"id": "r1:acb49f168-acb6e2319", "verdict": "ok", "en": ["She answered before she had had time to catch her breath.", "She replied before she had had time to catch her breath.", "She answered before she had managed to catch her breath."]}
+{"id": "ct:4c301f4c-4c1a516d", "verdict": "ok", "en": ["How does it smell?", "What does it smell like?"]}
+{"id": "r1:ac55fb6f-ac5ff0d8", "verdict": "reject", "reason": "unsuitable content: swearing"}
+{"id": "ct:2c48fd53-2c4ee37a", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:707baf715-70755ecc6", "verdict": "ok", "en": ["Why would I feel sorry for her?", "Why should I feel sorry for her?"]}
+{"id": "8s:0649bf3", "verdict": "ok", "en": ["The Christian church became bigger.", "The Christian church became larger.", "The Christian church grew bigger."]}
+{"id": "r1:56c2ab50f-56c468318", "verdict": "ok", "en": ["She saw everything as if through a fog.", "She saw everything as through a fog.", "She saw everything as if through a mist."]}
+{"id": "r1:01db5ba1e-01d337f28", "verdict": "ok", "en": ["He never got to see the fruits of his work ripen.", "He never got to see the fruits of his labour ripen."]}
+{"id": "ct:9d8529f0-9db89e5a", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:3e6b5b8", "verdict": "ok", "en": ["At the weekends we often change our habits a little.", "On weekends we often change our habits a little."]}
+{"id": "8s:1359c59", "verdict": "ok", "en": ["On Saturday I am invited to a party."]}
+{"id": "r1:acbdef65e-acb400332", "verdict": "ok", "en": ["Don't you detest me just a little bit?", "Do you not detest me a tiny bit?", "Don't you loathe me just a little bit?"]}
+{"id": "r1:0e929a0b6-0e9e71b13", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:69403f29b-6945cf2ce", "verdict": "ok", "en": ["I could not be compared with my colleagues.", "I could not be compared to my colleagues.", "I could not be compared with my coworkers."]}
+{"id": "r1:4b28a59ee-4b20585bf", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4ca2582d-4c338c5b", "verdict": "ok", "en": ["Oden was the wisest god.", "Odin was the wisest god."]}
+{"id": "ct:4cd2c2e9-4c0aac22", "verdict": "ok", "en": ["Tor was the strongest god.", "Thor was the strongest god."]}
+{"id": "ct:a44224a-a4f45d9", "verdict": "ok", "en": ["Among the Greek gods we find the god of wine, Dionysos."]}
+{"id": "ct:f0b273b1-f0d22efc", "verdict": "ok", "en": ["Oden was the god of war.", "Odin was the god of war."]}
+{"id": "r1:6e576633c-6e548dbd5", "verdict": "ok", "en": ["It was a ghost, a tall ghost."]}
+{"id": "8s:7e77b84", "verdict": "ok", "en": ["Afterwards he talks with the audience about his dream.", "Afterwards he talks to the audience about his dream.", "Afterwards he is talking with the audience about his dream."]}
+{"id": "r1:706aeeee6-706d26958", "verdict": "ok", "en": ["It is good for the soul, Mr Richter."]}
+{"id": "8s:7e8eb61", "verdict": "ok", "en": ["His dream is to win the gold."]}
+{"id": "r1:7c3afaf8-7c36dd5f", "verdict": "ok", "en": ["It is the dream of another country.", "It is the dream about another country."]}
+{"id": "8s:85b56d4", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:8e82678f1-8e8fd0461", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:885712d", "verdict": "ok", "en": ["Young people's highest dream is to get a job.", "Young people's greatest dream is to get a job."]}
+{"id": "8s:8857130", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a0e51c15e-a0e72b263", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:887e638", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a593bc46f-a596abf5b", "verdict": "ok", "en": ["Those dreams or fantasies I had forgotten.", "I had forgotten those dreams or fantasies."]}
+{"id": "8s:c4a4f34", "verdict": "ok", "en": ["He is treated almost like a god.", "He is being treated almost like a god."]}
+{"id": "8s:db62da6", "verdict": "ok", "en": ["He has a dream of starting to study.", "He has a dream of beginning to study."]}
+{"id": "r1:acb09be52-acb51d037", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f3ac40b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:b9da4c016-b9da02509", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:bb9fb5b4b-bb93ca5f8", "verdict": "ok", "en": ["She stared and then gasped for breath.", "She stared and then drew a sharp breath."]}
+{"id": "r1:c4d2b04e8-c4d75b9d2", "verdict": "reject", "reason": "unsuitable content: party politics"}
+{"id": "r1:c4d89eb56-c4d212c55", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "8s:032a7ae", "verdict": "reject", "reason": "unsuitable content: violence or death"}
+{"id": "r1:cb42ab65a-cb4d3f508", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:cb4a6fe76-cb4ee3ef1", "verdict": "ok", "en": ["Nora held her breath when she looked out.", "Nora held her breath as she looked out."]}
+{"id": "lb:b1450fe64-b17dcac6d", "verdict": "ok", "en": ["No, there are no ghosts.", "No, ghosts do not exist."]}
+{"id": "r1:d020c468-d02a0df2", "verdict": "ok", "en": ["It is the spirit that is the most important thing.", "It is the spirit that is most important."]}
+{"id": "ct:9dacba68-9d83f25c", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:d0298988-d02fde34", "verdict": "ok", "en": ["Besides, I do not believe in ghosts.", "By the way, I do not believe in ghosts."]}
+{"id": "lb:b172b38af-b1541f995", "verdict": "reject", "reason": "garbled or oddly punctuated Swedish"}
+{"id": "8s:0a58e57", "verdict": "ok", "en": ["The dream is an ordinary job.", "The dream is a regular job."]}
+{"id": "ct:9dd8a661-9d3a3a03", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:d273d51c9-d27ee56cc", "verdict": "ok", "en": ["Could she not feel sorry for him?", "Couldn't she feel sorry for him?"]}
+{"id": "lb:b19d38af1-b1f1bbd4d", "verdict": "ok", "en": ["There are no ghosts.", "There aren't any ghosts.", "Of course there are no ghosts."]}
+{"id": "r1:d39d30ad9-d3966ee48", "verdict": "ok", "en": ["Four days later he gave up the ghost.", "Four days later he breathed his last."]}
+{"id": "8s:4671b1d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c83dd88-2cd38ca1", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:de0305a1b-de04f947e", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1bc0c310-b1f17b826", "verdict": "ok", "en": ["It was not God's heaven that Ulric was thinking of.", "It was not God's heaven that Ulric was thinking about.", "It was not God's heaven that Ulric thought of."]}
+{"id": "8s:4cbde9c", "verdict": "ok", "en": ["Now the dream has come true."]}
+{"id": "8s:966bdf8", "verdict": "reject", "reason": "specific news event (unplaceable attack) and violent content"}
+{"id": "8s:7b74053", "verdict": "reject", "reason": "needs context: unclear whose song; specific news item"}

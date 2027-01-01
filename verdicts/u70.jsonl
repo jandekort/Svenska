@@ -232,3 +232,151 @@
 {"id": "8s:46f23d7", "verdict": "reject", "reason": "specific political news event, needs context"}
 {"id": "8s:47684a0", "verdict": "ok", "en": ["The money from the robbery is still missing.", "The money from the robbery is still gone."]}
 {"id": "8s:4778151", "verdict": "reject", "reason": "needs context: unclear \"dem\"; violent crime"}
+{"id": "ct:29071a9-29f4eae", "verdict": "ok", "en": ["The union does not want to help us.", "The trade union does not want to help us."]}
+{"id": "ct:faf07b18-fa60b0b2", "verdict": "ok", "en": ["A person who paints is called a painter."]}
+{"id": "ct:fa08d00f-fae22d02", "verdict": "ok", "en": ["Now I am going into the town centre again.", "Now I am going into the city centre again.", "Now I am going into the centre again."]}
+{"id": "8s:7e6e13d", "verdict": "ok", "en": ["The Swedish team took eleven medals in total.", "The Swedish team took a total of eleven medals."]}
+{"id": "r1:cb4a1fd83-cb4f2de3d", "verdict": "reject", "reason": "error: question without question mark"}
+{"id": "ct:f0cc7d5d-f041ab46", "verdict": "ok", "en": ["He suggested that they should return.", "He suggested that they should go back."]}
+{"id": "r1:0f902e809-0f9dd4b14", "verdict": "ok", "en": ["Death had come suddenly and unexpectedly."]}
+{"id": "r1:139ff8317-1397bb662", "verdict": "ok", "en": ["The sun shone in through the thin, white curtains.", "The sun was shining in through the thin, white curtains."]}
+{"id": "lb:10df6558-1096b991", "verdict": "reject", "reason": "needs context: unclear who Elise is"}
+{"id": "ct:29d255e-2949f30", "verdict": "ok", "en": ["People cycle on the pavement although it is not allowed.", "People cycle on the sidewalk although it is not allowed.", "People bike on the sidewalk although it is not allowed."]}
+{"id": "lb:2aad048b-2a4d8cbf", "verdict": "ok", "en": ["It is the sign that we asked for.", "That is the sign that we asked for."]}
+{"id": "lb:b1ccded20-b13907dd4", "verdict": "ok", "en": ["Björn raised his eyebrows."]}
+{"id": "8s:ccc377b", "verdict": "ok", "en": ["The driver of the bus was injured and is being treated in hospital.", "The bus driver was injured and is being treated in hospital."]}
+{"id": "r1:5e3ce8f04-5e3fb6da9", "verdict": "ok", "en": ["He stood for a while and strained his ears."]}
+{"id": "8s:4780621", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:f0190be1-f0096ff3", "verdict": "ok", "en": ["Who can row without oars?"]}
+{"id": "ct:fa370ae8-fab59eb6", "verdict": "ok", "en": ["Who was it that gave Lisa a lift home?", "Who was it that drove Lisa home?"]}
+{"id": "ct:d013e06-d04bc94", "verdict": "ok", "en": ["They are going to borrow a sailing boat from Pelle's dad.", "They are going to borrow a sailboat from Pelle's dad.", "They will borrow a sailing boat from Pelle's father."]}
+{"id": "lb:3268d5c06-32f4adb0d", "verdict": "ok", "en": ["The woman got no serious injuries but became scared and shocked.", "The woman got no serious injuries but was scared and shocked."]}
+{"id": "ct:a25379f-a2ff0a8", "verdict": "ok", "en": ["Is Jonas a painter?"]}
+{"id": "8s:7eaa871", "verdict": "ok", "en": ["In total, twelve people have been on the moon.", "Altogether, twelve people have been on the moon."]}
+{"id": "lb:15262f71-15ae6423", "verdict": "ok", "en": ["We walked as fast as we could up a narrow path.", "We went as fast as we could up a narrow path."]}
+{"id": "r1:707a1e899-707c563cf", "verdict": "ok", "en": ["We slowly made our way up the hill."]}
+{"id": "lb:103ea7f8-10ae4afc", "verdict": "ok", "en": ["One day they will return there.", "One day they are going to return there."]}
+{"id": "r1:694948c0a-69468ec3f", "verdict": "ok", "en": ["The horse stopped chewing and looked at us."]}
+{"id": "lb:b188f38cc-b10b79e6f", "verdict": "ok", "en": ["The last thing I see of him is his thin tail."]}
+{"id": "ct:a2c2e46-a256c76", "verdict": "ok", "en": ["You are not allowed to turn left.", "One is not allowed to turn left.", "You may not turn left."]}
+{"id": "ct:29d4f68-2976926", "verdict": "ok", "en": ["Is one allowed to cycle on the pavement?", "Are you allowed to cycle on the sidewalk?", "Are you allowed to cycle on the pavement?"]}
+{"id": "ct:4c8bdd2b-4c3b9b95", "verdict": "ok", "en": ["Hans Peter had learned to recognise such signs.", "Hans Peter had learned to recognize such signs."]}
+{"id": "r1:4fe944e59-4fe654e52", "verdict": "reject", "reason": "needs context: \"se in\" into what"}
+{"id": "8s:03d7966", "verdict": "ok", "en": ["Several drivers needed care from doctors after the race.", "Several drivers needed medical care after the race."]}
+{"id": "ct:f0ab3d5e-f0a85451", "verdict": "ok", "en": ["I can row without oars."]}
+{"id": "ct:a461197-a4fbf13", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "ct:d0ab692-d0f85b1", "verdict": "ok", "en": ["There is a sailing boat at the castle.", "There is a sailboat at the castle."]}
+{"id": "8s:885cc47", "verdict": "reject", "reason": "error: punctuation"}
+{"id": "lb:3209c6c78-32d471b9b", "verdict": "ok", "en": ["Since he was a Finn, he was sent to a Finnish prison.", "Because he was a Finn, he was sent to a Finnish prison."]}
+{"id": "8s:727e592", "verdict": "reject", "reason": "needs context: unclear \"den\"; specific news event"}
+{"id": "r1:4b2aad105-4b2ac68d3", "verdict": "reject", "reason": "needs context: contrast with unseen sentence"}
+{"id": "ct:2984c1d-29e23b7", "verdict": "reject", "reason": "needs context: ambiguous \"tåget\""}
+{"id": "ct:f05e8043-f0edae33", "verdict": "ok", "en": ["How much did she earn in total?", "How much did she earn altogether?"]}
+{"id": "r1:d2719e3ac-d27bdafc2", "verdict": "ok", "en": ["While he thinks this, he walks down the hill.", "While he is thinking this, he is walking down the hill."]}
+{"id": "r1:2dfa1736d-2dfe269eb", "verdict": "ok", "en": ["We return to this time and again.", "We return to this again and again."]}
+{"id": "8s:f061772", "verdict": "ok", "en": ["It was an unexpectedly difficult match for the Swede.", "It was an unexpectedly hard match for the Swede."]}
+{"id": "ct:a4e72bc-a4d5455", "verdict": "ok", "en": ["The thinner bread was of course easier to break and chew."]}
+{"id": "r1:5e3063900-5e38bbad0", "verdict": "reject", "reason": "odd literary sentence, not to imitate"}
+{"id": "r1:07733ddd7-07769ce93", "verdict": "ok", "en": ["We turn left after some tall trees.", "We are turning left after some tall trees."]}
+{"id": "ct:29daa9e-29eb665", "verdict": "ok", "en": ["I had to throw myself up onto the pavement again.", "I had to throw myself up onto the sidewalk again."]}
+{"id": "r1:56cfe6ba2-56c51753b", "verdict": "reject", "reason": "fragment-like literary sentence"}
+{"id": "r1:d27828736-d27222420", "verdict": "ok", "en": ["Mark draws his eyebrows together.", "Mark knits his eyebrows."]}
+{"id": "8s:dbf6f1e", "verdict": "ok", "en": ["NATO is a cooperation between several countries."]}
+{"id": "r1:f78be828-f78cada5", "verdict": "ok", "en": ["Lennart tensed his whole body in order to listen.", "Lennart tensed his whole body to listen."]}
+{"id": "r1:4b2896f21-4b215c6fb", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:72b8c7c", "verdict": "reject", "reason": "specific news event; not to imitate (omitted \"ha\")"}
+{"id": "8s:85a0566", "verdict": "ok", "en": ["The union for painters also intends to help.", "The painters' union also intends to help."]}
+{"id": "r1:cb4876a98-cb469b258", "verdict": "ok", "en": ["The beach was barely two hundred metres from the centre.", "The beach lay barely two hundred meters from the centre."]}
+{"id": "8s:3e45b00", "verdict": "reject", "reason": "needs context: specific news event, unnamed disease"}
+{"id": "r1:4b7c5dcbc-4b71799e1", "verdict": "reject", "reason": "unsuitable: sexual"}
+{"id": "r1:4e0dd44f4-4e0d0865a", "verdict": "ok", "en": ["Slowly they walk up the hill.", "Slowly they are walking up the hill.", "Slowly they wander up the hill."]}
+{"id": "r1:a0e2739b3-a0e1190f8", "verdict": "ok", "en": ["Adam returned to where he had come from."]}
+{"id": "8s:06edab8", "verdict": "ok", "en": ["The ice on one of the peaks has melted and become thinner."]}
+{"id": "r1:694bc3b1d-694aa0d1d", "verdict": "ok", "en": ["The horse swished its tail and tossed its head."]}
+{"id": "lb:8ac99745d-8af6b0348", "verdict": "ok", "en": ["Wait on the pavement until the bus has left.", "Wait on the sidewalk until the bus has left."]}
+{"id": "r1:4fe9cdaa6-4fee251b8", "verdict": "reject", "reason": "error: non-standard \"tecken av\""}
+{"id": "r1:8d9300c6d-8d95251eb", "verdict": "reject", "reason": "odd sentence, needs context"}
+{"id": "r1:3535600ec-3532e1407", "verdict": "ok", "en": ["Neil Bayley raised a pair of blond eyebrows."]}
+{"id": "8s:06e0e73", "verdict": "reject", "reason": "needs context: specific news event, unnamed club"}
+{"id": "ct:faaf1641-fac52a72", "verdict": "ok", "en": ["The tears ran down her cheeks.", "Tears ran down her cheeks."]}
+{"id": "r1:e1c3eafd7-e1c195b5a", "verdict": "ok", "en": ["She turned to the girls at the oars."]}
+{"id": "r1:4e0d044d1-4e05e0375", "verdict": "reject", "reason": "odd literary sentence, not to imitate"}
+{"id": "ct:f0aab91a-f03714bb", "verdict": "ok", "en": ["Shall I give you a lift home?", "Shall I drive you home?", "Should I give you a ride home?"]}
+{"id": "8s:f0d6868", "verdict": "ok", "en": ["The woman was shocked but had no serious injuries."]}
+{"id": "r1:d2745adc5-d27124ae5", "verdict": "ok", "en": ["Why have you never even tried to become a painter?"]}
+{"id": "8s:a45021a", "verdict": "reject", "reason": "needs context: unclear \"där\""}
+{"id": "8s:47d8a6c", "verdict": "ok", "en": ["The water has made soil slide down from hills and mountains.", "The water has caused soil to slide down from hills and mountains."]}
+{"id": "r1:e1c445133-e1c9dc28e", "verdict": "reject", "reason": "needs context: fictional place name"}
+{"id": "lb:b1186fa84-b1be5e206", "verdict": "ok", "en": ["It is so unexpected that I jump.", "It is so unexpected that I give a start."]}
+{"id": "r1:ebceb05b0-ebc019574", "verdict": "reject", "reason": "needs context: obscure name and vocabulary"}
+{"id": "r1:bb9364db9-bb9a3742e", "verdict": "ok", "en": ["Lisette shrugged her thin bare shoulders."]}
+{"id": "r1:d02d1464-d028128e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a234b05-a24fe45", "verdict": "ok", "en": ["You have to turn right.", "You must turn right.", "One must turn right."]}
+{"id": "r1:a5905f122-a59aae651", "verdict": "reject", "reason": "odd literary sentence, not to imitate"}
+{"id": "r1:83953f5f3-8390b36d9", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:ae88aefb2-ae89b43d2", "verdict": "ok", "en": ["He raised an eyebrow and smiled again."]}
+{"id": "8s:0ae7d0d", "verdict": "ok", "en": ["The cooperation has received a lot of criticism from other countries.", "The cooperation has got a lot of criticism from other countries."]}
+{"id": "r1:4b7ddd509-4b71df96f", "verdict": "reject", "reason": "odd literary sentence, not to imitate"}
+{"id": "r1:a5946e26f-a5953ca0b", "verdict": "reject", "reason": "unsuitable: sexual"}
+{"id": "8s:1373c4e", "verdict": "reject", "reason": "needs context: \"de nya djuren\""}
+{"id": "ct:fa10b8fb-fa8ed5ec", "verdict": "ok", "en": ["Who gave Lisa a lift home?", "Who drove Lisa home?"]}
+{"id": "r1:acbd443b5-acb5bb676", "verdict": "ok", "en": ["She counted the sailing boats.", "She counted the sailboats."]}
+{"id": "r1:7e6fe6d22-7e644060f", "verdict": "ok", "en": ["It was clear that he was shocked.", "It was obvious that he was shocked."]}
+{"id": "8s:16490ac", "verdict": "ok", "en": ["The country North Korea continues to threaten other countries.", "The country of North Korea continues to threaten other countries."]}
+{"id": "8s:1656c7a", "verdict": "reject", "reason": "needs context: unclear which countries"}
+{"id": "8s:4c8ee27", "verdict": "reject", "reason": "needs context: unclear which countries"}
+{"id": "8s:4c96f0b", "verdict": "ok", "en": ["The country North Korea threatens other countries with war.", "The country of North Korea is threatening other countries with war."]}
+{"id": "8s:4ce48e3", "verdict": "reject", "reason": "needs context: \"raketerna\""}
+{"id": "lb:2ae8db76-2a8d8a8e", "verdict": "ok", "en": ["We climbed up mountains."]}
+{"id": "r1:694a5d766-69441be08", "verdict": "ok", "en": ["Someone fetched the horse and hitched it up.", "Someone fetched the horse and harnessed it."]}
+{"id": "8s:dbe455b", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:bb95f142a-bb92f9b72", "verdict": "ok", "en": ["Terez stopped chewing and her eyes became serious.", "Terez stopped chewing and her eyes turned serious."]}
+{"id": "8s:f061f4c", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:d399574f6-d394c9ac9", "verdict": "ok", "en": ["He closed his eyes and swung around.", "He closed his eyes and turned around."]}
+{"id": "8s:0a78d17", "verdict": "ok", "en": ["It is a kind of bird that is threatened.", "It is a type of bird that is threatened."]}
+{"id": "r1:ed61d3a4f-ed66f6a45", "verdict": "ok", "en": ["The dog wagged its powerful tail.", "The dog wagged its strong tail."]}
+{"id": "r1:0e9ee9928-0e97ad793", "verdict": "ok", "en": ["I started running up the path.", "I began to run up the path."]}
+{"id": "8s:133bc5a", "verdict": "ok", "en": ["A lot of nature and animals are threatened.", "Much nature and many animals are threatened."]}
+{"id": "r1:49c89e52c-49cc948f0", "verdict": "reject", "reason": "needs context: unclear who Bess is"}
+{"id": "8s:16048ec", "verdict": "ok", "en": ["It is a threatened animal that needs protection."]}
+{"id": "r1:4b7590660-4b7fc21c3", "verdict": "ok", "en": ["Where does one hitch up the horse?", "Where do you harness the horse?"]}
+{"id": "8s:4640780", "verdict": "ok", "en": ["Saddam Hussein started wars and threatened other countries.", "Saddam Hussein started war and threatened other countries."]}
+{"id": "r1:5e3f9b531-5e33d88ae", "verdict": "reject", "reason": "odd literary sentence, not to imitate"}
+{"id": "8s:4c38ae1", "verdict": "ok", "en": ["The animals that live there are threatened.", "The animals which live there are threatened."]}
+{"id": "r1:7c3edf75-7c3af9d9", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:8e8afa557-8e86b84ea", "verdict": "ok", "en": ["He started climbing up the mountain.", "He began to climb up the mountain."]}
+{"id": "r1:8e8e524ef-8e8dea52c", "verdict": "ok", "en": ["She parked the car and started walking the road up the mountain.", "She parked the car and began to walk the road up the mountain."]}
+{"id": "8s:7bea846", "verdict": "reject", "reason": "needs context: specific news event, unnamed club"}
+{"id": "8s:7beabf7", "verdict": "ok", "en": ["NATO is a cooperation between the militaries of several countries."]}
+{"id": "8s:88911ac", "verdict": "ok", "en": ["North Korea's leader has threatened to attack several countries.", "The leader of North Korea has threatened to attack several countries."]}
+{"id": "r1:acb5d539c-acbcf19ae", "verdict": "ok", "en": ["There was ice on the pavement.", "There was ice on the sidewalk."]}
+{"id": "8s:96e415a", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:ae8076055-ae862b91e", "verdict": "ok", "en": ["Malie came very slowly down the path together with the soldier."]}
+{"id": "r1:d276cacf4-d27877c38", "verdict": "ok", "en": ["It wags its tail and walks up to Charles.", "It is wagging its tail and walking up to Charles."]}
+{"id": "8s:be1d40f", "verdict": "ok", "en": ["The leader of the USA says that Iraq threatens other countries.", "The USA's leader says that Iraq is threatening other countries."]}
+{"id": "r1:dd07c99be-dd0671af6", "verdict": "ok", "en": ["The spruces still have light shoots, which we chew on."]}
+{"id": "r1:01d2a7cb1-01df6f6a5", "verdict": "reject", "reason": "fragment-like literary sentence"}
+{"id": "ct:a250e35-a228473", "verdict": "ok", "en": ["You have to turn left.", "You must turn left.", "One must turn left."]}
+{"id": "ct:f0709249-f0857f06", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:f09c9234-f0a33348", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:4c235ac3-4c425c2d", "verdict": "ok", "en": ["She chews and closes her eyes.", "She is chewing and closing her eyes."]}
+{"id": "lb:32e2ef733-3264dd07c", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "ct:fae14234-fa675bad", "verdict": "ok", "en": ["He chews and swallows.", "He is chewing and swallowing."]}
+{"id": "8s:be56b1d", "verdict": "ok", "en": ["The USA threatens to attack the country Iraq.", "The USA is threatening to attack the country of Iraq."]}
+{"id": "r1:4571e921-4571f92f", "verdict": "ok", "en": ["The wind was cool and clean, the rain ran down my face."]}
+{"id": "8s:be6c445", "verdict": "ok", "en": ["Their cooperation worked really well and both scored goals.", "Their cooperation worked very well and both scored."]}
+{"id": "r1:4b771beef-4b73cd22e", "verdict": "ok", "en": ["The darkness threatened him again."]}
+{"id": "8s:be94be8", "verdict": "ok", "en": ["That does not mean that the cooperation between the countries ends.", "It does not mean that the cooperation between the countries is ending."]}
+{"id": "8s:cc28abf", "verdict": "ok", "en": ["North Korea has long threatened other countries with nuclear weapons.", "North Korea has threatened other countries with nuclear weapons for a long time."]}
+{"id": "r1:694141cc9-6949a3308", "verdict": "ok", "en": ["At home Johan unhitched the horse and led it to the stable.", "At home Johan unharnessed the horse and led it to the stable."]}
+{"id": "8s:ccf999a", "verdict": "ok", "en": ["North Korea has threatened several countries with its nuclear weapons."]}
+{"id": "r1:8e8516043-8e8ba1f31", "verdict": "ok", "en": ["It was only the head that slowly swung back and forth.", "It was just the head that slowly swung back and forth."]}
+{"id": "r1:ac55c0c9-ac570128", "verdict": "ok", "en": ["The cow wags its tail.", "The cow is wagging its tail.", "The cow swishes its tail."]}
+{"id": "r1:d270ef4a7-d274d9cea", "verdict": "ok", "en": ["The dog wags its tail.", "The dog is wagging its tail."]}
+{"id": "8s:f37ec9f", "verdict": "ok", "en": ["Snow slid down the mountains in several different places."]}
+{"id": "8s:06e2bc9", "verdict": "ok", "en": ["NATO is a cooperation for militaries between several countries."]}
+{"id": "r1:e1ce33db0-e1c28b397", "verdict": "reject", "reason": "needs context: specialised, unclear"}
+{"id": "r1:8da718482-8daa34536", "verdict": "reject", "reason": "context: unclear \"det\""}
+{"id": "r1:5e30cc2fb-5e3609087", "verdict": "reject", "reason": "context: fragment, colloquial \"om ifall\""}
+{"id": "8s:ccced7d", "verdict": "reject", "reason": "specific news event: unnamed team, Vittsjö"}
+{"id": "r1:ed630e5f3-ed6cad287", "verdict": "ok", "en": ["Now the time was ripe to leave.", "Now the time was ripe to set off."]}

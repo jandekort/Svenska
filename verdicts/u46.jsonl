@@ -199,3 +199,141 @@
 {"id": "8s:0aa52e1", "verdict": "ok", "en": ["Many people can change their minds.", "Many people can change their mind."]}
 {"id": "lb:b19a7aa24-b1637d361", "verdict": "ok", "en": ["Confused, I look around.", "Confused, I look around me.", "I look around, confused."]}
 {"id": "lb:b1a78818e-b15114b2b", "verdict": "ok", "en": ["Felix felt like protesting.", "Felix wanted to protest."]}
+{"id": "ct:1a5ced1a-1a1d66ff", "verdict": "ok", "en": ["Oscar is going to travel to South America.", "Oscar will travel to South America."]}
+{"id": "lb:32c563a06-329895e90", "verdict": "ok", "en": ["Many of the Swedish players were disappointed after the match.", "Many of the Swedish players were disappointed after the game."]}
+{"id": "ct:9d9a54a6-9ded9fc9", "verdict": "ok", "en": ["What did you think of the story?", "What did you think about the story?"]}
+{"id": "r1:4fe2414a4-4fe6fc1f3", "verdict": "ok", "en": ["There was quite a large audience.", "There was quite a big audience.", "There was quite a big crowd."]}
+{"id": "ct:2cab8d7c-2cf27c20", "verdict": "ok", "en": ["What is happiness to you?", "What is happiness for you?"]}
+{"id": "r1:7e4c700a3-7e4a39e53", "verdict": "reject", "reason": "error or unnatural Swedish (odd names, possible typo)"}
+{"id": "8s:166edd6", "verdict": "ok", "en": ["We dare to talk about love.", "We dare to speak about love."]}
+{"id": "8s:13046d2", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a26a9c88-8a7fb669b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:f3a224e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a2524a0-1a4e82c2", "verdict": "ok", "en": ["Are you going to have a holiday soon?", "Are you going to have a vacation soon?", "Will you have a holiday soon?"]}
+{"id": "8s:039faca", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a077ef03-8a16259d4", "verdict": "reject", "reason": "error or unnatural Swedish"}
+{"id": "8s:f3e850d", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32fa33c4e-320d1cf40", "verdict": "ok", "en": ["The Swedes did not manage to win a single match.", "The Swedes did not succeed in winning a single match.", "The Swedes did not manage to win a single game."]}
+{"id": "lb:32e8c9057-32063f859", "verdict": "ok", "en": ["The hope of a Swedish medal remains.", "The hope of a Swedish medal is still there."]}
+{"id": "ct:4cde1212-4cb4ec25", "verdict": "ok", "en": ["The municipality governs itself.", "The municipality runs itself."]}
+{"id": "8s:067550d", "verdict": "ok", "en": ["England's organisation for football is called FA.", "England's football organisation is called FA."]}
+{"id": "ct:f0361914-f04f77a0", "verdict": "ok", "en": ["The king refused to give in.", "The king refused to give up."]}
+{"id": "ct:9d7c2c65-9d05d8e5", "verdict": "ok", "en": ["I do not dare to travel alone.", "I do not dare travel alone."]}
+{"id": "r1:4fe9ac576-4fe3039d7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9dda5344-9d9a5132", "verdict": "ok", "en": ["What is the story about?"]}
+{"id": "8s:13b15ef", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:130dcdd", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:32a4b6a-32f196c", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:32130c7-3296c0e", "verdict": "ok", "en": ["Do you find it easy to cooperate?", "Is it easy for you to cooperate?", "Do you find it easy to collaborate?"]}
+{"id": "lb:3225b8165-326551543", "verdict": "reject", "reason": "political"}
+{"id": "r1:6726c59e0-672092301", "verdict": "ok", "en": ["My only hope was Armand."]}
+{"id": "ct:297b0eb-291da78", "verdict": "ok", "en": ["How many medals has she won?", "How many medals has she taken?"]}
+{"id": "8s:0a6938e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:853ab95", "verdict": "ok", "en": ["The actors have refused to work."]}
+{"id": "ct:a28e85c-a28219d", "verdict": "ok", "en": ["I like to travel.", "I like travelling."]}
+{"id": "8s:a48e37e", "verdict": "ok", "en": ["After the match the Swedes were disappointed.", "After the game the Swedes were disappointed."]}
+{"id": "ct:4cd15805-4cf8aa5c", "verdict": "ok", "en": ["Which of the stories do you like best?", "Which of the stories do you like the most?"]}
+{"id": "r1:839c8f725-839937b7a", "verdict": "ok", "en": ["The exhibition closes in two weeks.", "The exhibition is closing in two weeks."]}
+{"id": "r1:00e2fd9c-00e1f8d4", "verdict": "ok", "en": ["One has to be ashamed of you.", "People have to be ashamed of you."]}
+{"id": "r1:5e3642650-5e340e69b", "verdict": "ok", "en": ["Martin finally felt complete happiness.", "Martin finally felt full happiness.", "Martin felt complete happiness at last."]}
+{"id": "r1:d27b64497-d27879984", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:158d6825-1565db2b", "verdict": "ok", "en": ["He had not expected an attack."]}
+{"id": "8s:962b932", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:d0cacec-d06faad", "verdict": "reject", "reason": "coursebook exercise question about unseen text"}
+{"id": "lb:324219a4d-32189f88c", "verdict": "ok", "en": ["The protests against the king's power have continued."]}
+{"id": "lb:324d5a597-32c6ff560", "verdict": "ok", "en": ["Defence is an important issue for the Moderates.", "The defence is an important issue for the Moderates."]}
+{"id": "8s:47d7a52", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:db3a5ba", "verdict": "ok", "en": ["They refused to play their matches.", "They refused to play their games."]}
+{"id": "ct:a2c1e7c-a266e60", "verdict": "ok", "en": ["I want to travel to London."]}
+{"id": "8s:f3d023a", "verdict": "ok", "en": ["Zlatan was disappointed after the match.", "Zlatan was disappointed after the game."]}
+{"id": "lb:321de92b8-3268fad09", "verdict": "reject", "reason": "error or unnatural Swedish"}
+{"id": "r1:7497ce0d0-749cc5151", "verdict": "ok", "en": ["Suddenly and finally the tears come.", "Suddenly and at last the tears come."]}
+{"id": "ct:9d4e2442-9d76ed26", "verdict": "ok", "en": ["They usually protest.", "They tend to protest."]}
+{"id": "ct:9dacefd2-9df093b6", "verdict": "reject", "reason": "coursebook exercise question about unseen text"}
+{"id": "r1:61f30cb24-61f717369", "verdict": "ok", "en": ["To work hard was happiness.", "Working hard was happiness."]}
+{"id": "r1:4b76dacc1-4b74db4f0", "verdict": "ok", "en": ["He tried to answer with a smile.", "He tried to reply with a smile."]}
+{"id": "8s:4c9f980", "verdict": "ok", "en": ["It is a serious attack on Swedish football.", "It is a serious attack against Swedish football."]}
+{"id": "lb:8adef2b48-8ac4a82fe", "verdict": "ok", "en": ["What are the authorities doing?", "What do the authorities do?"]}
+{"id": "lb:322317fae-32c572e7b", "verdict": "ok", "en": ["The Supreme Court says no."]}
+{"id": "lb:32c137dba-325aef5a5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:f0fa0d36-f0d22113", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:3260d2b81-3240479c3", "verdict": "ok", "en": ["There were strong protests."]}
+{"id": "lb:324d5571a-32641d465", "verdict": "ok", "en": ["They have not cooperated with each other.", "They have not collaborated with each other."]}
+{"id": "lb:326bb149e-322144b0f", "verdict": "ok", "en": ["Both are Moderates.", "Both of them are Moderates."]}
+{"id": "r1:7495a40b2-749a1880b", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:06720d2", "verdict": "ok", "en": ["Several artists got a medal.", "Several artists received a medal.", "Several artists got medals."]}
+{"id": "lb:32ad05765-32c146b26", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:2df2c3f27-2dfca2767", "verdict": "ok", "en": ["He refused to believe it."]}
+{"id": "ct:f0351579-f05536c1", "verdict": "ok", "en": ["He is going to go travelling.", "He is going off to travel."]}
+{"id": "lb:2ab742d5-2a3f10c0", "verdict": "ok", "en": ["Alva recognises the song.", "Alva recognizes the song."]}
+{"id": "lb:325045c97-32244829d", "verdict": "ok", "en": ["Germany controlled the game.", "Germany controlled the play."]}
+{"id": "r1:d270211d9-d272050e9", "verdict": "ok", "en": ["Susan wipes tears from her eyes.", "Susan is wiping tears from her eyes."]}
+{"id": "r1:61f150781-61f842a7e", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d4b02a1-9d956a1d", "verdict": "ok", "en": ["It is not even anything to be ashamed of.", "It is not even something to be ashamed of."]}
+{"id": "lb:b149e8944-b1163dec0", "verdict": "ok", "en": ["Are you not worried?", "Do you not worry?"]}
+{"id": "ct:a452cea-a466ddd", "verdict": "ok", "en": ["What is happiness?"]}
+{"id": "ct:2911054-29c1b27", "verdict": "ok", "en": ["Soon we old people will not dare to go out!", "Soon we old people do not dare to go out!"]}
+{"id": "8s:f087be8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:706b8bd95-706354c2a", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:8a8eeddce-8a41c0626", "verdict": "ok", "en": ["What can the court help with?"]}
+{"id": "lb:32eb34dab-32e7ddc27", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:32682f5f2-324ec14be", "verdict": "ok", "en": ["The protests have been violent."]}
+{"id": "lb:3264015e8-32a8c9101", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:327c2f0c6-32719aba7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:9dc3659f-9d77671b", "verdict": "ok", "en": ["Some manage to keep the fire alive.", "Some people manage to keep the fire alive."]}
+{"id": "8s:7e85924", "verdict": "ok", "en": ["The matches for medals are on Sunday.", "The games for medals are on Sunday."]}
+{"id": "8s:7e36846", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:fab3ec4a-fa1f0d06", "verdict": "ok", "en": ["Does he have the book with him?"]}
+{"id": "r1:ac5121a9-ac54feb8", "verdict": "ok", "en": ["The author turned out to be dead.", "The writer turned out to be dead."]}
+{"id": "ct:2c728998-2c0866ff", "verdict": "ok", "en": ["Michael learned Swedish by watching Swedish films.", "Michael learned Swedish by watching Swedish movies.", "Michael learnt Swedish by watching Swedish films."]}
+{"id": "ct:293c650-293f90b", "verdict": "ok", "en": ["How does one stay healthy?", "How do you stay healthy?", "How does one keep healthy?"]}
+{"id": "ct:328f5ba-321d458", "verdict": "ok", "en": ["She had to manage on her own.", "She had to manage by herself."]}
+{"id": "ct:51e49b1c-5107f40c", "verdict": "ok", "en": ["How did they get there?"]}
+{"id": "ct:9d750e95-9d72e270", "verdict": "ok", "en": ["He usually goes to bed early."]}
+{"id": "ct:a203c9a-a2e42b8", "verdict": "ok", "en": ["Now they must hurry.", "Now they have to hurry."]}
+{"id": "ct:a296eef-a229796", "verdict": "ok", "en": ["Now they must decide.", "Now they have to decide.", "Now they must make up their minds."]}
+{"id": "ct:a2999a3-a2190f1", "verdict": "ok", "en": ["He must get dressed.", "He has to get dressed."]}
+{"id": "ct:d0eb01a-d08b7eb", "verdict": "reject", "reason": "error or unnatural Swedish"}
+{"id": "lb:8a4e38ee9-8a681f9d5", "verdict": "ok", "en": ["He has a bag full of books with him."]}
+{"id": "ct:f05afb6b-f088b277", "verdict": "ok", "en": ["She takes her son with her.", "She is taking her son with her.", "She takes the son with her."]}
+{"id": "lb:32c3c9db8-321447a4e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:fa07cfe2-fae722b3", "verdict": "ok", "en": ["Emil puts on his jacket.", "Emil is putting on his jacket.", "Emil puts on the jacket."]}
+{"id": "ct:fa22b31d-fa10a3b5", "verdict": "ok", "en": ["He felt so tired."]}
+{"id": "ct:fa388642-fa967eec", "verdict": "ok", "en": ["Is he wearing the jacket?", "Does he have the jacket on?"]}
+{"id": "r1:d024e61d-d029d671", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:fa42287e-fa8f3572", "verdict": "ok", "en": ["Does she have the car with her?"]}
+{"id": "r1:de06d9307-de072b1f2", "verdict": "reject", "reason": "error or unnatural Swedish"}
+{"id": "ct:fa55733f-fa1e15b0", "verdict": "ok", "en": ["What do they have with them?"]}
+{"id": "ct:fa6ae913-fa815694", "verdict": "ok", "en": ["Do they have money with them?"]}
+{"id": "r1:353925c9c-353d07f31", "verdict": "ok", "en": ["He felt a great calm within himself.", "He felt a great calm inside him."]}
+{"id": "ct:fa773ef2-fae020f6", "verdict": "ok", "en": ["He sat down by the car.", "He sat down next to the car."]}
+{"id": "ct:fa778aca-faf27086", "verdict": "ok", "en": ["Does he have the dog with him?"]}
+{"id": "ct:fa9b07d3-faf5c511", "verdict": "ok", "en": ["Is she wearing the watch?", "Does she have the watch on?"]}
+{"id": "ct:faab481d-fa3b782e", "verdict": "ok", "en": ["Is she wearing the hat?", "Does she have the hat on?"]}
+{"id": "ct:fad90a19-fa562fdb", "verdict": "ok", "en": ["It was really nice, and good luck.", "It was really pleasant, and good luck."]}
+{"id": "ct:291913c-297824c", "verdict": "ok", "en": ["Many of their songs also exist in Swedish.", "Many of their songs are also available in Swedish."]}
+{"id": "8s:134974e", "verdict": "ok", "en": ["The artists compete with new songs.", "The artists are competing with new songs."]}
+{"id": "ct:a4b8bb9-a4917a8", "verdict": "reject", "reason": "coursebook exercise question about unseen text"}
+{"id": "lb:32a76bd9e-32b56fcd1", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ebcec4dd2-ebcc8cec9", "verdict": "ok", "en": ["Luck was perhaps with him.", "Perhaps luck was with him.", "Maybe luck was with him."]}
+{"id": "r1:fbc2f7184-fbc700e6b", "verdict": "ok", "en": ["My name is at stake."]}
+{"id": "r1:00eb45c2-00e41d4d", "verdict": "ok", "en": ["It was an exhibition."]}
+{"id": "lb:3276547a9-325fe2552", "verdict": "ok", "en": ["The match was even and the play was tough.", "The game was even and the play was tough."]}
+{"id": "r1:0774c8211-077a115ae", "verdict": "ok", "en": ["I met him at an exhibition."]}
+{"id": "8s:1607614", "verdict": "reject", "reason": "crude"}
+{"id": "r1:4570c382-457f6045", "verdict": "ok", "en": ["I told her about the happiness.", "I told her about happiness."]}
+{"id": "r1:457d4d1d-457c0ae8", "verdict": "ok", "en": ["This was happiness."]}
+{"id": "8s:16f33ef", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:457f5e7b-4577c051", "verdict": "ok", "en": ["Is there any happiness?"]}
+{"id": "lb:8a4968670-8a53f5627", "verdict": "ok", "en": ["He has unpacked several hundred exhibitions."]}
+{"id": "8s:3e04e0a", "verdict": "ok", "en": ["Seven songs competed against each other."]}
+{"id": "8s:3e81518", "verdict": "ok", "en": ["The song is called Ung och Stolt."]}
+{"id": "r1:5023153e3-502f8b68a", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:15bd5fbd-15307a9c", "verdict": "ok", "en": ["When life is at stake, the human being is strong.", "When life is at stake, man is strong.", "When life is at stake, humans are strong."]}
+{"id": "r1:56c142f2b-56c923ca3", "verdict": "ok", "en": ["Harriet's smile became happy and light."]}
+{"id": "lb:32f673b81-3206db10f", "verdict": "ok", "en": ["There was fine play and a very hard fight.", "There was fine play and a very tough fight."]}
+{"id": "8s:462ec0b", "verdict": "ok", "en": ["Sweden's play did not work at all.", "Sweden's game did not work at all."]}
+{"id": "r1:5d9fe72a6-5d986aae7", "verdict": "ok", "en": ["She wiped away one more tear.", "She wiped away another tear."]}
+{"id": "lb:b1299e8fd-b1b4ba9da", "verdict": "ok", "en": ["I want to cry, but no tears come.", "I want to cry, but there are no tears coming."]}
+{"id": "8s:46c4ee1", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b13d7c195-b1ecdd448", "verdict": "ok", "en": ["Suddenly I cannot hold back the tears any longer.", "Suddenly I can no longer hold back the tears."]}

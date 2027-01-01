@@ -256,3 +256,132 @@
 {"id": "8s:4c90c1d", "verdict": "reject", "reason": "political news content"}
 {"id": "8s:724e040", "verdict": "reject", "reason": "needs context (sports report)"}
 {"id": "lb:32cd576aa-32c9e3d54", "verdict": "ok", "en": ["In recent years, the sale of records has decreased an incredible amount.", "In recent years, the sale of records has decreased incredibly much.", "In recent years, record sales have decreased an incredible amount."]}
+{"id": "ct:fa3bd529-faefc82d", "verdict": "ok", "en": ["Meanwhile you can make tea for us.", "In the meantime you can make tea for us.", "Meanwhile you can boil tea for us."]}
+{"id": "r1:01d50fdf3-01d232897", "verdict": "ok", "en": ["Can one imagine a more bitter fate?", "Can you imagine a more bitter fate?"]}
+{"id": "r1:42d6721d2-42d019f02", "verdict": "ok", "en": ["Could a person's faith be so strong?", "Could a human being's faith be that strong?"]}
+{"id": "r1:9a708b84a-9a75bb87b", "verdict": "reject", "reason": "error in the Swedish: 'Lennart plats' lacks the genitive"}
+{"id": "ct:2c299284-2c8b7a44", "verdict": "ok", "en": ["It was not I who ate your chocolate bar.", "It was not me who ate up your chocolate bar.", "It was not me who ate your chocolate cake."]}
+{"id": "r1:8d902882c-8d903095e", "verdict": "ok", "en": ["His free time was one big meal.", "His leisure time was one single big meal."]}
+{"id": "r1:c4d58b908-c4d80c83a", "verdict": "reject", "reason": "needs context: unplaceable name Iversen-Lindh"}
+{"id": "ct:4cbab001-4c903a9c", "verdict": "ok", "en": ["Lennart can fry potatoes, sausage and eggs.", "Lennart can fry potato, sausage and egg."]}
+{"id": "lb:32eed8c51-32d803637", "verdict": "ok", "en": ["She got the question of how the church is going to get more female leaders.", "She was asked how the church will get more female leaders."]}
+{"id": "r1:4feeff46c-4fec75ae5", "verdict": "reject", "reason": "needs context: 'Soldatens grav' and 'honom' unclear"}
+{"id": "ct:2ca9ea94-2c7e0721", "verdict": "ok", "en": ["What an embarrassing Christmas it was!"]}
+{"id": "ct:fa52e4a1-fa240ca7", "verdict": "ok", "en": ["On the way they pass Systembolaget, the employment office and the pharmacy.", "On the way they pass the liquor store, the employment office and the pharmacy."]}
+{"id": "lb:b1eee3401-b19425f43", "verdict": "ok", "en": ["From outside, not the slightest bit of the music could be heard.", "From outside, nothing at all of the music was heard."]}
+{"id": "ct:4ce9711b-4c5dc8ea", "verdict": "ok", "en": ["The county councils are elected by the citizens within the county council's area."]}
+{"id": "r1:4fedab932-4fe5b1968", "verdict": "ok", "en": ["She had had a strange dream about cats.", "She had had an odd dream about cats."]}
+{"id": "ct:1ab026f7-1a19f4da", "verdict": "ok", "en": ["There are a lot of people at the viewing.", "There are many people at the showing."]}
+{"id": "ct:32b1f26-3201900", "verdict": "ok", "en": ["There was a terrible commotion when she showed up.", "There was an awful fuss when she turned up."]}
+{"id": "lb:1533c029-157cbf5c", "verdict": "ok", "en": ["Since it was Saturday, the whole place lay deserted.", "Because it was Saturday, the whole place was deserted."]}
+{"id": "r1:42dbc3ba9-42dd2f997", "verdict": "reject", "reason": "dated language: icke"}
+{"id": "r1:9a714f905-9a7ca8d09", "verdict": "ok", "en": ["Runar pointed at one of the waiters.", "Runar pointed to one of the waiters."]}
+{"id": "ct:2c8b996a-2cc7feae", "verdict": "ok", "en": ["Salt and sugar are forbidden.", "Salt and sugar are prohibited."]}
+{"id": "r1:6e5f411d1-6e57385a5", "verdict": "reject", "reason": "needs context: 'Rowans' unclear"}
+{"id": "ct:fa9aa44c-fafb0103", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:1a9e5176-1ab60203", "verdict": "ok", "en": ["Can we have the bill?", "Can we get the bill?", "Can we have the check?"]}
+{"id": "ct:2c18ec80-2c34ca33", "verdict": "ok", "en": ["Peter eats fried potatoes.", "Peter is eating fried potatoes."]}
+{"id": "lb:100f326a-104beb7d", "verdict": "ok", "en": ["This could become very, very embarrassing.", "This could get very, very embarrassing."]}
+{"id": "r1:ed6c35d82-ed68bd194", "verdict": "ok", "en": ["He turned off to the left and passed the church."]}
+{"id": "ct:f0686b7c-f01bf04f", "verdict": "reject", "reason": "needs context: about the coursebook itself"}
+{"id": "lb:3218b5952-32206b1b7", "verdict": "reject", "reason": "unsuitable: violent news content"}
+{"id": "r1:ed6996112-ed663f821", "verdict": "ok", "en": ["Life is quite strange.", "Life is pretty strange."]}
+{"id": "lb:10558965-107e1e41", "verdict": "reject", "reason": "colloquial spelling: Dom"}
+{"id": "ct:fa563400-fa95cd2a", "verdict": "ok", "en": ["Who made tea?", "Who boiled tea?"]}
+{"id": "r1:0f9f0e4a0-0f929946e", "verdict": "ok", "en": ["Peter stood in the middle of the dark, deserted floor.", "Peter was standing in the middle of the dark, deserted floor."]}
+{"id": "r1:707cd28f8-707b664f0", "verdict": "ok", "en": ["It is Grandpa who has named the horse.", "It is Grandfather who named the horse."]}
+{"id": "r1:9a7207a84-9a7709bb1", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "r1:7e4568340-7e44a0fa5", "verdict": "ok", "en": ["The chocolate cake is soft and warm.", "The chocolate bar is soft and warm."]}
+{"id": "r1:7495e6c24-7496d1bcf", "verdict": "reject", "reason": "error in the Swedish: garbled ('Hon Eller ...')"}
+{"id": "r1:d27c636fb-d27ea3a09", "verdict": "ok", "en": ["Laura was going to make dinner from fresh fish for him.", "Laura was going to cook a dinner of fresh fish for him."]}
+{"id": "r1:9a7a49005-9a7130337", "verdict": "ok", "en": ["He disappeared to a table that wanted the bill.", "He disappeared to a table that wanted the check."]}
+{"id": "r1:7c35747f-7c32cf33", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "8s:4c5b0fe", "verdict": "ok", "en": ["He was against female priests.", "He was against women priests."]}
+{"id": "r1:0e920ab6f-0e923363f", "verdict": "ok", "en": ["We were going to lay flowers on the grave and visit the church.", "We were going to put flowers on the grave and visit the church."]}
+{"id": "ct:2949391-297aa00", "verdict": "ok", "en": ["Freja thinks that it can get a little embarrassing sometimes.", "Freja thinks it can be a bit embarrassing sometimes."]}
+{"id": "ct:fa5a1e6a-fa7ae9be", "verdict": "ok", "en": ["We stopped a passing car."]}
+{"id": "ct:f0d27dd1-f058adc9", "verdict": "ok", "en": ["We are reading a book that is called Svenska utifrån.", "We read a book called Svenska utifrån."]}
+{"id": "r1:0354254e1-03597301b", "verdict": "ok", "en": ["That is a strange clock.", "That is a strange clock, that one."]}
+{"id": "lb:b1f92a75e-b1b87d466", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "ct:fa8d1b5b-fac73f8e", "verdict": "ok", "en": ["Hassan boils the potatoes.", "Hassan is boiling the potatoes."]}
+{"id": "r1:4571749e-4570d550", "verdict": "ok", "en": ["The square is deserted at this hour.", "The square is deserted at this time of day."]}
+{"id": "r1:0e9e443f2-0e9c69118", "verdict": "ok", "en": ["Andro was actually christened Anders.", "Andro was actually baptized Anders."]}
+{"id": "r1:9a7d5e885-9a7dc5082", "verdict": "ok", "en": ["A waiter rushed up with two red drinks.", "A waiter rushed forward with two red drinks."]}
+{"id": "ct:f0d99aab-f01dd907", "verdict": "ok", "en": ["Can you pass me the salt?", "Can you hand me the salt?"]}
+{"id": "r1:d27f9b3de-d272166b0", "verdict": "ok", "en": ["He has longed for chocolate bars.", "He has been longing for chocolate bars.", "He has longed for chocolate cakes."]}
+{"id": "r1:ae8973258-ae89e7d70", "verdict": "ok", "en": ["Dad got in a better mood and the meal continued.", "Dad got into a better mood and the meal went on."]}
+{"id": "8s:06ee7c5", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:9a7de3f47-9a71099a7", "verdict": "ok", "en": ["Birgitta asked for the bill when the waiter came with the coffee.", "Birgitta asked for the check when the waiter came with the coffee."]}
+{"id": "8s:06175f4", "verdict": "ok", "en": ["Every year there is a hunt for moose.", "Every year there is a hunt for elk.", "Every year there is moose hunting."]}
+{"id": "8s:3e554c6", "verdict": "reject", "reason": "specific news person (Margot Wallström)"}
+{"id": "ct:2c04268f-2c8d4110", "verdict": "reject", "reason": "colloquial filler (liksom), not to imitate"}
+{"id": "r1:4fea9b269-4fe1c1eaf", "verdict": "ok", "en": ["On the way out of the restaurant, Caesar passed the closed door."]}
+{"id": "r1:7499dbff7-7495eb5e2", "verdict": "ok", "en": ["It looks so ugly from the outside.", "It looks so ugly from outside."]}
+{"id": "8s:03922c3", "verdict": "ok", "en": ["Now is the time when many people eat and fish for crayfish.", "Now is the time when many eat and catch crayfish."]}
+{"id": "r1:37549e492-3752b483f", "verdict": "reject", "reason": "needs context: reply to unseen remark"}
+{"id": "8s:3ee91a3", "verdict": "ok", "en": ["He became world champion a year ago."]}
+{"id": "r1:8e8da8037-8e80208b8", "verdict": "ok", "en": ["Potatoes take half an hour to boil.", "Potatoes take half an hour to cook."]}
+{"id": "r1:4e02ecea9-4e07617a0", "verdict": "ok", "en": ["Here, even in the summers, the beach always lies deserted.", "Here, even in the summers, the beach is always deserted."]}
+{"id": "r1:61f324e0f-61f94d367", "verdict": "ok", "en": ["There are sandwiches over there."]}
+{"id": "r1:a5957bb01-a59799829", "verdict": "ok", "en": ["Laurie paid the bill.", "Laurie paid the check."]}
+{"id": "lb:b1bc651a9-b18316ee5", "verdict": "reject", "reason": "needs context: unclear camp and hunt"}
+{"id": "8s:3ed3380", "verdict": "reject", "reason": "specific news person (Margot Wallström)"}
+{"id": "lb:8abb3b3bb-8af573f39", "verdict": "ok", "en": ["Police and prosecutors have the right to question people.", "Police and prosecutors have the right to interrogate people."]}
+{"id": "lb:b1f704541-b10c0bc44", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:109b45e0-107ec5da", "verdict": "ok", "en": ["It looked like a completely different city from the sea.", "It looked like an entirely different town from the sea."]}
+{"id": "8s:9645222", "verdict": "ok", "en": ["Now begins the time when many people fish for and eat crayfish.", "Now the time begins when many catch and eat crayfish."]}
+{"id": "r1:4b2db5a74-4b2ce1dc9", "verdict": "ok", "en": ["What kind of strange sentence was that?", "What sort of odd sentence was that?"]}
+{"id": "8s:721b5ee", "verdict": "ok", "en": ["Sweden has become world champion six times before.", "Sweden has been world champion six times before."]}
+{"id": "ct:2c0d559c-2cbb8455", "verdict": "ok", "en": ["It is so incredibly cozy!", "It is so very cosy!"]}
+{"id": "r1:56cc6885e-56c7f6dcf", "verdict": "reject", "reason": "not to imitate: omitted auxiliary and obscure idiom"}
+{"id": "8s:884c3b5", "verdict": "ok", "en": ["The leaders of the Catholic Church later understood that they had been wrong.", "The Catholic Church's leaders later realized that they had been wrong."]}
+{"id": "lb:10e5dabf-10799c39", "verdict": "reject", "reason": "needs context: answer to unseen question"}
+{"id": "r1:8d9a9457e-8d9eb151f", "verdict": "ok", "en": ["I want to inquire about his health.", "I want to ask about his health."]}
+{"id": "lb:2ada7f92-2a552ef7", "verdict": "ok", "en": ["It looks very strange.", "It looks very odd."]}
+{"id": "r1:8e8b37449-8e8e09a39", "verdict": "ok", "en": ["The viewing takes place as we have decided.", "The showing will take place as we have decided."]}
+{"id": "r1:0f9089e81-0f9854504", "verdict": "ok", "en": ["He who questioned me was small and fat.", "The man who interrogated me was short and fat."]}
+{"id": "r1:4b260fb4f-4b2babec9", "verdict": "ok", "en": ["It looks like a great author's grave.", "It looks like the grave of a great writer."]}
+{"id": "r1:4fe97fe70-4fe4c0cb1", "verdict": "ok", "en": ["What has she cooked up now?"]}
+{"id": "8s:f34cc3e", "verdict": "reject", "reason": "specific news person (Margot Wallström)"}
+{"id": "8s:f9640f3", "verdict": "reject", "reason": "needs context: news statement unclear on its own"}
+{"id": "r1:839dea015-839f14ee2", "verdict": "ok", "en": ["Lorimer gave me a strange look.", "Lorimer gave me an odd look."]}
+{"id": "r1:9a70becf0-9a7d96ba2", "verdict": "ok", "en": ["Why did you come home so awfully early, by the way?", "Why did you come home so terribly early, by the way?"]}
+{"id": "r1:bb9474b76-bb95e6425", "verdict": "ok", "en": ["Strangely enough, she looked glad and happy.", "Oddly enough, she looked cheerful and happy."]}
+{"id": "r1:de01d1186-de0b8e06c", "verdict": "ok", "en": ["It took us seven minutes to pass the cloud.", "It took us seven minutes to get past the cloud."]}
+{"id": "r1:f78cab51-f7873b2a", "verdict": "reject", "reason": "colloquial spelling: säja, dej"}
+{"id": "lb:b1d366ffe-b1d0b406c", "verdict": "ok", "en": ["Felix lingered for a while but then took up the chase.", "Felix stayed for a moment but then took up the hunt."]}
+{"id": "r1:035a799a7-03560afe3", "verdict": "ok", "en": ["On one occasion I noticed something strange.", "At one point I noticed something odd."]}
+{"id": "r1:0f90d7022-0f99c8f7d", "verdict": "ok", "en": ["He tried to compose himself and walked up to the grave.", "He tried to collect himself and went up to the grave."]}
+{"id": "8s:47379e2", "verdict": "ok", "en": ["Foreign ministers from forty countries were at the meeting.", "Foreign ministers from forty countries took part in the meeting."]}
+{"id": "r1:7e434bb1a-7e4d51f5e", "verdict": "ok", "en": ["In some strange way she feels safe here.", "In some odd way she feels secure here."]}
+{"id": "8s:47aeba4", "verdict": "ok", "en": ["Their doctor agreed with them and put them on sick leave.", "Their doctors agreed with them and put them on sick leave."]}
+{"id": "ct:f0b02b8a-f08f3900", "verdict": "ok", "en": ["It is fate!", "It is destiny!"]}
+{"id": "r1:74937b41a-7495ee734", "verdict": "ok", "en": ["It is as if it were completely deserted.", "It is as though it were entirely deserted."]}
+{"id": "8s:8885ce0", "verdict": "ok", "en": ["The Pope is the head of the Catholic Church.", "The Pope is head of the Catholic Church."]}
+{"id": "8s:889cbb1", "verdict": "reject", "reason": "needs context: unclear 'alltihop'"}
+{"id": "8s:9667ab3", "verdict": "reject", "reason": "needs context: unclear which salt"}
+{"id": "r1:dd071f20a-dd07266b9", "verdict": "reject", "reason": "nonstandard spelling: té"}
+{"id": "8s:bef090f", "verdict": "ok", "en": ["He is the highest leader of the Catholic Church.", "He is the supreme leader of the Catholic Church."]}
+{"id": "8s:f38fe46", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:01d0c2a49-01d400ff4", "verdict": "reject", "reason": "needs context: unclear 'detta öde' and name"}
+{"id": "8s:03fba3e", "verdict": "ok", "en": ["We tried to tell the waiter what we wanted.", "We tried to tell the waiter what we wanted to have."]}
+{"id": "r1:289b14ad2-28939e39f", "verdict": "ok", "en": ["She belonged to the people who believed in fate.", "She was one of those people who believed in fate."]}
+{"id": "r1:353fdf8e8-353ece71f", "verdict": "ok", "en": ["I do not intend to leave you to your fate anywhere.", "I am not going to leave you to your fate anywhere."]}
+{"id": "8s:0a0ee7c", "verdict": "ok", "en": ["People must boil the water that they use for food.", "People have to boil the water they use for cooking."]}
+{"id": "ct:fa39ed7f-fa337597", "verdict": "ok", "en": ["I am so terribly sad.", "I am so awfully sorry."]}
+{"id": "r1:4575bd9e-4575dd74", "verdict": "ok", "en": ["We finished the meal in silence.", "We ended the meal in silence."]}
+{"id": "8s:0aaae72", "verdict": "reject", "reason": "needs context: unclear 'allt det'"}
+{"id": "r1:4fe98e96a-4febe1098", "verdict": "ok", "en": ["Totte raised his finger, but no waiter looked at him.", "Totte raised his finger, but no waiter looked his way."]}
+{"id": "r1:5190fe2f-519e8a65", "verdict": "ok", "en": ["There was a terrible fuss with interrogations and everything.", "There was an awful commotion with questioning and everything."]}
+{"id": "8s:1679d8e", "verdict": "ok", "en": ["The bacteria die when the water is boiled."]}
+{"id": "r1:5e3459a74-5e3a1f69c", "verdict": "ok", "en": ["She rushed off and left the guests to their fate."]}
+{"id": "8s:46b58e3", "verdict": "ok", "en": ["The Catholic Church has protested."]}
+{"id": "8s:4c024d1", "verdict": "ok", "en": ["The Catholic Church is very rich."]}
+{"id": "r1:749882240-749028823", "verdict": "ok", "en": ["Just an old sandwich, that was all there was.", "Only an old sandwich, that was all there was."]}
+{"id": "ct:f0430d03-f058fef6", "verdict": "ok", "en": ["It is just warm enough now.", "It is pleasantly warm now."]}
+{"id": "8s:be5d78f", "verdict": "ok", "en": ["One of Sweden's best football players is coming home.", "One of Sweden's best football players comes home.", "One of Sweden's best soccer players is coming home."]}
+{"id": "8s:c4685a4", "verdict": "ok", "en": ["The prizes for the world's best football players were handed out.", "The awards for the world's best football players were handed out.", "The prizes for the world's best soccer players were handed out."]}
+{"id": "r1:a098c7c8b-a09026ac4", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:c4d0149c5-c4da75ca8", "verdict": "ok", "en": ["It was a strange situation but she got used to it.", "It was an odd situation but she got used to it."]}
+{"id": "r1:c4daee858-c4da4eeaa", "verdict": "ok", "en": ["Konrad looked so strange.", "Konrad looked so odd."]}
+{"id": "r1:9a75478bd-9a73395b0", "verdict": "reject", "reason": "colloquial spelling: sej"}

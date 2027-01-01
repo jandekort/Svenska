@@ -241,3 +241,166 @@
 {"id": "8s:47a428a", "verdict": "reject", "reason": "specific news event: unexplained punishment of Milan"}
 {"id": "8s:4c3090c", "verdict": "ok", "en": ["It was the beginning of a great success.", "It was the start of a great success.", "That was the beginning of a big success."]}
 {"id": "8s:4c4bc10", "verdict": "reject", "reason": "specific TV series a learner cannot place; grammar: perfect of irregular verb (har blivit)"}
+{"id": "ct:9d0b50e2-9d7757ae", "verdict": "ok", "en": ["On New Year's Eve I intend to stop smoking for good.", "On New Year's Eve I plan to quit smoking for good."]}
+{"id": "ct:9db4a80a-9de8457c", "verdict": "reject", "reason": "unsuitable content (sexual)"}
+{"id": "r1:672f08c2a-6723d87ba", "verdict": "ok", "en": ["I had heard rumours about it.", "I had heard rumors about it."]}
+{"id": "lb:b1177efbf-b16472852", "verdict": "ok", "en": ["I will never read that magazine again!", "I am never going to read that magazine again!"]}
+{"id": "ct:1a1ee6f6-1a6c3d35", "verdict": "ok", "en": ["Ugh, that was not good!", "Yuck, that did not taste good!"]}
+{"id": "ct:d0466ec-d0f2ce6", "verdict": "ok", "en": ["They are having a wonderful evening on a rock.", "They have a wonderful evening on a rock.", "They are having a wonderful evening on a cliff."]}
+{"id": "ct:2c8537b0-2c219a02", "verdict": "ok", "en": ["People moved out to the countryside and grew their own food.", "People moved out to the country and grew their own food."]}
+{"id": "r1:2890fea3e-28917ee74", "verdict": "ok", "en": ["The telephone rang and the secretary picked up the receiver.", "The phone rang and the secretary lifted the receiver."]}
+{"id": "r1:1396b5ae8-139cf816f", "verdict": "reject", "reason": "dated language (icke)"}
+{"id": "8s:7edd530", "verdict": "ok", "en": ["Many old people want to talk about death.", "Many elderly people want to talk about death."]}
+{"id": "lb:3293a0f4d-32e8e3e42", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:1abed6da-1aec6ad8", "verdict": "ok", "en": ["She loves to study bacteria!", "She loves studying bacteria!"]}
+{"id": "r1:353263d14-3539340b4", "verdict": "ok", "en": ["People will get used to it.", "People are going to get used to it."]}
+{"id": "8s:db224a2", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:0779f9423-0779528d0", "verdict": "ok", "en": ["He repeated my own words."]}
+{"id": "ct:d015c3d-d0b444e", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:2c0b0b43-2cb6eda3", "verdict": "ok", "en": ["Her husband and her best friend are sitting and kissing!", "Her husband and her best friend are sitting kissing!"]}
+{"id": "lb:b195a10ff-b1c59174e", "verdict": "reject", "reason": "ambiguous without context (gapar)"}
+{"id": "ct:a21be2e-a247d8b", "verdict": "reject", "reason": "Swedish not to imitate (missing 'att' after glöm inte)"}
+{"id": "r1:2df74be3e-2df7e73dd", "verdict": "ok", "en": ["He tried the word a few times.", "He tried the word out a few times."]}
+{"id": "8s:1336aea", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:de046f2d6-de0358e36", "verdict": "ok", "en": ["He did not even say thank you for the invitation.", "He did not even say thanks for the invitation."]}
+{"id": "lb:8a7dde24a-8ac91e282", "verdict": "ok", "en": ["Some books and magazines became cheaper, but not all.", "Some books and magazines got cheaper, but not all."]}
+{"id": "ct:2c27e87e-2c18ea50", "verdict": "ok", "en": ["Ugh, how scared I was.", "Ugh, how afraid I was."]}
+{"id": "8s:0a8f270", "verdict": "ok", "en": ["Several million people may get a shortage of food.", "Several million people can get a shortage of food.", "Several million people may face a food shortage."]}
+{"id": "r1:61f91f37b-61f414ec5", "verdict": "ok", "en": ["He had forgotten one person, namely Nora.", "He had forgotten a person, namely Nora."]}
+{"id": "r1:ebc85bd03-ebcd112c0", "verdict": "ok", "en": ["Joe had said something about rocks.", "Joe had said something about cliffs."]}
+{"id": "8s:067a59b", "verdict": "ok", "en": ["People cultivate the soil to get food.", "People farm the land to get food."]}
+{"id": "ct:2c581579-2c9731c9", "verdict": "ok", "en": ["After ten years, a third of the population had a radio.", "After ten years, one third of the population had a radio."]}
+{"id": "8s:f30d5e5", "verdict": "ok", "en": ["The secretary is the one who leads the group's work."]}
+{"id": "ct:4c5ec078-4ca5cb85", "verdict": "reject", "reason": "dated language (icke)"}
+{"id": "lb:3292989c5-328b50a4c", "verdict": "ok", "en": ["The book is about some people who are waiting for death.", "The book is about a few people who are waiting for death."]}
+{"id": "r1:8da22d522-8da95b5d7", "verdict": "reject", "reason": "needs original context"}
+{"id": "lb:8ad66d0bb-8aeb39a8c", "verdict": "ok", "en": ["They are substances that kill bacteria.", "These are substances that kill bacteria."]}
+{"id": "8s:a4f7039", "verdict": "ok", "en": ["Many of the clothes may contain dangerous poisons.", "Many of the clothes can contain dangerous poisons.", "Many of the clothes may contain dangerous toxins."]}
+{"id": "r1:9a7c21865-9a778ea4c", "verdict": "ok", "en": ["Birgitta repeated the telephone number and the message.", "Birgitta repeated the phone number and the message."]}
+{"id": "ct:32f979f-32b8ff9", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:d0adce7-d0ce76f", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:a223d40-a25bed0", "verdict": "ok", "en": ["I have not thrown away the instruction.", "I have not thrown away the instructions.", "I have not thrown the instructions away."]}
+{"id": "ct:1a830eb2-1abd9bf0", "verdict": "ok", "en": ["Now Anna is trying online dating.", "Now Anna tries online dating."]}
+{"id": "8s:46d24ab", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:5d961f30d-5d93ad0b7", "verdict": "ok", "en": ["On the morning of New Year's Eve they came.", "They came on the morning of New Year's Eve."]}
+{"id": "ct:1a94b583-1a6bb0bd", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:acb821434-acbe0024f", "verdict": "ok", "en": ["He put the magazine back.", "He put back the magazine."]}
+{"id": "r1:ae8f19a66-ae8f52b43", "verdict": "ok", "en": ["She was not jealous at all.", "She was not envious at all."]}
+{"id": "ct:4c05f058-4c2fb811", "verdict": "ok", "en": ["Ugh, how cold it is!", "Ugh, it is so cold!"]}
+{"id": "8s:4c73504", "verdict": "ok", "en": ["There is a shortage of food and people need help.", "There is a lack of food and people need help."]}
+{"id": "ct:2c6309e1-2c442504", "verdict": "reject", "reason": "Swedish not to imitate (sentence-initial nämligen)"}
+{"id": "ct:f0c9b584-f03b225c", "verdict": "ok", "en": ["What do the farmers grow?", "What are the farmers growing?"]}
+{"id": "ct:5139099e-5187c240", "verdict": "ok", "en": ["We sleep away a third of life.", "We sleep away a third of our lives."]}
+{"id": "ct:2988b77-297fffd", "verdict": "reject", "reason": "needs original context"}
+{"id": "ct:4c7faf4e-4c82a165", "verdict": "reject", "reason": "dated language (icke)"}
+{"id": "r1:ed602eedf-ed6567e78", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:a40d666", "verdict": "ok", "en": ["The bacterium is called ESBL and can make people very ill.", "The bacterium is called ESBL and can make people very sick."]}
+{"id": "8s:06079df", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:6723a4681-6722acbf2", "verdict": "ok", "en": ["He repeated the last words again and again.", "He repeated the last words time after time.", "He repeated the last words over and over."]}
+{"id": "ct:f04f9a8f-f048ca11", "verdict": "ok", "en": ["The teacher writes the phrases on the board.", "The teacher writes the phrases up on the board.", "The teacher is writing the phrases on the board."]}
+{"id": "8s:c43d992", "verdict": "reject", "reason": "needs original context"}
+{"id": "ct:f0281fb9-f00f92ee", "verdict": "ok", "en": ["The teacher or one of the students reads the instruction.", "The teacher or one of the pupils reads the instruction."]}
+{"id": "r1:a0ee3c56e-a0e429c84", "verdict": "ok", "en": ["It is an invitation.", "That is an invitation."]}
+{"id": "r1:d025c05d-d02eafea", "verdict": "ok", "en": ["All Christmas Day grandfather and grandmother stay in bed.", "Grandfather and grandmother stay in bed all Christmas Day.", "Grandpa and grandma stay in bed the whole of Christmas Day."]}
+{"id": "8s:1600dcc", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:5d967935a-5d9b019ae", "verdict": "ok", "en": ["I am jealous.", "I am envious."]}
+{"id": "r1:00e2b0ce-00e94bd0", "verdict": "reject", "reason": "needs original context"}
+{"id": "ct:f052a046-f020ba47", "verdict": "ok", "en": ["She is a teacher, you see.", "She is a teacher, namely."]}
+{"id": "ct:4c8b30dd-4cf1b617", "verdict": "ok", "en": ["Can I get suggestions for chairperson and secretary for the meeting?", "Can I have proposals for chairperson and secretary for the meeting?", "Can I get suggestions for chairman and secretary for the meeting?"]}
+{"id": "r1:fbce06fd3-fbcbf1a24", "verdict": "reject", "reason": "dated language (icke)"}
+{"id": "8s:c492381", "verdict": "ok", "en": ["We want to invest in better internet and research."]}
+{"id": "8s:4c71d7a", "verdict": "reject", "reason": "Swedish not to imitate (missing comma, colloquial 'då')"}
+{"id": "r1:ab83fd35-ab8101fa", "verdict": "ok", "en": ["It contains only two words.", "It only contains two words.", "It contains just two words."]}
+{"id": "r1:01d6d5801-01ddf9f8e", "verdict": "reject", "reason": "needs original context"}
+{"id": "ct:2c075671-2c1a7e58", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:01d7bb846-01dfba140", "verdict": "ok", "en": ["Nothing is missing here, believe me.", "There is nothing missing here, believe me."]}
+{"id": "ct:fa4c0d05-fa399d49", "verdict": "ok", "en": ["Fabian opens his mouth wide.", "Fabian is opening his mouth wide."]}
+{"id": "ct:f073a3cc-f023da3b", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:4e0e79412-4e00c8a24", "verdict": "ok", "en": ["Maybe we should try it.", "Perhaps we should try it.", "Maybe we ought to try it."]}
+{"id": "8s:47dcc35", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:4711338", "verdict": "ok", "en": ["Now the rumours have started.", "Now the rumours are going.", "Now the rumors have started."]}
+{"id": "r1:4b7959946-4b7233347", "verdict": "reject", "reason": "colloquial spelling (nån)"}
+{"id": "r1:0e97e222d-0e97b9f7c", "verdict": "reject", "reason": "colloquial spelling (mej)"}
+{"id": "lb:2a6692c1-2a6d5139", "verdict": "ok", "en": ["Ugh, I do not want to!"]}
+{"id": "ct:9dc39796-9db8588d", "verdict": "ok", "en": ["You see, he himself needed to learn Swedish from his children.", "He himself needed to learn Swedish from his children, you see.", "He himself had to learn Swedish from his children, you see."]}
+{"id": "r1:4e0c0258f-4e0d55474", "verdict": "reject", "reason": "literary style not to imitate (clauses joined without conjunction)"}
+{"id": "8s:0adeeac", "verdict": "ok", "en": ["A family of four throws away a third of the food.", "A family of four people throws away a third of the food.", "A family of four throws away one third of the food."]}
+{"id": "r1:7dc1caa78-7dc88903a", "verdict": "ok", "en": ["Now I came directly to the secretary.", "Now I came straight to the secretary.", "Now I got straight to the secretary."]}
+{"id": "ct:296e470-2930435", "verdict": "reject", "reason": "dated language (icke)"}
+{"id": "r1:74912f8c7-749a713b2", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "8s:479e603", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:077b31009-0775572c0", "verdict": "ok", "en": ["She repeated it several times.", "She repeated that several times."]}
+{"id": "ct:1ad1c994-1a1adb98", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:9d636880-9d5d0744", "verdict": "reject", "reason": "ambiguous without context (gapar)"}
+{"id": "ct:1a946db1-1aed5ec3", "verdict": "ok", "en": ["They follow the instructions.", "They are following the instructions."]}
+{"id": "8s:8596e67", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:49cbb09b4-49ca47191", "verdict": "ok", "en": ["I never got used to it.", "I never became used to it."]}
+{"id": "r1:61f4dec4c-61fba0ff8", "verdict": "ok", "en": ["One always gets used to smells.", "You always get used to smells."]}
+{"id": "r1:ac591d9e-ac5a3998", "verdict": "ok", "en": ["One cannot hurry death.", "You cannot hurry death.", "Death cannot be hurried."]}
+{"id": "r1:c4db564bb-c4dc6ca84", "verdict": "ok", "en": ["Now it was just a matter of trying.", "Now all there was to do was to try."]}
+{"id": "lb:b104d844b-b10a71e18", "verdict": "ok", "en": ["Ugh, how lucky that one is not a police officer.", "Ugh, what luck that you are not a police officer."]}
+{"id": "r1:2df91d79e-2dfa144d0", "verdict": "ok", "en": ["They know that they cannot do anything without instructions.", "They know they can do nothing without instructions."]}
+{"id": "ct:1aca949a-1ace05c3", "verdict": "ok", "en": ["To think that people cannot learn.", "Imagine that people cannot learn."]}
+{"id": "r1:d027cd8f-d0249b74", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "lb:15972bb4-15693dc9", "verdict": "ok", "en": ["Now we saw that the guys were not so old.", "Now we saw that the boys were not that old."]}
+{"id": "ct:32e2d45-32d040d", "verdict": "ok", "en": ["What if I do not manage!", "What if I do not make it!"]}
+{"id": "lb:32b674e8b-32a79d728", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:9d96d4b5-9dd1bac7", "verdict": "reject", "reason": "needs original context"}
+{"id": "lb:3205575dd-322246c69", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:3215d6b42-32c8703d6", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:5e3b4605a-5e3a64647", "verdict": "reject", "reason": "colloquial spelling (nånting)"}
+{"id": "ct:f0709619-f087285d", "verdict": "ok", "en": ["He says that he does not know.", "He says he does not know."]}
+{"id": "lb:b151c9340-b1cc55147", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "ct:f0785264-f073ecfa", "verdict": "ok", "en": ["How often do you go dancing?", "How often do you go and dance?"]}
+{"id": "lb:b16433884-b19944892", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "lb:b191c4de2-b1202ebca", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "ct:f08ab81d-f0b38a0b", "verdict": "ok", "en": ["How often do you go to the theatre?", "How often do you go to the theater?"]}
+{"id": "ct:f0a06d0a-f0aa2d3a", "verdict": "ok", "en": ["How often do you go to the cinema?", "How often do you go to the movies?"]}
+{"id": "r1:4fe8bc622-4fef48a4f", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:ddcdf7ac6-ddc0b7c2c", "verdict": "ok", "en": ["One has to learn to live with the rumours.", "You have to learn to live with the rumours.", "You must learn to live with the rumors."]}
+{"id": "8s:bea859b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:6e5d85fb9-6e5362a4b", "verdict": "ok", "en": ["I wonder where we will be next New Year's Eve?", "I wonder where we are going to be next New Year's Eve?"]}
+{"id": "8s:db43847", "verdict": "ok", "en": ["After his death people became angry and sad.", "After his death people got angry and sad."]}
+{"id": "8s:db7c2dd", "verdict": "ok", "en": ["It may be rumours.", "It can be rumours.", "It could be rumors."]}
+{"id": "8s:0a6bb4f", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:476d675", "verdict": "ok", "en": ["They are afraid of giving the school a bad reputation.", "They are afraid to give the school a bad reputation."]}
+{"id": "8s:7260edf", "verdict": "ok", "en": ["Now he has received an invitation to study there.", "Now he has got an invitation to study there."]}
+{"id": "8s:85ce48f", "verdict": "ok", "en": ["If we get used to the light, we feel better.", "If we get used to the light, we will feel better."]}
+{"id": "8s:03262d8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:062c81d", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0699ed7", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:161344f", "verdict": "reject", "reason": "needs original context"}
+{"id": "8s:4cdfe7f", "verdict": "ok", "en": ["You see, it takes a couple of weeks before the vaccine starts to work.", "It takes a couple of weeks, you see, before the vaccine starts working.", "It takes a few weeks, you see, before the vaccine begins to work."]}
+{"id": "8s:8532453", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:9666573", "verdict": "reject", "reason": "fragment, not a full sentence"}
+{"id": "8s:be3640f", "verdict": "reject", "reason": "unsuitable content (violent news event)"}
+{"id": "8s:be47442", "verdict": "ok", "en": ["There was no question about which team was best.", "There was no talk about which team was the best.", "There was no discussion about which team was best."]}
+{"id": "r1:01dda8096-01ddee5b4", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:035f64da7-035a77958", "verdict": "reject", "reason": "unsuitable content (suicide)"}
+{"id": "r1:42d557e14-42d9bf4f2", "verdict": "ok", "en": ["This talk about death frightened Ingrid.", "This talk of death scared Ingrid."]}
+{"id": "r1:61fadb983-61fa5efdf", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:7492baef1-749554c58", "verdict": "reject", "reason": "needs original context"}
+{"id": "r1:7492e1859-7497e9c26", "verdict": "ok", "en": ["I have got used to that one.", "I have got used to it.", "That one I have gotten used to."]}
+{"id": "r1:7495e8761-7493abbdb", "verdict": "ok", "en": ["Nothing can be worse than death.", "Nothing can get worse than death."]}
+{"id": "ct:f0c36adb-f04d6459", "verdict": "ok", "en": ["Janne tried to start, and now the car started immediately.", "Janne tried to start it, and now the car started at once."]}
+{"id": "r1:7496b6fce-7493639e3", "verdict": "ok", "en": ["Death is a part of life.", "Death is part of life."]}
+{"id": "r1:8397fedd7-8399795bd", "verdict": "ok", "en": ["We have to get up at five o'clock, you see.", "You see, we have to get up at five o'clock.", "We have to be up at five, you see."]}
+{"id": "lb:3289e4a20-328ac4380", "verdict": "ok", "en": ["They have a shortage of both food and medicines.", "They have a shortage of both food and medicine.", "They are short of both food and medicine."]}
+{"id": "r1:a0ecb71a0-a0e605e42", "verdict": "ok", "en": ["It was a chance to try.", "It was an opportunity to try."]}
+{"id": "lb:32b71f6a9-3210e63f4", "verdict": "reject", "reason": "headline fragment merged with sentence"}
+{"id": "r1:ae8eb0a41-ae85fc93f", "verdict": "ok", "en": ["Ugh, that was far too much!", "Ugh, that was way too much!", "Ugh, it was much too much!"]}
+{"id": "lb:32cc6ab91-32b716a05", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:cc546d1", "verdict": "ok", "en": ["The characters got feelings and became more exciting.", "The characters got feelings and became more interesting."]}
+{"id": "ct:2c103cc6-2c1fc564", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0ab180e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:a0e2dedd5-a0eb995c5", "verdict": "ok", "en": ["I thought that Deborah cultivated her garden!", "I thought that Deborah was cultivating her garden!", "I thought Deborah tended her garden!"]}
+{"id": "r1:8e8fd16fa-8e8ca55de", "verdict": "ok", "en": ["Now only two things are really missing.", "Now there are really only two things missing.", "Now actually only two things are missing."]}
+{"id": "r1:0e9e5b39b-0e9739772", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:0f941a000-0f9954bfc", "verdict": "ok", "en": ["He waited but did not dare to repeat the question.", "He waited but did not dare repeat the question."]}
+{"id": "r1:ec8c1ea5e-ec8e33e20", "verdict": "reject", "reason": "needs context: fragment starting with 'vilket', unclear 'den'"}
+{"id": "8s:7e31736", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:bef6990", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:c4edc7a", "verdict": "reject", "reason": "unsuitable content: violent news"}
+{"id": "8s:f9f0a03", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:0341c9b", "verdict": "ok", "en": ["The company that sent off the rocket lost contact with the rocket.", "The company that launched the rocket lost contact with the rocket.", "The company that sent the rocket off lost contact with the rocket."]}
+{"id": "r1:7dcb905f4-7dc8bb30d", "verdict": "ok", "en": ["I was only going to stop her.", "I was just going to stop her.", "I was only going to stop her, after all."]}

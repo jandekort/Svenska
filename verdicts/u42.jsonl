@@ -229,3 +229,133 @@
 {"id": "8s:88c19f0", "verdict": "reject", "reason": "needs context"}
 {"id": "8s:88d635e", "verdict": "reject", "reason": "specific person, organisation or news event"}
 {"id": "8s:9607367", "verdict": "ok", "en": ["In the autumn the schools and the preschools start.", "In the fall the schools and the preschools start.", "The schools and the preschools start in the autumn."]}
+{"id": "r1:22c4c85c5-22cd10e56", "verdict": "ok", "en": ["The tea was sweet and strong."]}
+{"id": "r1:d2707a00a-d27cdabfd", "verdict": "ok", "en": ["Sam takes another cookie.", "Sam takes one more cookie.", "Sam is taking another cookie."]}
+{"id": "r1:c4dc30742-c4d521827", "verdict": "reject", "reason": "not something to imitate: odd use of duka"}
+{"id": "r1:42de9fc8f-42daf9959", "verdict": "ok", "en": ["It was a bitter sight."]}
+{"id": "r1:8d9b9a01d-8d98fbeba", "verdict": "ok", "en": ["Coffee is not so healthy.", "Coffee is not very healthy.", "Coffee is not that good for you."]}
+{"id": "ct:a209ca9-a24bf89", "verdict": "ok", "en": ["How much butter does Lisa buy?", "How much butter is Lisa buying?"]}
+{"id": "8s:f9e22df", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1afee7ca-1a418da3", "verdict": "ok", "en": ["That is great!", "It is great!"]}
+{"id": "ct:fa9e95b5-fa24c5e3", "verdict": "ok", "en": ["Which brand is best?", "Which brand is the best?"]}
+{"id": "ct:9d3d9d1c-9d2fabc5", "verdict": "ok", "en": ["Does the money for the Nobel Prize never run out?"]}
+{"id": "ct:1aad3dc5-1aa820c6", "verdict": "ok", "en": ["The interest rate has been so low.", "Interest has been so low."]}
+{"id": "ct:2c9f2aa7-2ce88e97", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "ct:f0207368-f01049e7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96a25c3", "verdict": "ok", "en": ["People throw away the most food at home.", "People throw out the most food at home."]}
+{"id": "ct:2c7b9f9c-2cbc8e1b", "verdict": "ok", "en": ["Is there a better alternative?", "Is there any better alternative?", "Is there a better option?"]}
+{"id": "ct:9db849f3-9de375c5", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "ct:a225f4f-a273a77", "verdict": "ok", "en": ["Nelson hands the receiver to Emil.", "Nelson hands the phone to Emil.", "Nelson passes the receiver to Emil."]}
+{"id": "ct:9d2d689a-9d6f0445", "verdict": "ok", "en": ["We cannot manage to be different.", "We cannot cope with being different."]}
+{"id": "ct:a22efa4-a22a37e", "verdict": "ok", "en": ["She drinks wine or tea.", "She is drinking wine or tea."]}
+{"id": "ct:2c0e174c-2c907700", "verdict": "ok", "en": ["Potatoes are cheaper than tomatoes."]}
+{"id": "r1:5e3b735e1-5e391c956", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29a1e8a-2950e6b", "verdict": "ok", "en": ["Do you want a cup of coffee and a cookie?", "Would you like a cup of coffee and a cookie?", "Do you want a cup of coffee and a biscuit?"]}
+{"id": "ct:a20b699-a284e2b", "verdict": "ok", "en": ["I am thirsty."]}
+{"id": "r1:8d9986ec4-8d9788fdf", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:4b2c8bcaf-4b23f06c0", "verdict": "ok", "en": ["She laughed bitterly again.", "She laughed bitterly once more."]}
+{"id": "ct:2c158d8f-2c8c90b3", "verdict": "ok", "en": ["What smells did you smell?", "What smells did you notice?", "What kind of smells did you smell?"]}
+{"id": "ct:f03ba21f-f07e51c4", "verdict": "ok", "en": ["Can you pass me the butter?", "Can you hand me the butter?"]}
+{"id": "8s:8513322", "verdict": "ok", "en": ["Some of the food becomes a kind of gas.", "Part of the food becomes a kind of gas.", "Some of the food turns into a kind of gas."]}
+{"id": "r1:22ca514df-22c4513bf", "verdict": "ok", "en": ["He looked up toward the top.", "He looked up towards the top.", "He looked up toward the summit."]}
+{"id": "ct:fabe64ec-faa34bee", "verdict": "ok", "en": ["It is the same brand.", "That is the same brand."]}
+{"id": "ct:f008b73f-f09b352c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4576b504-457d5a6c", "verdict": "ok", "en": ["I had food and I was healthy.", "I had food and I was well."]}
+{"id": "r1:0e9f91785-0e992ff95", "verdict": "ok", "en": ["I am so alert, after all.", "I am so lively, you know."]}
+{"id": "8s:138a37c", "verdict": "ok", "en": ["The restaurants throw away more food than before.", "The restaurants are throwing away more food than before.", "The restaurants throw away more food than earlier."]}
+{"id": "ct:1aa011fe-1af2ff30", "verdict": "ok", "en": ["Which alternative is cheapest?", "Which alternative is the cheapest?", "Which option is the cheapest?"]}
+{"id": "ct:299f56a-297d10a", "verdict": "ok", "en": ["Jonas sighs and hangs up.", "Jonas sighs and hangs up the phone.", "Jonas sighs and puts down the receiver."]}
+{"id": "ct:a22ed64-a2ab98e", "verdict": "ok", "en": ["We have a cat too.", "We also have a cat."]}
+{"id": "r1:01d40d992-01d0348f5", "verdict": "ok", "en": ["How can it be different?", "How can it become different?"]}
+{"id": "ct:4ce1ae78-4c839460", "verdict": "ok", "en": ["She swallowed."]}
+{"id": "ct:1a0df576-1a4bed3f", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a48a3d0-a4ea96c", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:6949a37a6-694e5a6cc", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:7078e66a8-7075c7f0d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c6dd51a-2c3989fa", "verdict": "ok", "en": ["It is healthy to run.", "Running is healthy.", "It is good for you to run."]}
+{"id": "r1:acb662860-acb7a8f1f", "verdict": "ok", "en": ["She noticed the smell of food.", "She smelled the smell of food.", "She smelled food."]}
+{"id": "ct:f0e2d1cb-f0e57d08", "verdict": "ok", "en": ["I have no butter at home.", "I do not have any butter at home."]}
+{"id": "ct:1af1ee3e-1a17ceec", "verdict": "ok", "en": ["Sometimes it is hard to be at the top!", "Sometimes it is tough to be at the top!"]}
+{"id": "ct:fa002b98-fab925e7", "verdict": "ok", "en": ["The brand is Japanese."]}
+{"id": "r1:4e0fc0b33-4e0e62dc7", "verdict": "ok", "en": ["He got the Nobel Prize and everything.", "He received the Nobel Prize and everything."]}
+{"id": "lb:8a7f374b8-8a7ddd1a2", "verdict": "ok", "en": ["The government decides how high the interest rate is every year.", "The government decides every year how high the interest rate is."]}
+{"id": "lb:324869714-325c49c55", "verdict": "reject", "reason": "specific news event or politics"}
+{"id": "8s:7b5c775", "verdict": "ok", "en": ["Both poor and rich people throw away food.", "Both the poor and the rich throw away food."]}
+{"id": "ct:1aabf746-1ac25f0b", "verdict": "ok", "en": ["Sometimes there are different alternatives.", "Sometimes there are different options."]}
+{"id": "ct:a26a659-a297d97", "verdict": "ok", "en": ["Does the Åberg family have a cat?"]}
+{"id": "ct:2c51b91d-2c6f1c21", "verdict": "ok", "en": ["I often feel a bit left out and different.", "I often feel a little left out and different."]}
+{"id": "r1:e1cd57c74-e1c112fe0", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:d2768aaaf-d277db884", "verdict": "ok", "en": ["He takes a bag of potatoes.", "He is taking a bag of potatoes."]}
+{"id": "r1:c4d2400ac-c4d28d50f", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a7554bc-1afdc6a9", "verdict": "ok", "en": ["She took a quick shower and Tomas set the table."]}
+{"id": "r1:749b4e4fd-749463f5e", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "r1:5028421dd-502327e14", "verdict": "ok", "en": ["This was great!", "Well, this was great!"]}
+{"id": "ct:fab99ca4-fad0b35a", "verdict": "ok", "en": ["I think this brand is the best.", "I think this brand is best.", "This brand I think is the best."]}
+{"id": "8s:7bc88ca", "verdict": "ok", "en": ["We throw away a lot of food.", "We throw away much food.", "We are throwing away a lot of food."]}
+{"id": "ct:2c19c92a-2c902bd8", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:7079e34d5-7076470dd", "verdict": "reject", "reason": "unsuitable content"}
+{"id": "ct:a207d90-a2cc8bd", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "8s:7b774b0", "verdict": "ok", "en": ["Some give Larry candy.", "Some people give Larry candy.", "Some give Larry sweets."]}
+{"id": "ct:1af502be-1ac71e71", "verdict": "ok", "en": ["I like potatoes."]}
+{"id": "r1:d271d8979-d271791e4", "verdict": "ok", "en": ["What kind of fruit is it?", "What kind of fruit is that?"]}
+{"id": "r1:6e58e6958-6e59dc0ee", "verdict": "ok", "en": ["She only set two places.", "She set only two places."]}
+{"id": "r1:6942dcd2e-694534e36", "verdict": "ok", "en": ["She was always thirsty."]}
+{"id": "r1:c4db8407f-c4d752265", "verdict": "ok", "en": ["The nights were cold and bitter."]}
+{"id": "r1:37579f5c8-375dd64d7", "verdict": "ok", "en": ["Now Martin could tell where the smell came from.", "Now Martin sensed where the smell was coming from."]}
+{"id": "r1:ac53b1c0-ac54a502", "verdict": "ok", "en": ["Bread and butter are out of the question.", "Bread and butter are not to be thought of."]}
+{"id": "8s:db60cec", "verdict": "ok", "en": ["We are going to use less plastic.", "We will use less plastic.", "We should use less plastic."]}
+{"id": "r1:ddc47e141-ddcf530fb", "verdict": "reject", "reason": "specific news event or politics"}
+{"id": "r1:13963919c-1393bfa79", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2cd8dd56-2c60e937", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:cb416a5f8-cb41edd4c", "verdict": "ok", "en": ["Forty of our men are enough.", "Forty of our men is enough.", "Forty of our men will do."]}
+{"id": "r1:7e6b6aefb-7e666ca5f", "verdict": "ok", "en": ["He looked different now."]}
+{"id": "r1:8d9eeb014-8d975f898", "verdict": "ok", "en": ["Then I swallowed fifteen times."]}
+{"id": "8s:8574cac", "verdict": "ok", "en": ["Preferably we should not throw away food at all.", "Ideally we should not throw away any food at all."]}
+{"id": "8s:dbec7f8", "verdict": "ok", "en": ["They make the most money by selling candy.", "They earn the most money from selling candy.", "They make the most money by selling sweets."]}
+{"id": "8s:4c3c0aa", "verdict": "ok", "en": ["Candy that looks like eggs is the most popular.", "Candy that looks like eggs is most popular.", "Sweets that look like eggs are the most popular."]}
+{"id": "ct:a4262d9-a4338b8", "verdict": "ok", "en": ["How should we live in order to stay healthy longer?", "How should we live to keep ourselves healthy longer?"]}
+{"id": "8s:724a222", "verdict": "ok", "en": ["It is the oldest pupils who throw away the most food.", "It is the oldest students who throw away the most food."]}
+{"id": "r1:8e8aa44c2-8e8ed0b00", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1f34ac3b-b1ab27b84", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "8s:47aa0ac", "verdict": "ok", "en": ["The older pupils throw away the most.", "The older students throw away the most."]}
+{"id": "r1:4e06c9dab-4e0212c48", "verdict": "ok", "en": ["He swallows a little more and thinks again.", "He swallows a bit more and ponders again."]}
+{"id": "8s:8543790", "verdict": "ok", "en": ["Cats should preferably not be outside.", "Cats should preferably not be outdoors.", "Ideally, cats should not be outside."]}
+{"id": "r1:8e8f19a2c-8e8c7117f", "verdict": "ok", "en": ["I still do not feel particularly alert.", "I still do not feel very lively."]}
+{"id": "r1:cb4e01be5-cb4598446", "verdict": "ok", "en": ["Why can I not get well faster?", "Why can I not get healthy faster?", "Why can I not recover more quickly?"]}
+{"id": "8s:03bf828", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:00e3ce79-00e998ec", "verdict": "ok", "en": ["Maybe he no longer notices it?", "Perhaps he no longer notices it?"]}
+{"id": "8s:728975b", "verdict": "ok", "en": ["We are getting healthier and living longer and longer.", "We become healthier and live longer and longer.", "We are getting healthier and living ever longer."]}
+{"id": "8s:c4f4322", "verdict": "ok", "en": ["We are also getting healthier and living longer.", "We also become healthier and live longer."]}
+{"id": "8s:cc0ab7c", "verdict": "ok", "en": ["We humans use more and more plastic.", "We humans are using more and more plastic.", "We people use more and more plastic."]}
+{"id": "8s:f9d59cf", "verdict": "ok", "en": ["Kebnekaise's southern peak has always been the highest.", "The southern peak of Kebnekaise has always been the highest."]}
+{"id": "8s:03418bf", "verdict": "ok", "en": ["On Kebnekaise, the southern peak was the highest for a long time.", "On Kebnekaise, the southern peak was long the highest."]}
+{"id": "8s:1305fd3", "verdict": "ok", "en": ["The most sun of all was in southern Gotland.", "There was the most sun of all on southern Gotland."]}
+{"id": "8s:13a1048", "verdict": "ok", "en": ["China emits the most gases of all countries.", "China releases the most gases of all countries."]}
+{"id": "8s:162cf32", "verdict": "ok", "en": ["The dogs and the cats also live longer than before.", "The dogs and the cats are also living longer than before."]}
+{"id": "8s:7b1fb0b", "verdict": "ok", "en": ["Previously, Larry lived in a home for cats.", "Earlier, Larry lived at a home for cats."]}
+{"id": "8s:cc7684c", "verdict": "ok", "en": ["People who move to Sweden are usually healthy.", "People who move to Sweden are most often healthy."]}
+{"id": "8s:0a9bf45", "verdict": "reject", "reason": "specific news event or politics"}
+{"id": "8s:7ec2ca1", "verdict": "ok", "en": ["People can sleep better and become more alert during the day.", "People can sleep better and get more energetic in the daytime."]}
+{"id": "8s:88d3a4a", "verdict": "ok", "en": ["Several experts say that the Riksbank should lower the interest rate more.", "Several experts say that the Riksbank ought to lower the interest rate more."]}
+{"id": "8s:966524a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47b806f", "verdict": "reject", "reason": "error in the Swedish"}
+{"id": "8s:db040e6", "verdict": "ok", "en": ["They followed the trail of candy.", "They followed the tracks of candy.", "They followed the trail of sweets."]}
+{"id": "8s:16c3a80", "verdict": "ok", "en": ["Sure, I eat candy every day.", "Sure, I eat sweets every day."]}
+{"id": "ct:faa15277-fa560676", "verdict": "ok", "en": ["Do you not want some cake?", "Do you not want a little cake?"]}
+{"id": "r1:706607cd9-70661fe46", "verdict": "ok", "en": ["She really needed a cup of tea."]}
+{"id": "lb:b13436c90-b12958b5b", "verdict": "ok", "en": ["You get no candy.", "You are not getting any candy.", "You get no sweets."]}
+{"id": "ct:fa51a5c2-fa3a4d29", "verdict": "ok", "en": ["I do not like cake very much.", "I do not like cake so much."]}
+{"id": "lb:b16316352-b1afc7032", "verdict": "ok", "en": ["The candy is for me, I hope?", "The sweets are for me, I hope?"]}
+{"id": "ct:1a284da3-1afe98d2", "verdict": "ok", "en": ["Sometimes I get up and drink a cup of tea."]}
+{"id": "r1:cb4d682d0-cb4966daa", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ce2891e22-ce283fb1c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7ee41ad", "verdict": "ok", "en": ["Restaurants also throw away food.", "Restaurants throw away food too."]}
+{"id": "ct:2c9737f7-2c31215c", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:d2749153b-d2768a408", "verdict": "ok", "en": ["He does not sell fruit.", "He is not selling fruit."]}
+{"id": "8s:96b69b3", "verdict": "ok", "en": ["We celebrated with cake."]}
+{"id": "r1:d27e93545-d27e1823d", "verdict": "ok", "en": ["Do you want to eat the fruit?"]}
+{"id": "r1:d390cc429-d39f22e19", "verdict": "ok", "en": ["Does Lawrence want a piece of cake?", "Would Lawrence like a piece of cake?"]}
+{"id": "lb:b150b19fb-b1f11b133", "verdict": "ok", "en": ["He still remembers where the candy used to be.", "He still remembers where the sweets used to be."]}
+{"id": "r1:077b011fd-0772182b6", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "lb:b1c6aaf2c-b1f0253a0", "verdict": "ok", "en": ["That means that he wants candy.", "It means that he wants candy.", "That means that he wants sweets."]}
+{"id": "8s:06bbf51", "verdict": "ok", "en": ["It certainly is lovely to get candy.", "It sure is lovely to get candy.", "It certainly is lovely to get sweets."]}

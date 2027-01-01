@@ -199,3 +199,143 @@
 {"id": "8s:bedb386", "verdict": "ok", "en": ["Tomorrow Sweden plays against Denmark.", "Tomorrow Sweden is playing against Denmark.", "Tomorrow Sweden plays Denmark."]}
 {"id": "8s:cc80237", "verdict": "ok", "en": ["The next match is on Sunday.", "The next game is on Sunday."]}
 {"id": "8s:cc9c405", "verdict": "ok", "en": ["The next match is on Wednesday.", "The next game is on Wednesday."]}
+{"id": "ct:f02c9cc8-f091dd71", "verdict": "ok", "en": ["Today it is Tuesday.", "Today is Tuesday."]}
+{"id": "r1:0e9f979a3-0e955d6b2", "verdict": "ok", "en": ["On Wednesday we are going to leave.", "On Wednesday we will leave.", "On Wednesday we are going to go."]}
+{"id": "ct:f0c43782-f0b96abc", "verdict": "ok", "en": ["We will meet on Monday!", "We are meeting on Monday!", "See you on Monday!"]}
+{"id": "r1:4b7374a3b-4b734b83b", "verdict": "ok", "en": ["It is a friend.", "That is a friend."]}
+{"id": "ct:2c8d6d84-2cffccd2", "verdict": "ok", "en": ["Is it okay if you get it next week?"]}
+{"id": "ct:a209fca-a264b20", "verdict": "ok", "en": ["We will come later.", "We are coming later.", "We will come afterwards."]}
+{"id": "r1:707c6ae11-70703ff9c", "verdict": "ok", "en": ["Where is the person?"]}
+{"id": "ct:a25baa5-a205807", "verdict": "ok", "en": ["Emil meets a girl.", "Emil is meeting a girl."]}
+{"id": "ct:f0ec0128-f05227f6", "verdict": "ok", "en": ["What time is it?", "What is the time?"]}
+{"id": "r1:672f10d4d-672227299", "verdict": "ok", "en": ["Can you pick out that person for us?", "Can you choose that person for us?"]}
+{"id": "r1:353909e9b-3537e68c7", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:7e0cfbd", "verdict": "ok", "en": ["The proposal is to be ready next year.", "The proposal will be ready next year.", "The proposal should be ready next year."]}
+{"id": "r1:0f9c69b24-0f9a2559c", "verdict": "ok", "en": ["She comes towards us.", "She is coming towards us.", "She is coming toward us."]}
+{"id": "r1:8d97997af-8d9c9fc44", "verdict": "reject", "reason": "needs context: odd without its story, unknown place name"}
+{"id": "r1:0f93e74d4-0f9bfbe83", "verdict": "ok", "en": ["That is why.", "That is the reason."]}
+{"id": "r1:56cc16fe3-56c17bf17", "verdict": "ok", "en": ["Julia has to laugh.", "Julia must laugh."]}
+{"id": "r1:139724f90-1396b5cfc", "verdict": "ok", "en": ["Can it be possible?", "Can that be possible?"]}
+{"id": "ct:a21f32e-a206c92", "verdict": "ok", "en": ["On Saturday we eat at five o'clock.", "On Saturday we are eating at five o'clock.", "On Saturday we eat at five."]}
+{"id": "r1:707635871-707c3c40a", "verdict": "ok", "en": ["Outside it is night.", "It is night outside."]}
+{"id": "ct:1a1ee0f3-1ab55e1c", "verdict": "ok", "en": ["What time shall we meet?", "What time are we going to meet?", "What time should we meet?"]}
+{"id": "r1:7e4e11b1c-7e40819b8", "verdict": "reject", "reason": "needs context: narrative fragment"}
+{"id": "8s:3e96582", "verdict": "ok", "en": ["Tomorrow, Tuesday, Sweden plays against Austria.", "Tomorrow, Tuesday, Sweden is playing against Austria.", "Tomorrow, Tuesday, Sweden plays Austria."]}
+{"id": "r1:56c4e85ed-56c9312c3", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a24171a-a236835", "verdict": "ok", "en": ["What time is it now?", "What is the time now?"]}
+{"id": "r1:5e394bbc2-5e3969fa1", "verdict": "reject", "reason": "fragment: subordinate clause only"}
+{"id": "8s:cc4944f", "verdict": "ok", "en": ["The proposal can start to apply next year.", "The proposal can begin to apply next year.", "The proposal can take effect next year."]}
+{"id": "r1:dd0cd3278-dd0c51623", "verdict": "ok", "en": ["For a week I live with Jouko and Irmeli.", "For one week I live with Jouko and Irmeli.", "For a week I stay with Jouko and Irmeli."]}
+{"id": "r1:6cc92038-6ccf1a83", "verdict": "ok", "en": ["Is that why?", "Is that the reason?"]}
+{"id": "ct:f0240329-f0a1bada", "verdict": "ok", "en": ["Who do you choose?", "Whom do you choose?", "Who are you choosing?"]}
+{"id": "lb:b15ce48c4-b1fffce42", "verdict": "ok", "en": ["It is finally evening after a long, long day.", "It is evening at last after a long, long day."]}
+{"id": "ct:d0db783-d014641", "verdict": "ok", "en": ["What time of day does one eat?", "What time of day do you eat?", "What time of day do people eat?"]}
+{"id": "ct:d098d74-d00f41a", "verdict": "ok", "en": ["I will do it later.", "I will do it afterwards.", "I will do that later."]}
+{"id": "r1:4b7497151-4b7bee313", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:a2ca208-a2308ea", "verdict": "ok", "en": ["That is a nice girl.", "She is a nice girl.", "It is a nice girl."]}
+{"id": "r1:7c33e333-7c3e8dc0", "verdict": "ok", "en": ["It never becomes spring, after all.", "Spring never comes, after all.", "It never becomes spring, you know."]}
+{"id": "8s:7236cc6", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a41fb69-a41e659", "verdict": "ok", "en": ["What are you laughing at?", "What do you laugh at?"]}
+{"id": "8s:884c73b", "verdict": "reject", "reason": "needs context: news fragment"}
+{"id": "ct:2cfa3401-2caa9d09", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "ct:f0360fc8-f06f084e", "verdict": "ok", "en": ["We have a proposal.", "We have a suggestion."]}
+{"id": "ct:d04bdc3-d09d963", "verdict": "reject", "reason": "exercise material: question about an unseen text, incomplete without object"}
+{"id": "ct:a2c5a68-a236350", "verdict": "ok", "en": ["They do not live here, but they are coming on Saturday.", "They do not live here, but they will come on Saturday.", "They do not live here, but they come on Saturday."]}
+{"id": "8s:bef805c", "verdict": "reject", "reason": "needs context: stop what is unclear"}
+{"id": "ct:f0a50fe0-f092d645", "verdict": "ok", "en": ["What shall I choose?", "What should I choose?", "What am I going to choose?"]}
+{"id": "r1:707bfd1a1-7076cdb5b", "verdict": "ok", "en": ["Do you finally understand?", "Do you finally get it?"]}
+{"id": "r1:a599f1fe9-a5957bc2a", "verdict": "ok", "en": ["Is something like that possible?", "Is such a thing possible?"]}
+{"id": "r1:4e0326b87-4e003b19f", "verdict": "ok", "en": ["Where does she eat?", "Where is she eating?"]}
+{"id": "r1:8e89801ab-8e8f212ac", "verdict": "ok", "en": ["Do you live out here?"]}
+{"id": "r1:56c933977-56c20bba6", "verdict": "ok", "en": ["We will meet then.", "We are meeting then.", "See you then."]}
+{"id": "ct:fa688d4f-fafc970e", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a2e3737-a21fc80", "verdict": "ok", "en": ["He then takes a taxi home.", "Then he takes a taxi home.", "He takes a taxi home afterwards."]}
+{"id": "r1:4fe1646c8-4fe3bd732", "verdict": "reject", "reason": "literary word order, not to imitate"}
+{"id": "r1:00ec277b-00e61745", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:0f9793936-0f9378cf4", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "r1:00ed2e6f-00eb303b", "verdict": "ok", "en": ["What is the matter with him?", "What is wrong with him?", "What has got into him?"]}
+{"id": "r1:ec8e7aa7d-ec89a8c7e", "verdict": "ok", "en": ["I do not feel like it!", "I do not want to!"]}
+{"id": "r1:5d9b04fff-5d960c20c", "verdict": "ok", "en": ["Do you have anyone to suggest?", "Do you have someone to suggest?", "Do you have anyone in mind?"]}
+{"id": "r1:7e42e9b49-7e46a3a3c", "verdict": "ok", "en": ["Getrud receives her alone.", "Getrud welcomes her alone."]}
+{"id": "r1:29eb51ec5-29ea9930f", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "ct:9d81cefe-9d48d536", "verdict": "ok", "en": ["What do we choose to watch?", "What do we choose to see?", "What are we choosing to watch?"]}
+{"id": "8s:c4243a7", "verdict": "ok", "en": ["Now it is finally time.", "Now it is time at last."]}
+{"id": "r1:149563a44-149252220", "verdict": "ok", "en": ["Yes, that is of course possible.", "Yes, it is of course possible.", "Yes, of course that is possible."]}
+{"id": "r1:4e0752bea-4e029b84c", "verdict": "ok", "en": ["They start eating.", "They start to eat.", "They begin to eat."]}
+{"id": "r1:749bc5372-749350a48", "verdict": "ok", "en": ["Maybe we can sit outside?", "Perhaps we can sit outside?"]}
+{"id": "ct:d074c47-d07be98", "verdict": "ok", "en": ["Daniel meets Britta on Tuesday.", "Daniel is meeting Britta on Tuesday.", "Daniel meets Britta on the Tuesday."]}
+{"id": "r1:b9db10e0a-b9ddf23d8", "verdict": "ok", "en": ["When can we meet?"]}
+{"id": "lb:b1d624341-b13e51daa", "verdict": "ok", "en": ["I think it is okay.", "I think that is okay.", "I think it is OK."]}
+{"id": "r1:707caf872-707203142", "verdict": "ok", "en": ["The person is gone.", "The person is away."]}
+{"id": "ct:f0b93a74-f0c037bc", "verdict": "ok", "en": ["What are you doing tomorrow?", "What will you do tomorrow?"]}
+{"id": "lb:b1e19e040-b1255fe00", "verdict": "ok", "en": ["I am not in love, after all.", "I am not in love, you know."]}
+{"id": "r1:832f8901f-8323111f3", "verdict": "ok", "en": ["Maybe they are right.", "Perhaps they are right."]}
+{"id": "r1:2dfc8794b-2df05203f", "verdict": "reject", "reason": "needs context: unclear situation"}
+{"id": "r1:5e38f5dc6-5e3c9e584", "verdict": "reject", "reason": "colloquial spelling: nån; fragment"}
+{"id": "ct:2c1615aa-2c39254e", "verdict": "ok", "en": ["Do you have any suggestion for what I can do?", "Do you have any suggestions for what I can do?", "Do you have a suggestion for what I can do?"]}
+{"id": "r1:d020aeb0-d0221b08", "verdict": "ok", "en": ["She has nothing against that.", "She has nothing against it."]}
+{"id": "r1:4e0a996d8-4e008cc6f", "verdict": "ok", "en": ["He lives here.", "He is living here."]}
+{"id": "r1:b9d8f4795-b9dbf0a9d", "verdict": "ok", "en": ["Is that why we have to wait?", "Is that why we must wait?"]}
+{"id": "r1:749409faf-7492fef75", "verdict": "reject", "reason": "error in the Swedish: garbled text"}
+{"id": "r1:d02a56a1-d0280928", "verdict": "ok", "en": ["Finally, Getrud thinks.", "At last, Getrud thinks.", "Finally, thinks Getrud."]}
+{"id": "ct:2c062398-2c854121", "verdict": "ok", "en": ["No, that is not possible!", "No, it is not possible!"]}
+{"id": "ct:a239f8d-a232aab", "verdict": "ok", "en": ["Emil does not eat.", "Emil is not eating."]}
+{"id": "ct:f0a336f1-f070d057", "verdict": "ok", "en": ["How often do you eat out?"]}
+{"id": "r1:0e9a12c99-0e9605f1b", "verdict": "ok", "en": ["Sometime she has to start being lucky.", "At some point she must start having luck.", "Sometime she must start to be lucky."]}
+{"id": "ct:fa5f497d-fa2baaad", "verdict": "ok", "en": ["I am going to meet a friend there.", "I will meet a friend there."]}
+{"id": "lb:2ad2b531-2a82f179", "verdict": "reject", "reason": "needs context: unclear 'det'; 'för' is the verb föra here, not the unit's conjunction"}
+{"id": "ct:a2a1536-a2d24ec", "verdict": "ok", "en": ["Emil is at the home of a friend, Nelson.", "Emil is at a friend's place, Nelson.", "Emil is at a friend's home, Nelson."]}
+{"id": "ct:f047557c-f055dbd3", "verdict": "ok", "en": ["Is it all right to fish in the spring?", "Is it okay to fish in spring?", "Is it fine to fish in the spring?"]}
+{"id": "lb:b1571db91-b15cbca96", "verdict": "ok", "en": ["I soon understand that she does not have any other friend.", "I soon understand that she has no other friend.", "I soon realize that she does not have any other friend."]}
+{"id": "8s:be30d65", "verdict": "ok", "en": ["On Wednesday it is time.", "It is time on Wednesday."]}
+{"id": "8s:beb4077", "verdict": "ok", "en": ["On Wednesday Sweden meets Spain.", "On Wednesday Sweden faces Spain.", "On Wednesday Sweden plays Spain."]}
+{"id": "8s:dbe270d", "verdict": "ok", "en": ["On Tuesday Sweden plays again.", "On Tuesday Sweden is playing again."]}
+{"id": "8s:037c2b6", "verdict": "ok", "en": ["They play against Egypt on Tuesday.", "They are playing against Egypt on Tuesday.", "They play Egypt on Tuesday."]}
+{"id": "8s:13c2c49", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:4ca5039", "verdict": "ok", "en": ["In the spring it is time again.", "In spring it is time again."]}
+{"id": "8s:72cc084", "verdict": "ok", "en": ["Sweden plays against Slovakia on Tuesday.", "Sweden is playing against Slovakia on Tuesday.", "Sweden plays Slovakia on Tuesday."]}
+{"id": "8s:7e133f8", "verdict": "ok", "en": ["Now spring is beginning to come to Sweden.", "Now spring is starting to come to Sweden.", "Now the spring is beginning to come to Sweden."]}
+{"id": "8s:8598603", "verdict": "ok", "en": ["Spring is not quite there yet.", "Spring is not really there yet.", "The spring is not quite there yet."]}
+{"id": "8s:969c89f", "verdict": "ok", "en": ["What does spring look like where you are?", "What does spring look like at your place?", "How does spring look where you are?"]}
+{"id": "8s:cc7d4d1", "verdict": "ok", "en": ["It is to be ready on Wednesday.", "It will be ready on Wednesday.", "It should be finished on Wednesday."]}
+{"id": "8s:db8a28e", "verdict": "reject", "reason": "specific person a learner cannot place; needs context"}
+{"id": "8s:dbb02bb", "verdict": "reject", "reason": "needs context: unclear 'den', specific broadcaster"}
+{"id": "8s:dbb5024", "verdict": "reject", "reason": "specific news event: club teams a learner cannot place"}
+{"id": "8s:dbfe841", "verdict": "ok", "en": ["On Tuesday Sweden plays against Iceland.", "On Tuesday Sweden is playing against Iceland.", "On the Tuesday Sweden plays against Iceland."]}
+{"id": "8s:06133fa", "verdict": "ok", "en": ["On Tuesday Sweden is going to play against Norway.", "On Tuesday Sweden will play against Norway.", "On the Tuesday Sweden will play against Norway."]}
+{"id": "8s:062015d", "verdict": "ok", "en": ["She is going to fly to Poland on Wednesday.", "She will fly to Poland on Wednesday.", "She is going to fly to Poland on the Wednesday."]}
+{"id": "8s:13030e6", "verdict": "ok", "en": ["They do that every year in the spring.", "They do it every year in the spring.", "They do that every year in spring."]}
+{"id": "8s:133fa92", "verdict": "ok", "en": ["On Wednesday Sweden is going to play against Latvia.", "On Wednesday Sweden will play against Latvia.", "On Wednesday Sweden will play Latvia."]}
+{"id": "ct:1a5d008b-1a720034", "verdict": "ok", "en": ["I live here.", "I am living here."]}
+{"id": "ct:a206906-a290c8e", "verdict": "ok", "en": ["Bosse lives alone."]}
+{"id": "ct:a231cbd-a21d0bd", "verdict": "ok", "en": ["We live here.", "We are living here."]}
+{"id": "ct:a235b59-a2cff0f", "verdict": "ok", "en": ["Does she live alone?"]}
+{"id": "r1:74955499b-749647811", "verdict": "ok", "en": ["I live there!", "That is where I live!"]}
+{"id": "r1:74999dc59-749093384", "verdict": "ok", "en": ["Do you still live there?", "Are you still living there?"]}
+{"id": "ct:a244bb5-a2484f4", "verdict": "ok", "en": ["What does he eat?", "What is he eating?"]}
+{"id": "r1:749cd94be-749fda80d", "verdict": "ok", "en": ["We live together.", "We are living together."]}
+{"id": "ct:a248719-a254377", "verdict": "ok", "en": ["Does he live alone?"]}
+{"id": "r1:7c3ea9bb-7c3ac40c", "verdict": "ok", "en": ["We eat first.", "We will eat first.", "We are eating first."]}
+{"id": "ct:a29f9bd-a21f634", "verdict": "ok", "en": ["What does Hassan eat?", "What is Hassan eating?"]}
+{"id": "r1:7e4ef2852-7e4aa0157", "verdict": "reject", "reason": "grammar: particle verb (skratta till) not detected, hard to render"}
+{"id": "ct:a2a6bed-a2b3652", "verdict": "ok", "en": ["She does not laugh.", "She is not laughing."]}
+{"id": "r1:7e4f6cd0e-7e401e03b", "verdict": "ok", "en": ["Getrud tries to laugh.", "Getrud is trying to laugh."]}
+{"id": "ct:a2cdfb4-a226afe", "verdict": "ok", "en": ["Do you live here?"]}
+{"id": "r1:7e69af397-7e6499901", "verdict": "ok", "en": ["I laugh a lot.", "I laugh much."]}
+{"id": "ct:a2e9bc5-a2cf7b4", "verdict": "ok", "en": ["Does Hassan live alone?"]}
+{"id": "r1:d029984e-d02d12aa", "verdict": "ok", "en": ["The others laugh.", "The others are laughing."]}
+{"id": "ct:a2ed608-a2678f4", "verdict": "ok", "en": ["Where does Bosse live?"]}
+{"id": "ct:d0c8ba3-d064283", "verdict": "ok", "en": ["Where does he live?"]}
+{"id": "r1:d2799d8b1-d27d657c5", "verdict": "ok", "en": ["Susan laughs again.", "Susan is laughing again."]}
+{"id": "ct:d0f6df4-d0ffdac", "verdict": "reject", "reason": "exercise material: vague question about an unseen text"}
+{"id": "ct:f026cff5-f075be1f", "verdict": "ok", "en": ["What does she eat?", "What is she eating?"]}
+{"id": "r1:01da4928f-01dc351a7", "verdict": "ok", "en": ["It is so long ago.", "It was so long ago.", "It has been so long."]}
+{"id": "ct:9d2a174f-9d1a28c4", "verdict": "ok", "en": ["We talk a lot about it.", "We are talking a lot about it.", "We talk about it a lot."]}
+{"id": "ct:d00eac3-d07f331", "verdict": "ok", "en": ["Who is for and who is against?"]}
+{"id": "8s:139eaed", "verdict": "reject", "reason": "needs context: unclear 'de', specific news event"}
+{"id": "8s:7b3cf23", "verdict": "reject", "reason": "needs context: unclear 'de' and 'personen'"}
+{"id": "8s:7be43e7", "verdict": "ok", "en": ["On Wednesday we will talk to him.", "On Wednesday we are going to talk to him.", "On Wednesday we will talk with him."]}
+{"id": "8s:7e778cb", "verdict": "reject", "reason": "needs context: time again for what is unclear"}
+{"id": "8s:9634d36", "verdict": "reject", "reason": "needs context: unclear what help is meant"}
+{"id": "8s:be2ffee", "verdict": "ok", "en": ["Already on Wednesday Sweden plays against Croatia.", "Already on Wednesday Sweden is playing against Croatia.", "Already on Wednesday Sweden plays Croatia."]}
+{"id": "8s:db97cb1", "verdict": "ok", "en": ["On Wednesday Sweden plays against Portugal again.", "On Wednesday Sweden is playing against Portugal again.", "On Wednesday Sweden plays Portugal again."]}

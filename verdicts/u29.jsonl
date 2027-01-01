@@ -233,3 +233,150 @@
 {"id": "lb:b12757a46-b176683bf", "verdict": "ok", "en": ["You will not regret it, I promise.", "You are not going to regret it, I promise."]}
 {"id": "lb:b15f7a9c1-b1ea58d69", "verdict": "ok", "en": ["I am afraid that I will fall off.", "I am afraid I will fall off.", "I am afraid that I am going to fall off."]}
 {"id": "lb:b1c9e5bdc-b1d664a92", "verdict": "ok", "en": ["I will surely fall off today too.", "Surely I will fall off today too.", "I am sure to fall off today too."]}
+{"id": "r1:42d300217-42d423eea", "verdict": "ok", "en": ["She looked pale."]}
+{"id": "ct:29d39ed-296a425", "verdict": "ok", "en": ["Does she regret her choice?"]}
+{"id": "ct:d090d4e-d0b9c3c", "verdict": "ok", "en": ["They sail for many hours.", "They are sailing for many hours.", "They sail many hours."]}
+{"id": "ct:2c62112a-2ce6d92c", "verdict": "ok", "en": ["When is your birthday?"]}
+{"id": "r1:ddc594857-ddc9d0e2a", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:2cb5040a-2c536bb4", "verdict": "reject", "reason": "exercise material"}
+{"id": "8s:03399f7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:6e5cc7080-6e5698364", "verdict": "reject", "reason": "not something to imitate"}
+{"id": "r1:d024a900-d02f932c", "verdict": "ok", "en": ["Grandfather turns his face toward the sky.", "Grandpa turns his face towards the sky.", "Grandfather is turning his face toward the sky."]}
+{"id": "ct:f0d0e695-f0d75713", "verdict": "ok", "en": ["At eight o'clock she leaves home.", "She leaves home at eight o'clock."]}
+{"id": "r1:706d1ce26-7068d92e5", "verdict": "ok", "en": ["It was quiet for a while between them.", "It became quiet for a while between them.", "It went quiet for a moment between them."]}
+{"id": "r1:03563f1e3-03524d054", "verdict": "ok", "en": ["Three days or three weeks made no difference.", "Three days or three weeks did not make any difference."]}
+{"id": "ct:1a1ac71a-1a0cf2f0", "verdict": "ok", "en": ["She wakes up at six o'clock and gets up right away.", "She wakes up at six o'clock and gets up immediately.", "She wakes at six o'clock and gets up straight away."]}
+{"id": "r1:61fbe4052-61f1a3ca1", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f098acb3-f0d6e753", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:01dc81a2f-01d6b8f65", "verdict": "ok", "en": ["The goal was clear from the start.", "The goal was clear from the beginning."]}
+{"id": "r1:7075794f5-7070217fb", "verdict": "ok", "en": ["We are building now, for the future.", "We build now, for the future."]}
+{"id": "r1:01dfbffba-01df550ba", "verdict": "ok", "en": ["I take care of him.", "I am taking care of him.", "I look after him."]}
+{"id": "8s:c4b0c8a", "verdict": "ok", "en": ["The party starts in the afternoon.", "The party begins in the afternoon."]}
+{"id": "ct:1a1409a3-1a22897f", "verdict": "ok", "en": ["In winter they ski.", "In the winter they go skiing.", "In winter they go skiing."]}
+{"id": "ct:2c7a1333-2c383ad0", "verdict": "ok", "en": ["We sit outside until the sun goes down.", "We are sitting outside until the sun goes down.", "We sit outside until the sun sets."]}
+{"id": "8s:7b7504d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:f0da159b-f0579713", "verdict": "ok", "en": ["She looks a little pale.", "She looks a bit pale."]}
+{"id": "r1:42dca35e9-42d586cb6", "verdict": "ok", "en": ["Do I regret it now?", "Do I regret that now?"]}
+{"id": "r1:0f9aa82d2-0f9289417", "verdict": "ok", "en": ["Half an hour passed.", "Half an hour went by."]}
+{"id": "ct:1af667f2-1a00eee7", "verdict": "ok", "en": ["Sometimes the whole family sails.", "Sometimes the whole family goes sailing."]}
+{"id": "r1:ed654f65f-ed6c77223", "verdict": "ok", "en": ["She took the same walk several times."]}
+{"id": "ct:f058e46c-f05ea598", "verdict": "reject", "reason": "exercise material"}
+{"id": "8s:728ed50", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0e61a5b-f03e8cf5", "verdict": "ok", "en": ["When do you leave home?", "When are you leaving home?"]}
+{"id": "r1:e1cfefab6-e1c091ac0", "verdict": "reject", "reason": "Swedish error: verkade att växa"}
+{"id": "8s:0a99da5", "verdict": "ok", "en": ["The match was between Chelsea and Liverpool.", "The game was between Chelsea and Liverpool."]}
+{"id": "ct:9d085f23-9db1f35b", "verdict": "ok", "en": ["What is the difference?"]}
+{"id": "ct:2946578-2989b76", "verdict": "ok", "en": ["Lotta goes straight to the newspaper with her pictures.", "Lotta goes directly to the newspaper with her pictures.", "Lotta is going straight to the newspaper with her pictures."]}
+{"id": "lb:b1bd9b7c8-b155c723d", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:49c1534e0-49c1c1919", "verdict": "ok", "en": ["It was not fair.", "That was not fair."]}
+{"id": "r1:42d652c75-42dcc22d7", "verdict": "ok", "en": ["We must build a free future, free for everyone.", "We have to build a free future, free for all."]}
+{"id": "r1:4e0ce8ef1-4e0003ebb", "verdict": "ok", "en": ["I take care of the house.", "I look after the house.", "The house I take care of."]}
+{"id": "8s:f03cf18", "verdict": "ok", "en": ["The party starts on Friday.", "On Friday the party starts.", "The party begins on Friday."]}
+{"id": "ct:a2a98a0-a229a91", "verdict": "ok", "en": ["Who keeps a diary?", "Who writes a diary?"]}
+{"id": "lb:1036a052-10efb793", "verdict": "ok", "en": ["There is only one hour left until the party starts!", "There is only an hour left until the party begins!"]}
+{"id": "8s:db2795b", "verdict": "ok", "en": ["Every year they collect money for something important.", "Every year they raise money for something important."]}
+{"id": "r1:fbcd8f0a4-fbcbc3701", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:56cba141d-56c647bf4", "verdict": "ok", "en": ["It is a beautiful poem.", "That is a beautiful poem."]}
+{"id": "r1:28939c305-2896ff9c5", "verdict": "ok", "en": ["Yes, I was curious."]}
+{"id": "ct:1aa0aae2-1a43e557", "verdict": "ok", "en": ["That is good, because he can work from home.", "It is good, because he can work from home."]}
+{"id": "ct:4c6a4d07-4c19c7e0", "verdict": "ok", "en": ["She walks across the schoolyard.", "She is walking across the schoolyard.", "She walks across the school playground."]}
+{"id": "ct:1abeb12d-1a4b4e5f", "verdict": "reject", "reason": "exercise material"}
+{"id": "r1:4b2ab1ff6-4b2626b17", "verdict": "reject", "reason": "not something to imitate"}
+{"id": "ct:9d8d5227-9d67ff24", "verdict": "ok", "en": ["What was the difference?"]}
+{"id": "ct:290fb8b-29fa07d", "verdict": "ok", "en": ["How else is one supposed to find out what there is?", "How else will you find out what there is?", "How else are you supposed to know what there is?"]}
+{"id": "r1:56ce83ed8-56c5bea49", "verdict": "ok", "en": ["It is not fair!", "That is not fair!"]}
+{"id": "8s:06a4c32", "verdict": "ok", "en": ["It has taken a long time to build."]}
+{"id": "ct:2c33090e-2c4247a4", "verdict": "ok", "en": ["Is it not your turn to take care of the kitchen?!", "Is it not your turn to look after the kitchen?!"]}
+{"id": "ct:f00e38d9-f0370246", "verdict": "ok", "en": ["How did he get hold of skis?", "How did he get skis?"]}
+{"id": "r1:4e01215e2-4e07469be", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:dd0cf8732-dd0f4e04b", "verdict": "ok", "en": ["I compose myself.", "I collect myself.", "I am composing myself."]}
+{"id": "r1:a09aff361-a092d54d0", "verdict": "reject", "reason": "dated language: litet"}
+{"id": "r1:035b7bdb9-0351c27ae", "verdict": "ok", "en": ["I regret nothing.", "I do not regret anything."]}
+{"id": "r1:8e89ba9c8-8e85a9226", "verdict": "ok", "en": ["I will be with you within half an hour.", "I will be at your place within half an hour.", "I am with you within half an hour."]}
+{"id": "8s:85d85f5", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa80182a-fa443a83", "verdict": "ok", "en": ["Sometimes you ask even though you are quite sure.", "Sometimes one asks even though one is fairly sure.", "Sometimes you ask although you are pretty sure."]}
+{"id": "r1:22c908230-22cf368b8", "verdict": "ok", "en": ["His face was serious."]}
+{"id": "ct:328471d-32d91ea", "verdict": "ok", "en": ["Who do I turn to?", "Whom do I turn to?", "To whom do I turn?"]}
+{"id": "r1:56c16f3a5-56ce7630f", "verdict": "reject", "reason": "punctuation error"}
+{"id": "r1:7e6016af8-7e60926a0", "verdict": "ok", "en": ["Katherine had moved away from home.", "Katherine had moved out."]}
+{"id": "ct:a21dd1d-a283ca3", "verdict": "ok", "en": ["He meets Hanna in the schoolyard.", "He is meeting Hanna in the schoolyard.", "He meets Hanna in the school playground."]}
+{"id": "r1:7e6fe781c-7e69134f6", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "r1:56c657f64-56c58a6af", "verdict": "reject", "reason": "not something to imitate"}
+{"id": "ct:d04d213-d08b273", "verdict": "ok", "en": ["What differences are there?", "What kind of differences are there?"]}
+{"id": "ct:2cd093c1-2c7f74e2", "verdict": "ok", "en": ["He said that he had to go home right away.", "He said he had to go home immediately.", "He said that he must go home straight away."]}
+{"id": "ct:29f31b3-29b4be7", "verdict": "reject", "reason": "Swedish error: run-on sentence"}
+{"id": "r1:7e6246149-7e6bdf51f", "verdict": "ok", "en": ["I was not fair.", "I was not being fair."]}
+{"id": "8s:0652f4c", "verdict": "ok", "en": ["Her goal is to win gold.", "Her goal is to take gold.", "Her aim is to win gold."]}
+{"id": "r1:ae8ab2af9-ae89368ad", "verdict": "ok", "en": ["I can take care of it.", "I can look after it.", "I can handle it."]}
+{"id": "8s:72220fd", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:a25c45d-a2a7ea3", "verdict": "ok", "en": ["Lisa writes in her diary almost every day.", "Lisa keeps a diary almost every day.", "Lisa writes a diary almost every day."]}
+{"id": "lb:b12ddb475-b13056a8d", "verdict": "ok", "en": ["There is a whole hour left until Majsan is coming.", "There is a whole hour left until Majsan comes.", "There is a whole hour left until Majsan will come."]}
+{"id": "r1:035f2f1a6-035bdbbf5", "verdict": "ok", "en": ["Now I regret it, of course.", "Now I have changed my mind, of course.", "Of course I regret it now."]}
+{"id": "ct:f001486c-f09f86a1", "verdict": "ok", "en": ["He reads the newspaper for half an hour a day.", "Half an hour a day he reads the newspaper."]}
+{"id": "ct:fa0d94e8-fa3e1494", "verdict": "ok", "en": ["It is Emil's birthday.", "Emil has his birthday.", "Emil has a birthday."]}
+{"id": "r1:d02a7be8-d02f5abb", "verdict": "ok", "en": ["He reads the poem one more time.", "He reads the poem once more.", "He is reading the poem one more time."]}
+{"id": "r1:6cc4f8fd-6ccd0dec", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e0587afd-4e0f2ad07", "verdict": "ok", "en": ["Her face was serious."]}
+{"id": "r1:01d7914b6-01dd8047f", "verdict": "ok", "en": ["Now I am turning back.", "Now I turn back."]}
+{"id": "ct:2c527246-2cf2569b", "verdict": "ok", "en": ["Gudrun has two grown-up children who have moved away from home.", "Gudrun has two adult children who have moved out."]}
+{"id": "ct:f07457d9-f0f3bb33", "verdict": "ok", "en": ["What was that sound?", "What kind of sound was that?", "What sound was that?"]}
+{"id": "ct:f0e687ac-f05c2f5b", "verdict": "ok", "en": ["He sits and writes every day between nine and three.", "He sits writing every day between nine and three."]}
+{"id": "ct:a40146d-a4a4547", "verdict": "ok", "en": ["I must understand the difference between different languages.", "I have to understand the difference between different languages."]}
+{"id": "r1:8d9dc5f28-8d90fe87f", "verdict": "ok", "en": ["I decide right away.", "I make up my mind right away.", "I decide immediately."]}
+{"id": "r1:c4dab193e-c4dc8a51e", "verdict": "ok", "en": ["It does not work otherwise.", "Otherwise it does not work.", "It is not possible otherwise."]}
+{"id": "r1:0e9392154-0e9b51c0c", "verdict": "reject", "reason": "colloquial spelling"}
+{"id": "8s:7b37b1f", "verdict": "ok", "en": ["In the evening there is a big party.", "There is a big party in the evening."]}
+{"id": "ct:a2fea3e-a23ec6b", "verdict": "ok", "en": ["Almost every day she writes in her diary.", "She writes in her diary almost every day.", "Almost every day she keeps a diary."]}
+{"id": "r1:49c3bfc2f-49ca277d7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0e37b7e-f00dd418", "verdict": "ok", "en": ["At twelve o'clock he takes a walk.", "At twelve o'clock he goes for a walk.", "He takes a walk at twelve o'clock."]}
+{"id": "r1:077665fdd-0778c5c53", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:2cf31f8e-2c360a74", "verdict": "ok", "en": ["The evening before the birthday it is hard to fall asleep.", "The evening before the birthday it is difficult to fall asleep.", "The night before the birthday it is hard to fall asleep."]}
+{"id": "ct:f0d9de8c-f0fbb59b", "verdict": "ok", "en": ["Every winter I go to Jämtland and ski.", "Every winter I go to Jämtland and go skiing."]}
+{"id": "8s:7eac9e2", "verdict": "ok", "en": ["Now her diary is available in Swedish.", "Now her diary exists in Swedish.", "Her diary is now available in Swedish."]}
+{"id": "r1:694874c4e-6946eb747", "verdict": "ok", "en": ["I was expecting you half an hour ago already.", "I expected you already half an hour ago.", "I was already expecting you half an hour ago."]}
+{"id": "8s:c4d0fcf", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:7491f94c8-74956b08a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cca16f5", "verdict": "ok", "en": ["It was a match without goals.", "It became a match without goals.", "It turned out to be a match with no goals."]}
+{"id": "r1:cb405b49f-cb45488b6", "verdict": "ok", "en": ["I will come back with him within half an hour.", "I am coming back with him within half an hour.", "I will be back with him within half an hour."]}
+{"id": "lb:328f0be94-32e7e7c04", "verdict": "ok", "en": ["The Black Sea lies between Europe and Asia.", "The Black Sea is between Europe and Asia."]}
+{"id": "r1:35317b0cc-35337b85c", "verdict": "ok", "en": ["It was quiet for a while between Bray and Aleke.", "It became quiet for a while between Bray and Aleke.", "It went quiet for a moment between Bray and Aleke."]}
+{"id": "8s:f388d83", "verdict": "ok", "en": ["He got the prize for his poems.", "He received the prize for his poems.", "He won the prize for his poems."]}
+{"id": "ct:1ab94ed3-1ac9f1b4", "verdict": "ok", "en": ["I am coming to the party.", "I will come to the party."]}
+{"id": "ct:2962855-29a13e8", "verdict": "ok", "en": ["What a party it was!", "What a party that was!"]}
+{"id": "lb:b19c36b75-b1b78a503", "verdict": "ok", "en": ["I am going to have a party on Saturday.", "I will have a party on Saturday.", "I am having a party on Saturday."]}
+{"id": "8s:f972421", "verdict": "ok", "en": ["Next year is her big goal."]}
+{"id": "r1:49cb06138-49ce42c75", "verdict": "ok", "en": ["I took out the diary as soon as I came home.", "I got the diary out as soon as I got home."]}
+{"id": "ct:2c53a867-2ca7a04b", "verdict": "ok", "en": ["My destination was Rome.", "My goal was Rome."]}
+{"id": "r1:56cf63fbe-56ccba8d4", "verdict": "reject", "reason": "punctuation error"}
+{"id": "8s:066feda", "verdict": "ok", "en": ["Spain scored after only a few minutes.", "Spain scored a goal after only a few minutes.", "Spain scored after just a few minutes."]}
+{"id": "ct:f0970590-f0748566", "verdict": "ok", "en": ["We are having a party.", "We have a party."]}
+{"id": "lb:3252fa7d2-325f404e2", "verdict": "ok", "en": ["His pupils are between six and eleven years old.", "His students are between six and eleven years old."]}
+{"id": "8s:06cad80", "verdict": "ok", "en": ["After only a few minutes Zlatan scored.", "After just a few minutes Zlatan scored a goal.", "Zlatan scored after only a few minutes."]}
+{"id": "r1:d02b8fcb-d02cf0af", "verdict": "reject", "reason": "punctuation error"}
+{"id": "lb:32c85daa9-3215aa97a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:130d750", "verdict": "ok", "en": ["They were there to ski.", "They were there to go skiing."]}
+{"id": "8s:13d8086", "verdict": "ok", "en": ["The Red Sea lies between Africa and the Middle East.", "The Red Sea is between Africa and the Middle East."]}
+{"id": "r1:01d36248c-01d380e65", "verdict": "ok", "en": ["There is no goal."]}
+{"id": "8s:1610193", "verdict": "ok", "en": ["They were between seven and nine years old."]}
+{"id": "lb:2a68db78-2a3ebdcb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e77869", "verdict": "ok", "en": ["Zlatan scored after just four minutes.", "Zlatan scored already after four minutes.", "Zlatan scored a goal after only four minutes."]}
+{"id": "8s:3e7c878", "verdict": "ok", "en": ["The Czech Republic scored four goals in six minutes.", "Czechia scored four goals in six minutes."]}
+{"id": "lb:b16efb855-b179ea43a", "verdict": "ok", "en": ["May I go to a party at Jonathan's on Saturday?", "Can I go to a party at Jonathan's on Saturday?"]}
+{"id": "8s:468f70e", "verdict": "ok", "en": ["In one minute Canada scored four goals.", "Canada scored four goals in one minute.", "In a minute Canada scored four goals."]}
+{"id": "ct:d0785c7-d0ab4f6", "verdict": "ok", "en": ["Sometimes they have a party too.", "Sometimes they also have a party."]}
+{"id": "lb:2a5578f3-2ab3c30d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47fb1d9", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:4cc4115", "verdict": "ok", "en": ["There was only one minute between them.", "There was only a minute between them."]}
+{"id": "ct:f0cc9d2b-f08ccadd", "verdict": "ok", "en": ["Stefan is having a party.", "Stefan has a party."]}
+{"id": "lb:32079f714-321d6da16", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7bc4356", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a7f93c6-1adccf31", "verdict": "ok", "en": ["Which party do you want to go to?"]}
+{"id": "lb:32c3a8b3c-329f7e95f", "verdict": "ok", "en": ["France lost its match against Russia by only one goal.", "France lost their match against Russia by just one goal.", "France lost its game against Russia by only one goal."]}
+{"id": "8s:7bff316", "verdict": "ok", "en": ["Kadiatou has big goals for her future."]}
+{"id": "ct:f0212cc2-f060d002", "verdict": "ok", "en": ["I do not want to go to the party."]}
+{"id": "8s:852566d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:f04bb2bd-f0c8e48a", "verdict": "ok", "en": ["Tonight he is going to have a party.", "Tonight he will have a party.", "This evening he is going to have a party."]}
+{"id": "8s:8563a56", "verdict": "ok", "en": ["They ski from Sälen to Mora.", "They are skiing from Sälen to Mora."]}
+{"id": "ct:fab0cf9a-fa5a77cd", "verdict": "ok", "en": ["Sometimes they were at a party together.", "Sometimes they went to a party together."]}
+{"id": "8s:8858b9d", "verdict": "ok", "en": ["They were between nine and eleven years old."]}
+{"id": "ct:1aaa4e71-1a6c2731", "verdict": "ok", "en": ["What is the bridge between Sweden and Denmark called?", "What is the name of the bridge between Sweden and Denmark?"]}

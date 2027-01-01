@@ -199,3 +199,128 @@
 {"id": "lb:8ae0ff201-8a35d3086", "verdict": "reject", "reason": "needs context: unclear 'den andra'"}
 {"id": "8s:060458f", "verdict": "reject", "reason": "needs context: 'det andra barnet' refers to an unseen first child"}
 {"id": "8s:060d8b1", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:2c1e2af2-2c7d20ef", "verdict": "ok", "en": ["What is the film about?", "What is the movie about?"]}
+{"id": "r1:4e00f00d3-4e0e882aa", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d0ead97-d01753e", "verdict": "ok", "en": ["Do all Swedes speak English?"]}
+{"id": "ct:4cb36113-4cad1d2d", "verdict": "ok", "en": ["How well you dance!"]}
+{"id": "r1:7e4c7b0ed-7e488a310", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:a26958d-a20d1e7", "verdict": "ok", "en": ["Can you play the guitar?", "Can you play guitar?"]}
+{"id": "r1:61ff1ae25-61f9aa7f5", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:2a21413b-2af8ba10", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1acdbaab-1af2f651", "verdict": "ok", "en": ["He studies economics.", "He is studying economics."]}
+{"id": "ct:9dce5e94-9dc7f263", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:2df179ca5-2df61f599", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e0fd177c-4e0a2dd00", "verdict": "ok", "en": ["The picture disappears.", "The picture is disappearing.", "The image disappears."]}
+{"id": "ct:d061407-d0c2269", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d27ae5abd-d2730fb52", "verdict": "ok", "en": ["He walks out of the shop and drives home.", "He goes out of the store and drives home."]}
+{"id": "r1:4e077202b-4e059a265", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:01de55b3c-01d3b03f2", "verdict": "ok", "en": ["The whole town is talking about it.", "The whole town talks about it."]}
+{"id": "ct:fac248f2-fad769bc", "verdict": "ok", "en": ["I talk to Swedes.", "I am talking to Swedes.", "I talk with Swedes."]}
+{"id": "r1:70749a32f-70719db2c", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a290550-a27b286", "verdict": "ok", "en": ["She does not play the guitar.", "She does not play guitar.", "She is not playing the guitar."]}
+{"id": "r1:ebc1a8851-ebc99494f", "verdict": "ok", "en": ["We will have a nice trip.", "We are going to have a nice trip."]}
+{"id": "ct:9d586fdc-9d360b34", "verdict": "ok", "en": ["He tries to start the car.", "He is trying to start the car."]}
+{"id": "r1:a59285fa8-a59fd744c", "verdict": "ok", "en": ["Time is so short.", "The time is so short."]}
+{"id": "r1:ebcf9cdda-ebc405aea", "verdict": "ok", "en": ["The economy plays a big role.", "The economy plays a large part."]}
+{"id": "ct:1a97c20f-1ac0dc4b", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "r1:56ccbf51e-56c5eb574", "verdict": "ok", "en": ["Of course Mom is right.", "Naturally, Mum is right."]}
+{"id": "ct:4cad9e71-4c9e0095", "verdict": "ok", "en": ["A car starts and disappears."]}
+{"id": "ct:2959a33-290cb6d", "verdict": "reject", "reason": "exercise material: discussion question"}
+{"id": "ct:1ac1bbdf-1a36c1bb", "verdict": "ok", "en": ["Annette wonders when the course starts.", "Annette wonders when the course begins."]}
+{"id": "ct:2c2e380e-2c00fac8", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:4e00d380c-4e0b95eb5", "verdict": "ok", "en": ["It is a break.", "There is a break.", "It is intermission."]}
+{"id": "ct:9df0afff-9d7eff52", "verdict": "ok", "en": ["What is a Swede?"]}
+{"id": "ct:a2d9a8a-a2aa710", "verdict": "ok", "en": ["How old is the city?", "How old is the town?"]}
+{"id": "ct:fad6ed97-fafde0a6", "verdict": "ok", "en": ["Many Swedes are called Ek.", "Many Swedes are named Ek."]}
+{"id": "ct:1a3b25e9-1a548e08", "verdict": "ok", "en": ["He likes to dance.", "He likes dancing."]}
+{"id": "ct:a208e98-a27d77e", "verdict": "ok", "en": ["They are playing music now.", "They play music now."]}
+{"id": "ct:a202836-a20d83e", "verdict": "ok", "en": ["When do you speak English?"]}
+{"id": "ct:a2ad307-a223d5a", "verdict": "ok", "en": ["Emil has a guitar."]}
+{"id": "lb:3239530fc-32c437a9d", "verdict": "ok", "en": ["Maybe the trip can take place in just a few days.", "Perhaps the trip can happen already in a few days."]}
+{"id": "ct:a22d304-a290593", "verdict": "ok", "en": ["Emil does not want to play cards."]}
+{"id": "r1:8d983b1d1-8d9ec7871", "verdict": "ok", "en": ["I have to let go.", "I must let go."]}
+{"id": "ct:a20a090-a295cc9", "verdict": "ok", "en": ["Does Linda study economics?", "Is Linda studying economics?"]}
+{"id": "r1:7c30ef83-7c3b7fa3", "verdict": "ok", "en": ["Then I look around.", "Then I look around me."]}
+{"id": "r1:7c3256ca-7c3672dd", "verdict": "ok", "en": ["He understands nothing, of course.", "Of course he understands nothing.", "Naturally, he does not understand anything."]}
+{"id": "r1:a5929339e-a59d1b3fe", "verdict": "ok", "en": ["Is that why you disappear?", "Is that why you are disappearing?"]}
+{"id": "ct:d008243-d06294e", "verdict": "ok", "en": ["I am not coming to the course.", "I do not come to the course."]}
+{"id": "ct:f089cc88-f0d40257", "verdict": "ok", "en": ["Sometimes he wins."]}
+{"id": "ct:4cd19ba8-4ca33d30", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:d2751b13b-d27c82902", "verdict": "ok", "en": ["There will be a short break.", "It will be a short break."]}
+{"id": "r1:dd07da794-dd0836304", "verdict": "reject", "reason": "colloquial, not to imitate"}
+{"id": "ct:a299dbc-a2e610b", "verdict": "ok", "en": ["He is not Swedish.", "He is not a Swede."]}
+{"id": "lb:2aa3d475-2a7d8260", "verdict": "ok", "en": ["There are lots of books here.", "There are loads of books here."]}
+{"id": "r1:4fe144cf4-4fefd1502", "verdict": "ok", "en": ["Södertälje is a small town.", "Södertälje is a small city."]}
+{"id": "r1:de007db88-de05d3d1f", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f009ca61-f0a59eeb", "verdict": "ok", "en": ["I cannot find the picture!", "I do not find the picture!"]}
+{"id": "ct:a293bf2-a2398a2", "verdict": "ok", "en": ["At home they speak English.", "They speak English at home."]}
+{"id": "ct:a22233b-a298173", "verdict": "ok", "en": ["She plays the guitar.", "She plays guitar.", "She is playing the guitar."]}
+{"id": "lb:2a16521d-2a7f5ab8", "verdict": "ok", "en": ["Now she is ready for the trip to Grandma and Grandpa.", "Now she is ready for the trip to her grandmother and grandfather."]}
+{"id": "r1:7e4bc3160-7e43575f5", "verdict": "ok", "en": ["The taxi driver starts the car.", "The taxi driver is starting the car."]}
+{"id": "r1:ebcfc0f48-ebce15046", "verdict": "ok", "en": ["Kaija does not want to let me go.", "Kaija does not want to let go of me."]}
+{"id": "ct:a2c171d-a20f441", "verdict": "ok", "en": ["Does she study economics?", "Is she studying economics?"]}
+{"id": "ct:f08d6bca-f096c645", "verdict": "reject", "reason": "song text with repetition, not a sentence to learn from"}
+{"id": "r1:7e4680ef6-7e47e3ed1", "verdict": "ok", "en": ["She tells him.", "She is telling him."]}
+{"id": "r1:d279f387a-d27e7266f", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a40fd62-a4e5e7f", "verdict": "ok", "en": ["Maybe it will disappear completely one day.", "Perhaps it will disappear entirely one day."]}
+{"id": "ct:29932dd-29b929a", "verdict": "ok", "en": ["What is culture to you?", "What is culture for you?"]}
+{"id": "ct:d04f0c1-d011b38", "verdict": "ok", "en": ["How do you get to the course?", "How do you come to the course?"]}
+{"id": "r1:4e0af452d-4e040e9f9", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d2766e5d5-d27b05814", "verdict": "ok", "en": ["There will be a long break.", "It will be a long break."]}
+{"id": "r1:077ecd6e3-077cbdac4", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:a2f3fea-a2bcc8f", "verdict": "ok", "en": ["We speak Swedish at home."]}
+{"id": "r1:4b7c4da73-4b74b0c55", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:8d9a17cc1-8d9e51e83", "verdict": "ok", "en": ["Elisabeth is from a city.", "Elisabeth is from a town."]}
+{"id": "ct:2cc6722f-2cc87495", "verdict": "ok", "en": ["What do they say about Swedes?", "What are they saying about Swedes?"]}
+{"id": "ct:4c8eb366-4cde35a0", "verdict": "ok", "en": ["I like to dance.", "I like dancing."]}
+{"id": "ct:f026b4cd-f07dbc71", "verdict": "ok", "en": ["I like music!"]}
+{"id": "r1:61fb61d6c-61f14f0e4", "verdict": "ok", "en": ["I have some pictures here.", "I have a few pictures here."]}
+{"id": "ct:a424535-a4f832a", "verdict": "ok", "en": ["Anna does not know English.", "Anna cannot speak English."]}
+{"id": "r1:acb01902c-acb05cf15", "verdict": "ok", "en": ["It must be rain.", "That must be rain."]}
+{"id": "ct:a2798af-a2eff32", "verdict": "ok", "en": ["Does Bosse play the guitar?", "Does Bosse play guitar?"]}
+{"id": "ct:d090388-d063ef7", "verdict": "ok", "en": ["How long does the trip take?", "How long does the journey take?"]}
+{"id": "r1:d2721a92c-d27574579", "verdict": "ok", "en": ["The car does not start.", "The car will not start."]}
+{"id": "r1:a59a17fac-a59f6c5e4", "verdict": "ok", "en": ["He plays cards.", "He is playing cards."]}
+{"id": "8s:3eb44d9", "verdict": "ok", "en": ["The country has big problems with the economy.", "The country has major problems with the economy."]}
+{"id": "r1:dd0e51f9e-dd025effd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a59e35cf5-a597e8993", "verdict": "ok", "en": ["He has to disappear alone sometimes.", "He must disappear alone sometimes."]}
+{"id": "ct:f0b7cf0b-f01e17bc", "verdict": "reject", "reason": "awkward Swedish, not to imitate"}
+{"id": "r1:a59d81936-a59eeda8b", "verdict": "ok", "en": ["Do I want to win?"]}
+{"id": "r1:d02b5746-d0249a07", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5d9f8053b-5d9b37e70", "verdict": "ok", "en": ["You need a break sometime.", "One needs a break at some point."]}
+{"id": "r1:b9d0b8aa9-b9df63761", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:100b37c2-10fdeacd", "verdict": "ok", "en": ["People come from all over the country.", "People are coming from the whole country."]}
+{"id": "lb:8a48a7634-8a41d0ea4", "verdict": "ok", "en": ["They have offices all over Sweden.", "They have offices across all of Sweden."]}
+{"id": "lb:2a521e8c-2a0da1db", "verdict": "ok", "en": ["Everyone knows who I am, the whole school.", "Everybody knows who I am, the whole school."]}
+{"id": "lb:8afe7c39a-8a08a562a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:70741c770-7076fc216", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d02909e0-d027b20c", "verdict": "ok", "en": ["She is off from school the whole day.", "All day she is free from school."]}
+{"id": "r1:4b7077fcb-4b7954b2e", "verdict": "ok", "en": ["I give her a book from the whole family.", "I am giving her a book from the whole family."]}
+{"id": "ct:d0d1383-d0fafaa", "verdict": "ok", "en": ["Daniel does not read the boring book.", "Daniel is not reading the boring book."]}
+{"id": "ct:d05a920-d0ca6da", "verdict": "ok", "en": ["Daniel and Jonas only look at Gamla Stan.", "Daniel and Jonas are only looking at Gamla Stan.", "Daniel and Jonas only look at the Old Town."]}
+{"id": "r1:8d934b164-8d9e3763c", "verdict": "ok", "en": ["The whole trip to Grandma's I think about Asta Berggren.", "The whole trip to Grandma I am thinking about Asta Berggren."]}
+{"id": "r1:353f43dca-353a15275", "verdict": "ok", "en": ["I like old Hjalmar."]}
+{"id": "r1:353f7218b-3531914d8", "verdict": "ok", "en": ["That is the whole thing.", "It is the whole thing."]}
+{"id": "8s:46f9034", "verdict": "ok", "en": ["In second place comes Sweden.", "Sweden comes in second place."]}
+{"id": "r1:8d94a44f0-8d9cb646a", "verdict": "ok", "en": ["They know it themselves.", "They know that themselves."]}
+{"id": "8s:722ad71", "verdict": "ok", "en": ["Sweden comes in second place.", "Sweden is in second place."]}
+{"id": "r1:149ca0139-1493ea335", "verdict": "ok", "en": ["What we need is rain."]}
+{"id": "r1:4b7400468-4b7ad9625", "verdict": "ok", "en": ["Will there be rain?", "Is it going to rain?"]}
+{"id": "lb:b19680a55-b1368ff7d", "verdict": "ok", "en": ["Maybe there will be rain again.", "It might rain again."]}
+{"id": "r1:4b7e97e53-4b7f85f99", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:f05345b5-f07e9c41", "verdict": "ok", "en": ["Do you like music?"]}
+{"id": "ct:f0635922-f0f54883", "verdict": "ok", "en": ["She needs a book."]}
+{"id": "r1:69419fda4-694c99fce", "verdict": "ok", "en": ["That means rain.", "It means rain."]}
+{"id": "ct:f0f5dbdc-f0cf58ae", "verdict": "ok", "en": ["What is the book about?"]}
+{"id": "r1:8d9594c48-8d95e4e71", "verdict": "reject", "reason": "obscure, misspelt proper name; needs context"}
+{"id": "lb:b175b0c42-b1764483b", "verdict": "reject", "reason": "colloquial spelling (nån); fragment"}
+{"id": "r1:8d9e68e51-8d98f8561", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:1a083f08-1a92dae6", "verdict": "ok", "en": ["There are many different films.", "There are many different movies."]}
+{"id": "r1:ac57c275-ac59ae3e", "verdict": "ok", "en": ["About the book I know nothing.", "I know nothing about the book."]}
+{"id": "ct:1a0f0caa-1a928452", "verdict": "ok", "en": ["The city is big.", "The town is big.", "The city is large."]}
+{"id": "r1:d0270791-d02bfd29", "verdict": "ok", "en": ["Finally the film begins.", "At last the movie starts."]}
+{"id": "lb:b1dd5ee39-b1b1325b1", "verdict": "ok", "en": ["Shall I drive you into town?", "Should I drive you into town?"]}
+{"id": "ct:1a74ca09-1a3edd1e", "verdict": "ok", "en": ["The film starts now.", "The movie is starting now.", "The film begins now."]}
+{"id": "r1:d0285ff7-d023213b", "verdict": "ok", "en": ["Grandpa looks up from the book.", "Grandfather looks up from the book."]}
+{"id": "lb:10e3ddb6-10a9655f", "verdict": "ok", "en": ["We are on our way back towards town again.", "We are on the way back toward town again."]}
+{"id": "ct:1a9b3aaf-1ab1b4be", "verdict": "ok", "en": ["I want to see a film.", "I want to watch a movie."]}

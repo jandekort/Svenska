@@ -198,3 +198,129 @@
 {"id": "8s:7e79171", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:2a358c7e-2aa9d39d", "verdict": "ok", "en": ["I am strong."]}
 {"id": "lb:2a8b0ba2-2ad35387", "verdict": "ok", "en": ["It is getting cold outside.", "It is becoming cold outside."]}
+{"id": "ct:a4c0c33-a449f9e", "verdict": "ok", "en": ["They have found the blue skirt."]}
+{"id": "r1:acb1870bf-acbc7d867", "verdict": "reject", "reason": "needs context: abbreviated name E."}
+{"id": "r1:d270a5e7c-d27c950cc", "verdict": "ok", "en": ["Bill carries the record away to the checkout.", "Bill is carrying the record away to the checkout.", "Bill carries the record away to the cash register."]}
+{"id": "r1:2df6a4c03-2df178682", "verdict": "ok", "en": ["That was typical of Ethel.", "It was typical of Ethel."]}
+{"id": "ct:2c44a72e-2cb38f12", "verdict": "ok", "en": ["Matt does not live together with his partner.", "Matt does not live with his partner."]}
+{"id": "ct:2cdf182d-2c32725f", "verdict": "ok", "en": ["Before, I went to the gym.", "I used to go to the gym.", "Previously I went to the gym."]}
+{"id": "r1:acbe7dc24-acb1df37c", "verdict": "ok", "en": ["We all have the same face, the same eyes.", "All of us have the same face, the same eyes."]}
+{"id": "ct:f0b9d6ac-f0086386", "verdict": "ok", "en": ["The students stay up all night.", "The pupils stay up all night.", "The students are staying up all night."]}
+{"id": "8s:060aab8", "verdict": "reject", "reason": "needs context: unclear 'bilden'"}
+{"id": "8s:bee4191", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "ct:f044a2a8-f024a198", "verdict": "ok", "en": ["There are lots of animals that are up at night.", "There are lots of animals that are awake at night."]}
+{"id": "ct:f0e4c122-f0ab44aa", "verdict": "reject", "reason": "exercise material: question about unseen expressions"}
+{"id": "ct:4c2b0fdf-4c32cd5b", "verdict": "ok", "en": ["Midsummer is the big holiday of the summer.", "Midsummer is the summer's big holiday."]}
+{"id": "8s:1654db8", "verdict": "reject", "reason": "needs context: unclear 'guldet'"}
+{"id": "ct:a200ddf-a2b89c1", "verdict": "ok", "en": ["What is the weather like?", "What kind of weather is it?"]}
+{"id": "r1:4fe9a4647-4fe499d9d", "verdict": "ok", "en": ["Her skirt was white and short."]}
+{"id": "ct:f06e7563-f0849a40", "verdict": "ok", "en": ["She opens the handbag.", "She is opening the handbag."]}
+{"id": "8s:f95d9a0", "verdict": "ok", "en": ["His record also got a prize.", "His record also received a prize.", "His record also got an award."]}
+{"id": "r1:a09026f52-a09b313f0", "verdict": "ok", "en": ["He had rowed for Harvard."]}
+{"id": "ct:d01f348-d0d10d3", "verdict": "ok", "en": ["Is it typically Swedish?", "Is that typically Swedish?"]}
+{"id": "ct:2cc54790-2c5dec4a", "verdict": "ok", "en": ["His partner visits him quite often.", "His partner visits him fairly often."]}
+{"id": "ct:f0142729-f0b3188c", "verdict": "ok", "en": ["How long are we going to keep nuclear power?", "How long shall we keep nuclear power?", "How long should we keep nuclear power?"]}
+{"id": "ct:3207743-32cdad9", "verdict": "ok", "en": ["It is far too dangerous.", "It is much too dangerous.", "That is far too dangerous."]}
+{"id": "r1:d023bbfe-d0294284", "verdict": "ok", "en": ["I love you all, you know.", "I love all of you, you know.", "I do love you all."]}
+{"id": "lb:3229c3065-32ff2a8df", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "r1:61ff71e9f-61f6022ca", "verdict": "reject", "reason": "needs context: unclear 'kassan'"}
+{"id": "ct:2cdbff03-2cfb3016", "verdict": "reject", "reason": "needs context: question about an unseen expression"}
+{"id": "8s:db05d35", "verdict": "ok", "en": ["Many celebrated Midsummer near the sea or a lake.", "Many people celebrated Midsummer near the sea or a lake."]}
+{"id": "r1:b9d9caf52-b9db717a1", "verdict": "ok", "en": ["I fished them out of the handbag.", "I fished them up out of the handbag."]}
+{"id": "r1:70610cfde-706719a37", "verdict": "ok", "en": ["Gericke took a cigarette from a box on the table.", "Gericke took a cigarette out of a box on the table."]}
+{"id": "8s:0abcb49", "verdict": "ok", "en": ["Abba gets the prize for their record Voyage.", "Abba receives the prize for their record Voyage.", "Abba gets the award for their record Voyage."]}
+{"id": "ct:f08cfe7c-f0fbbcbe", "verdict": "ok", "en": ["Today I have been good.", "I have been good today."]}
+{"id": "lb:3212ea346-32453ecdb", "verdict": "reject", "reason": "needs context: political proposal, unclear 'dagarna'"}
+{"id": "ct:d0770f6-d0b7a59", "verdict": "ok", "en": ["That is typical of you!", "It is typical of you!"]}
+{"id": "ct:2c71e090-2c610d96", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "ct:29c479a-298ec0b", "verdict": "ok", "en": ["The big guys had to go to the principal.", "The big boys had to go to the principal.", "The big guys had to go to the headmaster."]}
+{"id": "ct:2ccbbf9e-2c94c9b2", "verdict": "ok", "en": ["It is so expensive to go to the gym."]}
+{"id": "ct:f0bf6ea0-f0f293ad", "verdict": "ok", "en": ["They have picked a lot of berries.", "They have picked many berries."]}
+{"id": "r1:49c9cb2e4-49cc026b6", "verdict": "ok", "en": ["In the end they all went away.", "In the end everyone left.", "Finally they all left."]}
+{"id": "r1:56ce3f1ee-56c12c49c", "verdict": "ok", "en": ["The sun is already up."]}
+{"id": "ct:a21b4ff-a25a018", "verdict": "ok", "en": ["There is a long queue for the checkout.", "There is a long line for the checkout.", "There is a long queue to the cash register."]}
+{"id": "ct:f049270c-f0abd1db", "verdict": "ok", "en": ["What do we get from the animals?"]}
+{"id": "ct:9df9eab5-9db03c2e", "verdict": "reject", "reason": "exercise material: sentence about words"}
+{"id": "r1:7490b9c11-749798a43", "verdict": "ok", "en": ["We are going to celebrate Christmas there.", "There we will celebrate Christmas."]}
+{"id": "ct:9d8390c5-9d655dab", "verdict": "ok", "en": ["The weather is not good."]}
+{"id": "8s:854efa4", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b129b7360-b1e6ee2e8", "verdict": "ok", "en": ["She put on a record."]}
+{"id": "ct:2c71082f-2ce6d43e", "verdict": "ok", "en": ["How good you are!", "How clever you are!"]}
+{"id": "lb:329da52a6-329d79d46", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:2c7d26df-2cda2be1", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "ct:a281807-a2b08d2", "verdict": "reject", "reason": "Swedish error: spelling 'gymet' for 'gymmet'"}
+{"id": "ct:f04b0bd4-f0fb46ea", "verdict": "ok", "en": ["They are planning to pick berries.", "They intend to pick berries.", "They plan to pick berries."]}
+{"id": "8s:8566405", "verdict": "reject", "reason": "needs context: unclear 'saken'"}
+{"id": "r1:0e9aa79de-0e978a1a6", "verdict": "ok", "en": ["I fetched a towel up in my room.", "I got a towel up in my room."]}
+{"id": "r1:4e01d0cb6-4e0aa3fc2", "verdict": "ok", "en": ["The neighbours gather.", "The neighbours are gathering."]}
+{"id": "8s:be40dcf", "verdict": "reject", "reason": "specific news event, violent"}
+{"id": "r1:d27109ac3-d27910742", "verdict": "ok", "en": ["Charles almost runs to the checkout, where he has to wait a long time.", "Charles almost runs to the cash register, where he has to wait for a long time."]}
+{"id": "ct:4c158f97-4c93e1ad", "verdict": "reject", "reason": "exercise material: question about unseen expressions"}
+{"id": "r1:7c373e9e-7c3afb44", "verdict": "ok", "en": ["I think we should celebrate.", "I think that we should celebrate."]}
+{"id": "r1:457aad34-457b0cae", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:ed6213f8f-ed641a405", "verdict": "ok", "en": ["She dropped Susan's handbag."]}
+{"id": "r1:0f9f77433-0f996c5e6", "verdict": "ok", "en": ["Good boy, he writes neatly.", "Clever boy, he writes neatly."]}
+{"id": "ct:1a4d6954-1a7350f4", "verdict": "ok", "en": ["What do you do if you want to meet a partner?", "What does one do if one wants to meet a partner?"]}
+{"id": "lb:2a237fd9-2ada7874", "verdict": "ok", "en": ["Afterwards Johan and Chabril have to go to the principal.", "Afterwards Johan and Chabril have to go to the headmaster."]}
+{"id": "ct:f01556be-f064d10a", "verdict": "ok", "en": ["Are there plenty of berries here, do you think?", "Are there a lot of berries here, do you think?"]}
+{"id": "r1:ed60c0a4b-ed6a95ca2", "verdict": "ok", "en": ["His condition is serious."]}
+{"id": "ct:4ce3a8fb-4c2f45a0", "verdict": "ok", "en": ["It is nothing dangerous.", "It is not anything dangerous."]}
+{"id": "r1:749498d51-7491b5fb9", "verdict": "reject", "reason": "needs context: unclear 'allihop'"}
+{"id": "r1:22caac5c4-22ca2c95a", "verdict": "reject", "reason": "needs context: unclear 'henne'"}
+{"id": "8s:cc4a2d8", "verdict": "ok", "en": ["More and more shops have checkouts without staff.", "More and more stores have checkouts without staff."]}
+{"id": "ct:4c1e47a9-4c1ea6f9", "verdict": "ok", "en": ["How do the animals get through the winter?", "How do the animals manage the winter?", "How do the animals survive the winter?"]}
+{"id": "lb:b11c9a6b3-b17dd91f6", "verdict": "ok", "en": ["Grandma sees Mirran's expression and understands.", "Grandmother sees Mirran's expression and understands."]}
+{"id": "r1:139c71839-139f35d98", "verdict": "ok", "en": ["The weather is still very beautiful.", "The weather is still very lovely."]}
+{"id": "r1:7c3661aa-7c3aa75c", "verdict": "reject", "reason": "Swedish error: question without question mark"}
+{"id": "lb:b1e75925f-b1e7aa54e", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:69457a4d6-694b622df", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8e8845237-8e806cfcd", "verdict": "reject", "reason": "colloquial spelling: sånt"}
+{"id": "lb:32a631c8f-3237a60d6", "verdict": "ok", "en": ["When they come here, they apply for permission to stay.", "When they come here they apply for a permit to stay."]}
+{"id": "8s:47cdb0b", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:3e1f56f", "verdict": "reject", "reason": "grammar: supine without har"}
+{"id": "r1:00e78cdd-00e0235c", "verdict": "ok", "en": ["All kinds of people come here.", "All sorts of people come here."]}
+{"id": "r1:0e9308feb-0e9eef1e6", "verdict": "ok", "en": ["I will bring her here.", "I am going to bring her here."]}
+{"id": "r1:353322642-353dbd17f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:0ac78f7", "verdict": "ok", "en": ["There people can celebrate different things almost every day.", "People can celebrate different things there almost every day."]}
+{"id": "r1:00e94340-00e400b1", "verdict": "ok", "en": ["What are they doing up there now again?", "What are they doing up there again now?"]}
+{"id": "r1:4fe840186-4fe0f3abf", "verdict": "ok", "en": ["Yes, that is probably not so dangerous.", "Yes, that is probably not so bad."]}
+{"id": "r1:a09bf05fd-a095d8013", "verdict": "ok", "en": ["That King Kong must be pretty dangerous.", "That King Kong must be quite dangerous."]}
+{"id": "r1:7c3824f7-7c3ab252", "verdict": "reject", "reason": "colloquial spelling: dom; fragment"}
+{"id": "r1:5e3c716a3-5e3e0a3bc", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e93cd624-0e91fe420", "verdict": "ok", "en": ["It was past twelve when we got there.", "It was after twelve when we got there.", "It was past twelve when we arrived there."]}
+{"id": "8s:3e5d385", "verdict": "ok", "en": ["I am going there to win gold.", "I go there to win gold."]}
+{"id": "r1:01dfcba55-01dedf419", "verdict": "reject", "reason": "needs context: unclear 'dit'"}
+{"id": "r1:0f96ff85d-0f9556592", "verdict": "ok", "en": ["I do not want to go there!"]}
+{"id": "8s:06629c0", "verdict": "reject", "reason": "needs context: unclear 'priset' and 'dit'"}
+{"id": "8s:13cae6d", "verdict": "ok", "en": ["Many people go there and take pictures of the flowers.", "Many people travel there and take pictures of the flowers."]}
+{"id": "r1:ed6a2be1c-ed6ade3e1", "verdict": "ok", "en": ["She has left her handbag behind."]}
+{"id": "r1:4e00268d8-4e07214aa", "verdict": "ok", "en": ["She takes the small handbag and leaves the table.", "She takes the little handbag and leaves the table."]}
+{"id": "r1:b9dc176bd-b9dae7f14", "verdict": "ok", "en": ["I was up all night, you remember that, don't you?", "I was up the whole night, you remember that, don't you?"]}
+{"id": "8s:7ebb51d", "verdict": "ok", "en": ["He thought that it was a toy.", "He thought it was a toy."]}
+{"id": "8s:96674ee", "verdict": "ok", "en": ["All the pictures show animals that do things.", "All the pictures show animals doing things."]}
+{"id": "8s:0a05766", "verdict": "ok", "en": ["The sun is up both during the day and the night.", "The sun is up both in the daytime and at night."]}
+{"id": "8s:85e7492", "verdict": "ok", "en": ["The animals can do things that humans cannot manage.", "The animals can do things that people cannot manage."]}
+{"id": "8s:dbf098b", "verdict": "ok", "en": ["The journey across the sea to the Canary Islands is very dangerous.", "The trip across the sea to the Canary Islands is very dangerous."]}
+{"id": "8s:06e7b3f", "verdict": "ok", "en": ["Red colour shows that the weather can become very dangerous.", "Red color shows that the weather can get very dangerous."]}
+{"id": "8s:4ca18a8", "verdict": "reject", "reason": "Swedish error: 'EUs' for 'EU:s'"}
+{"id": "8s:7b281dc", "verdict": "ok", "en": ["They do not eat or drink when the sun is up.", "They do not eat and drink when the sun is up."]}
+{"id": "8s:7e5871e", "verdict": "ok", "en": ["Those who celebrate often give their mother a flower.", "Those who celebrate often give their mum a flower."]}
+{"id": "8s:96059f5", "verdict": "reject", "reason": "needs context: unclear 'hon' and 'också'"}
+{"id": "8s:f9e436c", "verdict": "ok", "en": ["We are afraid of things that look dangerous.", "We are scared of things that look dangerous."]}
+{"id": "8s:03a4287", "verdict": "ok", "en": ["A person had found a thing that looked dangerous.", "A person had found something that looked dangerous."]}
+{"id": "8s:16345a2", "verdict": "reject", "reason": "needs context: unclear 'så'"}
+{"id": "8s:7ece473", "verdict": "reject", "reason": "needs context: unclear 'ledarna' and 'dagen'"}
+{"id": "8s:967260e", "verdict": "ok", "en": ["It should not be possible to bring dangerous things in.", "It should not be possible to take dangerous things inside."]}
+{"id": "8s:96e1b55", "verdict": "ok", "en": ["It can be pictures of important people, animals or houses.", "They can be pictures of important people, animals or houses."]}
+{"id": "8s:f9ed71b", "verdict": "ok", "en": ["They are not allowed to eat and drink when the sun is up.", "They may not eat and drink when the sun is up."]}
+{"id": "8s:0320fd9", "verdict": "ok", "en": ["The newspaper has checked the police officers' investigation."]}
+{"id": "ct:a27489e-a2552f9", "verdict": "ok", "en": ["She wants to be able to read the newspaper."]}
+{"id": "r1:01d038d64-01d97553c", "verdict": "ok", "en": ["He looked out towards the sea.", "He looked out toward the sea."]}
+{"id": "8s:032f2a4", "verdict": "ok", "en": ["Many politicians say the same thing.", "Many politicians are saying the same thing."]}
+{"id": "ct:a2b57a9-a230b00", "verdict": "ok", "en": ["Why do you have to write letters?", "Why must you write letters?"]}
+{"id": "r1:01d14aa91-01dfd76e3", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a2cbba6-a21358c", "verdict": "ok", "en": ["Dimitris gives the keys to Jonas.", "Dimitris is giving the keys to Jonas."]}
+{"id": "r1:01dbd9c48-01d4b85ee", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:037add9", "verdict": "ok", "en": ["We think differently about things.", "We have different opinions about things."]}
+{"id": "ct:a2dd287-a2b0c45", "verdict": "ok", "en": ["Bosse is going to buy a computer.", "Bosse will buy a computer."]}
+{"id": "r1:01dd8112d-01de334af", "verdict": "reject", "reason": "needs context"}

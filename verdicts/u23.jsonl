@@ -214,3 +214,148 @@
 {"id": "8s:7244609", "verdict": "reject", "reason": "specific news event, person or organisation"}
 {"id": "8s:724dee4", "verdict": "ok", "en": ["Many people stare at them.", "Many stare at them.", "Many people are staring at them."]}
 {"id": "8s:7b54a64", "verdict": "ok", "en": ["It can be hard.", "It can be tough.", "It can be difficult."]}
+{"id": "r1:8d9ef2886-8d9a04710", "verdict": "ok", "en": ["A chair also fit.", "There was also room for a chair."]}
+{"id": "r1:49c153cf5-49c829944", "verdict": "ok", "en": ["His glass was empty."]}
+{"id": "ct:2c420867-2c872aaa", "verdict": "ok", "en": ["The pen is on the table.", "The pen is lying on the table.", "The pen lies on the table."]}
+{"id": "r1:353572530-353ff56c9", "verdict": "ok", "en": ["The radio was on at full volume.", "The radio was on full blast.", "The radio was playing at full volume."]}
+{"id": "ct:a25601e-a2cd1b8", "verdict": "ok", "en": ["She is watching TV.", "She watches TV.", "She is watching television.", "She watches television."]}
+{"id": "ct:4c106ae1-4c8f2385", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:01d333411-01dfbda88", "verdict": "ok", "en": ["He pointed at the bag.", "He pointed to the bag."]}
+{"id": "ct:f034a6cf-f0743095", "verdict": "ok", "en": ["He has a dictionary."]}
+{"id": "lb:8acd5f0c9-8a20eb56a", "verdict": "ok", "en": ["We make maps of the municipality.", "We are making maps of the municipality."]}
+{"id": "8s:0325c7e", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:2a9ea363-2a2f16b0", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e0c80d0f-4e05d248d", "verdict": "ok", "en": ["He hears their voices through the door.", "He can hear their voices through the door."]}
+{"id": "ct:1a2ced14-1a884ee1", "verdict": "ok", "en": ["Can you tell the time in Swedish?", "Do you know how to tell the time in Swedish?"]}
+{"id": "8s:0387d77", "verdict": "ok", "en": ["The book is both exciting and fun.", "The book is both exciting and funny."]}
+{"id": "lb:b1f85e180-b13da0785", "verdict": "reject", "reason": "grammar: supine without har"}
+{"id": "ct:f06e5a7d-f0b68200", "verdict": "reject", "reason": "ambiguous without context (trean)"}
+{"id": "r1:dd0182f61-dd0b391a5", "verdict": "ok", "en": ["Irmeli's father shows me the house.", "Irmeli's father is showing me the house."]}
+{"id": "ct:2968042-29f3bc3", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a980bd0-1a597b76", "verdict": "ok", "en": ["Everyone has different ideas.", "Everybody has different ideas."]}
+{"id": "8s:134d939", "verdict": "ok", "en": ["The criticism is about several things."]}
+{"id": "8s:06d83ed", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:fa3c563f-fa7da761", "verdict": "ok", "en": ["The glass is on the table.", "The glass is standing on the table.", "The glass stands on the table."]}
+{"id": "r1:5d9df888f-5d9aec596", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:a22d24b-a23e80c", "verdict": "ok", "en": ["Where is my pen?"]}
+{"id": "r1:d27297131-d27dce67b", "verdict": "ok", "en": ["She has the radio on."]}
+{"id": "ct:f02edce6-f09b85b3", "verdict": "ok", "en": ["The TV is from Japan.", "The television is from Japan."]}
+{"id": "ct:fa0b8643-faadd337", "verdict": "ok", "en": ["Dad has washed them.", "Daddy has washed them."]}
+{"id": "r1:61f83d739-61fee94c9", "verdict": "ok", "en": ["Reine took the bag along.", "Reine brought the bag.", "Reine took the bag with him."]}
+{"id": "ct:f03af37c-f0acbf69", "verdict": "ok", "en": ["Does he have a dictionary?", "Does he have any dictionary?"]}
+{"id": "ct:f0ccf3d8-f04b5aeb", "verdict": "ok", "en": ["Jönköping is a municipality."]}
+{"id": "8s:7e579c8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:67294d1d9-672bc1219", "verdict": "reject", "reason": "ambiguous: klocka as bell"}
+{"id": "lb:322808436-32f392878", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:7e96e35", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06f15f0", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1aec2930-1a4a1de5", "verdict": "ok", "en": ["It feels a bit stupid.", "It feels a little stupid.", "It feels a bit silly."]}
+{"id": "lb:3280dc697-32e649ade", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:85070b9", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2cf4aef4-2c74287d", "verdict": "ok", "en": ["What do you think of the prime minister?", "What do you think about the prime minister?"]}
+{"id": "r1:01d8a1635-01d659122", "verdict": "reject", "reason": "idiom unclear without context"}
+{"id": "ct:fa5ce827-fabd6167", "verdict": "ok", "en": ["A small chair stands by the table.", "A small chair is standing by the table.", "A little chair stands by the table.", "There is a small chair by the table."]}
+{"id": "ct:d06db73-d03738e", "verdict": "ok", "en": ["It is a Swedish glass.", "That is a Swedish glass."]}
+{"id": "8s:13644b9", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:d274f4eab-d272d62a5", "verdict": "ok", "en": ["Charles turns on the radio.", "Charles is turning on the radio.", "Charles switches on the radio."]}
+{"id": "r1:ac58eb3f-ac5f7724", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:f0eb71ca-f0e9637d", "verdict": "ok", "en": ["Why do you never wash yourselves?", "Why do you never wash?"]}
+{"id": "r1:70638d772-706458975", "verdict": "ok", "en": ["Jago took her bag."]}
+{"id": "r1:22c87af9b-22c0f104a", "verdict": "ok", "en": ["He pointed with the knife."]}
+{"id": "8s:7b5d78a", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:4fe486e38-4fe05114d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2cb2c3eb-2c17b4c1", "verdict": "ok", "en": ["How are you going to win votes?", "How will you win votes?"]}
+{"id": "lb:32dcfc1d8-32a0cea8f", "verdict": "ok", "en": ["Stefan was only second.", "Stefan only came second."]}
+{"id": "8s:7eb7946", "verdict": "ok", "en": ["Now the book is available in easy Swedish.", "The book is now available in easy Swedish.", "Now the book exists in easy Swedish."]}
+{"id": "ct:4c82d600-4ccd4d9d", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "8s:be05516", "verdict": "ok", "en": ["Are you thinking about buying a car?", "Are you thinking of buying a car?", "Are you considering buying a car?"]}
+{"id": "lb:32ad03e2a-3241a002f", "verdict": "ok", "en": ["She came third.", "She finished third.", "She came in third."]}
+{"id": "r1:0e9c418ec-0e9907f26", "verdict": "reject", "reason": "dated language"}
+{"id": "ct:9d6569c1-9d54ac3a", "verdict": "ok", "en": ["Had she become too popular?"]}
+{"id": "8s:7bffda3", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:9697aac", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:2c26bfb3-2c84544d", "verdict": "ok", "en": ["Do you know what Sweden's prime minister is called?", "Do you know the name of Sweden's prime minister?", "Do you know what the prime minister of Sweden is called?"]}
+{"id": "ct:d054347-d05752a", "verdict": "ok", "en": ["Peter has a bed and four chairs."]}
+{"id": "ct:d0a8095-d02f8fc", "verdict": "ok", "en": ["The glass is Swedish."]}
+{"id": "lb:2a4b4023-2a303c83", "verdict": "ok", "en": ["She wants to own this book.", "This book she wants to own."]}
+{"id": "r1:706f306e9-706d12e30", "verdict": "ok", "en": ["He pointed with the pen."]}
+{"id": "r1:d277f6437-d27808fad", "verdict": "ok", "en": ["Charles turns off the radio.", "Charles is turning off the radio.", "Charles switches off the radio."]}
+{"id": "r1:07794769e-077b3b5cd", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:fa4fc173-faa497a6", "verdict": "ok", "en": ["She washes her.", "She is washing her."]}
+{"id": "ct:fa6aaf0b-fa9f1bd2", "verdict": "ok", "en": ["Maybe the bag is there.", "Perhaps the bag is there.", "The bag may be there."]}
+{"id": "ct:f0a51df9-f0adfb32", "verdict": "ok", "en": ["He has no dictionary.", "He does not have a dictionary."]}
+{"id": "8s:4cd2b45", "verdict": "ok", "en": ["He must go to the municipality's office and sign the paper.", "He has to go to the municipality's office and sign the paper."]}
+{"id": "lb:8ab007fa1-8a4d9bd63", "verdict": "ok", "en": ["All companies compete for customers.", "All companies are competing for customers."]}
+{"id": "8s:a4948d2", "verdict": "ok", "en": ["Suddenly a man came into the room."]}
+{"id": "lb:32eeac296-32233d081", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32dea48ec-32407d2bb", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:8560290", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03c79e9", "verdict": "ok", "en": ["Both cars and trains drive over the bridge.", "Both cars and trains go over the bridge.", "Both cars and trains cross the bridge."]}
+{"id": "r1:7c31d1a0-7c384d77", "verdict": "ok", "en": ["I am their father."]}
+{"id": "8s:7e81af2", "verdict": "ok", "en": ["It is a very popular programme on TV.", "It is a very popular program on TV.", "It is a very popular programme on television."]}
+{"id": "ct:fa1f8e00-fa93850c", "verdict": "ok", "en": ["It is actually a good idea.", "That is actually a good idea."]}
+{"id": "8s:f0965a8", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d3988e5d3-d3939148a", "verdict": "ok", "en": ["Dan pointed at a chair.", "Dan pointed to a chair."]}
+{"id": "ct:fadf0924-facf44c6", "verdict": "ok", "en": ["A glass is on the table.", "There is a glass on the table.", "A glass is standing on the table.", "A glass stands on the table."]}
+{"id": "r1:1398b6dd9-139680e94", "verdict": "ok", "en": ["Karin came in from the kitchen."]}
+{"id": "ct:2c21c957-2c290263", "verdict": "ok", "en": ["I put the pen on the table.", "I am putting the pen on the table.", "I lay the pen on the table."]}
+{"id": "ct:f0be9923-f0b07341", "verdict": "reject", "reason": "exercise material: speaker label"}
+{"id": "ct:faa24e28-fa3cc539", "verdict": "ok", "en": ["Ellen washes Klara.", "Ellen is washing Klara."]}
+{"id": "ct:f0b5e1f5-f0c6e9a5", "verdict": "ok", "en": ["I have no dictionary.", "I do not have a dictionary."]}
+{"id": "8s:7ed1bf5", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:8a30041a6-8a34fb4d4", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:32e114370-32d76124b", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:8597241", "verdict": "ok", "en": ["The book is not in easy Swedish."]}
+{"id": "r1:4e0d61f8d-4e0dbd8b2", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:b9d47e175-b9df2ec74", "verdict": "ok", "en": ["I have thought about the matter, Rob.", "I have been thinking about the matter, Rob.", "I have thought about it, Rob."]}
+{"id": "lb:326bf8351-3202e7027", "verdict": "ok", "en": ["France came second and Norway third.", "France came in second and Norway third."]}
+{"id": "r1:7e61b4bb5-7e6cda2b1", "verdict": "ok", "en": ["It was Rachel's father.", "That was Rachel's father."]}
+{"id": "ct:f0099103-f04f385e", "verdict": "ok", "en": ["It is popular to fish.", "Fishing is popular."]}
+{"id": "lb:3295f07c0-32fc51ed2", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:61fbf108b-61f50d397", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a5995295f-a597fdbd8", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:a597dddb7-a59926888", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7b2e4ef", "verdict": "ok", "en": ["The municipality says that it is not their fault.", "The municipality says it is not their fault."]}
+{"id": "8s:06a1703", "verdict": "ok", "en": ["When Martin Nilsson is not competing, he works as a teacher.", "When Martin Nilsson does not compete, he works as a teacher."]}
+{"id": "8s:06ca5b1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7bb7404", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0a117b2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f3a9e9b", "verdict": "ok", "en": ["The man said that he did not get any help from the municipality.", "The man said he got no help from the municipality.", "The man said that he did not receive any help from the municipality."]}
+{"id": "ct:f0488101-f0e937df", "verdict": "ok", "en": ["How often do you write letters?"]}
+{"id": "ct:a408fe7-a42dc58", "verdict": "ok", "en": ["Grandpa never buys things that he does not need.", "Grandfather never buys things that he does not need.", "Grandpa never buys things he does not need."]}
+{"id": "ct:f0985452-f0c0a6d1", "verdict": "ok", "en": ["She says that she does not have a phone.", "She says that she does not have a telephone.", "She says she has no phone."]}
+{"id": "8s:038f4e1", "verdict": "reject", "reason": "unsuitable: political"}
+{"id": "r1:7c39b878-7c33d96b", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:cc473ba", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:7b6e0b7", "verdict": "ok", "en": ["They are people who do not have a home.", "They are people who have no home."]}
+{"id": "8s:856d315", "verdict": "ok", "en": ["We think that they only do exciting things.", "We believe that they only do exciting things.", "We think they only do exciting things."]}
+{"id": "r1:14905b55e-149c5acad", "verdict": "ok", "en": ["I walk around and see things that do not exist.", "I go around and see things that do not exist.", "I walk around and see things that are not there."]}
+{"id": "r1:6ccc8951-6cccffc7", "verdict": "ok", "en": ["Karin looked at the clock, which was already past twelve.", "Karin looked at the clock, which already showed past twelve."]}
+{"id": "8s:bea0893", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7dc6ff59a-7dc7d2308", "verdict": "reject", "reason": "grammar: generic pronoun en"}
+{"id": "ct:f09b1861-f01ee9e2", "verdict": "ok", "en": ["How often do you cry?"]}
+{"id": "r1:6cc8c988-6ccc5aa9", "verdict": "ok", "en": ["Why do you always do things that you do not want to do?", "Why do you always do things you do not want to do?"]}
+{"id": "r1:7491bbe8b-749fe2f3f", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:a5978b65a-a59cca495", "verdict": "ok", "en": ["She does not say things that she does not mean anything by."]}
+{"id": "r1:fbc776048-fbcbf0ede", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13d93a6", "verdict": "ok", "en": ["The book is good for those who have never knitted.", "The book is good for people who have never knitted."]}
+{"id": "8s:16e871c", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:1a7466f3-1ad51db6", "verdict": "ok", "en": ["How often do you get angry?", "How often do you become angry?"]}
+{"id": "8s:be0ff09", "verdict": "ok", "en": ["Of course people complained that they did not get their letters.", "Naturally people complained that they did not get their letters.", "Of course people complained that they did not receive their letters."]}
+{"id": "8s:db8356a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:139b42708-1399ca321", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:f03d6a2b-f03badf5", "verdict": "ok", "en": ["How often do you drink coffee?"]}
+{"id": "ct:f0eea0e4-f0273528", "verdict": "ok", "en": ["How often do you do that?", "How often do you do it?"]}
+{"id": "r1:4e067a852-4e0c71de0", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:13050b1", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "lb:100bab48-10a4b915", "verdict": "ok", "en": ["Can we not just forget the ball?", "Can we not just forget about the ball?"]}
+{"id": "lb:109ad9a9-10f7b051", "verdict": "ok", "en": ["Maybe Manuel took the ball, maybe not.", "Perhaps Manuel took the ball, perhaps not."]}
+{"id": "r1:ec8e53ff4-ec8b8038a", "verdict": "ok", "en": ["He had the radio on."]}
+{"id": "8s:884f2a2", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "ct:f0bafe04-f08ddb06", "verdict": "ok", "en": ["Where is the pen?"]}
+{"id": "lb:10e79209-1075351d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:dba4190", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:fab254d3-faaae803", "verdict": "ok", "en": ["Do you have the bag with you?"]}
+{"id": "r1:61f96e7a2-61fe3f471", "verdict": "ok", "en": ["I take the bag.", "I am taking the bag.", "I will take the bag."]}
+{"id": "r1:6e511377a-6e50101af", "verdict": "ok", "en": ["This is the kitchen, of course.", "This is of course the kitchen."]}
+{"id": "ct:d0797cd-d0cfada", "verdict": "ok", "en": ["The Swedish glass is from Orrefors."]}

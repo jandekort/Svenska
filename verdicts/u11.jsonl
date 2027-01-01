@@ -212,3 +212,115 @@
 {"id": "8s:139bcd0", "verdict": "ok", "en": ["Many teams are good."]}
 {"id": "lb:b141481db-b1fe53a40", "verdict": "ok", "en": ["It takes almost two hours.", "It takes nearly two hours."]}
 {"id": "8s:13af8c4", "verdict": "ok", "en": ["He does not miss school.", "He does not miss the school."]}
+{"id": "r1:0e9904c55-0e9a33d9a", "verdict": "ok", "en": ["I work at the hospital here.", "I am working at the hospital here."]}
+{"id": "r1:0e9eb45e8-0e97d79b6", "verdict": "ok", "en": ["Do you have money?", "Have you got money?"]}
+{"id": "lb:32fcfd64d-328bb6dcf", "verdict": "reject", "reason": "unplaceable organisation (JKL)"}
+{"id": "r1:375482426-37597c6c5", "verdict": "reject", "reason": "colloquial spelling: säjer"}
+{"id": "ct:2924d8f-29c88af", "verdict": "ok", "en": ["What are the police doing?", "What do the police do?"]}
+{"id": "8s:96f29e7", "verdict": "ok", "en": ["They have three children.", "They have three kids."]}
+{"id": "ct:9d698971-9d5ec453", "verdict": "ok", "en": ["More men than women come from Great Britain.", "From Great Britain come more men than women."]}
+{"id": "ct:a21a748-a267641", "verdict": "ok", "en": ["Do you want to earn money?", "Do you want to make money?"]}
+{"id": "lb:32ab9d5ed-323181308", "verdict": "reject", "reason": "needs context: 'arbetet' unclear"}
+{"id": "ct:f026d1a4-f050187a", "verdict": "ok", "en": ["What kind of school does she study at?", "What kind of school is she studying at?"]}
+{"id": "ct:f081edf9-f01452f5", "verdict": "ok", "en": ["Peter has a boss."]}
+{"id": "ct:a25fb89-a2d5fb5", "verdict": "ok", "en": ["We have four children.", "We have four kids."]}
+{"id": "ct:f085151a-f0857dce", "verdict": "reject", "reason": "needs context: 'förresten' refers to an unseen text"}
+{"id": "ct:fa300ae8-fa9bad26", "verdict": "ok", "en": ["The woman already has six children.", "The woman already has six kids."]}
+{"id": "ct:2cdc3bc6-2c7dcf82", "verdict": "ok", "en": ["Cecilia and Göran have no children of their own.", "Cecilia and Göran do not have any children of their own."]}
+{"id": "ct:1af4abfb-1a87e640", "verdict": "ok", "en": ["I do not work.", "I am not working."]}
+{"id": "ct:1a6c5e15-1a2827f1", "verdict": "ok", "en": ["Renate does not work.", "Renate is not working."]}
+{"id": "ct:1a318093-1ad8cb37", "verdict": "ok", "en": ["Can we pay?"]}
+{"id": "ct:fa5bd92f-fa021205", "verdict": "ok", "en": ["The woman is tired."]}
+{"id": "r1:353cc66cf-353c0cf1c", "verdict": "ok", "en": ["The police are there."]}
+{"id": "8s:96dd2c3", "verdict": "ok", "en": ["She has several children.", "She has several kids."]}
+{"id": "lb:107b84b5-10f808ce", "verdict": "reject", "reason": "answer to an unseen question"}
+{"id": "r1:3755d8d53-375f75f62", "verdict": "ok", "en": ["He is like all other dads, Edit.", "He is like all other fathers, Edit."]}
+{"id": "ct:a4ed630-a45f5a3", "verdict": "ok", "en": ["What do you study?", "What are you studying?"]}
+{"id": "r1:4e095dc32-4e093894f", "verdict": "ok", "en": ["Others do the work.", "Others are doing the work."]}
+{"id": "ct:fa765323-fac0740f", "verdict": "ok", "en": ["Who is the boss here?", "Who is boss here?"]}
+{"id": "ct:9d699d63-9d16dc91", "verdict": "ok", "en": ["We speak the same language.", "We are speaking the same language."]}
+{"id": "ct:a2065da-a2e141e", "verdict": "ok", "en": ["I work here.", "I am working here."]}
+{"id": "ct:9d32e688-9dabc7c8", "verdict": "ok", "en": ["Mom comes out.", "Mom is coming out.", "Mum comes out."]}
+{"id": "ct:a29bd28-a28a9a3", "verdict": "ok", "en": ["They work here.", "They are working here."]}
+{"id": "ct:9d87038e-9d00447a", "verdict": "reject", "reason": "not a natural sentence (exercise material)"}
+{"id": "ct:1a6c4a65-1a921f91", "verdict": "ok", "en": ["Shall we pay?", "Should we pay?", "Are we going to pay?"]}
+{"id": "ct:a29e01f-a2b770e", "verdict": "ok", "en": ["He is tired of school.", "He is tired of the school."]}
+{"id": "ct:9decfdc9-9d639d6a", "verdict": "reject", "reason": "needs context: 'flera' of what"}
+{"id": "r1:707a52bcd-70758cc5d", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c1dc0f6-4c4d8849", "verdict": "ok", "en": ["Do you have any other suggestions?", "Have you got any other suggestions?"]}
+{"id": "ct:a2ee2d0-a2e0fa4", "verdict": "ok", "en": ["Emil needs to earn money.", "Emil needs to make money."]}
+{"id": "r1:749ecb7f6-749158fc9", "verdict": "ok", "en": ["It is Grandma!", "It is Grandmother!"]}
+{"id": "8s:16370cc", "verdict": "ok", "en": ["Four of them are police officers.", "Four of them are policemen."]}
+{"id": "ct:510c454f-51481326", "verdict": "ok", "en": ["He stops working at six o'clock.", "He finishes work at six o'clock.", "He stops working at six."]}
+{"id": "ct:a2b7370-a2784a0", "verdict": "ok", "en": ["Are you going to work?", "Will you work?"]}
+{"id": "r1:4e0f01c71-4e0d69d4d", "verdict": "ok", "en": ["Is Mom at home?", "Is Mom home?", "Is Mum at home?"]}
+{"id": "r1:a0959d891-a09cf2955", "verdict": "ok", "en": ["The job is going well.", "Work is going well."]}
+{"id": "ct:a256b4e-a2f6e31", "verdict": "ok", "en": ["Is Jonas paying for the taxi?", "Does Jonas pay for the taxi?"]}
+{"id": "r1:7e4bf070f-7e47f9eb4", "verdict": "ok", "en": ["Dad is also tired.", "Dad is tired too."]}
+{"id": "ct:f0c12598-f06301f9", "verdict": "ok", "en": ["I have several suggestions."]}
+{"id": "ct:f0fa6cd6-f06b5dec", "verdict": "ok", "en": ["I finish at three today.", "I stop at three today."]}
+{"id": "8s:0664046", "verdict": "reject", "reason": "needs context: 'det gör' refers to unseen action"}
+{"id": "r1:fbc917338-fbc15f1ec", "verdict": "ok", "en": ["I earn money.", "I am earning money.", "I make money."]}
+{"id": "ct:f033f607-f08f1f19", "verdict": "ok", "en": ["What does he study?", "What is he studying?"]}
+{"id": "r1:cb4ff9299-cb4a33eae", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2ec120-a27c222", "verdict": "ok", "en": ["She does not work.", "She is not working."]}
+{"id": "ct:a27f332-a2da5b1", "verdict": "ok", "en": ["May I pay?", "Can I pay?"]}
+{"id": "ct:f058c82a-f065d811", "verdict": "ok", "en": ["I am starting to get a little tired of the job.", "I am beginning to get a little tired of the job.", "I am starting to get a little tired of work."]}
+{"id": "8s:7e88257", "verdict": "ok", "en": ["Three of them are children.", "Three of them are kids."]}
+{"id": "r1:749596624-74995ad91", "verdict": "ok", "en": ["Times are different now.", "These are different times now.", "It is different times now."]}
+{"id": "ct:f0fdc755-f0568f8a", "verdict": "ok", "en": ["There are more trains.", "There are more trains running.", "More trains are running."]}
+{"id": "r1:7e432514b-7e47f3997", "verdict": "ok", "en": ["Grandma is holding the child.", "Grandma holds the child.", "Grandmother is holding the child."]}
+{"id": "ct:f0609213-f05881fd", "verdict": "ok", "en": ["How do you study?", "How are you studying?"]}
+{"id": "ct:a22f699-a254365", "verdict": "ok", "en": ["What does Bosse do at four o'clock?", "What is Bosse doing at four o'clock?"]}
+{"id": "r1:5e3e16a9a-5e3b28bdd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ce2ec7557-ce2a884a1", "verdict": "ok", "en": ["It is six o'clock.", "The time is six."]}
+{"id": "8s:47b8155", "verdict": "ok", "en": ["Several of them have children of their own.", "Several of them have their own children."]}
+{"id": "ct:a21f81c-a2f0d8f", "verdict": "ok", "en": ["Does Jonas have children?", "Does Jonas have kids?"]}
+{"id": "r1:4e0d40866-4e056c2f8", "verdict": "ok", "en": ["I have money."]}
+{"id": "ct:a294be8-a27cb87", "verdict": "ok", "en": ["Is she expecting a child?", "Is she expecting a baby?"]}
+{"id": "ct:a2b9986-a29bd15", "verdict": "ok", "en": ["Does he have children?", "Does he have kids?"]}
+{"id": "r1:56c20b8a8-56cda8f0c", "verdict": "ok", "en": ["Does Mom remember that?", "Does Mom remember it?", "Does Mum remember that?"]}
+{"id": "ct:d01c095-d0caff1", "verdict": "ok", "en": ["What does the woman say?", "What is the woman saying?"]}
+{"id": "r1:56c5e3e3d-56c49a971", "verdict": "ok", "en": ["Mom is expecting a child.", "Mom is expecting a baby.", "Mum is expecting a child."]}
+{"id": "ct:d0db957-d046105", "verdict": "ok", "en": ["What do the police say?", "What are the police saying?"]}
+{"id": "r1:5e32f8a23-5e3eee24e", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "ct:f002af85-f05bfa2b", "verdict": "ok", "en": ["Does she have children?", "Does she have kids?"]}
+{"id": "r1:74973a7e3-749ba8388", "verdict": "ok", "en": ["Children are wise.", "Children are smart."]}
+{"id": "ct:f0af9a85-f0adae97", "verdict": "ok", "en": ["Kajsa is a police officer."]}
+{"id": "ct:f0d4b72b-f015b9ea", "verdict": "ok", "en": ["Do you have children?", "Do you have kids?"]}
+{"id": "r1:7e4086480-7e403113f", "verdict": "ok", "en": ["Mom comes in.", "Mom is coming in.", "Mum comes in."]}
+{"id": "r1:7e40f3d65-7e40ea38a", "verdict": "ok", "en": ["Where is Dad?"]}
+{"id": "ct:1af68931-1aff08fc", "verdict": "ok", "en": ["They do not have children.", "They do not have kids."]}
+{"id": "ct:9d311dbf-9d7dc653", "verdict": "reject", "reason": "needs context: 'det gör' refers to unseen action"}
+{"id": "r1:7e4abf179-7e4e72b22", "verdict": "ok", "en": ["Mom is right.", "Mum is right."]}
+{"id": "ct:a20f812-a21f647", "verdict": "ok", "en": ["Emil has a mom.", "Emil has a mother.", "Emil has a mum."]}
+{"id": "r1:7e4aef308-7e4054db0", "verdict": "ok", "en": ["Mom says nothing.", "Mom does not say anything.", "Mum says nothing."]}
+{"id": "r1:8d9b8c8d2-8d9e0cf0e", "verdict": "ok", "en": ["Sometimes the police come."]}
+{"id": "ct:a238012-a2e1072", "verdict": "ok", "en": ["Does Lisa have any children?", "Does Lisa have any kids?"]}
+{"id": "r1:8e8b4c4b7-8e8f41071", "verdict": "ok", "en": ["The police do nothing.", "The police are doing nothing.", "The police are not doing anything."]}
+{"id": "8s:030e5db", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "ct:a23b299-a2ba913", "verdict": "ok", "en": ["The child is coming.", "The child comes."]}
+{"id": "ct:a242b19-a2ce2c6", "verdict": "ok", "en": ["Ellen is a woman."]}
+{"id": "r1:b9d50735e-b9de16ef1", "verdict": "ok", "en": ["They need money."]}
+{"id": "ct:a287748-a215c94", "verdict": "ok", "en": ["Jonas is a man."]}
+{"id": "ct:a292844-a2c2a8a", "verdict": "ok", "en": ["What is the child going to be called?", "What will the child be called?"]}
+{"id": "ct:a2a563e-a2a2dab", "verdict": "ok", "en": ["Klara wants to start school."]}
+{"id": "r1:d0251d78-d02ce1aa", "verdict": "reject", "reason": "particle verb 'skratta till' has no plain translation at this level"}
+{"id": "ct:a2b079b-a2e8595", "verdict": "ok", "en": ["Emil wants to quit school.", "Emil wants to leave school."]}
+{"id": "r1:d02666b0-d02f1fc5", "verdict": "ok", "en": ["She has money."]}
+{"id": "ct:a2e9935-a267021", "verdict": "ok", "en": ["They are talking about women.", "They talk about women."]}
+{"id": "r1:d02a55ac-d0236e52", "verdict": "ok", "en": ["Dad goes first.", "Dad is going first."]}
+{"id": "ct:f0106a18-f0d5b3c9", "verdict": "ok", "en": ["They have one child.", "They have a child."]}
+{"id": "r1:fbcbbe37a-fbc3ac8cc", "verdict": "reject", "reason": "needs context: odd without it"}
+{"id": "ct:f03ed215-f0c85e34", "verdict": "ok", "en": ["Mom, what is it?", "Mum, what is it?"]}
+{"id": "r1:077f98121-07789b852", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "ct:f0804376-f0255f7b", "verdict": "ok", "en": ["We have no children.", "We do not have any children.", "We have no kids."]}
+{"id": "r1:0e9ac06f1-0e92bb1fd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:139a7986c-139e622c4", "verdict": "reject", "reason": "dated expression (vara med barn)"}
+{"id": "ct:f08ce3be-f036ef6e", "verdict": "ok", "en": ["I have no money.", "I do not have any money."]}
+{"id": "r1:2dfb640fb-2df21c1e4", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f0d77ebd-f00484ac", "verdict": "ok", "en": ["We have a company.", "We have a business."]}
+{"id": "r1:3539ea90a-353283046", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:375516e8d-375e6cccf", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:faca7fbe-fa33f095", "verdict": "ok", "en": ["Do you have no money?", "Do you not have any money?"]}
+{"id": "r1:375dd9dfd-3751c2889", "verdict": "reject", "reason": "colloquial spelling: säjer"}

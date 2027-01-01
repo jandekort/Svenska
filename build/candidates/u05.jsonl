@@ -10,8 +10,8 @@
 {"id": "lb:2a3fdbe5-2a06a324", "unit": 5, "sv": "Visst är det?", "source": "LäSBarT", "nw": 3, "targets": ["visst/x"], "keys": ["den/x", "vara/vb", "visst/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "lb:2a08602a-2a5b428e", "unit": 5, "sv": "Hur blir det?", "source": "LäSBarT", "nw": 3, "targets": ["bli/vb"], "keys": ["bli/vb", "den/x", "hur/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "r1:0f9e3c38f-0f9f21539", "unit": 5, "sv": "Hur låter den?", "source": "Bonnier novels", "nw": 3, "targets": ["låta/vb"], "keys": ["den/x", "hur/x", "låta/vb"], "grammar": ["pron3", "question"], "theme": false}
-{"id": "ct:f05a849f-f0294d1f", "unit": 5, "sv": "Sverige är ett stort land.", "source": "COCTAILL", "nw": 5, "targets": ["stor/av"], "keys": ["en/x", "land/nn", "stor/av", "vara/vb"], "grammar": ["attr"], "theme": true}
 {"id": "lb:15a5184f-15dd199e", "unit": 5, "sv": "Vi måste försöka!", "source": "LäSBarT", "nw": 3, "targets": ["försöka/vb"], "keys": ["försöka/vb", "måste/vb", "vi/x"], "grammar": ["inf"], "theme": false}
+{"id": "ct:f05a849f-f0294d1f", "unit": 5, "sv": "Sverige är ett stort land.", "source": "COCTAILL", "nw": 5, "targets": ["stor/av"], "keys": ["en/x", "land/nn", "stor/av", "vara/vb"], "grammar": ["attr"], "theme": true}
 {"id": "r1:fbcab243f-fbcb31825", "unit": 5, "sv": "Det är ett bra tåg.", "source": "Bonnier novels", "nw": 5, "targets": ["bra/av", "tåg/nn"], "keys": ["bra/av", "den/x", "en/x", "tåg/nn", "vara/vb"], "grammar": ["attr", "pron3"], "theme": true}
 {"id": "ct:a217e20-a2a66a9", "unit": 5, "sv": "Hur gammal måste man vara för att ta körkort?", "source": "COCTAILL", "nw": 9, "targets": ["gammal/av", "man/x"], "keys": ["att/x", "för/x", "gammal/av", "hur/x", "körkort/nn", "man/x", "måste/vb", "ta/vb", "vara/vb"], "grammar": ["compound", "inf", "question"], "theme": true}
 {"id": "r1:3750fc2fe-375ce5745", "unit": 5, "sv": "Än det ser ut?", "source": "Bonnier novels", "nw": 4, "targets": ["än/x"], "keys": ["den/x", "se/vb", "ut/x", "än/x"], "grammar": ["partverb", "pron3", "question"], "theme": false}
@@ -35,8 +35,8 @@
 {"id": "lb:2a66da7d-2a30160c", "unit": 5, "sv": "Visst är hon?", "source": "LäSBarT", "nw": 3, "targets": ["visst/x"], "keys": ["hon/x", "vara/vb", "visst/x"], "grammar": ["question"], "theme": false}
 {"id": "r1:3754e958f-37560ba0f", "unit": 5, "sv": "Hur det blir?", "source": "Bonnier novels", "nw": 3, "targets": ["bli/vb"], "keys": ["bli/vb", "den/x", "hur/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "ct:4caeb98e-4c0c67d6", "unit": 5, "sv": "Det låter bra.", "source": "COCTAILL", "nw": 3, "targets": ["bra/av", "låta/vb"], "keys": ["bra/av", "den/x", "låta/vb"], "grammar": ["pron3"], "theme": false}
-{"id": "lb:2a6a1cd7-2a2951e6", "unit": 5, "sv": "Är det stort?", "source": "LäSBarT", "nw": 3, "targets": ["stor/av"], "keys": ["den/x", "stor/av", "vara/vb"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "r1:a594a8e3c-a59eaeac5", "unit": 5, "sv": "Dom försöker hjälpa.", "source": "Bonnier novels", "nw": 3, "targets": ["försöka/vb"], "keys": ["de/x", "försöka/vb", "hjälpa/vb"], "grammar": ["inf"], "theme": false}
+{"id": "lb:2a6a1cd7-2a2951e6", "unit": 5, "sv": "Är det stort?", "source": "LäSBarT", "nw": 3, "targets": ["stor/av"], "keys": ["den/x", "stor/av", "vara/vb"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "r1:4e0b82d14-4e0aac966", "unit": 5, "sv": "Hon är gammal.", "source": "Bonnier novels", "nw": 3, "targets": ["gammal/av"], "keys": ["gammal/av", "hon/x", "vara/vb"], "grammar": [], "theme": false}
 {"id": "lb:b130ee4ea-b18002d55", "unit": 5, "sv": "Vad du än gör.", "source": "LäSBarT", "nw": 4, "targets": ["än/x"], "keys": ["du/x", "göra/vb", "vad/x", "än/x"], "grammar": ["idiom"], "theme": false}
 {"id": "lb:2a51454a-2a00409d", "unit": 5, "sv": "De säger ja!", "source": "LäSBarT", "nw": 3, "targets": ["ja/x"], "keys": ["de/x", "ja/x", "säga/vb"], "grammar": ["pron3"], "theme": false}
@@ -56,8 +56,8 @@
 {"id": "r1:707753526-707bb6174", "unit": 5, "sv": "Vad betyder någon?", "source": "Bonnier novels", "nw": 3, "targets": ["betyda/vb"], "keys": ["betyda/vb", "någon/x", "vad/x"], "grammar": ["question"], "theme": false}
 {"id": "8s:f9ddf9a", "unit": 5, "sv": "Först då kan Sverige bli ett bra land för alla.", "source": "8 Sidor", "nw": 10, "targets": ["bli/vb", "bra/av", "först/x"], "keys": ["all/x", "bli/vb", "bra/av", "då/x", "en/x", "för/x", "först/x", "kunna/vb", "land/nn"], "grammar": ["attr", "inf"], "theme": true}
 {"id": "lb:b1fb2abaa-b18a2c4cc", "unit": 5, "sv": "Visst, gör det.", "source": "LäSBarT", "nw": 3, "targets": ["visst/x"], "keys": ["den/x", "göra/vb", "visst/x"], "grammar": ["pron3"], "theme": false}
-{"id": "r1:74928b4eb-7494c9c6e", "unit": 5, "sv": "De är stora.", "source": "Bonnier novels", "nw": 3, "targets": ["stor/av"], "keys": ["de/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "r1:acb8a60f6-acb6de7fe", "unit": 5, "sv": "Ja, ska försöka.", "source": "Bonnier novels", "nw": 3, "targets": ["försöka/vb", "ja/x"], "keys": ["försöka/vb", "ja/x", "skola/vb"], "grammar": ["inf"], "theme": false}
+{"id": "r1:74928b4eb-7494c9c6e", "unit": 5, "sv": "De är stora.", "source": "Bonnier novels", "nw": 3, "targets": ["stor/av"], "keys": ["de/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:0a6f3c9", "unit": 5, "sv": "Det är gammalt.", "source": "8 Sidor", "nw": 3, "targets": ["gammal/av"], "keys": ["den/x", "gammal/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "lb:b19ac7c6e-b1b1f5b0d", "unit": 5, "sv": "Hur det än är.", "source": "LäSBarT", "nw": 4, "targets": ["än/x"], "keys": ["den/x", "hur/x", "vara/vb", "än/x"], "grammar": ["idiom", "pron3"], "theme": false}
 {"id": "ct:29c36b7-298383c", "unit": 5, "sv": "Erika Men det är ju jag!", "source": "COCTAILL", "nw": 6, "targets": ["men/x"], "keys": ["den/x", "jag/x", "ju/x", "men/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
@@ -78,8 +78,8 @@
 {"id": "lb:10857843-106d7012", "unit": 5, "sv": "Jenny är först in.", "source": "LäSBarT", "nw": 4, "targets": ["först/x"], "keys": ["först/x", "in/x", "vara/vb"], "grammar": [], "theme": false}
 {"id": "lb:2a437d4a-2a1d1ce7", "unit": 5, "sv": "Visst är du det.", "source": "LäSBarT", "nw": 4, "targets": ["visst/x"], "keys": ["den/x", "du/x", "vara/vb", "visst/x"], "grammar": ["pron3"], "theme": false}
 {"id": "r1:4b732d55c-4b7e27ab5", "unit": 5, "sv": "Det låter så.", "source": "Bonnier novels", "nw": 3, "targets": ["låta/vb"], "keys": ["den/x", "låta/vb", "så/x"], "grammar": ["pron3"], "theme": false}
-{"id": "8s:ccf9354", "unit": 5, "sv": "Det är stort.", "source": "8 Sidor", "nw": 3, "targets": ["stor/av"], "keys": ["den/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "r1:375292134-375d915db", "unit": 5, "sv": "Hon kan ju försöka!", "source": "Bonnier novels", "nw": 4, "targets": ["försöka/vb"], "keys": ["försöka/vb", "hon/x", "ju/x", "kunna/vb"], "grammar": ["inf"], "theme": false}
+{"id": "8s:ccf9354", "unit": 5, "sv": "Det är stort.", "source": "8 Sidor", "nw": 3, "targets": ["stor/av"], "keys": ["den/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:4cbfa61", "unit": 5, "sv": "Det är ett bra land tycker jag.", "source": "8 Sidor", "nw": 7, "targets": ["bra/av"], "keys": ["bra/av", "den/x", "en/x", "jag/x", "land/nn", "tycka/vb", "vara/vb"], "grammar": ["attr", "pron3"], "theme": true}
 {"id": "8s:0a98a78", "unit": 5, "sv": "Alla är gamla.", "source": "8 Sidor", "nw": 3, "targets": ["gammal/av"], "keys": ["all/x", "gammal/av", "vara/vb"], "grammar": [], "theme": false}
 {"id": "8s:a4913de", "unit": 5, "sv": "Än är ingenting klart.", "source": "8 Sidor", "nw": 4, "targets": ["än/x"], "keys": ["ingenting/x", "klar/av", "vara/vb", "än/x"], "grammar": [], "theme": false}
@@ -102,8 +102,8 @@
 {"id": "lb:327931013-32d79ebef", "unit": 5, "sv": "Visst har Umeå det.", "source": "LäSBarT", "nw": 4, "targets": ["visst/x"], "keys": ["den/x", "ha/vb", "visst/x"], "grammar": ["pron3"], "theme": false}
 {"id": "ct:f025ede6-f05b90d0", "unit": 5, "sv": "Blir det bra?", "source": "COCTAILL", "nw": 3, "targets": ["bli/vb", "bra/av"], "keys": ["bli/vb", "bra/av", "den/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "lb:10656f04-10357301", "unit": 5, "sv": "Ja, det låter bra.", "source": "LäSBarT", "nw": 4, "targets": ["bra/av", "ja/x", "låta/vb"], "keys": ["bra/av", "den/x", "ja/x", "låta/vb"], "grammar": ["pron3"], "theme": false}
-{"id": "lb:2a24c3c1-2aa72fe9", "unit": 5, "sv": "Den är stor och bra.", "source": "LäSBarT", "nw": 5, "targets": ["bra/av", "stor/av"], "keys": ["bra/av", "den/x", "och/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:7e24d0e", "unit": 5, "sv": "Elliott försöker hjälpa till.", "source": "8 Sidor", "nw": 4, "targets": ["försöka/vb"], "keys": ["försöka/vb", "hjälpa/vb", "till/x"], "grammar": ["inf", "partverb"], "theme": false}
+{"id": "lb:2a24c3c1-2aa72fe9", "unit": 5, "sv": "Den är stor och bra.", "source": "LäSBarT", "nw": 5, "targets": ["bra/av", "stor/av"], "keys": ["bra/av", "den/x", "och/x", "stor/av", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:7b6dc05", "unit": 5, "sv": "Många är gamla.", "source": "8 Sidor", "nw": 3, "targets": ["gammal/av"], "keys": ["gammal/av", "mången/x", "vara/vb"], "grammar": [], "theme": false}
 {"id": "8s:dbbbedd", "unit": 5, "sv": "Det vet ingen än.", "source": "8 Sidor", "nw": 4, "targets": ["än/x"], "keys": ["den/x", "ingen/x", "veta/vb", "än/x"], "grammar": ["pron3"], "theme": false}
 {"id": "ct:a28e66a-a2fd0de", "unit": 5, "sv": "Han vill sluta röka, men det är svårt.", "source": "COCTAILL", "nw": 8, "targets": ["men/x", "röka/vb"], "keys": ["den/x", "han/x", "men/x", "röka/vb", "sluta/vb", "svår/av", "vara/vb", "vilja/vb"], "grammar": ["inf", "pron3"], "theme": false}

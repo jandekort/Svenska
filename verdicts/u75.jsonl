@@ -282,3 +282,149 @@
 {"id": "8s:f93c4d2", "verdict": "ok", "en": ["He is a criminal who helps the police officers.", "He is a criminal who helps the police."]}
 {"id": "8s:034438b", "verdict": "ok", "en": ["Swedish police officers have caught a suspected criminal.", "Swedish police have caught a suspected criminal."]}
 {"id": "8s:03e11a0", "verdict": "reject", "reason": "needs context (other than whom, also)"}
+{"id": "lb:8ac440e4e-8a29c539d", "verdict": "ok", "en": ["Do not eat raw meat."]}
+{"id": "r1:49c39407c-49c179457", "verdict": "ok", "en": ["Armitage's fork stopped on the way to the mouth.", "Armitage's fork stopped on the way to his mouth."]}
+{"id": "r1:7c348b80-7c3bd17e", "verdict": "reject", "reason": "unsuitable: crude language"}
+{"id": "r1:d274efbca-d27483130", "verdict": "ok", "en": ["The bag falls over on the desk, the bananas stick out.", "The bag falls over on the desk, the bananas are sticking out."]}
+{"id": "ct:f0b66b8f-f0b51ac3", "verdict": "ok", "en": ["Jörgen is a carpenter."]}
+{"id": "ct:9d478a64-9d2b170d", "verdict": "reject", "reason": "needs context (one of what)"}
+{"id": "ct:d05060d-d0f9293", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "8s:0359d22", "verdict": "ok", "en": ["The style of the music and the clothes makes the series special.", "The style of the music and the clothes make the series special."]}
+{"id": "ct:fa1e821e-fade9ec0", "verdict": "ok", "en": ["I have forgotten my name day."]}
+{"id": "ct:a2de03f-a2157c7", "verdict": "ok", "en": ["She cannot concentrate."]}
+{"id": "ct:f041af5e-f08bbd2e", "verdict": "ok", "en": ["He bows again and kisses her on the hand.", "He bows again and kisses her hand."]}
+{"id": "ct:d0959f3-d09d304", "verdict": "ok", "en": ["The bed is comfortable, but the chairs are uncomfortable."]}
+{"id": "8s:7e4883f", "verdict": "reject", "reason": "specific news event, unclear 'they'"}
+{"id": "r1:ab86240f-ab8d309d", "verdict": "ok", "en": ["She asked me to buy sugar and laundry detergent.", "She asked me to buy sugar and detergent."]}
+{"id": "r1:ac5dabb3-ac535250", "verdict": "ok", "en": ["He is crude and has no taste.", "He is coarse and has no taste."]}
+{"id": "8s:16bf3cb", "verdict": "reject", "reason": "needs context (unclear 'det')"}
+{"id": "r1:519a956d-519b1a1d", "verdict": "reject", "reason": "unsuitable: crude language"}
+{"id": "8s:13efa29", "verdict": "reject", "reason": "needs context (unclear 'det')"}
+{"id": "8s:db1145e", "verdict": "ok", "en": ["Many people eat herring with new potatoes.", "Many eat herring with new potatoes.", "Many people eat herring with fresh potatoes."]}
+{"id": "r1:d2774c76c-d2750cebf", "verdict": "ok", "en": ["On the other side of the napkin there was a jumping fish.", "On the napkin's other side there was a jumping fish."]}
+{"id": "ct:a2fcb02-a289dd0", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:fa1f0de3-fa54a0f7", "verdict": "ok", "en": ["Jonas called his aunt because she had her name day.", "Jonas called his aunt because it was her name day.", "Jonas phoned his aunt because it was her name day."]}
+{"id": "8s:03b29a4", "verdict": "ok", "en": ["Children can find it harder to concentrate.", "Children may find it harder to concentrate."]}
+{"id": "r1:077f44dee-077ba0072", "verdict": "ok", "en": ["She is standing by the public toilets.", "She stands by the public toilets."]}
+{"id": "r1:29edc506b-29eba2ecd", "verdict": "ok", "en": ["It worried me and made me hesitant.", "That worried me and made me hesitant."]}
+{"id": "ct:9db8cd27-9da456b7", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d27037901-d270bb98c", "verdict": "ok", "en": ["He moves a couple of decimetres closer.", "He moves a couple of decimeters closer.", "He is moving a couple of decimetres closer."]}
+{"id": "r1:f78efe77-f7862f18", "verdict": "ok", "en": ["Below, houses, streets and roads glittered with their thousand lights."]}
+{"id": "ct:4c40e15c-4c4f5cbc", "verdict": "ok", "en": ["Just tell me where the laundry detergent is.", "Just tell me where the detergent is."]}
+{"id": "8s:16ea8d0", "verdict": "ok", "en": ["Wash your hands carefully when you have touched raw meat.", "Wash your hands thoroughly when you have touched raw meat."]}
+{"id": "ct:fa7b3637-fade79fd", "verdict": "ok", "en": ["He pulls out the drawers and photographs the knives, the forks and the spoons.", "He pulls out the drawers and photographs the knives, forks and spoons."]}
+{"id": "r1:d27762c0b-d27680551", "verdict": "ok", "en": ["The bread is probably out of the oven.", "Presumably the bread is out of the oven."]}
+{"id": "8s:c42aee8", "verdict": "reject", "reason": "unsuitable: deaths, unclear 'they'"}
+{"id": "r1:8d98997ee-8d9e0dda7", "verdict": "ok", "en": ["He was a fantastic carpenter, completely without imagination.", "He was a fantastic carpenter, entirely without imagination."]}
+{"id": "r1:00e3dfef-00e22d02", "verdict": "ok", "en": ["They are having fun, it comes with the age.", "They are having fun, it belongs to the age."]}
+{"id": "r1:2df115d6b-2df657e6e", "verdict": "ok", "en": ["She built her nest like a bird."]}
+{"id": "8s:13c3ea3", "verdict": "ok", "en": ["Many people like to eat herring at Easter.", "Many like to eat herring at Easter.", "Many people like eating herring at Easter."]}
+{"id": "r1:d27851824-d27071753", "verdict": "ok", "en": ["Charles takes napkins and plates out of a cupboard.", "Charles is taking napkins and plates out of a cupboard."]}
+{"id": "ct:a4ab0fe-a44abc8", "verdict": "ok", "en": ["Which style do you not like at all?", "What style do you not like at all?"]}
+{"id": "ct:fa2acc7d-fa416ed3", "verdict": "ok", "en": ["Since Jonas's aunt had her name day, he called her.", "Since it was Jonas's aunt's name day, he called her.", "Because Jonas's aunt had her name day, he phoned her."]}
+{"id": "8s:47c8633", "verdict": "reject", "reason": "specific club, needs context"}
+{"id": "lb:2a3b4384-2a6c0bb4", "verdict": "ok", "en": ["She cannot really concentrate on the film.", "She cannot really concentrate on the movie."]}
+{"id": "r1:289033741-28970d2b6", "verdict": "ok", "en": ["He bowed very deeply to Mireille.", "He bowed very low to Mireille."]}
+{"id": "8s:476007b", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:0e9bc16e7-0e9d5454a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4fe274fe3-4fe0e6e41", "verdict": "ok", "en": ["There was something hesitant about his movements."]}
+{"id": "lb:158d789c-1563daea", "verdict": "ok", "en": ["It was uncomfortable to sit on the ground under a bush.", "It was uncomfortable sitting on the ground under a bush."]}
+{"id": "8s:0ab51f2", "verdict": "ok", "en": ["There are usually choirs that sing songs about spring.", "There are often choirs that sing songs about spring."]}
+{"id": "r1:b9d958ece-b9dc50b30", "verdict": "ok", "en": ["The priest's eyes glittered.", "The priest's eyes sparkled."]}
+{"id": "r1:49cfdcea9-49c2c1386", "verdict": "reject", "reason": "colloquial spelling: sånt"}
+{"id": "ct:f07f4c26-f0238464", "verdict": "ok", "en": ["It was some kind of advertisement for laundry detergent, I think.", "It was some kind of advertisement for detergent, I think.", "It was some kind of ad for detergent, I think."]}
+{"id": "r1:077d52fe3-0772b629c", "verdict": "reject", "reason": "obscure metaphor, needs context"}
+{"id": "r1:7e4043697-7e451aac1", "verdict": "ok", "en": ["She catches sight of a fork.", "She spots a fork."]}
+{"id": "ct:fa397edd-fa5a47d0", "verdict": "ok", "en": ["The neighbour probably hears very badly.", "The neighbor probably hears very badly.", "The neighbour probably hears very poorly."]}
+{"id": "8s:a423eac", "verdict": "ok", "en": ["The court said that the trade unions had done wrong.", "The court said that the unions had done wrong."]}
+{"id": "ct:1a794a98-1a687f41", "verdict": "ok", "en": ["It is herring.", "That is herring."]}
+{"id": "r1:4e0a65d4d-4e08cd871", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fa559cbc-fa0d827d", "verdict": "ok", "en": ["Jonas called his aunt because she had her name day.", "Jonas called his aunt because it was her name day.", "Jonas phoned his aunt because it was her name day."]}
+{"id": "8s:4c72648", "verdict": "ok", "en": ["Zlatan Ibrahimovic has been fantastic on the football pitch.", "Zlatan Ibrahimovic has been fantastic on the football field."]}
+{"id": "ct:a2e7839-a2b7677", "verdict": "ok", "en": ["I took a course, but I could not concentrate.", "I went to a course, but I could not concentrate."]}
+{"id": "r1:2890cdc01-289bea41e", "verdict": "ok", "en": ["Poirot bowed slightly to her.", "Poirot bowed lightly to her."]}
+{"id": "8s:7241f4b", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:56cddff14-56c90c422", "verdict": "ok", "en": ["She sat down on the uncomfortable chair again."]}
+{"id": "8s:7b28454", "verdict": "reject", "reason": "needs context (där, också)"}
+{"id": "r1:ebc409d43-ebcc1564a", "verdict": "ok", "en": ["He had to go down a few decimetres.", "He had to go down a few decimeters.", "He was forced to go down a few decimetres."]}
+{"id": "r1:289889883-2891195f3", "verdict": "ok", "en": ["Poirot looked at her with glittering eyes.", "Poirot looked at her with sparkling eyes."]}
+{"id": "r1:4b76b4bfc-4b7cdc1ac", "verdict": "ok", "en": ["We almost never have people at home nowadays.", "We almost never have people over nowadays.", "We almost never have people at home these days."]}
+{"id": "r1:375902be2-375b4609a", "verdict": "reject", "reason": "needs context (as crude as whom)"}
+{"id": "r1:c4d43e606-c4d228f64", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fad1399e-fac3268c", "verdict": "ok", "en": ["It is probably cold outside.", "It is presumably cold outside."]}
+{"id": "8s:f01c74a", "verdict": "ok", "en": ["The trade unions help everyone who needs to borrow money.", "The unions help everyone who needs to borrow money."]}
+{"id": "lb:32723155a-324bda625", "verdict": "reject", "reason": "specific person and event"}
+{"id": "ct:2c98c4e5-2cd5c37e", "verdict": "ok", "en": ["Herring is good.", "Herring is tasty."]}
+{"id": "r1:ac5721a4-ac5c0698", "verdict": "ok", "en": ["He has no real style.", "There is no real style about him."]}
+{"id": "ct:fa81064b-fad88f87", "verdict": "ok", "en": ["She had forgotten her name day."]}
+{"id": "r1:a09ef6864-a098eeab4", "verdict": "ok", "en": ["Our conversation was suspiciously concentrated on football.", "Our conversation was suspiciously focused on football."]}
+{"id": "r1:289bda37d-28961f9b9", "verdict": "ok", "en": ["Poirot bowed slightly to him.", "Poirot bowed lightly to him."]}
+{"id": "8s:7b70a30", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4fe1d773c-4fe36eeed", "verdict": "ok", "en": ["He was generally regarded as a shadow.", "He was generally considered a shadow."]}
+{"id": "r1:de0704507-de0b14a95", "verdict": "ok", "en": ["She was very kind, but very hesitant.", "She was very nice, but very hesitant."]}
+{"id": "r1:cb4a4257f-cb47f870a", "verdict": "ok", "en": ["Nora began to feel uncomfortable.", "Nora started to feel uncomfortable."]}
+{"id": "ct:1a887716-1a316331", "verdict": "ok", "en": ["The sea glitters.", "The sea is glittering.", "The sea sparkles."]}
+{"id": "r1:839d32fd9-8396cef1f", "verdict": "ok", "en": ["You never know with people nowadays.", "One never knows with people nowadays.", "You never know with people these days."]}
+{"id": "r1:ebc827332-ebc003a85", "verdict": "ok", "en": ["Pakti had taken out a fork.", "Pakti had got out a fork."]}
+{"id": "r1:d2742ccf0-d27a0b53f", "verdict": "ok", "en": ["Sam fetches knives and forks.", "Sam is fetching knives and forks.", "Sam gets knives and forks."]}
+{"id": "r1:694f93b6f-694367256", "verdict": "reject", "reason": "dated usage: bruka = use"}
+{"id": "lb:b19ca7b6b-b13b75d5d", "verdict": "ok", "en": ["You could hear the music from a long way off.", "One could hear the music from far away.", "You could hear the music from far away."]}
+{"id": "8s:06a8bd8", "verdict": "ok", "en": ["The songs are often about their own lives."]}
+{"id": "ct:fa759e59-faea9900", "verdict": "ok", "en": ["Was Bosse allowed to ask Lisa out to dinner?", "Did Bosse get to ask Lisa out to dinner?"]}
+{"id": "r1:353b8f909-353601615", "verdict": "ok", "en": ["I heard it when I turned on the light.", "I heard it when I lit the candle."]}
+{"id": "lb:b19cecbde-b1f5b7562", "verdict": "ok", "en": ["Life can hardly be much better."]}
+{"id": "8s:06b0b54", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "ct:fa90fa77-fa9f53f3", "verdict": "ok", "en": ["Emil eats the apples and Klara eats the bananas.", "Emil is eating the apples and Klara is eating the bananas."]}
+{"id": "r1:353bba6e6-353712704", "verdict": "ok", "en": ["There was a bottle of wine on the table.", "A bottle of wine stood on the table."]}
+{"id": "lb:b1a4ebeea-b16d47d88", "verdict": "reject", "reason": "colloquial spelling: mej, nån"}
+{"id": "8s:06b4cbb", "verdict": "ok", "en": ["Many accidents happen in the evenings and at the weekends.", "Many accidents happen in the evenings and on the weekends."]}
+{"id": "ct:fa91af68-faada44e", "verdict": "ok", "en": ["Did he want to stay at home on his birthday?", "Did he want to stay home on his birthday?"]}
+{"id": "r1:375873db6-3759def0d", "verdict": "ok", "en": ["The lights made the house look warm.", "The candles made the house look warm."]}
+{"id": "lb:b1da1f1ac-b102233cc", "verdict": "ok", "en": ["All sound is heard very clearly across the water.", "All sound is heard very clearly over the water."]}
+{"id": "8s:06e0257", "verdict": "reject", "reason": "specific person, needs context"}
+{"id": "ct:fa9d1e8d-fa4c32be", "verdict": "ok", "en": ["I suppose I only have a half-hour lunch.", "I guess I only have a half-hour lunch."]}
+{"id": "r1:42d87a7d1-42d2b1c8d", "verdict": "reject", "reason": "obscure, needs context"}
+{"id": "8s:06e088d", "verdict": "ok", "en": ["Four Swedish restaurants have received high ratings.", "Four Swedish restaurants have got high ratings.", "Four Swedish restaurants have received high marks."]}
+{"id": "ct:faa02320-fa5d66a5", "verdict": "ok", "en": ["They drank up the coffee that was left.", "They finished the coffee that was left."]}
+{"id": "r1:42de163f8-42df40091", "verdict": "ok", "en": ["That was what I had learned from life.", "It was what I had learned from life."]}
+{"id": "lb:1004933d-1017ae3b", "verdict": "ok", "en": ["He rolls his eyes and makes strange sounds.", "He is rolling his eyes and making strange sounds.", "He rolls his eyes and makes strange noises."]}
+{"id": "8s:06ee35f", "verdict": "reject", "reason": "not to imitate: 'på gator', news context"}
+{"id": "ct:faaabb57-fa5a034e", "verdict": "ok", "en": ["I probably only have a half-hour lunch."]}
+{"id": "r1:42de84021-42d8b8bfe", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06f1887", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:fac218ce-fa40ff7d", "verdict": "ok", "en": ["There will be quite a lot of water on the floor.", "There is going to be quite a lot of water on the floor."]}
+{"id": "r1:42dfc84a7-42d0ae232", "verdict": "ok", "en": ["Anders had understood that, thank goodness.", "Anders had understood that, thank God."]}
+{"id": "8s:06f428f", "verdict": "reject", "reason": "needs context (on what)"}
+{"id": "ct:fad6fef2-fabc72da", "verdict": "ok", "en": ["Linda and Hassan are going to travel on holiday.", "Linda and Hassan are going to go on holiday.", "Linda and Hassan are going on vacation."]}
+{"id": "r1:45752b82-45798e21", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:06fcf07", "verdict": "ok", "en": ["Henrik Stridh works selling apples.", "Henrik Stridh works with selling apples."]}
+{"id": "ct:fadf723a-fa0da9c3", "verdict": "ok", "en": ["I only have a half-hour lunch, after all.", "I only have a half-hour lunch, you know."]}
+{"id": "r1:49c0d1e27-49cb4b373", "verdict": "ok", "en": ["Pat's party was going to start at half past six.", "Pat's party would start at half past six.", "Pat's party was going to begin at half past six."]}
+{"id": "lb:10786fa5-10ba8066", "verdict": "ok", "en": ["She has apparently got a present from him.", "She has apparently received a present from him.", "She has apparently gotten a gift from him."]}
+{"id": "8s:0a23b54", "verdict": "ok", "en": ["There is also a shortage of clean water.", "There is also a lack of clean water."]}
+{"id": "ct:1a44fa83-1a789ed8", "verdict": "ok", "en": ["The piano is a present from Klaus, Renate's son.", "The piano is a gift from Klaus, Renate's son."]}
+{"id": "r1:49c208e74-49c78c381", "verdict": "ok", "en": ["I went to Anne Ridley's for tea."]}
+{"id": "lb:1084b3e1-10c750a2", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "8s:0a32a5e", "verdict": "reject", "reason": "specific company, needs context"}
+{"id": "ct:1a4dd31b-1a8c021c", "verdict": "ok", "en": ["Helena eats lunch at the same restaurant every day.", "Helena has lunch at the same restaurant every day."]}
+{"id": "r1:49caefde1-49cbc1592", "verdict": "ok", "en": ["I called Ben Radford before breakfast.", "I phoned Ben Radford before breakfast."]}
+{"id": "lb:10a895c0-104aedd3", "verdict": "ok", "en": ["Jake's mood had not become better over the weekend.", "Jake's mood had not got better during the weekend.", "Jake's mood had not improved over the weekend."]}
+{"id": "8s:0a35a60", "verdict": "ok", "en": ["It is getting more and more expensive to buy food.", "It is becoming more and more expensive to buy food."]}
+{"id": "ct:1a6a83b1-1a58e67d", "verdict": "ok", "en": ["Have you eaten any Swedish food?"]}
+{"id": "r1:4b2fbe79d-4b25f11ae", "verdict": "ok", "en": ["They took two glasses out of the cupboard."]}
+{"id": "8s:0a49317", "verdict": "ok", "en": ["Food and other things have become much more expensive.", "Food and other things have gotten much more expensive."]}
+{"id": "ct:1a86e6cd-1a72f029", "verdict": "ok", "en": ["Which restaurant would you choose to go to?"]}
+{"id": "r1:4b78639cd-4b75b8184", "verdict": "ok", "en": ["He might want a glass of water.", "Maybe he wants a glass of water.", "Perhaps he wants a glass of water."]}
+{"id": "lb:10b2ca78-10155708", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:0a557f4", "verdict": "ok", "en": ["Laleh has been doing music for a long time.", "Laleh has been working with music for a long time."]}
+{"id": "ct:1a8f3a86-1aaf91fb", "verdict": "ok", "en": ["Akinori and his parents are going to travel on holiday.", "Akinori and his parents are going to go on holiday.", "Akinori and his parents are going on vacation."]}
+{"id": "r1:4b7b64104-4b7d33b1c", "verdict": "ok", "en": ["We can eat a quick lunch here.", "We can have a quick lunch here."]}
+{"id": "8s:0a55a1a", "verdict": "ok", "en": ["It happened at lunch in the middle of the day.", "It happened at lunchtime in the middle of the day."]}
+{"id": "ct:1a935fca-1abab623", "verdict": "ok", "en": ["Akinori is going to travel on holiday with his parents.", "Akinori is going to go on holiday with his parents.", "Akinori is going on vacation with his parents."]}
+{"id": "r1:4e083b8b0-4e0cb9523", "verdict": "ok", "en": ["I gave it to you one weekend."]}
+{"id": "r1:4b752b3fb-4b789c5c1", "verdict": "ok", "en": ["After a moment he heard her mutter something.", "After a moment he heard her muttering something."]}
+{"id": "r1:0e962fff4-0e9609dd0", "verdict": "ok", "en": ["We took a walk afterwards, along the canal.", "We went for a walk afterwards, along the canal.", "We took a walk afterward, along the canal."]}
+{"id": "r1:4fe02bb62-4fef215ee", "verdict": "reject", "reason": "needs context: reply to an unseen remark, unclear reference"}
+{"id": "r1:7063d1c35-7066f533b", "verdict": "ok", "en": ["She took a napkin and wiped his uniform.", "She took a napkin and dried his uniform."]}
+{"id": "r1:9a76ba880-9a70faa9e", "verdict": "ok", "en": ["Now father will mutter and mother cry.", "Now father is going to mutter and mother cry.", "Now father will mutter and mother will cry."]}
+{"id": "r1:d27d6a46c-d2744e135", "verdict": "ok", "en": ["There are two comfortable chairs, and one uncomfortable chair.", "There are two comfortable chairs and an uncomfortable chair."]}

@@ -122,3 +122,110 @@
 {"id": "8s:0ab8ccc", "verdict": "ok", "en": ["It is near Sweden.", "It is close to Sweden."]}
 {"id": "8s:db27a8f", "verdict": "reject", "reason": "specific TV programme a learner cannot place (Lotta på Liseberg)"}
 {"id": "8s:06c615f", "verdict": "reject", "reason": "needs context: unclear 'det', and obscure local places a learner cannot place (Mörkö, Södertälje)"}
+{"id": "r1:4e0b24d97-4e0236e86", "verdict": "ok", "en": ["There is a car.", "A car is there."]}
+{"id": "ct:a20af1e-a29b0c6", "verdict": "ok", "en": ["She is not coming.", "She does not come."]}
+{"id": "ct:2ca1ce8c-2cb172aa", "verdict": "reject", "reason": "doubtful Swedish as a standalone question; not something to imitate"}
+{"id": "ct:f09a4ca1-f0a855e4", "verdict": "ok", "en": ["I have a car."]}
+{"id": "ct:1aa0e786-1a4dc436", "verdict": "ok", "en": ["When is it?", "When is that?"]}
+{"id": "ct:a2a7947-a222a81", "verdict": "ok", "en": ["Do you know why?"]}
+{"id": "8s:7e1c6de", "verdict": "reject", "reason": "name a learner cannot place (Idiberug)"}
+{"id": "ct:1a833193-1a43f7d8", "verdict": "ok", "en": ["It is here.", "It lies here.", "It is lying here."]}
+{"id": "r1:29ee4d1ed-29ebdee62", "verdict": "ok", "en": ["Do you do it?", "Are you doing it?", "Do you do that?", "Are you doing that?"]}
+{"id": "ct:fa214f10-fab7243f", "verdict": "ok", "en": ["She comes and goes."]}
+{"id": "ct:fa7441f8-fa89e9cb", "verdict": "ok", "en": ["I know that she is coming.", "I know that she comes.", "I know she is coming."]}
+{"id": "ct:f06bd7aa-f040983c", "verdict": "ok", "en": ["How are you?", "How are things?", "How are you doing?"]}
+{"id": "ct:2cb24984-2cf2bcba", "verdict": "reject", "reason": "needs context: fragment without main verb"}
+{"id": "ct:a24642a-a280468", "verdict": "ok", "en": ["When is she coming?", "When does she come?"]}
+{"id": "ct:fa0fe487-fa7145af", "verdict": "ok", "en": ["Why is he not here?"]}
+{"id": "r1:4e03a104b-4e04b5a55", "verdict": "ok", "en": ["He is lying there.", "He lies there."]}
+{"id": "r1:0f9dc7a12-0f944383d", "verdict": "ok", "en": ["There they are."]}
+{"id": "ct:a24656d-a2e1bc5", "verdict": "ok", "en": ["When are you coming?", "When do you come?"]}
+{"id": "ct:9d83c38a-9dcb14d6", "verdict": "ok", "en": ["I do not know why I do it.", "I do not know why I am doing it.", "I do not know why I do that."]}
+{"id": "ct:a21ca2a-a2a9fd6", "verdict": "ok", "en": ["I am coming back.", "I will come back.", "I come back."]}
+{"id": "r1:1396fdcf9-1394a3942", "verdict": "reject", "reason": "needs context: unclear 'en'"}
+{"id": "ct:a2f9b6c-a2a2436", "verdict": "ok", "en": ["When are they coming?", "When do they come?"]}
+{"id": "r1:bb9a3a3b4-bb942708b", "verdict": "ok", "en": ["I know why."]}
+{"id": "r1:3536ace25-3539b0ec9", "verdict": "ok", "en": ["He is coming back.", "He will come back.", "He comes back."]}
+{"id": "ct:a2d258e-a26b0f5", "verdict": "ok", "en": ["Does Jonas have a car?"]}
+{"id": "r1:d27ca07ff-d278ab231", "verdict": "reject", "reason": "needs context: unclear 'den' and 'ett'"}
+{"id": "ct:a2d979d-a2e80d7", "verdict": "ok", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"]}
+{"id": "r1:69481a202-694384c9f", "verdict": "ok", "en": ["Are you going to America?"]}
+{"id": "ct:a2f7493-a2c5df9", "verdict": "ok", "en": ["When are you going?", "When are you leaving?", "When do you go?", "When do you leave?"]}
+{"id": "ct:a2f604c-a2869a1", "verdict": "ok", "en": ["When are you coming back?", "When do you come back?", "When will you come back?"]}
+{"id": "ct:fab8169c-faebceac", "verdict": "ok", "en": ["Jonas has a car."]}
+{"id": "r1:4b7686228-4b7236f02", "verdict": "reject", "reason": "needs context: pro-verb answer to an unseen statement"}
+{"id": "r1:dd00f9d4e-dd05f29af", "verdict": "reject", "reason": "needs context: echo question, unclear 'det'"}
+{"id": "r1:a0e9328bb-a0e15ad64", "verdict": "ok", "en": ["He knows that she knows.", "He knows she knows."]}
+{"id": "r1:00e3bc90-00ebcced", "verdict": "ok", "en": ["It is there.", "That is there."]}
+{"id": "r1:0e9339886-0e95eda1c", "verdict": "ok", "en": ["Do you know that?", "Do you know it?"]}
+{"id": "ct:2c5c271a-2c452bbc", "verdict": "ok", "en": ["Here it is."]}
+{"id": "r1:0e9a01832-0e9f617e7", "verdict": "ok", "en": ["I know that!", "I know it!"]}
+{"id": "r1:0f902d326-0f94a425f", "verdict": "ok", "en": ["God knows that.", "God knows it."]}
+{"id": "r1:149ba4ce5-14984c415", "verdict": "ok", "en": ["It is you!"]}
+{"id": "ct:a2802d1-a24ce05", "verdict": "ok", "en": ["He is not coming.", "He does not come."]}
+{"id": "r1:4b74ec131-4b7ccc4c8", "verdict": "ok", "en": ["There you are."]}
+{"id": "r1:4e0a0b04c-4e0077613", "verdict": "ok", "en": ["Here he comes."]}
+{"id": "ct:f07c4127-f0626153", "verdict": "ok", "en": ["When is she going?", "When is she leaving?", "When does she go?", "When does she leave?"]}
+{"id": "r1:4e0c1133c-4e05c7a49", "verdict": "ok", "en": ["Here comes Dónal."]}
+{"id": "ct:f0bc475f-f03c2a2a", "verdict": "ok", "en": ["She does not know."]}
+{"id": "r1:4e0cb92e6-4e0ecae10", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "ct:f0c224c8-f014acac", "verdict": "reject", "reason": "specific TV programme a learner cannot place (Rapport)"}
+{"id": "ct:faa454c7-fa55166d", "verdict": "reject", "reason": "needs context: fragment addressed to someone"}
+{"id": "ct:fafc9115-fad3b5ef", "verdict": "reject", "reason": "needs context: odd as a standalone question"}
+{"id": "r1:56cf16f35-56cb12d94", "verdict": "ok", "en": ["Is she here?"]}
+{"id": "r1:56cf2a8ed-56c24557e", "verdict": "ok", "en": ["Here she comes."]}
+{"id": "r1:6cccfdaa-6ccf962a", "verdict": "ok", "en": ["I am Elsa."]}
+{"id": "ct:a2de976-a2d4734", "verdict": "ok", "en": ["He is not here."]}
+{"id": "r1:6e5211642-6e5f30256", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "ct:a2f6d29-a29cbfc", "verdict": "ok", "en": ["He is not coming back.", "He will not come back.", "He does not come back."]}
+{"id": "r1:6e5fa2dd7-6e5137afc", "verdict": "reject", "reason": "needs context: answer to an unseen statement"}
+{"id": "ct:d0ca9a3-d0328f7", "verdict": "ok", "en": ["I am going.", "I am leaving.", "I go.", "I walk."]}
+{"id": "r1:70735123a-7071fee1a", "verdict": "reject", "reason": "needs context: pro-verb answer to an unseen question"}
+{"id": "r1:7074bdbee-70726f16a", "verdict": "reject", "reason": "needs context: echo question fragment"}
+{"id": "r1:74907e590-749616aa6", "verdict": "ok", "en": ["I am not going.", "I am not leaving.", "I do not go.", "I do not walk."]}
+{"id": "r1:9a796a4e1-9a7957b47", "verdict": "reject", "reason": "needs context: echo question, unclear 'det'"}
+{"id": "r1:9a7ef5cc9-9a78537ad", "verdict": "reject", "reason": "needs context: echo question, unclear 'det'"}
+{"id": "r1:a0ec7f955-a0e59465a", "verdict": "ok", "en": ["She knows that.", "She knows it."]}
+{"id": "r1:a5900c7f6-a59274acc", "verdict": "ok", "en": ["She does it.", "She is doing it.", "She does that."]}
+{"id": "r1:a598dadaa-a5938d45d", "verdict": "ok", "en": ["She knows that.", "That she knows.", "She knows it."]}
+{"id": "r1:acb5d7926-acb7fd343", "verdict": "reject", "reason": "needs context: echo question"}
+{"id": "r1:acb61572e-acb6dce50", "verdict": "reject", "reason": "needs context: echo question fragment"}
+{"id": "r1:acbc74198-acb143387", "verdict": "reject", "reason": "needs context: unfinished fragment"}
+{"id": "r1:acbcbfbee-acba8fe27", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "r1:c4d4cfca6-c4d5055e1", "verdict": "ok", "en": ["You know that.", "That you know.", "You know it."]}
+{"id": "r1:cb468436d-cb46b6121", "verdict": "reject", "reason": "contains a foreign word (fière)"}
+{"id": "r1:cb48fb467-cb45a93d6", "verdict": "reject", "reason": "needs context: unclear meaning of 'har' with a person"}
+{"id": "r1:d2737ec01-d278cd187", "verdict": "ok", "en": ["He does it.", "He is doing it.", "He does that."]}
+{"id": "r1:d2781aff9-d2700196f", "verdict": "ok", "en": ["When is he coming?", "When does he come?"]}
+{"id": "r1:d27b84957-d2714b9c0", "verdict": "ok", "en": ["I do it.", "I am doing it.", "I will do it.", "I do that."]}
+{"id": "r1:dd091a4e0-dd0f56207", "verdict": "ok", "en": ["Is she coming back?", "Does she come back?", "Will she come back?"]}
+{"id": "r1:de08779f3-de02e8ea1", "verdict": "reject", "reason": "specific person a learner cannot place (Anna-Greta Leijon); fragment"}
+{"id": "r1:de0ef7f1a-de0460e67", "verdict": "ok", "en": ["Here it comes!"]}
+{"id": "r1:fbc3b61fb-fbcc255d2", "verdict": "reject", "reason": "needs context: ambiguous 'står det' (it stands / it says)"}
+{"id": "r1:fbc5eb26f-fbceb26d6", "verdict": "reject", "reason": "colloquial spelling (dom)"}
+{"id": "r1:0776a48ce-077fe6763", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:077cac4cd-077d7af76", "verdict": "ok", "en": ["Dan is coming.", "Dan comes."]}
+{"id": "r1:077fad6bf-07713fae3", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:0e909e6b0-0e9244f47", "verdict": "reject", "reason": "punctuation error: comma missing after the name"}
+{"id": "r1:2df2de09b-2df1dd5c5", "verdict": "ok", "en": ["I do not do it.", "I am not doing it.", "I do not do that.", "I will not do it."]}
+{"id": "r1:353801a72-353a576b0", "verdict": "ok", "en": ["Do you know that, Mangaliso?", "Do you know it, Mangaliso?"]}
+{"id": "r1:4572a1eb-4573983e", "verdict": "reject", "reason": "needs context: echo question"}
+{"id": "r1:4b743208b-4b7f805ff", "verdict": "ok", "en": ["I am Bibi Engfeldt."]}
+{"id": "r1:4b7c0d48e-4b749ab33", "verdict": "ok", "en": ["Is Karl-Erik coming?", "Does Karl-Erik come?"]}
+{"id": "r1:4b7efba54-4b7ff12bf", "verdict": "ok", "en": ["God knows."]}
+{"id": "r1:4e0035eb6-4e059d727", "verdict": "ok", "en": ["Is he not here?"]}
+{"id": "r1:4e04b02f5-4e09e5149", "verdict": "reject", "reason": "needs context: fragment, answer to an unseen question"}
+{"id": "r1:4e06c2436-4e0721ae7", "verdict": "reject", "reason": "non-standard Swedish (double negation), not something to imitate"}
+{"id": "r1:4e07cfb9a-4e089944c", "verdict": "ok", "en": ["Is he coming?", "Does he come?"]}
+{"id": "r1:4e0e0ad7c-4e055d74a", "verdict": "reject", "reason": "punctuation error: comma missing before the name; name a learner cannot place"}
+{"id": "r1:4fe3aa6dd-4fe822a1b", "verdict": "ok", "en": ["Do you know?"]}
+{"id": "r1:5d98d6f0e-5d9ab3d28", "verdict": "reject", "reason": "needs context: echo question, unclear 'det'"}
+{"id": "r1:6e580b0e7-6e5a610bf", "verdict": "reject", "reason": "needs context: answer to an unseen statement"}
+{"id": "r1:6e5906c4e-6e5d611b7", "verdict": "ok", "en": ["Why do you do it?", "Why are you doing it?", "Why do you do that?", "Why are you doing that?"]}
+{"id": "r1:74975c795-749ab3dbd", "verdict": "ok", "en": ["They are going.", "They are leaving.", "They go.", "They walk."]}
+{"id": "r1:749d6bc32-749da0b80", "verdict": "reject", "reason": "needs context: emphatic reply to an unseen statement"}
+{"id": "r1:749e14c2c-7491ef98c", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "r1:749ef1821-7491856c8", "verdict": "ok", "en": ["He does not know that.", "That he does not know.", "He does not know it."]}
+{"id": "r1:749fecba6-749b5edbb", "verdict": "reject", "reason": "needs context: echo question fragment"}
+{"id": "r1:7c36c2e2-7c324a14", "verdict": "reject", "reason": "needs context: ambiguous without its context (fronted 'varför')"}
+{"id": "r1:7c3835a2-7c36b217", "verdict": "ok", "en": ["Sara and Einar are coming.", "Sara and Einar come."]}

@@ -224,3 +224,126 @@
 {"id": "8s:9630174", "verdict": "reject", "reason": "specific news event"}
 {"id": "8s:9649c3c", "verdict": "ok", "en": ["People are short of food.", "People have little food."]}
 {"id": "8s:a4c8af5", "verdict": "ok", "en": ["Five people are missing after the accident."]}
+{"id": "ct:1a2415f0-1a0d131d", "verdict": "ok", "en": ["What is your profession?", "What is your occupation?", "What do you do for a living?"]}
+{"id": "r1:56cdce93c-56c127e01", "verdict": "ok", "en": ["Mother helps out.", "Mother is helping out.", "Mother helps."]}
+{"id": "ct:f002432a-f0a45a2e", "verdict": "ok", "en": ["I have a son."]}
+{"id": "ct:a2752f0-a2c194e", "verdict": "ok", "en": ["Is Bosse a taxi driver?"]}
+{"id": "r1:0773220d1-0772f6e09", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "ct:2c0f642e-2c74fe65", "verdict": "ok", "en": ["Do you have siblings?", "Do you have any siblings?", "Do you have brothers and sisters?"]}
+{"id": "ct:f0da4a13-f0aed6d7", "verdict": "ok", "en": ["By the way, you do have a daughter.", "By the way, you have a daughter, after all."]}
+{"id": "ct:f0381b07-f0bf26b2", "verdict": "ok", "en": ["It is nine o'clock and Lasse comes to work.", "It is nine o'clock and Lasse arrives at work.", "It is nine o'clock and Lasse is coming to work."]}
+{"id": "r1:0f9cdca3f-0f93673a4", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "ct:a2a3447-a2d1a87", "verdict": "ok", "en": ["Klara does not write.", "Klara is not writing."]}
+{"id": "ct:1a2b9951-1ad99785", "verdict": "ok", "en": ["What is his profession?", "What is his occupation?", "What does he do for a living?"]}
+{"id": "r1:d39b9acee-d39d24a5d", "verdict": "ok", "en": ["I am a nurse."]}
+{"id": "r1:5d9ede757-5d96a624b", "verdict": "ok", "en": ["Where is mother?"]}
+{"id": "ct:fa167e75-face68ee", "verdict": "ok", "en": ["Ellen also has a son, Emil, who lives with them."]}
+{"id": "ct:fae1e7e2-fab59483", "verdict": "ok", "en": ["Bosse is a taxi driver."]}
+{"id": "ct:f070c7a4-f0916dc4", "verdict": "ok", "en": ["I have a sister who is a priest.", "I have a sister who is a minister."]}
+{"id": "ct:f0a6c189-f077e694", "verdict": "ok", "en": ["I have only one child, a daughter.", "I only have one child, a daughter."]}
+{"id": "r1:ce25814d6-ce256ca68", "verdict": "ok", "en": ["It is the school that arranges it.", "It is the school that organizes it.", "It is the school that is arranging it."]}
+{"id": "ct:2cc93a61-2cecc7ee", "verdict": "ok", "en": ["What, is it true?", "What, is that true?"]}
+{"id": "ct:f0113bba-f0ddc0a4", "verdict": "ok", "en": ["It is nine o'clock."]}
+{"id": "ct:9dce9e4e-9d7152df", "verdict": "ok", "en": ["What is missing?"]}
+{"id": "8s:f046739", "verdict": "ok", "en": ["The school has six hundred pupils.", "The school has six hundred students."]}
+{"id": "8s:7b41f96", "verdict": "reject", "reason": "unclear meaning out of context (under tre år)"}
+{"id": "ct:1a2cb4b5-1a959546", "verdict": "ok", "en": ["It takes about an hour.", "It takes an hour, roughly.", "It takes approximately an hour."]}
+{"id": "ct:2916bf7-29116f7", "verdict": "ok", "en": ["It is eight o'clock in the morning.", "It is eight in the morning."]}
+{"id": "ct:1a54d9a6-1aba10a5", "verdict": "reject", "reason": "exercise material: question about unseen audio, with list letter"}
+{"id": "r1:8d901e57f-8d91ee7d7", "verdict": "ok", "en": ["He is at the office.", "He is in the office."]}
+{"id": "r1:ac544921-ac56b4b8", "verdict": "ok", "en": ["Some of us are sons."]}
+{"id": "ct:a2c1eb2-a212e0a", "verdict": "reject", "reason": "not to imitate: comma before att"}
+{"id": "ct:f0db3163-f099a3c8", "verdict": "ok", "en": ["I have no siblings.", "I do not have any siblings.", "I have no brothers or sisters."]}
+{"id": "r1:01d055b1c-01d9eb3ef", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "ct:9dd28a4d-9daffe18", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "r1:a5976965b-a59ac8029", "verdict": "ok", "en": ["I have several fantastic jobs in the works.", "I have several fantastic jobs under way.", "I have several fantastic jobs coming up."]}
+{"id": "8s:c496a2a", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "8s:dbdbd29", "verdict": "ok", "en": ["The problem is that there is a lack of money.", "The problem is that money is lacking.", "The problem is that money is missing."]}
+{"id": "8s:0aaa199", "verdict": "ok", "en": ["Five hundred people will get jobs there.", "Five hundred people are going to get jobs there."]}
+{"id": "8s:7e0a13a", "verdict": "ok", "en": ["Now women often have about two children.", "Nowadays women often have about two children."]}
+{"id": "ct:f092539b-f00bc42a", "verdict": "ok", "en": ["It is half past seven in the evening.", "It is seven thirty in the evening."]}
+{"id": "ct:2c0b1923-2c63655d", "verdict": "ok", "en": ["That is exciting, isn't it?", "It is exciting, isn't it?"]}
+{"id": "ct:a2b31eb-a2494dc", "verdict": "ok", "en": ["What are you writing?", "What do you write?"]}
+{"id": "ct:f0439b85-f077605f", "verdict": "ok", "en": ["What is Olle's profession?", "What is Olle's occupation?", "What does Olle do for a living?"]}
+{"id": "r1:7e46efd3a-7e44a53c2", "verdict": "ok", "en": ["She works at a small factory.", "She works in a small factory.", "She is working at a small factory."]}
+{"id": "r1:8d95e4a91-8d9c362e6", "verdict": "ok", "en": ["He works in an office.", "He works at an office."]}
+{"id": "r1:7e4cb619e-7e4609077", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "r1:4e03c996c-4e003d5e6", "verdict": "ok", "en": ["The priest also drops in sometimes.", "The priest drops by sometimes too.", "The priest looks in sometimes too."]}
+{"id": "r1:a09ffe07b-a0940d7d7", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "8s:4c7a0a8", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:4b7524ce9-4b76ee3d8", "verdict": "reject", "reason": "colloquial spelling: va for vad"}
+{"id": "8s:4c64cd4", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:3531d87ce-3538f25b6", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "ct:2c023bef-2c738547", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "ct:a213178-a276e82", "verdict": "ok", "en": ["What does Hassan do at half past seven in the morning?", "What is Hassan doing at half past seven in the morning?", "What does Hassan do at seven thirty in the morning?"]}
+{"id": "lb:b1e5ce920-b1b525988", "verdict": "ok", "en": ["It is exciting, actually!", "It is actually exciting!"]}
+{"id": "r1:ac5209f9-ac50a322", "verdict": "ok", "en": ["There are many professions.", "There are many occupations."]}
+{"id": "r1:4b7f73120-4b7567f2b", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:9a7405677-9a76e6dbe", "verdict": "reject", "reason": "unusual colloquial word (rättvisefnatt)"}
+{"id": "r1:672981847-6721dbf0c", "verdict": "ok", "en": ["I must speak with a priest.", "I have to talk to a priest.", "I must talk to a priest."]}
+{"id": "r1:fbc22cf6b-fbc814be9", "verdict": "ok", "en": ["Do you have any siblings?", "Do you have any brothers or sisters?"]}
+{"id": "r1:8dae6ac8c-8daa14c3f", "verdict": "ok", "en": ["He meets her outside the school every day."]}
+{"id": "8s:7295a3b", "verdict": "ok", "en": ["Organizing the Olympics is good business.", "To organize the Olympics is good business.", "Arranging the Olympics is a good deal."]}
+{"id": "lb:104de8a3-103c6f5e", "verdict": "ok", "en": ["He is good, even if he is not like Tessa.", "He is good, even though he is not like Tessa."]}
+{"id": "r1:d39fabb2d-d39345308", "verdict": "ok", "en": ["She is fantastic.", "She is amazing."]}
+{"id": "r1:61faece18-61fe03217", "verdict": "reject", "reason": "colloquial fragment without subject (va as tag)"}
+{"id": "ct:a228412-a24d59e", "verdict": "ok", "en": ["Anna is nine years old now.", "Anna is nine now."]}
+{"id": "r1:ed6f8a0c6-ed641407d", "verdict": "ok", "en": ["It is missing."]}
+{"id": "8s:f975509", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:030cf77", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "ct:a2aecd2-a212f04", "verdict": "ok", "en": ["I am home again at about eight o'clock.", "I am home again around eight o'clock.", "I am back home at about eight o'clock."]}
+{"id": "ct:a4b4e1c-a41fdad", "verdict": "ok", "en": ["It is going to be so exciting.", "It will be so exciting."]}
+{"id": "r1:5d987004d-5d9269a40", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "ct:a2c9bb7-a2054c4", "verdict": "ok", "en": ["She does not write.", "She is not writing."]}
+{"id": "r1:0e9690c3b-0e95500eb", "verdict": "ok", "en": ["Mother looks tired."]}
+{"id": "r1:0e9d7a93a-0e9bb7152", "verdict": "ok", "en": ["Does mother understand?"]}
+{"id": "r1:bb93134d5-bb90a6236", "verdict": "ok", "en": ["Do you have no mother?", "Do you not have a mother?"]}
+{"id": "r1:0e951ad45-0e933e44d", "verdict": "ok", "en": ["Mother knows how it will be!", "Mother knows how it will turn out!"]}
+{"id": "r1:694055f3a-6948b310f", "verdict": "ok", "en": ["I think you should become a priest!", "I think that you should become a priest!"]}
+{"id": "8s:c49b4fd", "verdict": "ok", "en": ["Students will be able to live there.", "Students are going to be able to live there."]}
+{"id": "r1:8d92fb7c7-8d98b434e", "verdict": "reject", "reason": "context: disconnected clauses"}
+{"id": "r1:fbc461962-fbc0040e5", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:f923c07", "verdict": "ok", "en": ["Many of them are students."]}
+{"id": "r1:fbce03eb1-fbc8d6905", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "r1:fbcc03331-fbc35f10e", "verdict": "reject", "reason": "not to imitate: unusual verb-first conditional"}
+{"id": "8s:f306209", "verdict": "ok", "en": ["More doctors and nurses are needed."]}
+{"id": "8s:cc1481d", "verdict": "reject", "reason": "specific organisation and unclear reference"}
+{"id": "8s:dbc5742", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "8s:f31458f", "verdict": "ok", "en": ["Many new doctors and nurses are needed."]}
+{"id": "8s:f9c271f", "verdict": "ok", "en": ["They will get to talk to a nurse.", "They are going to get to talk to a nurse.", "They will get to speak with a nurse."]}
+{"id": "8s:4602996", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:46514fb", "verdict": "ok", "en": ["That means exciting matches and a lot of money.", "It means exciting matches and a lot of money.", "That means exciting games and lots of money."]}
+{"id": "8s:4cba355", "verdict": "ok", "en": ["Companies can get money to arrange jobs.", "Companies can get money for arranging jobs."]}
+{"id": "8s:727a9db", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "ct:f0fea1bb-f01708a4", "verdict": "ok", "en": ["What are they writing?", "What do they write?"]}
+{"id": "ct:1ac8e8eb-1a88a763", "verdict": "ok", "en": ["He writes to Monica.", "He is writing to Monica."]}
+{"id": "ct:9d070938-9de42429", "verdict": "reject", "reason": "exercise material: question about unseen text"}
+{"id": "ct:a267b1d-a20107e", "verdict": "ok", "en": ["Why do you not write?", "Why are you not writing?"]}
+{"id": "ct:a2680a2-a232b0e", "verdict": "ok", "en": ["He writes.", "He is writing."]}
+{"id": "ct:a27c169-a25dcda", "verdict": "ok", "en": ["Does she write?", "Is she writing?"]}
+{"id": "ct:a288a87-a2842f0", "verdict": "ok", "en": ["Does Linda write?", "Is Linda writing?"]}
+{"id": "ct:a2a3419-a2c7ab5", "verdict": "ok", "en": ["She writes.", "She is writing."]}
+{"id": "r1:077298dcf-077c20eec", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "ct:a2d2166-a2323ae", "verdict": "ok", "en": ["What does Lisa want to write?"]}
+{"id": "ct:d016c17-d07a5f3", "verdict": "ok", "en": ["Pelle is waiting outside Ullevi.", "Pelle waits outside Ullevi."]}
+{"id": "ct:fa6bdfd1-fa263fee", "verdict": "ok", "en": ["I am sitting and writing.", "I sit and write.", "I am sitting writing."]}
+{"id": "ct:fa7c4855-fa99fe24", "verdict": "ok", "en": ["I cannot write.", "I am not able to write."]}
+{"id": "r1:7c3d8b87-7c30dc11", "verdict": "reject", "reason": "context: unclear reference"}
+{"id": "r1:7e459aef0-7e4b40e92", "verdict": "ok", "en": ["The car is waiting outside.", "The car waits outside."]}
+{"id": "r1:a0ee07051-a0e4629e9", "verdict": "ok", "en": ["I am outside."]}
+{"id": "r1:d024ed44-d0284265", "verdict": "reject", "reason": "colloquial spelling: va for vad"}
+{"id": "r1:0e9352df1-0e9fc8559", "verdict": "ok", "en": ["I am waiting here outside.", "I am waiting out here.", "I will wait out here."]}
+{"id": "r1:0e93fb4e8-0e9745eff", "verdict": "ok", "en": ["It is absolutely fantastic!", "It is completely fantastic!", "It is totally fantastic!"]}
+{"id": "ct:faa3238f-fa7e4e2a", "verdict": "ok", "en": ["I cannot write, you know.", "After all, I cannot write."]}
+{"id": "r1:29e425c0f-29e465e1f", "verdict": "ok", "en": ["Do you write every day?"]}
+{"id": "ct:9dd39981-9d2e05ba", "verdict": "ok", "en": ["What do you think she writes?", "What do you think she is writing?", "What do you think that she writes?"]}
+{"id": "ct:a4b345a-a402ce6", "verdict": "ok", "en": ["Daniel thinks that Åsa is fantastic.", "Daniel thinks Åsa is fantastic.", "Daniel thinks that Åsa is amazing."]}
+{"id": "r1:375dac9b5-37598e904", "verdict": "reject", "reason": "colloquial spelling: va for vad"}
+{"id": "ct:f041abfb-f0e4463f", "verdict": "ok", "en": ["What do you do at half past eight?", "What are you doing at half past eight?", "What do you do at eight thirty?"]}
+{"id": "r1:4b73ab51a-4b7a0f508", "verdict": "reject", "reason": "colloquial spelling: va for vad"}
+{"id": "r1:4b7b704c6-4b73387ff", "verdict": "reject", "reason": "context: fragment without subject or main clause"}
+{"id": "ct:f0d5bab4-f06865ab", "verdict": "ok", "en": ["I do not like writing.", "I do not like to write."]}
+{"id": "ct:fa406047-fa76b139", "verdict": "ok", "en": ["We think you are fantastically good.", "We think that you are fantastically good.", "We think you are amazingly good."]}
+{"id": "r1:7074e0321-70790b7bb", "verdict": "reject", "reason": "context: unknown person"}
+{"id": "ct:fa8529f0-fa77267c", "verdict": "ok", "en": ["They are several hundred years old."]}
+{"id": "r1:7e4cb1042-7e4b39883", "verdict": "reject", "reason": "error: misspelled name (Getrud)"}

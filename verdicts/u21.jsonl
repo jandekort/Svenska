@@ -218,3 +218,112 @@
 {"id": "lb:b181eea66-b1db177ab", "verdict": "ok", "en": ["Who is going to ride first?", "Who will ride first?"]}
 {"id": "8s:4cbfc27", "verdict": "ok", "en": ["I am very happy.", "I am very glad."]}
 {"id": "lb:b1a12ff18-b1d8da813", "verdict": "ok", "en": ["We must ride back.", "We have to ride back."]}
+{"id": "ct:a266364-a25f495", "verdict": "ok", "en": ["When do you write letters?"]}
+{"id": "ct:1a4e559d-1a00b89d", "verdict": "ok", "en": ["Anna is sitting at the computer.", "Anna sits at the computer."]}
+{"id": "ct:2c0c12af-2cd5320c", "verdict": "reject", "reason": "error: question without question mark"}
+{"id": "r1:9a7e4a1df-9a7153d3d", "verdict": "ok", "en": ["Shall I close the window?", "Should I close the window?", "Shall I shut the window?"]}
+{"id": "r1:7c35dc98-7c35b442", "verdict": "reject", "reason": "colloquial spelling: sån"}
+{"id": "8s:7200c18", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f993951", "verdict": "ok", "en": ["Things go very fast.", "Things are going very fast.", "Things go very quickly."]}
+{"id": "8s:0ab3497", "verdict": "ok", "en": ["Several parties think the same thing.", "Several parties think the same."]}
+{"id": "8s:1346d99", "verdict": "ok", "en": ["Some people have no home at all.", "Some people do not have a home at all."]}
+{"id": "lb:32230e5d6-329b30f7a", "verdict": "ok", "en": ["The one who gets the chance to buy their apartment does it.", "Anyone who gets the chance to buy their apartment does so.", "Anyone who gets the chance to buy their flat does so."]}
+{"id": "lb:2aa81865-2a4c8450", "verdict": "ok", "en": ["Inez now knows exactly how she wants her room.", "Inez knows now exactly how she wants her room."]}
+{"id": "r1:8d90f3516-8d98dbbf0", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f9f8464", "verdict": "ok", "en": ["Many new cars are quiet.", "Many new cars are silent."]}
+{"id": "ct:a29aa29-a26eae7", "verdict": "ok", "en": ["Klara does not write letters.", "Klara is not writing letters."]}
+{"id": "r1:a0e28392b-a0e116b1c", "verdict": "ok", "en": ["I open a door.", "I am opening a door."]}
+{"id": "8s:85c2345", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85312b0", "verdict": "ok", "en": ["The city is full of water and old houses.", "The town is full of water and old houses."]}
+{"id": "lb:b1ae7b5e2-b11a25155", "verdict": "ok", "en": ["I am not sure where the house is.", "I am not sure where the house is located."]}
+{"id": "lb:8a56a4ddb-8ae39e928", "verdict": "ok", "en": ["He decides on important things.", "He decides about important things.", "He makes decisions about important things."]}
+{"id": "8s:7ea77bf", "verdict": "ok", "en": ["All the things are very small.", "All things are very small."]}
+{"id": "lb:32b6406f2-3202f6598", "verdict": "ok", "en": ["All parties already agree on two things.", "All the parties already agree on two things."]}
+{"id": "8s:13bc90b", "verdict": "ok", "en": ["It depends on different things.", "It depends on various things."]}
+{"id": "8s:13cb3a4", "verdict": "ok", "en": ["But he wants to have his home here.", "Though he wants to have his home here.", "But he wants his home here."]}
+{"id": "ct:4c2b33de-4c46c822", "verdict": "ok", "en": ["Do you still sell computers?", "Are you still selling computers?"]}
+{"id": "r1:5d95da5ec-5d9c6f8d7", "verdict": "ok", "en": ["Grandmother has such rooms.", "Grandma has rooms like that.", "Grandmother has rooms like that."]}
+{"id": "ct:a20abf3-a27d885", "verdict": "ok", "en": ["At three o'clock they close.", "They close at three o'clock.", "They close at three."]}
+{"id": "8s:7bb3714", "verdict": "ok", "en": ["It is about important things.", "This is about important things."]}
+{"id": "8s:85534ce", "verdict": "reject", "reason": "not to imitate: lite saker"}
+{"id": "8s:03e5af6", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:0aab993", "verdict": "ok", "en": ["He has just finished his second book for children.", "He is just finished with his second book for children.", "He has just finished his second children's book."]}
+{"id": "r1:353eafce7-35345f18b", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a21a1f9-a27c99a", "verdict": "ok", "en": ["Where does Lisa read the newspaper?", "Where is Lisa reading the newspaper?", "Where does Lisa read the paper?"]}
+{"id": "ct:a2ba024-a22e4dd", "verdict": "ok", "en": ["She does not write letters.", "She is not writing letters."]}
+{"id": "r1:4e0372238-4e0590b8b", "verdict": "ok", "en": ["Nuala goes to the door.", "Nuala walks to the door.", "Nuala is going to the door."]}
+{"id": "ct:f00e033b-f0c9d81b", "verdict": "ok", "en": ["I have a computer."]}
+{"id": "ct:a228ecf-a271cbf", "verdict": "ok", "en": ["They close at three o'clock.", "They close at three."]}
+{"id": "8s:f346058", "verdict": "ok", "en": ["Only one thing is completely certain.", "Only one thing is quite certain.", "Only one thing is completely sure."]}
+{"id": "8s:85c2e66", "verdict": "ok", "en": ["The book is important."]}
+{"id": "r1:457522d8-457eca79", "verdict": "ok", "en": ["I probably have to go now, it is late.", "I should probably go now, it is late.", "I probably must go now, it is late."]}
+{"id": "r1:fbc638545-fbcd278a3", "verdict": "ok", "en": ["Tremendous things are happening around them all the time.", "Huge things happen around them all the time.", "All the time tremendous things are happening around them."]}
+{"id": "8s:f34f2ce", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:00e016bc-00e3be41", "verdict": "ok", "en": ["Is it really possible?", "Is that really possible?"]}
+{"id": "8s:3ebd4b3", "verdict": "ok", "en": ["It depends on several things.", "That depends on several things."]}
+{"id": "r1:acb55bc7f-acb2ad2a5", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:2a0ee826-2a1236f6", "verdict": "ok", "en": ["Martina is also quiet.", "Martina is quiet too.", "Martina is also silent."]}
+{"id": "r1:0e9b8fa7f-0e9ed47bf", "verdict": "ok", "en": ["It feels a little strange, that is the whole thing.", "It feels a bit strange, that is the whole thing.", "It feels a little odd, that is the whole thing."]}
+{"id": "ct:1a4da2c2-1a6465fc", "verdict": "ok", "en": ["My house is big.", "My house is large."]}
+{"id": "ct:a2d14c6-a24b7a6", "verdict": "ok", "en": ["Can you open the window?", "Could you open the window?"]}
+{"id": "8s:f340519", "verdict": "ok", "en": ["Many think that his books are quite easy to read.", "Many people think that his books are quite easy to read.", "Many think his books are fairly easy to read."]}
+{"id": "r1:4e090cb54-4e0e3a026", "verdict": "ok", "en": ["He looks towards the door.", "He is looking towards the door.", "He looks toward the door."]}
+{"id": "ct:f042a244-f0b4b8c1", "verdict": "ok", "en": ["Anna has a room."]}
+{"id": "r1:6e562e7e8-6e51c8fd3", "verdict": "reject", "reason": "ambiguous: full meaning drunk"}
+{"id": "r1:bb90dc105-bb927bab2", "verdict": "ok", "en": ["We close at seven o'clock.", "We close at seven."]}
+{"id": "r1:a5963c677-a595cde46", "verdict": "reject", "reason": "colloquial spelling: såna"}
+{"id": "r1:00eff596-00ef8c32", "verdict": "ok", "en": ["Do you really think so?", "Do you really believe that?", "Do you really think that?"]}
+{"id": "lb:b13f44ac7-b1538a418", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:037a2a9", "verdict": "ok", "en": ["It can depend on other things.", "It may depend on other things.", "It may be due to other things."]}
+{"id": "ct:fac0dec2-fa71313a", "verdict": "ok", "en": ["This is your chance."]}
+{"id": "lb:2a782405-2ad482db", "verdict": "ok", "en": ["They are completely silent.", "They are completely quiet.", "Completely silent they are."]}
+{"id": "ct:1a7cc34b-1ac633fe", "verdict": "ok", "en": ["My car is nice.", "My car is fine."]}
+{"id": "ct:1ade56c0-1a150741", "verdict": "ok", "en": ["My house is nice.", "My house is fine."]}
+{"id": "r1:6e5b2e272-6e5247600", "verdict": "ok", "en": ["It is my watch.", "That is my watch.", "It is my clock."]}
+{"id": "r1:839d946a7-8399b2899", "verdict": "ok", "en": ["He knows his stuff.", "He knows his things."]}
+{"id": "8s:f339142", "verdict": "reject", "reason": "specific title a learner cannot place"}
+{"id": "r1:a09c72f66-a091bb636", "verdict": "ok", "en": ["Where is my home?"]}
+{"id": "r1:bb9ffceb0-bb95a15f3", "verdict": "ok", "en": ["It is my home.", "That is my home."]}
+{"id": "8s:061e982", "verdict": "ok", "en": ["They often need their cars."]}
+{"id": "r1:d02d048b-d02b6beb", "verdict": "ok", "en": ["We take my car.", "We are taking my car.", "We will take my car."]}
+{"id": "r1:28938d3c0-289d9045a", "verdict": "ok", "en": ["It is the police's business.", "That is a matter for the police.", "It is a matter for the police."]}
+{"id": "lb:2ac8cd72-2a217be5", "verdict": "ok", "en": ["It is mum's stone.", "It is mom's stone.", "That is mum's stone."]}
+{"id": "r1:d27d470ea-d27973029", "verdict": "ok", "en": ["Sam's car is outside.", "Sam's car is standing outside.", "Sam's car is parked outside."]}
+{"id": "r1:4e01f7de7-4e04985ad", "verdict": "ok", "en": ["Is it not Burke's car?", "Is that not Burke's car?"]}
+{"id": "lb:10e978cd-1002630c", "verdict": "ok", "en": ["Milo walks up to Maria's car.", "Milo goes up to Maria's car.", "Milo is walking up to Maria's car."]}
+{"id": "lb:10febbde-10714c2c", "verdict": "ok", "en": ["They come out of Jansson's house.", "They are coming out of Jansson's house.", "They come out of the Janssons' house."]}
+{"id": "lb:2a74743c-2a5616f8", "verdict": "ok", "en": ["Martin's things have to fit too, after all.", "Martin's things must fit too, after all.", "Martin's things also have to fit, of course."]}
+{"id": "r1:d278e419d-d27392b47", "verdict": "ok", "en": ["Charles drives towards Laura's house.", "Charles is driving towards Laura's house.", "Charles drives toward Laura's house."]}
+{"id": "lb:2a1a0c23-2a067c62", "verdict": "ok", "en": ["You cannot take another person's house!", "One cannot take another person's house!", "You cannot take another human being's house!"]}
+{"id": "8s:7b4fa16", "verdict": "ok", "en": ["Sweden's police officers are going to get new cars.", "Sweden's police officers will get new cars.", "Sweden's police are going to get new cars."]}
+{"id": "8s:be07af7", "verdict": "reject", "reason": "error: spelling EUs"}
+{"id": "r1:d27e08a18-d2728b339", "verdict": "ok", "en": ["She does not recognise Sam's car.", "She does not recognize Sam's car."]}
+{"id": "r1:8d92d845f-8d9768f66", "verdict": "reject", "reason": "grammar: conditional by inversion"}
+{"id": "r1:d27719027-d27261281", "verdict": "ok", "en": ["The door to Sam's room is still open."]}
+{"id": "8s:13876a8", "verdict": "reject", "reason": "specific organisation"}
+{"id": "r1:1494f200a-14912d36b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:56c4982e3-56c6acfa6", "verdict": "reject", "reason": "opaque idiom: hålla hus"}
+{"id": "r1:7e4a32cdb-7e46ee0b8", "verdict": "ok", "en": ["The house is very old."]}
+{"id": "ct:a27b5f0-a22f499", "verdict": "ok", "en": ["He does not read the newspaper.", "He is not reading the newspaper.", "He does not read the paper."]}
+{"id": "8s:f3959d9", "verdict": "ok", "en": ["The newspaper needs to save money."]}
+{"id": "ct:a29ea52-a2409b5", "verdict": "ok", "en": ["When do you read the newspaper?", "When do you read the paper?"]}
+{"id": "ct:a2ce41b-a242ce8", "verdict": "ok", "en": ["He is reading a letter.", "He reads a letter."]}
+{"id": "r1:d2734ddaf-d27b2be62", "verdict": "ok", "en": ["Bill holds the door open.", "Bill is holding the door open.", "Bill holds open the door."]}
+{"id": "8s:06b887b", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a094eee4-8aa262ab7", "verdict": "ok", "en": ["Everyone may read these letters.", "Everyone is allowed to read these letters.", "Everybody may read these letters."]}
+{"id": "ct:d007b64-d02e261", "verdict": "ok", "en": ["Can you close the window?", "Could you close the window?", "Can you shut the window?"]}
+{"id": "r1:ed6cb15be-ed6474886", "verdict": "ok", "en": ["His car is gone.", "His car is missing."]}
+{"id": "ct:d04ce31-d024845", "verdict": "ok", "en": ["Do you want to close the window?", "Will you close the window?", "Do you want to shut the window?"]}
+{"id": "r1:0e947b4cb-0e9065d12", "verdict": "ok", "en": ["We are going to sell the house, after all.", "After all, we are going to sell the house.", "We are going to sell the house, you know."]}
+{"id": "r1:0f9605c23-0f978b6f5", "verdict": "ok", "en": ["Is that him outside the door?", "Is it him outside the door?", "Is it he outside the door?"]}
+{"id": "r1:4b7292fbb-4b72b8c93", "verdict": "ok", "en": ["The window is open."]}
+{"id": "ct:f01b8d02-f0e0be9d", "verdict": "ok", "en": ["He answers letters.", "He replies to letters.", "He is answering letters."]}
+{"id": "r1:4fe6bd4bb-4fe4071b0", "verdict": "ok", "en": ["One always needs houses, after all.", "You always need houses, after all.", "People always need houses, after all."]}
+{"id": "r1:50259ab14-5028d11ab", "verdict": "ok", "en": ["The house is gone."]}
+{"id": "r1:56c0fcbad-56c6b3a95", "verdict": "ok", "en": ["She has all her books.", "She has all of her books."]}
+{"id": "ct:f096ec1c-f097645b", "verdict": "ok", "en": ["Is my car back?"]}
+{"id": "r1:749c25ae4-749b1c9fd", "verdict": "ok", "en": ["The door is open.", "The door stands open.", "The door is standing open."]}
+{"id": "r1:7e42b95fd-7e4321ef6", "verdict": "ok", "en": ["The room is big.", "The room is large."]}
+{"id": "8s:7e5f529", "verdict": "ok", "en": ["They also hand out newspapers.", "They also deliver newspapers.", "They hand out newspapers too."]}
+{"id": "ct:f0ac7604-f0fc8f92", "verdict": "ok", "en": ["Is your watch right?", "Is your clock right?", "Does your watch show the right time?"]}
+{"id": "r1:a0ec06a18-a0efe61e0", "verdict": "ok", "en": ["Others repaint their houses.", "Others are repainting their houses."]}

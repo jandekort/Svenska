@@ -192,3 +192,137 @@
 {"id": "8s:0aa9cd2", "verdict": "ok", "en": ["We have nothing to eat.", "We do not have anything to eat."]}
 {"id": "lb:8ae106937-8a1af6915", "verdict": "ok", "en": ["Do you need help eating?", "Do you need help with eating?", "Do you need help to eat?"]}
 {"id": "lb:b15587705-b168b55c5", "verdict": "ok", "en": ["May I sleep over at your place?", "Can I sleep over at your place?", "May I stay over at your place?"]}
+{"id": "ct:fa3f4a63-fa768b2e", "verdict": "ok", "en": ["Lisa is an actress."]}
+{"id": "8s:dbe57fe", "verdict": "ok", "en": ["Several women are on the list."]}
+{"id": "r1:0f99bc272-0f9784771", "verdict": "ok", "en": ["Where do you come from?", "Where are you from?"]}
+{"id": "r1:d024f327-d02bd71f", "verdict": "ok", "en": ["Grandfather continues to read.", "Grandpa continues to read.", "Grandfather keeps reading."]}
+{"id": "r1:ebc1b426f-ebc040945", "verdict": "ok", "en": ["One takes risks.", "You take risks."]}
+{"id": "8s:96919c2", "verdict": "ok", "en": ["Now children are getting sick.", "Now children get sick.", "Now children are getting ill."]}
+{"id": "ct:f0b5395a-f049082d", "verdict": "ok", "en": ["Am I doing something wrong?", "Am I making a mistake?", "Am I doing it wrong?"]}
+{"id": "8s:96afb5e", "verdict": "ok", "en": ["The cousin is called Dilan.", "The cousin's name is Dilan."]}
+{"id": "8s:061439d", "verdict": "ok", "en": ["Twelve people are now receiving care in hospital.", "Twelve people are now getting care in the hospital."]}
+{"id": "r1:61f8b0321-61f3dfa30", "verdict": "ok", "en": ["Is the food good at the hospital?", "Is the food good in the hospital?"]}
+{"id": "8s:132161f", "verdict": "ok", "en": ["The language is simple.", "The language is easy."]}
+{"id": "ct:a208ea7-a237a82", "verdict": "ok", "en": ["Is the teacher angry?"]}
+{"id": "ct:1a6dd2d7-1a64f70a", "verdict": "ok", "en": ["He has a girlfriend who is called Kajsa.", "He has a girlfriend named Kajsa.", "He has a girlfriend whose name is Kajsa."]}
+{"id": "r1:6e5082590-6e5446201", "verdict": "ok", "en": ["I am afraid, Aunt.", "I am scared, Aunt."]}
+{"id": "ct:a2ccc3c-a24a2da", "verdict": "ok", "en": ["Is she a journalist?"]}
+{"id": "ct:f0ee1941-f06b0894", "verdict": "ok", "en": ["Kalle has a wonderful wife."]}
+{"id": "ct:9de0fc48-9d678cb2", "verdict": "ok", "en": ["I am a businessman."]}
+{"id": "r1:2df9b9114-2df5b3fde", "verdict": "reject", "reason": "unsuitable: disparaging remark about women, needs context"}
+{"id": "ct:a2aea4a-a24ed06", "verdict": "ok", "en": ["Lisa Sylvén is an actress."]}
+{"id": "ct:1a695505-1a441ca9", "verdict": "ok", "en": ["I am studying to become a dentist.", "I am studying to be a dentist."]}
+{"id": "8s:1620d49", "verdict": "reject", "reason": "news context: unclear which list"}
+{"id": "ct:d0e3e12-d047ca9", "verdict": "ok", "en": ["Where do they come from?", "Where are they from?"]}
+{"id": "r1:7e456896e-7e458af57", "verdict": "ok", "en": ["The man does not answer.", "The man is not answering."]}
+{"id": "r1:2895c1687-28986e4ee", "verdict": "ok", "en": ["He takes no risks.", "He does not take any risks.", "He is not taking any risks."]}
+{"id": "ct:a4a55e1-a4e6c00", "verdict": "ok", "en": ["The teacher is often sick.", "The teacher is often ill."]}
+{"id": "r1:ae8139f12-ae89a797e", "verdict": "ok", "en": ["We are cousins, after all.", "We are cousins, you know."]}
+{"id": "r1:749685788-749c8a407", "verdict": "ok", "en": ["Dad is going to bathe with Peter.", "Dad is going to go swimming with Peter.", "Dad will bathe with Peter."]}
+{"id": "r1:d0269acc-d023b9aa", "verdict": "ok", "en": ["Dad gets angry.", "Dad is getting angry."]}
+{"id": "ct:a2879a8-a2a9f24", "verdict": "ok", "en": ["How many grandchildren does Lisa have?"]}
+{"id": "8s:7e7acc6", "verdict": "ok", "en": ["He has a girlfriend who is called Sofia Roos.", "He has a girlfriend named Sofia Roos.", "He has a girlfriend whose name is Sofia Roos."]}
+{"id": "ct:f08e7783-f03270d0", "verdict": "ok", "en": ["I have an aunt who is a lawyer."]}
+{"id": "8s:7eb6ce5", "verdict": "ok", "en": ["She works as a journalist and she has children."]}
+{"id": "r1:2df0d1fe4-2df04e8ab", "verdict": "ok", "en": ["I am an actress, you see.", "I am an actress, you understand."]}
+{"id": "ct:a2c7799-a2e9677", "verdict": "ok", "en": ["At four o'clock he goes to the hairdresser.", "At four o'clock he is going to the hairdresser."]}
+{"id": "ct:1afd305c-1a3530cf", "verdict": "reject", "reason": "exercise instruction (imperative)"}
+{"id": "ct:f0313722-f091ac90", "verdict": "ok", "en": ["Where are they from?"]}
+{"id": "r1:d021ce3e-d023c643", "verdict": "ok", "en": ["Dad does not answer.", "Dad is not answering."]}
+{"id": "ct:1a545504-1aa95e94", "verdict": "ok", "en": ["I am reading it.", "I read it."]}
+{"id": "r1:49ca8dd01-49c5d62e9", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:131d393", "verdict": "ok", "en": ["More women are sick for a long time.", "More women are ill for a long time."]}
+{"id": "ct:faae2ac4-fadebcf5", "verdict": "ok", "en": ["Hassan has two cousins and so does Linda.", "Hassan has two cousins and Linda does too."]}
+{"id": "ct:a20a0a5-a2d6b56", "verdict": "ok", "en": ["It is twelve o'clock.", "The time is twelve."]}
+{"id": "r1:d27041645-d27786b0f", "verdict": "ok", "en": ["Pete hangs up.", "Pete is hanging up."]}
+{"id": "r1:7e412700f-7e4a88478", "verdict": "reject", "reason": "needs context: odd without its story"}
+{"id": "lb:2a7e90a0-2ac10dbc", "verdict": "ok", "en": ["Now Mom is going to get angry too.", "Now Mum is going to get angry too.", "Now Mom will get angry too."]}
+{"id": "8s:7b3eb0b", "verdict": "ok", "en": ["They have two grandchildren who live near them.", "They have two grandchildren who live close to them."]}
+{"id": "r1:4fee9e416-4fec12472", "verdict": "ok", "en": ["That will have to do!", "It will have to do!"]}
+{"id": "r1:56ca4a2e3-56cbe81b3", "verdict": "ok", "en": ["Does she know that she is going to be an aunt?", "Does she know that she is going to become an aunt?"]}
+{"id": "r1:d02a959b-d02cab60", "verdict": "ok", "en": ["Grandfather is very afraid.", "Grandpa is very scared.", "Grandfather is very scared."]}
+{"id": "ct:a414a8b-a41adca", "verdict": "ok", "en": ["It is so boring.", "It is so sad."]}
+{"id": "r1:289d3da09-28991376c", "verdict": "ok", "en": ["They are wonderful!"]}
+{"id": "8s:4c03635", "verdict": "reject", "reason": "specific news item about a person"}
+{"id": "8s:f0c7a8e", "verdict": "reject", "reason": "needs context: 'another fault' refers to an unseen list"}
+{"id": "r1:2df545074-2dfddd2bc", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:d09bc03-d0ce206", "verdict": "ok", "en": ["What does it say on the list?", "What is on the list?"]}
+{"id": "ct:f0353638-f0bfe6ed", "verdict": "ok", "en": ["Where does Sunhi come from?", "Where is Sunhi from?"]}
+{"id": "ct:1afc5f1b-1a95f92c", "verdict": "ok", "en": ["Can you read?"]}
+{"id": "ct:faac8199-fab9ea11", "verdict": "ok", "en": ["The teacher is never sick.", "The teacher is never ill."]}
+{"id": "ct:9dff52b1-9d46d2f3", "verdict": "reject", "reason": "unclear aphorism, not something to imitate"}
+{"id": "ct:a216ded-a2152bc", "verdict": "reject", "reason": "needs context: answer to an unseen question, unclear 'den'"}
+{"id": "r1:d27f9bfe2-d27ff6229", "verdict": "ok", "en": ["She hangs up.", "She is hanging up."]}
+{"id": "8s:7223027", "verdict": "ok", "en": ["People lack food, jobs and money.", "People are lacking food, jobs and money."]}
+{"id": "r1:7c3b620d-7c3c77af", "verdict": "reject", "reason": "unclear meaning without context, unidiomatic"}
+{"id": "r1:519e620f-519da99d", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:d0245e7b-d021870f", "verdict": "ok", "en": ["Grandmother is afraid and angry.", "Grandma is scared and angry.", "Grandmother is scared and angry."]}
+{"id": "r1:706cfa4ce-706fc5529", "verdict": "ok", "en": ["Is it not boring?", "Is it not sad?"]}
+{"id": "r1:70688a6b9-706081689", "verdict": "ok", "en": ["That sounds wonderful.", "It sounds wonderful."]}
+{"id": "r1:61feab8b8-61faef6ee", "verdict": "ok", "en": ["There we have the error.", "There we have the fault.", "There is the fault."]}
+{"id": "ct:f05d0dec-f0017afe", "verdict": "ok", "en": ["Where do you come from?", "Where are you from?"]}
+{"id": "r1:d02ab265-d029959e", "verdict": "ok", "en": ["Grandfather does not answer.", "Grandpa does not answer.", "Grandfather is not answering."]}
+{"id": "ct:2cbb759f-2c680cf7", "verdict": "ok", "en": ["Where do you study?", "Where are you studying?", "Where do you read?"]}
+{"id": "ct:a21d5e5-a2d98a3", "verdict": "ok", "en": ["The mother stays at home when the boy is sick.", "The mother stays home when the boy is ill."]}
+{"id": "r1:0773c55a8-0774fd2fb", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:d049496-d0a442f", "verdict": "ok", "en": ["They bathe in the evening.", "They go swimming in the evening.", "They swim in the evening."]}
+{"id": "r1:6cc024cb-6cc997d6", "verdict": "ok", "en": ["Now we are going to bed.", "Now we go to bed."]}
+{"id": "ct:2c756d41-2c28e8c3", "verdict": "ok", "en": ["Nothing is as simple as one thinks.", "Nothing is as simple as you think.", "Nothing is as easy as you think."]}
+{"id": "r1:0f9761998-0f923eb59", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:7e457d79f-7e4ec38ca", "verdict": "ok", "en": ["Leif is afraid to meet Mom.", "Leif is afraid of meeting Mom.", "Leif is scared to meet Mum."]}
+{"id": "r1:d27935fac-d27e39cec", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:13f7055", "verdict": "ok", "en": ["Many at the hospital are angry.", "Many people at the hospital are angry."]}
+{"id": "8s:72e9ff5", "verdict": "ok", "en": ["Many at the school are angry.", "Many people at the school are angry."]}
+{"id": "r1:ac5f585e-ac5ddf13", "verdict": "reject", "reason": "error: dialogue punctuation missing"}
+{"id": "ct:a2d2981-a230227", "verdict": "ok", "en": ["The man is angry because the woman comes too late.", "The man is angry because the woman is late.", "The man is angry because the woman arrives too late."]}
+{"id": "r1:fbc835fc3-fbc970801", "verdict": "ok", "en": ["Surely you are not a hairdresser?", "You are not a hairdresser, are you?"]}
+{"id": "8s:c4e510c", "verdict": "ok", "en": ["How much money should sick people get?", "How much money should the sick get?", "How much money will sick people get?"]}
+{"id": "r1:0e9c9c0d3-0e9cefc43", "verdict": "ok", "en": ["Grandmother is sick and needs help.", "Grandma is ill and needs help.", "Grandmother is ill and needs help."]}
+{"id": "r1:fbcd794c6-fbc77ded0", "verdict": "ok", "en": ["Of course he is a hairdresser.", "It is obvious that he is a hairdresser."]}
+{"id": "8s:0a356ce", "verdict": "ok", "en": ["Men and women shop for food equally often.", "Men and women buy food equally often.", "Men and women buy food just as often."]}
+{"id": "8s:0ad9cf9", "verdict": "ok", "en": ["More people need help with food and money.", "More need help with food and money."]}
+{"id": "r1:acb847f13-acbed1c9f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:7b101d2", "verdict": "ok", "en": ["Many children are bad at reading."]}
+{"id": "8s:8825f6d", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:7b5b4a0", "verdict": "ok", "en": ["Many get sick and need care in hospital.", "Many people become ill and need hospital care.", "Many are getting sick and need care in the hospital."]}
+{"id": "8s:7baabc9", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:9698855", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:ccb3069", "verdict": "ok", "en": ["Many are afraid and want more police officers.", "Many people are scared and want more police officers."]}
+{"id": "8s:db1350f", "verdict": "ok", "en": ["About eight thousand women get sick every year.", "Approximately eight thousand women become ill every year."]}
+{"id": "8s:0610ab5", "verdict": "ok", "en": ["The hospital is going to have room for almost two thousand sick people.", "The hospital will have room for almost two thousand sick people.", "The hospital is to have space for nearly two thousand sick people."]}
+{"id": "8s:0a7a9f6", "verdict": "ok", "en": ["More people get sick and may need care in hospital.", "More are getting sick and may need hospital care.", "More people become ill and can need care in the hospital."]}
+{"id": "8s:7bfe8b5", "verdict": "ok", "en": ["More people get seriously ill and need care in hospital.", "More are becoming seriously ill and need hospital care.", "More people are getting seriously sick and need care in the hospital."]}
+{"id": "8s:7e7c72a", "verdict": "ok", "en": ["Many do not have enough money for food.", "Many people do not have enough money for food."]}
+{"id": "8s:7ee733f", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:96d1ddc", "verdict": "ok", "en": ["Many children are sick because they do not get food.", "Many children are ill because they are not getting food."]}
+{"id": "8s:db680bb", "verdict": "ok", "en": ["More people get seriously ill and must be in hospital.", "More people are becoming seriously ill and have to be in the hospital.", "More people get seriously sick and have to be in hospital."]}
+{"id": "8s:f95e7de", "verdict": "reject", "reason": "specific organisation, unclear 'han'"}
+{"id": "8s:13794cb", "verdict": "ok", "en": ["The company is called Minlen.", "The company's name is Minlen."]}
+{"id": "r1:2dfff22e1-2dfd4dffc", "verdict": "ok", "en": ["Elena is an actor."]}
+{"id": "8s:72e2fdc", "verdict": "ok", "en": ["The school is called Albertville.", "The school's name is Albertville."]}
+{"id": "ct:1a8990da-1aa0f4e7", "verdict": "ok", "en": ["How do they get to work?", "How do they come to work?"]}
+{"id": "r1:49c8304ba-49c2d71f8", "verdict": "ok", "en": ["I like children."]}
+{"id": "8s:13d2b99", "verdict": "ok", "en": ["The man is from Afghanistan."]}
+{"id": "ct:2c90e4d4-2c0e68bc", "verdict": "ok", "en": ["How do you answer?", "How are you answering?"]}
+{"id": "ct:a214e18-a28bbb9", "verdict": "ok", "en": ["Linda reads a lot.", "Linda is reading a lot."]}
+{"id": "ct:a229fce-a22e603", "verdict": "ok", "en": ["She does not answer.", "She is not answering."]}
+{"id": "ct:a23f734-a2e5373", "verdict": "ok", "en": ["What is Linda reading?", "What does Linda read?"]}
+{"id": "r1:077dea0db-07725f1e6", "verdict": "ok", "en": ["Is he afraid?", "Is he scared?"]}
+{"id": "ct:a246aab-a28d35c", "verdict": "ok", "en": ["He does not read.", "He is not reading."]}
+{"id": "r1:0e99ddbab-0e978ac2d", "verdict": "ok", "en": ["Are you afraid?", "Are you scared?"]}
+{"id": "ct:a2aad6f-a2bf06f", "verdict": "ok", "en": ["She is twelve.", "She is twelve years old."]}
+{"id": "r1:149264aeb-149751028", "verdict": "ok", "en": ["I am afraid.", "I am scared."]}
+{"id": "ct:a2d1e75-a2d9b10", "verdict": "ok", "en": ["Ellen is angry."]}
+{"id": "ct:a2fcf29-a2d536e", "verdict": "ok", "en": ["Can you answer?"]}
+{"id": "r1:353f394eb-3536a0cc8", "verdict": "ok", "en": ["He is afraid.", "He is scared."]}
+{"id": "ct:d055ac8-d01a3b5", "verdict": "ok", "en": ["What is he reading?", "What does he read?"]}
+{"id": "r1:3753a5a45-375ff3881", "verdict": "ok", "en": ["He must answer.", "He has to answer."]}
+{"id": "ct:f057e30a-f02acab3", "verdict": "ok", "en": ["What do you answer?", "What are you answering?"]}
+{"id": "r1:5e3999842-5e34eb4a3", "verdict": "ok", "en": ["She is afraid!", "She is scared!"]}
+{"id": "r1:749eac46e-749d5bc01", "verdict": "ok", "en": ["I must read.", "I have to read."]}
+{"id": "ct:1ac7def6-1abfa843", "verdict": "ok", "en": ["Can people not read?"]}
+{"id": "ct:1ad66507-1a608e60", "verdict": "reject", "reason": "exercise material: stray label 'B'"}
+{"id": "r1:7e4ea6fe7-7e41afa41", "verdict": "ok", "en": ["They get food.", "They are getting food.", "They receive food."]}
+{"id": "r1:a0e5d5890-a0ebe3879", "verdict": "ok", "en": ["People are afraid.", "People are scared."]}
+{"id": "ct:29d5c27-295a633", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "ct:2ca8f724-2c17c607", "verdict": "ok", "en": ["Now I read a lot.", "Now I am reading a lot."]}

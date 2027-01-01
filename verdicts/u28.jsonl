@@ -207,3 +207,138 @@
 {"id": "lb:b1714decb-b1f77efe5", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:b17645d66-b110259aa", "verdict": "reject", "reason": "needs context: answer to unseen question"}
 {"id": "lb:b1fbba9b1-b1ffe5d43", "verdict": "ok", "en": ["No one can believe that we bathed him yesterday.", "Nobody can believe that we bathed him yesterday."]}
+{"id": "ct:a236889-a293d32", "verdict": "ok", "en": ["He is so proud."]}
+{"id": "r1:375722ebc-3753e5b12", "verdict": "ok", "en": ["She was white as snow.", "She was as white as snow."]}
+{"id": "r1:4e06b6c7c-4e049d0e5", "verdict": "ok", "en": ["Her eyes are green."]}
+{"id": "ct:a2ecdc9-a246dfb", "verdict": "ok", "en": ["It can be yellow.", "It may be yellow."]}
+{"id": "r1:4fe3e054c-4fee2560e", "verdict": "ok", "en": ["We have a match tonight.", "We have a game tonight."]}
+{"id": "ct:4cfbda4c-4c47c2f8", "verdict": "ok", "en": ["Sigrid, she thinks, what an ugly name."]}
+{"id": "ct:1a5c7336-1a2e861f", "verdict": "ok", "en": ["What do you think about the future?", "What do you think of the future?"]}
+{"id": "lb:8a619991a-8ae0fe18b", "verdict": "reject", "reason": "specific organisation a learner cannot place"}
+{"id": "ct:fac8f693-fa3b036f", "verdict": "ok", "en": ["What education does one need?", "What education do you need?", "Which education does one need?"]}
+{"id": "8s:72f1e06", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "ct:2cc4fe41-2c7a9d2f", "verdict": "ok", "en": ["I have to hurry.", "I must hurry."]}
+{"id": "ct:f07df7f7-f0cee24f", "verdict": "ok", "en": ["It must be low rent!", "It has to be low rent!"]}
+{"id": "ct:a2b75a9-a29884c", "verdict": "ok", "en": ["Oskar has borrowed a book."]}
+{"id": "r1:bb91e5c26-bb9aea50a", "verdict": "reject", "reason": "fragment-like list, needs context"}
+{"id": "r1:5192e806-5197e6e3", "verdict": "reject", "reason": "unclear meaning without context"}
+{"id": "ct:f0a0fde8-f0a6a3f5", "verdict": "ok", "en": ["Have you checked all the times?"]}
+{"id": "r1:c4dea3b3a-c4db63e48", "verdict": "ok", "en": ["It is different at night.", "It is different in the night."]}
+{"id": "ct:2c986e23-2c72dfbd", "verdict": "ok", "en": ["Had you guessed right?", "Had you guessed correctly?"]}
+{"id": "8s:96e4a85", "verdict": "ok", "en": ["The series comes at Christmas.", "The series is coming at Christmas."]}
+{"id": "ct:1a2e160e-1a0f0507", "verdict": "ok", "en": ["What interests do you have?", "What kind of interests do you have?"]}
+{"id": "ct:fa406f81-fad77210", "verdict": "ok", "en": ["The film is over.", "The movie is over.", "The film has ended."]}
+{"id": "r1:35323f69f-3533bd888", "verdict": "ok", "en": ["They were just proud.", "They were only proud."]}
+{"id": "r1:a0eac62b6-a0e5ccfc9", "verdict": "ok", "en": ["The sky is blue, the snow is white, the train is red."]}
+{"id": "r1:7e62ad86b-7e6501405", "verdict": "ok", "en": ["The light was on."]}
+{"id": "ct:f074e65b-f00660f9", "verdict": "reject", "reason": "unplaceable place name, needs context"}
+{"id": "r1:7c392653-7c354ef3", "verdict": "ok", "en": ["It looked ugly."]}
+{"id": "r1:7c3ed8b6-7c370f8e", "verdict": "reject", "reason": "obscure word, needs context"}
+{"id": "lb:32aff92b5-325a44373", "verdict": "ok", "en": ["Victoria looked happy and content all day.", "Victoria looked happy and satisfied all day.", "Victoria looked happy and pleased the whole day."]}
+{"id": "8s:13630a4", "verdict": "reject", "reason": "needs context (unclear 'där')"}
+{"id": "r1:706834c0f-706f0dd26", "verdict": "ok", "en": ["Lotte blushed, took her book and hurried out."]}
+{"id": "r1:7494956c1-7496a9c77", "verdict": "ok", "en": ["Their voices were low."]}
+{"id": "r1:a59c58519-a596d6b7c", "verdict": "reject", "reason": "needs context (ambiguous 'kortet')"}
+{"id": "ct:d0fa569-d0d37cb", "verdict": "ok", "en": ["Many people borrow books at libraries.", "Many borrow books at libraries."]}
+{"id": "ct:f09af971-f037abc1", "verdict": "ok", "en": ["How did she get money for the holiday?", "How did she get money for the vacation?"]}
+{"id": "ct:2cefb972-2cac5ddc", "verdict": "ok", "en": ["I am going crazy because of you.", "You are driving me crazy."]}
+{"id": "r1:b9dc5bd4f-b9dcf6fcf", "verdict": "ok", "en": ["I checked it.", "I checked that."]}
+{"id": "8s:c47b5a5", "verdict": "ok", "en": ["Next week will be different.", "Next week is going to be different."]}
+{"id": "ct:1a00cd2a-1a68d6dc", "verdict": "ok", "en": ["The others guess who the person is."]}
+{"id": "8s:85a31a7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29ec19e-290bd1e", "verdict": "ok", "en": ["Sport is my great interest!", "Sport is my big interest!", "Sports are my great interest!"]}
+{"id": "8s:bebb545", "verdict": "ok", "en": ["This week she becomes prime minister.", "This week she will become prime minister."]}
+{"id": "ct:fa145c56-fa098dc2", "verdict": "ok", "en": ["It was white."]}
+{"id": "r1:b9d536f46-b9d7d1ce5", "verdict": "reject", "reason": "poetic, not something to imitate"}
+{"id": "ct:a27414b-a275873", "verdict": "ok", "en": ["The wall is yellow."]}
+{"id": "ct:f007e40f-f0a3979b", "verdict": "ok", "en": ["Shall we go to the cinema tonight?", "Should we go to the movies tonight?", "Are we going to the cinema tonight?"]}
+{"id": "8s:06e2d3d", "verdict": "ok", "en": ["The education will start in a year.", "The training will start in a year.", "The education is going to begin in a year."]}
+{"id": "8s:7ef6ae7", "verdict": "reject", "reason": "needs context (news, unclear 'under tiden')"}
+{"id": "ct:2c5f792a-2c2ab807", "verdict": "ok", "en": ["Can you hurry up a little?", "Can you hurry up a bit?"]}
+{"id": "r1:28959e88c-289da22be", "verdict": "ok", "en": ["She laughed quietly.", "She laughed softly."]}
+{"id": "r1:de0d84ad9-de0479c8c", "verdict": "ok", "en": ["There were eight cards.", "It was eight cards."]}
+{"id": "ct:fab9b37d-fa63720e", "verdict": "ok", "en": ["Whose pen have you borrowed?", "Whose pen did you borrow?"]}
+{"id": "ct:2c73aa83-2caa2b89", "verdict": "ok", "en": ["How do you get new friends?", "How do you make new friends?"]}
+{"id": "r1:139351709-139cd7926", "verdict": "ok", "en": ["He seems crazy enough.", "He seems mad enough."]}
+{"id": "r1:077c95db9-07723ec2c", "verdict": "ok", "en": ["How will I be able to check them?", "How am I supposed to be able to check them?", "How will I be able to control them?"]}
+{"id": "ct:9d348802-9d49fe52", "verdict": "ok", "en": ["We live completely differently.", "We live totally differently."]}
+{"id": "ct:faefe545-fa2b2939", "verdict": "ok", "en": ["It is a good series.", "That is a good series."]}
+{"id": "ct:4cebc7de-4c55cf84", "verdict": "ok", "en": ["We probably have too different interests.", "We probably have interests that are too different."]}
+{"id": "r1:d2740a9d0-d2734d763", "verdict": "ok", "en": ["The song is over.", "The song has ended."]}
+{"id": "r1:749b6f9f1-749555df2", "verdict": "reject", "reason": "marked word order, needs context"}
+{"id": "ct:fab90db3-fa43ab76", "verdict": "ok", "en": ["Is Lisa's new TV white or black?"]}
+{"id": "ct:fad9c155-faf98c21", "verdict": "ok", "en": ["The car is yellow."]}
+{"id": "ct:f013309a-f015cadc", "verdict": "ok", "en": ["What did you do yesterday?"]}
+{"id": "ct:a2837b3-a2501e6", "verdict": "ok", "en": ["We are at home tonight.", "We are home tonight.", "We are at home this evening."]}
+{"id": "r1:4e011e02f-4e02f7425", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:960e177", "verdict": "ok", "en": ["She will start the education after the summer.", "She is going to start the training after the summer."]}
+{"id": "8s:dbc22af", "verdict": "ok", "en": ["It is possible to rent films directly on your TV.", "You can rent movies directly on your TV."]}
+{"id": "ct:4c1a4495-4cc292f8", "verdict": "ok", "en": ["We hurried up.", "We hurried."]}
+{"id": "ct:fadcc948-fa356f4e", "verdict": "ok", "en": ["Why did he not borrow any books?", "Why did he borrow no books?"]}
+{"id": "ct:2cb013cf-2c526aa0", "verdict": "ok", "en": ["How does one get new friends?", "How do you get new friends?", "How do you make new friends?"]}
+{"id": "r1:4feaf9437-4fec4c734", "verdict": "ok", "en": ["During the day it was completely different.", "In the daytime it was completely different."]}
+{"id": "r1:3755fe146-3754f5da6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f9fe46d", "verdict": "reject", "reason": "specific news item a learner cannot place"}
+{"id": "ct:f0c3df3b-f08e9e7d", "verdict": "ok", "en": ["I am both happy and proud!"]}
+{"id": "r1:35301739e-35383136d", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "ct:fa38e27c-faff2bac", "verdict": "ok", "en": ["These are so green."]}
+{"id": "r1:de0baf0a5-de09df52b", "verdict": "reject", "reason": "needs context (ambiguous 'ljus')"}
+{"id": "r1:d277496ef-d279e22b4", "verdict": "ok", "en": ["Charles's car is yellow.", "Charles' car is yellow."]}
+{"id": "ct:f02e537c-f0b56e70", "verdict": "ok", "en": ["Are you going out tonight?", "Are you going out this evening?"]}
+{"id": "r1:c4d42d613-c4d9c103a", "verdict": "ok", "en": ["His voice was always low."]}
+{"id": "ct:fa1a84b4-fac5a92d", "verdict": "ok", "en": ["A library is a place where one can borrow books.", "A library is a place where you can borrow books."]}
+{"id": "ct:f0aee94e-f0ff4502", "verdict": "reject", "reason": "needs context (unclear 'en')"}
+{"id": "lb:32a562159-32ad96ef8", "verdict": "ok", "en": ["It can be a really tough and even match.", "It could be a really tough and close game."]}
+{"id": "r1:353366057-353d9cb05", "verdict": "reject", "reason": "colloquial spelling (dom, va)"}
+{"id": "r1:4fe0efbf2-4fe1d9b8f", "verdict": "reject", "reason": "odd phrasing, needs context"}
+{"id": "8s:03fb6b9", "verdict": "ok", "en": ["The same thing applies to films and series.", "The same goes for movies and series."]}
+{"id": "8s:722e99c", "verdict": "reject", "reason": "specific news person/event"}
+{"id": "r1:4e0dfebca-4e0511702", "verdict": "ok", "en": ["The summer holiday is over.", "The summer vacation is over.", "The summer holidays are over."]}
+{"id": "8s:7efdff2", "verdict": "ok", "en": ["They lost several matches.", "They lost several games."]}
+{"id": "r1:d02ad4d7-d0205068", "verdict": "reject", "reason": "needs context (misspelled name)"}
+{"id": "8s:f9c1b15", "verdict": "ok", "en": ["His team lost the match.", "His team lost the game."]}
+{"id": "8s:0694904", "verdict": "ok", "en": ["He lost the match.", "He lost the game."]}
+{"id": "r1:4fe51fa42-4fe4aba37", "verdict": "ok", "en": ["There is no light anyway.", "There is no light anyway, after all."]}
+{"id": "lb:15defbc1-15824d4d", "verdict": "ok", "en": ["We have the whole summer holiday.", "We have the whole summer vacation.", "We have the entire summer holiday to do it."]}
+{"id": "8s:0ae0781", "verdict": "ok", "en": ["Sweden has lost many matches.", "Sweden has lost many games."]}
+{"id": "r1:6729e855d-6728a3442", "verdict": "ok", "en": ["We have no time to lose."]}
+{"id": "r1:7c312222-7c36fa4f", "verdict": "ok", "en": ["I may borrow it for a month.", "I can borrow it for a month.", "I am allowed to borrow it for a month."]}
+{"id": "lb:155bf8d6-15fe283e", "verdict": "reject", "reason": "needs context (unplaceable 'Sigges')"}
+{"id": "r1:8d92526b3-8d9c367a2", "verdict": "reject", "reason": "literary, unclear without context"}
+{"id": "r1:e1c858f59-e1cec606e", "verdict": "ok", "en": ["There is no time to lose here!", "There is no time to lose!"]}
+{"id": "8s:1630bfa", "verdict": "ok", "en": ["The team lost the match against Finland.", "The team lost the game against Finland."]}
+{"id": "r1:8daf3c070-8da59760d", "verdict": "ok", "en": ["Marie was on summer holiday, Anita had moved.", "Marie was on summer vacation, Anita had moved."]}
+{"id": "r1:d02e5eb8-d02d1f54", "verdict": "ok", "en": ["It can mean a lot for your future.", "It may mean a lot for your future.", "It can mean much for your future."]}
+{"id": "lb:32c0c2a85-32d6d25f4", "verdict": "ok", "en": ["Sweden lost the important match against the USA.", "Sweden lost the important game against the USA."]}
+{"id": "r1:e1c31dc04-e1cd06432", "verdict": "ok", "en": ["There is not a moment to lose."]}
+{"id": "r1:e1c89022e-e1cbf8a33", "verdict": "ok", "en": ["We do not have any time to lose.", "We have no time to lose."]}
+{"id": "ct:f0820ed4-f07067e6", "verdict": "ok", "en": ["Yesterday I met Astrid.", "I met Astrid yesterday."]}
+{"id": "ct:f0ab2838-f05f91b6", "verdict": "ok", "en": ["May I borrow the phone?", "Can I borrow the phone?", "May I borrow the telephone?"]}
+{"id": "ct:f0c40883-f0b0113e", "verdict": "ok", "en": ["Where were you yesterday?"]}
+{"id": "ct:f0e7c18a-f0e28a66", "verdict": "ok", "en": ["Are they at home tonight?", "Are they home tonight?", "Are they at home this evening?"]}
+{"id": "8s:473a099", "verdict": "ok", "en": ["On Thursday Nigeria lost again."]}
+{"id": "r1:8d91fb5dc-8d95840ec", "verdict": "ok", "en": ["My future was not here, it was there."]}
+{"id": "lb:2abea010-2ab75a16", "verdict": "ok", "en": ["She is happy that the summer holiday is finally over.", "She is glad that the summer vacation is finally over."]}
+{"id": "ct:29f8277-291243b", "verdict": "ok", "en": ["It got a little late yesterday.", "It got a bit late yesterday."]}
+{"id": "r1:13997e32d-139c235be", "verdict": "ok", "en": ["Now there was not much light left of the day."]}
+{"id": "8s:7bb8436", "verdict": "ok", "en": ["Sweden lost the match against Ukraine.", "Sweden lost the game against Ukraine."]}
+{"id": "ct:2c0c9483-2cb60c9e", "verdict": "ok", "en": ["It is so different there."]}
+{"id": "r1:8e85de5aa-8e887afd0", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b12c9f2a8-b11691311", "verdict": "ok", "en": ["Does it feel hard that the summer holiday is soon over?", "Does it feel tough that the summer vacation will soon be over?"]}
+{"id": "lb:b1592b863-b1c3f1c61", "verdict": "reject", "reason": "idiom that cannot be translated plainly"}
+{"id": "r1:a59b0537b-a598be491", "verdict": "ok", "en": ["It can be something to think about for the future.", "That may be something to think about for the future."]}
+{"id": "lb:b1baa8aa2-b1f1e123d", "verdict": "ok", "en": ["Here in the countryside the sky is so completely different.", "Here in the country the sky is so completely different."]}
+{"id": "r1:fbc5c88cd-fbcfc4981", "verdict": "ok", "en": ["There is no light here and therefore it is dark.", "There is no light here and that is why it is dark."]}
+{"id": "lb:2a3bfba0-2a7bd521", "verdict": "reject", "reason": "needs context (unclear 'där', 'den')"}
+{"id": "8s:7efad62", "verdict": "ok", "en": ["Rosengård has lost three matches.", "Rosengård has lost three games."]}
+{"id": "r1:7e676839b-7e6b48ce7", "verdict": "ok", "en": ["We must meet and talk about your plans for the future.", "We have to meet and talk about your plans for the future."]}
+{"id": "lb:2ad56b77-2a222ca4", "verdict": "ok", "en": ["Alva has been allowed to borrow the phone at her old after-school centre.", "Alva has been allowed to borrow the phone at her old after-school club."]}
+{"id": "8s:8512fb0", "verdict": "ok", "en": ["The team has lost several matches.", "The team has lost several games."]}
+{"id": "r1:0e96d2565-0e95c8d07", "verdict": "ok", "en": ["Can I borrow the car?", "May I borrow the car?"]}
+{"id": "lb:3255ce955-323aef796", "verdict": "ok", "en": ["Umeå has only lost two matches in the whole year.", "Umeå has only lost two games all year."]}
+{"id": "8s:85a083b", "verdict": "ok", "en": ["They are worried about the future."]}
+{"id": "ct:4c76ee37-4c838efe", "verdict": "ok", "en": ["It costs nothing to borrow.", "It does not cost anything to borrow."]}
+{"id": "r1:0e9a32717-0e9d05d26", "verdict": "ok", "en": ["Do you have to work tonight?", "Must you work tonight?", "Do you have to work this evening?"]}
+{"id": "r1:0e9e42545-0e96ef42c", "verdict": "ok", "en": ["Then it will be different.", "After that it will be different."]}
+{"id": "lb:8adb7852a-8a49b862e", "verdict": "ok", "en": ["They think that the future will also be good.", "They believe that the future is also going to be good."]}
+{"id": "8s:85c9a38", "verdict": "ok", "en": ["Many do not believe in the future.", "Many people do not believe in the future."]}

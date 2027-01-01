@@ -1,53 +1,100 @@
+{"id": "8s:13b317f", "unit": 26, "sv": "Nu hoppas han vinna guld.", "en": ["Now he hopes to win gold.", "Now he is hoping to win gold."], "source": "8 Sidor", "targets": ["hoppas/vb"]}
 {"id": "8s:0636e70", "unit": 26, "sv": "Det var förra veckan.", "en": ["It was last week.", "That was last week."], "source": "8 Sidor", "targets": ["förra/av"]}
+{"id": "lb:156fb8b7-156844dc", "unit": 26, "sv": "Himmel, vad kul hon hade haft!", "en": ["Heavens, what fun she had had!", "Heavens, how much fun she had had!"], "source": "LäSBarT", "targets": ["kul/av"]}
+{"id": "r1:01da5cfe3-01d1411cc", "unit": 26, "sv": "Det tog fem månader.", "en": ["It took five months."], "source": "Bonnier novels", "targets": ["månad/nn"]}
+{"id": "ct:51b86847-5185a693", "unit": 26, "sv": "Tavlan var mycket vacker.", "en": ["The painting was very beautiful.", "The picture was very beautiful."], "source": "COCTAILL", "targets": ["vacker/av"]}
 {"id": "8s:06eb0cf", "unit": 26, "sv": "Hon tränade hela tiden.", "en": ["She trained all the time.", "She trained the whole time.", "She exercised all the time."], "source": "8 Sidor", "targets": ["träna/vb"]}
+{"id": "r1:56c764a52-56c39e620", "unit": 26, "sv": "Hennes ögon var oroliga.", "en": ["Her eyes were worried.", "Her eyes were anxious."], "source": "Bonnier novels", "targets": ["orolig/av", "öga/nn"]}
+{"id": "ct:fa6e6661-faff6a6a", "unit": 26, "sv": "Vintern är lång och mörk.", "en": ["The winter is long and dark.", "Winter is long and dark."], "source": "COCTAILL", "targets": ["mörk/av", "vinter/nn"]}
 {"id": "8s:7b2556f", "unit": 26, "sv": "Hon springer varje dag.", "en": ["She runs every day.", "She is running every day."], "source": "8 Sidor", "targets": ["springa/vb"]}
 {"id": "lb:1051e4be-10bb1e9e", "unit": 26, "sv": "Ännu var det bara morgon.", "en": ["It was still only morning.", "It was still just morning."], "source": "LäSBarT", "targets": ["ännu/x"]}
 {"id": "lb:105b0942-1073eb21", "unit": 26, "sv": "Pappa väntade en stund.", "en": ["Dad waited a while.", "Dad waited for a while.", "Dad waited a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
+{"id": "ct:d0c1a09-d0cdf80", "unit": 26, "sv": "Jag kommer att längta efter dig hela semestern.", "en": ["I will long for you the whole holiday.", "I will miss you the whole holiday.", "I will miss you the whole vacation."], "source": "COCTAILL", "targets": ["längta/vb"]}
+{"id": "ct:a2114cb-a247ac7", "unit": 26, "sv": "Han cyklar till skolan varje dag.", "en": ["He cycles to school every day.", "He bikes to school every day."], "source": "COCTAILL", "targets": ["cykla/vb"]}
+{"id": "ct:f01a24e0-f0c471c9", "unit": 26, "sv": "Stiger du upp före klockan sju?", "en": ["Do you get up before seven o'clock?", "Do you get up before seven?"], "source": "COCTAILL", "targets": ["före/x"]}
+{"id": "r1:7c3d812c-7c3fda3a", "unit": 26, "sv": "Solen går upp tidigt.", "en": ["The sun rises early.", "The sun comes up early."], "source": "Bonnier novels", "targets": ["tidig/av"]}
+{"id": "ct:fa1d504a-fabad9ab", "unit": 26, "sv": "Hon ler mot mig med sina stora mörka ögon.", "en": ["She smiles at me with her big dark eyes.", "She is smiling at me with her big dark eyes."], "source": "COCTAILL", "targets": ["le/vb", "mörk/av", "öga/nn"]}
 {"id": "lb:10afa47a-1000ca8f", "unit": 26, "sv": "Till slut går hon.", "en": ["In the end she leaves.", "Finally she leaves.", "In the end she goes."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "r1:0e9ada5ba-0e9a58756", "unit": 26, "sv": "Det var lördag eftermiddag.", "en": ["It was Saturday afternoon."], "source": "Bonnier novels", "targets": ["eftermiddag/nn"]}
+{"id": "ct:29087ee-29b8fa4", "unit": 26, "sv": "Mina barn älskar fotboll.", "en": ["My children love football.", "My children love soccer."], "source": "COCTAILL", "targets": ["fotboll/nn"]}
 {"id": "8s:7b8e7c7", "unit": 26, "sv": "Nu är det jul.", "en": ["Now it is Christmas.", "It is Christmas now."], "source": "8 Sidor", "targets": ["jul/nn"]}
+{"id": "ct:d0044dd-d08fca8", "unit": 26, "sv": "Jag trivs väldigt bra här.", "en": ["I like it very much here.", "I am very happy here."], "source": "COCTAILL", "targets": ["trivas/vb"]}
 {"id": "lb:10672a2b-10b2a0cb", "unit": 26, "sv": "Erik tvekade en sekund.", "en": ["Erik hesitated for a second.", "Erik hesitated a second."], "source": "LäSBarT", "targets": ["sekund/nn"]}
 {"id": "8s:1685466", "unit": 26, "sv": "Banken flyttar nästa höst.", "en": ["The bank is moving next autumn.", "The bank moves next autumn.", "The bank is moving next fall."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "r1:bb90d9e08-bb9f78c92", "unit": 26, "sv": "Vi har blå ögon.", "en": ["We have blue eyes."], "source": "Bonnier novels", "targets": ["blå/av", "öga/nn"]}
+{"id": "ct:1a40e97b-1af2211b", "unit": 26, "sv": "Hoppas det går bra.", "en": ["I hope it goes well.", "Hope it goes well."], "source": "COCTAILL", "targets": ["hoppas/vb"]}
 {"id": "8s:0a3036d", "unit": 26, "sv": "Den kom förra sommaren.", "en": ["It came last summer."], "source": "8 Sidor", "targets": ["förra/av"]}
+{"id": "ct:1a3e287d-1a69caa3", "unit": 26, "sv": "Ja, det låter kul!", "en": ["Yes, that sounds fun!", "Yes, that sounds like fun!"], "source": "COCTAILL", "targets": ["kul/av"]}
+{"id": "ct:a24d1fa-a2d85f1", "unit": 26, "sv": "Ett år har tolv månader.", "en": ["A year has twelve months."], "source": "COCTAILL", "targets": ["månad/nn"]}
+{"id": "r1:0f97b801a-0f9a3be3d", "unit": 26, "sv": "Natten var vacker.", "en": ["The night was beautiful."], "source": "Bonnier novels", "targets": ["vacker/av"]}
+{"id": "ct:2c28082b-2cec03fe", "unit": 26, "sv": "Jag har inte tid att träna.", "en": ["I do not have time to exercise.", "I do not have time to train.", "I do not have time to work out."], "source": "COCTAILL", "targets": ["träna/vb"]}
+{"id": "ct:fa2706f4-fa51355f", "unit": 26, "sv": "Ellen sover oroligt på natten.", "en": ["Ellen sleeps restlessly at night."], "source": "COCTAILL", "targets": ["orolig/av"]}
+{"id": "ct:d06d5ba-d036648", "unit": 26, "sv": "Han springer till stationen.", "en": ["He runs to the station.", "He is running to the station."], "source": "COCTAILL", "targets": ["springa/vb"]}
+{"id": "r1:077b19bbe-07718111a", "unit": 26, "sv": "Anna sover ännu en timme.", "en": ["Anna sleeps another hour.", "Anna sleeps one more hour.", "Anna is sleeping another hour."], "source": "Bonnier novels", "targets": ["ännu/x"]}
+{"id": "r1:8e86534b3-8e8633992", "unit": 26, "sv": "Hela morgonen hade varit lugn.", "en": ["The whole morning had been calm.", "The whole morning had been quiet."], "source": "Bonnier novels", "targets": ["lugn/av"]}
+{"id": "r1:077938470-07717dd57", "unit": 26, "sv": "Vi talar en stund.", "en": ["We talk for a while.", "We are talking for a while."], "source": "Bonnier novels", "targets": ["stund/nn"]}
 {"id": "8s:0619bf8", "unit": 26, "sv": "Han har cyklat varje dag.", "en": ["He has cycled every day.", "He has biked every day."], "source": "8 Sidor", "targets": ["cykla/vb"]}
+{"id": "ct:f01ba696-f0376dfb", "unit": 26, "sv": "Jag vill inte lägga mig före klockan elva.", "en": ["I do not want to go to bed before eleven o'clock.", "I do not want to go to bed before eleven."], "source": "COCTAILL", "targets": ["före/x"]}
+{"id": "r1:29e54598a-29e1ba0db", "unit": 26, "sv": "Det är tidig eftermiddag nu.", "en": ["It is early afternoon now."], "source": "Bonnier novels", "targets": ["eftermiddag/nn", "tidig/av"]}
+{"id": "ct:f0fbeae0-f0ad13d0", "unit": 26, "sv": "Varför ler du?", "en": ["Why are you smiling?", "Why do you smile?"], "source": "COCTAILL", "targets": ["le/vb"]}
 {"id": "8s:0a067db", "unit": 26, "sv": "Nu är Paralympics slut.", "en": ["Now the Paralympics are over.", "The Paralympics are over now."], "source": "8 Sidor", "targets": ["slut/nn"]}
+{"id": "ct:a211a89-a2ba82c", "unit": 26, "sv": "När spelar ni fotboll?", "en": ["When do you play football?", "When are you playing football?", "When do you play soccer?"], "source": "COCTAILL", "targets": ["fotboll/nn"]}
 {"id": "8s:16c3463", "unit": 26, "sv": "Vintern är på väg.", "en": ["Winter is on its way.", "Winter is on the way."], "source": "8 Sidor", "targets": ["vinter/nn"]}
+{"id": "r1:7498b69dc-749e6a331", "unit": 26, "sv": "Julen står för dörren.", "en": ["Christmas is just around the corner.", "Christmas is at the door."], "source": "Bonnier novels", "targets": ["jul/nn"]}
+{"id": "ct:f016a6de-f053f30b", "unit": 26, "sv": "Hur trivs hon?", "en": ["How does she like it?", "How is she getting on?"], "source": "COCTAILL", "targets": ["trivas/vb"]}
+{"id": "r1:61f046406-61fc92c61", "unit": 26, "sv": "Tre sekunder tog det.", "en": ["It took three seconds.", "Three seconds it took."], "source": "Bonnier novels", "targets": ["sekund/nn"]}
+{"id": "r1:5e30d5c3b-5e3ee1feb", "unit": 26, "sv": "Det var redan höst.", "en": ["It was already autumn.", "It was already fall."], "source": "Bonnier novels", "targets": ["höst/nn"]}
 {"id": "8s:f9fc657", "unit": 26, "sv": "Himlen är alldeles blå.", "en": ["The sky is completely blue.", "The sky is entirely blue."], "source": "8 Sidor", "targets": ["blå/av"]}
+{"id": "ct:f02fa339-f05a5b77", "unit": 26, "sv": "Hoppas de väljer rätt.", "en": ["I hope they choose right.", "Hope they choose right.", "I hope they choose correctly."], "source": "COCTAILL", "targets": ["hoppas/vb"]}
 {"id": "8s:7eab174", "unit": 26, "sv": "Han slutade förra året.", "en": ["He quit last year.", "He stopped last year."], "source": "8 Sidor", "targets": ["förra/av"]}
+{"id": "ct:d0d2f6d-d01ac59", "unit": 26, "sv": "Han var kul!", "en": ["He was fun!", "He was funny!"], "source": "COCTAILL", "targets": ["kul/av"]}
 {"id": "8s:7b9e14c", "unit": 26, "sv": "Resan tog sex månader.", "en": ["The journey took six months.", "The trip took six months."], "source": "8 Sidor", "targets": ["månad/nn"]}
+{"id": "ct:9d1a6804-9dfb0323", "unit": 26, "sv": "Hon är väldigt vacker.", "en": ["She is very beautiful."], "source": "COCTAILL", "targets": ["vacker/av"]}
+{"id": "ct:2c800f38-2c02ce3b", "unit": 26, "sv": "Jag tränar en gång om dagen.", "en": ["I exercise once a day.", "I train once a day.", "I work out once a day."], "source": "COCTAILL", "targets": ["träna/vb"]}
+{"id": "ct:a253a65-a27906b", "unit": 26, "sv": "De blir så oroliga.", "en": ["They get so worried.", "They become so worried."], "source": "COCTAILL", "targets": ["orolig/av"]}
+{"id": "ct:fac93e26-fa45208f", "unit": 26, "sv": "Vilka mörka ögon du har.", "en": ["What dark eyes you have."], "source": "COCTAILL", "targets": ["mörk/av", "öga/nn"]}
+{"id": "ct:d0515a9-d0da1f6", "unit": 26, "sv": "Jag springer.", "en": ["I run.", "I am running."], "source": "COCTAILL", "targets": ["springa/vb"]}
 {"id": "8s:06fdc86", "unit": 26, "sv": "Nu kommer ännu en film.", "en": ["Now another film is coming.", "Now yet another film is coming.", "Now another movie is coming."], "source": "8 Sidor", "targets": ["ännu/x"]}
+{"id": "lb:b1d404e48-b1445f65a", "unit": 26, "sv": "Jag tog det lugnt nästan hela tiden.", "en": ["I took it easy almost the whole time.", "I took it easy almost all the time."], "source": "LäSBarT", "targets": ["lugn/av"]}
 {"id": "lb:109a3b49-10db5abc", "unit": 26, "sv": "De tänker en stund.", "en": ["They think for a while.", "They are thinking for a while.", "They think for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
+{"id": "lb:2a14eced-2afd1e84", "unit": 26, "sv": "Hon längtar efter honom nästan hela tiden.", "en": ["She longs for him almost all the time.", "She misses him almost all the time."], "source": "LäSBarT", "targets": ["längta/vb"]}
 {"id": "8s:0adb45c", "unit": 26, "sv": "Det börjar på torsdag.", "en": ["It starts on Thursday.", "It begins on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
 {"id": "lb:10c78f61-1090f773", "unit": 26, "sv": "Till slut frågar jag.", "en": ["In the end I ask.", "Finally I ask."], "source": "LäSBarT", "targets": ["slut/nn"]}
+{"id": "ct:a295c67-a2e4d7d", "unit": 26, "sv": "På eftermiddagen arbetar hon.", "en": ["In the afternoon she works.", "She works in the afternoon."], "source": "COCTAILL", "targets": ["eftermiddag/nn"]}
+{"id": "ct:a2434ca-a2b3faf", "unit": 26, "sv": "Var spelar de fotboll?", "en": ["Where do they play football?", "Where are they playing football?", "Where do they play soccer?"], "source": "COCTAILL", "targets": ["fotboll/nn"]}
 {"id": "8s:c4bafb2", "unit": 26, "sv": "Solen skiner och människor trivs.", "en": ["The sun is shining and people are happy.", "The sun shines and people are happy.", "The sun is shining and people are enjoying themselves."], "source": "8 Sidor", "targets": ["trivas/vb"]}
 {"id": "lb:2a49726d-2a92dff1", "unit": 26, "sv": "Det är höst nu.", "en": ["It is autumn now.", "It is fall now."], "source": "LäSBarT", "targets": ["höst/nn"]}
 {"id": "8s:9616608", "unit": 26, "sv": "Det kom förra veckan.", "en": ["It came last week.", "It arrived last week."], "source": "8 Sidor", "targets": ["förra/av"]}
+{"id": "ct:d04389f-d035f73", "unit": 26, "sv": "En månad har fyra veckor.", "en": ["A month has four weeks."], "source": "COCTAILL", "targets": ["månad/nn"]}
+{"id": "ct:2cd29999-2cb6c451", "unit": 26, "sv": "Peter tränar en gång om dagen.", "en": ["Peter exercises once a day.", "Peter trains once a day.", "Peter works out once a day."], "source": "COCTAILL", "targets": ["träna/vb"]}
+{"id": "r1:01de531b0-01d9dd63f", "unit": 26, "sv": "Det blev en mörk dag.", "en": ["It became a dark day.", "It turned out to be a dark day."], "source": "Bonnier novels", "targets": ["mörk/av"]}
+{"id": "lb:b16e23696-b121a677b", "unit": 26, "sv": "Solen hade ännu inte gått ner.", "en": ["The sun had not yet set.", "The sun had not yet gone down.", "The sun had not set yet."], "source": "LäSBarT", "targets": ["ännu/x"]}
+{"id": "ct:fa515823-fafc0891", "unit": 26, "sv": "Jonas talar lugnt med henne.", "en": ["Jonas talks calmly with her.", "Jonas speaks calmly with her.", "Jonas talks calmly to her."], "source": "COCTAILL", "targets": ["lugn/av"]}
+{"id": "r1:0f9a5f7f2-0f9047aa5", "unit": 26, "sv": "En bra stund gick.", "en": ["A good while passed."], "source": "Bonnier novels", "targets": ["stund/nn"]}
+{"id": "8s:bea2e44", "unit": 26, "sv": "Många svenskar längtar efter våren.", "en": ["Many Swedes long for spring.", "Many Swedes long for the spring."], "source": "8 Sidor", "targets": ["längta/vb"]}
+{"id": "ct:a2b8067-a28c481", "unit": 26, "sv": "Man ska cykla här.", "en": ["You should cycle here.", "One should cycle here.", "You are supposed to cycle here."], "source": "COCTAILL", "targets": ["cykla/vb"]}
 {"id": "8s:85adb11", "unit": 26, "sv": "På torsdagen fortsätter EM.", "en": ["On Thursday the European Championship continues.", "The European Championship continues on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
+{"id": "lb:109fd07d-1029d16d", "unit": 26, "sv": "Det är natten före den stora dagen!", "en": ["It is the night before the big day!"], "source": "LäSBarT", "targets": ["före/x"]}
+{"id": "r1:5e3aabaa4-5e3179577", "unit": 26, "sv": "Det var tidigt på morgonen.", "en": ["It was early in the morning."], "source": "Bonnier novels", "targets": ["tidig/av"]}
 {"id": "lb:2afef430-2a60633b", "unit": 26, "sv": "Hon ler mot Inez.", "en": ["She smiles at Inez.", "She is smiling at Inez."], "source": "LäSBarT", "targets": ["le/vb"]}
 {"id": "lb:10cd7e5b-100499a2", "unit": 26, "sv": "Det var sen eftermiddag.", "en": ["It was late afternoon.", "It was late in the afternoon."], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}
+{"id": "ct:a27c3b4-a2f4a7c", "unit": 26, "sv": "Han spelar inte fotboll.", "en": ["He does not play football.", "He does not play soccer."], "source": "COCTAILL", "targets": ["fotboll/nn"]}
+{"id": "8s:06ce7b2", "unit": 26, "sv": "Min dotter älskar också julen.", "en": ["My daughter also loves Christmas.", "My daughter loves Christmas too."], "source": "8 Sidor", "targets": ["jul/nn"]}
+{"id": "r1:b9d88793e-b9d3e0973", "unit": 26, "sv": "Jag funderade några sekunder.", "en": ["I thought for a few seconds.", "I pondered for a few seconds."], "source": "Bonnier novels", "targets": ["sekund/nn"]}
 {"id": "8s:3ef312d", "unit": 26, "sv": "Nu har hösten kommit.", "en": ["Now autumn has come.", "Now fall has come.", "Autumn has come now."], "source": "8 Sidor", "targets": ["höst/nn"]}
-{"id": "lb:102d0931-10c5dd15", "unit": 26, "sv": "Någon eller något springer.", "en": ["Someone or something is running.", "Somebody or something is running.", "Someone or something runs."], "source": "LäSBarT", "targets": ["springa/vb"]}
-{"id": "lb:b11a9b3a3-b19e8233e", "unit": 26, "sv": "Han ler inte ens.", "en": ["He does not even smile.", "He is not even smiling."], "source": "LäSBarT", "targets": ["le/vb"]}
+{"id": "lb:2ab3e2a2-2aeafb4b", "unit": 26, "sv": "Det är blå blommor på tavlan.", "en": ["There are blue flowers in the painting.", "There are blue flowers in the picture."], "source": "LäSBarT", "targets": ["blå/av"]}
+{"id": "ct:2c4217ca-2c603623", "unit": 26, "sv": "Jag har faktiskt inte tränat på flera månader.", "en": ["I have actually not exercised for several months.", "I actually have not trained for several months.", "I actually have not worked out for several months."], "source": "COCTAILL", "targets": ["månad/nn", "träna/vb"]}
+{"id": "lb:102a3b01-1069a519", "unit": 26, "sv": "Hon tittar på mig med oroliga ögon.", "en": ["She looks at me with worried eyes.", "She is looking at me with worried eyes."], "source": "LäSBarT", "targets": ["orolig/av", "öga/nn"]}
+{"id": "8s:7e70820", "unit": 26, "sv": "Det är mörkt hela dagen.", "en": ["It is dark all day.", "It is dark the whole day."], "source": "8 Sidor", "targets": ["mörk/av"]}
+{"id": "8s:ccdcc85", "unit": 26, "sv": "Det är ganska lugn musik.", "en": ["It is quite calm music.", "It is rather calm music."], "source": "8 Sidor", "targets": ["lugn/av"]}
+{"id": "r1:139f6488d-13955b2f6", "unit": 26, "sv": "Hon funderade en stund.", "en": ["She thought for a while.", "She pondered for a while."], "source": "Bonnier novels", "targets": ["stund/nn"]}
+{"id": "8s:be84a5c", "unit": 26, "sv": "På torsdag fortsätter rättegången.", "en": ["On Thursday the trial continues.", "The trial continues on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
+{"id": "r1:519486ba-519b9531", "unit": 26, "sv": "Det var långt före hennes tid.", "en": ["It was long before her time."], "source": "Bonnier novels", "targets": ["före/x"]}
+{"id": "r1:7e4158226-7e404224f", "unit": 26, "sv": "Hon vaknar tidigt nästa morgon.", "en": ["She wakes up early the next morning.", "She wakes early the next morning."], "source": "Bonnier novels", "targets": ["tidig/av"]}
+{"id": "ct:a2c0fe3-a2c8751", "unit": 26, "sv": "Hon dricker kaffe på eftermiddagen.", "en": ["She drinks coffee in the afternoon."], "source": "COCTAILL", "targets": ["eftermiddag/nn"]}
+{"id": "ct:a290697-a2a100a", "unit": 26, "sv": "Brukar du spela fotboll?", "en": ["Do you usually play football?", "Do you usually play soccer?"], "source": "COCTAILL", "targets": ["fotboll/nn"]}
 {"id": "8s:db003dc", "unit": 26, "sv": "Nu är vintern här.", "en": ["Now winter is here.", "Winter is here now.", "Now the winter is here."], "source": "8 Sidor", "targets": ["vinter/nn"]}
 {"id": "lb:10cc24c1-103e1b49", "unit": 26, "sv": "En sekund gick.", "en": ["A second passed.", "One second passed.", "A second went by."], "source": "LäSBarT", "targets": ["sekund/nn"]}
 {"id": "8s:961c3bb", "unit": 26, "sv": "Nu är det höst.", "en": ["Now it is autumn.", "Now it is fall."], "source": "8 Sidor", "targets": ["höst/nn"]}
+{"id": "ct:f056db31-f00e2470", "unit": 26, "sv": "Hon har blåa ögon, och hon är nästan alltid glad.", "en": ["She has blue eyes, and she is almost always happy."], "source": "COCTAILL", "targets": ["blå/av", "öga/nn"]}
 {"id": "lb:10c85475-100b8b83", "unit": 26, "sv": "Hans ögon vandrar runt.", "en": ["His eyes wander around.", "His eyes are wandering around."], "source": "LäSBarT", "targets": ["öga/nn"]}
-{"id": "lb:10c9717d-10b052d2", "unit": 26, "sv": "Det går en stund.", "en": ["A while passes.", "A moment passes.", "Some time passes."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:10db1486-1065d231", "unit": 26, "sv": "Spelar du inte fotboll?", "en": ["Do you not play football?", "Do you not play soccer?"], "source": "LäSBarT", "targets": ["fotboll/nn"]}
-{"id": "lb:2aa89b26-2a550af7", "unit": 26, "sv": "Rasten är snart slut.", "en": ["The break is over soon.", "The break will soon be over.", "The break is almost over."], "source": "LäSBarT", "targets": ["slut/nn"]}
-{"id": "lb:2aaa4c26-2a263ef5", "unit": 26, "sv": "De tittade på fotboll.", "en": ["They watched football.", "They were watching football.", "They watched soccer."], "source": "LäSBarT", "targets": ["fotboll/nn"]}
-{"id": "lb:b17f5ff8a-b14976b44", "unit": 26, "sv": "Mirran funderar en stund.", "en": ["Mirran thinks for a while.", "Mirran is thinking for a while.", "Mirran thinks for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:b1c67c3b7-b14577773", "unit": 26, "sv": "Felix funderade en stund.", "en": ["Felix thought for a while.", "Felix thought for a moment."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:1051aaf7-10e650f0", "unit": 26, "sv": "Det blir tyst en stund.", "en": ["It becomes quiet for a while.", "It gets quiet for a while.", "It becomes silent for a while."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:db81215", "unit": 26, "sv": "Ovädret fortsätter på torsdagen.", "en": ["The storm continues on Thursday.", "The bad weather continues on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
-{"id": "lb:106f292a-1054a392", "unit": 26, "sv": "Fotboll var allt för Jalle.", "en": ["Football was everything to Jalle.", "Football was everything for Jalle.", "Soccer was everything to Jalle."], "source": "LäSBarT", "targets": ["fotboll/nn"]}
-{"id": "lb:150edeb2-1566bd9c", "unit": 26, "sv": "Stefan tvekade inte en sekund.", "en": ["Stefan did not hesitate for a second.", "Stefan did not hesitate a second."], "source": "LäSBarT", "targets": ["sekund/nn"]}
-{"id": "lb:1549fa6c-1563efcf", "unit": 26, "sv": "De pratade en lång stund.", "en": ["They talked for a long while.", "They talked for a long time."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:f9e81f1", "unit": 26, "sv": "Matchen är på torsdag.", "en": ["The match is on Thursday.", "The game is on Thursday."], "source": "8 Sidor", "targets": ["torsdag/nn"]}
-{"id": "lb:15b4bf0f-15f253b2", "unit": 26, "sv": "Det blev tyst en stund.", "en": ["It became quiet for a while.", "It went quiet for a while.", "It was quiet for a while."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:2a32c684-2a873cdb", "unit": 26, "sv": "Vi spelar en stund till.", "en": ["We play a while longer.", "We are playing a while longer.", "We play for a while longer."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "lb:2a571baa-2adc2f01", "unit": 26, "sv": "De sitter tysta en stund.", "en": ["They sit quietly for a while.", "They sit silent for a while.", "They are sitting quietly for a while."], "source": "LäSBarT", "targets": ["stund/nn"]}
-{"id": "8s:0638ce0", "unit": 26, "sv": "Spelar du fotboll?", "en": ["Do you play football?", "Do you play soccer?"], "source": "8 Sidor", "targets": ["fotboll/nn"]}
-{"id": "8s:06467ff", "unit": 26, "sv": "Det tog bara några sekunder.", "en": ["It only took a few seconds.", "It took only a few seconds.", "It just took a few seconds."], "source": "8 Sidor", "targets": ["sekund/nn"]}
-{"id": "lb:2a74d639-2ac8aabd", "unit": 26, "sv": "Till slut ser han henne.", "en": ["Finally he sees her.", "In the end he sees her.", "At last he sees her."], "source": "LäSBarT", "targets": ["slut/nn"]}
-{"id": "8s:0649739", "unit": 26, "sv": "Han älskar fotboll.", "en": ["He loves football.", "He loves soccer."], "source": "8 Sidor", "targets": ["fotboll/nn"]}
-{"id": "lb:b10462c3d-b1fe71366", "unit": 26, "sv": "Blir det bra på eftermiddagen?", "en": ["Will it be fine in the afternoon?", "Will it be good in the afternoon?", "Will it be all right in the afternoon?"], "source": "LäSBarT", "targets": ["eftermiddag/nn"]}

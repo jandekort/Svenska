@@ -214,3 +214,124 @@
 {"id": "8s:9677344", "verdict": "ok", "en": ["Such a group has power.", "A group like that has power."]}
 {"id": "lb:2a0add02-2a152409", "verdict": "ok", "en": ["Love never usually lies to Mom.", "Love usually never lies to Mom.", "Love never usually lies to Mum."]}
 {"id": "lb:2a279ce2-2a112b02", "verdict": "ok", "en": ["Then she suddenly looks scared.", "Then she suddenly looks afraid."]}
+{"id": "r1:0e91d9f41-0e9031f97", "verdict": "ok", "en": ["By the way, I need the sofa.", "By the way, I need the couch."]}
+{"id": "ct:1a964f05-1a043ad2", "verdict": "ok", "en": ["We have no toilet.", "We do not have a toilet.", "We do not have any toilet."]}
+{"id": "r1:077fc0d4c-0779dd42c", "verdict": "reject", "reason": "needs context (Syster as a title)"}
+{"id": "ct:fad34f7d-fab6ae3d", "verdict": "ok", "en": ["The computer is on the desk.", "The computer stands on the desk.", "The computer is standing on the desk."]}
+{"id": "ct:f03231b8-f0a27132", "verdict": "ok", "en": ["At home he has Finnish furniture."]}
+{"id": "ct:a27e056-a282ccf", "verdict": "ok", "en": ["Hanna has an alarm clock."]}
+{"id": "ct:a2b94a6-a278aa6", "verdict": "ok", "en": ["He is grown up now.", "He is an adult now.", "He is a grown-up now."]}
+{"id": "lb:b1d97d3e6-b1b07f0b5", "verdict": "ok", "en": ["I usually talk to her when things feel hard.", "I usually talk with her when things feel tough.", "I usually speak to her when things feel difficult."]}
+{"id": "lb:320560a7c-327e07324", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:1a19ae56-1a94895a", "verdict": "ok", "en": ["Here is the result."]}
+{"id": "lb:32776463f-328956eae", "verdict": "ok", "en": ["Now the storm has come to Halland.", "Now the bad weather has come to Halland.", "Now the storm has reached Halland."]}
+{"id": "ct:4c3d8237-4c5825f1", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2d3804-a20fc49", "verdict": "ok", "en": ["Emil blushes.", "Emil is blushing."]}
+{"id": "ct:1aab3685-1ab8f2bd", "verdict": "ok", "en": ["What does that mobile phone cost?", "How much does that mobile phone cost?", "What does that cell phone cost?"]}
+{"id": "ct:297fd80-2919121", "verdict": "ok", "en": ["I can sleep on the sofa.", "I can sleep on the couch."]}
+{"id": "r1:7e4dcdef5-7e4cbce5f", "verdict": "ok", "en": ["Dad comes from the toilet.", "Dad is coming from the toilet.", "Dad comes from the bathroom."]}
+{"id": "r1:7e6da06ce-7e6d8ac6f", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e34842c4-5e3fad179", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f05bd7c7-f04ade33", "verdict": "ok", "en": ["We have furniture."]}
+{"id": "r1:4b7bf4697-4b711625c", "verdict": "ok", "en": ["He stared at the alarm clock.", "He was staring at the alarm clock."]}
+{"id": "ct:f0d7cb86-f0c94e84", "verdict": "ok", "en": ["I am not buying a stamp.", "I do not buy a stamp.", "I am not buying any stamp."]}
+{"id": "ct:1aefc175-1ad71537", "verdict": "ok", "en": ["John loves to plan!", "John loves planning!"]}
+{"id": "lb:2a1f18e4-2afd8906", "verdict": "ok", "en": ["Mom looks at the letter from the teacher.", "Mom is looking at the letter from the teacher.", "Mum looks at the letter from the teacher."]}
+{"id": "8s:7b69fd7", "verdict": "ok", "en": ["It is an unusual house.", "That is an unusual house."]}
+{"id": "r1:ac535b16-ac57bca9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:db37543", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "8s:8595ae8", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:5e354d967-5e3e59752", "verdict": "ok", "en": ["Then she pointed at the sofa.", "Then she pointed to the sofa.", "Then she pointed at the couch."]}
+{"id": "r1:a0ecf0ada-a0ebc474a", "verdict": "reject", "reason": "dated idiom (göra toalett), not to imitate"}
+{"id": "r1:d0210755-d0252cd7", "verdict": "ok", "en": ["He is standing at the desk.", "He stands at the desk.", "He is standing by the desk."]}
+{"id": "ct:f036670b-f08e39d0", "verdict": "ok", "en": ["How often do you pay the rent?"]}
+{"id": "ct:a4ead29-a43d4bd", "verdict": "ok", "en": ["What do you know about Ikea's furniture?"]}
+{"id": "ct:1a61f1a3-1ae8c952", "verdict": "ok", "en": ["We will be two adults and three children.", "We are going to be two adults and three children."]}
+{"id": "ct:1a737f2a-1a80128a", "verdict": "ok", "en": ["John has planned the trip for a long time.", "John has been planning the trip for a long time.", "John has planned the journey for a long time."]}
+{"id": "r1:9a7832a4c-9a762bb77", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:325576baf-32fae3909", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:f0949f35-f07ae0f4", "verdict": "reject", "reason": "idiom hard to translate (fylla jämna år)"}
+{"id": "ct:f099c047-f0ca5453", "verdict": "ok", "en": ["I lie quite a lot!", "I lie rather a lot!", "I lie pretty much!"]}
+{"id": "r1:22c9b7d2c-22c8f6183", "verdict": "ok", "en": ["I know the minister."]}
+{"id": "ct:a2e9802-a2455f3", "verdict": "ok", "en": ["Lisa often thinks about life.", "Lisa often thinks of life."]}
+{"id": "r1:4b23d552a-4b2060095", "verdict": "ok", "en": ["He blushed and said hello.", "He blushed and greeted."]}
+{"id": "r1:a590c5f68-a59e8e6ba", "verdict": "reject", "reason": "Swedish not to imitate (ordnade så jag)"}
+{"id": "ct:fa53d642-fafbe6c5", "verdict": "ok", "en": ["There are some newspapers under the sofa.", "Some newspapers are lying under the sofa.", "There are some newspapers under the couch."]}
+{"id": "ct:fa100b34-fa1986ef", "verdict": "ok", "en": ["Is there a toilet here?", "Is there any toilet here?", "Is there a bathroom here?"]}
+{"id": "r1:4e02035ee-4e058fee0", "verdict": "ok", "en": ["Tomás takes the bottle.", "Tomás is taking the bottle."]}
+{"id": "ct:fa117a8f-faec8952", "verdict": "ok", "en": ["A computer is on the desk.", "A computer stands on the desk.", "There is a computer on the desk."]}
+{"id": "ct:f002e0c6-f09994c9", "verdict": "ok", "en": ["I have a package here.", "I have a parcel here."]}
+{"id": "ct:a22c754-a21dc19", "verdict": "ok", "en": ["The alarm clock is broken."]}
+{"id": "ct:fa64c6ec-faa437cc", "verdict": "ok", "en": ["Where can I buy stamps?"]}
+{"id": "8s:96b7f3d", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:062a308", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:32dbb03-3289906", "verdict": "ok", "en": ["The course is very hard.", "The course is very tough.", "The course is very demanding."]}
+{"id": "r1:4b7dd24cd-4b7369ebc", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:03bd4bc", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "ct:2c80cdc8-2c34b668", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:729ae96", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:4e0bdc603-4e07a0ca4", "verdict": "ok", "en": ["Now she blushed again."]}
+{"id": "ct:1a55541f-1a06c813", "verdict": "ok", "en": ["Berit is a bit grumpy.", "Berit is a little grumpy.", "Berit is a bit sulky."]}
+{"id": "r1:7c3693c3-7c3fc0f7", "verdict": "ok", "en": ["I rent my house in order to get to wake up alone.", "I rent my house to be able to wake up alone.", "I rent my house so that I can wake up alone."]}
+{"id": "r1:0e97ce19f-0e98dc380", "verdict": "reject", "reason": "colloquial spelling (sej)"}
+{"id": "r1:d0240691-d021abc4", "verdict": "ok", "en": ["Grandma disappears into the toilet.", "Grandmother disappears into the toilet.", "Grandma disappears into the bathroom."]}
+{"id": "r1:4e0627b9e-4e06d562e", "verdict": "ok", "en": ["Jim takes the bottle from him.", "Jim takes the bottle away from him.", "Jim is taking the bottle from him."]}
+{"id": "r1:4fe78504d-4febc2121", "verdict": "ok", "en": ["We sit down at the desk.", "We are sitting down at the desk.", "We sit down by the desk."]}
+{"id": "r1:a597e6bf8-a592923fd", "verdict": "ok", "en": ["He pays the rent.", "He is paying the rent."]}
+{"id": "ct:f08ea328-f0fb95ec", "verdict": "ok", "en": ["Do you have any piece of furniture from IKEA at home?", "Do you have any furniture from IKEA at home?"]}
+{"id": "ct:a212a39-a27e18f", "verdict": "ok", "en": ["Hanna has an alarm clock, which is broken.", "Hanna has an alarm clock that is broken."]}
+{"id": "r1:ab8bee99-ab8259dd", "verdict": "ok", "en": ["I walked back through the garden.", "I went back through the garden."]}
+{"id": "ct:f01e5265-f0fa31da", "verdict": "ok", "en": ["I do not need to buy a stamp.", "I do not need to buy any stamp.", "I do not have to buy a stamp."]}
+{"id": "lb:8a2a07258-8a29b96cd", "verdict": "ok", "en": ["All adults pay full price.", "All adults pay the full price."]}
+{"id": "ct:d01f5f7-d0a228c", "verdict": "ok", "en": ["No, I do not have the energy.", "No, I cannot manage.", "No, I cannot be bothered."]}
+{"id": "ct:2c25f6da-2cfb5149", "verdict": "ok", "en": ["It is time to plan the holiday.", "It is time to plan the vacation."]}
+{"id": "r1:4b7e126d8-4b7ef4c20", "verdict": "ok", "en": ["Has he received anything?", "Has he gotten anything?", "Has he got anything?"]}
+{"id": "r1:375a94ec8-375eeea59", "verdict": "ok", "en": ["The teacher pointed at the door without a word.", "The teacher pointed to the door without a word."]}
+{"id": "lb:2a15c6c7-2a230780", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e39d034a-5e3cbf600", "verdict": "reject", "reason": "colloquial spelling (säjer)"}
+{"id": "8s:7eb4f02", "verdict": "ok", "en": ["She takes pictures of ordinary people's lives.", "She takes photos of ordinary people's lives."]}
+{"id": "r1:4e0ee2247-4e01316a5", "verdict": "reject", "reason": "Swedish contains an error (Poitín flaskan)"}
+{"id": "ct:fafd8cce-fa59700a", "verdict": "ok", "en": ["I am going to open a bottle.", "I will open a bottle."]}
+{"id": "ct:32f9124-32a0e33", "verdict": "ok", "en": ["Now you are finally sitting at the desk.", "Now you finally sit at the desk.", "Now you are finally sitting by the desk."]}
+{"id": "r1:ed6af9bfe-ed69d07ea", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:fbce3c1bb-fbc5a7f4e", "verdict": "ok", "en": ["The garden stands silent.", "The garden stands quiet.", "The garden is silent."]}
+{"id": "ct:fa70ffad-fa31e892", "verdict": "ok", "en": ["There is a bottle on the table.", "A bottle is standing on the table."]}
+{"id": "8s:13809c0", "verdict": "ok", "en": ["Ericsson is a company for mobile phones.", "Ericsson is a mobile phone company.", "Ericsson is a company for cell phones."]}
+{"id": "r1:4fe58daea-4febf4b47", "verdict": "ok", "en": ["He had not been to the toilet.", "He had not been to the bathroom.", "He had not been in the toilet."]}
+{"id": "ct:a2f3852-a23021c", "verdict": "ok", "en": ["Bosse has a sofa and a radio.", "Bosse has a couch and a radio."]}
+{"id": "r1:4feb538ef-4fe1d1dfc", "verdict": "ok", "en": ["Johan walked from the bed to the desk.", "Johan went from the bed to the desk."]}
+{"id": "r1:61fc0ed58-61f369790", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8587b7f", "verdict": "reject", "reason": "grammar: comparative (fler)"}
+{"id": "ct:1ae956c5-1a62ab4d", "verdict": "ok", "en": ["Hi, can I have a stamp for letters to Canada?", "Hi, can I get a stamp for letters to Canada?", "Hello, can I have a stamp for a letter to Canada?"]}
+{"id": "r1:749dfde6b-7494b66eb", "verdict": "reject", "reason": "exclamation without a plain translation"}
+{"id": "r1:a595ff7d4-a59879838", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:4b76b36f3-4b78389d0", "verdict": "reject", "reason": "colloquial spelling (nån)"}
+{"id": "r1:7c3305f8-7c34db77", "verdict": "ok", "en": ["We are buying a bottle for Sara too.", "We buy a bottle for Sara too.", "We are buying a bottle for Sara as well."]}
+{"id": "r1:8da65ea11-8dade0115", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:c487240", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:a093983d8-a098a8f5a", "verdict": "ok", "en": ["Here is a package just for you!", "Here is a parcel just for you!"]}
+{"id": "r1:c4db33f1c-c4d2053dd", "verdict": "ok", "en": ["She used to take his salary for the rent.", "She used to take his wages for the rent.", "She used to take his pay for the rent."]}
+{"id": "8s:db96ab2", "verdict": "reject", "reason": "specific news event, person or organisation"}
+{"id": "r1:d273dd6cd-d2750dba0", "verdict": "ok", "en": ["A bottle is standing on the floor next to the chair.", "A bottle stands on the floor beside the chair.", "There is a bottle on the floor next to the chair."]}
+{"id": "lb:32f9a3e5c-32031c2d0", "verdict": "ok", "en": ["He also got a prize.", "He also received a prize.", "He got a prize too."]}
+{"id": "r1:ec8b0676b-ec8cb027d", "verdict": "ok", "en": ["Package after package came back to him.", "Parcel after parcel came back to him."]}
+{"id": "ct:29d9225-294c67c", "verdict": "ok", "en": ["It is a good price.", "That is a good price."]}
+{"id": "r1:0e9a7b5ce-0e9a79c47", "verdict": "ok", "en": ["The alarm clock on her table showed half past twelve.", "The alarm clock on her table showed twelve thirty."]}
+{"id": "ct:2c4c2d8a-2cdd2911", "verdict": "ok", "en": ["That sounds hard.", "It sounds hard.", "That sounds tough."]}
+{"id": "r1:83953bf70-839e9d0ff", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:06ff5ef", "verdict": "ok", "en": ["Not all children have a computer or a mobile phone.", "Not all children have a computer or mobile phone.", "Not all children have a computer or a cell phone."]}
+{"id": "r1:d277dee9d-d273b4883", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d277f7f72-d27cbcaf3", "verdict": "ok", "en": ["Charles goes in and buys a bottle of Bordeaux.", "Charles is going in and buying a bottle of Bordeaux."]}
+{"id": "8s:7ba49ed", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9da21fd4-9d1044bd", "verdict": "reject", "reason": "exercise material (stray item label)"}
+{"id": "r1:d395128aa-d39c22a24", "verdict": "ok", "en": ["There is some very good furniture here.", "There are some very good pieces of furniture here.", "There is quite a lot of very good furniture here."]}
+{"id": "r1:149daf22a-1493c9251", "verdict": "ok", "en": ["I think that children give life to a home.", "I think children give life to a home.", "I think that children bring life to a home."]}
+{"id": "8s:7eceda3", "verdict": "ok", "en": ["Ericsson is a Swedish company for mobile phones.", "Ericsson is a Swedish mobile phone company.", "Ericsson is a Swedish company for cell phones."]}
+{"id": "ct:f00f9deb-f03f9b21", "verdict": "ok", "en": ["Georg is sitting and thinking about life.", "Georg sits and thinks about life.", "Georg is sitting and pondering life."]}
+{"id": "r1:4fed217b9-4fef89cb5", "verdict": "ok", "en": ["I think it is quite hard to write letters.", "I think that it is quite hard to write letters.", "I find it quite tiresome to write letters."]}
+{"id": "8s:c40ccc5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc5823f", "verdict": "ok", "en": ["The municipality also rents apartments from ordinary people.", "The municipality also rents flats from ordinary people."]}
+{"id": "r1:7e4cf9a01-7e4e498b5", "verdict": "ok", "en": ["She has to try to get up and go to the toilet.", "She must try to get up and go to the toilet.", "She has to try to get up and go to the bathroom."]}
+{"id": "8s:dbe1e69", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c51597a-2c5f866c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:c4dedcd69-c4d9c8ec2", "verdict": "ok", "en": ["Konrad used to buy a bottle for her now and then.", "Konrad used to buy her a bottle now and then.", "Konrad used to buy a bottle for her from time to time."]}

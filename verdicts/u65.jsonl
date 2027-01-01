@@ -248,3 +248,162 @@
 {"id": "8s:f98c542", "verdict": "reject", "reason": "needs context: unclear \"there\", specific news event"}
 {"id": "8s:067c670", "verdict": "ok", "en": ["Many animals have died from the oil.", "Many animals have died of the oil."]}
 {"id": "8s:06b0c6d", "verdict": "ok", "en": ["It is the state that owns the grave.", "It is the state that owns the tomb.", "It is the state which owns the grave."]}
+{"id": "ct:f0366622-f0618845", "verdict": "ok", "en": ["We have a parrot that is called James Bond.", "We have a parrot named James Bond."]}
+{"id": "ct:9dbfd43c-9d4b5d24", "verdict": "ok", "en": ["It was a house with harsh punishments.", "It was a house with severe punishments."]}
+{"id": "r1:289b6a24e-2892daae6", "verdict": "ok", "en": ["I do not know where he broke off the journey.", "I do not know where he interrupted the trip."]}
+{"id": "8s:1370c3d", "verdict": "ok", "en": ["It is going to be harder to make fake driving licences.", "It will be harder to make false driver's licenses."]}
+{"id": "r1:acbf3c25a-acb70cfd7", "verdict": "ok", "en": ["He hastily went on his way.", "He left hastily.", "He quickly went away."]}
+{"id": "r1:bb91e31c8-bb9cc99d1", "verdict": "ok", "en": ["Gizi did not answer, but the idea took root."]}
+{"id": "ct:a2efb03-a29538e", "verdict": "ok", "en": ["He has his own company.", "He has his own firm."]}
+{"id": "r1:ddc0bf73a-ddc20f300", "verdict": "ok", "en": ["I get out of Eban's car, thank him and say goodbye."]}
+{"id": "ct:f00e65a5-f07e32f7", "verdict": "ok", "en": ["This is Mr and Mrs Gustavsson."]}
+{"id": "lb:15f0d5ab-15b01d46", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f97cbda", "verdict": "ok", "en": ["There were six dogs in total that won.", "In total there were six dogs that won."]}
+{"id": "8s:be66059", "verdict": "ok", "en": ["They asked for help from private hospitals."]}
+{"id": "8s:03a3a92", "verdict": "ok", "en": ["The moon can also look a little pink.", "In addition, the moon can look a bit pink."]}
+{"id": "8s:133452d", "verdict": "ok", "en": ["On Thursday there are warnings for storms.", "On Thursday there are storm warnings."]}
+{"id": "r1:839c4b59b-839a94fb9", "verdict": "ok", "en": ["She stood up and gathered the coat and the bag.", "She got up and gathered her coat and her bag."]}
+{"id": "r1:ed6a6607d-ed6d7c8cf", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:0e9603bf1-0e993f767", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47dc87f", "verdict": "ok", "en": ["The attempt to set fire to the house failed."]}
+{"id": "ct:f09d6d94-f01b9fda", "verdict": "ok", "en": ["He meets an acquaintance.", "He is meeting an acquaintance."]}
+{"id": "ct:9d0e5bcd-9d33a8d2", "verdict": "ok", "en": ["We belong together in some way.", "We belong together somehow."]}
+{"id": "8s:dba5156", "verdict": "ok", "en": ["The parrots have learned to swear."]}
+{"id": "8s:a4d9092", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:e1c5e6acb-e1c8505dd", "verdict": "ok", "en": ["He interrupted himself and looked away towards the river.", "He broke off and looked over towards the river."]}
+{"id": "ct:f0185204-f078f805", "verdict": "ok", "en": ["She sings out of tune.", "She is singing out of tune.", "She sings off-key."]}
+{"id": "r1:01dbb906a-01dbd14b2", "verdict": "ok", "en": ["He casts a quick glance behind him.", "He throws a hasty glance behind him."]}
+{"id": "r1:cb4c9bbbf-cb40b08e5", "verdict": "ok", "en": ["The idea began to take root.", "The idea started to take root."]}
+{"id": "ct:a2f36c8-a27fe4b", "verdict": "ok", "en": ["We worked at the same company a lot of years ago.", "We worked at the same firm many years ago."]}
+{"id": "lb:8a1a9c484-8a940daec", "verdict": "ok", "en": ["We become calm from looking at a smooth lake.", "We get calm from looking at a shiny lake."]}
+{"id": "lb:2a1ae2ba-2a6699a2", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:01dc45893-01d19f01a", "verdict": "ok", "en": ["Have I understood you correctly, Mr Lutze?"]}
+{"id": "ct:4c86e106-4c47a084", "verdict": "ok", "en": ["The children played an important role during the interrogations themselves.", "The children played an important part during the actual interrogations."]}
+{"id": "8s:be509d9", "verdict": "reject", "reason": "not to imitate: object missing"}
+{"id": "ct:1ae65ddb-1a1dbdf8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16b52bc", "verdict": "ok", "en": ["In total there were about a hundred people on the boat.", "Altogether there were around a hundred people on the boat."]}
+{"id": "8s:03d78e1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7202554", "verdict": "ok", "en": ["Now the country has also got new problems.", "Now the country has new problems as well."]}
+{"id": "8s:7b5a5fd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ed624332c-ed60e33ee", "verdict": "reject", "reason": "idiom that cannot be translated plainly"}
+{"id": "r1:0e962e48d-0e9b5c1f3", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0f9cb5e3a-0f96f5a06", "verdict": "ok", "en": ["Trokhim tried to get up but failed.", "Trokhim tried to stand up but failed."]}
+{"id": "r1:ac5a9b74-ac5b2403", "verdict": "reject", "reason": "literary, not to imitate"}
+{"id": "r1:5026e4010-5021b1742", "verdict": "ok", "en": ["As is well known, one did not talk about feelings.", "As everyone knows, people did not talk about feelings."]}
+{"id": "r1:ac5c4bc9-ac5cb6ce", "verdict": "ok", "en": ["We do not fetch milk that way any more.", "We do not get milk in that way any longer."]}
+{"id": "8s:db057b0", "verdict": "ok", "en": ["The parrots have moved to another part of the zoo."]}
+{"id": "8s:85ce780", "verdict": "reject", "reason": "specific news person"}
+{"id": "ct:4cded9ac-4c8cf842", "verdict": "ok", "en": ["Lotta interrupts in a harsh voice.", "Lotta interrupts with a hard voice."]}
+{"id": "8s:3ec2b62", "verdict": "ok", "en": ["They had fake passports in order to get through the countries.", "They had false passports to get through the countries."]}
+{"id": "r1:289421a4b-289fe1f6f", "verdict": "ok", "en": ["Mireille stood up quickly and gave a laugh.", "Mireille got up hastily and laughed."]}
+{"id": "8s:88cf602", "verdict": "ok", "en": ["The winds were violent and pulled up trees by the roots.", "The winds were violent and tore up trees by the roots."]}
+{"id": "lb:320a2e683-3234cab1b", "verdict": "ok", "en": ["He still owns a part of that company.", "He still owns part of that firm."]}
+{"id": "ct:f002ec43-f0f9032c", "verdict": "ok", "en": ["Barely one percent cast a blank vote.", "Just under one percent voted blank."]}
+{"id": "r1:6e5656d69-6e5ed5595", "verdict": "ok", "en": ["She said goodbye to Jenny at ten o'clock."]}
+{"id": "r1:4b7aa8e58-4b745011b", "verdict": "ok", "en": ["Have you seen this, Mr Wayne?"]}
+{"id": "ct:4c8c66fd-4c400c15", "verdict": "ok", "en": ["She continued the interrogation.", "She continued the questioning."]}
+{"id": "8s:dba1064", "verdict": "ok", "en": ["He helps the companies that want to cut down forest.", "He is helping the companies that want to cut down forest."]}
+{"id": "r1:0f945c9ba-0f9f8bff9", "verdict": "reject", "reason": "dated or literary language"}
+{"id": "8s:16f73a6", "verdict": "reject", "reason": "specific news organisation"}
+{"id": "8s:3eed3c1", "verdict": "ok", "en": ["The largest hospitals should not be able to become private.", "The biggest hospitals are not to be able to become private."]}
+{"id": "8s:964df60", "verdict": "ok", "en": ["Now a lot of rain has also come.", "Now there has also been a lot of rain."]}
+{"id": "8s:03cc45c", "verdict": "ok", "en": ["The warning applies to a large area around Lake Vänern.", "The warning applies to a large area around the lake Vänern."]}
+{"id": "r1:0e98e8528-0e912c53d", "verdict": "ok", "en": ["I hung up the coat and went there.", "I hung up my coat and went there."]}
+{"id": "r1:61f0ecd33-61f7550fa", "verdict": "ok", "en": ["That was exactly what Mum did not do.", "It was exactly what Mum did not do."]}
+{"id": "8s:46c6dcd", "verdict": "ok", "en": ["They tried to open a bag of money but failed.", "They tried to open a bag with money but failed."]}
+{"id": "ct:9d706558-9dedaaa2", "verdict": "ok", "en": ["What punishment does he get?", "What punishment will he get?"]}
+{"id": "lb:32e21ac0b-32b58796f", "verdict": "reject", "reason": "fragment about a specific person"}
+{"id": "r1:749292c3e-74913b393", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:2df27c3a1-2dff7aff0", "verdict": "ok", "en": ["He stood up quickly and left the theatre.", "He got up hastily and left the theater."]}
+{"id": "r1:cb417c8ad-cb4bcb373", "verdict": "ok", "en": ["Nobody heard John's horse approach.", "No one heard John's horse approaching."]}
+{"id": "r1:a593141f9-a5909cf90", "verdict": "ok", "en": ["Could he have given the company the wrong address?", "Could he have given the firm the wrong address?"]}
+{"id": "r1:694842db1-694444d66", "verdict": "ok", "en": ["The lake still lay smooth.", "The lake was still smooth."]}
+{"id": "r1:acb885a5f-acb236215", "verdict": "ok", "en": ["I want to start saying goodbye to you.", "I want to begin to say goodbye to you."]}
+{"id": "r1:56cd6f916-56c3ff968", "verdict": "reject", "reason": "dated form of address, needs context"}
+{"id": "r1:22c303a0d-22cc8dab2", "verdict": "ok", "en": ["He leaned forward and pointed at the animal's left ear.", "He bent forward and pointed to the animal's left ear."]}
+{"id": "8s:4c51d78", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ce24a7a2d-ce227cac2", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:967b87a", "verdict": "ok", "en": ["On Thursday the warnings for severe weather are over.", "On Thursday the warnings of difficult weather end."]}
+{"id": "r1:749596e0d-749db093c", "verdict": "ok", "en": ["She put on her coat and left.", "She put on the coat and went."]}
+{"id": "r1:61f4efe88-61f9503c6", "verdict": "reject", "reason": "not to imitate: odd wording"}
+{"id": "r1:457d201a-45721359", "verdict": "ok", "en": ["I had tried to find them, but failed.", "I had tried to find them but had failed."]}
+{"id": "r1:56c7c60ab-56c2ec80b", "verdict": "reject", "reason": "dated language"}
+{"id": "r1:d02bb417-d0200990", "verdict": "reject", "reason": "fragment"}
+{"id": "ct:4c93ae0c-4c449e5c", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:4c2fc53", "verdict": "ok", "en": ["Now a court will decide whether the school's principal did wrong.", "Now a court is going to decide if the school's headteacher did wrong."]}
+{"id": "lb:b1404d9a3-b1caf678b", "verdict": "ok", "en": ["I quickly look up and there stands Majsan.", "I look up hastily and there is Majsan."]}
+{"id": "lb:1540f982-1596a076", "verdict": "ok", "en": ["One went back to the car, the other approached.", "One of them went back to the car, the other one came closer."]}
+{"id": "r1:14952a8c5-149d3faf0", "verdict": "ok", "en": ["He is the head of the company now.", "He is the boss of the firm now."]}
+{"id": "r1:ae8fdc733-ae8da5f2f", "verdict": "ok", "en": ["They could not say goodbye to Felix.", "They were not able to say goodbye to Felix."]}
+{"id": "r1:707218de4-707dd687c", "verdict": "ok", "en": ["Mr Górski sat on the bed and cried.", "Mr Górski was sitting on the bed crying."]}
+{"id": "8s:f988182", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f04a1253-f023b872", "verdict": "ok", "en": ["Wiggle your ears!", "Waggle your ears!"]}
+{"id": "8s:0682df9", "verdict": "ok", "en": ["Now the weather is also starting to get very cold.", "Now it is also beginning to get very cold weather."]}
+{"id": "r1:8da278427-8dac12b03", "verdict": "ok", "en": ["Anita took her coat and disappeared out.", "Anita took her coat and disappeared outside."]}
+{"id": "r1:61fe6bdb4-61f0c9ab4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:bea2957", "verdict": "ok", "en": ["He admitted that he had failed to lead the country.", "He admitted that he had failed in leading the country."]}
+{"id": "ct:1a8c524c-1acf1a2b", "verdict": "ok", "en": ["It is hard to breathe.", "It is difficult to breathe."]}
+{"id": "r1:353b7093e-353f023b6", "verdict": "ok", "en": ["He greeted a few acquaintances.", "He said hello to a few acquaintances."]}
+{"id": "r1:ec8769a8e-ec8629999", "verdict": "ok", "en": ["Then he went to school and breathed out.", "Then he went to the school and breathed a sigh of relief."]}
+{"id": "lb:32fed6b25-32dc9fe1c", "verdict": "ok", "en": ["It is nice to be there and breathe the air there.", "It is lovely to be there and breathe the air there."]}
+{"id": "r1:353ca97a8-353d05f77", "verdict": "reject", "reason": "fragment"}
+{"id": "lb:b1ab97c65-b14bfce76", "verdict": "ok", "en": ["I approached the receiver as if it were a snake.", "I approached the receiver as if it was a snake."]}
+{"id": "lb:b1eee8d12-b16d68aa1", "verdict": "ok", "en": ["They approached the bridge.", "They were approaching the bridge."]}
+{"id": "r1:a0e28e929-a0e59d938", "verdict": "ok", "en": ["I let him approach the window facing the square in front of the station.", "I let him approach the window towards the square in front of the station."]}
+{"id": "r1:ce2e40e54-ce28bb087", "verdict": "ok", "en": ["Already when they approached the town, the light had become different.", "Already as they were approaching the town, the light had changed."]}
+{"id": "r1:ce2f41485-ce2d224ca", "verdict": "ok", "en": ["They all looked at the foreign country that was approaching.", "They all looked at the foreign land that was approaching."]}
+{"id": "r1:e1c730215-e1cab005f", "verdict": "ok", "en": ["He began to breathe again and drew the air in deeply.", "He started breathing again and drew in the air deeply."]}
+{"id": "8s:88bcdd9", "verdict": "ok", "en": ["It is the autumn that is approaching.", "It is autumn that is approaching."]}
+{"id": "8s:9634bbb", "verdict": "ok", "en": ["The government is also planning to lower the tax on flights.", "The government also plans to lower the tax on flying."]}
+{"id": "r1:ed6c3d1b6-ed67d4ebe", "verdict": "ok", "en": ["Chorley's car approached and Penny ran over towards it.", "Chorley's car was approaching and Penny ran off towards it."]}
+{"id": "r1:3755b4e06-375b57694", "verdict": "reject", "reason": "literary, not to imitate"}
+{"id": "8s:96a82b6", "verdict": "ok", "en": ["The fire is approaching many thousands of houses.", "The fire approaches many thousand houses."]}
+{"id": "8s:db4db95", "verdict": "ok", "en": ["In that way they help nature.", "That way they are helping nature."]}
+{"id": "8s:dbf71bf", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:f9f6025", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:47f1093", "verdict": "ok", "en": ["Now the priest has received a warning from the church's leaders.", "Now the priest has got a warning from the heads of the church."]}
+{"id": "8s:4c97da9", "verdict": "ok", "en": ["The country is starting with harsher punishments for those who cheat.", "The country begins with tougher punishments for those who cheat."]}
+{"id": "8s:7b4d577", "verdict": "ok", "en": ["People have cut down the trees.", "People have chopped down the trees."]}
+{"id": "8s:7bac22b", "verdict": "ok", "en": ["People have cut down trees to earn money.", "People have cut down trees in order to make money."]}
+{"id": "8s:85161ac", "verdict": "ok", "en": ["People cut down a lot of forest.", "People are cutting down a lot of forest."]}
+{"id": "8s:88caea9", "verdict": "ok", "en": ["Lundsberg is a private school."]}
+{"id": "8s:960cbc1", "verdict": "ok", "en": ["The warning applies both to those who live there and to tourists.", "The warning applies to both those who live there and tourists."]}
+{"id": "8s:963a49b", "verdict": "ok", "en": ["The warning meant that they could stop the traffic to the bridge.", "The warning made it possible for them to stop the traffic to the bridge."]}
+{"id": "8s:cc782b2", "verdict": "ok", "en": ["He has taken taxis privately but let the parliament pay.", "He has travelled by taxi privately but let parliament pay."]}
+{"id": "8s:f906c23", "verdict": "ok", "en": ["Several rich politicians have also cheated with the country's money.", "In addition, several rich politicians have cheated with the country's money."]}
+{"id": "8s:f934351", "verdict": "ok", "en": ["The warning means that the heat can become hard for people.", "The warning means that the heat can get tough for people."]}
+{"id": "8s:f9a4af6", "verdict": "ok", "en": ["They are allowed to cut down the forest.", "They may cut down the forest."]}
+{"id": "8s:069c55c", "verdict": "ok", "en": ["It is about how we cut down too much forest.", "It is about how we are cutting down too much forest."]}
+{"id": "8s:16d3e74", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "8s:7bf0186", "verdict": "ok", "en": ["There were warnings that there would be severe weather.", "There were warnings that the weather would get rough."]}
+{"id": "8s:7e4b2c0", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:7ecd1d7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:29d9627-29cd72a", "verdict": "ok", "en": ["Niklas is approaching forty.", "Niklas is approaching forty years."]}
+{"id": "ct:f0e6661d-f0c9b79c", "verdict": "ok", "en": ["How often do you breathe?"]}
+{"id": "ct:f0f49500-f0e303f0", "verdict": "ok", "en": ["Martin and Nina also send letters and cards to each other.", "In addition, Martin and Nina send letters and cards to each other."]}
+{"id": "r1:01d80b598-01d640f42", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:03537c9fd-03562eea8", "verdict": "ok", "en": ["It was also of exactly the right size.", "It was also exactly the right size."]}
+{"id": "r1:0f907d584-0f90dfc7a", "verdict": "ok", "en": ["I go around waiting for God's punishment.", "I go and wait for God's punishment."]}
+{"id": "r1:1492dde49-149c72edb", "verdict": "ok", "en": ["Gwenda covered her ears and stood up.", "Gwenda held her hands over her ears and got up."]}
+{"id": "r1:2df4c6b08-2df7ad14c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:353b1658b-3531cb62f", "verdict": "ok", "en": ["One cannot live that way.", "You cannot live in that way."]}
+{"id": "r1:37544e1fe-3756b15d1", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:375759663-37594ca6d", "verdict": "ok", "en": ["Martin listened with half an ear.", "Martin was listening with half an ear."]}
+{"id": "r1:3758cd155-375aafa96", "verdict": "ok", "en": ["In a way he became almost afraid.", "In a way he got almost scared."]}
+{"id": "r1:42d5a7ecc-42d2f3f21", "verdict": "ok", "en": ["Is life a gift or a punishment?"]}
+{"id": "8s:887bd19", "verdict": "ok", "en": ["Now the church is going to choose a new pope.", "Now the church will choose a new pope."]}
+{"id": "8s:7b7cae7", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "lb:b18d73f5b-b17a510b3", "verdict": "ok", "en": ["Mom was not usually the one who got up.", "Mum was not usually the one who got up.", "Mom did not use to be the one who got up."]}
+{"id": "8s:473b920", "verdict": "ok", "en": ["After a seven-hour stop the trains could start running again.", "After a stop of seven hours the trains could start running again.", "After a seven-hour stop the trains were able to start running again."]}
+{"id": "lb:326da5494-32ba0bb46", "verdict": "reject", "reason": "unsuitable: violent content, needs context"}
+{"id": "lb:b1b8a8df5-b10e36bc1", "verdict": "ok", "en": ["Lucky that Mom isn't home, he laughed.", "Lucky that Mum isn't home, he laughed.", "Good thing Mom isn't home, he laughed."]}
+{"id": "8s:7ee5ecd", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "lb:b14614ae0-b1e409ba6", "verdict": "ok", "en": ["We will have to go there and check, Viktor decided.", "We have to go there and check, Viktor decided."]}
+{"id": "8s:0604163", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "8s:067f0f6", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "r1:49c80d024-49cc5f819", "verdict": "ok", "en": ["The interrogation had started before I got there.", "The interrogation had begun before I got there.", "The questioning had started before I got there."]}
+{"id": "r1:49c9df9ac-49c2b17a8", "verdict": "ok", "en": ["It has always been that way.", "It has always been like that."]}
+{"id": "r1:5193f5e2-5199a511", "verdict": "ok", "en": ["In that way she was like Mom.", "In that way she was like Mum.", "In that respect she was like Mom."]}
+{"id": "r1:519913fa-519a9073", "verdict": "ok", "en": ["In that way he made me unsure.", "In that way he made me insecure.", "That way he made me unsure."]}
+{"id": "r1:519d934a-519b742c", "verdict": "ok", "en": ["In a way it was wonderful.", "In a way, it was lovely."]}
+{"id": "r1:56c35ec1b-56c9d253b", "verdict": "reject", "reason": "fragment, needs context"}

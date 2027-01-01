@@ -165,3 +165,107 @@
 {"id": "lb:2a7dfb8a-2adefcc2", "verdict": "reject", "reason": "needs context: unclear 'hon' and 'så'"}
 {"id": "lb:b13441aaf-b1a6a1aa5", "verdict": "ok", "en": ["Alice does not know that I exist.", "Alice does not know I exist."]}
 {"id": "lb:b17516508-b12e8935e", "verdict": "reject", "reason": "grammar: verb-first conditional clause"}
+{"id": "ct:a2156e0-a2a8339", "verdict": "ok", "en": ["They go by boat.", "They are going by boat.", "They travel by boat."]}
+{"id": "r1:00e086bb-00eafad5", "verdict": "reject", "reason": "needs context: unclear 'det' and 'där'"}
+{"id": "r1:13947782a-139651ba2", "verdict": "ok", "en": ["Where am I going?", "Where am I headed?", "Where am I on my way to?"]}
+{"id": "ct:f0b10684-f094c982", "verdict": "reject", "reason": "needs context: 'hittar' without object"}
+{"id": "r1:0e9a0144b-0e9dc6065", "verdict": "ok", "en": ["Where is Andro?"]}
+{"id": "r1:4b7752a2c-4b7917e9d", "verdict": "ok", "en": ["Are you coming along?", "Are you coming with us?", "Are you coming?"]}
+{"id": "r1:4e03a82d6-4e0570280", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:00ea87a7-00ee59db", "verdict": "reject", "reason": "needs context: echo of an unseen question"}
+{"id": "ct:f06b6a30-f07b2b9d", "verdict": "reject", "reason": "needs context: unclear 'det' and 'Valborg'"}
+{"id": "ct:2c0da13c-2cf8e5d9", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "r1:6946117de-6947ade02", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:a248cce-a2d5dbf", "verdict": "ok", "en": ["He drives a car.", "He is driving a car.", "He drives."]}
+{"id": "ct:a27b80b-a2d95d3", "verdict": "ok", "en": ["She goes by car.", "She is going by car.", "She travels by car."]}
+{"id": "r1:0f904b8df-0f9cc8fd5", "verdict": "ok", "en": ["Where is Francis?"]}
+{"id": "ct:2c6b525a-2c8c42d8", "verdict": "ok", "en": ["They have a boat."]}
+{"id": "ct:a20c9cb-a22a4dd", "verdict": "ok", "en": ["We have a car."]}
+{"id": "ct:4c6d6238-4cd505b6", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:1a1ab6ad-1a01f435", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:37549604a-3755eb027", "verdict": "ok", "en": ["Do you not think so?", "Do you not think?"]}
+{"id": "r1:01d62e423-01d15c848", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a273072-a2d18ee", "verdict": "ok", "en": ["She drives a car.", "She is driving a car.", "She drives."]}
+{"id": "ct:d0a8eec-d06b8d2", "verdict": "ok", "en": ["I go by boat.", "I am going by boat.", "I travel by boat."]}
+{"id": "r1:0e95ea98b-0e9f39acf", "verdict": "ok", "en": ["He stays here.", "He is staying here.", "He stops here."]}
+{"id": "r1:4b7a1c8c8-4b723b37f", "verdict": "ok", "en": ["Where are we going?", "Where are we headed?", "Where are we on our way to?"]}
+{"id": "ct:a2561a5-a2b095b", "verdict": "ok", "en": ["I cannot.", "I am not able to."]}
+{"id": "ct:a4248b2-a488bba", "verdict": "ok", "en": ["Nobody knows that.", "No one knows that.", "Nobody knows it.", "No one knows it."]}
+{"id": "r1:4e076dad8-4e0e976a4", "verdict": "reject", "reason": "colloquial spelling: me"}
+{"id": "ct:2c022b81-2c7639a3", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "r1:7c3ed2a3-7c330ca6", "verdict": "reject", "reason": "needs context: unclear 'det' and 'så'"}
+{"id": "r1:2df8ed708-2dfc8b25f", "verdict": "ok", "en": ["Do you know why?"]}
+{"id": "ct:1ad4fd2f-1acd395e", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a283121-a2bb56e", "verdict": "ok", "en": ["Who are you waiting for?", "Whom are you waiting for?"]}
+{"id": "ct:a299a3b-a2b5ecc", "verdict": "ok", "en": ["Ellen drives a car.", "Ellen is driving a car.", "Ellen drives."]}
+{"id": "ct:a2f894d-a2e9cc6", "verdict": "ok", "en": ["He does not go by boat.", "He is not going by boat.", "He does not travel by boat."]}
+{"id": "r1:0e9d76a4c-0e9d87cfd", "verdict": "ok", "en": ["Bill stays here.", "Bill is staying here.", "Bill stops here."]}
+{"id": "r1:4b7d2ebcc-4b7b7a919", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:4e0415b70-4e067dc10", "verdict": "ok", "en": ["It does not matter.", "That does not matter."]}
+{"id": "r1:4b73892c1-4b7143c6b", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:ac5855c2-ac5671da", "verdict": "ok", "en": ["Is that so?", "Is it so?"]}
+{"id": "r1:7c33e2fa-7c3018e5", "verdict": "reject", "reason": "needs context: unclear meaning, question without question mark"}
+{"id": "r1:4fee34b8d-4fef7c477", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:4fee9cc8f-4feefc14f", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a2b9e6c-a2be19d", "verdict": "ok", "en": ["Is she waiting?", "Does she wait?"]}
+{"id": "ct:a275984-a205531", "verdict": "ok", "en": ["He does not drive a car.", "He is not driving a car.", "He does not drive."]}
+{"id": "ct:a2cea31-a2f69a6", "verdict": "ok", "en": ["They do not go to Spain by car.", "They are not going to Spain by car.", "They do not travel to Spain by car."]}
+{"id": "r1:4b753f622-4b77aa912", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a2088f6-a21b2e2", "verdict": "ok", "en": ["Does he have a boat?"]}
+{"id": "ct:a284b76-a221e92", "verdict": "ok", "en": ["We stay here.", "We are staying here.", "We stop here."]}
+{"id": "ct:f0ad6222-f0550716", "verdict": "ok", "en": ["Where are you going?", "Where are you headed?", "Where are you on your way to?"]}
+{"id": "ct:d009274-d09b854", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:d27651aae-d27be4e7c", "verdict": "ok", "en": ["Sam does not find it.", "Sam cannot find it."]}
+{"id": "ct:1acbd59a-1a78dbe1", "verdict": "ok", "en": ["Where are they?"]}
+{"id": "r1:4b7f8eb5e-4b7838cd4", "verdict": "reject", "reason": "needs context: echo of an unseen question"}
+{"id": "r1:4b74a40d6-4b77fc3ef", "verdict": "ok", "en": ["Who are you?"]}
+{"id": "r1:8d9cc5e21-8d92acc9b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:4e03ae499-4e0473c1d", "verdict": "ok", "en": ["I am done.", "I am finished.", "I am ready."]}
+{"id": "r1:56c2b91f9-56c5990c3", "verdict": "ok", "en": ["How is it going for Pierre?", "How is Pierre doing?"]}
+{"id": "r1:b9d8a394e-b9dee9901", "verdict": "ok", "en": ["I am on my way.", "I am on the way."]}
+{"id": "r1:e1c658b3d-e1cf74ac0", "verdict": "reject", "reason": "place name a learner cannot place (Zeray)"}
+{"id": "ct:a2b65c3-a2f483f", "verdict": "ok", "en": ["They have a boat."]}
+{"id": "ct:a2fb2e2-a2aa9c4", "verdict": "ok", "en": ["Jonas has a car and a boat."]}
+{"id": "r1:01d2d8710-01dc1285c", "verdict": "ok", "en": ["Do you not want to?"]}
+{"id": "r1:0e9fe0c48-0e94524cc", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:0f9600f05-0f94ce1bc", "verdict": "ok", "en": ["What are they?"]}
+{"id": "ct:2922691-298583e", "verdict": "ok", "en": ["Who is Frida?"]}
+{"id": "r1:49caa71e6-49c1d9ef7", "verdict": "ok", "en": ["Who am I?"]}
+{"id": "ct:2c1d4a49-2c7f1a58", "verdict": "ok", "en": ["What do we do?", "What are we doing?"]}
+{"id": "ct:9d0f9f6f-9da5b00b", "verdict": "ok", "en": ["What is he doing?", "What does he do?"]}
+{"id": "ct:9de5baa9-9d2aa9b8", "verdict": "ok", "en": ["Where is she going?", "Where does she go?"]}
+{"id": "ct:a22de4b-a271425", "verdict": "ok", "en": ["What is Emil doing?", "What does Emil do?"]}
+{"id": "r1:4b789a00f-4b7daad61", "verdict": "reject", "reason": "needs context: echo of an unseen statement"}
+{"id": "r1:4b7f0eae0-4b7493d28", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:a256724-a2d9c00", "verdict": "ok", "en": ["Klara does not want to."]}
+{"id": "r1:4e031dfa5-4e0c1b281", "verdict": "ok", "en": ["It is you."]}
+{"id": "ct:a292da0-a20ca75", "verdict": "ok", "en": ["He does not drive.", "He is not driving."]}
+{"id": "r1:4e032e2e4-4e0d15676", "verdict": "reject", "reason": "needs context: question without question mark"}
+{"id": "ct:d003d7a-d01db1d", "verdict": "ok", "en": ["What do you have?", "What have you got?"]}
+{"id": "r1:4e0506272-4e0e4f146", "verdict": "reject", "reason": "needs context: unclear sense of 'ligger'"}
+{"id": "r1:4e0940012-4e0a3def6", "verdict": "reject", "reason": "needs context: echo of an unseen question"}
+{"id": "ct:f008bc1d-f02d0e91", "verdict": "ok", "en": ["Where is it?", "Where is it standing?", "Where does it stand?"]}
+{"id": "ct:f021a66d-f06d1c79", "verdict": "ok", "en": ["What are they doing?", "What do they do?"]}
+{"id": "r1:4e0f1fac9-4e072a3cc", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:f04d3a89-f0f22afa", "verdict": "ok", "en": ["Are you coming along?", "Are you coming with us?", "Are you coming?"]}
+{"id": "r1:56c1651c3-56cfb6815", "verdict": "ok", "en": ["He is coming along.", "He is coming with us.", "He is coming too."]}
+{"id": "ct:f07cc0d0-f0d98074", "verdict": "ok", "en": ["Do you know that?", "Do you know it?"]}
+{"id": "r1:56cf4c5ea-56c18d8b0", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:5e33fc909-5e37a4b25", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:85a3e14", "verdict": "ok", "en": ["What are you doing there?", "What do you do there?"]}
+{"id": "ct:f0cc0758-f0add458", "verdict": "ok", "en": ["When do we leave?", "When are we leaving?", "When are we going?", "When do we go?"]}
+{"id": "r1:5e362f8f7-5e3df81b9", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:61fa795a7-61f802371", "verdict": "reject", "reason": "needs context: exclamation with question word order"}
+{"id": "ct:fa74e963-fafc827e", "verdict": "ok", "en": ["Where is she going?", "Where is she off to?"]}
+{"id": "r1:67297f923-672a8c855", "verdict": "reject", "reason": "needs context: unclear what 'ingen' refers to"}
+{"id": "ct:1abe0e64-1ad635a2", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "ct:1ad5186c-1afc6759", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "ct:1ae1838d-1a68e335", "verdict": "ok", "en": ["Shall we?"]}
+{"id": "r1:6cc535c0-6cc85501", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "ct:2c57588d-2cbd162a", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "r1:7492063d5-7494564cf", "verdict": "reject", "reason": "error in the Swedish: garbled sentence"}
+{"id": "ct:4c400c05-4c4663f5", "verdict": "ok", "en": ["I drive.", "I am driving.", "I will drive."]}
+{"id": "r1:7498b4f3e-7498b9132", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:038737a", "verdict": "reject", "reason": "error in the Swedish: name fused with the sentence"}
+{"id": "r1:749c6b55d-749c8c56b", "verdict": "ok", "en": ["What do I know?"]}
+{"id": "ct:9d5467d5-9de950c6", "verdict": "ok", "en": ["We do not do that.", "We are not doing that."]}

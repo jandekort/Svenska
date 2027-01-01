@@ -1,54 +1,100 @@
+{"id": "ct:1a25a494-1a875b7c", "unit": 8, "sv": "Det tar nästan en timme.", "en": ["It takes almost an hour.", "It takes nearly an hour."], "source": "COCTAILL", "targets": ["timme/nn"]}
+{"id": "r1:7c3b8eda-7c3e3d52", "unit": 8, "sv": "Sara kommer på minuten.", "en": ["Sara comes right on time.", "Sara arrives on the dot.", "Sara arrives right on time."], "source": "Bonnier novels", "targets": ["minut/nn"]}
+{"id": "ct:a28ae60-a25c656", "unit": 8, "sv": "Klockan är halv ett.", "en": ["It is half past twelve.", "It is twelve thirty.", "The time is half past twelve."], "source": "COCTAILL", "targets": ["halv/av", "klocka/nn"]}
+{"id": "ct:fa76f8e7-fa2eeee8", "unit": 8, "sv": "Måste du gå redan?", "en": ["Do you have to go already?", "Must you go already?", "Do you have to leave already?"], "source": "COCTAILL", "targets": ["redan/x"]}
+{"id": "ct:fabcfb0f-fa5306b4", "unit": 8, "sv": "Hej, jag kommer om en timme.", "en": ["Hi, I am coming in an hour.", "Hello, I am coming in an hour.", "Hi, I will come in an hour."], "source": "COCTAILL", "targets": ["hej/x", "timme/nn"]}
+{"id": "ct:9d288d05-9dc06fe5", "unit": 8, "sv": "Jag hinner inte.", "en": ["I do not have time.", "I will not make it."], "source": "COCTAILL", "targets": ["hinna/vb"]}
+{"id": "r1:01d9342a9-01d2319e5", "unit": 8, "sv": "Hon är människa.", "en": ["She is human.", "She is a human being."], "source": "Bonnier novels", "targets": ["människa/nn"]}
+{"id": "ct:a25ef73-a25c912", "unit": 8, "sv": "Det är måndag.", "en": ["It is Monday."], "source": "COCTAILL", "targets": ["måndag/nn"]}
 {"id": "8s:855004a", "unit": 8, "sv": "Gruppen heter Akira.", "en": ["The group is called Akira.", "The group is named Akira."], "source": "8 Sidor", "targets": ["grupp/nn"]}
+{"id": "ct:1af865f4-1acec954", "unit": 8, "sv": "Hon ser trevlig ut.", "en": ["She looks nice.", "She looks pleasant."], "source": "COCTAILL", "targets": ["trevlig/av"]}
+{"id": "ct:1a565b43-1a3dec66", "unit": 8, "sv": "Två blir över.", "en": ["Two are left over.", "Two are left."], "source": "COCTAILL", "targets": ["två/nl"]}
 {"id": "lb:10b7f73d-1057ad48", "unit": 8, "sv": "Tiden går fort.", "en": ["Time goes fast.", "Time goes quickly.", "Time passes quickly.", "Time passes fast."], "source": "LäSBarT", "targets": ["fort/x"]}
+{"id": "ct:faf73226-fafceb3b", "unit": 8, "sv": "Jag kommer med en gång.", "en": ["I am coming at once.", "I am coming right away.", "I will come at once."], "source": "COCTAILL", "targets": ["gång/nn"]}
 {"id": "lb:b10c0f42a-b1e724c83", "unit": 8, "sv": "Förresten har jag inte tid att prata nu.", "en": ["By the way, I do not have time to talk now.", "Besides, I do not have time to talk now."], "source": "LäSBarT", "targets": ["förresten/x"]}
+{"id": "r1:d27188669-d2788bac3", "unit": 8, "sv": "Han tittar på klockan.", "en": ["He looks at the clock.", "He is looking at the clock.", "He looks at the watch."], "source": "Bonnier novels", "targets": ["klocka/nn", "titta/vb"]}
+{"id": "r1:a0ee27454-a0e8de264", "unit": 8, "sv": "Det får räcka för en natt.", "en": ["That will have to do for one night.", "That will have to be enough for one night."], "source": "Bonnier novels", "targets": ["natt/nn", "räcka/vb"]}
 {"id": "lb:2a757439-2a6da971", "unit": 8, "sv": "Felix är liten.", "en": ["Felix is small.", "Felix is little."], "source": "LäSBarT", "targets": ["liten/av"]}
+{"id": "ct:9dd13583-9d617ffa", "unit": 8, "sv": "Själv har jag egentligen ganska svårt för språk.", "en": ["I myself actually find languages quite difficult.", "Personally, I actually have quite a hard time with languages."], "source": "COCTAILL", "targets": ["ganska/x"]}
 {"id": "lb:b17a44e21-b1e4326e3", "unit": 8, "sv": "Vi måste bort.", "en": ["We must get away.", "We have to get away.", "We have to leave.", "We must leave."], "source": "LäSBarT", "targets": ["bort/x"]}
 {"id": "lb:106cbc4b-10ca993a", "unit": 8, "sv": "Det behövs inte!", "en": ["It is not needed!", "That is not needed!", "That is not necessary!"], "source": "LäSBarT", "targets": ["behövas/vb"]}
+{"id": "r1:acb1d7b9d-acb64f1fe", "unit": 8, "sv": "Det är inte rätt tid.", "en": ["It is not the right time."], "source": "Bonnier novels", "targets": ["rätt/av"]}
 {"id": "lb:2a3b923e-2a03acdd", "unit": 8, "sv": "Jag är fri.", "en": ["I am free."], "source": "LäSBarT", "targets": ["fri/av"]}
+{"id": "r1:8d920c0da-8d9079683", "unit": 8, "sv": "Här kan man ju inte stanna en minut till.", "en": ["One cannot stay here one more minute.", "You cannot stay here another minute."], "source": "Bonnier novels", "targets": ["minut/nn"]}
+{"id": "r1:7495f6b9c-749798cfc", "unit": 8, "sv": "De väntar redan.", "en": ["They are already waiting.", "They are waiting already."], "source": "Bonnier novels", "targets": ["redan/x"]}
 {"id": "lb:100cf7c6-10ae4295", "unit": 8, "sv": "Hej, vem är du?", "en": ["Hi, who are you?", "Hello, who are you?"], "source": "LäSBarT", "targets": ["hej/x"]}
+{"id": "ct:1a592a65-1a158489", "unit": 8, "sv": "Hinner du hjälpa mig?", "en": ["Do you have time to help me?"], "source": "COCTAILL", "targets": ["hinna/vb"]}
+{"id": "lb:15611237-15793e93", "unit": 8, "sv": "När slutar du på måndag?", "en": ["When do you finish on Monday?", "When do you get off on Monday?"], "source": "LäSBarT", "targets": ["måndag/nn"]}
+{"id": "lb:32830253b-32aedd12b", "unit": 8, "sv": "Det är en svår grupp.", "en": ["It is a difficult group.", "It is a hard group."], "source": "LäSBarT", "targets": ["grupp/nn"]}
+{"id": "ct:1a874916-1a7db70c", "unit": 8, "sv": "Jag vill gärna träffa dig.", "en": ["I would like to meet you.", "I would love to meet you.", "I would gladly meet you."], "source": "COCTAILL", "targets": ["gärna/x"]}
+{"id": "ct:d06019b-d055afa", "unit": 8, "sv": "Ja, det stämmer.", "en": ["Yes, that is right.", "Yes, that is correct."], "source": "COCTAILL", "targets": ["stämma/vb"]}
 {"id": "lb:1023f2be-1075f0a7", "unit": 8, "sv": "Förresten, heter du Kajsa?", "en": ["By the way, is your name Kajsa?", "By the way, are you called Kajsa?"], "source": "LäSBarT", "targets": ["förresten/x"]}
+{"id": "r1:d271975e4-d2704c014", "unit": 8, "sv": "Charles tittar på klockan.", "en": ["Charles looks at the clock.", "Charles is looking at the clock.", "Charles looks at the watch."], "source": "Bonnier novels", "targets": ["klocka/nn", "titta/vb"]}
 {"id": "lb:b1ca99235-b125e9587", "unit": 8, "sv": "Nu räcker det.", "en": ["That is enough now.", "Now that is enough.", "It is enough now."], "source": "LäSBarT", "targets": ["räcka/vb"]}
 {"id": "8s:4c5c211", "unit": 8, "sv": "Hjälp kommer fram.", "en": ["Help arrives.", "Help is arriving.", "Help gets through."], "source": "8 Sidor", "targets": ["fram/x"]}
+{"id": "ct:f03024f7-f0fa1e98", "unit": 8, "sv": "Några är stora, andra är små.", "en": ["Some are big, others are small.", "Some are large, others are small."], "source": "COCTAILL", "targets": ["liten/av"]}
 {"id": "lb:1066ebe4-1047362f", "unit": 8, "sv": "Vi blir ganska många.", "en": ["There will be quite a lot of us.", "There will be quite a few of us.", "We will be quite many."], "source": "LäSBarT", "targets": ["ganska/x", "många/x"]}
+{"id": "r1:0e90902d0-0e980cbc5", "unit": 8, "sv": "Ska du bort?", "en": ["Are you going away?"], "source": "Bonnier novels", "targets": ["bort/x"]}
 {"id": "lb:2acd6597-2a1cc5ae", "unit": 8, "sv": "Det behövs ingenting.", "en": ["Nothing is needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
-{"id": "8s:16a809a", "unit": 8, "sv": "Det är helt klart.", "en": ["It is completely clear.", "That is completely clear."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "lb:b145e0944-b18caaed9", "unit": 8, "sv": "Det är rätt.", "en": ["It is right.", "That is right.", "It is correct."], "source": "LäSBarT", "targets": ["rätt/av"]}
 {"id": "8s:8577529", "unit": 8, "sv": "Det blir en och en halv timme.", "en": ["It will be one and a half hours.", "It will be an hour and a half.", "It is going to be one and a half hours."], "source": "8 Sidor", "targets": ["halv/av", "timme/nn"]}
 {"id": "lb:2af50468-2a264771", "unit": 8, "sv": "Är hon redan hemma?", "en": ["Is she already home?", "Is she already at home?", "Is she home already?"], "source": "LäSBarT", "targets": ["redan/x"]}
+{"id": "ct:9dab743e-9d9a749f", "unit": 8, "sv": "Hej, var är du?", "en": ["Hi, where are you?", "Hello, where are you?"], "source": "COCTAILL", "targets": ["hej/x"]}
+{"id": "ct:1a9da88e-1ad0ce52", "unit": 8, "sv": "Hinner han göra allt?", "en": ["Does he have time to do everything?"], "source": "COCTAILL", "targets": ["hinna/vb"]}
 {"id": "8s:039a720", "unit": 8, "sv": "Nu är gruppen klar.", "en": ["Now the group is ready.", "Now the group is finished.", "The group is ready now."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "lb:2a41501f-2a542289", "unit": 8, "sv": "Alva är så trevlig.", "en": ["Alva is so nice.", "Alva is so pleasant."], "source": "LäSBarT", "targets": ["trevlig/av"]}
+{"id": "ct:f0309927-f0326a3f", "unit": 8, "sv": "Det är natt.", "en": ["It is night."], "source": "COCTAILL", "targets": ["natt/nn"]}
 {"id": "lb:10686a4f-1044e59d", "unit": 8, "sv": "Själv har jag två.", "en": ["I have two myself.", "I myself have two."], "source": "LäSBarT", "targets": ["två/nl"]}
+{"id": "r1:149d37810-14987cf80", "unit": 8, "sv": "Ja, ja, tiden går fort.", "en": ["Yes, yes, time goes fast.", "Yes, yes, time passes quickly.", "Yes, yes, time flies."], "source": "Bonnier novels", "targets": ["fort/x"]}
+{"id": "ct:2ce004c4-2c97cb67", "unit": 8, "sv": "Kan du säga det en gång till?", "en": ["Can you say that one more time?", "Can you say it once more?", "Can you say that again?"], "source": "COCTAILL", "targets": ["gång/nn"]}
 {"id": "lb:b14bb3954-b164c2936", "unit": 8, "sv": "Det stämmer inte.", "en": ["That is not right.", "That is not correct.", "It is not correct."], "source": "LäSBarT", "targets": ["stämma/vb"]}
+{"id": "ct:f083bc32-f015dbeb", "unit": 8, "sv": "Janne kommer också, förresten.", "en": ["Janne is coming too, by the way.", "Janne is also coming, by the way."], "source": "COCTAILL", "targets": ["förresten/x"]}
+{"id": "ct:f0a615a3-f0c09bfb", "unit": 8, "sv": "Hur ofta tittar du på klockan?", "en": ["How often do you look at the clock?", "How often do you look at your watch?"], "source": "COCTAILL", "targets": ["klocka/nn", "titta/vb"]}
+{"id": "r1:4e034cc20-4e06862a8", "unit": 8, "sv": "Det räcker, Grönman.", "en": ["That is enough, Grönman.", "That will do, Grönman."], "source": "Bonnier novels", "targets": ["räcka/vb"]}
+{"id": "ct:d071233-d0f0dfb", "unit": 8, "sv": "När kommer de fram till Abisko?", "en": ["When do they arrive in Abisko?", "When do they get to Abisko?"], "source": "COCTAILL", "targets": ["fram/x"]}
+{"id": "ct:f03f7ab4-f0ee344b", "unit": 8, "sv": "Det är en ganska liten bio.", "en": ["It is a fairly small cinema.", "It is quite a small cinema.", "It is a fairly small movie theater."], "source": "COCTAILL", "targets": ["ganska/x", "liten/av"]}
+{"id": "r1:7077eb14e-707b508c6", "unit": 8, "sv": "Vi är många.", "en": ["We are many.", "There are many of us."], "source": "Bonnier novels", "targets": ["många/x"]}
+{"id": "ct:2cf09437-2c0ef271", "unit": 8, "sv": "Kan någon ta bort dem?", "en": ["Can someone take them away?", "Can someone remove them?", "Can anyone take them away?"], "source": "COCTAILL", "targets": ["bort/x"]}
 {"id": "lb:329881f6f-328c3debd", "unit": 8, "sv": "Det kan behövas.", "en": ["It may be needed.", "It can be needed.", "That may be needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
+{"id": "ct:2983d5f-295dbab", "unit": 8, "sv": "Det går rätt bra.", "en": ["It is going quite well.", "It is going pretty well.", "It goes quite well."], "source": "COCTAILL", "targets": ["rätt/av"]}
+{"id": "r1:42da3bce3-42dd635e6", "unit": 8, "sv": "Draken är fri!", "en": ["The dragon is free!"], "source": "Bonnier novels", "targets": ["fri/av"]}
+{"id": "ct:a20fcac-a275242", "unit": 8, "sv": "Vad gör Hassan halv två?", "en": ["What does Hassan do at half past one?", "What is Hassan doing at half past one?", "What does Hassan do at one thirty?"], "source": "COCTAILL", "targets": ["halv/av", "två/nl"]}
+{"id": "r1:353bc8859-353d5501c", "unit": 8, "sv": "Hon gör det gärna.", "en": ["She gladly does it.", "She is happy to do it.", "She does it gladly."], "source": "Bonnier novels", "targets": ["gärna/x"]}
+{"id": "r1:749033e9d-7497567a8", "unit": 8, "sv": "Natten blir sen.", "en": ["The night gets late.", "The night is getting late."], "source": "Bonnier novels", "targets": ["natt/nn"]}
 {"id": "lb:2a65025d-2a984503", "unit": 8, "sv": "Det går fort.", "en": ["It goes fast.", "It is going fast.", "It goes quickly."], "source": "LäSBarT", "targets": ["fort/x"]}
 {"id": "lb:b14af95d2-b1d0fb33d", "unit": 8, "sv": "Jag kommer på en gång!", "en": ["I am coming at once!", "I am coming right away!", "I will come at once!"], "source": "LäSBarT", "targets": ["gång/nn"]}
-{"id": "8s:bebc492", "unit": 8, "sv": "Det är helt sant.", "en": ["It is completely true.", "That is completely true."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "r1:749cff767-749d9ffe6", "unit": 8, "sv": "Han tittar inte på klockan.", "en": ["He does not look at the clock.", "He is not looking at the clock.", "He does not look at the watch."], "source": "Bonnier novels", "targets": ["klocka/nn", "titta/vb"]}
+{"id": "r1:749846332-749718eec", "unit": 8, "sv": "Det är fritt fram.", "en": ["The coast is clear.", "It is all clear."], "source": "Bonnier novels", "targets": ["fram/x", "fri/av"]}
+{"id": "ct:f03da813-f006e2b6", "unit": 8, "sv": "Det finns inte många kvar.", "en": ["There are not many left."], "source": "COCTAILL", "targets": ["många/x"]}
 {"id": "lb:10c677aa-104f1f99", "unit": 8, "sv": "Jenny ska vara kvar en timme till.", "en": ["Jenny is going to stay one more hour.", "Jenny will stay one more hour.", "Jenny is going to stay another hour."], "source": "LäSBarT", "targets": ["timme/nn"]}
-{"id": "lb:32b9e3649-3264532bc", "unit": 8, "sv": "Snart är bara två kvar.", "en": ["Soon only two are left.", "Soon there are only two left."], "source": "LäSBarT", "targets": ["två/nl"]}
-{"id": "lb:2a1bb0be-2a84c409", "unit": 8, "sv": "Det går så fort.", "en": ["It goes so fast.", "It is going so fast.", "It goes so quickly."], "source": "LäSBarT", "targets": ["fort/x"]}
-{"id": "lb:10277505-10ab344a", "unit": 8, "sv": "Kanske en annan gång, tänker jag.", "en": ["Maybe another time, I think.", "Perhaps another time, I think."], "source": "LäSBarT", "targets": ["gång/nn"]}
-{"id": "lb:b103186ba-b105b63a0", "unit": 8, "sv": "Vad heter du förresten?", "en": ["What is your name, by the way?", "By the way, what is your name?"], "source": "LäSBarT", "targets": ["förresten/x"]}
-{"id": "lb:2a4b8151-2a1d52f4", "unit": 8, "sv": "Love tittar upp.", "en": ["Love looks up.", "Love is looking up."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:2aa7f5b0-2aee7ca6", "unit": 8, "sv": "Du är fortfarande för liten.", "en": ["You are still too small.", "You are still too little."], "source": "LäSBarT", "targets": ["liten/av"]}
-{"id": "lb:10cc73e0-10055d8a", "unit": 8, "sv": "Det går ganska bra.", "en": ["It is going quite well.", "It goes quite well.", "It is going pretty well."], "source": "LäSBarT", "targets": ["ganska/x"]}
-{"id": "8s:4cad182", "unit": 8, "sv": "Nu är det helt klart.", "en": ["Now it is completely clear.", "Now it is quite clear.", "It is completely clear now."], "source": "8 Sidor", "targets": ["hel/av"]}
+{"id": "lb:32c2eb5fd-32fd30331", "unit": 8, "sv": "På måndag är vi tillbaka igen.", "en": ["On Monday we are back again.", "On Monday we will be back again."], "source": "LäSBarT", "targets": ["måndag/nn"]}
+{"id": "ct:f049f605-f04ff8bc", "unit": 8, "sv": "Det kan väl bli trevligt?", "en": ["That could be nice, couldn't it?", "Surely that can be nice?"], "source": "COCTAILL", "targets": ["trevlig/av"]}
+{"id": "r1:5d91f0540-5d9884ff0", "unit": 8, "sv": "Jag vill gärna komma.", "en": ["I would like to come.", "I would love to come.", "I would gladly come."], "source": "Bonnier novels", "targets": ["gärna/x"]}
+{"id": "ct:a25981e-a2d3563", "unit": 8, "sv": "På natten tänker hon.", "en": ["At night she thinks.", "She thinks at night."], "source": "COCTAILL", "targets": ["natt/nn"]}
+{"id": "ct:9dad5b93-9d8937c8", "unit": 8, "sv": "Stämmer det?", "en": ["Is that right?", "Is that correct?"], "source": "COCTAILL", "targets": ["stämma/vb"]}
+{"id": "ct:a2e052c-a289db2", "unit": 8, "sv": "Vad gör Lisa klockan ett på natten?", "en": ["What does Lisa do at one o'clock at night?", "What is Lisa doing at one o'clock at night?", "What does Lisa do at one in the morning?"], "source": "COCTAILL", "targets": ["klocka/nn", "natt/nn"]}
+{"id": "ct:f011507d-f0c4a1f6", "unit": 8, "sv": "Klockan är mycket!", "en": ["It is late!"], "source": "COCTAILL", "targets": ["klocka/nn"]}
 {"id": "8s:4c4e985", "unit": 8, "sv": "Det tar bara en timme.", "en": ["It only takes an hour.", "It takes only one hour.", "It just takes an hour."], "source": "8 Sidor", "targets": ["timme/nn"]}
+{"id": "r1:a0e0f005c-a0ee8b5a6", "unit": 8, "sv": "Om en timme kommer det att vara för sent.", "en": ["In an hour it will be too late.", "In an hour it is going to be too late."], "source": "Bonnier novels", "targets": ["timme/nn"]}
+{"id": "r1:fbc9192c7-fbc5e97d3", "unit": 8, "sv": "Är det natt?", "en": ["Is it night?"], "source": "Bonnier novels", "targets": ["natt/nn"]}
+{"id": "r1:74931ec95-749a97ca7", "unit": 8, "sv": "Jag tycker om natten.", "en": ["I like the night."], "source": "Bonnier novels", "targets": ["natt/nn"]}
+{"id": "ct:a2c8eb9-a289fff", "unit": 8, "sv": "Hon tänker på natten.", "en": ["She thinks at night.", "She thinks about the night.", "She is thinking about the night."], "source": "COCTAILL", "targets": ["natt/nn"]}
 {"id": "lb:8a797f113-8a85d11c7", "unit": 8, "sv": "Behöver du hjälp på natten?", "en": ["Do you need help at night?", "Do you need help during the night?"], "source": "LäSBarT", "targets": ["natt/nn"]}
+{"id": "ct:4cdb3218-4cda04d7", "unit": 8, "sv": "Den människan tycker jag inte om.", "en": ["I do not like that person."], "source": "COCTAILL", "targets": ["människa/nn"]}
+{"id": "ct:a2c62d3-a2ca6d9", "unit": 8, "sv": "Vad ska Bosse göra på måndag?", "en": ["What is Bosse going to do on Monday?", "What will Bosse do on Monday?"], "source": "COCTAILL", "targets": ["måndag/nn"]}
+{"id": "ct:f0bb22ad-f051df19", "unit": 8, "sv": "Egentligen är du en ensam människa.", "en": ["Actually, you are a lonely person.", "Really, you are a lonely person."], "source": "COCTAILL", "targets": ["människa/nn"]}
+{"id": "r1:4e0973ef0-4e090a1ae", "unit": 8, "sv": "På måndag åker han ju.", "en": ["He is leaving on Monday, after all.", "He leaves on Monday, you know.", "He is going on Monday, after all."], "source": "Bonnier novels", "targets": ["måndag/nn"]}
+{"id": "r1:dd00b5fc2-dd0563620", "unit": 8, "sv": "Inte en människa ser vi.", "en": ["We do not see a single person.", "We see not a single person.", "Not a person do we see."], "source": "Bonnier novels", "targets": ["människa/nn"]}
+{"id": "r1:fbcb60b80-fbc90bd65", "unit": 8, "sv": "Vilken klok människa du är!", "en": ["What a wise person you are!", "What a clever person you are!"], "source": "Bonnier novels", "targets": ["människa/nn"]}
 {"id": "8s:135baed", "unit": 8, "sv": "Gruppen Queen kommer från Storbritannien.", "en": ["The group Queen comes from Great Britain.", "The band Queen comes from Great Britain.", "The group Queen is from Great Britain."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "8s:4c0846f", "unit": 8, "sv": "På måndag möter Sverige Kroatien.", "en": ["On Monday Sweden meets Croatia.", "On Monday Sweden is meeting Croatia.", "On Monday Sweden faces Croatia.", "On Monday Sweden plays Croatia."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "r1:29efa2d4f-29ed65744", "unit": 8, "sv": "Det mår ingen människa bra av.", "en": ["That is not good for any person.", "That does no one any good.", "That is not good for anyone."], "source": "Bonnier novels", "targets": ["människa/nn"]}
 {"id": "8s:88cbca3", "unit": 8, "sv": "Gruppen kommer från landet Somalia.", "en": ["The group comes from the country Somalia.", "The group comes from the country of Somalia."], "source": "8 Sidor", "targets": ["grupp/nn"]}
+{"id": "r1:6e57daf60-6e500ea41", "unit": 8, "sv": "Han är ingen bra människa, Emily.", "en": ["He is not a good person, Emily.", "He is no good person, Emily."], "source": "Bonnier novels", "targets": ["människa/nn"]}
 {"id": "8s:ccbee2d", "unit": 8, "sv": "Gruppen är från landet Somalia.", "en": ["The group is from the country Somalia.", "The group is from the country of Somalia."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "8s:ccf17af", "unit": 8, "sv": "Sverige möter Kanada på måndag.", "en": ["Sweden meets Canada on Monday.", "Sweden is meeting Canada on Monday.", "Sweden faces Canada on Monday.", "Sweden plays Canada on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "r1:d39270c9f-d39138e52", "unit": 8, "sv": "Hon är en mycket fin människa.", "en": ["She is a very fine person.", "She is a very good person."], "source": "Bonnier novels", "targets": ["människa/nn"]}
 {"id": "8s:db7cb3f", "unit": 8, "sv": "Det ser ut som natt.", "en": ["It looks like night.", "It looks like nighttime."], "source": "8 Sidor", "targets": ["natt/nn"]}
-{"id": "8s:9682d73", "unit": 8, "sv": "Dagen och natten är lika långa.", "en": ["The day and the night are equally long.", "Day and night are equally long."], "source": "8 Sidor", "targets": ["natt/nn"]}
-{"id": "8s:7b697a5", "unit": 8, "sv": "De ser inte Sam som en riktig människa.", "en": ["They do not see Sam as a real person.", "They do not see Sam as a real human being."], "source": "8 Sidor", "targets": ["människa/nn"]}
-{"id": "lb:101fcbde-1068f257", "unit": 8, "sv": "Han tittar på mig.", "en": ["He looks at me.", "He is looking at me."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:10406ff8-10df9eaa", "unit": 8, "sv": "Alla tittar på dem.", "en": ["Everyone looks at them.", "Everyone is looking at them.", "Everybody looks at them.", "Everybody is looking at them."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:1052dda8-10643c25", "unit": 8, "sv": "Kommer du och tittar?", "en": ["Are you coming to look?", "Will you come and look?", "Are you coming to watch?"], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:107048ac-10a33757", "unit": 8, "sv": "Jag tittar och tittar.", "en": ["I look and look.", "I am looking and looking.", "I watch and watch."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:1075fafd-10509f6e", "unit": 8, "sv": "De tittar på mig.", "en": ["They look at me.", "They are looking at me."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:1082eaad-10d81adf", "unit": 8, "sv": "Jag tittar på Jenny.", "en": ["I look at Jenny.", "I am looking at Jenny."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:109270ff-10cf8050", "unit": 8, "sv": "Alla tittar på mig.", "en": ["Everyone looks at me.", "Everyone is looking at me.", "Everybody looks at me.", "Everybody is looking at me."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:10a7247d-10ddfdc2", "unit": 8, "sv": "Vi tittar på varandra.", "en": ["We look at each other.", "We are looking at each other.", "We look at one another."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:10afe889-105f51a3", "unit": 8, "sv": "Vi ska bara titta.", "en": ["We are just going to look.", "We will just look.", "We are only going to look.", "We are just going to watch."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "lb:10b7a14b-10867e8d", "unit": 8, "sv": "Hon tittar på mig.", "en": ["She looks at me.", "She is looking at me."], "source": "LäSBarT", "targets": ["titta/vb"]}
-{"id": "8s:13badb7", "unit": 8, "sv": "Det kan stämma.", "en": ["That may be right.", "That could be right.", "That may be correct."], "source": "8 Sidor", "targets": ["stämma/vb"]}
+{"id": "r1:01dc93cb2-01d1fbedc", "unit": 8, "sv": "Jag tror du är en dålig människa.", "en": ["I think you are a bad person.", "I believe you are a bad person.", "I think that you are a bad person."], "source": "Bonnier novels", "targets": ["människa/nn"]}
+{"id": "8s:0af5ade", "unit": 8, "sv": "Det får vi veta på måndag.", "en": ["We will find that out on Monday.", "We will get to know that on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "8s:3e61700", "unit": 8, "sv": "Vi är tillbaka igen på måndag.", "en": ["We are back again on Monday.", "We will be back again on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}

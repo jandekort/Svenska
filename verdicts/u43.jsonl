@@ -206,3 +206,121 @@
 {"id": "8s:3e67b14", "verdict": "ok", "en": ["She can train hard ahead of the Olympics.", "She can train hard before the Olympics.", "She can practise hard ahead of the Olympics."]}
 {"id": "8s:3e8781c", "verdict": "ok", "en": ["It will be a memory for life.", "It becomes a memory for life."]}
 {"id": "8s:3eb1fee", "verdict": "ok", "en": ["They must work together for peace.", "They have to work together for peace."]}
+{"id": "ct:fa464cf1-fa458fc4", "verdict": "ok", "en": ["Which bread is without sugar?", "Which bread is sugar-free?"]}
+{"id": "r1:29e0968f5-29ed7e141", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:3537f1bed-3535b48cf", "verdict": "ok", "en": ["Rebecca and Kalimo served coffee."]}
+{"id": "r1:d27cfe84f-d27d9f1f1", "verdict": "ok", "en": ["I intend to buy a chicken.", "I am going to buy a chicken.", "I am planning to buy a chicken."]}
+{"id": "ct:d0c04d5-d07a502", "verdict": "ok", "en": ["They also eat a small salad.", "They are also eating a small salad."]}
+{"id": "ct:1a7931dc-1ad890fb", "verdict": "ok", "en": ["The apple is as expensive as the pear."]}
+{"id": "8s:7ef8060", "verdict": "ok", "en": ["The food will get beautiful shapes.", "The food is going to get beautiful shapes."]}
+{"id": "ct:fa7c1baf-fa6c6dee", "verdict": "ok", "en": ["The bookshelf is lower than the cupboard.", "The bookcase is lower than the cupboard."]}
+{"id": "ct:1ac7413e-1ad95e14", "verdict": "ok", "en": ["How often do you yawn?"]}
+{"id": "ct:fa4ace74-fa3d0cd5", "verdict": "ok", "en": ["I hope that it works.", "I hope it works."]}
+{"id": "ct:a260107-a2bef23", "verdict": "ok", "en": ["Klara goes to daycare.", "Klara goes to preschool.", "Klara goes to nursery."]}
+{"id": "ct:1a1e073f-1ab5f56f", "verdict": "ok", "en": ["You go to upper secondary school for three years.", "One goes to upper secondary school for three years.", "You go to high school for three years."]}
+{"id": "ct:29c98a9-292acc2", "verdict": "ok", "en": ["Have you had a haircut?", "Have you had your hair cut?", "Have you cut your hair?"]}
+{"id": "8s:c414769", "verdict": "ok", "en": ["The refugees are short of food and water.", "The refugees are running short of food and water."]}
+{"id": "ct:f0977dce-f0793e4d", "verdict": "ok", "en": ["A day was at an end.", "A day had come to an end."]}
+{"id": "ct:f0b6c853-f0a9fb8c", "verdict": "ok", "en": ["You can eat sausage.", "One can eat sausage."]}
+{"id": "ct:d0e36e6-d0c81c4", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:03525cb0e-035e48dae", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:56c47a71e-56c8ad8d9", "verdict": "ok", "en": ["She had good taste."]}
+{"id": "lb:32138ef3e-325ae4403", "verdict": "ok", "en": ["The table with salad should come before the table with food.", "The table with salad is to come before the table with food."]}
+{"id": "ct:1a963b3b-1a4eb712", "verdict": "ok", "en": ["The apple and the pear are equally expensive."]}
+{"id": "ct:1ab27dc9-1a10d0fa", "verdict": "ok", "en": ["The desk stands between the sofa and the bookshelf.", "The desk is between the sofa and the bookshelf.", "The desk is between the sofa and the bookcase."]}
+{"id": "ct:1a5d803d-1a19e6a6", "verdict": "ok", "en": ["It does not seem to work.", "It does not seem to be working."]}
+{"id": "8s:963ea67", "verdict": "ok", "en": ["He does research on food.", "He researches food.", "He is doing research on food."]}
+{"id": "ct:a2abc83-a2ef9e5", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "ct:1aab12eb-1ac8f039", "verdict": "ok", "en": ["They are going to study the same programme at upper secondary school.", "They will study the same programme at upper secondary school.", "They are going to study the same program in high school."]}
+{"id": "r1:375eae39e-375bad8cf", "verdict": "reject", "reason": "unusual literary usage of klippa"}
+{"id": "r1:74910bb3a-749c78ac1", "verdict": "ok", "en": ["You see, now you dropped the sandwich!", "See, now you dropped the sandwich!"]}
+{"id": "r1:749cf8931-7493e36c7", "verdict": "ok", "en": ["Gertrud serves him coffee.", "Gertrud is serving him coffee."]}
+{"id": "ct:1afbddb4-1ad0c093", "verdict": "ok", "en": ["They are yellow berries with a slightly special taste.", "They are yellow berries with a somewhat special taste."]}
+{"id": "r1:8e8fff2cd-8e8fcadfc", "verdict": "ok", "en": ["I had set the table and made a small salad.", "I had laid the table and made a small salad."]}
+{"id": "8s:7e97864", "verdict": "ok", "en": ["Before, it was mostly apples and pears.", "Previously it was mostly apples and pears."]}
+{"id": "r1:acbb69fd1-acb8b60c9", "verdict": "reject", "reason": "archaic proverb, unsuitable content"}
+{"id": "ct:faf41c6d-fa48e661", "verdict": "ok", "en": ["The bookshelf has the same colour as the table.", "The bookcase has the same colour as the table.", "The bookshelf is the same colour as the table."]}
+{"id": "r1:4b24ace63-4b260db26", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:0e956c71b-0e9978453", "verdict": "ok", "en": ["I yawned and looked at the clock.", "I yawned and looked at my watch."]}
+{"id": "ct:f0beaeab-f0fcdfbb", "verdict": "ok", "en": ["Many Swedish young people go directly from upper secondary school to university.", "Many young Swedes go straight from upper secondary school to university.", "Many Swedish young people go directly from high school to university."]}
+{"id": "r1:7e42e08b6-7e4577e01", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47d4e85", "verdict": "ok", "en": ["They need food, clothes and somewhere to live.", "They need food, clothing and somewhere to live."]}
+{"id": "r1:4e0a8be1a-4e0bb9f79", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:375764469-375c31c7b", "verdict": "ok", "en": ["He had a bag full of sandwiches."]}
+{"id": "r1:d27d4e2b1-d27cf8646", "verdict": "ok", "en": ["The food tastes good."]}
+{"id": "r1:8e81355a1-8e83ca2ab", "verdict": "ok", "en": ["Axel served more coffee."]}
+{"id": "ct:4cf9119f-4cdeedc3", "verdict": "ok", "en": ["The chicken is also nice.", "The chicken is nice too."]}
+{"id": "r1:8e842c04e-8e8b99fd4", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:88030bb", "verdict": "reject", "reason": "specific news event"}
+{"id": "ct:d0f1160-d0b80c8", "verdict": "ok", "en": ["Åsa wants to buy a dark bookshelf and Daniel a white one.", "Åsa wants to buy a dark bookcase and Daniel a white one."]}
+{"id": "r1:375b2c907-375983dee", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:01d18cf3f-01d1eeb26", "verdict": "ok", "en": ["It is only the beginning of my season.", "It is just the beginning of my season."]}
+{"id": "ct:1a48d1ba-1a826623", "verdict": "ok", "en": ["I want to do research.", "I want to research."]}
+{"id": "ct:1a615715-1aa8316a", "verdict": "ok", "en": ["I finished upper secondary school and then I applied to university.", "I finished high school and then I applied to university.", "I graduated from upper secondary school and then I applied to university."]}
+{"id": "r1:61ff8ebe4-61f2ac11f", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:2df1a7afa-2df373661", "verdict": "ok", "en": ["He never turned off the light anywhere.", "He never switched off the light anywhere."]}
+{"id": "lb:8a8f665a7-8a346b937", "verdict": "ok", "en": ["Most were refugees.", "Most of them were refugees."]}
+{"id": "r1:ce2484e2e-ce2e7e157", "verdict": "ok", "en": ["Müllerts put a sandwich on a plate.", "Müllerts laid a sandwich on a plate."]}
+{"id": "r1:b9dd5d6f5-b9d9e6809", "verdict": "ok", "en": ["I only want two sausages.", "I just want two sausages."]}
+{"id": "ct:1afe4fbd-1a70bd25", "verdict": "ok", "en": ["Do you want to taste?", "Do you want a taste?", "Would you like to taste?"]}
+{"id": "r1:7c356702-7c3eb06f", "verdict": "ok", "en": ["I served coffee."]}
+{"id": "r1:d27e8098c-d27cd1231", "verdict": "ok", "en": ["Does he have cheese?", "Has he got cheese?"]}
+{"id": "r1:c4d4c0bc7-c4d0f4355", "verdict": "ok", "en": ["The workers were dangerous."]}
+{"id": "r1:4fea168d2-4fe97c167", "verdict": "ok", "en": ["He yawned widely and walked on.", "He gave a big yawn and went on."]}
+{"id": "lb:10b81984-104ebc10", "verdict": "ok", "en": ["He had scored almost half of all the goals last season.", "He had made almost half of all the goals last season."]}
+{"id": "lb:8a8d4fc1a-8a3999a0b", "verdict": "ok", "en": ["Everyone has the right to form associations or political parties.", "Everybody has the right to form associations or political parties."]}
+{"id": "8s:06b9ebe", "verdict": "ok", "en": ["He does research on what smell means for people.", "He researches what smell means to people."]}
+{"id": "r1:fbcbf307c-fbc041593", "verdict": "ok", "en": ["Between eight and five I have her at daycare.", "Between eight and five I have her in daycare.", "Between eight and five I have her at nursery."]}
+{"id": "r1:8d936c5ed-8d9081ddd", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:1682c0e", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:4e0bcd3a8-4e0e4b7b9", "verdict": "ok", "en": ["The child must be somewhere!", "The child has to be somewhere!"]}
+{"id": "r1:a09235f3d-a09fc6bf3", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:5e3260a6f-5e3bfd520", "verdict": "ok", "en": ["He ate many sandwiches, he was terribly hungry.", "He ate a lot of sandwiches, he was terribly hungry."]}
+{"id": "r1:61f3b6767-61fc8ebec", "verdict": "ok", "en": ["There did not seem to be any whole sausages left."]}
+{"id": "r1:ab8f138a-ab82c687", "verdict": "ok", "en": ["He lit the cigarette that had a special taste.", "He lit the cigarette which had a special taste."]}
+{"id": "8s:4c700a9", "verdict": "ok", "en": ["Many Swedish children also eat too much sugar.", "Many Swedish children eat too much sugar too."]}
+{"id": "8s:7bef9f3", "verdict": "ok", "en": ["Others no longer sense taste in the same way.", "Others no longer perceive taste in the same way."]}
+{"id": "8s:7efa9ad", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f0d964c", "verdict": "ok", "en": ["The Swedish people do not eat more sugar than before.", "The Swedish people do not eat more sugar than in the past."]}
+{"id": "8s:06a8d43", "verdict": "ok", "en": ["Many children like ice cream that tastes like candy.", "Many children like ice cream that tastes like sweets."]}
+{"id": "8s:1348855", "verdict": "ok", "en": ["Many people eat more sugar than is good.", "Many eat more sugar than is good."]}
+{"id": "8s:be6bdc4", "verdict": "ok", "en": ["Swedish researchers believe that the children eat too much sugar.", "Swedish researchers think that the children are eating too much sugar.", "Swedish scientists believe that the children eat too much sugar."]}
+{"id": "8s:1397165", "verdict": "ok", "en": ["They made several different dishes with different flavours from Sweden.", "They made several different dishes with different tastes from Sweden."]}
+{"id": "ct:a21b461-a28c877", "verdict": "ok", "en": ["Do you drink coffee with or without sugar?"]}
+{"id": "lb:1036d872-106bf6c6", "verdict": "reject", "reason": "fragment; colloquial spelling: dom"}
+{"id": "r1:8392a2c8c-83946cc41", "verdict": "ok", "en": ["I wished that I had liked the taste.", "I wished I had liked the taste."]}
+{"id": "r1:839b93d9b-839061d0b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:a0eae1670-a0e00849e", "verdict": "reject", "reason": "needs context; dated use of socker for diabetes"}
+{"id": "r1:c4d1a4b31-c4df1ec44", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:16d7920", "verdict": "ok", "en": ["In the past, sugar was something expensive and fine.", "Formerly, sugar was something expensive and fine.", "Sugar used to be something expensive and fine."]}
+{"id": "r1:5d913102b-5d90f6293", "verdict": "ok", "en": ["Everyone has their own taste, thought Ellen.", "Each to their own taste, Ellen thought.", "Everyone has his own taste, thought Ellen."]}
+{"id": "r1:22c223849-22c5e9608", "verdict": "reject", "reason": "fragment; dated language"}
+{"id": "r1:2df7eabb9-2dfaa60ab", "verdict": "reject", "reason": "unsuitable content: sensual"}
+{"id": "r1:8d93cada8-8d9dec804", "verdict": "reject", "reason": "colloquial spelling (sommarn) and obscure brand name"}
+{"id": "8s:061f940", "verdict": "ok", "en": ["Which flavour of ice cream do you think is the tastiest?", "Which flavour of ice cream do you think is best?", "Which ice cream flavour do you think is the tastiest?"]}
+{"id": "r1:e1c5ece55-e1cec16c0", "verdict": "reject", "reason": "dated idiom, not something to imitate"}
+{"id": "8s:1317e95", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:ebc64fba6-ebccc38f3", "verdict": "ok", "en": ["We are strong because we do not eat sugar."]}
+{"id": "r1:ed670567d-ed687e07a", "verdict": "ok", "en": ["He put a slice of cheese on one of the sandwiches.", "He laid a slice of cheese on one of the sandwiches."]}
+{"id": "r1:4fe8bfc29-4fe860023", "verdict": "ok", "en": ["After the sandwich and a glass of milk she lit a cigarette."]}
+{"id": "ct:3209269-32a887e", "verdict": "ok", "en": ["It works badly.", "It works poorly.", "It is working badly."]}
+{"id": "ct:a21a6ea-a2dcd8c", "verdict": "ok", "en": ["Maybe you can explain better how it works.", "Perhaps you can explain better how it works."]}
+{"id": "ct:9ddc4391-9ddaeca0", "verdict": "ok", "en": ["Sometimes you are tired, and sometimes nothing works at all.", "Sometimes one is tired, and sometimes nothing works at all."]}
+{"id": "r1:7c3a04db-7c3e58a6", "verdict": "ok", "en": ["I helped her to a chair and served her coffee."]}
+{"id": "lb:8a4969706-8a8784d1f", "verdict": "ok", "en": ["The cars nowadays work better.", "Cars nowadays work better.", "Cars these days work better."]}
+{"id": "r1:839a121b9-8395fac9a", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "8s:dbb300a", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4fee503d1-4fe8adb9b", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:5d9f575fb-5d9ccf4ab", "verdict": "ok", "en": ["Now he is a refugee here."]}
+{"id": "lb:b15216a3c-b16d73cca", "verdict": "ok", "en": ["It does not work either.", "That does not work either.", "It is not working either."]}
+{"id": "r1:5e34c2603-5e385f2db", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b1b096e12-b1292add2", "verdict": "reject", "reason": "colloquial doubled subject, not something to imitate"}
+{"id": "8s:16f48ac", "verdict": "ok", "en": ["They want electricity and water to work better.", "They want the electricity and water to work better."]}
+{"id": "r1:7e4c6329e-7e416c535", "verdict": "reject", "reason": "spelling error in name (Getrud)"}
+{"id": "8s:721e37e", "verdict": "ok", "en": ["The aid with food, water and medicine is not working well.", "The help with food, water and medicines does not work well."]}
+{"id": "r1:8e84c4583-8e877afe1", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:96c4d40", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:8e8be408f-8e8e4327b", "verdict": "ok", "en": ["She is surely out somewhere.", "She is probably out somewhere.", "She is certainly out somewhere."]}
+{"id": "r1:9a76b140f-9a756b6b3", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "8s:f99bb94", "verdict": "ok", "en": ["He also had difficulty sensing smells and tastes.", "He also found it hard to sense smells and tastes.", "He also had trouble perceiving smells and tastes."]}
+{"id": "r1:a0e5ae20a-a0e6c6a67", "verdict": "ok", "en": ["Eustache's door is never locked."]}

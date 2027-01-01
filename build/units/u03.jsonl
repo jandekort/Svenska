@@ -1,56 +1,100 @@
+{"id": "r1:56c6526a4-56c5d021e", "unit": 3, "sv": "Det går över.", "en": ["It passes.", "It will pass."], "source": "Bonnier novels", "targets": ["över/x"]}
 {"id": "8s:7e808fb", "unit": 3, "sv": "Vi är ett land.", "en": ["We are a country.", "We are one country."], "source": "8 Sidor", "targets": ["land/nn"]}
+{"id": "ct:2c0938ea-2c309800", "unit": 3, "sv": "Hur tänker du?", "en": ["How do you think?", "How are you thinking?"], "source": "COCTAILL", "targets": ["tänka/vb"]}
+{"id": "ct:a2fbcf7-a26da6e", "unit": 3, "sv": "Kommer du då?", "en": ["Are you coming then?", "Do you come then?"], "source": "COCTAILL", "targets": ["då/x"]}
 {"id": "8s:03ba708", "unit": 3, "sv": "Här är några.", "en": ["Here are some.", "Here are a few."], "source": "8 Sidor", "targets": ["någon/x"]}
+{"id": "ct:1a0935d7-1a67b6c4", "unit": 3, "sv": "Jag håller med.", "en": ["I agree."], "source": "COCTAILL", "targets": ["hålla/vb"]}
 {"id": "8s:1607a2e", "unit": 3, "sv": "Sverige möter Sydkorea.", "en": ["Sweden meets South Korea.", "Sweden is meeting South Korea.", "Sweden faces South Korea.", "Sweden is playing South Korea."], "source": "8 Sidor", "targets": ["möta/vb"]}
 {"id": "lb:108762d0-10a39393", "unit": 3, "sv": "Hon kan allt.", "en": ["She knows everything.", "She can do everything."], "source": "LäSBarT", "targets": ["all/x"]}
 {"id": "lb:1003a5f7-1019f1f3", "unit": 3, "sv": "Ingen är hemma.", "en": ["No one is home.", "Nobody is home.", "No one is at home."], "source": "LäSBarT", "targets": ["hemma/x"]}
 {"id": "8s:03476db", "unit": 3, "sv": "Nu har jag semester.", "en": ["Now I am on holiday.", "Now I am on vacation.", "Now I have a holiday."], "source": "8 Sidor", "targets": ["nu/x", "semester/nn"]}
 {"id": "lb:2a2f112b-2a6b6f3e", "unit": 3, "sv": "De åker buss.", "en": ["They go by bus.", "They take the bus.", "They ride the bus.", "They are going by bus."], "source": "LäSBarT", "targets": ["buss/nn"]}
+{"id": "r1:01d5b6065-01ddb8240", "unit": 3, "sv": "Kan ni ingenting?", "en": ["Do you know nothing?", "Don't you know anything?"], "source": "Bonnier novels", "targets": ["ingenting/x"]}
 {"id": "8s:f9b07a7", "unit": 3, "sv": "De flyger inte och åker inte bil.", "en": ["They do not fly and do not go by car.", "They do not fly and they do not go by car.", "They do not fly and do not travel by car.", "They do not fly and they do not travel by car."], "source": "8 Sidor", "targets": ["flyga/vb"]}
+{"id": "r1:4e04b9be8-4e0aca274", "unit": 3, "sv": "Finns det ingen annan buss?", "en": ["Is there no other bus?", "Isn't there another bus?"], "source": "Bonnier novels", "targets": ["annan/x", "buss/nn"]}
+{"id": "ct:32b2be1-32bf2b3", "unit": 3, "sv": "Har du körkort?", "en": ["Do you have a driving licence?", "Do you have a driver's license?"], "source": "COCTAILL", "targets": ["körkort/nn"]}
 {"id": "lb:1062a335-109fea8a", "unit": 3, "sv": "Menar du det?", "en": ["Do you mean it?", "Do you mean that?"], "source": "LäSBarT", "targets": ["mena/vb"]}
+{"id": "r1:7dc2bba08-7dc1dee3b", "unit": 3, "sv": "Vi är på väg ut.", "en": ["We are on our way out.", "We are on the way out."], "source": "Bonnier novels", "targets": ["ut/x"]}
+{"id": "ct:9d04cdec-9db89d13", "unit": 3, "sv": "Vad menar hon egentligen?", "en": ["What does she actually mean?", "What does she really mean?"], "source": "COCTAILL", "targets": ["egentligen/x", "mena/vb"]}
+{"id": "ct:a29a97c-a2be6b2", "unit": 3, "sv": "Åker han taxi?", "en": ["Does he take a taxi?", "Is he taking a taxi?", "Does he go by taxi?"], "source": "COCTAILL", "targets": ["taxi/nn"]}
+{"id": "r1:f7810684-f789b8d3", "unit": 3, "sv": "Det är över.", "en": ["It is over."], "source": "Bonnier novels", "targets": ["över/x"]}
+{"id": "r1:7e6aef120-7e6a62535", "unit": 3, "sv": "Det är ett annat land.", "en": ["It is another country.", "It is a different country."], "source": "Bonnier novels", "targets": ["annan/x", "land/nn"]}
+{"id": "ct:1a81734b-1a015f03", "unit": 3, "sv": "Vad gör han då?", "en": ["What does he do then?", "What is he doing then?"], "source": "COCTAILL", "targets": ["då/x"]}
+{"id": "ct:9d16ad90-9d57290a", "unit": 3, "sv": "Någon annan väg finns inte.", "en": ["There is no other way.", "There is no other road."], "source": "COCTAILL", "targets": ["annan/x", "någon/x"]}
+{"id": "ct:2c161bea-2ca09801", "unit": 3, "sv": "Håller ni med?", "en": ["Do you agree?"], "source": "COCTAILL", "targets": ["hålla/vb"]}
 {"id": "lb:8a13aae81-8adab94bc", "unit": 3, "sv": "Det ligger bredvid Östersjön.", "en": ["It is next to the Baltic Sea.", "It lies next to the Baltic Sea.", "It is beside the Baltic Sea."], "source": "LäSBarT", "targets": ["bredvid/x"]}
 {"id": "lb:10b935e5-104668e8", "unit": 3, "sv": "Hon har allt.", "en": ["She has everything."], "source": "LäSBarT", "targets": ["all/x"]}
+{"id": "r1:dd0c1ce54-dd035fc33", "unit": 3, "sv": "Semester hemma är ingen semester.", "en": ["A holiday at home is no holiday.", "A vacation at home is no vacation."], "source": "Bonnier novels", "targets": ["hemma/x", "semester/nn"]}
+{"id": "ct:a45e374-a4c113e", "unit": 3, "sv": "Åsa flyger till Turkiet på semester.", "en": ["Åsa flies to Turkey on holiday.", "Åsa is flying to Turkey on holiday.", "Åsa flies to Turkey on vacation."], "source": "COCTAILL", "targets": ["flyga/vb", "semester/nn"]}
+{"id": "r1:0e9f39331-0e9155825", "unit": 3, "sv": "Fattar du inte!", "en": ["Don't you understand!", "Don't you get it!"], "source": "Bonnier novels", "targets": ["fatta/vb"]}
 {"id": "lb:106629fb-1087e604", "unit": 3, "sv": "Jag heter Oliver.", "en": ["My name is Oliver.", "I am called Oliver."], "source": "LäSBarT", "targets": ["heta/vb"]}
+{"id": "ct:a2f0d2d-a2f1033", "unit": 3, "sv": "Varför har han inte körkort?", "en": ["Why does he not have a driving licence?", "Why does he not have a driver's license?"], "source": "COCTAILL", "targets": ["körkort/nn"]}
+{"id": "r1:2dff7f544-2df05741d", "unit": 3, "sv": "Jag är som Dane.", "en": ["I am like Dane."], "source": "Bonnier novels", "targets": ["som/x"]}
+{"id": "r1:01d9404b9-01d0408a8", "unit": 3, "sv": "Jag kommer ut.", "en": ["I am coming out.", "I come out."], "source": "Bonnier novels", "targets": ["ut/x"]}
 {"id": "lb:10445c5e-10a33de5", "unit": 3, "sv": "Vem är det egentligen?", "en": ["Who is it really?", "Who is it actually?", "Who is that really?"], "source": "LäSBarT", "targets": ["egentligen/x"]}
+{"id": "ct:f041d8b9-f0eac8b0", "unit": 3, "sv": "Vad behöver du?", "en": ["What do you need?"], "source": "COCTAILL", "targets": ["behöva/vb"]}
+{"id": "ct:a2ee3be-a273b51", "unit": 3, "sv": "Åker Linda taxi?", "en": ["Does Linda take a taxi?", "Is Linda taking a taxi?", "Does Linda go by taxi?"], "source": "COCTAILL", "targets": ["taxi/nn"]}
 {"id": "lb:2a3a3454-2aaa1bf7", "unit": 3, "sv": "Det kanske går?", "en": ["Maybe it works?", "Maybe it is possible?", "Perhaps it works?"], "source": "LäSBarT", "targets": ["kanske/x"]}
+{"id": "ct:9d83be18-9d7a236f", "unit": 3, "sv": "Vad gör de då?", "en": ["What do they do then?", "What are they doing then?"], "source": "COCTAILL", "targets": ["då/x"]}
 {"id": "lb:2a03b641-2a469cd0", "unit": 3, "sv": "Inez får den.", "en": ["Inez gets it.", "Inez is getting it."], "source": "LäSBarT", "targets": ["få/vb"]}
+{"id": "r1:56c880afd-56cdcb068", "unit": 3, "sv": "Vet Bengta något?", "en": ["Does Bengta know anything?", "Does Bengta know something?"], "source": "Bonnier novels", "targets": ["någon/x"]}
+{"id": "ct:9dcb2655-9d31b968", "unit": 3, "sv": "Håller du med?", "en": ["Do you agree?"], "source": "COCTAILL", "targets": ["hålla/vb"]}
+{"id": "r1:150a579c6-150e8bd1e", "unit": 3, "sv": "Det är allt!", "en": ["That is all!", "That is everything!"], "source": "Bonnier novels", "targets": ["all/x"]}
 {"id": "lb:10cc5159-1056bbfd", "unit": 3, "sv": "Är du hemma?", "en": ["Are you home?", "Are you at home?"], "source": "LäSBarT", "targets": ["hemma/x"]}
+{"id": "ct:a2b816c-a28549a", "unit": 3, "sv": "Jag åker buss.", "en": ["I take the bus.", "I am taking the bus.", "I go by bus."], "source": "COCTAILL", "targets": ["buss/nn"]}
 {"id": "8s:06f0c70", "unit": 3, "sv": "De gör ingenting.", "en": ["They do nothing.", "They are doing nothing.", "They are not doing anything."], "source": "8 Sidor", "targets": ["ingenting/x"]}
+{"id": "ct:d0fde35-d0df680", "unit": 3, "sv": "Jag flyger.", "en": ["I fly.", "I am flying."], "source": "COCTAILL", "targets": ["flyga/vb"]}
 {"id": "lb:10c7f54b-10a660bc", "unit": 3, "sv": "Nu fattar jag.", "en": ["Now I understand.", "Now I get it."], "source": "LäSBarT", "targets": ["fatta/vb", "nu/x"]}
 {"id": "lb:10ad2a27-1041186d", "unit": 3, "sv": "Vad heter du?", "en": ["What is your name?", "What are you called?"], "source": "LäSBarT", "targets": ["heta/vb"]}
 {"id": "lb:1090427d-1050d47d", "unit": 3, "sv": "Vad menar du?", "en": ["What do you mean?"], "source": "LäSBarT", "targets": ["mena/vb"]}
+{"id": "r1:694683a0e-694938ff4", "unit": 3, "sv": "De tycker som jag.", "en": ["They think like me.", "They think as I do."], "source": "Bonnier novels", "targets": ["som/x"]}
 {"id": "lb:2ad22736-2ac1404c", "unit": 3, "sv": "De måste ut!", "en": ["They have to get out!", "They must get out!", "They have to go out!"], "source": "LäSBarT", "targets": ["måste/vb", "ut/x"]}
+{"id": "ct:faae7552-faa53dcb", "unit": 3, "sv": "Hur är det egentligen?", "en": ["How is it really?", "How is it actually?"], "source": "COCTAILL", "targets": ["egentligen/x"]}
+{"id": "ct:f0c0e4c5-f0c2348b", "unit": 3, "sv": "Vad behöver de?", "en": ["What do they need?"], "source": "COCTAILL", "targets": ["behöva/vb"]}
+{"id": "ct:fae20267-fa799b53", "unit": 3, "sv": "Hon kanske kommer.", "en": ["Maybe she is coming.", "Maybe she will come.", "She might come."], "source": "COCTAILL", "targets": ["kanske/x"]}
+{"id": "r1:672970fa4-67271fa9d", "unit": 3, "sv": "Det är över nu!", "en": ["It is over now!"], "source": "Bonnier novels", "targets": ["nu/x", "över/x"]}
+{"id": "ct:d059e1f-d02d533", "unit": 3, "sv": "Vad tänker han?", "en": ["What is he thinking?", "What does he think?"], "source": "COCTAILL", "targets": ["tänka/vb"]}
+{"id": "ct:a280a0b-a2ff297", "unit": 3, "sv": "Vad heter du då?", "en": ["What is your name then?", "What are you called then?"], "source": "COCTAILL", "targets": ["då/x", "heta/vb"]}
 {"id": "lb:2a00878e-2a0ca776", "unit": 3, "sv": "Några håller med Lina.", "en": ["Some agree with Lina.", "Some people agree with Lina."], "source": "LäSBarT", "targets": ["hålla/vb", "någon/x"]}
+{"id": "r1:d02c8c83-d02fdb31", "unit": 3, "sv": "Hon står bredvid den.", "en": ["She is standing next to it.", "She stands next to it.", "She is standing beside it."], "source": "Bonnier novels", "targets": ["bredvid/x"]}
 {"id": "8s:13d0b5b", "unit": 3, "sv": "Alla vet det.", "en": ["Everyone knows that.", "Everybody knows that.", "Everyone knows it."], "source": "8 Sidor", "targets": ["all/x"]}
+{"id": "ct:a2e5598-a26b998", "unit": 3, "sv": "När åker hon buss?", "en": ["When does she take the bus?", "When does she go by bus?"], "source": "COCTAILL", "targets": ["buss/nn"]}
 {"id": "8s:0a3c324", "unit": 3, "sv": "Vi har ingenting.", "en": ["We have nothing.", "We do not have anything."], "source": "8 Sidor", "targets": ["ingenting/x"]}
 {"id": "8s:03832f3", "unit": 3, "sv": "Han flyger nu tillbaka.", "en": ["He is now flying back.", "He now flies back.", "He is flying back now."], "source": "8 Sidor", "targets": ["flyga/vb", "nu/x"]}
 {"id": "lb:10db21ed-10f631f6", "unit": 3, "sv": "Han fattar inget.", "en": ["He understands nothing.", "He does not understand anything.", "He does not get anything."], "source": "LäSBarT", "targets": ["fatta/vb"]}
 {"id": "lb:b1ddff603-b108c91ca", "unit": 3, "sv": "Det är som det är.", "en": ["It is as it is.", "It is what it is."], "source": "LäSBarT", "targets": ["som/x"]}
 {"id": "lb:155cb96c-15f7f72c", "unit": 3, "sv": "Ska du ut?", "en": ["Are you going out?"], "source": "LäSBarT", "targets": ["ut/x"]}
+{"id": "ct:a25fc7c-a20d32e", "unit": 3, "sv": "Vad tycker du om egentligen?", "en": ["What do you actually like?", "What do you really like?"], "source": "COCTAILL", "targets": ["egentligen/x"]}
+{"id": "r1:9a77ed040-9a7a55eb4", "unit": 3, "sv": "Jag behöver det.", "en": ["I need it.", "I need that."], "source": "Bonnier novels", "targets": ["behöva/vb"]}
+{"id": "r1:2df264137-2df3561b1", "unit": 3, "sv": "Han kanske gör det.", "en": ["Maybe he does it.", "Maybe he does.", "He might do it."], "source": "Bonnier novels", "targets": ["kanske/x"]}
+{"id": "r1:a0ef26c6b-a0e2c3118", "unit": 3, "sv": "Nu är det över.", "en": ["Now it is over.", "It is over now."], "source": "Bonnier novels", "targets": ["nu/x", "över/x"]}
+{"id": "ct:f00c9885-f04484b2", "unit": 3, "sv": "Vad gör ni då?", "en": ["What do you do then?", "What are you doing then?"], "source": "COCTAILL", "targets": ["då/x"]}
 {"id": "8s:dbe2324", "unit": 3, "sv": "Vi håller ut.", "en": ["We are holding out.", "We hold out.", "We are holding on."], "source": "8 Sidor", "targets": ["hålla/vb", "ut/x"]}
+{"id": "ct:d0ab99e-d053162", "unit": 3, "sv": "Är Gunnar hemma?", "en": ["Is Gunnar at home?", "Is Gunnar home?"], "source": "COCTAILL", "targets": ["hemma/x"]}
+{"id": "ct:f04cb734-f03efc93", "unit": 3, "sv": "Hon har semester.", "en": ["She is on holiday.", "She is on vacation.", "She has a holiday."], "source": "COCTAILL", "targets": ["semester/nn"]}
+{"id": "r1:3531ab8c3-353abcdce", "unit": 3, "sv": "Det finns ingenting.", "en": ["There is nothing."], "source": "Bonnier novels", "targets": ["ingenting/x"]}
 {"id": "lb:2a2c8bc1-2a33e535", "unit": 3, "sv": "Inez fattar ingenting.", "en": ["Inez understands nothing.", "Inez does not understand anything.", "Inez does not get anything."], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
 {"id": "lb:108ba7df-10a48bd4", "unit": 3, "sv": "Var är de andra?", "en": ["Where are the others?"], "source": "LäSBarT", "targets": ["annan/x"]}
+{"id": "r1:00eb1699-00eb62d1", "unit": 3, "sv": "De gör som de vill.", "en": ["They do as they want.", "They do as they please.", "They do what they want."], "source": "Bonnier novels", "targets": ["som/x"]}
+{"id": "ct:fad65d84-fa746ae0", "unit": 3, "sv": "De är egentligen inte hemma.", "en": ["They are actually not at home.", "They are not really at home."], "source": "COCTAILL", "targets": ["egentligen/x", "hemma/x"]}
+{"id": "ct:f088c2c0-f0d0ddc0", "unit": 3, "sv": "Vad behöver du då?", "en": ["What do you need then?"], "source": "COCTAILL", "targets": ["behöva/vb", "då/x"]}
+{"id": "r1:4b71bc033-4b788b8e0", "unit": 3, "sv": "Hon kanske är hemma.", "en": ["Maybe she is at home.", "Maybe she is home.", "She might be at home."], "source": "Bonnier novels", "targets": ["hemma/x", "kanske/x"]}
+{"id": "lb:1012458f-103ebe40", "unit": 3, "sv": "Nu är vi på väg.", "en": ["Now we are on our way.", "We are on our way now."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "ct:1a1c4d3b-1a8282dd", "unit": 3, "sv": "När har du semester?", "en": ["When are you on holiday?", "When are you on vacation?", "When do you have a holiday?"], "source": "COCTAILL", "targets": ["semester/nn"]}
+{"id": "ct:f0f5e335-f0abb37c", "unit": 3, "sv": "Nu är hon på väg till New York.", "en": ["Now she is on her way to New York.", "She is on her way to New York now."], "source": "COCTAILL", "targets": ["nu/x"]}
+{"id": "8s:cc54b5a", "unit": 3, "sv": "De är på väg till USA.", "en": ["They are on their way to the USA.", "They are on their way to the US."], "source": "8 Sidor", "targets": []}
 {"id": "lb:10553bfd-103d0578", "unit": 3, "sv": "Nu kommer det.", "en": ["Now it is coming.", "Now it comes.", "Here it comes."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "r1:01dd21b0b-01d45b845", "unit": 3, "sv": "Nu kommer han.", "en": ["Now he is coming.", "Here he comes."], "source": "Bonnier novels", "targets": ["nu/x"]}
+{"id": "r1:0e974e20b-0e9d52054", "unit": 3, "sv": "Jag åker nu.", "en": ["I am leaving now.", "I am going now."], "source": "Bonnier novels", "targets": ["nu/x"]}
+{"id": "ct:1a2edb95-1a4e8cd6", "unit": 3, "sv": "Hon heter Helen.", "en": ["Her name is Helen.", "She is called Helen."], "source": "COCTAILL", "targets": ["heta/vb"]}
+{"id": "ct:1a6429c7-1a50cd2b", "unit": 3, "sv": "Han heter Olof.", "en": ["His name is Olof.", "He is called Olof."], "source": "COCTAILL", "targets": ["heta/vb"]}
 {"id": "lb:10eb5aec-10f36482", "unit": 3, "sv": "Nu kommer Lisa.", "en": ["Now Lisa is coming.", "Here comes Lisa.", "Now Lisa comes."], "source": "LäSBarT", "targets": ["nu/x"]}
+{"id": "ct:1a6a1d1a-1aa933c7", "unit": 3, "sv": "Jag går nu.", "en": ["I am going now.", "I am leaving now."], "source": "COCTAILL", "targets": ["nu/x"]}
 {"id": "lb:1560173c-1526d7f3", "unit": 3, "sv": "Kan du ingenting?", "en": ["Do you know nothing?", "Don't you know anything?", "Can you do nothing?"], "source": "LäSBarT", "targets": ["ingenting/x"]}
+{"id": "r1:42dc33c7a-42d290e77", "unit": 3, "sv": "Är alla med?", "en": ["Is everyone with us?", "Is everybody with us?"], "source": "Bonnier novels", "targets": ["all/x"]}
+{"id": "r1:49ce89614-49ca4a00d", "unit": 3, "sv": "Det gör alla.", "en": ["Everyone does that.", "Everybody does that."], "source": "Bonnier novels", "targets": ["all/x"]}
 {"id": "lb:15c4a821-15617cc1", "unit": 3, "sv": "Jag ska ut.", "en": ["I am going out."], "source": "LäSBarT", "targets": ["ut/x"]}
-{"id": "lb:2a37a8ae-2acb65d1", "unit": 3, "sv": "Nu vet hon!", "en": ["Now she knows!"], "source": "LäSBarT", "targets": ["nu/x"]}
-{"id": "lb:2a719dd3-2a00bc91", "unit": 3, "sv": "Det fattar jag.", "en": ["I understand that.", "I get that.", "That I understand."], "source": "LäSBarT", "targets": ["fatta/vb"]}
-{"id": "lb:2a8feb44-2a38c873", "unit": 3, "sv": "Jag fattar ingenting.", "en": ["I understand nothing.", "I do not understand anything.", "I do not get anything."], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
-{"id": "lb:2addb0fd-2a30b611", "unit": 3, "sv": "Love heter jag.", "en": ["My name is Love.", "Love is my name.", "I am called Love."], "source": "LäSBarT", "targets": ["heta/vb"]}
-{"id": "lb:326317a41-32a2f655a", "unit": 3, "sv": "Det vet alla.", "en": ["Everyone knows that.", "Everybody knows that.", "Everyone knows it."], "source": "LäSBarT", "targets": ["all/x"]}
-{"id": "lb:b10122095-b12e06544", "unit": 3, "sv": "Nu går vi.", "en": ["We are going now.", "Now we are going.", "We are leaving now."], "source": "LäSBarT", "targets": ["nu/x"]}
-{"id": "8s:7ed77bc", "unit": 3, "sv": "Jag gör allt.", "en": ["I do everything.", "I am doing everything."], "source": "8 Sidor", "targets": ["all/x"]}
-{"id": "lb:b132eaa1e-b10f908cd", "unit": 3, "sv": "Vad menar han?", "en": ["What does he mean?"], "source": "LäSBarT", "targets": ["mena/vb"]}
-{"id": "lb:b1481d349-b1780735f", "unit": 3, "sv": "Hur menar du?", "en": ["What do you mean?", "How do you mean?"], "source": "LäSBarT", "targets": ["mena/vb"]}
-{"id": "lb:b155cb3e5-b1d1de264", "unit": 3, "sv": "Jag är hemma!", "en": ["I am home!", "I am at home!"], "source": "LäSBarT", "targets": ["hemma/x"]}
-{"id": "lb:b1684cd05-b17be0b83", "unit": 3, "sv": "Nu vet jag.", "en": ["Now I know."], "source": "LäSBarT", "targets": ["nu/x"]}
-{"id": "8s:9641166", "unit": 3, "sv": "Nu vet vi.", "en": ["Now we know."], "source": "8 Sidor", "targets": ["nu/x"]}
-{"id": "lb:b1aaf8127-b157b712a", "unit": 3, "sv": "Han fattar ingenting.", "en": ["He understands nothing.", "He does not understand anything.", "He does not get anything."], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
-{"id": "lb:b1b2b23fc-b157897f5", "unit": 3, "sv": "Fattar du ingenting?", "en": ["Do you understand nothing?", "Do you not understand anything?", "Do you not get anything?"], "source": "LäSBarT", "targets": ["fatta/vb", "ingenting/x"]}
-{"id": "lb:b1b7c45c2-b1edf0c12", "unit": 3, "sv": "Fattar du det?", "en": ["Do you understand that?", "Do you get that?", "Do you understand it?", "Do you get it?"], "source": "LäSBarT", "targets": ["fatta/vb"]}
+{"id": "r1:4b2181e14-4b2226e88", "unit": 3, "sv": "Nu kommer de!", "en": ["Now they are coming!", "Here they come!"], "source": "Bonnier novels", "targets": ["nu/x"]}
 {"id": "lb:b1c4e92fc-b15dbedd9", "unit": 3, "sv": "Hon måste ut.", "en": ["She has to go out.", "She must go out.", "She has to get out."], "source": "LäSBarT", "targets": ["måste/vb", "ut/x"]}
-{"id": "lb:b1dfc360e-b1b8f1977", "unit": 3, "sv": "Vad heter den?", "en": ["What is it called?"], "source": "LäSBarT", "targets": ["heta/vb"]}
-{"id": "lb:b1eda97c7-b105ad27b", "unit": 3, "sv": "Du vet ingenting.", "en": ["You know nothing.", "You do not know anything."], "source": "LäSBarT", "targets": ["ingenting/x"]}
 {"id": "lb:b1f8eeeca-b16f6bbea", "unit": 3, "sv": "Vi måste tillbaka!", "en": ["We have to go back!", "We must go back!", "We have to get back!"], "source": "LäSBarT", "targets": ["måste/vb"]}
 {"id": "lb:1015ebae-10aed84b", "unit": 3, "sv": "Vad tänker du på?", "en": ["What are you thinking about?", "What are you thinking of?"], "source": "LäSBarT", "targets": ["tänka/vb"]}
-{"id": "lb:10762500-10741447", "unit": 3, "sv": "Fattar ni?", "en": ["Do you understand?", "Do you get it?"], "source": "LäSBarT", "targets": ["fatta/vb"]}

@@ -237,3 +237,132 @@
 {"id": "8s:85406d1", "verdict": "ok", "en": ["We feel quite happy.", "We are feeling quite happy.", "We feel fairly happy."]}
 {"id": "8s:85988c2", "verdict": "ok", "en": ["Wellington is far from Auckland.", "Wellington lies far from Auckland.", "Wellington is a long way from Auckland."]}
 {"id": "8s:962ecfd", "verdict": "ok", "en": ["Many old people need a lot of help.", "Many elderly people need a lot of help.", "Many old people need much help."]}
+{"id": "ct:1a25a494-1a875b7c", "verdict": "ok", "en": ["It takes almost an hour.", "It takes nearly an hour."]}
+{"id": "r1:7c3b8eda-7c3e3d52", "verdict": "ok", "en": ["Sara comes right on time.", "Sara arrives on the dot.", "Sara arrives right on time."]}
+{"id": "ct:a28ae60-a25c656", "verdict": "ok", "en": ["It is half past twelve.", "It is twelve thirty.", "The time is half past twelve."]}
+{"id": "ct:fa76f8e7-fa2eeee8", "verdict": "ok", "en": ["Do you have to go already?", "Must you go already?", "Do you have to leave already?"]}
+{"id": "ct:fabcfb0f-fa5306b4", "verdict": "ok", "en": ["Hi, I am coming in an hour.", "Hello, I am coming in an hour.", "Hi, I will come in an hour."]}
+{"id": "ct:9d288d05-9dc06fe5", "verdict": "ok", "en": ["I do not have time.", "I will not make it."]}
+{"id": "r1:01d9342a9-01d2319e5", "verdict": "ok", "en": ["She is human.", "She is a human being."]}
+{"id": "ct:a25ef73-a25c912", "verdict": "ok", "en": ["It is Monday."]}
+{"id": "ct:1af865f4-1acec954", "verdict": "ok", "en": ["She looks nice.", "She looks pleasant."]}
+{"id": "r1:7c32b61c-7c3994ff", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "ct:1a565b43-1a3dec66", "verdict": "ok", "en": ["Two are left over.", "Two are left."]}
+{"id": "ct:faf73226-fafceb3b", "verdict": "ok", "en": ["I am coming at once.", "I am coming right away.", "I will come at once."]}
+{"id": "ct:2c4315d7-2c3a3268", "verdict": "reject", "reason": "exercise material: incomplete sentence"}
+{"id": "r1:d27188669-d2788bac3", "verdict": "ok", "en": ["He looks at the clock.", "He is looking at the clock.", "He looks at the watch."]}
+{"id": "r1:a0ee27454-a0e8de264", "verdict": "ok", "en": ["That will have to do for one night.", "That will have to be enough for one night."]}
+{"id": "ct:9dd13583-9d617ffa", "verdict": "ok", "en": ["I myself actually find languages quite difficult.", "Personally, I actually have quite a hard time with languages."]}
+{"id": "ct:d09bc43-d0f1714", "verdict": "reject", "reason": "exercise material: question about words"}
+{"id": "r1:01de35a03-01d2e193e", "verdict": "reject", "reason": "literary, not something to imitate"}
+{"id": "r1:8d920c0da-8d9079683", "verdict": "ok", "en": ["One cannot stay here one more minute.", "You cannot stay here another minute."]}
+{"id": "r1:7495f6b9c-749798cfc", "verdict": "ok", "en": ["They are already waiting.", "They are waiting already."]}
+{"id": "ct:1a592a65-1a158489", "verdict": "ok", "en": ["Do you have time to help me?"]}
+{"id": "lb:15611237-15793e93", "verdict": "ok", "en": ["When do you finish on Monday?", "When do you get off on Monday?"]}
+{"id": "lb:32830253b-32aedd12b", "verdict": "ok", "en": ["It is a difficult group.", "It is a hard group."]}
+{"id": "ct:1a874916-1a7db70c", "verdict": "ok", "en": ["I would like to meet you.", "I would love to meet you.", "I would gladly meet you."]}
+{"id": "lb:1049e9b6-1031b528", "verdict": "reject", "reason": "grammar: verb-first conditional clause"}
+{"id": "ct:d06019b-d055afa", "verdict": "ok", "en": ["Yes, that is right.", "Yes, that is correct."]}
+{"id": "r1:d271975e4-d2704c014", "verdict": "ok", "en": ["Charles looks at the clock.", "Charles is looking at the clock.", "Charles looks at the watch."]}
+{"id": "ct:f03024f7-f0fa1e98", "verdict": "ok", "en": ["Some are big, others are small.", "Some are large, others are small."]}
+{"id": "r1:0e90902d0-0e980cbc5", "verdict": "ok", "en": ["Are you going away?"]}
+{"id": "r1:7494028a8-7493ed109", "verdict": "reject", "reason": "literary, not something to imitate"}
+{"id": "ct:9dab743e-9d9a749f", "verdict": "ok", "en": ["Hi, where are you?", "Hello, where are you?"]}
+{"id": "ct:1a9da88e-1ad0ce52", "verdict": "ok", "en": ["Does he have time to do everything?"]}
+{"id": "ct:f0309927-f0326a3f", "verdict": "ok", "en": ["It is night."]}
+{"id": "r1:149d37810-14987cf80", "verdict": "ok", "en": ["Yes, yes, time goes fast.", "Yes, yes, time passes quickly.", "Yes, yes, time flies."]}
+{"id": "ct:2ce004c4-2c97cb67", "verdict": "ok", "en": ["Can you say that one more time?", "Can you say it once more?", "Can you say that again?"]}
+{"id": "ct:f083bc32-f015dbeb", "verdict": "ok", "en": ["Janne is coming too, by the way.", "Janne is also coming, by the way."]}
+{"id": "ct:f0a615a3-f0c09bfb", "verdict": "ok", "en": ["How often do you look at the clock?", "How often do you look at your watch?"]}
+{"id": "r1:4e034cc20-4e06862a8", "verdict": "ok", "en": ["That is enough, Grönman.", "That will do, Grönman."]}
+{"id": "ct:d071233-d0f0dfb", "verdict": "ok", "en": ["When do they arrive in Abisko?", "When do they get to Abisko?"]}
+{"id": "r1:8dad0003e-8dad0968a", "verdict": "reject", "reason": "colloquial spelling: sej"}
+{"id": "ct:f03f7ab4-f0ee344b", "verdict": "ok", "en": ["It is a fairly small cinema.", "It is quite a small cinema.", "It is a fairly small movie theater."]}
+{"id": "r1:7077eb14e-707b508c6", "verdict": "ok", "en": ["We are many.", "There are many of us."]}
+{"id": "ct:2cf09437-2c0ef271", "verdict": "ok", "en": ["Can someone take them away?", "Can someone remove them?", "Can anyone take them away?"]}
+{"id": "r1:42da3bce3-42dd635e6", "verdict": "ok", "en": ["The dragon is free!"]}
+{"id": "ct:a20fcac-a275242", "verdict": "ok", "en": ["What does Hassan do at half past one?", "What is Hassan doing at half past one?", "What does Hassan do at one thirty?"]}
+{"id": "r1:22c2ea33c-22cdeb6a5", "verdict": "ok", "en": ["You already know that.", "You know that already."]}
+{"id": "ct:a2732e3-a2bb4c1", "verdict": "ok", "en": ["Hi, how are things?", "Hi, how are you?", "Hello, how is it going?"]}
+{"id": "r1:0e993ff93-0e9aa2f09", "verdict": "ok", "en": ["We have time for that.", "We will have time for that."]}
+{"id": "lb:2aee7879-2a0d98d7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f049f605-f04ff8bc", "verdict": "ok", "en": ["That could be nice, couldn't it?", "Surely that can be nice?"]}
+{"id": "r1:353bc8859-353d5501c", "verdict": "ok", "en": ["She gladly does it.", "She is happy to do it.", "She does it gladly."]}
+{"id": "r1:749033e9d-7497567a8", "verdict": "ok", "en": ["The night gets late.", "The night is getting late."]}
+{"id": "ct:2c7e9a94-2c334a52", "verdict": "reject", "reason": "exercise material: question about unseen material"}
+{"id": "ct:fa4c28fb-fafe94e0", "verdict": "ok", "en": ["Who is that, by the way?", "Who is it, by the way?"]}
+{"id": "r1:749cff767-749d9ffe6", "verdict": "ok", "en": ["He does not look at the clock.", "He is not looking at the clock.", "He does not look at the watch."]}
+{"id": "r1:56c492bc8-56c42b8b4", "verdict": "ok", "en": ["Is that not enough?"]}
+{"id": "r1:749846332-749718eec", "verdict": "ok", "en": ["The coast is clear.", "It is all clear."]}
+{"id": "r1:749631a95-7492d8ab1", "verdict": "ok", "en": ["Sometimes I am small.", "Sometimes I am little."]}
+{"id": "ct:1a7409fb-1a672875", "verdict": "ok", "en": ["It is going quite well, actually.", "It is actually going pretty well.", "It goes quite well, actually."]}
+{"id": "ct:f03da813-f006e2b6", "verdict": "ok", "en": ["There are not many left."]}
+{"id": "8s:bef54cc", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4b796d08f-4b7290ace", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2a8d79-a20e652", "verdict": "ok", "en": ["Hi, how are you?", "Hello, how are you?", "Hi, how are you feeling?"]}
+{"id": "ct:1affc37e-1a1e23f2", "verdict": "ok", "en": ["What do you not have time to do?"]}
+{"id": "lb:32c2eb5fd-32fd30331", "verdict": "ok", "en": ["On Monday we are back again.", "On Monday we will be back again."]}
+{"id": "r1:e1c537d1a-e1c609815", "verdict": "reject", "reason": "fragment without a subject"}
+{"id": "r1:5d91f0540-5d9884ff0", "verdict": "ok", "en": ["I would like to come.", "I would love to come.", "I would gladly come."]}
+{"id": "ct:a25981e-a2d3563", "verdict": "ok", "en": ["At night she thinks.", "She thinks at night."]}
+{"id": "ct:9dad5b93-9d8937c8", "verdict": "ok", "en": ["Is that right?", "Is that correct?"]}
+{"id": "r1:0f922cb15-0f9b969ad", "verdict": "ok", "en": ["How many are they?", "How many of them are there?"]}
+{"id": "r1:d27c77af2-d27f186b2", "verdict": "ok", "en": ["He looks away.", "He is looking away."]}
+{"id": "ct:f00be07f-f0aa8c37", "verdict": "ok", "en": ["No, that is not necessary.", "No, it is not needed.", "No, that is not needed."]}
+{"id": "r1:4e0f44547-4e09caebc", "verdict": "ok", "en": ["One is free.", "You are free."]}
+{"id": "ct:a2e052c-a289db2", "verdict": "ok", "en": ["What does Lisa do at one o'clock at night?", "What is Lisa doing at one o'clock at night?", "What does Lisa do at one in the morning?"]}
+{"id": "ct:f011507d-f0c4a1f6", "verdict": "ok", "en": ["It is late!"]}
+{"id": "r1:a0e0f005c-a0ee8b5a6", "verdict": "ok", "en": ["In an hour it will be too late.", "In an hour it is going to be too late."]}
+{"id": "r1:acbd5362d-acb8646a3", "verdict": "reject", "reason": "dated language: hon for the clock"}
+{"id": "r1:fbc9192c7-fbc5e97d3", "verdict": "ok", "en": ["Is it night?"]}
+{"id": "r1:74931ec95-749a97ca7", "verdict": "ok", "en": ["I like the night."]}
+{"id": "ct:a2c8eb9-a289fff", "verdict": "ok", "en": ["She thinks at night.", "She thinks about the night.", "She is thinking about the night."]}
+{"id": "r1:a0e016259-a0edf2662", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:9d3b8aab-9d78746c", "verdict": "reject", "reason": "rude exclamation with missing comma, not something to imitate"}
+{"id": "ct:4cdb3218-4cda04d7", "verdict": "ok", "en": ["I do not like that person."]}
+{"id": "ct:a2c62d3-a2ca6d9", "verdict": "ok", "en": ["What is Bosse going to do on Monday?", "What will Bosse do on Monday?"]}
+{"id": "ct:f0bb22ad-f051df19", "verdict": "ok", "en": ["Actually, you are a lonely person.", "Really, you are a lonely person."]}
+{"id": "r1:4e0973ef0-4e090a1ae", "verdict": "ok", "en": ["He is leaving on Monday, after all.", "He leaves on Monday, you know.", "He is going on Monday, after all."]}
+{"id": "ct:f0d3b411-f095ecee", "verdict": "reject", "reason": "not something to imitate: preposition dropped before the weekday"}
+{"id": "r1:8d9fc4f21-8d9fb31a2", "verdict": "reject", "reason": "error: question mark on an exclamation"}
+{"id": "r1:dd00b5fc2-dd0563620", "verdict": "ok", "en": ["We do not see a single person.", "We see not a single person.", "Not a person do we see."]}
+{"id": "r1:fbcb60b80-fbc90bd65", "verdict": "ok", "en": ["What a wise person you are!", "What a clever person you are!"]}
+{"id": "r1:01d016e41-01d921537", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:29efa2d4f-29ed65744", "verdict": "ok", "en": ["That is not good for any person.", "That does no one any good.", "That is not good for anyone."]}
+{"id": "r1:6e57daf60-6e500ea41", "verdict": "ok", "en": ["He is not a good person, Emily.", "He is no good person, Emily."]}
+{"id": "r1:d39270c9f-d39138e52", "verdict": "ok", "en": ["She is a very fine person.", "She is a very good person."]}
+{"id": "r1:01dc93cb2-01d1fbedc", "verdict": "ok", "en": ["I think you are a bad person.", "I believe you are a bad person.", "I think that you are a bad person."]}
+{"id": "8s:dbf819f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:0af5ade", "verdict": "ok", "en": ["We will find that out on Monday.", "We will get to know that on Monday."]}
+{"id": "r1:832267e39-8322059e0", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "r1:832a166de-8323dd19f", "verdict": "reject", "reason": "literary, not something to imitate"}
+{"id": "r1:0f94f1823-0f99a5a17", "verdict": "reject", "reason": "dated punctuation and phrasing, not something to imitate"}
+{"id": "8s:3e61700", "verdict": "ok", "en": ["We are back again on Monday.", "We will be back again on Monday."]}
+{"id": "r1:fbc389f2c-fbcfed1bd", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "8s:7e47906", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:fbcb2225d-fbc87d464", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "8s:7e91f37", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:7ed4a7b", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:0a9d800", "verdict": "ok", "en": ["It means that the day is as long as the night.", "That means that the day is as long as the night."]}
+{"id": "8s:1646a97", "verdict": "ok", "en": ["It means that the night and the day are equally long.", "That means that the night and the day are the same length."]}
+{"id": "r1:ec84ef195-ec8a0f2b2", "verdict": "ok", "en": ["I do not have time!"]}
+{"id": "8s:478c2f0", "verdict": "ok", "en": ["On Friday Sweden meets Denmark.", "On Friday Sweden plays Denmark.", "On Friday Sweden faces Denmark."]}
+{"id": "r1:6cca7253-6cca8a26", "verdict": "reject", "reason": "error: missing comma after Ja"}
+{"id": "8s:88d956e", "verdict": "ok", "en": ["Sweden meets Finland on Saturday.", "Sweden plays Finland on Saturday.", "Sweden faces Finland on Saturday."]}
+{"id": "8s:a4e0638", "verdict": "ok", "en": ["On Saturday Sweden meets Spain.", "On Saturday Sweden plays Spain.", "On Saturday Sweden faces Spain."]}
+{"id": "8s:85f1797", "verdict": "ok", "en": ["I do not have time for anything else."]}
+{"id": "8s:96781d1", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "8s:f0bd652", "verdict": "reject", "reason": "error: capitalised weekday"}
+{"id": "8s:cca75b3", "verdict": "ok", "en": ["On Saturday we will find out how it goes.", "On Saturday we get to know how it goes."]}
+{"id": "ct:a2c19d3-a22b88a", "verdict": "ok", "en": ["Do you want to look?", "Do you want to watch?", "Do you want to have a look?"]}
+{"id": "ct:a2ad431-a2341f4", "verdict": "ok", "en": ["She looks.", "She is looking.", "She is watching."]}
+{"id": "ct:a2d49e2-a22b2ad", "verdict": "ok", "en": ["He looks at her.", "He is looking at her."]}
+{"id": "ct:f0bee20b-f02f6904", "verdict": "ok", "en": ["She looks out again.", "She is looking out again."]}
+{"id": "r1:00ef6ec9-00e16047", "verdict": "ok", "en": ["Is that not right?", "Is that not correct?"]}
+{"id": "ct:1af7edab-1acb94b3", "verdict": "ok", "en": ["What are they going to watch?", "What are they going to look at?", "What will they watch?"]}
+{"id": "r1:4b70d9e1d-4b753b386", "verdict": "ok", "en": ["He is watching!", "He is looking on!"]}
+{"id": "ct:296211b-29edbb9", "verdict": "reject", "reason": "exercise material: speaker label in the sentence"}
+{"id": "ct:2c075ead-2c9cf9bc", "verdict": "reject", "reason": "exercise material: question about unseen material"}
+{"id": "ct:f087639c-f0ccaa9f", "verdict": "ok", "en": ["How many correct answers do you have?", "How many right answers do you have?", "How many do you have right?"]}
+{"id": "r1:22c817c8f-22cedc08b", "verdict": "ok", "en": ["Where is he, by the way?", "Where is he, incidentally?"]}
+{"id": "r1:5d9c7d4de-5d9524b7a", "verdict": "ok", "en": ["He is free."]}

@@ -231,3 +231,153 @@
 {"id": "8s:0a838f8", "verdict": "ok", "en": ["Vaccines protect against many serious diseases.", "Vaccine protects against many serious diseases.", "Vaccines protect against many serious illnesses."]}
 {"id": "8s:137f61f", "verdict": "ok", "en": ["A rocket costs very much money.", "A rocket costs a lot of money.", "A rocket costs a great deal of money."]}
 {"id": "lb:15e019ac-159206e3", "verdict": "ok", "en": ["It was I who jumped!", "It was me who jumped!"]}
+{"id": "8s:4c1c1bf", "verdict": "ok", "en": ["Sweden got a terrible start to the match.", "Sweden had a terrible start to the match."]}
+{"id": "ct:a24bd6b-a238db2", "verdict": "ok", "en": ["When Klara has fallen, she gets a plaster.", "When Klara has fallen, she gets a band-aid."]}
+{"id": "lb:320dd2bce-328837c03", "verdict": "ok", "en": ["If Modo wins Saturday's match, the team is Swedish champions.", "If Modo wins Saturday's match, the team are Swedish champions."]}
+{"id": "r1:0e950d66c-0e9ef3720", "verdict": "reject", "reason": "colloquial spelling (mej)"}
+{"id": "ct:a2801ce-a21ea06", "verdict": "ok", "en": ["You must never ride a motorcycle without a helmet.", "One must never ride a motorcycle without a helmet.", "You are never allowed to ride a motorcycle without a helmet."]}
+{"id": "r1:035e16b36-035be5f42", "verdict": "ok", "en": ["I actually do not need to hide.", "I do not actually need to hide."]}
+{"id": "ct:2c466830-2cdd600e", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:42d040590-42d2e1df7", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2ca9acbe-2c4872dd", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:1af92ad3-1a33539b", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:29a13b6-294221e", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:cc1fcde", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:2c3fb53d-2c9c1122", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:1398a11a6-139a6b065", "verdict": "ok", "en": ["Fredrik looked ahead, not at Lindblad.", "Fredrik looked forward, not at Lindblad."]}
+{"id": "r1:0e90b4e4c-0e9288035", "verdict": "reject", "reason": "colloquial spelling (mej)"}
+{"id": "r1:4b29ca842-4b2ef4b09", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:3759aeed5-3759fd475", "verdict": "reject", "reason": "not Swedish to imitate (odd word order, punctuation or fragment)"}
+{"id": "lb:b11309de8-b1eb299c6", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:7238f2c", "verdict": "ok", "en": ["Umeå got a tough start to the match.", "Umeå had a tough start to the match."]}
+{"id": "ct:a251e28-a2c145e", "verdict": "ok", "en": ["She gets a plaster.", "She gets a band-aid.", "She is getting a plaster."]}
+{"id": "8s:0a4bbff", "verdict": "ok", "en": ["The one who wins the match becomes Swedish champions.", "Whoever wins the match becomes Swedish champions."]}
+{"id": "r1:ae80108d1-ae8760285", "verdict": "ok", "en": ["Eva shrugged her shoulders irritably.", "Eva shrugged irritably."]}
+{"id": "ct:2996d03-29660a3", "verdict": "reject", "reason": "malformed: speaker label run into the sentence"}
+{"id": "ct:1a25921f-1a0885b8", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:f0e38d2e-f09f2aa0", "verdict": "ok", "en": ["Little Linnea has changed everything at home."]}
+{"id": "ct:29a8956-294b780", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:1aba11d5-1a056ec1", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "8s:dba0d94", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:2df686b9f-2df0042bc", "verdict": "ok", "en": ["He laughed and held out his hand.", "He laughed and reached out his hand."]}
+{"id": "8s:3e70a19", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e3d980ff-5e31edd40", "verdict": "reject", "reason": "not Swedish to imitate (odd word order, punctuation or fragment)"}
+{"id": "r1:01df0c3c3-01d425ac3", "verdict": "ok", "en": ["The bells called again, stern and heavy.", "The bells called once more, stern and heavy."]}
+{"id": "r1:acba175ce-acb01009a", "verdict": "ok", "en": ["He looked at the photograph for a while."]}
+{"id": "8s:7ea710a", "verdict": "ok", "en": ["King Charles has been a pilot and has studied history."]}
+{"id": "r1:4b24f16c6-4b2e43aa1", "verdict": "ok", "en": ["Have I not also dreamed of the great love?", "Have I not also dreamt of the great love?"]}
+{"id": "ct:d009335-d0f8d54", "verdict": "reject", "reason": "coursebook question about unseen text or exercise"}
+{"id": "lb:32f5e8b94-328592531", "verdict": "ok", "en": ["The team that wins four matches becomes Swedish champions.", "The team that wins four matches becomes Swedish champion."]}
+{"id": "r1:bb98cb1c8-bb91ceba3", "verdict": "ok", "en": ["He shrugged his shoulders irritably.", "He shrugged irritably."]}
+{"id": "ct:1a5d9323-1a373ea0", "verdict": "ok", "en": ["Write a few lines to me!", "Write me a few lines!"]}
+{"id": "r1:5e31c4400-5e3c8ead2", "verdict": "reject", "reason": "not Swedish to imitate (odd word order, punctuation or fragment)"}
+{"id": "r1:7c3a7e7b-7c3e7148", "verdict": "ok", "en": ["He has nagged about that for a long time.", "He has been nagging about that for a long time.", "He has been going on about that for a long time."]}
+{"id": "ct:f0e639a2-f01710bd", "verdict": "ok", "en": ["Little Linnea has changed everything at home."]}
+{"id": "ct:2c4d94b3-2cd5fbaa", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "ct:29d9f3d-2967120", "verdict": "ok", "en": ["The municipality gives a smaller grant.", "The municipality provides a minor grant.", "The municipality gives a small grant."]}
+{"id": "r1:353170d61-353492b8c", "verdict": "ok", "en": ["He reached out his hand towards her.", "He held out his hand towards her.", "He stretched out his hand to her."]}
+{"id": "r1:ed6f8bbcc-ed6b8ebfa", "verdict": "ok", "en": ["Matthews left with the photographs.", "Matthews went away from there with the photographs."]}
+{"id": "r1:bb9966df3-bb9c5651a", "verdict": "ok", "en": ["I have to go and find out.", "I must go and find out.", "I have to go and ask."]}
+{"id": "r1:a09a83c15-a09491e01", "verdict": "ok", "en": ["I did not get a phone call from Phil.", "I got no phone call from Phil.", "I did not receive a phone call from Phil."]}
+{"id": "ct:9d57085e-9d5535ce", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:1509ffd03-1509c149a", "verdict": "ok", "en": ["Alexander is once again among us!", "Alexander is again in our midst!", "Alexander is among us again!"]}
+{"id": "ct:f07f6777-f07d01cd", "verdict": "ok", "en": ["I have a cousin who is a pilot."]}
+{"id": "8s:3ebf6c7", "verdict": "ok", "en": ["Malmö FF got a good start.", "Malmö FF had a good start."]}
+{"id": "ct:a20c0b1-a2ca8ed", "verdict": "ok", "en": ["Before they leave daycare, Klara gets a plaster.", "Before they leave daycare, Klara gets a band-aid.", "Before they leave preschool, Klara gets a plaster."]}
+{"id": "lb:3270beb92-32aff8b31", "verdict": "ok", "en": ["The team that first wins four matches becomes Swedish champions.", "The first team to win four matches becomes Swedish champions."]}
+{"id": "r1:d39417d25-d39733f84", "verdict": "ok", "en": ["That girl had always irritated her.", "That girl had always annoyed her."]}
+{"id": "r1:5e38a1d3f-5e3e1c7fe", "verdict": "ok", "en": ["Dad walked up to the wall.", "Dad went up to the wall."]}
+{"id": "ct:a27e6d7-a2f6158", "verdict": "reject", "reason": "coursebook question about unseen text or exercise"}
+{"id": "r1:a095276ab-a09a593d4", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "r1:a095f571a-a09f7d3d3", "verdict": "ok", "en": ["At the office I nagged Anita.", "At the office I kept nagging Anita."]}
+{"id": "r1:0e9036d92-0e93e36c2", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c908131-4c71365f", "verdict": "ok", "en": ["Healthcare is one of the county councils' most important tasks.", "Health care is one of the most important tasks of the county councils."]}
+{"id": "ct:2c58dac2-2cb93530", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:4b7cc2238-4b7489ca0", "verdict": "ok", "en": ["The day stretched out emptily before him.", "The day stretched out empty in front of him."]}
+{"id": "r1:5e39d2ca6-5e332778d", "verdict": "ok", "en": ["Surely he can have a look?", "Surely he may take a peek?"]}
+{"id": "8s:8590068", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:29e67031b-29e2e82cc", "verdict": "ok", "en": ["I am never going to Iceland!", "I will never go to Iceland!", "I never go to Iceland!"]}
+{"id": "ct:d0daf0a-d0e5342", "verdict": "reject", "reason": "coursebook exercise instruction"}
+{"id": "r1:acbae2e02-acbc818a2", "verdict": "reject", "reason": "not Swedish to imitate (odd word order, punctuation or fragment)"}
+{"id": "r1:6e55da181-6e5954186", "verdict": "ok", "en": ["He now looked at her again.", "Now he looked at her again."]}
+{"id": "8s:0341815", "verdict": "ok", "en": ["They almost look like real photographs.", "They look almost like real photographs."]}
+{"id": "ct:290b0ff-29c397f", "verdict": "ok", "en": ["As a boy, Niklas dreamed of becoming a pilot.", "As a boy, Niklas dreamt of becoming a pilot."]}
+{"id": "8s:4609658", "verdict": "ok", "en": ["Anja Pärson got a fine start.", "Anja Pärson got a good start.", "Anja Pärson had a fine start."]}
+{"id": "ct:a223b40-a23e6da", "verdict": "ok", "en": ["She only wants a plaster and to go home.", "She just wants a band-aid and to go home."]}
+{"id": "8s:7b1bd2a", "verdict": "ok", "en": ["The team that wins four matches becomes champions.", "The team that wins four matches becomes champion."]}
+{"id": "r1:acb1478a5-acb09ba69", "verdict": "ok", "en": ["Ardis laughed irritably."]}
+{"id": "r1:acbe8b378-acb01bc63", "verdict": "ok", "en": ["The law is like a wall.", "The teams are like a wall."]}
+{"id": "r1:5e3951929-5e3b42a31", "verdict": "ok", "en": ["Everything was hidden and nothing forgotten.", "Everything was hidden and nothing was forgotten."]}
+{"id": "r1:d27887049-d27151ca4", "verdict": "ok", "en": ["There is a long row of houses."]}
+{"id": "8s:7b5587a", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:4c989d79-4c0a4e8b", "verdict": "reject", "reason": "coursebook question about unseen text or exercise"}
+{"id": "ct:327c15c-327916d", "verdict": "reject", "reason": "coursebook sentence about writing conventions, needs context"}
+{"id": "ct:f0a7b05c-f0d5c777", "verdict": "ok", "en": ["I do not get any grant.", "I get no grant.", "I do not get any benefit."]}
+{"id": "lb:2a687c6d-2a451ae0", "verdict": "ok", "en": ["He opens his hand and peeks at his note.", "He opens his hand and peeks at his slip of paper.", "He is opening his hand and peeking at his note."]}
+{"id": "ct:2c32597f-2cf5c3e8", "verdict": "ok", "en": ["They quickly disappear from there with the money.", "They disappear quickly from there with the money."]}
+{"id": "r1:2df39ee91-2df94255c", "verdict": "ok", "en": ["Ethel had to go home alone.", "Ethel was allowed to go home alone."]}
+{"id": "r1:4fed2d1fb-4feb8c239", "verdict": "ok", "en": ["He followed every step she took."]}
+{"id": "r1:ebc07d09e-ebccd2979", "verdict": "ok", "en": ["Once again the morning was calm and beautiful.", "Again the morning was calm and beautiful."]}
+{"id": "r1:d0272daf-d023a33d", "verdict": "ok", "en": ["She sees the two photographs clearly.", "She clearly sees both photographs."]}
+{"id": "8s:0a2e00d", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:49c3aafe5-49c6395a8", "verdict": "ok", "en": ["I came here long before Terry.", "I got here long before Terry."]}
+{"id": "8s:a48e3d0", "verdict": "ok", "en": ["Sweden has one match left before the World Cup.", "Sweden has a match left before the World Cup."]}
+{"id": "ct:f05f798f-f02db61b", "verdict": "ok", "en": ["What will happen before the next lesson?", "What is going to happen before the next lesson?"]}
+{"id": "r1:4fefbbbc9-4fe099a58", "verdict": "ok", "en": ["Someone had been there before him.", "Somebody had been there before him."]}
+{"id": "r1:5e340622f-5e315c82b", "verdict": "ok", "en": ["She saw something before everyone else.", "She saw something before all the others."]}
+{"id": "8s:85923a5", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:7c3c5da8-7c38eccc", "verdict": "ok", "en": ["I wait or walk slowly ahead.", "I will wait or walk slowly ahead."]}
+{"id": "ct:fab82b9a-fa82b30d", "verdict": "ok", "en": ["Ellen's former husband arranged the new job.", "Ellen's ex-husband arranged the new job.", "Ellen's ex-husband fixed the new job."]}
+{"id": "r1:7e4b740a4-7e42c4f7f", "verdict": "ok", "en": ["She finishes before the others.", "She is finished before the others.", "She will be finished before the others."]}
+{"id": "r1:a0e97ef28-a0e582bcb", "verdict": "ok", "en": ["It was a few years before the war.", "It was some years before the war."]}
+{"id": "r1:acbeb1f66-acbe35064", "verdict": "ok", "en": ["Marvin woke up before seven as usual.", "Marvin woke before seven as usual."]}
+{"id": "8s:066f596", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a25a9d1-a2c6d1b", "verdict": "ok", "en": ["Before they leave daycare, she gets a plaster.", "Before they leave daycare, she gets a band-aid.", "Before they leave preschool, she gets a plaster."]}
+{"id": "ct:a269c9b-a2bfb09", "verdict": "ok", "en": ["Klara gets a plaster before they leave daycare.", "Klara gets a band-aid before they leave daycare.", "Klara gets a plaster before they leave preschool."]}
+{"id": "8s:0376ee8", "verdict": "ok", "en": ["He had to nag the bosses before Ivan got the job.", "He had to keep nagging the bosses before Ivan got the job."]}
+{"id": "8s:c4dc043", "verdict": "ok", "en": ["It will take several hours before more reliable figures come.", "It takes several hours before more reliable figures arrive.", "It will be several hours before more certain figures come."]}
+{"id": "r1:4fec413e5-4fe5e3c76", "verdict": "ok", "en": ["He switched off before the performance was over.", "He turned off before the show was over."]}
+{"id": "r1:d27415611-d2746776b", "verdict": "ok", "en": ["He counts to eight before he gets tired of the game.", "He counts to eight before he tires of the game."]}
+{"id": "r1:139b6111e-139d7d137", "verdict": "ok", "en": ["It was dark before we finished.", "It was dark before we stopped."]}
+{"id": "ct:a22967a-a2c0f51", "verdict": "ok", "en": ["Before I fall asleep, I usually read the newspaper.", "Before I fall asleep, I usually read the paper."]}
+{"id": "8s:96c7912", "verdict": "ok", "en": ["The film ends before Donald Trump becomes a politician.", "The movie ends before Donald Trump becomes a politician."]}
+{"id": "ct:d0307f2-d077774", "verdict": "reject", "reason": "coursebook question about unseen text or exercise"}
+{"id": "r1:4fe1d88ad-4fea2160a", "verdict": "ok", "en": ["It took a long time before she answered.", "It was a long time before she answered.", "It took a long time before she replied."]}
+{"id": "ct:fa770e74-fa32ca41", "verdict": "ok", "en": ["Let us know before you move.", "Tell us before you move.", "Say so before you move."]}
+{"id": "r1:4feb12a67-4fe6b588c", "verdict": "ok", "en": ["She had been there the evening before.", "She had been there the night before."]}
+{"id": "lb:321d2b9d4-32ea049ed", "verdict": "ok", "en": ["The woman met the man to get back a photograph.", "The woman met the man in order to get a photograph back."]}
+{"id": "r1:706d9cf8b-706acab02", "verdict": "ok", "en": ["He handed the photograph to Jago.", "He gave the photograph to Jago.", "He left the photograph with Jago."]}
+{"id": "r1:ed683146d-ed67c928e", "verdict": "ok", "en": ["Farquar took out Grimauski's photograph.", "Farquar got out Grimauski's photograph."]}
+{"id": "r1:dd0e5f3ee-dd0ab3c2b", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:8852880", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:4feb83692-4fef05d7f", "verdict": "ok", "en": ["He did his job, but dreamed of his free time.", "He did his job but dreamt of his spare time."]}
+{"id": "r1:b9d63b0d4-b9d9268f9", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:3e4d2c3", "verdict": "ok", "en": ["The team that wins three matches becomes Swedish champions.", "The team that wins three matches becomes Swedish champion."]}
+{"id": "8s:3e8e669", "verdict": "ok", "en": ["The team that first wins four matches is champion.", "The team that first wins four matches are champions.", "The first team to win four matches is champion."]}
+{"id": "8s:3e904f1", "verdict": "ok", "en": ["If Linköping wins the match on Saturday, they are Swedish champions.", "If Linköping win the match on Saturday, they are Swedish champions."]}
+{"id": "8s:3ee4cda", "verdict": "ok", "en": ["If the team wins the next match, they are Swedish champions.", "If the team win the next match, they are Swedish champions."]}
+{"id": "8s:72e4fa5", "verdict": "ok", "en": ["If Detroit wins one more match, the team is champion.", "If Detroit wins another match, the team are champions.", "If Detroit wins one more match, the team are champions."]}
+{"id": "8s:7b1804f", "verdict": "ok", "en": ["After the match, Östersund's team left from there by bus.", "After the match, Östersund's team went from there in a bus."]}
+{"id": "8s:7e183ad", "verdict": "ok", "en": ["The team that first wins four matches becomes Swedish champions.", "The first team to win four matches becomes Swedish champions."]}
+{"id": "8s:beed1b2", "verdict": "ok", "en": ["Färjestad becomes Swedish champions if they win that match.", "Färjestad will be Swedish champions if they win that match."]}
+{"id": "8s:cc4d096", "verdict": "ok", "en": ["If Linköping wins that match, the team is Swedish champions.", "If Linköping wins that match, then the team are Swedish champions."]}
+{"id": "8s:cc801f8", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:ccf2284", "verdict": "ok", "en": ["The team that wins that match becomes Swedish champions.", "The team that wins that match becomes Swedish champion."]}
+{"id": "8s:f376a50", "verdict": "ok", "en": ["The team that wins four matches is Swedish champion.", "The team that wins four matches are Swedish champions."]}
+{"id": "8s:be4acf1", "verdict": "ok", "en": ["The team that wins four matches is this year's Swedish champion.", "The team that wins four matches are this year's Swedish champions."]}
+{"id": "lb:3204e9314-3217a0a65", "verdict": "ok", "en": ["The present was a trip to South Africa.", "The gift was a trip to South Africa."]}
+{"id": "8s:038096b", "verdict": "ok", "en": ["Monty Python also made several films.", "Monty Python also made several movies."]}
+{"id": "ct:a48352b-a4f77d3", "verdict": "ok", "en": ["Must one know one's history?", "Do you have to know your history?", "Does one have to know one's history?"]}
+{"id": "r1:2df0b263b-2df67aacf", "verdict": "ok", "en": ["I do not play with my actors.", "I am not playing with my actors."]}
+{"id": "lb:323b8f202-3205352b6", "verdict": "ok", "en": ["It is a very important match.", "It is a very important game."]}
+{"id": "8s:0383ca7", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "ct:a49048f-a4daff6", "verdict": "ok", "en": ["I would rather spend money on music.", "I prefer to spend money on music."]}
+{"id": "r1:2df1aa000-2df7075c2", "verdict": "ok", "en": ["What an actress she was, he thought."]}
+{"id": "r1:4e0b48ff8-4e0558b7d", "verdict": "ok", "en": ["There is music down at Brioscus's!", "There is music down at Brioscus's place!"]}
+{"id": "r1:139504619-139e845ec", "verdict": "reject", "reason": "needs context: 'Tvärtom' answers an unseen statement"}
+{"id": "ct:faa0cf66-fad82978", "verdict": "ok", "en": ["Why are you nagging?", "Why do you nag?", "Why do you keep nagging?"]}
+{"id": "r1:29ef58fdc-29ecdf507", "verdict": "ok", "en": ["In what way are you down?", "In what way are you feeling down?"]}
+{"id": "ct:4cd6e3a1-4c63b01e", "verdict": "ok", "en": ["He stretches out his hand with the umbrella over Lydia.", "He holds out his hand with the umbrella over Lydia.", "He is stretching out his hand with the umbrella over Lydia."]}
+{"id": "r1:56c38efad-56ca5d5d1", "verdict": "ok", "en": ["She waited a little before she answered.", "She hesitated a little before she answered.", "She waited a little before answering."]}
+{"id": "8s:cca88f6", "verdict": "ok", "en": ["Örebro scored their goal just before the match was over.", "Örebro scored its goal just before the match was over.", "Örebro scored their goal right before the game was over."]}
+{"id": "lb:3293a3a75-32f6a32f0", "verdict": "ok", "en": ["The match was more even than the result shows.", "The game was more even than the result shows.", "The match was closer than the result shows."]}

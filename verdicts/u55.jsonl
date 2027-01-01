@@ -233,3 +233,136 @@
 {"id": "8s:0a0aee0", "verdict": "reject", "reason": "needs context: unclear \"den ena\", specific person"}
 {"id": "8s:0ae6dd8", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
 {"id": "8s:134ad0b", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "r1:c4dfde6f7-c4db8b183", "verdict": "ok", "en": ["The stove and ovens were still warm.", "The stove and the ovens were still warm."]}
+{"id": "r1:0f9e528bf-0f903ac93", "verdict": "ok", "en": ["We are up ridiculously early, after all.", "We are up ridiculously early."]}
+{"id": "ct:d0202c1-d0d4e2d", "verdict": "ok", "en": ["Which season do you think is best?", "Which season do you think is the best?"]}
+{"id": "r1:139c8ceba-139203a9b", "verdict": "ok", "en": ["Frans continued to keep silent for a few seconds.", "Frans continued to be silent for a few seconds.", "Frans stayed silent for a few more seconds."]}
+{"id": "8s:7b8df16", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "ct:9d4ed39c-9d9af05d", "verdict": "ok", "en": ["I think that you should take the matter more seriously!", "I think you should take the matter more seriously!"]}
+{"id": "ct:fa127c86-fa7bbc1a", "verdict": "ok", "en": ["Did Jonas call his aunt?", "Did Jonas phone his aunt?", "Did Jonas call his paternal aunt?"]}
+{"id": "ct:9d088264-9d8cc3d9", "verdict": "ok", "en": ["I put my hand to my forehead.", "I clutch my forehead."]}
+{"id": "ct:320c52c-3216f3f", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:0a74690", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:d04785f-d0b498b", "verdict": "ok", "en": ["Oh, excuse me, then I have come to the wrong place.", "Oh, sorry, then I have come to the wrong place."]}
+{"id": "ct:2cd6179c-2c475c79", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "ct:1ac49f14-1a09f76c", "verdict": "ok", "en": ["The ferry only takes a short while.", "The ferry takes only a short while."]}
+{"id": "r1:ec817359f-ec8c464c9", "verdict": "ok", "en": ["He walked the broad road.", "He walked the wide road.", "He took the broad road."]}
+{"id": "r1:077068682-07779ca73", "verdict": "ok", "en": ["Anna is sleeping but Patty is awake.", "Anna sleeps but Patty is awake."]}
+{"id": "ct:4c96f2f4-4c23a551", "verdict": "ok", "en": ["The coach is silent, Lydia is silent.", "The coach is quiet, Lydia is quiet.", "The trainer is silent, Lydia is silent."]}
+{"id": "lb:32c99450e-32c234894", "verdict": "ok", "en": ["Which countries are best at democracy?", "Which countries are the best at democracy?"]}
+{"id": "r1:694834ed6-6940322d3", "verdict": "ok", "en": ["All people were a part of the earth.", "All people were part of the earth."]}
+{"id": "ct:2cbdf3b2-2c6ae754", "verdict": "reject", "reason": "coursebook question about an unseen text"}
+{"id": "r1:3755e9cbc-375f0ae57", "verdict": "ok", "en": ["It was probably safest to keep quiet.", "It was probably safest to stay silent.", "It was probably safest to say nothing."]}
+{"id": "8s:8597b9a", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a476308-a4d0c44", "verdict": "ok", "en": ["The hotels lie side by side along the beach.", "The hotels are side by side along the beach."]}
+{"id": "r1:4fe4362fa-4fee9a179", "verdict": "ok", "en": ["Now the season will soon begin in earnest.", "Now the season soon begins in earnest."]}
+{"id": "ct:1a9bf422-1a86ddc3", "verdict": "ok", "en": ["I have an aunt.", "I have a paternal aunt."]}
+{"id": "ct:2cb47178-2ca68109", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:8d9c4a253-8d9cf545b", "verdict": "ok", "en": ["I have got a new suitcase.", "I have received a new suitcase.", "I have been given a new suitcase."]}
+{"id": "r1:4b2137289-4b214c618", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:f00e6603-f0438d75", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:7076c46e9-707157fa3", "verdict": "reject", "reason": "obscure street names; 'Breda' is only part of a name"}
+{"id": "lb:32259b77f-32575a04c", "verdict": "ok", "en": ["Many houses and roads have been destroyed by the floods.", "Many houses and roads have been destroyed by the flooding."]}
+{"id": "ct:a2c98ec-a23c1db", "verdict": "ok", "en": ["What are the four seasons called in Swedish?"]}
+{"id": "r1:45722255-457f4ec1", "verdict": "ok", "en": ["She just keeps quiet, just like Dad.", "She just stays silent, just like Dad.", "She just says nothing, exactly like Dad."]}
+{"id": "r1:4b700d10f-4b7672e7b", "verdict": "ok", "en": ["Every day the children came along the beach."]}
+{"id": "r1:ae8c061c8-ae8d27087", "verdict": "ok", "en": ["Eva did not like Aunt Gizi."]}
+{"id": "r1:01d1234e3-01d2bdae7", "verdict": "ok", "en": ["At last she kissed his forehead.", "Finally she kissed his forehead."]}
+{"id": "r1:de0b8b063-de00bc8cd", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:d274f559c-d277bed4f", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:b19caae29-b108eff9b", "verdict": "ok", "en": ["Sorry that I am calling so early.", "Excuse me for calling so early.", "Sorry for calling so early."]}
+{"id": "ct:f0d78711-f0881eba", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "8s:855a76d", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:c441a5f", "verdict": "ok", "en": ["Many people are afraid of the rebels.", "Many people are scared of the rebels."]}
+{"id": "8s:0a88044", "verdict": "ok", "en": ["Many schools and preschools have had to close."]}
+{"id": "8s:4cce0bc", "verdict": "ok", "en": ["Democracy means that the people get to decide.", "Democracy means that the people decide."]}
+{"id": "8s:4cd5fbd", "verdict": "ok", "en": ["The climate on earth is getting warmer and warmer.", "The climate on earth is becoming ever warmer."]}
+{"id": "8s:88b99f9", "verdict": "ok", "en": ["Many houses and roads have been destroyed."]}
+{"id": "r1:ebc226c95-ebcceafa1", "verdict": "ok", "en": ["They threw the wet clothes next to the stove.", "They threw the wet clothes beside the stove."]}
+{"id": "ct:2cae4068-2c0cc0b4", "verdict": "ok", "en": ["It is common at this time of year when the light comes back.", "It is common in this season when the light returns."]}
+{"id": "r1:8e85a025f-8e85906c4", "verdict": "reject", "reason": "'tiger' is the animal here, not the unit's verb tiga"}
+{"id": "8s:03ca700", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e08c2d4f-4e06fd68c", "verdict": "ok", "en": ["They drive along the coast towards Glengarriff.", "They are driving along the coast towards Glengarriff."]}
+{"id": "8s:7b29ad5", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:46bfa85", "verdict": "ok", "en": ["Now winter is on its way in earnest.", "Now the winter is really on its way."]}
+{"id": "r1:cb497e596-cb4173153", "verdict": "ok", "en": ["Chambers had a map of London on one wall.", "Chambers had a map of London on one of the walls."]}
+{"id": "r1:5026f0647-5026c1a18", "verdict": "ok", "en": ["Mia and Lilly were my two aunts.", "Mia and Lilly were my two paternal aunts."]}
+{"id": "r1:0e9c0c9d9-0e9d74b9f", "verdict": "ok", "en": ["The glass was cool against my forehead."]}
+{"id": "lb:2a6040e3-2a085851", "verdict": "ok", "en": ["Imagine getting to see a living, free wolf!", "Imagine getting to see a live, free wolf!"]}
+{"id": "ct:f0fe271d-f02e84f6", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:1497cf846-149c01fec", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4fe4542ca-4fea6954b", "verdict": "ok", "en": ["Was it he who apologized?", "Was it he who excused himself?", "Was he the one who apologized?"]}
+{"id": "ct:f06bebde-f007c3b5", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:a59426421-a59b995d1", "verdict": "ok", "en": ["Emily saw a group of girls she knew.", "Emily saw a bunch of girls she knew.", "Emily saw a gang of girls she knew."]}
+{"id": "8s:f0e1946", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:0aff5a0", "verdict": "ok", "en": ["There are about a thousand people on the ferry.", "There are approximately a thousand people on the ferry."]}
+{"id": "r1:d2772c7cf-d2703c8e5", "verdict": "ok", "en": ["He smiles a broad smile.", "He is smiling a broad smile.", "He smiles a wide smile."]}
+{"id": "r1:61fe52213-61fac23fe", "verdict": "ok", "en": ["He had been awake for fourteen minutes.", "He had been awake fourteen minutes."]}
+{"id": "8s:4762165", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "ct:2c1d890c-2cc9a1a5", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "lb:32012b5f0-32a66080e", "verdict": "ok", "en": ["The whole restaurant was destroyed.", "The entire restaurant was destroyed."]}
+{"id": "r1:5194d7f8-519d4785", "verdict": "ok", "en": ["I thought she was ridiculous.", "I thought that she was ridiculous."]}
+{"id": "lb:32fdcf53d-32dabd5a3", "verdict": "ok", "en": ["The party shows that the warm season has come.", "The celebration shows that the warm season has arrived."]}
+{"id": "r1:8e89be22b-8e8f2ce37", "verdict": "reject", "reason": "'tiger' is the animal here, not the unit's verb tiga"}
+{"id": "8s:0a74477", "verdict": "ok", "en": ["Several hundred thousand people have sought shelter.", "Several hundred thousand people have sought protection."]}
+{"id": "r1:7e6bde5e8-7e68f94e1", "verdict": "ok", "en": ["Now she was seriously afraid.", "Now she was really scared.", "Now she was afraid for real."]}
+{"id": "lb:32a2e1e0a-32014e3e9", "verdict": "ok", "en": ["One country is called Serbia and the other Montenegro.", "The one country is called Serbia and the other Montenegro."]}
+{"id": "r1:839eef8cd-839aacb07", "verdict": "ok", "en": ["Nine months later the aunt gives birth to a son."]}
+{"id": "ct:2ce92c0a-2c653fef", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:c4d5621d5-c4d9b3705", "verdict": "ok", "en": ["Then she heard him apologize.", "Then she heard him excuse himself."]}
+{"id": "ct:322f240-328409f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:47b7fc7", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:478a7d4", "verdict": "ok", "en": ["The rebels have taken several cities.", "The rebels have taken several towns."]}
+{"id": "8s:ccf3f41", "verdict": "ok", "en": ["The boat was a ferry with many people.", "The boat was a ferry with a lot of people."]}
+{"id": "r1:ebcdf8a7e-ebc169830", "verdict": "ok", "en": ["How long had she been awake?"]}
+{"id": "r1:d393dc3e3-d3977cb45", "verdict": "ok", "en": ["He had no great love for the earth.", "He had no particular love for the earth.", "He had no great love for the soil."]}
+{"id": "lb:32583cfaf-324af3cf9", "verdict": "ok", "en": ["He said that the researchers had shown that the earth's climate is being destroyed.", "He said that the scientists had shown that the earth's climate is being destroyed."]}
+{"id": "r1:e1c5afb34-e1cd119c2", "verdict": "ok", "en": ["Radu followed them along the beach."]}
+{"id": "r1:6723c4e66-672518045", "verdict": "ok", "en": ["I walked along the streets again."]}
+{"id": "r1:a09383875-a091d23cb", "verdict": "ok", "en": ["I run along the Charles River every evening.", "I run along the river Charles every evening."]}
+{"id": "8s:7b1398e", "verdict": "ok", "en": ["Most countries are not democracies."]}
+{"id": "r1:01dbcb797-01d3d0389", "verdict": "ok", "en": ["They walked along the streets."]}
+{"id": "r1:4b7d3d846-4b7f42cac", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:855dc08", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e036aa5f-4e01e1b77", "verdict": "ok", "en": ["Now they are driving along the coast down towards Glengarriff.", "Now they drive along the coast down towards Glengarriff."]}
+{"id": "lb:322df6431-322759289", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:85f0037", "verdict": "reject", "reason": "needs context"}
+{"id": "lb:8a977672c-8ad178a84", "verdict": "reject", "reason": "error: duplicated word"}
+{"id": "r1:fbca9348b-fbce0b58e", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:ac572e43-ac57898c", "verdict": "ok", "en": ["It is spring along the road, it is sunny along the road.", "It is spring along the road, there is sun along the road."]}
+{"id": "8s:cc1ec15", "verdict": "ok", "en": ["The whole city has been destroyed by the fire.", "The whole town has been destroyed by the fire.", "The entire city has been destroyed by the fire."]}
+{"id": "8s:cc347b1", "verdict": "ok", "en": ["Many houses and villages have been destroyed."]}
+{"id": "8s:cc76864", "verdict": "ok", "en": ["Many roads have been destroyed by water."]}
+{"id": "8s:ccf41e7", "verdict": "ok", "en": ["The city was almost completely destroyed by the fire.", "The town was almost completely destroyed by the fire."]}
+{"id": "8s:db9d654", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f31eaaf", "verdict": "ok", "en": ["The emissions make the climate on earth warmer.", "The emissions are making the climate on earth warmer."]}
+{"id": "8s:06b4e49", "verdict": "ok", "en": ["The factories' emissions make the climate on earth warmer.", "The factories' emissions are making the climate on earth warmer."]}
+{"id": "8s:06ddf77", "verdict": "ok", "en": ["We are becoming more and more people on earth.", "There are more and more of us on earth."]}
+{"id": "8s:0a02ee7", "verdict": "ok", "en": ["The journey around the earth has taken five months.", "The trip around the world has taken five months."]}
+{"id": "8s:47f7aeb", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:4c02bba", "verdict": "ok", "en": ["The man was a coach for a group of young people.", "The man was the coach of a group of young people.", "The man was a trainer for a group of young people."]}
+{"id": "8s:4c043c1", "verdict": "ok", "en": ["Rebels are fighting against soldiers from the country's government.", "Rebels fight against soldiers from the country's government."]}
+{"id": "8s:7218c08", "verdict": "ok", "en": ["Large parts of the school were destroyed in the fire."]}
+{"id": "8s:724dfe6", "verdict": "reject", "reason": "specific news event, person or place"}
+{"id": "8s:728a688", "verdict": "ok", "en": ["Roads, bridges and thousands of houses have been destroyed."]}
+{"id": "8s:72aff8c", "verdict": "ok", "en": ["Two of the shops were completely destroyed.", "Two of the stores were completely destroyed."]}
+{"id": "8s:7b3f3ee", "verdict": "ok", "en": ["People want to have free elections and democracy.", "People want free elections and democracy."]}
+{"id": "8s:7bd6494", "verdict": "reject", "reason": "specific organisation; nonstandard spelling EUs"}
+{"id": "8s:88508fb", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:889341a", "verdict": "ok", "en": ["Houses collapsed and roads were destroyed."]}
+{"id": "ct:f0832a94-f0c17a46", "verdict": "ok", "en": ["Stand straight with your hands along your side!", "Stand straight with your hands at your sides!"]}
+{"id": "ct:f03fa788-f0410706", "verdict": "ok", "en": ["A Volvo drives slowly along a large forest.", "A Volvo is driving slowly along a large forest.", "A Volvo drives slowly along a big forest."]}
+{"id": "r1:01d617fa8-01db53c44", "verdict": "ok", "en": ["I do not need to mention any names."]}
+{"id": "ct:a43db9e-a460d37", "verdict": "ok", "en": ["I would first travel around the world for a year.", "I would first go around the world for a year."]}
+{"id": "ct:f02507c9-f0bffb0a", "verdict": "ok", "en": ["The earth is round."]}
+{"id": "r1:0e9d6d119-0e900e939", "verdict": "ok", "en": ["He had not mentioned the matter again.", "He had not mentioned the thing again."]}
+{"id": "ct:f0b0a9c4-f03b43c4", "verdict": "reject", "reason": "coursebook exercise material"}
+{"id": "r1:4b2a927c3-4b2e06d9b", "verdict": "reject", "reason": "dated/formulaic optative (Må ...)"}
+{"id": "r1:4fe48ab41-4fef51470", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:5e38cf47b-5e34c53d4", "verdict": "reject", "reason": "colloquial 'därbak'; needs context"}
+{"id": "r1:5e3cee7d7-5e3bb9788", "verdict": "ok", "en": ["Everyone laughed when she mentioned this.", "Everybody laughed when she mentioned this."]}
+{"id": "r1:706e1931b-706bbe801", "verdict": "ok", "en": ["She put her hand on his forehead.", "She laid her hand on his forehead."]}
+{"id": "r1:7e6cfc842-7e69ae817", "verdict": "ok", "en": ["Katherine seemed to have fallen asleep for real.", "Katherine seemed to have really fallen asleep."]}
+{"id": "r1:8e8a282eb-8e8c70d11", "verdict": "reject", "reason": "fragment"}
+{"id": "r1:acb5ac1f9-acba424d7", "verdict": "ok", "en": ["He kissed his daughter on the forehead."]}
+{"id": "r1:ae80e049e-ae8a62675", "verdict": "reject", "reason": "fragment"}

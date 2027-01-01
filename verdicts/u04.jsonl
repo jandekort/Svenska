@@ -209,3 +209,116 @@
 {"id": "lb:2a82e77b-2ae3cdae", "verdict": "ok", "en": ["Uffe can do that.", "Uffe can do it."]}
 {"id": "lb:2a866339-2af51d74", "verdict": "ok", "en": ["What does it look like?", "How does it look?"]}
 {"id": "8s:7b6b350", "verdict": "ok", "en": ["He promises.", "He is promising."]}
+{"id": "r1:0e9007bc9-0e98b2118", "verdict": "ok", "en": ["She is coming here.", "She comes here."]}
+{"id": "ct:a23ae77-a228700", "verdict": "ok", "en": ["Emil does not fish.", "Emil is not fishing."]}
+{"id": "ct:1a137473-1ae21b94", "verdict": "ok", "en": ["When do we finish?", "When do we stop?", "When do we end?"]}
+{"id": "ct:1a186259-1a12849c", "verdict": "ok", "en": ["Which bus does he take?", "Which bus is he taking?", "What bus does he take?"]}
+{"id": "r1:7c3e20b4-7c342bb3", "verdict": "reject", "reason": "needs context: fronted fragment from a dialogue"}
+{"id": "ct:a2f1fa4-a26ca48", "verdict": "ok", "en": ["Who goes to a restaurant?", "Who is going to a restaurant?"]}
+{"id": "r1:01d422bca-01d2a3121", "verdict": "ok", "en": ["Does he say anything?", "Is he saying anything?", "Does he say something?"]}
+{"id": "r1:4e08eedd9-4e0daf571", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:3533e1a6b-35324e272", "verdict": "reject", "reason": "not to imitate: colloquial word order with bara before the verb"}
+{"id": "r1:4b70d017b-4b714ee71", "verdict": "ok", "en": ["He needs help."]}
+{"id": "r1:d022c3e6-d0204d1a", "verdict": "ok", "en": ["I am getting off.", "I get off."]}
+{"id": "r1:29e436215-29e3e3ed3", "verdict": "ok", "en": ["That is correct.", "It is correct.", "That is right."]}
+{"id": "r1:7c32f3b6-7c3d7303", "verdict": "reject", "reason": "idiom: means 'are you out of your mind', misleading when read literally"}
+{"id": "ct:fa5b8003-fa2cb195", "verdict": "ok", "en": ["Which way do you usually take?", "Which road do you usually take?"]}
+{"id": "r1:8d93c6eb8-8d9de3712", "verdict": "ok", "en": ["I think there is room.", "I think there is space.", "I believe there is room."]}
+{"id": "ct:a2f59e1-a22723f", "verdict": "ok", "en": ["Does he fish?", "Is he fishing?"]}
+{"id": "r1:4e06a28c6-4e04ea028", "verdict": "ok", "en": ["Now we stop.", "We are stopping now.", "Now we finish."]}
+{"id": "lb:8a29184bd-8a455fe97", "verdict": "ok", "en": ["They may need to come to hospital.", "They may need to come to the hospital.", "They might need to come to hospital."]}
+{"id": "r1:49c63b83d-49c2046b2", "verdict": "ok", "en": ["I help no one.", "I am not helping anyone.", "I help nobody."]}
+{"id": "ct:1ae21661-1ac3cb29", "verdict": "reject", "reason": "grammar: imperative"}
+{"id": "ct:1aa2d558-1a5d42fa", "verdict": "ok", "en": ["Are you going to go to a restaurant?", "Are you going to a restaurant?", "Will you go to a restaurant?"]}
+{"id": "r1:077e50778-07790e99b", "verdict": "ok", "en": ["Anna says nothing.", "Anna is saying nothing.", "Anna does not say anything."]}
+{"id": "r1:61ffd6103-61fc8c494", "verdict": "ok", "en": ["He is difficult.", "He is hard."]}
+{"id": "r1:0f9b27306-0f920a13f", "verdict": "ok", "en": ["I do not see.", "I cannot see."]}
+{"id": "r1:4e0f24f06-4e0394d43", "verdict": "ok", "en": ["Anthony is still here.", "Anthony is still there.", "Anthony remains."]}
+{"id": "ct:fac99f13-faa89ccc", "verdict": "ok", "en": ["I wonder which way you usually take.", "I wonder which road you usually take."]}
+{"id": "r1:4e085b523-4e0c2fabb", "verdict": "reject", "reason": "needs context: literary fronted word order"}
+{"id": "8s:f93ea4a", "verdict": "ok", "en": ["They must get help in hospital.", "They have to get help at a hospital.", "They must get help at the hospital."]}
+{"id": "8s:f902ccd", "verdict": "ok", "en": ["It is not a real hospital.", "That is not a real hospital."]}
+{"id": "lb:b1271f061-b189c9df0", "verdict": "ok", "en": ["I think I know where he is headed.", "I think I know where he is going.", "I believe I know where he is headed."]}
+{"id": "r1:4e0684578-4e0b50af6", "verdict": "ok", "en": ["It is true!", "That is true!"]}
+{"id": "ct:a2f3725-a27cf69", "verdict": "ok", "en": ["I like to fish.", "I like fishing."]}
+{"id": "r1:139469904-1394809f5", "verdict": "ok", "en": ["No one says anything.", "Nobody says anything.", "No one is saying anything."]}
+{"id": "ct:1a647581-1aa38b1f", "verdict": "ok", "en": ["I am starting now.", "I start now.", "I begin now."]}
+{"id": "r1:61fc9a2da-61fed5f45", "verdict": "ok", "en": ["Can we continue?", "Can we go on?"]}
+{"id": "ct:9d14cc49-9d074896", "verdict": "reject", "reason": "needs context: unnatural on its own"}
+{"id": "ct:f00777f9-f0d301a7", "verdict": "ok", "en": ["Lasse comes in.", "Lasse is coming in."]}
+{"id": "r1:7078d8b14-70763e5b5", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "r1:4e05fe686-4e058e771", "verdict": "reject", "reason": "needs context: fragment"}
+{"id": "ct:f08c663a-f062d70d", "verdict": "ok", "en": ["They are not allowed to come here.", "They must not come here.", "They may not come here."]}
+{"id": "ct:f0ba9fa8-f0ff45e2", "verdict": "ok", "en": ["Do you like to fish?", "Do you like fishing?"]}
+{"id": "ct:fa181d14-fae0ea28", "verdict": "ok", "en": ["Which bus shall we take?", "Which bus are we going to take?", "Which bus should we take?"]}
+{"id": "r1:ec8823466-ec85eeaaa", "verdict": "ok", "en": ["I do not have room!", "I do not have space!"]}
+{"id": "lb:32814c64a-327c4b155", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "r1:7c33f282-7c32db4e", "verdict": "ok", "en": ["I am alone.", "I am by myself."]}
+{"id": "r1:1498e0949-149ae5e69", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e053455e-4e021ed80", "verdict": "ok", "en": ["He starts to walk.", "He begins to walk.", "He starts walking."]}
+{"id": "ct:a2c471c-a2a041f", "verdict": "ok", "en": ["Do you want to sit?", "Would you like to sit?", "Do you want to sit down?"]}
+{"id": "r1:a0ef87e27-a0e9d1720", "verdict": "ok", "en": ["I am going in.", "I go in.", "I am going inside."]}
+{"id": "r1:7dcc71e3f-7dce53f0c", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:74943b2db-749a5f967", "verdict": "reject", "reason": "needs context: ambiguous between 'right' and 'real'"}
+{"id": "ct:1a3ad4d0-1ac51bd5", "verdict": "reject", "reason": "exercise material: sentence with a gap"}
+{"id": "ct:1af2dd6f-1a598fe2", "verdict": "ok", "en": ["What do you think?", "What do you believe?"]}
+{"id": "r1:4e075c953-4e0bd43e0", "verdict": "ok", "en": ["Can it be true?", "Can that be true?", "Could it be true?"]}
+{"id": "r1:4e00bdf56-4e00ede43", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a2352a1-a29caad", "verdict": "ok", "en": ["When do you finish?", "When do you stop?"]}
+{"id": "ct:fabc0a06-faf2fec2", "verdict": "ok", "en": ["Do you want to go to the cinema?", "Do you want to go to the movies?", "Would you like to go to the cinema?"]}
+{"id": "ct:fa1ef676-fa74c8a3", "verdict": "ok", "en": ["Which car shall we take?", "Which car are we going to take?", "Which car should we take?"]}
+{"id": "8s:0632d1f", "verdict": "ok", "en": ["They say that many people need to drive a car.", "They say that many need to drive a car.", "They say that many people need to drive."]}
+{"id": "r1:8d9032139-8d9ef2f59", "verdict": "reject", "reason": "not to imitate: odd capitalisation, needs context"}
+{"id": "ct:2c64fca7-2cd0df78", "verdict": "ok", "en": ["Is it so difficult?", "Is it so hard?", "Is it that difficult?"]}
+{"id": "ct:fa1ea2f1-fa05b2d9", "verdict": "ok", "en": ["I wonder what you are doing.", "I wonder what you do."]}
+{"id": "ct:a24d7c1-a268a66", "verdict": "ok", "en": ["Do you want to go in?", "Do you want to go inside?", "Would you like to go in?"]}
+{"id": "8s:3e9692d", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "r1:ab8f1baa-ab814c99", "verdict": "ok", "en": ["Is that correct?", "Is it correct?", "Is that right?"]}
+{"id": "ct:296e7c4-29e7f96", "verdict": "reject", "reason": "error: speaker label run into the sentence"}
+{"id": "r1:4e0611ae0-4e03829ae", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:8da7cbee4-8da3be396", "verdict": "ok", "en": ["Is it not true?", "Is that not true?"]}
+{"id": "ct:a2098dd-a295b81", "verdict": "ok", "en": ["Is Jonas allowed to drive a car?", "May Jonas drive a car?", "Is Jonas allowed to drive?"]}
+{"id": "ct:a226be8-a27e568", "verdict": "ok", "en": ["Can she drive a car?", "Can she drive?"]}
+{"id": "lb:106ed7b3-10739b4b", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "ct:a23ab5c-a2b0940", "verdict": "ok", "en": ["Can you drive a car?", "Can you drive?"]}
+{"id": "ct:a2eb9d1-a226bb0", "verdict": "ok", "en": ["They are going to go by bus.", "They are going to take the bus.", "They will go by bus."]}
+{"id": "ct:a2f48c2-a2db9d9", "verdict": "ok", "en": ["Do you need to take a taxi?", "Do you need to go by taxi?"]}
+{"id": "r1:a598da7fa-a590b6592", "verdict": "ok", "en": ["I am taking a taxi.", "I take a taxi.", "I will take a taxi."]}
+{"id": "ct:fa28ca63-fad11b5f", "verdict": "ok", "en": ["She takes a taxi.", "She is taking a taxi."]}
+{"id": "ct:a23c032-a226adb", "verdict": "ok", "en": ["Why does he want to get a driving licence?", "Why does he want to get a driver's license?"]}
+{"id": "8s:1652b62", "verdict": "reject", "reason": "specific news person"}
+{"id": "ct:1a776e0d-1a1969b7", "verdict": "ok", "en": ["Anneli and Sture are going to go on holiday.", "Anneli and Sture are going on holiday.", "Anneli and Sture are going to go on vacation."]}
+{"id": "ct:fa872f58-fafe61c1", "verdict": "ok", "en": ["I do not like to go by boat.", "I do not like going by boat.", "I do not like travelling by boat."]}
+{"id": "8s:035e377", "verdict": "ok", "en": ["Now they must go another way.", "Now they have to go another way.", "Now they have to take another road."]}
+{"id": "8s:132ae75", "verdict": "reject", "reason": "specific news item: a film the learner cannot place"}
+{"id": "r1:13926f671-139b946ff", "verdict": "ok", "en": ["We must wait!", "We have to wait!"]}
+{"id": "r1:353d11c60-3533dbbc7", "verdict": "ok", "en": ["He must know.", "He has to know."]}
+{"id": "r1:4b28a0ff0-4b2ab344b", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:1a514420-1ad0fc2a", "verdict": "ok", "en": ["Do you want to wait?", "Would you like to wait?"]}
+{"id": "r1:4b76aef4f-4b7e4ceff", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:2c336941-2c2ad202", "verdict": "ok", "en": ["She sees everything!"]}
+{"id": "ct:9dd27828-9d9d9a5b", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:4e072897a-4e0e09dc3", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:9ddaa552-9d489273", "verdict": "ok", "en": ["What does he say?", "What is he saying?"]}
+{"id": "r1:4e083a12c-4e04acf3a", "verdict": "ok", "en": ["I will see.", "I am going to see.", "I shall see."]}
+{"id": "ct:a20ab78-a233190", "verdict": "ok", "en": ["Are you going to go?", "Are you going to leave?", "Are you leaving?"]}
+{"id": "ct:a228cee-a220173", "verdict": "ok", "en": ["She needs help."]}
+{"id": "ct:a22f549-a258b6d", "verdict": "reject", "reason": "exercise material: about words"}
+{"id": "r1:4e0933bbc-4e04159e3", "verdict": "reject", "reason": "needs context: question without question mark"}
+{"id": "r1:4e0cf5f80-4e0c19c1a", "verdict": "ok", "en": ["It ends here.", "Here it ends.", "This is where it ends."]}
+{"id": "r1:4e0db5661-4e012a432", "verdict": "ok", "en": ["What are you taking?", "What do you take?", "What are you having?"]}
+{"id": "ct:a2428dd-a218fe9", "verdict": "ok", "en": ["When does he finish?", "When does he stop?"]}
+{"id": "ct:a24fec6-a2a6777", "verdict": "ok", "en": ["I say nothing.", "I am saying nothing.", "I am not saying anything."]}
+{"id": "r1:4e0fc4280-4e0acc299", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "ct:a261a29-a2e9c82", "verdict": "ok", "en": ["Can you come?"]}
+{"id": "r1:4fe90a7b6-4fef4bab6", "verdict": "reject", "reason": "needs context: unclear 'det', idiomatic gå"}
+{"id": "ct:a26250e-a2b889b", "verdict": "ok", "en": ["Can you wait?"]}
+{"id": "r1:5d96edc2b-5d94115b9", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "ct:a28037d-a2a7efa", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:5d9969f74-5d979bd5c", "verdict": "ok", "en": ["We get help.", "We are getting help.", "We receive help."]}
+{"id": "ct:a2b271f-a2c425e", "verdict": "ok", "en": ["Do you want to come?", "Would you like to come?"]}
+{"id": "r1:5e3428dc4-5e321c467", "verdict": "reject", "reason": "needs context"}
+{"id": "ct:a2d4cba-a276b7c", "verdict": "ok", "en": ["I must go.", "I have to go.", "I have to leave."]}
+{"id": "r1:5e3512210-5e3b5f363", "verdict": "ok", "en": ["I see nothing.", "I do not see anything.", "I cannot see anything."]}
+{"id": "ct:a2eb03d-a242bf7", "verdict": "ok", "en": ["Is Linda allowed to fly?", "May Linda fly?"]}
+{"id": "r1:5e36642fe-5e37840bd", "verdict": "ok", "en": ["What does Matilda think?", "What does Matilda believe?"]}
