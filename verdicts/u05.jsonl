@@ -316,3 +316,33 @@
 {"id": "r1:0779f12e0-077a7eda3", "verdict": "ok", "en": ["What is that supposed to mean?", "What is it supposed to mean?"]}
 {"id": "ct:f004e0a3-f05c1055", "verdict": "ok", "en": ["Do you have it too?", "Do you have that too?"]}
 {"id": "r1:1399aa643-139205193", "verdict": "ok", "en": ["Yes, I see it.", "Yes, I see that.", "Yes, I can see it."]}
+{"id": "ct:f08ef8fb-f0bb664a", "verdict": "ok", "en": ["What should one believe?", "What is one supposed to believe?", "What should you believe?"]}
+{"id": "r1:4b7fc9a88-4b7a70354", "verdict": "ok", "en": ["Are you going out too?", "Are you going out as well?", "Are you also going out?"]}
+{"id": "ct:f0ac17c4-f0e411d0", "verdict": "ok", "en": ["I am going to stop smoking.", "I will stop smoking.", "I am going to quit smoking."]}
+{"id": "8s:7ead561", "verdict": "reject", "reason": "needs context: more of what"}
+{"id": "r1:4e052d446-4e0a0daa6", "verdict": "ok", "en": ["What should one do?", "What is one supposed to do?", "What should you do?"]}
+{"id": "ct:fa11bf18-fa29e21b", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "r1:4fe203b09-4fe15e492", "verdict": "ok", "en": ["What should one say?", "What is one supposed to say?", "What should you say?"]}
+{"id": "ct:fa87b814-faf994a8", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "lb:b1c872c2a-b18f5cb53", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "ct:5163b70f-51e5de0a", "verdict": "reject", "reason": "error: stray letter from exercise numbering"}
+{"id": "r1:6945546e7-694d4ecfe", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "ct:a2bda9c-a275891", "verdict": "ok", "en": ["When are you going to get up?", "When will you get up?"]}
+{"id": "8s:7e65485", "verdict": "ok", "en": ["First, England will play Iran.", "First, England is going to play Iran.", "First, England will meet Iran."]}
+{"id": "r1:8d9883efa-8d9ee217a", "verdict": "reject", "reason": "dated language: skall"}
+{"id": "r1:a0966f2ac-a093bd492", "verdict": "reject", "reason": "fragment"}
+{"id": "8s:cc82529", "verdict": "ok", "en": ["Sweden is also going to take part.", "Sweden will also take part.", "Sweden will take part too."]}
+{"id": "ct:1a118bab-1a37f644", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:a596128de-a5948065d", "verdict": "ok", "en": ["I am going to stop promising.", "I will stop promising."]}
+{"id": "lb:b12a50636-b1f10c629", "verdict": "ok", "en": ["What is that supposed to be good for?", "What is it supposed to be good for?"]}
+{"id": "8s:0349270", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:2ad202ad-2ad5a914", "verdict": "ok", "en": ["You will see that it will be fine now.", "You will see that it will be good now."]}
+{"id": "8s:85554a5", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "lb:8aa95d1bb-8a70b7da3", "verdict": "reject", "reason": "specific event a learner cannot place; needs context"}
+{"id": "r1:2dfc0bb94-2dfe9aec2", "verdict": "ok", "en": ["We will try that.", "We are going to try that.", "We will try with that."]}
+{"id": "lb:b195458f4-b12dafbe1", "verdict": "reject", "reason": "needs context: unclear det"}
+{"id": "lb:b1ce2885f-b11467d44", "verdict": "ok", "en": ["It will be hard, but I will try not to.", "It will be difficult, but I will try to refrain."]}
+{"id": "r1:4e04e0deb-4e0bcce5e", "verdict": "reject", "reason": "colloquial elliptical fragment; needs context"}
+{"id": "8s:0a9a5d8", "verdict": "ok", "en": ["If that happens, they will get help.", "If it happens, they will get help."]}
+{"id": "r1:56c2409f1-56c2812d9", "verdict": "ok", "en": ["How will it be now?", "How is it going to be now?", "What is going to happen now?"]}
+{"id": "8s:7ec1fb0", "verdict": "reject", "reason": "colloquial spelling: sånt"}

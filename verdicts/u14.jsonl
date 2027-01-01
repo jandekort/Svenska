@@ -347,3 +347,6 @@
 {"id": "r1:7074e0321-70790b7bb", "verdict": "reject", "reason": "context: unknown person"}
 {"id": "ct:fa8529f0-fa77267c", "verdict": "ok", "en": ["They are several hundred years old."]}
 {"id": "r1:7e4cb1042-7e4b39883", "verdict": "reject", "reason": "error: misspelled name (Getrud)"}
+{"id": "8s:4c15b8f", "verdict": "ok", "en": ["Lots of people are without jobs.", "Lots of people are without a job.", "Many people are without jobs."]}
+{"id": "8s:c4a9a22", "verdict": "ok", "en": ["Lots of people are without work.", "Many people are without work."]}
+{"id": "lb:325f7bf5e-325f5f026", "verdict": "ok", "en": ["The teams have four matches left to play.", "The teams have four games left to play."]}

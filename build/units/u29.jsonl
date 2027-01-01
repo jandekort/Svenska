@@ -27,6 +27,7 @@
 {"id": "r1:56cba141d-56c647bf4", "unit": 29, "sv": "Det är en vacker dikt.", "en": ["It is a beautiful poem.", "That is a beautiful poem."], "source": "Bonnier novels", "targets": ["dikt/nn"]}
 {"id": "lb:2aeaf179-2ac02a00", "unit": 29, "sv": "Inez vänder upp ansiktet mot himlen.", "en": ["Inez turns her face up toward the sky.", "Inez turns her face up towards the sky.", "Inez turns her face up to the sky."], "source": "LäSBarT", "targets": ["ansikte/nn", "vända/vb"]}
 {"id": "lb:1505030e-1575869a", "unit": 29, "sv": "Vi såg nyfiket på varandra en stund.", "en": ["We looked curiously at each other for a while.", "We looked at each other curiously for a while."], "source": "LäSBarT", "targets": ["nyfiken/av"]}
+{"id": "ct:515242ec-51cc69e2", "unit": 29, "sv": "Ingenting har vi sparat.", "en": ["We have saved nothing.", "We have not saved anything."], "source": "COCTAILL", "targets": ["spara/vb"]}
 {"id": "lb:2aa3e8e8-2af99839", "unit": 29, "sv": "Nästa dag ser han Stina på skolgården.", "en": ["The next day he sees Stina in the schoolyard."], "source": "LäSBarT", "targets": ["skolgård/nn"]}
 {"id": "ct:f0e687ac-f05c2f5b", "unit": 29, "sv": "Han sitter och skriver varje dag mellan nio och tre.", "en": ["He sits and writes every day between nine and three.", "He sits writing every day between nine and three."], "source": "COCTAILL", "targets": ["mellan/x"]}
 {"id": "ct:9d085f23-9db1f35b", "unit": 29, "sv": "Vilken är skillnaden?", "en": ["What is the difference?"], "source": "COCTAILL", "targets": ["skillnad/nn"]}
@@ -47,6 +48,7 @@
 {"id": "lb:10191afa-103a116f", "unit": 29, "sv": "Är det inte dags att vända hem?", "en": ["Is it not time to turn back home?", "Is it not time to head back home?"], "source": "LäSBarT", "targets": ["vända/vb"]}
 {"id": "r1:28939c305-2896ff9c5", "unit": 29, "sv": "Ja, jag var nyfiken.", "en": ["Yes, I was curious."], "source": "Bonnier novels", "targets": ["nyfiken/av"]}
 {"id": "8s:06639e7", "unit": 29, "sv": "På onsdagen förlorade de.", "en": ["On Wednesday they lost.", "They lost on Wednesday."], "source": "8 Sidor", "targets": ["förlora/vb"]}
+{"id": "ct:a21b613-a2f8db9", "unit": 29, "sv": "Varför vill han spara pengar?", "en": ["Why does he want to save money?"], "source": "COCTAILL", "targets": ["spara/vb"]}
 {"id": "ct:4c6a4d07-4c19c7e0", "unit": 29, "sv": "Hon går över skolgården.", "en": ["She walks across the schoolyard.", "She is walking across the schoolyard.", "She walks across the school playground."], "source": "COCTAILL", "targets": ["skolgård/nn"]}
 {"id": "ct:9d8d5227-9d67ff24", "unit": 29, "sv": "Vilken var skillnaden?", "en": ["What was the difference?"], "source": "COCTAILL", "targets": ["skillnad/nn"]}
 {"id": "lb:10b60d1d-108978de", "unit": 29, "sv": "De blev kompisar direkt.", "en": ["They became friends right away.", "They became friends immediately."], "source": "LäSBarT", "targets": ["direkt/av"]}
@@ -66,12 +68,14 @@
 {"id": "8s:7ba005e", "unit": 29, "sv": "Jag var nyligen ute på en promenad en kväll.", "en": ["I was recently out for a walk one evening.", "I was out for a walk one evening recently.", "I was recently out on a walk one evening."], "source": "8 Sidor", "targets": ["nyligen/x", "promenad/nn"]}
 {"id": "r1:22c908230-22cf368b8", "unit": 29, "sv": "Hans ansikte var allvarligt.", "en": ["His face was serious."], "source": "Bonnier novels", "targets": ["ansikte/nn"]}
 {"id": "8s:06d31c4", "unit": 29, "sv": "Anna-Carin Ahlquist förlorade matchen.", "en": ["Anna-Carin Ahlquist lost the match.", "Anna-Carin Ahlquist lost the game."], "source": "8 Sidor", "targets": ["förlora/vb"]}
+{"id": "ct:a2df5b9-a2f5f7e", "unit": 29, "sv": "Han behöver börja spara pengar.", "en": ["He needs to start saving money.", "He needs to begin saving money.", "He needs to start to save money."], "source": "COCTAILL", "targets": ["spara/vb"]}
 {"id": "r1:7e6246149-7e6bdf51f", "unit": 29, "sv": "Jag var inte rättvis.", "en": ["I was not fair.", "I was not being fair."], "source": "Bonnier novels", "targets": ["rättvis/av"]}
 {"id": "lb:8a9094c46-8a4d0c794", "unit": 29, "sv": "Det är som en dagbok.", "en": ["It is like a diary."], "source": "LäSBarT", "targets": ["dagbok/nn"]}
 {"id": "ct:f0d9de8c-f0fbb59b", "unit": 29, "sv": "Varje vinter åker jag till Jämtland och åker skidor.", "en": ["Every winter I go to Jämtland and ski.", "Every winter I go to Jämtland and go skiing."], "source": "COCTAILL", "targets": ["skida/nn"]}
 {"id": "lb:b12ddb475-b13056a8d", "unit": 29, "sv": "Det är en hel timme kvar tills Majsan ska komma.", "en": ["There is a whole hour left until Majsan is coming.", "There is a whole hour left until Majsan comes.", "There is a whole hour left until Majsan will come."], "source": "LäSBarT", "targets": ["tills/x"]}
 {"id": "8s:7b2ba7f", "unit": 29, "sv": "Samlar du på något?", "en": ["Do you collect anything?", "Do you collect something?"], "source": "8 Sidor", "targets": ["samla/vb"]}
 {"id": "r1:8e89ba9c8-8e85a9226", "unit": 29, "sv": "Jag är hos dig inom en halvtimme.", "en": ["I will be with you within half an hour.", "I will be at your place within half an hour.", "I am with you within half an hour."], "source": "Bonnier novels", "targets": ["halvtimme/nn"]}
+{"id": "r1:8e89dca89-8e8660786", "unit": 29, "sv": "Thomas är ute och seglar.", "en": ["Thomas is out sailing."], "source": "Bonnier novels", "targets": ["segla/vb"]}
 {"id": "lb:2a6bcaff-2ae0a222", "unit": 29, "sv": "Först då blev dikten hennes egen.", "en": ["Only then did the poem become her own.", "Only then did the poem become hers."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7efdff2", "unit": 29, "sv": "De förlorade flera matcher.", "en": ["They lost several matches.", "They lost several games."], "source": "8 Sidor", "targets": ["förlora/vb"]}
 {"id": "ct:f07457d9-f0f3bb33", "unit": 29, "sv": "Vad var det för ljud?", "en": ["What was that sound?", "What kind of sound was that?", "What sound was that?"], "source": "COCTAILL", "targets": ["ljud/nn"]}
@@ -94,7 +98,3 @@
 {"id": "lb:2a597463-2ae822b7", "unit": 29, "sv": "Mamma är inte så mycket för dikter.", "en": ["Mom is not much for poems.", "Mum is not much for poems.", "Mom is not that into poems."], "source": "LäSBarT", "targets": ["dikt/nn"]}
 {"id": "8s:7bb8436", "unit": 29, "sv": "Sverige förlorade matchen mot Ukraina.", "en": ["Sweden lost the match against Ukraine.", "Sweden lost the game against Ukraine."], "source": "8 Sidor", "targets": ["förlora/vb"]}
 {"id": "lb:2a935d67-2adb687b", "unit": 29, "sv": "Victoria, du kanske också vill skriva dagbok?", "en": ["Victoria, maybe you also want to keep a diary?", "Victoria, perhaps you also want to keep a diary?", "Victoria, maybe you want to keep a diary too?"], "source": "LäSBarT", "targets": ["dagbok/nn"]}
-{"id": "8s:7efad62", "unit": 29, "sv": "Rosengård har förlorat tre matcher.", "en": ["Rosengård has lost three matches.", "Rosengård has lost three games."], "source": "8 Sidor", "targets": ["förlora/vb"]}
-{"id": "8s:8512fb0", "unit": 29, "sv": "Laget har förlorat flera matcher.", "en": ["The team has lost several matches.", "The team has lost several games."], "source": "8 Sidor", "targets": ["förlora/vb"]}
-{"id": "lb:2aef5dd0-2ac8efa0", "unit": 29, "sv": "Det gör hon alltid på sin födelsedag.", "en": ["She always does that on her birthday.", "She always does it on her birthday."], "source": "LäSBarT", "targets": ["födelsedag/nn"]}
-{"id": "lb:32012a6d3-32a2df328", "unit": 29, "sv": "Hon skriver sina dikter på ryska först.", "en": ["She writes her poems in Russian first."], "source": "LäSBarT", "targets": ["dikt/nn"]}

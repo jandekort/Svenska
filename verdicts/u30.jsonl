@@ -343,3 +343,7 @@
 {"id": "lb:10636f5f-1017fb4a", "verdict": "ok", "en": ["It shows.", "It is visible.", "You can see it."]}
 {"id": "8s:f91d739", "verdict": "ok", "en": ["On Wednesday the Riksdag voted on the proposal.", "On Wednesday parliament voted on the proposal."]}
 {"id": "ct:a4f01a7-a40149b", "verdict": "ok", "en": ["Grandma thinks that young people use their money for the wrong things.", "Grandmother thinks that young people use their money for the wrong things.", "Grandma thinks that young people spend their money on the wrong things."]}
+{"id": "8s:db91438", "verdict": "reject", "reason": "needs context: unclear what 'det' counts"}
+{"id": "r1:7c3b6cef-7c3ed3d2", "verdict": "reject", "reason": "grammar: supine of irregular verb (gått), not reached"}
+{"id": "8s:0670df8", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "r1:0e9b9de5e-0e93b91d5", "verdict": "reject", "reason": "colloquial spelling: nån, mej"}

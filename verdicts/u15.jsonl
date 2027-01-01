@@ -326,3 +326,29 @@
 {"id": "r1:a0e5d5890-a0ebe3879", "verdict": "ok", "en": ["People are afraid.", "People are scared."]}
 {"id": "ct:29d5c27-295a633", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
 {"id": "ct:2ca8f724-2c17c607", "verdict": "ok", "en": ["Now I read a lot.", "Now I am reading a lot."]}
+{"id": "8s:f3466c9", "verdict": "reject", "reason": "needs context: 'två andra' refers to unseen people"}
+{"id": "ct:fa8b816f-fa992945", "verdict": "ok", "en": ["They have three little boys.", "They have three small boys."]}
+{"id": "8s:7b05015", "verdict": "ok", "en": ["Now they have three boys."]}
+{"id": "8s:03c6d25", "verdict": "ok", "en": ["She is the mother of three children.", "She is a mother of three children."]}
+{"id": "8s:dbb50ee", "verdict": "reject", "reason": "needs context: unknown list, specific news item"}
+{"id": "ct:a21946e-a20ba30", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:4e0c2b07d-4e05178ed", "verdict": "ok", "en": ["Five years is enough.", "Five years are enough."]}
+{"id": "ct:f0e9ec0e-f0509ebc", "verdict": "ok", "en": ["It is half past four.", "It is four thirty."]}
+{"id": "8s:039d507", "verdict": "ok", "en": ["She is the mother of six children.", "She is a mother of six children."]}
+{"id": "8s:7e0d688", "verdict": "reject", "reason": "unsuitable: sexual content"}
+{"id": "8s:c4b38df", "verdict": "reject", "reason": "unsuitable: sexual content"}
+{"id": "8s:c4f778e", "verdict": "reject", "reason": "unsuitable: sexual content"}
+{"id": "ct:1a8468c4-1a046366", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:fab7dc0a-fac31b87", "verdict": "ok", "en": ["The food will be ready at half past six, I think.", "The food should be ready at half past six, I think.", "The food will be ready at six thirty, I think."]}
+{"id": "ct:a261946-a21e51c", "verdict": "ok", "en": ["A week has seven days."]}
+{"id": "ct:f02aa78a-f06d9d8f", "verdict": "ok", "en": ["It is seven o'clock in the morning.", "It is seven in the morning.", "The time is seven in the morning."]}
+{"id": "r1:139d37f1c-13919a717", "verdict": "reject", "reason": "fragment: subordinate clause without a main clause"}
+{"id": "8s:7be2319", "verdict": "ok", "en": ["There are over eight thousand names on the list.", "There are more than eight thousand names on the list."]}
+{"id": "8s:c429b50", "verdict": "ok", "en": ["I go to work at eight o'clock in the morning.", "I go to work at eight in the morning.", "I walk to work at eight o'clock in the morning."]}
+{"id": "ct:a2b87f1-a2334c5", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "r1:bb99cb3ae-bb9bd09d5", "verdict": "ok", "en": ["It is nine o'clock!", "The time is nine!"]}
+{"id": "8s:85d1b44", "verdict": "ok", "en": ["Over nine thousand children have a parent who lacks a home.", "More than nine thousand children have a parent who lacks a home.", "Over nine thousand children have a parent who has no home."]}
+{"id": "8s:7205b84", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:4c8f488", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:7bb132a", "verdict": "ok", "en": ["There can be over ten thousand new jobs.", "There may be over ten thousand new jobs.", "There can be more than ten thousand new jobs."]}
+{"id": "8s:96ecb76", "verdict": "ok", "en": ["Japan will help Ukraine with money for ten years.", "Japan is going to help Ukraine with money for ten years."]}

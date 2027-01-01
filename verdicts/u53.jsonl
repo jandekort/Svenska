@@ -340,3 +340,34 @@
 {"id": "r1:cb4e43c02-cb49fd283", "verdict": "ok", "en": ["What Hudson intended to do was illegal.", "What Hudson was planning to do was illegal."]}
 {"id": "r1:8e80b6f3f-8e8864a1d", "verdict": "ok", "en": ["I can stretch the strawberries with ice cream.", "I can eke out the strawberries with ice cream."]}
 {"id": "lb:109e6dd8-1058eb2d", "verdict": "ok", "en": ["We increase the speed.", "We are increasing the speed.", "We speed up."]}
+{"id": "8s:0a91539", "verdict": "ok", "en": ["Armand Duplantis is both American and Swedish.", "Armand Duplantis is both an American and a Swede."]}
+{"id": "8s:7b8006a", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "8s:f944fbb", "verdict": "ok", "en": ["There has long been conflict about the Swedish school.", "There has been conflict about the Swedish school for a long time.", "There has long been trouble about the Swedish school."]}
+{"id": "ct:9d3bbe01-9dc7b01f", "verdict": "ok", "en": ["Is the Swedish language not enough any longer?", "Is the Swedish language no longer enough?", "Is the Swedish language not enough anymore?"]}
+{"id": "ct:d00f66a-d0df1cb", "verdict": "ok", "en": ["The Swedish car is from Gothenburg.", "The Swedish car is from Göteborg."]}
+{"id": "ct:a28e17d-a25497a", "verdict": "ok", "en": ["How long has he studied English?", "How long has he been studying English?"]}
+{"id": "ct:a2ad657-a2456c9", "verdict": "ok", "en": ["Ahmed only knows a little English.", "Ahmed knows only a little English.", "Ahmed only speaks a little English."]}
+{"id": "r1:8e84e4650-8e8e18b70", "verdict": "ok", "en": ["There is a lady, an English lady who is called Bradley.", "There is a lady, an English lady called Bradley.", "There is a lady, an English lady whose name is Bradley."]}
+{"id": "ct:d02f075-d07f4a1", "verdict": "ok", "en": ["I speak Swedish and English."]}
+{"id": "8s:f316b7f", "verdict": "ok", "en": ["Many Swedes speak very good English.", "Many Swedes speak English very well."]}
+{"id": "8s:13ea2a9", "verdict": "ok", "en": ["The leader of the Church of England has many important jobs.", "The leaders of the Church of England have many important jobs.", "The Church of England's leader has many important jobs."]}
+{"id": "8s:7b13b6c", "verdict": "ok", "en": ["They travelled on a German boat.", "They went on a German boat.", "They went with a German boat."]}
+{"id": "r1:83933a232-83913ae3b", "verdict": "ok", "en": ["The German couple stared at me the whole time.", "The German couple stared at me all the time.", "The German couple was staring at me the whole time."]}
+{"id": "8s:7b33434", "verdict": "ok", "en": ["Sweden's law does not apply to German boats.", "Swedish law does not apply to German boats."]}
+{"id": "8s:725b609", "verdict": "ok", "en": ["A big German bank has run out of money.", "A large German bank has run out of money.", "A big German bank is out of money."]}
+{"id": "8s:cc8b525", "verdict": "ok", "en": ["It was the German company that built the boat.", "It was the German company which built the boat."]}
+{"id": "8s:0a0eccb", "verdict": "reject", "reason": "specific news event and person a learner cannot place"}
+{"id": "lb:3244c4928-32bf009f8", "verdict": "reject", "reason": "needs context (which prisoners); grim content"}
+{"id": "ct:9df2840c-9d957da3", "verdict": "ok", "en": ["How I worked on those French letters!", "How I worked with those French letters!"]}
+{"id": "8s:db09d81", "verdict": "ok", "en": ["The French city of Poitiers is going to close its airport.", "The French city of Poitiers will close its airport.", "The French town of Poitiers is going to close its airport."]}
+{"id": "8s:477efc7", "verdict": "ok", "en": ["The EU does not like the French policy.", "The EU does not like French policy.", "The EU does not like French politics."]}
+{"id": "8s:85ed02f", "verdict": "ok", "en": ["French police officers have caught the man.", "French police have caught the man.", "French police officers have arrested the man."]}
+{"id": "r1:6721a457c-6724a2f2a", "verdict": "ok", "en": ["I saw her stand in front of the French windows.", "I saw her standing in front of the French windows."]}
+{"id": "8s:47ef1f5", "verdict": "ok", "en": ["The protests against the French government just grow.", "The protests against the French government just keep growing.", "The protests against the French government are just growing."]}
+{"id": "8s:7ea51ec", "verdict": "reject", "reason": "specific news event; headline-like fragment needing context"}
+{"id": "ct:2cdf1251-2cdca73e", "verdict": "ok", "en": ["I am very good at languages."]}
+{"id": "ct:9d0a15a0-9dd3ad3f", "verdict": "reject", "reason": "question about a text the learner cannot see"}
+{"id": "ct:9dc47b1b-9d620ea4", "verdict": "ok", "en": ["Some languages go better, others worse.", "Certain languages go better, others worse."]}
+{"id": "ct:2c75fcfd-2c554961", "verdict": "reject", "reason": "coursebook instruction to the learner"}
+{"id": "8s:a4409a6", "verdict": "reject", "reason": "specific news event; needs context (which countries)"}
+{"id": "8s:cc95391", "verdict": "ok", "en": ["Last year he fled from the country.", "Last year he fled the country."]}

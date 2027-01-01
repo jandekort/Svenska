@@ -361,3 +361,25 @@
 {"id": "r1:7496b319b-7497fb463", "verdict": "ok", "en": ["They got company.", "They were joined by others."]}
 {"id": "8s:13a5515", "verdict": "reject", "reason": "specific news event, person or organisation / political"}
 {"id": "r1:d2762b2e2-d2715a7a9", "verdict": "reject", "reason": "colloquial spelling: Dom"}
+{"id": "lb:2aea76ca-2af7fa2d", "verdict": "reject", "reason": "needs context: idiomatic remark with unclear 'det'"}
+{"id": "lb:325c9cc9f-3207e271f", "verdict": "reject", "reason": "needs context: unclear who 'ännu fler' are"}
+{"id": "8s:3e64f3d", "verdict": "ok", "en": ["He often says mean things and gets many enemies.", "He often says mean things and makes many enemies.", "He often says nasty things and makes a lot of enemies."]}
+{"id": "8s:f386eee", "verdict": "reject", "reason": "unsuitable content: political, violence"}
+{"id": "8s:db18294", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:1a458e2b-1aeb4c41", "verdict": "ok", "en": ["I often eat with friends at home.", "I often eat at home with friends."]}
+{"id": "8s:4692aa3", "verdict": "reject", "reason": "specific news topic: political"}
+{"id": "r1:149119a1e-1496524d7", "verdict": "ok", "en": ["I have always liked good-looking cars.", "I have always liked nice cars."]}
+{"id": "ct:a266bf6-a25660e", "verdict": "reject", "reason": "not Swedish to imitate: 'brukar alltid' is redundant, coursebook exercise material"}
+{"id": "ct:d06c401-d02af5c", "verdict": "ok", "en": ["I always get so hungry at sea.", "I always get so hungry on the lake.", "I always become so hungry at sea."]}
+{"id": "r1:0774c69d1-077fa8b52", "verdict": "reject", "reason": "fragment without subject, needs context"}
+{"id": "r1:749376c6f-7492d9cea", "verdict": "ok", "en": ["I never saw any solutions."]}
+{"id": "r1:dd0f1f822-dd0092e59", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:ccf786b", "verdict": "ok", "en": ["The team never got any good play going.", "The team never got a good game going."]}
+{"id": "lb:b10e97fa8-b15acf163", "verdict": "ok", "en": ["I have never been in the countryside.", "I have never been to the countryside.", "I have never been in the country."]}
+{"id": "r1:749ce3269-749347288", "verdict": "ok", "en": ["He has never had a girlfriend.", "He has never had any girlfriend."]}
+{"id": "r1:0e9bb50b3-0e9c71ec3", "verdict": "ok", "en": ["Sometimes he borrowed his friends' cars.", "He sometimes borrowed his friends' cars."]}
+{"id": "ct:2c4328eb-2c557cf4", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:a59050c25-a59f8e9f2", "verdict": "reject", "reason": "needs context: colloquial remark with 'ju', doubtful to imitate"}
+{"id": "ct:1afae77e-1ab07466", "verdict": "ok", "en": ["Sometimes I go to the library and read newspapers.", "I sometimes go to the library and read newspapers."]}
+{"id": "r1:7dc84a5ce-7dccfca92", "verdict": "reject", "reason": "colloquial spelling: såna; needs context"}
+{"id": "ct:9d384e78-9dd86da1", "verdict": "reject", "reason": "exercise material: instruction about alternatives"}

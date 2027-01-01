@@ -335,3 +335,4 @@
 {"id": "8s:dbe1e69", "verdict": "reject", "reason": "needs context"}
 {"id": "ct:2c51597a-2c5f866c", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
 {"id": "r1:c4dedcd69-c4d9c8ec2", "verdict": "ok", "en": ["Konrad used to buy a bottle for her now and then.", "Konrad used to buy her a bottle now and then.", "Konrad used to buy a bottle for her from time to time."]}
+{"id": "r1:22c0d8c7d-22cc2a54b", "verdict": "reject", "reason": "needs context: counterfactual pluperfect (would have been), unclear who they are"}

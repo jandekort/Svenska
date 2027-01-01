@@ -336,3 +336,37 @@
 {"id": "ct:f052d247-f0ee06a2", "verdict": "ok", "en": ["Does he not drink coffee?", "Is he not drinking coffee?"]}
 {"id": "r1:c4df32d7e-c4d0dd97b", "verdict": "ok", "en": ["Here is some coffee for you.", "Here you get coffee."]}
 {"id": "r1:01d5f7439-01df2835e", "verdict": "ok", "en": ["It does not matter.", "It makes no difference.", "It is all the same."]}
+{"id": "8s:03d58dc", "verdict": "reject", "reason": "needs context: which storm, same places as what"}
+{"id": "8s:4c5783e", "verdict": "ok", "en": ["The country will need a lot of help after the storm.", "The country is going to need a lot of help after the storm."]}
+{"id": "r1:8e83cd2c6-8e8b38a4c", "verdict": "ok", "en": ["All is well, I hope?", "Everything is well, I hope?"]}
+{"id": "8s:f076363", "verdict": "ok", "en": ["More storms may come in over the country.", "More storms can come in over the country."]}
+{"id": "8s:0ab5ace", "verdict": "ok", "en": ["We hope that they will come to the museum.", "We hope they will come to the museum."]}
+{"id": "8s:7bda898", "verdict": "ok", "en": ["A big storm is on its way over the country of India.", "A large storm is on its way over the country of India."]}
+{"id": "r1:a0e47ad02-a0e0e28bf", "verdict": "ok", "en": ["What will the result be?", "What is the result going to be?"]}
+{"id": "r1:5d9042e1c-5d9aa72c6", "verdict": "ok", "en": ["There is coffee here.", "Here is coffee."]}
+{"id": "r1:de01ab5cc-de0ef9593", "verdict": "reject", "reason": "needs context: odd without the surrounding story"}
+{"id": "8s:1324860", "verdict": "ok", "en": ["Filip hopes that the trip will make Lars happy.", "Filip hopes the journey will make Lars happy."]}
+{"id": "8s:cc5a20f", "verdict": "ok", "en": ["Families and friends meet and eat good food together.", "Families and friends get together and eat good food together."]}
+{"id": "ct:3265cb0-3224deb", "verdict": "reject", "reason": "fragment: answer to an unseen question"}
+{"id": "8s:96cb10b", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "ct:2c60172e-2c5a9591", "verdict": "ok", "en": ["We usually meet, all three of us, and do things together.", "All three of us usually meet and do things together."]}
+{"id": "r1:dd0b9ae75-dd045292a", "verdict": "ok", "en": ["Why are we going to meet?", "Why should we meet?"]}
+{"id": "ct:2c2fcd76-2ccf78a5", "verdict": "ok", "en": ["I do not really remember.", "I do not quite remember."]}
+{"id": "r1:29e1d6df9-29e2015a7", "verdict": "ok", "en": ["You remember that, don't you?", "Surely you remember that?"]}
+{"id": "r1:29eca2209-29e074c71", "verdict": "ok", "en": ["You do not remember that?", "Do you not remember that?"]}
+{"id": "r1:672839364-672386d26", "verdict": "reject", "reason": "needs context: unclear fragment addressed to a character"}
+{"id": "r1:6e5677ae3-6e5895c97", "verdict": "ok", "en": ["Do you not remember her?"]}
+{"id": "r1:707125fae-7075b3887", "verdict": "ok", "en": ["Do you remember this one?", "Do you remember this?"]}
+{"id": "8s:c4257cd", "verdict": "ok", "en": ["Many people are still missing after the storm."]}
+{"id": "8s:47af3ab", "verdict": "ok", "en": ["Among those who are missing are also three Swedes.", "Among the missing are also three Swedes."]}
+{"id": "lb:8a1f6a473-8a030f9b2", "verdict": "ok", "en": ["If it is needed, one should go to hospital.", "If it is needed, you should go to the hospital.", "If necessary, you should go to hospital."]}
+{"id": "r1:56c32e9f1-56cc6c7f4", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "lb:2a453ded-2adf8cca", "verdict": "ok", "en": ["It is not needed.", "That is not necessary.", "It is not necessary."]}
+{"id": "ct:2c73c3ed-2c0e8cd6", "verdict": "ok", "en": ["He does not think that it is needed.", "He does not think it is necessary."]}
+{"id": "8s:4c4f251", "verdict": "ok", "en": ["Among other things, many new schools, teachers and nurses are needed."]}
+{"id": "8s:85c24cd", "verdict": "reject", "reason": "needs context: unclear 'the book' and 'that'"}
+{"id": "8s:f3a421d", "verdict": "ok", "en": ["They now hope that more countries do as Sweden does.", "They now hope that more countries do like Sweden."]}
+{"id": "8s:72decdc", "verdict": "reject", "reason": "specific news event tied to a date"}
+{"id": "8s:7e1ccd1", "verdict": "reject", "reason": "needs context: unclear 'the same thing'"}
+{"id": "8s:8893a38", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:d274e4a91-d27c7bba8", "verdict": "ok", "en": ["It is a long story.", "That is a long story."]}

@@ -332,3 +332,15 @@
 {"id": "r1:2dfd13c1b-2df26e7e1", "verdict": "reject", "reason": "needs context: unclear 'den'"}
 {"id": "8s:0a2b1ea", "verdict": "ok", "en": ["On Thursday the trial was finished.", "On Thursday the trial was over."]}
 {"id": "ct:2987b2f-297ff51", "verdict": "ok", "en": ["They continue to talk for a good while.", "They continue talking for a good while."]}
+{"id": "ct:1a70868b-1ad8ce84", "verdict": "ok", "en": ["Dear Annika, what should I do?", "Dear Annika, what shall I do?", "Dear Annika, what am I going to do?"]}
+{"id": "8s:c4fc060", "verdict": "ok", "en": ["It was a fun match.", "It was a fun game."]}
+{"id": "lb:2af0680f-2afc2020", "verdict": "ok", "en": ["Have I fallen in love?"]}
+{"id": "8s:85ad197", "verdict": "ok", "en": ["The film is exciting and beautiful.", "The movie is exciting and beautiful."]}
+{"id": "8s:0acf41e", "verdict": "reject", "reason": "needs context: 'ännu fler' compares with something unseen"}
+{"id": "8s:8504c14", "verdict": "ok", "en": ["It was early in the evening."]}
+{"id": "8s:0ab570e", "verdict": "reject", "reason": "needs context: unclear 'det'; grammar: passive"}
+{"id": "8s:13a3a83", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:2a67b874-2aeaf52f", "verdict": "ok", "en": ["It is over, you see.", "It is over, you understand."]}
+{"id": "8s:47e73b3", "verdict": "ok", "en": ["It can take several months.", "It may take several months."]}
+{"id": "8s:47f794b", "verdict": "ok", "en": ["The work can take several months.", "The work may take several months."]}
+{"id": "8s:4c31174", "verdict": "ok", "en": ["It can take six months.", "It may take six months."]}

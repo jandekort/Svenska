@@ -352,3 +352,7 @@
 {"id": "8s:cc843c7", "verdict": "ok", "en": ["All soldiers are to leave the city.", "All soldiers must leave the city.", "All soldiers are to leave the town."]}
 {"id": "8s:db3a038", "verdict": "ok", "en": ["They also want to lower the taxes.", "They also want to lower taxes.", "They want to lower the taxes too."]}
 {"id": "r1:149fa5b5a-149d1605d", "verdict": "ok", "en": ["I can give you the address of the hospital.", "I can give you the address to the hospital."]}
+{"id": "8s:16a0cae", "verdict": "ok", "en": ["The Centre Party wants more police officers.", "The Centre Party wants to have more police officers.", "The Center Party wants more police officers."]}
+{"id": "8s:16ad40d", "verdict": "ok", "en": ["The Centre Party also wants to lower the tax for pensioners.", "The Centre Party also wants to lower taxes for pensioners.", "The Center Party also wants to lower the tax for pensioners."]}
+{"id": "8s:c4567d8", "verdict": "reject", "reason": "headline-like fragment: party name run together with a quoted statement"}
+{"id": "8s:cc57456", "verdict": "reject", "reason": "specific news event and person; unclear which meeting"}

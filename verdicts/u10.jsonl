@@ -339,3 +339,31 @@
 {"id": "8s:9634d36", "verdict": "reject", "reason": "needs context: unclear what help is meant"}
 {"id": "8s:be2ffee", "verdict": "ok", "en": ["Already on Wednesday Sweden plays against Croatia.", "Already on Wednesday Sweden is playing against Croatia.", "Already on Wednesday Sweden plays Croatia."]}
 {"id": "8s:db97cb1", "verdict": "ok", "en": ["On Wednesday Sweden plays against Portugal again.", "On Wednesday Sweden is playing against Portugal again.", "On Wednesday Sweden plays Portugal again."]}
+{"id": "8s:db2ea85", "verdict": "reject", "reason": "needs context: unclear what is counted"}
+{"id": "r1:4b74347d5-4b73eb9e4", "verdict": "ok", "en": ["So he is not coming?", "He is not coming, then?"]}
+{"id": "r1:74987b9bd-749887364", "verdict": "ok", "en": ["So is it over?", "Is it over, then?", "So is it finished?"]}
+{"id": "ct:d0fa8d0-d0a1b0e", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "8s:4c7597c", "verdict": "reject", "reason": "needs context: conclusion from an unseen text"}
+{"id": "r1:4e0130b6f-4e01d1d50", "verdict": "ok", "en": ["She stands and laughs.", "She is standing and laughing.", "She is standing there laughing."]}
+{"id": "ct:f078ab2c-f0ce1a2b", "verdict": "ok", "en": ["I live here, but I come from Värmland.", "I live here, but I am from Värmland."]}
+{"id": "8s:06f2541", "verdict": "ok", "en": ["He comes from Italy, but now lives on Gotland.", "He is from Italy, but now lives on Gotland.", "He comes from Italy but lives on Gotland now."]}
+{"id": "ct:f0b25252-f0d5122a", "verdict": "ok", "en": ["Hanna can do it herself, but I have to help Sanna.", "Hanna can do it herself, but I must help Sanna.", "Hanna can manage by herself, but I have to help Sanna."]}
+{"id": "ct:1af45cea-1a7b7259", "verdict": "reject", "reason": "needs context: unclear 'den' and 'de'"}
+{"id": "r1:9a7c21da9-9a7fa5469", "verdict": "reject", "reason": "question without a question mark; not something to imitate"}
+{"id": "r1:9a7ffa73a-9a7070c9b", "verdict": "ok", "en": ["Are you going to eat or not?", "Do you intend to eat or not?", "Are you planning to eat or not?"]}
+{"id": "r1:ab81279b-ab87a38c", "verdict": "ok", "en": ["He does not want to come and live with Vincent or me.", "He does not want to come and stay with Vincent or me."]}
+{"id": "8s:13a0542", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "ct:d00a04f-d0ead6d", "verdict": "ok", "en": ["Are you from England or Holland?", "Are you from England or the Netherlands?"]}
+{"id": "ct:d08b842-d0bec39", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:a217bd6-a21f59f", "verdict": "ok", "en": ["Sometimes he goes by car with Jonas or Ellen.", "Sometimes he rides in a car with Jonas or Ellen.", "Sometimes he travels by car with Jonas or Ellen."]}
+{"id": "8s:cc5cd13", "verdict": "ok", "en": ["We are too few people here.", "There are too few of us here."]}
+{"id": "8s:dbcff6f", "verdict": "reject", "reason": "needs context: unclear 'folket' and 'så'"}
+{"id": "r1:00ed0a61-00e2e782", "verdict": "ok", "en": ["Why are they laughing like that?", "Why do they laugh like that?"]}
+{"id": "ct:a26414d-a2ecfb4", "verdict": "ok", "en": ["Why do you eat so much?", "Why are you eating so much?"]}
+{"id": "r1:00eb07f9-00e86401", "verdict": "ok", "en": ["How can one laugh for so long?", "How can you laugh for so long?", "How can one laugh so long?"]}
+{"id": "r1:0e9783be4-0e98a1090", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:1393a3415-139660819", "verdict": "reject", "reason": "needs context: unclear 'det' and 'så här'"}
+{"id": "8s:f9aa4cd", "verdict": "reject", "reason": "needs context: unclear which people"}
+{"id": "8s:4c15936", "verdict": "ok", "en": ["There are always a lot of people there.", "There are always many people there."]}
+{"id": "8s:4c40b99", "verdict": "reject", "reason": "needs context: unclear 'hon' and which people"}
+{"id": "8s:969c8ec", "verdict": "ok", "en": ["Ordinary people have a very hard time.", "Ordinary people are having a very hard time.", "Ordinary people have it very hard."]}

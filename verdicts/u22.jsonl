@@ -350,3 +350,5 @@
 {"id": "ct:faa3b0c9-fa30a341", "verdict": "ok", "en": ["Do you have the phone on you?", "Do you have your phone on you?"]}
 {"id": "r1:4fe8dd4f9-4fe7a6728", "verdict": "ok", "en": ["It was getting close to five o'clock.", "The time was approaching five."]}
 {"id": "lb:2a0f1fdb-2a6801ec", "verdict": "ok", "en": ["There was one more thing.", "There was one thing more."]}
+{"id": "8s:1677dd1", "verdict": "reject", "reason": "needs context: unspecified survey, and a specific newspaper a learner cannot place"}
+{"id": "8s:7e7ebaf", "verdict": "reject", "reason": "needs context: specific news event, headline-like bare nouns (Personal, gamla)"}

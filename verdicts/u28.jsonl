@@ -342,3 +342,34 @@
 {"id": "r1:0e9e42545-0e96ef42c", "verdict": "ok", "en": ["Then it will be different.", "After that it will be different."]}
 {"id": "lb:8adb7852a-8a49b862e", "verdict": "ok", "en": ["They think that the future will also be good.", "They believe that the future is also going to be good."]}
 {"id": "8s:85c9a38", "verdict": "ok", "en": ["Many do not believe in the future.", "Many people do not believe in the future."]}
+{"id": "8s:13efd1f", "verdict": "ok", "en": ["Every year a few people become seriously ill.", "Every year a few people get seriously ill.", "Each year a few people become seriously ill."]}
+{"id": "r1:01da8b68a-01df5b211", "verdict": "reject", "reason": "needs context: bare 'Syster' is unclear"}
+{"id": "8s:7b2d505", "verdict": "reject", "reason": "needs context: so few of what"}
+{"id": "r1:672919e6a-6729b1942", "verdict": "ok", "en": ["Everything is as before.", "Everything is like before.", "Everything is as it was before."]}
+{"id": "8s:131f14a", "verdict": "ok", "en": ["Many shops sell books at extra low prices.", "Many stores sell books at extra low prices.", "Many shops are selling books at extra low prices."]}
+{"id": "8s:7e86e11", "verdict": "reject", "reason": "needs context: unclear which sport"}
+{"id": "r1:4e0594629-4e098beee", "verdict": "ok", "en": ["I can get money.", "I can get hold of money."]}
+{"id": "8s:886a6b9", "verdict": "ok", "en": ["It was a tough week.", "It turned out to be a tough week.", "It became a tough week."]}
+{"id": "8s:1328fd7", "verdict": "reject", "reason": "needs context: unclear which series, specific broadcaster"}
+{"id": "8s:72c7e5c", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "r1:4e0530e22-4e086299f", "verdict": "reject", "reason": "colloquial spelling: Dom"}
+{"id": "8s:1680ac6", "verdict": "ok", "en": ["The match was very even and tough.", "The game was very even and tough."]}
+{"id": "8s:cc81d61", "verdict": "ok", "en": ["The match was very tough and even.", "The game was very tough and even."]}
+{"id": "r1:01d615b8a-01ded6f72", "verdict": "ok", "en": ["Now it was very different.", "It was very different now."]}
+{"id": "8s:f34ded1", "verdict": "ok", "en": ["The match was very even and tough.", "The match became very even and tough.", "The game was very even and tough."]}
+{"id": "8s:f93c5ea", "verdict": "ok", "en": ["Many young people do not believe in the future."]}
+{"id": "8s:0ac18de", "verdict": "ok", "en": ["Now many people are off with summer holidays and vacation.", "Now many are off with summer holidays and vacation.", "Now many people are off with summer break and vacation."]}
+{"id": "8s:3edaab3", "verdict": "ok", "en": ["Many children cannot do anything fun during the summer holidays.", "Many children cannot do anything fun in the summer holidays.", "Many children cannot do anything fun during the summer break."]}
+{"id": "8s:85ce419", "verdict": "reject", "reason": "needs context: unclear 'he', ambiguous 'om julen'"}
+{"id": "8s:1345242", "verdict": "ok", "en": ["Many people borrow money to buy things for Christmas.", "Many people borrow money in order to buy things for Christmas."]}
+{"id": "8s:be50fd4", "verdict": "ok", "en": ["It has been many years since the future looked as good.", "It is many years since the future looked as good.", "It has been many years since the future looked this good."]}
+{"id": "r1:c4d124e7c-c4da52906", "verdict": "reject", "reason": "needs context: unclear 'det', particle 'ju' depends on preceding talk"}
+{"id": "r1:14946dff5-14942684f", "verdict": "ok", "en": ["He may have been a little crazy.", "He might have been a little crazy.", "He may have been a bit crazy."]}
+{"id": "8s:c4eb638", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:475de69", "verdict": "ok", "en": ["The government does too little to create more jobs.", "The government is doing too little to create more jobs.", "The government does too little to provide more jobs."]}
+{"id": "8s:72c0443", "verdict": "ok", "en": ["The company sells too few cars and earns too little money.", "The company is selling too few cars and earning too little money.", "The company sells too few cars and makes too little money."]}
+{"id": "ct:a2dae59-a2fa1b7", "verdict": "ok", "en": ["She is a little angry.", "She is a bit angry."]}
+{"id": "ct:d0ed0d2-d007478", "verdict": "ok", "en": ["It got a little late.", "It got a bit late.", "It became a little late."]}
+{"id": "8s:960d078", "verdict": "reject", "reason": "needs context: unclear 'Den'"}
+{"id": "r1:7dce5fe97-7dce9aa25", "verdict": "ok", "en": ["There were very few cars on the road."]}
+{"id": "8s:8803860", "verdict": "reject", "reason": "needs context: unclear which concert"}

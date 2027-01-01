@@ -328,3 +328,10 @@
 {"id": "r1:8d9475a09-8d9acbb91", "verdict": "ok", "en": ["My aunts always laugh.", "My aunts are always laughing.", "My aunts laugh all the time."]}
 {"id": "lb:3271485ce-32cf224aa", "verdict": "reject", "reason": "needs context"}
 {"id": "r1:8d9df8dbd-8d9c8d163", "verdict": "ok", "en": ["I act as if nothing has happened.", "I pretend that nothing has happened."]}
+{"id": "8s:dbf32e6", "verdict": "reject", "reason": "news event, needs context"}
+{"id": "r1:ed6c701ac-ed6bf7746", "verdict": "ok", "en": ["Farquar packed his bag."]}
+{"id": "r1:bb9dcd18a-bb95ab0ec", "verdict": "ok", "en": ["Kati did not count at all.", "Kati was not counted at all."]}
+{"id": "r1:0770e732b-0777c77dd", "verdict": "ok", "en": ["Next Monday I found a note on my car.", "The next Monday I found a note on my car.", "The following Monday I found a note on my car."]}
+{"id": "8s:06e6299", "verdict": "ok", "en": ["It was a crime.", "That was a crime."]}
+{"id": "r1:7dc277fca-7dc2d5269", "verdict": "ok", "en": ["I packed the bag, took a shower and went to bed.", "I packed my bag, took a shower and went to bed."]}
+{"id": "r1:13916e9c4-1397ed372", "verdict": "ok", "en": ["He took out the note.", "He took the note out."]}

@@ -77,24 +77,24 @@
 {"id": "8s:06ff254", "unit": 5, "sv": "Ska du sluta röka?", "en": ["Are you going to stop smoking?", "Are you going to quit smoking?", "Will you stop smoking?"], "source": "8 Sidor", "targets": ["röka/vb", "skola/vb"]}
 {"id": "ct:a23a2f5-a264eb9", "unit": 5, "sv": "Man ska gå här.", "en": ["You should walk here.", "You are supposed to walk here.", "One should walk here."], "source": "COCTAILL", "targets": ["man/x", "skola/vb"]}
 {"id": "r1:0779f12e0-077a7eda3", "unit": 5, "sv": "Vad ska det betyda?", "en": ["What is that supposed to mean?", "What is it supposed to mean?"], "source": "Bonnier novels", "targets": ["betyda/vb", "skola/vb"]}
+{"id": "ct:f08ef8fb-f0bb664a", "unit": 5, "sv": "Vad ska man tro?", "en": ["What should one believe?", "What is one supposed to believe?", "What should you believe?"], "source": "COCTAILL", "targets": ["man/x", "skola/vb"]}
+{"id": "r1:4b7fc9a88-4b7a70354", "unit": 5, "sv": "Ska du ut också?", "en": ["Are you going out too?", "Are you going out as well?", "Are you also going out?"], "source": "Bonnier novels", "targets": ["också/x", "skola/vb"]}
+{"id": "ct:f0ac17c4-f0e411d0", "unit": 5, "sv": "Jag ska sluta röka.", "en": ["I am going to stop smoking.", "I will stop smoking.", "I am going to quit smoking."], "source": "COCTAILL", "targets": ["röka/vb", "skola/vb"]}
+{"id": "r1:4e052d446-4e0a0daa6", "unit": 5, "sv": "Vad ska man göra?", "en": ["What should one do?", "What is one supposed to do?", "What should you do?"], "source": "Bonnier novels", "targets": ["man/x", "skola/vb"]}
+{"id": "r1:4fe203b09-4fe15e492", "unit": 5, "sv": "Vad ska man säga?", "en": ["What should one say?", "What is one supposed to say?", "What should you say?"], "source": "Bonnier novels", "targets": ["man/x", "skola/vb"]}
+{"id": "ct:a2bda9c-a275891", "unit": 5, "sv": "När ska du gå upp?", "en": ["When are you going to get up?", "When will you get up?"], "source": "COCTAILL", "targets": ["skola/vb", "upp/x"]}
+{"id": "8s:7e65485", "unit": 5, "sv": "Först ska England möta Iran.", "en": ["First, England will play Iran.", "First, England is going to play Iran.", "First, England will meet Iran."], "source": "8 Sidor", "targets": ["först/x", "skola/vb"]}
+{"id": "8s:cc82529", "unit": 5, "sv": "Sverige ska också vara med.", "en": ["Sweden is also going to take part.", "Sweden will also take part.", "Sweden will take part too."], "source": "8 Sidor", "targets": ["också/x", "skola/vb"]}
+{"id": "r1:a596128de-a5948065d", "unit": 5, "sv": "Jag ska sluta lova.", "en": ["I am going to stop promising.", "I will stop promising."], "source": "Bonnier novels", "targets": ["lova/vb", "skola/vb"]}
 {"id": "lb:8ae65c5c3-8a8caf215", "unit": 5, "sv": "Vad ska man då sluta med?", "en": ["What should one stop doing, then?", "What should you stop doing, then?"], "source": "LäSBarT", "targets": ["man/x", "skola/vb"]}
+{"id": "lb:b12a50636-b1f10c629", "unit": 5, "sv": "Vad ska det vara bra för?", "en": ["What is that supposed to be good for?", "What is it supposed to be good for?"], "source": "LäSBarT", "targets": ["bra/av", "skola/vb"]}
+{"id": "lb:2ad202ad-2ad5a914", "unit": 5, "sv": "Du ska se att det blir bra nu.", "en": ["You will see that it will be fine now.", "You will see that it will be good now."], "source": "LäSBarT", "targets": ["bli/vb", "bra/av", "skola/vb"]}
+{"id": "r1:2dfc0bb94-2dfe9aec2", "unit": 5, "sv": "Vi ska försöka med det.", "en": ["We will try that.", "We are going to try that.", "We will try with that."], "source": "Bonnier novels", "targets": ["försöka/vb", "skola/vb"]}
+{"id": "lb:b1ce2885f-b11467d44", "unit": 5, "sv": "Det blir svårt, men jag ska försöka att låta bli.", "en": ["It will be hard, but I will try not to.", "It will be difficult, but I will try to refrain."], "source": "LäSBarT", "targets": ["bli/vb", "försöka/vb", "låta/vb", "men/x", "skola/vb"]}
+{"id": "8s:0a9a5d8", "unit": 5, "sv": "Om det händer ska de få hjälp.", "en": ["If that happens, they will get help.", "If it happens, they will get help."], "source": "8 Sidor", "targets": ["hända/vb", "skola/vb"]}
+{"id": "r1:56c2409f1-56c2812d9", "unit": 5, "sv": "Hur ska det bli nu?", "en": ["How will it be now?", "How is it going to be now?", "What is going to happen now?"], "source": "Bonnier novels", "targets": ["bli/vb", "skola/vb"]}
 {"id": "lb:2a4c69a8-2a3f5388", "unit": 5, "sv": "Det går bra.", "en": ["It is going well.", "It goes well.", "That is fine."], "source": "LäSBarT", "targets": ["bra/av"]}
 {"id": "ct:4cba60ea-4c263d26", "unit": 5, "sv": "Vad ser man?", "en": ["What do you see?", "What does one see?", "What can you see?"], "source": "COCTAILL", "targets": ["man/x"]}
 {"id": "r1:4e05c9a75-4e01d756e", "unit": 5, "sv": "Ja, du vet.", "en": ["Yes, you know."], "source": "Bonnier novels", "targets": ["ja/x"]}
 {"id": "ct:a295e70-a26b46f", "unit": 5, "sv": "Man måste stanna.", "en": ["You have to stop.", "One must stop.", "You have to stay."], "source": "COCTAILL", "targets": ["man/x"]}
 {"id": "r1:4fee9b6df-4fef86090", "unit": 5, "sv": "Ja, jag fortsätter.", "en": ["Yes, I continue.", "Yes, I am continuing.", "Yes, I will continue."], "source": "Bonnier novels", "targets": ["ja/x"]}
-{"id": "ct:d03b9f3-d0df543", "unit": 5, "sv": "Ja, jag kommer.", "en": ["Yes, I am coming.", "Yes, I will come."], "source": "COCTAILL", "targets": ["ja/x"]}
-{"id": "8s:4c4f065", "unit": 5, "sv": "Det blir svårt.", "en": ["It will be difficult.", "It will be hard.", "It is going to be difficult.", "It gets difficult."], "source": "8 Sidor", "targets": ["bli/vb"]}
-{"id": "8s:4cb650a", "unit": 5, "sv": "Det blir bra.", "en": ["It will be good.", "It will be fine.", "That will be good."], "source": "8 Sidor", "targets": ["bli/vb", "bra/av"]}
-{"id": "ct:f089a50a-f036e33d", "unit": 5, "sv": "Hur gör man?", "en": ["How do you do it?", "How does one do it?", "How do you do that?"], "source": "COCTAILL", "targets": ["man/x"]}
-{"id": "8s:4cfe972", "unit": 5, "sv": "Ja, vi kan.", "en": ["Yes, we can."], "source": "8 Sidor", "targets": ["ja/x"]}
-{"id": "r1:7493239fc-7497ff7b1", "unit": 5, "sv": "Är det bra?", "en": ["Is it good?", "Is that good?"], "source": "Bonnier novels", "targets": ["bra/av"]}
-{"id": "ct:f0d57ded-f0f39346", "unit": 5, "sv": "Vad lovar de?", "en": ["What do they promise?", "What are they promising?"], "source": "COCTAILL", "targets": ["lova/vb"]}
-{"id": "r1:7c3fd27d-7c3bd01f", "unit": 5, "sv": "Man vet inte.", "en": ["You do not know.", "One does not know."], "source": "Bonnier novels", "targets": ["man/x"]}
-{"id": "lb:b1eb95730-b1358f9ef", "unit": 5, "sv": "Staffan är bra.", "en": ["Staffan is good."], "source": "LäSBarT", "targets": ["bra/av"]}
-{"id": "8s:7b94719", "unit": 5, "sv": "Sam säger ja.", "en": ["Sam says yes.", "Sam is saying yes."], "source": "8 Sidor", "targets": ["ja/x"]}
-{"id": "8s:7e81da3", "unit": 5, "sv": "Det händer ingenting.", "en": ["Nothing happens.", "Nothing is happening."], "source": "8 Sidor", "targets": ["hända/vb"]}
-{"id": "r1:832e1021b-832634192", "unit": 5, "sv": "Vad händer då?", "en": ["What happens then?", "What is happening then?"], "source": "Bonnier novels", "targets": ["hända/vb"]}
-{"id": "r1:8d979449c-8d96f2d13", "unit": 5, "sv": "Bra, tänker jag.", "en": ["Good, I think."], "source": "Bonnier novels", "targets": ["bra/av"]}
-{"id": "8s:be5f2cc", "unit": 5, "sv": "Vad händer nu?", "en": ["What happens now?", "What is happening now?"], "source": "8 Sidor", "targets": ["hända/vb"]}
-{"id": "ct:fa860fc6-fa199cd0", "unit": 5, "sv": "De är gamla.", "en": ["They are old."], "source": "COCTAILL", "targets": ["gammal/av"]}

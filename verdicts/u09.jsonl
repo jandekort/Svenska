@@ -336,3 +336,16 @@
 {"id": "r1:a0e6d6f40-a0e5ef8a7", "verdict": "reject", "reason": "dated language: skall"}
 {"id": "ct:f0b23a5b-f0748423", "verdict": "ok", "en": ["I fall asleep.", "I am falling asleep."]}
 {"id": "r1:139539b1f-1394f9ea2", "verdict": "ok", "en": ["I am sitting and knitting.", "I sit and knit.", "I am knitting."]}
+{"id": "ct:4c162492-4c7004d0", "verdict": "reject", "reason": "needs context: unclear 'det', colloquial trailing 'bara'"}
+{"id": "r1:ac50b643-ac5c0e4b", "verdict": "ok", "en": ["I remember quite a lot.", "I remember a good deal.", "I remember a great deal."]}
+{"id": "ct:4ce5438a-4c9238aa", "verdict": "ok", "en": ["It is not a problem.", "It is no problem.", "That is not a problem."]}
+{"id": "8s:88bb4c2", "verdict": "ok", "en": ["Today, Monday, Sweden plays against Slovakia.", "Today, Monday, Sweden is playing against Slovakia.", "Today, Monday, Sweden plays Slovakia."]}
+{"id": "8s:f962fda", "verdict": "ok", "en": ["On Monday Sweden plays against the Faroe Islands.", "On Monday Sweden is playing against the Faroe Islands.", "On Monday Sweden plays the Faroe Islands."]}
+{"id": "8s:a4a7304", "verdict": "ok", "en": ["On Monday we are back again as usual.", "On Monday we will be back again as usual."]}
+{"id": "8s:4cfb658", "verdict": "ok", "en": ["On Friday Sweden plays against Egypt.", "On Friday Sweden is playing against Egypt.", "On Friday Sweden plays Egypt."]}
+{"id": "8s:030583a", "verdict": "ok", "en": ["On Friday evening Sweden plays against Switzerland.", "On Friday evening Sweden is playing against Switzerland.", "On Friday night Sweden plays against Switzerland."]}
+{"id": "8s:1303193", "verdict": "ok", "en": ["On Friday Sweden is going to play against Romania.", "On Friday Sweden will play against Romania.", "On Friday Sweden is going to play Romania."]}
+{"id": "8s:7bc6323", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:13972b4", "verdict": "ok", "en": ["On Saturday Denmark plays against Switzerland.", "On Saturday Denmark is playing against Switzerland.", "On Saturday Denmark plays Switzerland."]}
+{"id": "8s:137f72e", "verdict": "ok", "en": ["They are going to play against Finland on Saturday.", "They will play against Finland on Saturday.", "They are going to play Finland on Saturday."]}
+{"id": "8s:cc2efaf", "verdict": "ok", "en": ["Sweden gets to play against England on Saturday.", "Sweden has to play against England on Saturday.", "Sweden gets to play England on Saturday."]}

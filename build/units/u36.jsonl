@@ -70,7 +70,6 @@
 {"id": "r1:3535847b6-353c3dd48", "unit": 36, "sv": "Mwetas svar på hans brev kom snabbt.", "en": ["Mweta's reply to his letter came quickly.", "Mweta's answer to his letter came quickly."], "source": "Bonnier novels", "targets": ["snabb/av"]}
 {"id": "ct:1af8ecb5-1a36c4da", "unit": 36, "sv": "Ja, det blir snyggt!", "en": ["Yes, that will look good!", "Yes, it will look nice!"], "source": "COCTAILL", "targets": ["snygg/av"]}
 {"id": "8s:c4bdef8", "unit": 36, "sv": "De behöver mat, rent vatten, kläder och tält.", "en": ["They need food, clean water, clothes and tents."], "source": "8 Sidor", "targets": ["kläder/nn", "ren/av"]}
-{"id": "lb:2a844a58-2a27fa54", "unit": 36, "sv": "Vicke håller ut sin tröja.", "en": ["Vicke holds out his sweater.", "Vicke is holding out his sweater.", "Vicke holds out her sweater."], "source": "LäSBarT", "targets": ["tröja/nn"]}
 {"id": "lb:8abf5f61d-8a4e68751", "unit": 36, "sv": "Böcker är tunga att bära hem.", "en": ["Books are heavy to carry home."], "source": "LäSBarT", "targets": ["bära/vb"]}
 {"id": "8s:a4f3ab5", "unit": 36, "sv": "Många har knappt några kläder och ingen mat.", "en": ["Many have hardly any clothes and no food.", "Many people have barely any clothes and no food."], "source": "8 Sidor", "targets": ["kläder/nn", "knapp/av"]}
 {"id": "8s:dbf8ffe", "unit": 36, "sv": "Hon skyddade mig mot regnet.", "en": ["She protected me from the rain.", "She protected me against the rain."], "source": "8 Sidor", "targets": ["skydda/vb"]}
@@ -98,3 +97,4 @@
 {"id": "ct:fa47d9ca-fa48d539", "unit": 36, "sv": "Vilka tjejer hade Emil träffat?", "en": ["Which girls had Emil met?"], "source": "COCTAILL", "targets": ["vilka/x"]}
 {"id": "lb:b14b0478e-b172e6ddf", "unit": 36, "sv": "Vet du vilka jag menar?", "en": ["Do you know who I mean?", "Do you know which ones I mean?"], "source": "LäSBarT", "targets": ["vilka/x"]}
 {"id": "8s:7b02a4c", "unit": 36, "sv": "Vilka böcker tycker du är bra att läsa?", "en": ["Which books do you think are good to read?"], "source": "8 Sidor", "targets": ["vilka/x"]}
+{"id": "ct:1aca565d-1aeff408", "unit": 36, "sv": "Vilka artister från Sverige känner du till?", "en": ["Which artists from Sweden do you know of?", "Which artists from Sweden do you know about?", "Which performers from Sweden do you know of?"], "source": "COCTAILL", "targets": ["vilka/x"]}

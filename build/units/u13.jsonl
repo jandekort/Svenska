@@ -89,6 +89,7 @@
 {"id": "r1:8d9615ce2-8d9b7374d", "unit": 13, "sv": "Hon sover aldrig.", "en": ["She never sleeps."], "source": "Bonnier novels", "targets": ["advpos", "sova/vb"]}
 {"id": "8s:16a3e21", "unit": 13, "sv": "Hon tycker inte att lönen är okej.", "en": ["She does not think that the salary is okay.", "She does not think the pay is okay.", "She does not think that the wages are okay."], "source": "8 Sidor", "targets": ["advpos", "lön/nn"]}
 {"id": "r1:acb377e4e-acb02f97e", "unit": 13, "sv": "Hon klagar aldrig.", "en": ["She never complains."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
+{"id": "8s:4ca071c", "unit": 13, "sv": "De som arbetar som poliser klagar också.", "en": ["Those who work as police officers complain too.", "Those who work as police officers also complain.", "The ones who work as police officers are complaining too."], "source": "8 Sidor", "targets": ["advpos", "klaga/vb"]}
 {"id": "lb:b14be9f65-b1575e638", "unit": 13, "sv": "Kan du inte sova, Tess?", "en": ["Can you not sleep, Tess?", "Are you not able to sleep, Tess?"], "source": "LäSBarT", "targets": ["advpos", "sova/vb"]}
 {"id": "r1:acbe443cb-acb8d7615", "unit": 13, "sv": "Jag klagar inte.", "en": ["I am not complaining.", "I do not complain."], "source": "Bonnier novels", "targets": ["advpos", "klaga/vb"]}
 {"id": "lb:100660d1-1051a9d5", "unit": 13, "sv": "Maja är inte ensam här inne.", "en": ["Maja is not alone in here."], "source": "LäSBarT", "targets": ["advpos", "inne/x"]}
@@ -96,5 +97,4 @@
 {"id": "r1:7e42359d4-7e43ada41", "unit": 13, "sv": "Hon ser på farmor.", "en": ["She looks at Grandma.", "She is looking at Grandma.", "She looks at Grandmother."], "source": "Bonnier novels", "targets": ["farmor/nn"]}
 {"id": "lb:b1088bd66-b189b1a11", "unit": 13, "sv": "Vi måste säga till farmor.", "en": ["We must tell Grandma.", "We have to tell Grandma.", "We must tell Grandmother."], "source": "LäSBarT", "targets": ["farmor/nn"]}
 {"id": "ct:fa6a58a7-fac2509a", "unit": 13, "sv": "Jag har två systrar.", "en": ["I have two sisters."], "source": "COCTAILL", "targets": ["syster/nn"]}
-{"id": "r1:7e4c4fde2-7e4c49f5b", "unit": 13, "sv": "Farmor ser på farfar.", "en": ["Grandma looks at Grandpa.", "Grandma is looking at Grandpa.", "Grandmother looks at Grandfather."], "source": "Bonnier novels", "targets": ["farmor/nn"]}
-{"id": "r1:d0254294-d0230d3b", "unit": 13, "sv": "Han ser på farmor.", "en": ["He looks at Grandma.", "He is looking at Grandma.", "He looks at Grandmother."], "source": "Bonnier novels", "targets": ["farmor/nn"]}
+{"id": "r1:d39da31e7-d390187d8", "unit": 13, "sv": "Alla vill ha ett eget hem, Harry.", "en": ["Everyone wants to have a home of their own, Harry.", "Everyone wants a home of their own, Harry.", "Everybody wants their own home, Harry."], "source": "Bonnier novels", "targets": ["hem/nn"]}

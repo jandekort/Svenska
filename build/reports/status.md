@@ -23,38 +23,38 @@ None.
 | 2 | Getting Around | 28 | 578 | 200 | 200 | 65 | 100 | 4 | 45 | 23 |
 | 3 | Getting Around | 28 | 812 | 200 | 200 | 41 | 100 | 6 |  | 21 |
 | 4 | Getting Around | 28 | 1499 | 200 | 200 | 53 | 100 | 3 | 39 | 39 |
-| 5 | Getting Around | 28 | 871 | 200 | 170 | 56 | 100 | 7 | 8 | 15 |
+| 5 | Getting Around | 28 | 871 | 200 | 200 | 71 | 100 | 7 | 23 | 15 |
 | 6 | People and Time | 28 | 1342 | 200 | 200 | 36 | 100 | 2 | 30 | 22 |
 | 7 | People and Time | 28 | 1522 | 200 | 200 | 54 | 100 | 3 | 29 | 36 |
 | 8 | People and Time | 28 | 579 | 200 | 200 | 51 | 100 | 2 | 16 | 53 |
-| 9 | People and Time | 28 | 744 | 200 | 187 | 46 | 100 | 3 | 27 | 70 |
-| 10 | People and Time | 28 | 635 | 200 | 172 | 43 | 100 | 6 | 9 | 68 |
+| 9 | People and Time | 28 | 744 | 200 | 200 | 48 | 100 | 3 | 36 | 69 |
+| 10 | People and Time | 28 | 635 | 200 | 200 | 55 | 100 | 5 | 21 | 55 |
 | 11 | Family and Occupation | 28 | 1685 | 200 | 200 | 45 | 100 | 1 | 44 | 80 |
-| 12 | Family and Occupation | 28 | 1191 | 200 | 195 | 59 | 100 | 5 | 21 | 61 |
-| 13 | Family and Occupation | 28 | 842 | 200 | 198 | 66 | 100 | 6 | 29 | 67 |
-| 14 | Family and Occupation | 28 | 618 | 200 | 197 | 54 | 100 | 4 |  | 70 |
-| 15 | Family and Occupation | 28 | 790 | 200 | 174 | 37 | 100 | 5 | 13 | 62 |
+| 12 | Family and Occupation | 28 | 1191 | 200 | 200 | 60 | 100 | 4 | 22 | 60 |
+| 13 | Family and Occupation | 28 | 842 | 200 | 200 | 66 | 100 | 6 | 30 | 67 |
+| 14 | Family and Occupation | 28 | 618 | 200 | 200 | 54 | 100 | 4 |  | 71 |
+| 15 | Family and Occupation | 28 | 790 | 200 | 200 | 48 | 100 | 6 | 28 | 56 |
 | 16 | Places and the Arts | 28 | 1200 | 200 | 200 | 52 | 100 | 4 | 28 | 43 |
 | 17 | Places and the Arts | 28 | 832 | 200 | 200 | 52 | 100 | 3 | 30 | 48 |
 | 18 | Places and the Arts | 28 | 623 | 200 | 200 | 54 | 100 | 2 | 30 | 62 |
 | 19 | Places and the Arts | 28 | 498 | 200 | 200 | 55 | 100 | 4 |  | 58 |
-| 20 | Places and the Arts | 28 | 432 | 200 | 166 | 43 | 100 | 5 | 17 | 43 |
-| 21 | A Place to Live | 28 | 2778 | 200 | 198 | 46 | 100 | 3 | 30 | 73 |
-| 22 | A Place to Live | 28 | 10653 | 200 | 198 | 32 | 100 | 3 | 36 | 73 |
-| 23 | A Place to Live | 28 | 1803 | 200 | 187 | 64 | 100 | 6 | 16 | 68 |
-| 24 | A Place to Live | 28 | 1524 | 200 | 199 | 60 | 100 | 4 |  | 68 |
-| 25 | A Place to Live | 28 | 820 | 200 | 193 | 42 | 100 | 4 |  | 76 |
-| 26 | Everyday Life | 28 | 1865 | 200 | 188 | 31 | 100 | 0 |  | 85 |
-| 27 | Everyday Life | 28 | 1088 | 200 | 191 | 43 | 100 | 5 |  | 72 |
-| 28 | Everyday Life | 28 | 936 | 200 | 169 | 41 | 100 | 4 | 12 | 51 |
-| 29 | Everyday Life | 28 | 1471 | 200 | 181 | 47 | 100 | 5 |  | 76 |
-| 30 | Everyday Life | 28 | 1115 | 200 | 196 | 62 | 100 | 4 |  | 68 |
+| 20 | Places and the Arts | 28 | 432 | 200 | 200 | 53 | 100 | 3 | 26 | 36 |
+| 21 | A Place to Live | 28 | 2778 | 200 | 200 | 46 | 100 | 3 | 30 | 73 |
+| 22 | A Place to Live | 28 | 10653 | 200 | 200 | 34 | 100 | 3 | 36 | 73 |
+| 23 | A Place to Live | 28 | 1803 | 200 | 200 | 71 | 100 | 4 | 19 | 64 |
+| 24 | A Place to Live | 28 | 1524 | 200 | 200 | 61 | 100 | 4 |  | 68 |
+| 25 | A Place to Live | 28 | 820 | 200 | 200 | 43 | 100 | 4 |  | 75 |
+| 26 | Everyday Life | 28 | 1865 | 200 | 200 | 34 | 100 | 0 |  | 86 |
+| 27 | Everyday Life | 28 | 1088 | 200 | 200 | 45 | 100 | 3 |  | 71 |
+| 28 | Everyday Life | 28 | 936 | 200 | 200 | 52 | 100 | 3 | 25 | 47 |
+| 29 | Everyday Life | 28 | 1471 | 200 | 200 | 52 | 100 | 3 |  | 72 |
+| 30 | Everyday Life | 28 | 1115 | 200 | 200 | 66 | 100 | 4 |  | 68 |
 | 31 | Work, Money and School | 28 | 5598 | 200 | 200 | 42 | 100 | 3 | 30 | 80 |
-| 32 | Work, Money and School | 28 | 1462 | 200 | 196 | 46 | 100 | 4 | 28 | 54 |
+| 32 | Work, Money and School | 28 | 1462 | 200 | 200 | 48 | 100 | 4 | 28 | 54 |
 | 33 | Work, Money and School | 28 | 1164 | 200 | 200 | 61 | 100 | 7 | 28 | 53 |
 | 34 | Work, Money and School | 28 | 657 | 200 | 200 | 76 | 100 | 6 | 19 | 54 |
 | 35 | Work, Money and School | 28 | 878 | 200 | 200 | 57 | 100 | 8 |  | 64 |
-| 36 | Clothes and Things | 28 | 1069 | 200 | 199 | 58 | 100 | 4 | 25 | 46 |
+| 36 | Clothes and Things | 28 | 1069 | 200 | 200 | 58 | 100 | 4 | 26 | 45 |
 | 37 | Clothes and Things | 28 | 549 | 200 | 200 | 47 | 100 | 1 | 29 | 54 |
 | 38 | Clothes and Things | 28 | 5480 | 200 | 200 | 66 | 100 | 7 | 37 | 63 |
 | 39 | Clothes and Things | 28 | 1020 | 200 | 200 | 60 | 100 | 7 | 29 | 53 |
@@ -63,22 +63,22 @@ None.
 | 42 | Food and Drink | 28 | 773 | 200 | 200 | 44 | 100 | 1 | 22 | 40 |
 | 43 | Food and Drink | 28 | 899 | 200 | 200 | 58 | 100 | 2 | 30 | 57 |
 | 44 | Food and Drink | 28 | 492 | 200 | 200 | 41 | 100 | 3 |  | 55 |
-| 45 | Food and Drink | 28 | 1190 | 200 | 199 | 45 | 100 | 6 |  | 43 |
+| 45 | Food and Drink | 28 | 1190 | 200 | 200 | 45 | 100 | 6 |  | 43 |
 | 46 | Free Time and the Arts | 28 | 6146 | 200 | 200 | 54 | 100 | 9 | 30 | 46 |
 | 47 | Free Time and the Arts | 28 | 4315 | 200 | 200 | 36 | 100 | 1 | 20 | 48 |
 | 48 | Free Time and the Arts | 28 | 3094 | 200 | 200 | 106 | 94 | 9 | 19 | 36 |
 | 49 | Free Time and the Arts | 28 | 1524 | 200 | 200 | 84 | 100 | 12 | 23 | 37 |
 | 50 | Free Time and the Arts | 28 | 1088 | 200 | 200 | 60 | 100 | 8 | 30 | 21 |
-| 51 | Countries, Travel and People | 28 | 1606 | 200 | 198 | 55 | 100 | 4 | 23 | 72 |
-| 52 | Countries, Travel and People | 28 | 861 | 200 | 178 | 57 | 100 | 5 | 11 | 64 |
-| 53 | Countries, Travel and People | 28 | 1602 | 200 | 169 | 53 | 100 | 5 | 9 | 67 |
+| 51 | Countries, Travel and People | 28 | 1606 | 200 | 200 | 55 | 100 | 4 | 23 | 72 |
+| 52 | Countries, Travel and People | 28 | 861 | 200 | 200 | 69 | 100 | 5 | 21 | 62 |
+| 53 | Countries, Travel and People | 28 | 1602 | 200 | 200 | 60 | 100 | 5 | 28 | 60 |
 | 54 | Countries, Travel and People | 28 | 715 | 200 | 200 | 72 | 100 | 4 |  | 72 |
 | 55 | Countries, Travel and People | 28 | 1276 | 200 | 200 | 75 | 100 | 8 |  | 60 |
-| 56 | People and Communication | 28 | 1013 | 200 | 171 | 42 | 100 | 4 | 8 | 63 |
+| 56 | People and Communication | 28 | 1013 | 200 | 200 | 54 | 100 | 4 | 23 | 58 |
 | 57 | People and Communication | 28 | 689 | 200 | 200 | 77 | 100 | 7 | 24 | 60 |
 | 58 | People and Communication | 28 | 1155 | 200 | 200 | 69 | 100 | 2 | 25 | 30 |
 | 59 | People and Communication | 28 | 1432 | 200 | 200 | 64 | 100 | 3 |  | 64 |
-| 60 | People and Communication | 28 | 827 | 200 | 199 | 69 | 100 | 2 |  | 51 |
+| 60 | People and Communication | 28 | 827 | 200 | 200 | 70 | 100 | 2 |  | 51 |
 | 61 | Nature, Animals and Travel | 28 | 17204 | 200 | 200 | 63 | 100 | 9 | 44 | 88 |
 | 62 | Nature, Animals and Travel | 28 | 1311 | 200 | 200 | 50 | 100 | 3 | 25 | 67 |
 | 63 | Nature, Animals and Travel | 28 | 1056 | 200 | 200 | 74 | 100 | 9 | 20 | 75 |

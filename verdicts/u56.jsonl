@@ -328,3 +328,32 @@
 {"id": "ct:a2d3301-a261fc1", "verdict": "ok", "en": ["Lisa wants to treat us to coffee.", "Lisa wants to buy us coffee.", "Lisa wants to invite us for coffee."]}
 {"id": "r1:8398b70ae-8395fe8a1", "verdict": "reject", "reason": "dated language: skall"}
 {"id": "r1:839fe8654-839351f98", "verdict": "ok", "en": ["I do not trust the mail here, you see.", "I do not trust the post here, you see.", "I do not trust the postal service here, you see."]}
+{"id": "8s:038390f", "verdict": "ok", "en": ["It happened at Christmas last year."]}
+{"id": "r1:707980d82-7071dd2a2", "verdict": "ok", "en": ["Five people are sitting at my table.", "Five people sit at my table.", "At my table sit five people."]}
+{"id": "r1:7dc9e9915-7dcf477cd", "verdict": "ok", "en": ["I tried to keep hope alive.", "I tried to keep the hope alive."]}
+{"id": "8s:c4079e6", "verdict": "ok", "en": ["Everyone is welcome at our place.", "Everyone is welcome with us.", "Everybody is welcome at our place."]}
+{"id": "r1:d278391e6-d2788eb61", "verdict": "ok", "en": ["The party at Audrey's was quite nice.", "The party at Audrey's place was quite nice.", "The party at Audrey's was pretty nice."]}
+{"id": "lb:2ade430d-2ad5f049", "verdict": "ok", "en": ["In the evening the telephone rings at Love's home.", "In the evening the phone rings at Love's home.", "In the evening the telephone rings at Love's house."]}
+{"id": "8s:0aad0f5", "verdict": "ok", "en": ["He is not popular with the people.", "He is not popular among the people."]}
+{"id": "8s:7b71863", "verdict": "ok", "en": ["He starts working extra at the post office during Christmas.", "He starts to work extra at the post office during Christmas.", "He begins working extra at the post office during Christmas."]}
+{"id": "r1:2df09847c-2df2dc701", "verdict": "ok", "en": ["Sometime during the night the telephone rang.", "Sometime during the night the phone rang.", "At some point during the night the telephone rang."]}
+{"id": "r1:bb9473812-bb94459b0", "verdict": "ok", "en": ["Thank goodness that everything is over.", "Thank goodness everything is over.", "Thank God that everything is over."]}
+{"id": "ct:9dd22f08-9dd7bda9", "verdict": "ok", "en": ["They skip the Sundays.", "They skip Sundays.", "The Sundays they skip."]}
+{"id": "r1:139953678-139a9eadb", "verdict": "reject", "reason": "needs context: unclear whether he jumped over or skipped the house"}
+{"id": "lb:b16601502-b19272ed3", "verdict": "reject", "reason": "needs context: ambiguous between jumping over and skipping everything"}
+{"id": "r1:67257ab5a-67290f4c2", "verdict": "ok", "en": ["We will have to skip Vienna.", "We have to skip Vienna."]}
+{"id": "ct:2ca321c2-2c32ca5c", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "r1:fbc3391bf-fbcc5af79", "verdict": "reject", "reason": "needs context: obscure meaning"}
+{"id": "8s:1641e14", "verdict": "ok", "en": ["People should be able to travel between the countries.", "People shall be able to travel between the countries."]}
+{"id": "8s:4ce9a7a", "verdict": "reject", "reason": "needs context: specific news event"}
+{"id": "lb:2ae61f2c-2a80e181", "verdict": "ok", "en": ["Love does not want to have to choose between Alva and the friends.", "Love does not want to have to choose between Alva and his friends."]}
+{"id": "8s:0a4542a", "verdict": "reject", "reason": "needs context: unclear which screen"}
+{"id": "r1:4e044e761-4e0362b1d", "verdict": "ok", "en": ["Someone tried to climb up behind them.", "Somebody tried to climb up behind them."]}
+{"id": "r1:69458e47a-694beba7c", "verdict": "ok", "en": ["I jumped up and down in front of the cupboard.", "I jumped up and down in front of the cabinet.", "I jumped up and down in front of the locker."]}
+{"id": "lb:8a5535db4-8a5051fc1", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8d90f2176-8d957b8c7", "verdict": "ok", "en": ["I myself have chosen work over love.", "Myself, I have chosen work over love.", "I myself have chosen the work over the love."]}
+{"id": "ct:2ce9a931-2c04af4c", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:2cfad308-2c08d020", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:1a75dcdb-1a016891", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:1aa5cb1b-1aa29a73", "verdict": "reject", "reason": "exercise instruction"}
+{"id": "ct:2c739ecf-2cd43c81", "verdict": "reject", "reason": "exercise instruction"}

@@ -15,6 +15,7 @@
 {"id": "8s:0666f39", "unit": 27, "sv": "Vi önskar saker till jul.", "en": ["We wish for things for Christmas."], "source": "8 Sidor", "targets": ["önska/vb"]}
 {"id": "lb:2abe2a69-2a0791b1", "unit": 27, "sv": "Han måste hitta ett ställe att sova för natten.", "en": ["He must find a place to sleep for the night.", "He has to find a place to sleep for the night."], "source": "LäSBarT", "targets": ["ställe/nn"]}
 {"id": "lb:10457053-108e77e2", "unit": 27, "sv": "Vi kanske hittar några spår.", "en": ["We may find some tracks.", "Maybe we will find some tracks.", "Maybe we will find some traces."], "source": "LäSBarT", "targets": ["spår/nn"]}
+{"id": "8s:06e32cc", "unit": 27, "sv": "Det är el som kommer från solen.", "en": ["It is electricity that comes from the sun.", "It is power that comes from the sun."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "ct:9df2145e-9defda2f", "unit": 27, "sv": "Jag är på bra humör.", "en": ["I am in a good mood."], "source": "COCTAILL", "targets": ["humör/nn"]}
 {"id": "r1:4b7c422e7-4b721b96d", "unit": 27, "sv": "Dagen var ljus.", "en": ["The day was bright.", "The day was light."], "source": "Bonnier novels", "targets": ["ljus/av"]}
 {"id": "lb:b1e944b46-b1f4bcca5", "unit": 27, "sv": "Han kallade in mig på kontoret en kväll.", "en": ["He called me into the office one evening."], "source": "LäSBarT", "targets": ["kalla/vb"]}
@@ -34,6 +35,7 @@
 {"id": "r1:4b234f536-4b24d188f", "unit": 27, "sv": "Det var ett hemskt ögonblick.", "en": ["It was a terrible moment.", "It was a horrible moment.", "It was an awful moment."], "source": "Bonnier novels", "targets": ["hemsk/av", "ögonblick/nn"]}
 {"id": "ct:1ac22af8-1acb098e", "unit": 27, "sv": "Hon har mitt nummer.", "en": ["She has my number."], "source": "COCTAILL", "targets": ["nummer/nn"]}
 {"id": "ct:fa6d84c9-fac3a752", "unit": 27, "sv": "De hittade ett fint ställe.", "en": ["They found a nice place.", "They found a lovely place."], "source": "COCTAILL", "targets": ["ställe/nn"]}
+{"id": "8s:13e7857", "unit": 27, "sv": "Elen var tillbaka efter ungefär en dag.", "en": ["The electricity was back after about a day.", "The power was back after about a day.", "The electricity was back after approximately a day."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "r1:4e089b180-4e0fda830", "unit": 27, "sv": "Kvällen är ljus.", "en": ["The evening is bright.", "The evening is light."], "source": "Bonnier novels", "targets": ["ljus/av"]}
 {"id": "lb:102a3bc3-109fa69c", "unit": 27, "sv": "Vad kallar du det då?", "en": ["What do you call it then?", "What do you call that then?"], "source": "LäSBarT", "targets": ["kalla/vb"]}
 {"id": "lb:10ff0a75-10ed7353", "unit": 27, "sv": "Matchen var slut.", "en": ["The match was over.", "The game was over."], "source": "LäSBarT", "targets": ["slut/x"]}
@@ -68,6 +70,8 @@
 {"id": "8s:13069ea", "unit": 27, "sv": "Tre år med krig är länge.", "en": ["Three years of war is a long time.", "Three years with war is a long time."], "source": "8 Sidor", "targets": ["krig/nn"]}
 {"id": "r1:5e3848b55-5e3e3c532", "unit": 27, "sv": "Det var en hemsk stund.", "en": ["It was a terrible moment.", "It was a horrible moment.", "It was an awful while."], "source": "Bonnier novels", "targets": ["hemsk/av"]}
 {"id": "lb:2a0c100b-2a68c0db", "unit": 27, "sv": "Var är mitt nummer?", "en": ["Where is my number?"], "source": "LäSBarT", "targets": ["nummer/nn"]}
+{"id": "lb:3202df0dd-32ae5dbc9", "unit": 27, "sv": "Polisen hade inga spår efter mannen.", "en": ["The police had no traces of the man.", "The police had no trace of the man."], "source": "LäSBarT", "targets": ["spår/nn"]}
+{"id": "8s:1399b85", "unit": 27, "sv": "Det tog många timmar innan elen kom tillbaka.", "en": ["It took many hours before the electricity came back.", "It took many hours before the power came back."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "ct:a41fd5a-a48e862", "unit": 27, "sv": "Det finns några som alltid är på gott humör.", "en": ["There are some who are always in a good mood.", "There are some people who are always in a good mood."], "source": "COCTAILL", "targets": ["humör/nn"]}
 {"id": "lb:104c5072-10eccca7", "unit": 27, "sv": "Han kallade Elise för sin kompis.", "en": ["He called Elise his friend.", "He called Elise his buddy."], "source": "LäSBarT", "targets": ["kalla/vb"]}
 {"id": "lb:b1b159fdf-b1fef93ff", "unit": 27, "sv": "Musiken var slut.", "en": ["The music was over.", "The music was finished."], "source": "LäSBarT", "targets": ["slut/x"]}
@@ -78,8 +82,10 @@
 {"id": "lb:101ad943-1013f757", "unit": 27, "sv": "Sista dagen gick morfar och Lisa runt och tittade.", "en": ["On the last day Grandpa and Lisa walked around and looked.", "On the last day Grandfather and Lisa walked around and looked.", "The last day Grandpa and Lisa went around and looked."], "source": "LäSBarT", "targets": ["sista/av"]}
 {"id": "ct:f08fd957-f0238217", "unit": 27, "sv": "Kärleken kommer, kärleken går.", "en": ["Love comes, love goes."], "source": "COCTAILL", "targets": ["kärlek/nn"]}
 {"id": "lb:320f2eadd-322201a0a", "unit": 27, "sv": "Tidigare har olika skolor gjort på olika sätt.", "en": ["Previously, different schools have done it in different ways.", "Previously, different schools have done things in different ways."], "source": "LäSBarT", "targets": ["tidigare/x"]}
+{"id": "r1:4b7ee88f1-4b7ae62a9", "unit": 27, "sv": "Nästa vecka ska jag iväg till Indien.", "en": ["Next week I am going off to India.", "Next week I am going away to India.", "Next week I am off to India."], "source": "Bonnier novels", "targets": ["iväg/x"]}
 {"id": "8s:13b6d7c", "unit": 27, "sv": "Hon tänker på kriget varje dag.", "en": ["She thinks about the war every day.", "She thinks of the war every day."], "source": "8 Sidor", "targets": ["krig/nn"]}
 {"id": "8s:7bc6bc1", "unit": 27, "sv": "Statsministern önskade alla människor en fin jul.", "en": ["The prime minister wished all people a nice Christmas.", "The prime minister wished everyone a nice Christmas.", "The prime minister wished all people a lovely Christmas."], "source": "8 Sidor", "targets": ["önska/vb"]}
+{"id": "8s:7e0314f", "unit": 27, "sv": "På tisdagen var vattnet och elen tillbaka igen.", "en": ["On the Tuesday the water and the electricity were back again.", "On Tuesday the water and the electricity were back again.", "On Tuesday the water and the power were back again."], "source": "8 Sidor", "targets": ["el/nn"]}
 {"id": "r1:bb90127e5-bb94dacc3", "unit": 27, "sv": "Adam kallade hem honom för några dagar sedan.", "en": ["Adam called him home a few days ago.", "Adam called him home some days ago."], "source": "Bonnier novels", "targets": ["kalla/vb"]}
 {"id": "8s:7ba6463", "unit": 27, "sv": "De behöver hjälp direkt.", "en": ["They need help immediately.", "They need help right away."], "source": "8 Sidor", "targets": ["direkt/x"]}
 {"id": "r1:22cb0d976-22c3394b6", "unit": 27, "sv": "Det var inte kärlek.", "en": ["It was not love."], "source": "Bonnier novels", "targets": ["kärlek/nn"]}
@@ -91,10 +97,4 @@
 {"id": "r1:6e5b4bbf5-6e5b37332", "unit": 27, "sv": "Hon funderade ett ögonblick.", "en": ["She thought for a moment.", "She pondered for a moment."], "source": "Bonnier novels", "targets": ["ögonblick/nn"]}
 {"id": "lb:8a95d6cc2-8a7fba9de", "unit": 27, "sv": "Är inte detta också kärlek?", "en": ["Is this not love too?", "Isn't this also love?", "Is this not also love?"], "source": "LäSBarT", "targets": ["kärlek/nn"]}
 {"id": "8s:db4f1fb", "unit": 27, "sv": "Nu är det helg.", "en": ["Now it is the weekend.", "It is the weekend now."], "source": "8 Sidor", "targets": ["helg/nn"]}
-{"id": "lb:8ae21166e-8ab77e232", "unit": 27, "sv": "Vad betyder kärlek för dig?", "en": ["What does love mean to you?"], "source": "LäSBarT", "targets": ["kärlek/nn"]}
-{"id": "8s:0653442", "unit": 27, "sv": "Kärleken är spännande.", "en": ["Love is exciting."], "source": "8 Sidor", "targets": ["kärlek/nn"]}
-{"id": "r1:a09fe32ba-a0903d10c", "unit": 27, "sv": "Jag väntade ett ögonblick.", "en": ["I waited for a moment.", "I waited a moment."], "source": "Bonnier novels", "targets": ["ögonblick/nn"]}
-{"id": "r1:a59f736a3-a590ac24c", "unit": 27, "sv": "Hon får ingen kärlek.", "en": ["She gets no love.", "She does not get any love."], "source": "Bonnier novels", "targets": ["kärlek/nn"]}
-{"id": "r1:c4d36dc6b-c4d825c3e", "unit": 27, "sv": "Jag kommer på ögonblicket.", "en": ["I am coming this instant.", "I am coming at once.", "I will come this instant."], "source": "Bonnier novels", "targets": ["ögonblick/nn"]}
-{"id": "8s:0a1251c", "unit": 27, "sv": "De tränar på sin fritid.", "en": ["They exercise in their free time.", "They train in their free time.", "They work out in their spare time."], "source": "8 Sidor", "targets": ["fritid/nn"]}
 {"id": "r1:5d97153eb-5d9ed73f8", "unit": 27, "sv": "Båda var på gott humör.", "en": ["Both were in a good mood.", "Both of them were in a good mood."], "source": "Bonnier novels", "targets": ["humör/nn"]}

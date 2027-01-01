@@ -359,3 +359,16 @@
 {"id": "r1:61f96e7a2-61fe3f471", "verdict": "ok", "en": ["I take the bag.", "I am taking the bag.", "I will take the bag."]}
 {"id": "r1:6e511377a-6e50101af", "verdict": "ok", "en": ["This is the kitchen, of course.", "This is of course the kitchen."]}
 {"id": "ct:d0797cd-d0cfada", "verdict": "ok", "en": ["The Swedish glass is from Orrefors."]}
+{"id": "ct:faa2caf0-fa86f24d", "verdict": "ok", "en": ["Maybe it is a good idea.", "Perhaps it is a good idea.", "Maybe that is a good idea."]}
+{"id": "r1:0e9d443b2-0e907fa22", "verdict": "ok", "en": ["There is no point.", "It is no use.", "It is pointless."]}
+{"id": "8s:968696a", "verdict": "reject", "reason": "needs context: unclear \"det\"; grammar: s-form verb (behövs)"}
+{"id": "8s:0616b9d", "verdict": "ok", "en": ["The government says that it is not true.", "The government says that that is not true."]}
+{"id": "8s:c480dbe", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:cc54956", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:966273d", "verdict": "ok", "en": ["Sweden's government says that it will not happen.", "The Swedish government says that it will not happen.", "Sweden's government says that it is not going to happen."]}
+{"id": "8s:96ef98a", "verdict": "ok", "en": ["He understands that many do not like the government's proposal.", "He understands that many people do not like the government's proposal."]}
+{"id": "8s:be01dc1", "verdict": "reject", "reason": "specific news event; needs context"}
+{"id": "8s:db64d2b", "verdict": "reject", "reason": "specific news person a learner cannot place"}
+{"id": "8s:16b57bb", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "r1:7dc63075c-7dc82e6dc", "verdict": "reject", "reason": "fragment without subject; grammar: past tense"}
+{"id": "ct:f01dd996-f0f48d10", "verdict": "ok", "en": ["Do you watch TV every evening?", "Do you watch television every evening?", "Do you watch TV every night?"]}
