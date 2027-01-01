@@ -78,15 +78,9 @@
   .unit:focus-visible { outline: 2px solid var(--ct); outline-offset: -2px; }
   .unit.empty .name, .unit.empty .count { opacity: 0.6; }
   .unit .name { font-weight: 600; }
+  .unit .name.plain { font-weight: 400; color: var(--muted); }       /* a unit without a grammar topic */
   .unit .name small { color: var(--ct); font-weight: 600; margin-right: 8px; }
   .unit .side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
-  .chip { display: inline-block; font-size: 0.75rem; border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin: 6px 4px 0 0; color: var(--muted); }
-  .chip.g { border-color: var(--accent); color: var(--accent); }
-  .chip.new { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); font-weight: 600; }
-  .chapter .chip.g { border-color: var(--ct); color: var(--ct); }
-  .chapter .chip.new { border-color: var(--c); background: var(--c); color: #fff; }
-  .key { display: grid; grid-template-columns: max-content max-content 1fr; gap: 4px 8px; align-items: center; margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
-  .key .chip { margin: 0; justify-self: start; }
   .count { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
   .best { color: var(--good); font-size: 0.8rem; white-space: nowrap; }
   .meter { height: 6px; background: var(--slot); border-radius: 99px; overflow: hidden; margin-top: 12px; }
@@ -101,8 +95,6 @@
   a.back { color: var(--accent); cursor: pointer; text-decoration: none; font-size: 0.92rem; }
   details { margin-top: 18px; }
   details .words { margin-top: 10px; }
-  h1 .chip { vertical-align: middle; margin: 0 0 0 10px; font-weight: 400; letter-spacing: 0; }
-  h1 .chip.new { font-weight: 600; }
   #ugrammar { padding: 11px 20px; font-weight: 600; }
   summary { cursor: pointer; color: var(--muted); }
   #flagbox { margin-top: 12px; display: flex; gap: 8px; }
@@ -131,10 +123,6 @@
       <span class="muted" id="totals"></span>
     </div>
     <p class="muted" id="hint">Swedish for English speakers, in 16 chapters and 80 units. Open a unit to see its words and sentences and to practise.</p>
-    <div class="key">
-      <span class="chip new">new grammar</span><span>=</span><span>grammar that first appears in this unit</span>
-      <span class="chip g">grammar</span><span>=</span><span>topic explained in this unit, often practised too</span>
-    </div>
     <div id="chapters"></div>
   </section>
 
@@ -334,10 +322,8 @@ function showOutline() {
     const n = u.sentences.length;
     const b = el("button", "unit" + (n ? "" : " empty")); b.id = "u" + u.unit; b.type = "button";
     const left = el("div");
-    const name = el("div", "name"); name.appendChild(el("small", "", "Unit " + u.unit)); name.appendChild(document.createTextNode(u.focus));
+    const name = el("div", u.grammar ? "name" : "name plain"); name.appendChild(el("small", "", "Unit " + u.unit)); name.appendChild(document.createTextNode(u.focus));
     left.appendChild(name);
-    if (u.opens.length) left.appendChild(el("span", "chip new", "new grammar"));
-    else if (u.grammar) left.appendChild(el("span", "chip g", "grammar"));
     const side = el("div", "side");
     side.appendChild(el("span", "count", n ? `${n} sentences` : "planned"));
     const k = learntIn(u, res);
@@ -378,8 +364,6 @@ function showUnit(no) {
   const n = u.sentences.length;
   $("uchapter").textContent = `Chapter ${u.chapter} · ${u.title}`;
   const h = $("utitle"); h.innerHTML = ""; h.appendChild(el("small", "", "Unit " + u.unit)); h.appendChild(document.createTextNode(u.focus));
-  if (u.opens.length) h.appendChild(el("span", "chip new", "new grammar"));
-  else if (u.grammar) h.appendChild(el("span", "chip g", "grammar"));
   $("ugrammar").hidden = !u.grammar;
   const k = learntIn(u);
   $("umeter").hidden = !n; $("umeter").firstElementChild.style.width = (n ? 100 * k / n : 0) + "%";

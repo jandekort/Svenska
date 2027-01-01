@@ -185,8 +185,8 @@ To overrule an accepted sentence yourself, add `{"id": "..."}` to `verdicts/huma
 Open `docs/index.html` in a browser (double-click; no server needed).
 
 - **Outline.** The 16 chapters and 80 units, each with its topic, how many sentences it
-  has, and how many of them you have learnt. A filled box "new grammar" marks a unit that opens grammar
-  held back until then; an outlined box "grammar" marks a unit with a grammar note only.
+  has, and how many of them you have learnt. Units with a grammar topic are printed bold;
+  the others ("vocabulary", "consolidation") are printed lighter.
 - **Unit page.** The practice settings, a "Grammar" button that opens the unit's grammar
   note, and two lists that start closed: the unit's new words with their common forms, and
   all its sentences with translations.
