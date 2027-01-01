@@ -83,11 +83,11 @@ Pool sentences: 316779; made only of candidate words: 168103; usable in the cour
 | 73 | 15 Holidays and Traditions | vocabulary |  | 28 | 5 | 548 |
 | 74 | 15 Holidays and Traditions | vocabulary |  | 28 | 2 | 598 |
 | 75 | 15 Holidays and Traditions | vocabulary |  | 28 | 0 | 509 |
-| 76 | 16 Glimpses of Sweden Today | vocabulary |  | 28 | 28 | 2743 |
-| 77 | 16 Glimpses of Sweden Today | vocabulary |  | 28 | 14 | 929 |
-| 78 | 16 Glimpses of Sweden Today | vocabulary |  | 28 | 12 | 757 |
-| 79 | 16 Glimpses of Sweden Today | vocabulary |  | 28 | 12 | 431 |
-| 80 | 16 Glimpses of Sweden Today | vocabulary |  | 28 | 12 | 453 |
+| 76 | 16 Glimpses of Sweden Today | reading: crime and justice |  | 28 | 28 | 2743 |
+| 77 | 16 Glimpses of Sweden Today | reading |  | 28 | 14 | 929 |
+| 78 | 16 Glimpses of Sweden Today | reading |  | 28 | 12 | 757 |
+| 79 | 16 Glimpses of Sweden Today | reading: work and business |  | 28 | 12 | 431 |
+| 80 | 16 Glimpses of Sweden Today | reading: science and study |  | 28 | 12 | 453 |
 
 ## Words per unit
 
@@ -318,17 +318,17 @@ nationaldag (A2), statistik, mars, avdelning (A2), ort, fast (A2), vagn (B1), so
 **Unit 75** (Holidays and Traditions: vocabulary)  
 husdjur, snickare, ålder (A2), fackförening (A2), bo, sill, servett, stil, namnsdag (A2), fotbollsplan (A2), brorsa (A2), koncentrera (A2), misstänkt (A2), buga [bugade] (A2), muttra (B1), kanal (B1), grundlag (B1), allmän, åttio, tveksam (B1), obekväm, kör, decimeter, glittra (A2), nuförtiden (A2), tvättmedel, träff, meteorolog
 
-**Unit 76** (Glimpses of Sweden Today: vocabulary)  
-samhälle* (A2), mörda [mördade]* (B1), oskyldig* (B1), kilometer*, attackera* (B1), olja* (A2), pistol*, beslut* (B1), stjäla [stulit]* (A2), rättighet* (A2), strid* (B1), testa* (A2), brottsling* (B1), drottning* (A2), skyldig* (A2), teknik* (A2), mäta*, hot* (B1), bevis* (B1), klicka*, slåss* (B1), koppla*, antal* (A2), studie*, mördare* (B1), döma* (B1), engelska* (B1), kilo*
+**Unit 76** (Glimpses of Sweden Today: reading: crime and justice)  
+mörda [mördade]* (B1), oskyldig* (B1), pistol*, stjäla [stulit]* (A2), brottsling* (B1), skyldig* (A2), bevis* (B1), mördare* (B1), döma* (B1), hot* (B1), attackera* (B1), slåss* (B1), strid* (B1), samhälle* (A2), kilometer*, olja* (A2), beslut* (B1), rättighet* (A2), testa* (A2), drottning* (A2), teknik* (A2), mäta*, klicka*, koppla*, antal* (A2), studie*, engelska* (B1), kilo*
 
-**Unit 77** (Glimpses of Sweden Today: vocabulary)  
+**Unit 77** (Glimpses of Sweden Today: reading)  
 väga* (A2), energi* (B1), frihet* (B1), prinsessa* (A2), bevisa* (A2), nät* (A2), hjärna* (A2), gräla* (A2), tillverka* (A2), modern* (A2), faktum* (A2), tjuv* (B1), hovrätt (B1), enligt (A2), konferens*, trösta (B1), åsikt (B1), överklaga (B1), kraft* (B1), service (A2), socialdemokratisk (A2), kommission, fett, fruktansvärd (B1), skämma [skämdes] (B1), stress (A2), positiv (A2), pågå (A2)
 
-**Unit 78** (Glimpses of Sweden Today: vocabulary)  
+**Unit 78** (Glimpses of Sweden Today: reading)  
 yta*, dollar*, gevär* (A2), fattigdom* (A2), råna* (A2), robot* (A2), ladda* (A2), rättvisa* (B1), översätta [översatt]* (B1), kostnad* (B1), vittne* (B1), funka* (B1), svika (B1), terrorism (A2), juli, polisanmäla [polisanmält] (B1), växla, oktober, invånare, arabisk, europeisk (A2), union (A2), norrman (B1), dras (A2), staty (B1), succé (B1), flykt (B1), lax
 
-**Unit 79** (Glimpses of Sweden Today: vocabulary)  
-reparera* (A2), universum*, experiment*, undervisa*, produkt* (A2), armé* (A2), uppsats* (A2), värde* (B1), kontrakt* (A2), plånbok* (B1), verksamhet* (B1), anställd* (A2), kanelbulle, fika, samtala, sambo (B1), hemskt (B1), försäkringsbolag (A2), varenda (B1), kantarell [kantareller] (A2), hemland (A2), motstånd (B1), envis (A2), undvika (B1), utnyttja (A2), citat (A2), reception, hundralapp [hundralappar]
+**Unit 79** (Glimpses of Sweden Today: reading: work and business)  
+reparera* (A2), produkt* (A2), värde* (B1), kontrakt* (A2), plånbok* (B1), verksamhet* (B1), anställd* (A2), försäkringsbolag (A2), hundralapp [hundralappar], universum*, experiment*, undervisa*, armé* (A2), uppsats* (A2), reception, kanelbulle, fika, samtala, sambo (B1), hemskt (B1), varenda (B1), kantarell [kantareller] (A2), hemland (A2), motstånd (B1), envis (A2), undvika (B1), utnyttja (A2), citat (A2)
 
-**Unit 80** (Glimpses of Sweden Today: vocabulary)  
-rabatt*, längd*, föreläsning* (A2), teori* (A2), matte* (B1), anteckning* (B1), höjd* (B1), plugga* (B1), förhandla* (B1), verktyg* (B1), uppfinna* (A2), offer* (B1), inrikesminister, modig (B1), krossa (B1), våg (B1), välkomna, ekologisk (A2), apparat (A2), etta (A2), tillfällig (B1), mitt (A2), gymnasieskola (A2), besvär (A2), ilsken (B1), vigsel (A2), slarvig (A2), jättetrevlig
+**Unit 80** (Glimpses of Sweden Today: reading: science and study)  
+längd*, föreläsning* (A2), teori* (A2), matte* (B1), anteckning* (B1), höjd* (B1), plugga* (B1), verktyg* (B1), uppfinna* (A2), apparat (A2), gymnasieskola (A2), rabatt*, förhandla* (B1), offer* (B1), inrikesminister, modig (B1), krossa (B1), våg (B1), välkomna, ekologisk (A2), etta (A2), tillfällig (B1), mitt (A2), besvär (A2), ilsken (B1), vigsel (A2), slarvig (A2), jättetrevlig

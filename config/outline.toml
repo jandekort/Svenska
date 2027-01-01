@@ -180,9 +180,9 @@ units = [
 title = "Glimpses of Sweden Today"
 themes = ["politics", "science", "business", "education"]
 units = [
-  { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "reading: crime and justice", opens = [], practise = ["mörda/vb", "oskyldig/av", "pistol/nn", "stjäla/vb", "brottsling/nn", "skyldig/av", "bevis/nn", "mördare/nn", "döma/vb", "hot/nn", "attackera/vb", "slåss/vb", "strid/nn"] },
+  { focus = "reading", opens = [] },
+  { focus = "reading", opens = [] },
+  { focus = "reading: work and business", opens = [], practise = ["reparera/vb", "produkt/nn", "värde/nn", "kontrakt/nn", "plånbok/nn", "verksamhet/nn", "anställd/av", "försäkringsbolag/nn", "hundralapp/nn"] },
+  { focus = "reading: science and study", opens = [], practise = ["längd/nn", "föreläsning/nn", "teori/nn", "matte/nn", "anteckning/nn", "höjd/nn", "plugga/vb", "verktyg/nn", "uppfinna/vb", "apparat/nn", "gymnasieskola/nn"] },
 ]

@@ -13937,16 +13937,24 @@
     "business",
     "education"
    ],
-   "focus": "vocabulary",
+   "focus": "reading: crime and justice",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "mörda/vb",
+    "oskyldig/av",
+    "pistol/nn",
+    "stjäla/vb",
+    "brottsling/nn",
+    "skyldig/av",
+    "bevis/nn",
+    "mördare/nn",
+    "döma/vb",
+    "hot/nn",
+    "attackera/vb",
+    "slåss/vb",
+    "strid/nn"
+   ],
    "words": [
-    {
-     "key": "samhälle/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 96
-    },
     {
      "key": "mörda/vb",
      "level": "B1",
@@ -13960,34 +13968,10 @@
      "unlocks": 239
     },
     {
-     "key": "kilometer/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 43
-    },
-    {
-     "key": "attackera/vb",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 289
-    },
-    {
-     "key": "olja/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 105
-    },
-    {
      "key": "pistol/nn",
      "level": "A1",
      "theme": true,
      "unlocks": 36
-    },
-    {
-     "key": "beslut/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 179
     },
     {
      "key": "stjäla/vb",
@@ -13996,16 +13980,88 @@
      "unlocks": 79
     },
     {
-     "key": "rättighet/nn",
+     "key": "brottsling/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 176
+    },
+    {
+     "key": "skyldig/av",
      "level": "A2",
      "theme": true,
-     "unlocks": 77
+     "unlocks": 65
+    },
+    {
+     "key": "bevis/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 111
+    },
+    {
+     "key": "mördare/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 100
+    },
+    {
+     "key": "döma/vb",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 93
+    },
+    {
+     "key": "hot/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 124
+    },
+    {
+     "key": "attackera/vb",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 291
+    },
+    {
+     "key": "slåss/vb",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 89
     },
     {
      "key": "strid/nn",
      "level": "B1",
      "theme": true,
-     "unlocks": 193
+     "unlocks": 194
+    },
+    {
+     "key": "samhälle/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 96
+    },
+    {
+     "key": "kilometer/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 43
+    },
+    {
+     "key": "olja/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 105
+    },
+    {
+     "key": "beslut/nn",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 179
+    },
+    {
+     "key": "rättighet/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 77
     },
     {
      "key": "testa/vb",
@@ -14014,22 +14070,10 @@
      "unlocks": 91
     },
     {
-     "key": "brottsling/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 178
-    },
-    {
      "key": "drottning/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 71
-    },
-    {
-     "key": "skyldig/av",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 65
     },
     {
      "key": "teknik/nn",
@@ -14044,28 +14088,10 @@
      "unlocks": 25
     },
     {
-     "key": "hot/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 124
-    },
-    {
-     "key": "bevis/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 111
-    },
-    {
      "key": "klicka/vb",
      "level": "A1",
      "theme": true,
      "unlocks": 14
-    },
-    {
-     "key": "slåss/vb",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 89
     },
     {
      "key": "koppla/vb",
@@ -14084,18 +14110,6 @@
      "level": "A1",
      "theme": true,
      "unlocks": 16
-    },
-    {
-     "key": "mördare/nn",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 101
-    },
-    {
-     "key": "döma/vb",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 93
     },
     {
      "key": "engelska/nn",
@@ -14122,7 +14136,7 @@
     "business",
     "education"
    ],
-   "focus": "vocabulary",
+   "focus": "reading",
    "opens": [],
    "practise": [],
    "words": [
@@ -14307,7 +14321,7 @@
     "business",
     "education"
    ],
-   "focus": "vocabulary",
+   "focus": "reading",
    "opens": [],
    "practise": [],
    "words": [
@@ -14492,9 +14506,19 @@
     "business",
     "education"
    ],
-   "focus": "vocabulary",
+   "focus": "reading: work and business",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "reparera/vb",
+    "produkt/nn",
+    "värde/nn",
+    "kontrakt/nn",
+    "plånbok/nn",
+    "verksamhet/nn",
+    "anställd/av",
+    "försäkringsbolag/nn",
+    "hundralapp/nn"
+   ],
    "words": [
     {
      "key": "reparera/vb",
@@ -14503,40 +14527,10 @@
      "unlocks": 6
     },
     {
-     "key": "universum/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
-     "key": "experiment/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
-     "key": "undervisa/vb",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 6
-    },
-    {
      "key": "produkt/nn",
      "level": "A2",
      "theme": true,
      "unlocks": 4
-    },
-    {
-     "key": "armé/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 10
-    },
-    {
-     "key": "uppsats/nn",
-     "level": "A2",
-     "theme": true,
-     "unlocks": 6
     },
     {
      "key": "värde/nn",
@@ -14569,6 +14563,54 @@
      "unlocks": 3
     },
     {
+     "key": "försäkringsbolag/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 20
+    },
+    {
+     "key": "hundralapp/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 3
+    },
+    {
+     "key": "universum/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
+    },
+    {
+     "key": "experiment/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
+    },
+    {
+     "key": "undervisa/vb",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 6
+    },
+    {
+     "key": "armé/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 10
+    },
+    {
+     "key": "uppsats/nn",
+     "level": "A2",
+     "theme": true,
+     "unlocks": 6
+    },
+    {
+     "key": "reception/nn",
+     "level": "A1",
+     "theme": false,
+     "unlocks": 7
+    },
+    {
      "key": "kanelbulle/nn",
      "level": "A1",
      "theme": false,
@@ -14597,12 +14639,6 @@
      "level": "B1",
      "theme": false,
      "unlocks": 16
-    },
-    {
-     "key": "försäkringsbolag/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 20
     },
     {
      "key": "varenda/x",
@@ -14651,18 +14687,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 10
-    },
-    {
-     "key": "reception/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 6
-    },
-    {
-     "key": "hundralapp/nn",
-     "level": "A1",
-     "theme": false,
-     "unlocks": 4
     }
    ],
    "sentences": 431
@@ -14677,16 +14701,22 @@
     "business",
     "education"
    ],
-   "focus": "vocabulary",
+   "focus": "reading: science and study",
    "opens": [],
-   "practise": [],
+   "practise": [
+    "längd/nn",
+    "föreläsning/nn",
+    "teori/nn",
+    "matte/nn",
+    "anteckning/nn",
+    "höjd/nn",
+    "plugga/vb",
+    "verktyg/nn",
+    "uppfinna/vb",
+    "apparat/nn",
+    "gymnasieskola/nn"
+   ],
    "words": [
-    {
-     "key": "rabatt/nn",
-     "level": "A1",
-     "theme": true,
-     "unlocks": 3
-    },
     {
      "key": "längd/nn",
      "level": "A1",
@@ -14730,12 +14760,6 @@
      "unlocks": 10
     },
     {
-     "key": "förhandla/vb",
-     "level": "B1",
-     "theme": true,
-     "unlocks": 8
-    },
-    {
      "key": "verktyg/nn",
      "level": "B1",
      "theme": true,
@@ -14746,6 +14770,30 @@
      "level": "A2",
      "theme": true,
      "unlocks": 5
+    },
+    {
+     "key": "apparat/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 18
+    },
+    {
+     "key": "gymnasieskola/nn",
+     "level": "A2",
+     "theme": false,
+     "unlocks": 15
+    },
+    {
+     "key": "rabatt/nn",
+     "level": "A1",
+     "theme": true,
+     "unlocks": 3
+    },
+    {
+     "key": "förhandla/vb",
+     "level": "B1",
+     "theme": true,
+     "unlocks": 8
     },
     {
      "key": "offer/nn",
@@ -14790,12 +14838,6 @@
      "unlocks": 18
     },
     {
-     "key": "apparat/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 18
-    },
-    {
      "key": "etta/nn",
      "level": "A2",
      "theme": false,
@@ -14812,12 +14854,6 @@
      "level": "A2",
      "theme": false,
      "unlocks": 26
-    },
-    {
-     "key": "gymnasieskola/nn",
-     "level": "A2",
-     "theme": false,
-     "unlocks": 15
     },
     {
      "key": "besvär/nn",

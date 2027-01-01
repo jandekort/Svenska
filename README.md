@@ -100,6 +100,14 @@ held back for it; candidates for it may also come from sentences that became usa
 earlier unit and were never proposed. A listed word that is not yet taught is taught in
 that unit.
 
+**A unit's title is a promise, and the outline keeps it.** `focus` is only text. A title
+that names a topic must come with something that enforces it: `opens` or `practise` for
+grammar, a `practise` list of words for a vocabulary topic (as in chapter 16: the words
+are then taught in that unit whatever else changes in the plan, and its sentences show
+them). A unit without either is titled "vocabulary", "consolidation" or "reading". The check is in
+`build/reports/status.md`: the column *on topic* counts the final sentences that show what
+the unit opens or practises, and a fully judged unit with fewer than 15 gets a warning.
+
 `config/themes.toml`: word lists per theme. They are used twice. In planning, a listed word
 is favoured in chapters with that theme, but only planned if its level and sentence support
 allow. In choosing sentences, a sentence containing a listed noun counts as on theme
@@ -197,7 +205,7 @@ Open `docs/index.html` in a browser (double-click; no server needed).
 
 - **Outline.** The 16 chapters and 80 units, each with its topic, how many sentences it
   has, and how many of them you have learnt. Units with a grammar topic are printed bold;
-  the others ("vocabulary", "consolidation") are printed lighter.
+  the others ("vocabulary", "consolidation", "reading") are printed lighter.
 - **Unit page.** The practice settings, a "Grammar" button that opens the unit's grammar
   note, and two lists that start closed: the unit's new words with their common forms, and
   all its sentences with translations.
@@ -232,7 +240,7 @@ gives lines to append to `verdicts/human.jsonl`.
 | `build/reports/plan.md` | Which words does each unit teach, and how many sentences does it have? |
 | `build/vocabulary.tsv` | The same as a table, with level, theme mark and usual written forms |
 | `build/reports/extract.md` | What is in the pool, and what was dropped? |
-| `build/reports/status.md` | How far is each unit: candidates, judged, rejected, final; errors and warnings |
+| `build/reports/status.md` | How far is each unit: candidates, judged, rejected, final, on topic, on theme; errors and warnings |
 
 ## Sources and credit
 

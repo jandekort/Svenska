@@ -2099,32 +2099,32 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 75	15	tvättmedel/nn	A1	0	5	tvättmedel tvättmedlen tvättmedlet
 75	15	träff/nn	A1	0	14	träff träffarna träffen träffar
 75	15	meteorolog/nn	A1	0	5	meteorolog meteorologerna
-76	16	samhälle/nn	A2	1	96	samhället samhälle samhällen samhällets
 76	16	mörda/vb	B1	1	245	mördade mördad mördades mördat
 76	16	oskyldig/av	B1	1	239	oskyldig oskyldiga oskyldigt oskyldige
-76	16	kilometer/nn	A1	1	43	kilometer kilometers kilometerna
-76	16	attackera/vb	B1	1	289	attackerade attackerat attackera attackerar
-76	16	olja/nn	A2	1	105	olja oljan oljor oljorna
 76	16	pistol/nn	A1	1	36	pistol pistolen pistoler pistolerna
-76	16	beslut/nn	B1	1	179	beslut beslutet besluten besluts-
 76	16	stjäla/vb	A2	1	79	stulit stal stjäl stulen
-76	16	rättighet/nn	A2	1	77	rättigheter rättigheterna rättighet
-76	16	strid/nn	B1	1	193	striderna strider strid striden
-76	16	testa/vb	A2	1	91	testa testade testat testar
-76	16	brottsling/nn	B1	1	178	brottslingar brottslingarna brottsling brottslingen
-76	16	drottning/nn	A2	1	71	drottning drottningen drottningens drottningar
+76	16	brottsling/nn	B1	1	176	brottslingar brottslingarna brottsling brottslingen
 76	16	skyldig/av	A2	1	65	skyldig skyldiga skyldige skyldigt
+76	16	bevis/nn	B1	1	111	bevis bevisen beviset
+76	16	mördare/nn	B1	1	100	mördaren mördare mördarna mördarens
+76	16	döma/vb	B1	1	93	dömde dömer dömt döma
+76	16	hot/nn	B1	1	124	hot hoten hotet
+76	16	attackera/vb	B1	1	291	attackerade attackerat attackera attackerar
+76	16	slåss/vb	B1	1	89	slåss slogs slagits
+76	16	strid/nn	B1	1	194	striderna strider strid striden
+76	16	samhälle/nn	A2	1	96	samhället samhälle samhällen samhällets
+76	16	kilometer/nn	A1	1	43	kilometer kilometers kilometerna
+76	16	olja/nn	A2	1	105	olja oljan oljor oljorna
+76	16	beslut/nn	B1	1	179	beslut beslutet besluten besluts-
+76	16	rättighet/nn	A2	1	77	rättigheter rättigheterna rättighet
+76	16	testa/vb	A2	1	91	testa testade testat testar
+76	16	drottning/nn	A2	1	71	drottning drottningen drottningens drottningar
 76	16	teknik/nn	A2	1	56	teknik tekniken tekniker teknikens
 76	16	mäta/vb	A1	1	25	mäta mäter mätt mätte
-76	16	hot/nn	B1	1	124	hot hoten hotet
-76	16	bevis/nn	B1	1	111	bevis bevisen beviset
 76	16	klicka/vb	A1	1	14	klicka klickade klickar klickande
-76	16	slåss/vb	B1	1	89	slåss slogs slagits
 76	16	koppla/vb	A1	1	20	koppla kopplades kopplade kopplar
 76	16	antal/nn	A2	1	40	antalet antal
 76	16	studie/nn	A1	1	16	studier studien studierna studie
-76	16	mördare/nn	B1	1	101	mördaren mördare mördarna mördarens
-76	16	döma/vb	B1	1	93	dömde dömer dömt döma
 76	16	engelska/nn	B1	1	55	engelska engelskan
 76	16	kilo/nn	A1	1	13	kilo
 77	16	väga/vb	A2	1	38	väger vägde väga vägt
@@ -2184,23 +2184,25 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 78	16	flykt/nn	B1	0	59	flykt flykten flyktens
 78	16	lax/nn	A1	0	10	lax laxen laxar
 79	16	reparera/vb	A2	1	6	reparera reparerar repareras reparerats
-79	16	universum/nn	A1	1	6	universum universums
-79	16	experiment/nn	A1	1	6	experiment experimenten experimentet
-79	16	undervisa/vb	A1	1	6	undervisa undervisar undervisade undervisades
 79	16	produkt/nn	A2	1	4	produkter produkt produkten
-79	16	armé/nn	A2	1	10	armé armén arméer arméerna
-79	16	uppsats/nn	A2	1	6	uppsats uppsatser uppsatserna
 79	16	värde/nn	B1	1	26	värde värdet värden värdens
 79	16	kontrakt/nn	A2	1	10	kontrakt kontraktet kontrakten
 79	16	plånbok/nn	B1	1	19	plånboken plånbok plånböcker
 79	16	verksamhet/nn	B1	1	10	verksamhet verksamheten verksamheter verksamheterna
 79	16	anställd/av	A2	1	3	anställd anställda
+79	16	försäkringsbolag/nn	A2	0	20	försäkringsbolaget försäkringsbolag försäkringsbolagen
+79	16	hundralapp/nn	A1	0	3	hundralappar hundralappen
+79	16	universum/nn	A1	1	6	universum universums
+79	16	experiment/nn	A1	1	6	experiment experimenten experimentet
+79	16	undervisa/vb	A1	1	6	undervisa undervisar undervisade undervisades
+79	16	armé/nn	A2	1	10	armé armén arméer arméerna
+79	16	uppsats/nn	A2	1	6	uppsats uppsatser uppsatserna
+79	16	reception/nn	A1	0	7	receptionen reception
 79	16	kanelbulle/nn	A1	0	6	kanelbullar kanelbulle kanelbullen
 79	16	fika/vb	A1	0	7	fikar fika fikade
 79	16	samtala/vb	A1	0	10	samtala samtalade samtalar samtalat
 79	16	sambo/nn	B1	0	28	sambo sambos sambon sambor
 79	16	hemskt/x	B1	0	16	hemskt
-79	16	försäkringsbolag/nn	A2	0	20	försäkringsbolaget försäkringsbolag försäkringsbolagen
 79	16	varenda/x	B1	0	37	varenda vartenda
 79	16	kantarell/nn	A2	0	16	kantareller kantarellen kantarellerna
 79	16	hemland/nn	A2	0	25	hemland hemländer hemlandet hemlandets
@@ -2209,9 +2211,6 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 79	16	undvika/vb	B1	0	42	undvek undvika undvik undviker
 79	16	utnyttja/vb	A2	0	22	utnyttjade utnyttja utnyttjar utnyttjat
 79	16	citat/nn	A2	0	10	citat citaten citatet
-79	16	reception/nn	A1	0	6	receptionen reception
-79	16	hundralapp/nn	A1	0	4	hundralappar hundralappen
-80	16	rabatt/nn	A1	1	3	rabatten rabatt rabatter rabatterna
 80	16	längd/nn	A1	1	5	längd längden längder
 80	16	föreläsning/nn	A2	1	7	föreläsningar föreläsningen föreläsning föreläsningarna
 80	16	teori/nn	A2	1	8	teori teorier teorierna teorin
@@ -2219,9 +2218,12 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 80	16	anteckning/nn	B1	1	11	anteckningar anteckning anteckningarna
 80	16	höjd/nn	B1	1	14	höjden höjd höjderna höjders
 80	16	plugga/vb	B1	1	10	plugga pluggar
-80	16	förhandla/vb	B1	1	8	förhandla förhandlar förhandlade förhandlat
 80	16	verktyg/nn	B1	1	9	verktyg verktygen verktyget
 80	16	uppfinna/vb	A2	1	5	uppfann uppfanns uppfinna uppfunnen
+80	16	apparat/nn	A2	0	18	apparaten apparat apparater apparaterna
+80	16	gymnasieskola/nn	A2	0	15	gymnasieskola gymnasieskolan gymnasieskolor gymnasieskolorna
+80	16	rabatt/nn	A1	1	3	rabatten rabatt rabatter rabatterna
+80	16	förhandla/vb	B1	1	8	förhandla förhandlar förhandlade förhandlat
 80	16	offer/nn	B1	1	12	offer offren offret offrens
 80	16	inrikesminister/nn	A1	0	12	inrikesminister inrikesministern
 80	16	modig/av	B1	0	30	modig modigt modiga modigare
@@ -2229,11 +2231,9 @@ unit	chapter	key	level	on_theme	sentences_unlocked	common_forms
 80	16	våg/nn	B1	0	34	vågor vågorna våg vågen
 80	16	välkomna/vb	A1	0	9	välkomna välkomnande välkomnade välkomnar
 80	16	ekologisk/av	A2	0	18	ekologisk ekologiskt ekologiska
-80	16	apparat/nn	A2	0	18	apparaten apparat apparater apparaterna
 80	16	etta/nn	A2	0	25	etta ettan ettor ettorna
 80	16	tillfällig/av	B1	0	44	tillfälligt tillfällig tillfälliga
 80	16	mitt/nn	A2	0	26	mitten mitt mittens
-80	16	gymnasieskola/nn	A2	0	15	gymnasieskola gymnasieskolan gymnasieskolor gymnasieskolorna
 80	16	besvär/nn	A2	0	15	besvär besväret besvären
 80	16	ilsken/av	B1	0	29	ilsket ilskna ilsken
 80	16	vigsel/nn	A2	0	8	vigsel vigseln vigslarna
