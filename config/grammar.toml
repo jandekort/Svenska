@@ -164,7 +164,7 @@ rows = [["this, these", "den här bilen", "det här huset", "de här bilarna"],
 
 [unit.18]
 note = "den, det and de are the personal pronouns (personliga pronomen) for things. det is also used without referring to anything: Det regnar. Det är kallt."
-examples = ["8s:13b6b2e", "8s:f9792ce", "lb:b14ea0acb-b1927f881"]   # Den finns på museet. / De säljer saker på gatan. / Varför frågar du om det?
+examples = ["8s:13b6b2e", "8s:f9792ce", "8s:f97032a"]   # Den finns på museet. / De säljer saker på gatan. / De jobbar extra mycket.
 [[unit.18.table]]
 head = ["refers to", "subject", "object", "example"]
 rows = [["an en-word", "den", "den", "Var är boken? Den är här."],
@@ -218,7 +218,7 @@ rows = [["vara", "är", "var", "varit"], ["ha", "har", "hade", "haft"], ["komma"
 
 [unit.23]
 note = "In a subordinate clause (bisats), after att, om, när, som or eftersom, the adverb comes before the verb."
-examples = ["8s:0616b9d", "ct:f0985452-f0c0a6d1", "ct:a408fe7-a42dc58"]   # Regeringen säger att det inte är sant. / Hon säger att hon inte har någon telefon. / Morfar köper aldrig saker som han inte behöver.
+examples = ["ct:f0709619-f087285d", "ct:f0985452-f0c0a6d1", "ct:a408fe7-a42dc58"]   # Han säger att han inte vet. / Hon säger att hon inte har någon telefon. / Morfar köper aldrig saker som han inte behöver.
 [[unit.23.table]]
 head = ["clause", "order", "example"]
 rows = [["main clause", "verb, inte", "Han kommer inte."],

@@ -461,3 +461,4 @@
 {"id": "r1:d39be1522-d3901c346", "verdict": "reject", "reason": "needs context: 'likadant' refers to an unseen action"}
 {"id": "r1:f78f077d-f7855865", "verdict": "reject", "reason": "fragment without subject; needs context"}
 {"id": "r1:4e0b4da45-4e0c24cf3", "verdict": "ok", "en": ["Will you be able to sleep here on the bench?", "Are you going to be able to sleep here on the bench?"]}
+{"id": "lb:b16508a83-b12a4697e", "verdict": "ok", "en": ["He had two friends."]}

@@ -1,7 +1,7 @@
 {"id": "r1:ebc072793-ebcd5c714", "unit": 41, "sv": "De behövde inte mer kött.", "en": ["They did not need more meat.", "They did not need any more meat."], "source": "Bonnier novels", "targets": ["cmp", "kött/nn", "mer/x"]}
 {"id": "ct:1a8429ed-1ae03b00", "unit": 41, "sv": "Renate promenerar hem efter lunchen.", "en": ["Renate walks home after lunch.", "Renate is walking home after lunch.", "Renate walks home after the lunch."], "source": "COCTAILL", "targets": ["lunch/nn"]}
-{"id": "ct:1a90bce0-1a61f161", "unit": 41, "sv": "Jag älskar att laga mat!", "en": ["I love to cook!", "I love cooking!"], "source": "COCTAILL", "targets": ["laga/vb"]}
 {"id": "ct:a227862-a210237", "unit": 41, "sv": "När brukar de äta middag?", "en": ["When do they usually eat dinner?", "When do they usually have dinner?"], "source": "COCTAILL", "targets": ["middag/nn"]}
+{"id": "ct:1a90bce0-1a61f161", "unit": 41, "sv": "Jag älskar att laga mat!", "en": ["I love to cook!", "I love cooking!"], "source": "COCTAILL", "targets": ["laga/vb"]}
 {"id": "r1:22c4c85c5-22cd10e56", "unit": 41, "sv": "Teet var sött och starkt.", "en": ["The tea was sweet and strong."], "source": "Bonnier novels", "targets": ["stark/av", "söt/av"]}
 {"id": "ct:1a38f781-1a1e0370", "unit": 41, "sv": "Svenska äpplen kommer i augusti.", "en": ["Swedish apples come in August.", "Swedish apples arrive in August."], "source": "COCTAILL", "targets": ["äpple/nn"]}
 {"id": "ct:a20ae98-a22ef10", "unit": 41, "sv": "Kan du baka bröd?", "en": ["Can you bake bread?"], "source": "COCTAILL", "targets": ["baka/vb"]}
@@ -21,13 +21,13 @@
 {"id": "ct:f0378c98-f0afbfd3", "unit": 41, "sv": "Min läkare tillåter inte alkohol.", "en": ["My doctor does not allow alcohol.", "My doctor does not permit alcohol."], "source": "COCTAILL", "targets": ["alkohol/nn", "tillåta/vb"]}
 {"id": "8s:8822354", "unit": 41, "sv": "Äggen har blivit dubbelt så dyra.", "en": ["The eggs have become twice as expensive."], "source": "8 Sidor", "targets": ["dubbel/av", "ägg/nn"]}
 {"id": "8s:c45e276", "unit": 41, "sv": "Svenskarna äter allt mer kött.", "en": ["The Swedes are eating more and more meat.", "The Swedes eat more and more meat.", "Swedes are eating more and more meat."], "source": "8 Sidor", "targets": ["cmp", "kött/nn", "mer/x"]}
-{"id": "ct:4c634321-4c721918", "unit": 41, "sv": "Lennarts far lagade aldrig mat.", "en": ["Lennart's father never cooked.", "Lennart's father never cooked food."], "source": "COCTAILL", "targets": ["laga/vb"]}
 {"id": "r1:8e81d8c07-8e870cd2d", "unit": 41, "sv": "Vi får en fin middag.", "en": ["We are getting a nice dinner.", "We will get a nice dinner."], "source": "Bonnier novels", "targets": ["middag/nn"]}
+{"id": "ct:4c634321-4c721918", "unit": 41, "sv": "Lennarts far lagade aldrig mat.", "en": ["Lennart's father never cooked.", "Lennart's father never cooked food."], "source": "COCTAILL", "targets": ["laga/vb"]}
 {"id": "lb:1029960d-10d8a1e8", "unit": 41, "sv": "Emil, du är så söt!", "en": ["Emil, you are so cute!", "Emil, you are so sweet!"], "source": "LäSBarT", "targets": ["söt/av"]}
 {"id": "lb:2a55c633-2a3aae06", "unit": 41, "sv": "Edvin letar efter sitt äpple.", "en": ["Edvin is looking for his apple.", "Edvin looks for his apple."], "source": "LäSBarT", "targets": ["äpple/nn"]}
 {"id": "ct:a2a28b6-a2d4966", "unit": 41, "sv": "Brukar du baka bröd?", "en": ["Do you usually bake bread?"], "source": "COCTAILL", "targets": ["baka/vb"]}
-{"id": "r1:749de62d2-749e38065", "unit": 41, "sv": "Vill du ha en öl?", "en": ["Do you want a beer?", "Would you like a beer?"], "source": "Bonnier novels", "targets": ["öl/nn"]}
 {"id": "r1:4b7a5ce72-4b777130a", "unit": 41, "sv": "Tom gick omkring med vinet.", "en": ["Tom walked around with the wine.", "Tom went around with the wine."], "source": "Bonnier novels", "targets": ["vin/nn"]}
+{"id": "r1:749de62d2-749e38065", "unit": 41, "sv": "Vill du ha en öl?", "en": ["Do you want a beer?", "Would you like a beer?"], "source": "Bonnier novels", "targets": ["öl/nn"]}
 {"id": "8s:06a1d5b", "unit": 41, "sv": "Vilken glass är din favorit?", "en": ["Which ice cream is your favourite?", "Which ice cream is your favorite?"], "source": "8 Sidor", "targets": ["glass/nn"]}
 {"id": "ct:fac21f15-fa633b07", "unit": 41, "sv": "Vi hade inte något vitt vin.", "en": ["We did not have any white wine.", "We had no white wine."], "source": "COCTAILL", "targets": ["vid/av", "vin/nn"]}
 {"id": "lb:2a6fef59-2a2c39e5", "unit": 41, "sv": "Berra och jag går sist.", "en": ["Berra and I go last.", "Berra and I walk last.", "Berra and I are walking last."], "source": "LäSBarT", "targets": ["sist/x"]}
@@ -62,6 +62,7 @@
 {"id": "8s:0a92d83", "unit": 41, "sv": "Det vill de inte tillåta.", "en": ["They do not want to allow that.", "They do not want to allow it."], "source": "8 Sidor", "targets": ["tillåta/vb"]}
 {"id": "lb:32ed40228-328a5e2a5", "unit": 41, "sv": "De spelar dubbel tillsammans.", "en": ["They play doubles together.", "They are playing doubles together."], "source": "LäSBarT", "targets": ["dubbel/av"]}
 {"id": "lb:b117e8639-b12d1c891", "unit": 41, "sv": "Jag hade redan missat lunchen.", "en": ["I had already missed the lunch.", "I had already missed lunch."], "source": "LäSBarT", "targets": ["lunch/nn"]}
+{"id": "lb:2a6aa072-2a692536", "unit": 41, "sv": "Det är deras middag.", "en": ["It is their dinner.", "That is their dinner."], "source": "LäSBarT", "targets": ["middag/nn"]}
 {"id": "lb:2a9cb24b-2a5b2733", "unit": 41, "sv": "Mamma håller på att laga middagen.", "en": ["Mom is cooking the dinner.", "Mom is making the dinner.", "Mom is cooking dinner."], "source": "LäSBarT", "targets": ["laga/vb", "middag/nn"]}
 {"id": "r1:6e5a02b67-6e52170ad", "unit": 41, "sv": "Det måste ha varit det där söta vinet.", "en": ["It must have been that sweet wine."], "source": "Bonnier novels", "targets": ["söt/av", "vin/nn"]}
 {"id": "ct:a2dd232-a21fbfd", "unit": 41, "sv": "På bordet ligger fem äpplen.", "en": ["There are five apples on the table.", "Five apples are lying on the table.", "On the table there are five apples."], "source": "COCTAILL", "targets": ["äpple/nn"]}
@@ -78,7 +79,6 @@
 {"id": "8s:7b25270", "unit": 41, "sv": "Plast är dåligt för naturen.", "en": ["Plastic is bad for nature."], "source": "8 Sidor", "targets": ["plast/nn"]}
 {"id": "8s:03a9a8c", "unit": 41, "sv": "Det är dubbelt så många.", "en": ["That is twice as many.", "It is twice as many."], "source": "8 Sidor", "targets": ["dubbel/av"]}
 {"id": "r1:cb4f63a7a-cb40aa0e7", "unit": 41, "sv": "Efter lunch var hon tillbaka.", "en": ["After lunch she was back."], "source": "Bonnier novels", "targets": ["lunch/nn"]}
-{"id": "lb:2a6aa072-2a692536", "unit": 41, "sv": "Det är deras middag.", "en": ["It is their dinner.", "That is their dinner."], "source": "LäSBarT", "targets": ["middag/nn"]}
 {"id": "ct:a2e0e5e-a2dd062", "unit": 41, "sv": "Han bakar inte bröd.", "en": ["He does not bake bread.", "He is not baking bread."], "source": "COCTAILL", "targets": ["baka/vb"]}
 {"id": "ct:a230f86-a2f699c", "unit": 41, "sv": "Till maten dricker han öl.", "en": ["With the food he drinks beer.", "He drinks beer with his food.", "He drinks beer with the food."], "source": "COCTAILL", "targets": ["öl/nn"]}
 {"id": "lb:2ac16c7e-2a0846d5", "unit": 41, "sv": "Inez ser på glassen.", "en": ["Inez looks at the ice cream.", "Inez is looking at the ice cream."], "source": "LäSBarT", "targets": ["glass/nn"]}

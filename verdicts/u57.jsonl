@@ -519,3 +519,5 @@
 {"id": "8s:13e5d44", "verdict": "ok", "en": ["Today the men will compete in the relay.", "Today the men are going to compete in the relay."]}
 {"id": "lb:2a115965-2a19a3a7", "verdict": "ok", "en": ["Pellejöns jumps up into the bed again.", "Pellejöns is jumping up into the bed again.", "Pellejöns jumps up onto the bed again."]}
 {"id": "lb:32fd2eec9-3229dcb18", "verdict": "reject", "reason": "needs context: unclear 'de' and 'skatten'; omitted 'har' not to imitate"}
+{"id": "8s:0a4631e", "verdict": "reject", "reason": "specific organisation a learner cannot place (Folkets Husby); needs context"}
+{"id": "ct:2c0d74c6-2cf55a6d", "verdict": "ok", "en": ["He answered that he unfortunately cannot.", "He replied that he unfortunately cannot.", "He answered that unfortunately he cannot."]}

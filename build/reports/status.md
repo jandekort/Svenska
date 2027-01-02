@@ -13,72 +13,72 @@ None.
 ## Warnings
 
 - 109 sentence(s) were judged twice; the first verdict counts. 6 of the second verdicts disagree: u13.jsonl line 156 (8s:0a3fe54), u13.jsonl line 168 (8s:cc2e644), u13.jsonl line 174 (lb:327594214-324ed3380), u13.jsonl line 185 (lb:b162170d3-b17c85b6e), u13.jsonl line 219 (lb:325258bfa-32f03594e), u13.jsonl line 272 (lb:b1af4a9f0-b1c7592fb)
-- u08: its topic (telling time) shows in only 13 of 100 sentences
-- u19: its topic (finding the way: vänster, höger, rakt fram) shows in only 12 of 100 sentences
+- u08: its topic (telling time) shows in only 14 of 100 sentences
+- u19: its topic (finding the way: vänster, höger, rakt fram) shows in only 11 of 100 sentences
 
 ## Units
 
 | unit | chapter | words | pool | candidates | judged | rejected | final | words under minimum | on topic | on theme |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Getting Around | 28 | 460 | 200 | 200 | 72 | 100 | 2 |  | 0 |
-| 2 | Getting Around | 28 | 519 | 200 | 200 | 64 | 100 | 5 | 36 | 30 |
-| 3 | Getting Around | 28 | 905 | 200 | 200 | 44 | 100 | 7 |  | 27 |
-| 4 | Getting Around | 28 | 1401 | 200 | 200 | 49 | 100 | 3 | 42 | 40 |
-| 5 | Getting Around | 28 | 933 | 200 | 200 | 74 | 100 | 7 | 25 | 16 |
-| 6 | People and Time | 28 | 1560 | 200 | 200 | 43 | 100 | 1 | 30 | 47 |
-| 7 | People and Time | 28 | 1654 | 200 | 200 | 68 | 100 | 5 | 28 | 46 |
-| 8 | People and Time | 28 | 895 | 200 | 200 | 56 | 100 | 5 | 13 | 57 |
-| 9 | People and Time | 28 | 805 | 200 | 200 | 37 | 100 | 2 | 31 | 61 |
-| 10 | People and Time | 28 | 623 | 200 | 200 | 54 | 100 | 3 | 26 | 52 |
-| 11 | Family and Occupation | 28 | 2097 | 200 | 200 | 43 | 100 | 2 | 47 | 79 |
-| 12 | Family and Occupation | 28 | 1524 | 200 | 200 | 63 | 100 | 5 | 20 | 62 |
-| 13 | Family and Occupation | 28 | 1101 | 200 | 200 | 62 | 100 | 4 | 25 | 59 |
-| 14 | Family and Occupation | 28 | 457 | 200 | 200 | 54 | 100 | 5 | 24 | 65 |
-| 15 | Family and Occupation | 28 | 1141 | 200 | 200 | 52 | 100 | 4 | 26 | 52 |
-| 16 | Places and the Arts | 28 | 1653 | 200 | 200 | 51 | 100 | 2 | 25 | 59 |
-| 17 | Places and the Arts | 28 | 1192 | 200 | 200 | 41 | 100 | 4 | 29 | 50 |
-| 18 | Places and the Arts | 28 | 658 | 200 | 200 | 64 | 100 | 6 | 27 | 70 |
-| 19 | Places and the Arts | 28 | 417 | 200 | 200 | 63 | 100 | 4 | 12 | 60 |
-| 20 | Places and the Arts | 28 | 638 | 200 | 200 | 62 | 100 | 6 | 29 | 43 |
-| 21 | A Place to Live | 28 | 3425 | 200 | 200 | 44 | 100 | 4 | 28 | 79 |
-| 22 | A Place to Live | 28 | 13462 | 200 | 200 | 47 | 100 | 3 | 44 | 69 |
-| 23 | A Place to Live | 28 | 2352 | 200 | 200 | 62 | 100 | 3 | 18 | 76 |
-| 24 | A Place to Live | 28 | 1722 | 200 | 200 | 56 | 100 | 5 |  | 71 |
-| 25 | A Place to Live | 28 | 1688 | 200 | 200 | 51 | 100 | 2 |  | 83 |
-| 26 | Everyday Life | 28 | 2185 | 200 | 200 | 37 | 100 | 0 |  | 93 |
-| 27 | Everyday Life | 28 | 1415 | 200 | 200 | 52 | 100 | 4 |  | 72 |
-| 28 | Everyday Life | 28 | 1984 | 200 | 200 | 55 | 100 | 4 | 26 | 62 |
-| 29 | Everyday Life | 28 | 1816 | 200 | 200 | 45 | 100 | 3 |  | 69 |
-| 30 | Everyday Life | 28 | 951 | 200 | 200 | 51 | 100 | 0 |  | 62 |
-| 31 | Work, Money and School | 28 | 7665 | 200 | 200 | 43 | 100 | 5 | 30 | 83 |
-| 32 | Work, Money and School | 28 | 1686 | 200 | 200 | 67 | 100 | 2 | 15 | 68 |
-| 33 | Work, Money and School | 28 | 1399 | 200 | 200 | 58 | 100 | 3 | 23 | 68 |
-| 34 | Work, Money and School | 28 | 1934 | 200 | 200 | 61 | 100 | 5 | 26 | 66 |
-| 35 | Work, Money and School | 28 | 697 | 200 | 200 | 64 | 100 | 6 |  | 65 |
-| 36 | Clothes and Things | 28 | 1351 | 200 | 200 | 55 | 100 | 3 | 26 | 42 |
-| 37 | Clothes and Things | 28 | 1076 | 200 | 200 | 75 | 100 | 5 | 20 | 66 |
-| 38 | Clothes and Things | 28 | 7326 | 200 | 200 | 59 | 100 | 5 | 34 | 69 |
-| 39 | Clothes and Things | 28 | 1341 | 200 | 200 | 45 | 100 | 5 | 25 | 65 |
-| 40 | Clothes and Things | 28 | 1039 | 200 | 200 | 65 | 100 | 5 | 27 | 50 |
-| 41 | Food and Drink | 28 | 9987 | 200 | 200 | 40 | 100 | 3 | 31 | 62 |
-| 42 | Food and Drink | 28 | 1096 | 200 | 200 | 52 | 100 | 4 | 24 | 47 |
-| 43 | Food and Drink | 28 | 1241 | 200 | 200 | 68 | 100 | 7 | 31 | 64 |
-| 44 | Food and Drink | 28 | 10663 | 200 | 200 | 40 | 100 | 5 | 35 | 70 |
-| 45 | Food and Drink | 28 | 1527 | 200 | 200 | 52 | 100 | 4 |  | 50 |
-| 46 | Free Time and the Arts | 28 | 9439 | 200 | 200 | 59 | 100 | 9 | 30 | 52 |
-| 47 | Free Time and the Arts | 28 | 6631 | 200 | 200 | 44 | 100 | 2 | 21 | 51 |
-| 48 | Free Time and the Arts | 28 | 4861 | 200 | 200 | 69 | 100 | 6 | 23 | 50 |
-| 49 | Free Time and the Arts | 28 | 2552 | 200 | 200 | 59 | 100 | 5 | 25 | 29 |
-| 50 | Free Time and the Arts | 28 | 2040 | 200 | 200 | 63 | 100 | 8 | 27 | 30 |
-| 51 | Countries, Travel and People | 28 | 3044 | 200 | 200 | 65 | 100 | 3 | 25 | 80 |
-| 52 | Countries, Travel and People | 28 | 1234 | 200 | 200 | 49 | 100 | 1 | 21 | 67 |
-| 53 | Countries, Travel and People | 28 | 1602 | 200 | 200 | 73 | 100 | 8 | 26 | 69 |
-| 54 | Countries, Travel and People | 28 | 1089 | 200 | 200 | 75 | 100 | 4 |  | 62 |
-| 55 | Countries, Travel and People | 28 | 1386 | 200 | 200 | 53 | 100 | 1 |  | 50 |
-| 56 | People and Communication | 28 | 1608 | 200 | 200 | 62 | 100 | 5 | 21 | 65 |
-| 57 | People and Communication | 28 | 1159 | 200 | 200 | 75 | 100 | 7 | 21 | 53 |
-| 58 | People and Communication | 28 | 2157 | 200 | 200 | 57 | 100 | 5 | 23 | 42 |
-| 59 | People and Communication | 28 | 1600 | 200 | 200 | 66 | 100 | 3 |  | 61 |
+| 1 | Getting Around | 28 | 454 | 200 | 200 | 70 | 100 | 2 |  | 6 |
+| 2 | Getting Around | 28 | 624 | 200 | 200 | 62 | 100 | 5 | 47 | 26 |
+| 3 | Getting Around | 28 | 803 | 200 | 200 | 51 | 100 | 8 |  | 26 |
+| 4 | Getting Around | 28 | 1437 | 200 | 200 | 46 | 100 | 4 | 42 | 41 |
+| 5 | Getting Around | 28 | 1054 | 200 | 200 | 75 | 100 | 8 | 23 | 16 |
+| 6 | People and Time | 28 | 1469 | 200 | 200 | 43 | 100 | 3 | 30 | 51 |
+| 7 | People and Time | 28 | 1683 | 200 | 200 | 59 | 100 | 2 | 28 | 46 |
+| 8 | People and Time | 28 | 890 | 200 | 200 | 54 | 100 | 6 | 14 | 59 |
+| 9 | People and Time | 28 | 804 | 200 | 200 | 41 | 100 | 2 | 31 | 60 |
+| 10 | People and Time | 28 | 776 | 200 | 200 | 52 | 100 | 3 | 25 | 48 |
+| 11 | Family and Occupation | 28 | 2104 | 200 | 200 | 41 | 100 | 2 | 51 | 76 |
+| 12 | Family and Occupation | 28 | 1504 | 200 | 200 | 60 | 100 | 3 | 21 | 62 |
+| 13 | Family and Occupation | 28 | 988 | 200 | 200 | 63 | 100 | 5 | 26 | 63 |
+| 14 | Family and Occupation | 28 | 464 | 200 | 200 | 56 | 100 | 5 | 23 | 66 |
+| 15 | Family and Occupation | 28 | 1027 | 200 | 200 | 60 | 100 | 6 | 28 | 44 |
+| 16 | Places and the Arts | 28 | 1740 | 200 | 200 | 50 | 100 | 2 | 26 | 59 |
+| 17 | Places and the Arts | 28 | 1198 | 200 | 200 | 38 | 100 | 1 | 25 | 49 |
+| 18 | Places and the Arts | 28 | 576 | 200 | 200 | 70 | 100 | 4 | 29 | 63 |
+| 19 | Places and the Arts | 28 | 573 | 200 | 200 | 57 | 100 | 5 | 11 | 68 |
+| 20 | Places and the Arts | 28 | 596 | 200 | 200 | 59 | 100 | 5 | 29 | 45 |
+| 21 | A Place to Live | 28 | 3435 | 200 | 200 | 44 | 100 | 4 | 28 | 79 |
+| 22 | A Place to Live | 28 | 13991 | 200 | 200 | 47 | 100 | 3 | 44 | 71 |
+| 23 | A Place to Live | 28 | 1809 | 200 | 200 | 57 | 100 | 3 | 21 | 75 |
+| 24 | A Place to Live | 28 | 1736 | 200 | 200 | 57 | 100 | 5 |  | 68 |
+| 25 | A Place to Live | 28 | 1823 | 200 | 200 | 56 | 100 | 3 |  | 86 |
+| 26 | Everyday Life | 28 | 2228 | 200 | 200 | 35 | 100 | 0 |  | 93 |
+| 27 | Everyday Life | 28 | 1239 | 200 | 200 | 49 | 100 | 3 |  | 71 |
+| 28 | Everyday Life | 28 | 1983 | 200 | 200 | 55 | 100 | 4 | 26 | 62 |
+| 29 | Everyday Life | 28 | 1807 | 200 | 200 | 44 | 100 | 2 |  | 69 |
+| 30 | Everyday Life | 28 | 951 | 200 | 200 | 48 | 100 | 0 |  | 65 |
+| 31 | Work, Money and School | 28 | 7637 | 200 | 200 | 43 | 100 | 5 | 30 | 83 |
+| 32 | Work, Money and School | 28 | 1685 | 200 | 200 | 66 | 100 | 2 | 16 | 67 |
+| 33 | Work, Money and School | 28 | 1396 | 200 | 200 | 58 | 100 | 3 | 23 | 68 |
+| 34 | Work, Money and School | 28 | 1925 | 200 | 200 | 66 | 100 | 7 | 25 | 68 |
+| 35 | Work, Money and School | 28 | 708 | 200 | 200 | 61 | 100 | 6 |  | 65 |
+| 36 | Clothes and Things | 28 | 1320 | 200 | 200 | 54 | 100 | 3 | 27 | 42 |
+| 37 | Clothes and Things | 28 | 955 | 200 | 200 | 77 | 100 | 5 | 18 | 61 |
+| 38 | Clothes and Things | 28 | 7492 | 200 | 200 | 57 | 100 | 5 | 33 | 71 |
+| 39 | Clothes and Things | 28 | 1294 | 200 | 200 | 46 | 100 | 5 | 25 | 66 |
+| 40 | Clothes and Things | 28 | 1065 | 200 | 200 | 65 | 100 | 5 | 27 | 53 |
+| 41 | Food and Drink | 28 | 9988 | 200 | 200 | 40 | 100 | 3 | 31 | 62 |
+| 42 | Food and Drink | 28 | 1094 | 200 | 200 | 52 | 100 | 4 | 24 | 47 |
+| 43 | Food and Drink | 28 | 1179 | 200 | 200 | 67 | 100 | 7 | 31 | 66 |
+| 44 | Food and Drink | 28 | 10637 | 200 | 200 | 39 | 100 | 5 | 34 | 71 |
+| 45 | Food and Drink | 28 | 1617 | 200 | 200 | 54 | 100 | 3 |  | 47 |
+| 46 | Free Time and the Arts | 28 | 9416 | 200 | 200 | 59 | 100 | 9 | 30 | 52 |
+| 47 | Free Time and the Arts | 28 | 6649 | 200 | 200 | 40 | 100 | 2 | 21 | 53 |
+| 48 | Free Time and the Arts | 28 | 4827 | 200 | 200 | 70 | 100 | 6 | 23 | 50 |
+| 49 | Free Time and the Arts | 28 | 2548 | 200 | 200 | 61 | 100 | 5 | 25 | 26 |
+| 50 | Free Time and the Arts | 28 | 1926 | 200 | 200 | 61 | 100 | 8 | 27 | 30 |
+| 51 | Countries, Travel and People | 28 | 3230 | 200 | 200 | 67 | 100 | 4 | 24 | 85 |
+| 52 | Countries, Travel and People | 28 | 1323 | 200 | 200 | 54 | 100 | 2 | 23 | 65 |
+| 53 | Countries, Travel and People | 28 | 1543 | 200 | 200 | 78 | 100 | 9 | 25 | 69 |
+| 54 | Countries, Travel and People | 28 | 1089 | 200 | 200 | 71 | 100 | 3 |  | 61 |
+| 55 | Countries, Travel and People | 28 | 1381 | 200 | 200 | 56 | 100 | 2 |  | 54 |
+| 56 | People and Communication | 28 | 1495 | 200 | 200 | 53 | 100 | 4 | 25 | 54 |
+| 57 | People and Communication | 28 | 1227 | 200 | 200 | 73 | 100 | 6 | 20 | 55 |
+| 58 | People and Communication | 28 | 2192 | 200 | 200 | 54 | 100 | 5 | 24 | 37 |
+| 59 | People and Communication | 28 | 1617 | 200 | 200 | 66 | 100 | 3 |  | 62 |
 | 60 | People and Communication | 28 | 1433 | 200 | 200 | 63 | 100 | 3 |  | 59 |
 | 61 | Nature, Animals and Travel | 28 | 2458 | 200 | 200 | 55 | 100 | 1 |  | 87 |
 | 62 | Nature, Animals and Travel | 28 | 1065 | 200 | 200 | 61 | 100 | 3 | 23 | 77 |
@@ -89,12 +89,12 @@ None.
 | 67 | Health, Nature and Sport | 28 | 8018 | 200 | 200 | 68 | 100 | 7 | 32 | 79 |
 | 68 | Health, Nature and Sport | 28 | 1711 | 200 | 200 | 51 | 100 | 5 | 24 | 70 |
 | 69 | Health, Nature and Sport | 28 | 1506 | 200 | 200 | 60 | 100 | 3 |  | 70 |
-| 70 | Health, Nature and Sport | 28 | 1058 | 200 | 200 | 61 | 100 | 4 |  | 65 |
-| 71 | Traditions and Beliefs | 28 | 1619 | 200 | 200 | 62 | 100 | 1 | 23 | 45 |
-| 72 | Traditions and Beliefs | 28 | 994 | 200 | 200 | 53 | 100 | 3 | 30 | 39 |
-| 73 | Traditions and Beliefs | 28 | 1511 | 200 | 200 | 74 | 100 | 5 |  | 47 |
-| 74 | Traditions and Beliefs | 28 | 883 | 200 | 200 | 56 | 100 | 8 |  | 51 |
-| 75 | Traditions and Beliefs | 28 | 756 | 200 | 200 | 55 | 100 | 4 |  | 54 |
+| 70 | Health, Nature and Sport | 28 | 1059 | 200 | 200 | 65 | 100 | 5 |  | 68 |
+| 71 | Traditions and Beliefs | 28 | 1482 | 200 | 200 | 59 | 100 | 1 | 26 | 40 |
+| 72 | Traditions and Beliefs | 28 | 1103 | 200 | 200 | 58 | 100 | 4 | 29 | 43 |
+| 73 | Traditions and Beliefs | 28 | 1534 | 200 | 200 | 74 | 100 | 5 |  | 44 |
+| 74 | Traditions and Beliefs | 28 | 881 | 200 | 200 | 50 | 100 | 6 |  | 54 |
+| 75 | Traditions and Beliefs | 28 | 765 | 200 | 200 | 56 | 100 | 4 |  | 50 |
 | 76 | Glimpses of Sweden Today | 28 | 3159 | 200 | 200 | 68 | 100 | 5 | 34 | 94 |
 | 77 | Glimpses of Sweden Today | 28 | 883 | 200 | 200 | 68 | 100 | 3 |  | 74 |
 | 78 | Glimpses of Sweden Today | 28 | 1060 | 200 | 200 | 63 | 100 | 4 |  | 74 |

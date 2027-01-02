@@ -379,3 +379,17 @@
 {"id": "ct:a238344-a2d6c88", "verdict": "ok", "en": ["What is he doing today?", "What does he do today?"]}
 {"id": "r1:749f5f5ae-749ae0768", "verdict": "ok", "en": ["Are you planning to go tomorrow?", "Do you intend to go tomorrow?", "Are you planning to leave tomorrow?"]}
 {"id": "lb:10e0505c-106d2a3d", "verdict": "reject", "reason": "fragment: no subject"}
+{"id": "ct:a274ae6-a27843a", "verdict": "ok", "en": ["No, not now."]}
+{"id": "8s:db984d0", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "lb:b14d47b3d-b17595365", "verdict": "ok", "en": ["Tomorrow."]}
+{"id": "ct:1ae3438d-1a5f42fc", "verdict": "ok", "en": ["All well?", "Is everything well?", "Is everything all right?"]}
+{"id": "lb:b157214fc-b19a46a34", "verdict": "ok", "en": ["So what?"]}
+{"id": "8s:85492f5", "verdict": "reject", "reason": "needs context: unclear \"den\", specific news event"}
+{"id": "r1:01d0eb02a-01d1dd8e1", "verdict": "reject", "reason": "needs context: foreign word Sehnsucht"}
+{"id": "lb:106e11c8-10afeef3", "verdict": "ok", "en": ["Oh no.", "No, not at all."]}
+{"id": "r1:5d9b9f6ae-5d9e24fba", "verdict": "ok", "en": ["Tonight?", "This evening?"]}
+{"id": "r1:4b742ce88-4b72c78b6", "verdict": "ok", "en": ["In the morning."]}
+{"id": "ct:a2b2d92-a2b90df", "verdict": "ok", "en": ["In the evening."]}
+{"id": "lb:b1735a4af-b17e5b602", "verdict": "ok", "en": ["What a day!"]}
+{"id": "ct:1a8804ad-1a3a5443", "verdict": "ok", "en": ["Today?"]}
+{"id": "r1:e1cd0ee39-e1c3ec021", "verdict": "ok", "en": ["One day?", "A day?"]}

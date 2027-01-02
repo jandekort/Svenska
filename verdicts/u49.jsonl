@@ -613,3 +613,10 @@
 {"id": "8s:0a50e53", "verdict": "ok", "en": ["The competition is for photographers who take pictures for news.", "The competition is for photographers who take pictures for the news."]}
 {"id": "8s:0ad58fd", "verdict": "ok", "en": ["The photographer Eva Tedesjö won the most important prize, Årets bild.", "The photographer Eva Tedesjö won the most important prize, Picture of the Year."]}
 {"id": "8s:ccbfe85", "verdict": "ok", "en": ["Petra Kvitova is healthy and can play tennis again.", "Petra Kvitova is well and can play tennis again."]}
+{"id": "lb:8a59937ff-8aaf8b0ea", "verdict": "ok", "en": ["The workplaces must also suit people with disabilities.", "The workplaces have to suit people with disabilities too."]}
+{"id": "r1:375c209b2-375463803", "verdict": "reject", "reason": "needs context: unclear why Martin must put his hand to his cheek"}
+{"id": "r1:7c3e9171-7c32a3cc", "verdict": "ok", "en": ["Now nobody is left in peace.", "Now no one is left in peace.", "Now nobody is left alone."]}
+{"id": "8s:062bfbe", "verdict": "ok", "en": ["Many workplaces lack staff as many are ill right now.", "Many workplaces lack staff since many are sick right now.", "Many workplaces are short of staff because many are ill right now."]}
+{"id": "8s:720a079", "verdict": "ok", "en": ["In the whole match Sweden had only five shots on goal.", "During the whole match Sweden only had five shots on goal.", "In the entire game Sweden had only five shots on goal."]}
+{"id": "8s:7290511", "verdict": "ok", "en": ["She did not miss a single shot and skied fast.", "She did not miss a single shot and skied quickly."]}
+{"id": "8s:7b6045e", "verdict": "reject", "reason": "specific news person a learner cannot place"}

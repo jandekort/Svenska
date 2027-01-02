@@ -430,3 +430,5 @@
 {"id": "8s:858af76", "verdict": "reject", "reason": "needs context: unclear \"det\", specific news event"}
 {"id": "8s:3ed50a1", "verdict": "reject", "reason": "needs context: unclear \"Det\", specific news event"}
 {"id": "8s:06d02e3", "verdict": "reject", "reason": "specific news event and person a learner cannot place"}
+{"id": "lb:32ad86791-32420182b", "verdict": "reject", "reason": "needs context: unclear \"dem\""}
+{"id": "ct:fa2895c0-faebff9f", "verdict": "ok", "en": ["There are three glasses on the table.", "Three glasses are standing on the table."]}

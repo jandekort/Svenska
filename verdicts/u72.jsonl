@@ -446,3 +446,4 @@
 {"id": "8s:1350bf1", "verdict": "ok", "en": ["The first prize to be awarded is the peace prize.", "The first prize to be handed out is the peace prize."]}
 {"id": "8s:136f9ae", "verdict": "reject", "reason": "needs context: unclear what 'så' refers to"}
 {"id": "r1:d3956e84c-d39be022e", "verdict": "ok", "en": ["She quickly turned around from the window.", "She turned around quickly from the window.", "She hastily turned around from the window."]}
+{"id": "8s:1326f66", "verdict": "reject", "reason": "refers to a specific news event (an unnamed murder) that needs context; violent content"}

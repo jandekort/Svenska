@@ -348,8 +348,11 @@ function wordSpan(x) {
   if (lead) s.appendChild(el("small", "", lead + " "));
   s.appendChild(document.createTextNode(lemma));
   if (cls === "av") s.appendChild(el("small", "", " adj."));
-  const other = x.forms.filter(f => f !== lemma);
-  if (other.length) s.appendChild(el("i", "", other.slice(0, 2).join(", ")));
+  // Then the principal parts in dictionary order (stannar, stannade, stannat; bilen, bilar;
+  // hårt, hårda). Other words show their most common other forms.
+  const main = ["nn", "vb", "av"].includes(cls);
+  const other = main ? (x.parts || []).filter(f => cls !== "av" || f !== lemma) : x.forms.filter(f => f !== lemma).slice(0, 2);
+  if (other.length) s.appendChild(el("i", "", other.join(", ")));
   if (x.level !== "A1") s.appendChild(el("sup", "", x.level));
   return s;
 }

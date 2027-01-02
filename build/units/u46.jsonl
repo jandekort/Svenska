@@ -71,8 +71,8 @@
 {"id": "r1:8e89dca89-8e8660786", "unit": 46, "sv": "Thomas är ute och seglar.", "en": ["Thomas is out sailing."], "source": "Bonnier novels", "targets": ["segla/vb"]}
 {"id": "lb:324219a4d-32189f88c", "unit": 46, "sv": "Protesterna mot kungens makt har fortsatt.", "en": ["The protests against the king's power have continued."], "source": "LäSBarT", "targets": ["protest/nn"]}
 {"id": "lb:8a8eeddce-8a41c0626", "unit": 46, "sv": "Vad kan domstolen hjälpa till med?", "en": ["What can the court help with?"], "source": "LäSBarT", "targets": ["domstol/nn"]}
-{"id": "lb:324d0db85-321c67462", "unit": 46, "sv": "Den palestinska myndigheten har dåligt med pengar.", "en": ["The Palestinian Authority is short of money.", "The Palestinian authority is short of money."], "source": "LäSBarT", "targets": ["myndighet/nn"]}
 {"id": "lb:324d5571a-32641d465", "unit": 46, "sv": "De har inte samarbetat med varandra.", "en": ["They have not cooperated with each other.", "They have not collaborated with each other."], "source": "LäSBarT", "targets": ["samarbeta/vb"]}
+{"id": "lb:324d0db85-321c67462", "unit": 46, "sv": "Den palestinska myndigheten har dåligt med pengar.", "en": ["The Palestinian Authority is short of money.", "The Palestinian authority is short of money."], "source": "LäSBarT", "targets": ["myndighet/nn"]}
 {"id": "ct:fab3ec4a-fa1f0d06", "unit": 46, "sv": "Har han boken med sig?", "en": ["Does he have the book with him?"], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "r1:2dfcb991f-2df7f014d", "unit": 46, "sv": "Han vände sig till skådespelarna.", "en": ["He turned to the actors.", "He turned towards the actors."], "source": "Bonnier novels", "targets": ["refl"]}
 {"id": "ct:2c728998-2c0866ff", "unit": 46, "sv": "Michael lärde sig svenska genom att se svenska filmer.", "en": ["Michael learned Swedish by watching Swedish films.", "Michael learned Swedish by watching Swedish movies.", "Michael learnt Swedish by watching Swedish films."], "source": "COCTAILL", "targets": ["refl"]}
@@ -94,7 +94,7 @@
 {"id": "ct:fa6ae913-fa815694", "unit": 46, "sv": "Har de pengar med sig?", "en": ["Do they have money with them?"], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "ct:fa773ef2-fae020f6", "unit": 46, "sv": "Han satte sig vid bilen.", "en": ["He sat down by the car.", "He sat down next to the car."], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "ct:fa778aca-faf27086", "unit": 46, "sv": "Har han hunden med sig?", "en": ["Does he have the dog with him?"], "source": "COCTAILL", "targets": ["refl"]}
-{"id": "ct:fa9b07d3-faf5c511", "unit": 46, "sv": "Har hon klockan på sig?", "en": ["Is she wearing the watch?", "Does she have the watch on?"], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "lb:102a48d8-10779b43", "unit": 46, "sv": "Milo ler ett stort leende för sig själv.", "en": ["Milo smiles a big smile to himself.", "Milo is smiling a big smile to himself."], "source": "LäSBarT", "targets": ["leende/nn", "refl"]}
+{"id": "ct:fa9b07d3-faf5c511", "unit": 46, "sv": "Har hon klockan på sig?", "en": ["Is she wearing the watch?", "Does she have the watch on?"], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "ct:faab481d-fa3b782e", "unit": 46, "sv": "Har hon hatten på sig?", "en": ["Is she wearing the hat?", "Does she have the hat on?"], "source": "COCTAILL", "targets": ["refl"]}
 {"id": "lb:8ad1ba78a-8a832a01f", "unit": 46, "sv": "Tidningarna skrev om utställningen.", "en": ["The newspapers wrote about the exhibition.", "The papers wrote about the exhibition."], "source": "LäSBarT", "targets": ["utställning/nn"]}

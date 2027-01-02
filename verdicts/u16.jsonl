@@ -390,3 +390,9 @@
 {"id": "r1:00e63d94-00e909e1", "verdict": "ok", "en": ["No one knows where it comes from.", "Nobody knows where it comes from.", "No one knows where it is coming from."]}
 {"id": "r1:ae892717f-ae84fd8a9", "verdict": "ok", "en": ["Everyone is in town.", "Everybody is in town.", "Everyone is in the city."]}
 {"id": "r1:7c3202cf-7c3c48f4", "verdict": "ok", "en": ["How is it in town?", "How are things in town?", "How is it in the city?"]}
+{"id": "r1:4b74717d5-4b7596c89", "verdict": "ok", "en": ["Maybe he is sick.", "Maybe he is ill.", "Perhaps he is sick.", "He may be sick."]}
+{"id": "r1:56c6ea54e-56c0ff4f7", "verdict": "reject", "reason": "dated wording (illa sjuk), not something to imitate"}
+{"id": "lb:151ccdda-1554c0fe", "verdict": "ok", "en": ["In the middle of the night!"]}
+{"id": "r1:0e9fd91e4-0e958f786", "verdict": "ok", "en": ["I am meeting them at the train at half past four.", "I meet them at the train at half past four.", "I am meeting them at the train at four thirty."]}
+{"id": "r1:56cbaa6c0-56cf171bf", "verdict": "ok", "en": ["I am not sick.", "I am not ill."]}
+{"id": "r1:8e8864f9f-8e8f9e484", "verdict": "ok", "en": ["Are you also going to swim?", "Are you going to swim too?", "Do you also intend to swim?", "Are you also going to bathe?"]}

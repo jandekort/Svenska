@@ -2,6 +2,7 @@
 {"id": "ct:a28e4f6-a29bd20", "unit": 14, "sv": "Familjen Åberg äter frukost.", "en": ["The Åberg family is eating breakfast.", "The Åberg family eats breakfast.", "The Åberg family is having breakfast."], "source": "COCTAILL", "targets": ["frukost/nn", "äta/vb"]}
 {"id": "lb:b1a7d71d2-b12cbb053", "unit": 14, "sv": "Jag tycker inte om te.", "en": ["I do not like tea."], "source": "LäSBarT", "targets": ["te/nn"]}
 {"id": "lb:b1214d8c6-b142f33fe", "unit": 14, "sv": "Är du hungrig, barn?", "en": ["Are you hungry, child?"], "source": "LäSBarT", "targets": ["hungrig/av"]}
+{"id": "ct:1aab8b9b-1a6f5a1a", "unit": 14, "sv": "Jag har en bror.", "en": ["I have a brother."], "source": "COCTAILL", "targets": ["bror/nn"]}
 {"id": "ct:f03c7f8f-f0f57e4b", "unit": 14, "sv": "Peter har en fru.", "en": ["Peter has a wife."], "source": "COCTAILL", "targets": ["fru/nn"]}
 {"id": "lb:32ad66a2e-32cbd0d4a", "unit": 14, "sv": "Markus träffar kunder.", "en": ["Markus meets customers.", "Markus is meeting customers."], "source": "LäSBarT", "targets": ["kund/nn"]}
 {"id": "lb:10c69c54-10105f24", "unit": 14, "sv": "Det ser ut som ett kontor.", "en": ["It looks like an office.", "That looks like an office."], "source": "LäSBarT", "targets": ["kontor/nn"]}
@@ -12,36 +13,39 @@
 {"id": "ct:f002432a-f0a45a2e", "unit": 14, "sv": "Jag har en son.", "en": ["I have a son."], "source": "COCTAILL", "targets": ["son/nn"]}
 {"id": "r1:56cdce93c-56c127e01", "unit": 14, "sv": "Mor hjälper till.", "en": ["Mother helps out.", "Mother is helping out.", "Mother helps."], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "lb:10feeb87-10db599b", "unit": 14, "sv": "Jag kan inte sluta krama henne.", "en": ["I cannot stop hugging her."], "source": "LäSBarT", "targets": ["krama/vb"]}
-{"id": "ct:a2752f0-a2c194e", "unit": 14, "sv": "Är Bosse taxichaufför?", "en": ["Is Bosse a taxi driver?"], "source": "COCTAILL", "targets": ["taxichaufför/nn"]}
 {"id": "lb:1033401a-10469b5b", "unit": 14, "sv": "Där under ligger det.", "en": ["It is under there.", "It is lying under there.", "It lies under there."], "source": "LäSBarT", "targets": ["under/x"]}
+{"id": "lb:323ad283d-3277b68fc", "unit": 14, "sv": "Skolan ska vara öppen för alla.", "en": ["The school should be open to everyone.", "The school should be open for everyone.", "The school should be open to all."], "source": "LäSBarT", "targets": ["öppen/av"]}
 {"id": "ct:f0381b07-f0bf26b2", "unit": 14, "sv": "Klockan är nio och Lasse kommer till arbetet.", "en": ["It is nine o'clock and Lasse comes to work.", "It is nine o'clock and Lasse arrives at work.", "It is nine o'clock and Lasse is coming to work."], "source": "COCTAILL", "targets": ["nio/nl"]}
 {"id": "8s:4cde5f5", "unit": 14, "sv": "Flera hela familjer saknas.", "en": ["Several whole families are missing.", "Several entire families are missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "lb:323ad283d-3277b68fc", "unit": 14, "sv": "Skolan ska vara öppen för alla.", "en": ["The school should be open to everyone.", "The school should be open for everyone.", "The school should be open to all."], "source": "LäSBarT", "targets": ["öppen/av"]}
+{"id": "lb:1055551e-105ef5f6", "unit": 14, "sv": "Jag är helt slut.", "en": ["I am completely exhausted.", "I am completely worn out."], "source": "LäSBarT", "targets": ["helt/x"]}
 {"id": "lb:1051da36-10b6bde1", "unit": 14, "sv": "Jag sätter mig upp.", "en": ["I sit up.", "I am sitting up."], "source": "LäSBarT", "targets": ["sätta/vb"]}
 {"id": "ct:f093f79f-f06f4739", "unit": 14, "sv": "Kärt barn har många namn.", "en": ["A dear child has many names.", "A beloved child has many names."], "source": "COCTAILL", "targets": ["namn/nn"]}
 {"id": "lb:2a42e678-2a22d59a", "unit": 14, "sv": "Jag tar mjölk till dig också.", "en": ["I will get milk for you too.", "I am getting milk for you too.", "I will take milk for you too."], "source": "LäSBarT", "targets": ["mjölk/nn"]}
 {"id": "lb:b1b81e795-b10fd9c2d", "unit": 14, "sv": "Vill du ha kaffe?", "en": ["Do you want coffee?", "Would you like coffee?", "Do you want some coffee?"], "source": "LäSBarT", "targets": ["kaffe/nn"]}
 {"id": "lb:151b442a-150a77de", "unit": 14, "sv": "Det är frukost!", "en": ["It is breakfast!", "It is breakfast time!"], "source": "LäSBarT", "targets": ["frukost/nn"]}
 {"id": "8s:7ef2aaf", "unit": 14, "sv": "Många barn är hungriga.", "en": ["Many children are hungry."], "source": "8 Sidor", "targets": ["hungrig/av"]}
+{"id": "ct:a2ad0d0-a2fb5bc", "unit": 14, "sv": "Klara har en bror.", "en": ["Klara has a brother."], "source": "COCTAILL", "targets": ["bror/nn"]}
 {"id": "lb:8a2516740-8a1af9704", "unit": 14, "sv": "Eva är chef på ett kontor.", "en": ["Eva is a manager at an office.", "Eva is a boss at an office."], "source": "LäSBarT", "targets": ["kontor/nn"]}
 {"id": "r1:d39b9acee-d39d24a5d", "unit": 14, "sv": "Jag är sjuksköterska.", "en": ["I am a nurse."], "source": "Bonnier novels", "targets": ["sjuksköterska/nn"]}
 {"id": "8s:960038f", "unit": 14, "sv": "Hon ska ta studenten.", "en": ["She is going to graduate from upper secondary school.", "She will graduate from upper secondary school.", "She is going to graduate from high school."], "source": "8 Sidor", "targets": ["student/nn"]}
 {"id": "ct:1a2b9951-1ad99785", "unit": 14, "sv": "Vad har han för yrke?", "en": ["What is his profession?", "What is his occupation?", "What does he do for a living?"], "source": "COCTAILL", "targets": ["yrke/nn"]}
-{"id": "ct:fa167e75-face68ee", "unit": 14, "sv": "Ellen har också en son, Emil, som bor med dem.", "en": ["Ellen also has a son, Emil, who lives with them."], "source": "COCTAILL", "targets": ["son/nn"]}
+{"id": "r1:ac544921-ac56b4b8", "unit": 14, "sv": "Några av oss är söner.", "en": ["Some of us are sons."], "source": "Bonnier novels", "targets": ["son/nn"]}
 {"id": "8s:72cd9d0", "unit": 14, "sv": "Prästen kan bestämma det själv.", "en": ["The priest can decide that himself.", "The priest can decide it himself.", "The priest can decide that herself."], "source": "8 Sidor", "targets": ["präst/nn"]}
+{"id": "r1:5d9ede757-5d96a624b", "unit": 14, "sv": "Var är mor?", "en": ["Where is mother?"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "lb:b1da1b247-b13f25ecf", "unit": 14, "sv": "Först kramar jag om Malte och sen Majsan.", "en": ["First I hug Malte and then Majsan."], "source": "LäSBarT", "targets": ["krama/vb"]}
-{"id": "ct:fae1e7e2-fab59483", "unit": 14, "sv": "Bosse är taxichaufför.", "en": ["Bosse is a taxi driver."], "source": "COCTAILL", "targets": ["taxichaufför/nn"]}
 {"id": "r1:7e41567b8-7e426c5f5", "unit": 14, "sv": "Vill farfar inte äta?", "en": ["Does Grandpa not want to eat?", "Does Grandfather not want to eat?"], "source": "Bonnier novels", "targets": ["äta/vb"]}
 {"id": "8s:c429b50", "unit": 14, "sv": "Jag går till jobbet klockan åtta på morgonen.", "en": ["I go to work at eight o'clock in the morning.", "I go to work at eight in the morning.", "I walk to work at eight o'clock in the morning."], "source": "8 Sidor", "targets": ["åtta/nl"]}
 {"id": "ct:f0113bba-f0ddc0a4", "unit": 14, "sv": "Klockan är nio.", "en": ["It is nine o'clock."], "source": "COCTAILL", "targets": ["nio/nl"]}
 {"id": "8s:dbdbd29", "unit": 14, "sv": "Problemet är att det saknas pengar.", "en": ["The problem is that there is a lack of money.", "The problem is that money is lacking.", "The problem is that money is missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "r1:4e0a4ee89-4e02676f8", "unit": 14, "sv": "Han är inne hos mamma.", "en": ["He is in with Mom.", "He is inside with Mom.", "He is in with Mum."], "source": "Bonnier novels", "targets": ["inne/x"]}
+{"id": "lb:b120deaa4-b14b47837", "unit": 14, "sv": "Hon är helt borta.", "en": ["She is completely gone."], "source": "LäSBarT", "targets": ["helt/x"]}
 {"id": "lb:10a56f3e-10ef6c87", "unit": 14, "sv": "Jag sätter mig på cykeln.", "en": ["I sit down on the bike.", "I get on the bike.", "I sit down on the bicycle."], "source": "LäSBarT", "targets": ["sätta/vb"]}
 {"id": "r1:7e44d0d0b-7e4d94aaa", "unit": 14, "sv": "Barnet får namnet Ernst Mikael.", "en": ["The child gets the name Ernst Mikael.", "The child is given the name Ernst Mikael."], "source": "Bonnier novels", "targets": ["namn/nn"]}
+{"id": "lb:10a0ddcd-107c3eda", "unit": 14, "sv": "Vi kan ta en paus.", "en": ["We can take a break."], "source": "LäSBarT", "targets": ["paus/nn"]}
 {"id": "r1:69495436f-6941d5c6a", "unit": 14, "sv": "Jag ska gå efter bröd.", "en": ["I am going to go and get bread.", "I will go and get bread.", "I am going to fetch bread."], "source": "Bonnier novels", "targets": ["bröd/nn"]}
 {"id": "ct:f0934317-f0fe8049", "unit": 14, "sv": "Jag tycker om mjölk!", "en": ["I like milk!"], "source": "COCTAILL", "targets": ["mjölk/nn"]}
 {"id": "lb:2ad6517d-2a9bd47a", "unit": 14, "sv": "Frukosten är klar.", "en": ["Breakfast is ready.", "The breakfast is ready."], "source": "LäSBarT", "targets": ["frukost/nn"]}
 {"id": "lb:2a562dca-2a075b59", "unit": 14, "sv": "Felix är hungrig.", "en": ["Felix is hungry."], "source": "LäSBarT", "targets": ["hungrig/av"]}
+{"id": "ct:d0e6cdb-d027b56", "unit": 14, "sv": "Åsa har en syster och en bror.", "en": ["Åsa has a sister and a brother."], "source": "COCTAILL", "targets": ["bror/nn"]}
 {"id": "ct:f02ecf90-f071e882", "unit": 14, "sv": "Fru Gustavsson är inte glad.", "en": ["Mrs Gustavsson is not happy.", "Mrs Gustavsson is not glad."], "source": "COCTAILL", "targets": ["fru/nn"]}
 {"id": "ct:f0e2dfb8-f054379b", "unit": 14, "sv": "Vi måste hitta nya kunder!", "en": ["We have to find new customers!", "We must find new customers!"], "source": "COCTAILL", "targets": ["kund/nn"]}
 {"id": "r1:8d901e57f-8d91ee7d7", "unit": 14, "sv": "Han är på kontoret.", "en": ["He is at the office.", "He is in the office."], "source": "Bonnier novels", "targets": ["kontor/nn"]}
@@ -49,52 +53,48 @@
 {"id": "8s:0644a0f", "unit": 14, "sv": "Nästa år tar de studenten.", "en": ["Next year they graduate from upper secondary school.", "Next year they will graduate from upper secondary school.", "Next year they graduate from high school."], "source": "8 Sidor", "targets": ["student/nn"]}
 {"id": "ct:f0439b85-f077605f", "unit": 14, "sv": "Vad har Olle för yrke?", "en": ["What is Olle's profession?", "What is Olle's occupation?", "What does Olle do for a living?"], "source": "COCTAILL", "targets": ["yrke/nn"]}
 {"id": "lb:b19388ac0-b178fbf08", "unit": 14, "sv": "Du måste tänka på att pappa är tandläkare.", "en": ["You must keep in mind that Dad is a dentist.", "You have to remember that Dad is a dentist.", "You must remember that Dad is a dentist."], "source": "LäSBarT", "targets": ["tandläkare/nn"]}
-{"id": "r1:ac544921-ac56b4b8", "unit": 14, "sv": "Några av oss är söner.", "en": ["Some of us are sons."], "source": "Bonnier novels", "targets": ["son/nn"]}
+{"id": "ct:fa167e75-face68ee", "unit": 14, "sv": "Ellen har också en son, Emil, som bor med dem.", "en": ["Ellen also has a son, Emil, who lives with them."], "source": "COCTAILL", "targets": ["son/nn"]}
 {"id": "ct:f070c7a4-f0916dc4", "unit": 14, "sv": "Jag har en syster som är präst.", "en": ["I have a sister who is a priest.", "I have a sister who is a minister."], "source": "COCTAILL", "targets": ["präst/nn"]}
-{"id": "r1:5d9ede757-5d96a624b", "unit": 14, "sv": "Var är mor?", "en": ["Where is mother?"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "lb:10db0cfe-108540d1", "unit": 14, "sv": "De äter nu.", "en": ["They are eating now.", "They eat now."], "source": "LäSBarT", "targets": ["äta/vb"]}
 {"id": "ct:2916bf7-29116f7", "unit": 14, "sv": "Klockan är åtta på morgonen.", "en": ["It is eight o'clock in the morning.", "It is eight in the morning."], "source": "COCTAILL", "targets": ["åtta/nl"]}
 {"id": "lb:2a720e95-2a68e3a2", "unit": 14, "sv": "Under tiden går tiden.", "en": ["Meanwhile, time passes.", "In the meantime, time passes.", "Meanwhile, time goes by."], "source": "LäSBarT", "targets": ["under/x"]}
-{"id": "ct:9dce9e4e-9d7152df", "unit": 14, "sv": "Vad saknas?", "en": ["What is missing?"], "source": "COCTAILL", "targets": ["saknas/vb"]}
-{"id": "ct:d0c984b-d0d6d7e", "unit": 14, "sv": "Är Annika inne?", "en": ["Is Annika in?", "Is Annika inside?"], "source": "COCTAILL", "targets": ["inne/x"]}
 {"id": "8s:135b56b", "unit": 14, "sv": "I dag, torsdag, är skolan öppen igen.", "en": ["Today, Thursday, the school is open again."], "source": "8 Sidor", "targets": ["öppen/av"]}
+{"id": "ct:9dce9e4e-9d7152df", "unit": 14, "sv": "Vad saknas?", "en": ["What is missing?"], "source": "COCTAILL", "targets": ["saknas/vb"]}
 {"id": "lb:2a0f94fe-2a81fe0c", "unit": 14, "sv": "Jag måste sätta ner henne!", "en": ["I have to put her down!", "I must put her down!"], "source": "LäSBarT", "targets": ["sätta/vb"]}
+{"id": "8s:7e25e21", "unit": 14, "sv": "De har en paus från jobbet.", "en": ["They have a break from work.", "They are having a break from work."], "source": "8 Sidor", "targets": ["paus/nn"]}
 {"id": "8s:069d359", "unit": 14, "sv": "Vilket bröd gillar du?", "en": ["Which bread do you like?", "What bread do you like?"], "source": "8 Sidor", "targets": ["bröd/nn"]}
 {"id": "ct:f015bb91-f080b526", "unit": 14, "sv": "Jag ger honom lite mjölk.", "en": ["I give him a little milk.", "I give him some milk.", "I am giving him a little milk."], "source": "COCTAILL", "targets": ["mjölk/nn"]}
 {"id": "r1:4e0a50155-4e0f70f6f", "unit": 14, "sv": "Är kaffet klart?", "en": ["Is the coffee ready?", "Is the coffee done?"], "source": "Bonnier novels", "targets": ["kaffe/nn"]}
 {"id": "8s:f0cff54", "unit": 14, "sv": "Många barn äter för dålig frukost.", "en": ["Many children eat too poor a breakfast.", "Many children eat a breakfast that is too poor."], "source": "8 Sidor", "targets": ["frukost/nn", "äta/vb"]}
+{"id": "ct:f0912025-f0dd3daa", "unit": 14, "sv": "Jag har en bror som är polis.", "en": ["I have a brother who is a police officer.", "I have a brother who is a policeman."], "source": "COCTAILL", "targets": ["bror/nn"]}
 {"id": "r1:8d95e4a91-8d9c362e6", "unit": 14, "sv": "Han jobbar på kontor.", "en": ["He works in an office.", "He works at an office."], "source": "Bonnier novels", "targets": ["kontor/nn"]}
 {"id": "8s:06612a1", "unit": 14, "sv": "Studenter har ofta lite pengar.", "en": ["Students often have little money.", "Students often have a little money."], "source": "8 Sidor", "targets": ["student/nn"]}
 {"id": "r1:ac5209f9-ac50a322", "unit": 14, "sv": "Det finns många yrken.", "en": ["There are many professions.", "There are many occupations."], "source": "Bonnier novels", "targets": ["yrke/nn"]}
 {"id": "ct:fa05b548-fa287acb", "unit": 14, "sv": "Tandläkaren tar bara semester i två veckor.", "en": ["The dentist only takes a holiday for two weeks.", "The dentist only takes a vacation for two weeks.", "The dentist only takes two weeks of holiday."], "source": "COCTAILL", "targets": ["tandläkare/nn"]}
 {"id": "r1:4e03c996c-4e003d5e6", "unit": 14, "sv": "Prästen tittar in ibland också.", "en": ["The priest also drops in sometimes.", "The priest drops by sometimes too.", "The priest looks in sometimes too."], "source": "Bonnier novels", "targets": ["präst/nn"]}
+{"id": "r1:0e9690c3b-0e95500eb", "unit": 14, "sv": "Mor ser trött ut.", "en": ["Mother looks tired."], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "ct:f0ad8158-f01ea8ab", "unit": 14, "sv": "Klockan åtta äter han frukost.", "en": ["At eight o'clock he eats breakfast.", "He eats breakfast at eight o'clock."], "source": "COCTAILL", "targets": ["frukost/nn", "äta/vb", "åtta/nl"]}
-{"id": "lb:b1c31e67d-b198f0442", "unit": 14, "sv": "Han är här inne.", "en": ["He is in here."], "source": "LäSBarT", "targets": ["inne/x"]}
 {"id": "8s:a4a8efe", "unit": 14, "sv": "Affärer och fabriker håller öppet som vanligt.", "en": ["Shops and factories are staying open as usual.", "Shops and factories stay open as usual.", "Stores and factories are staying open as usual."], "source": "8 Sidor", "targets": ["öppen/av"]}
-{"id": "lb:2a508287-2ad9b7cc", "unit": 14, "sv": "Äntligen är hon klar.", "en": ["Finally she is done.", "Finally she is ready.", "At last she is finished."], "source": "LäSBarT", "targets": ["äntligen/x"]}
-{"id": "ct:d007e97-d060cad", "unit": 14, "sv": "Han sätter på kaffe.", "en": ["He puts the coffee on.", "He puts on coffee.", "He is putting the coffee on."], "source": "COCTAILL", "targets": ["kaffe/nn", "sätta/vb"]}
 {"id": "lb:100cd8e5-10733756", "unit": 14, "sv": "Det är ett bra namn.", "en": ["It is a good name.", "That is a good name."], "source": "LäSBarT", "targets": ["namn/nn"]}
-{"id": "ct:f0d81c70-f041344d", "unit": 14, "sv": "Jag har ingen mjölk hemma.", "en": ["I have no milk at home.", "I do not have any milk at home."], "source": "COCTAILL", "targets": ["mjölk/nn"]}
+{"id": "r1:4e00d380c-4e0b95eb5", "unit": 14, "sv": "Det är paus.", "en": ["It is a break.", "There is a break.", "It is intermission."], "source": "Bonnier novels", "targets": ["paus/nn"]}
+{"id": "r1:5d9042e1c-5d9aa72c6", "unit": 14, "sv": "Här finns kaffe.", "en": ["There is coffee here.", "Here is coffee."], "source": "Bonnier novels", "targets": ["kaffe/nn"]}
 {"id": "ct:a2b9c9a-a243984", "unit": 14, "sv": "Är ni hungriga?", "en": ["Are you hungry?"], "source": "COCTAILL", "targets": ["hungrig/av"]}
+{"id": "ct:a2c2bbd-a232162", "unit": 14, "sv": "Klara har en bror, som går i skolan.", "en": ["Klara has a brother who goes to school.", "Klara has a brother, who goes to school."], "source": "COCTAILL", "targets": ["bror/nn"]}
+{"id": "8s:0327bb5", "unit": 14, "sv": "Han har fru och tre barn.", "en": ["He has a wife and three children.", "He has a wife and three kids."], "source": "8 Sidor", "targets": ["fru/nn"]}
 {"id": "8s:0a68d56", "unit": 14, "sv": "Nu måste de tillbaka till kontoret.", "en": ["Now they must go back to the office.", "Now they have to go back to the office."], "source": "8 Sidor", "targets": ["kontor/nn"]}
 {"id": "8s:13b2242", "unit": 14, "sv": "Vilket yrke vill du jobba med?", "en": ["Which profession do you want to work in?", "What profession do you want to work in?"], "source": "8 Sidor", "targets": ["yrke/nn"]}
 {"id": "8s:7ba3639", "unit": 14, "sv": "Det är en pappa och två söner.", "en": ["It is a dad and two sons.", "It is a father and two sons."], "source": "8 Sidor", "targets": ["son/nn"]}
 {"id": "r1:672981847-6721dbf0c", "unit": 14, "sv": "Jag måste tala med en präst.", "en": ["I must speak with a priest.", "I have to talk to a priest.", "I must talk to a priest."], "source": "Bonnier novels", "targets": ["präst/nn"]}
-{"id": "r1:0e9690c3b-0e95500eb", "unit": 14, "sv": "Mor ser trött ut.", "en": ["Mother looks tired."], "source": "Bonnier novels", "targets": ["mor/nn"]}
+{"id": "r1:0e9d7a93a-0e9bb7152", "unit": 14, "sv": "Förstår mor?", "en": ["Does mother understand?"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "8s:4c882f2", "unit": 14, "sv": "De får inte gå i skolan under några månader.", "en": ["They are not allowed to go to school for a few months.", "They may not go to school for a few months."], "source": "8 Sidor", "targets": ["under/x"]}
 {"id": "8s:1335bda", "unit": 14, "sv": "I dag, fredag, har skolan öppet som vanligt.", "en": ["Today, Friday, the school is open as usual."], "source": "8 Sidor", "targets": ["öppen/av"]}
-{"id": "r1:707bfd1a1-7076cdb5b", "unit": 14, "sv": "Fattar du äntligen?", "en": ["Do you finally understand?", "Do you finally get it?"], "source": "Bonnier novels", "targets": ["äntligen/x"]}
+{"id": "ct:f0d81c70-f041344d", "unit": 14, "sv": "Jag har ingen mjölk hemma.", "en": ["I have no milk at home.", "I do not have any milk at home."], "source": "COCTAILL", "targets": ["mjölk/nn"]}
 {"id": "8s:723b279", "unit": 14, "sv": "De har svårt att tjäna pengar på att sälja mjölk.", "en": ["They have difficulty making money from selling milk.", "They find it hard to make money from selling milk.", "They find it hard to earn money by selling milk."], "source": "8 Sidor", "targets": ["mjölk/nn"]}
-{"id": "r1:5d9042e1c-5d9aa72c6", "unit": 14, "sv": "Här finns kaffe.", "en": ["There is coffee here.", "Here is coffee."], "source": "Bonnier novels", "targets": ["kaffe/nn"]}
+{"id": "ct:a2cb86c-a27ae0d", "unit": 14, "sv": "Jag vill ha kaffe.", "en": ["I want coffee.", "I want to have coffee."], "source": "COCTAILL", "targets": ["kaffe/nn"]}
 {"id": "ct:f0615f48-f0b40cff", "unit": 14, "sv": "Är du hungrig?", "en": ["Are you hungry?"], "source": "COCTAILL", "targets": ["hungrig/av"]}
-{"id": "r1:0e9d7a93a-0e9bb7152", "unit": 14, "sv": "Förstår mor?", "en": ["Does mother understand?"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "r1:bb93134d5-bb90a6236", "unit": 14, "sv": "Har ni ingen mor?", "en": ["Do you have no mother?", "Do you not have a mother?"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "r1:0e951ad45-0e933e44d", "unit": 14, "sv": "Mor vet hur det blir!", "en": ["Mother knows how it will be!", "Mother knows how it will turn out!"], "source": "Bonnier novels", "targets": ["mor/nn"]}
 {"id": "8s:c49b4fd", "unit": 14, "sv": "Där ska studenter kunna bo.", "en": ["Students will be able to live there.", "Students are going to be able to live there."], "source": "8 Sidor", "targets": ["student/nn"]}
 {"id": "8s:f923c07", "unit": 14, "sv": "Många av dem är studenter.", "en": ["Many of them are students."], "source": "8 Sidor", "targets": ["student/nn"]}
-{"id": "8s:0327bb5", "unit": 14, "sv": "Han har fru och tre barn.", "en": ["He has a wife and three children.", "He has a wife and three kids."], "source": "8 Sidor", "targets": ["fru/nn"]}
 {"id": "r1:694055f3a-6948b310f", "unit": 14, "sv": "Jag tycker du ska bli präst!", "en": ["I think you should become a priest!", "I think that you should become a priest!"], "source": "Bonnier novels", "targets": ["präst/nn"]}
-{"id": "8s:7b34d97", "unit": 14, "sv": "Hon jobbar som sjuksköterska i Malmö.", "en": ["She works as a nurse in Malmö.", "She is working as a nurse in Malmö."], "source": "8 Sidor", "targets": ["sjuksköterska/nn"]}
-{"id": "r1:8d9269526-8d905fe41", "unit": 14, "sv": "Hon är hungrig, så hon följer med hem.", "en": ["She is hungry, so she comes along home.", "She is hungry, so she is coming along home."], "source": "Bonnier novels", "targets": ["hungrig/av"]}
 {"id": "lb:2a2ee376-2a19de5d", "unit": 14, "sv": "Hon är ju bara nio år.", "en": ["She is only nine years old, after all.", "She is only nine years old."], "source": "LäSBarT", "targets": ["nio/nl"]}
-{"id": "lb:b10ba8b50-b10c9e7b0", "unit": 14, "sv": "Äntligen ser de att jag finns.", "en": ["Finally they see that I exist.", "At last they see that I exist."], "source": "LäSBarT", "targets": ["äntligen/x"]}

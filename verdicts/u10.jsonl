@@ -419,3 +419,16 @@
 {"id": "r1:4e0cfae50-4e027354d", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
 {"id": "lb:15d86ceb-15e2f38b", "verdict": "reject", "reason": "colloquial spelling: dej"}
 {"id": "8s:3e991ae", "verdict": "ok", "en": ["Madonna is playing in Stockholm this weekend.", "Madonna plays in Stockholm this weekend."]}
+{"id": "ct:a297b7b-a2aa8a8", "verdict": "ok", "en": ["Five o'clock.", "At five o'clock."]}
+{"id": "ct:d0e0515-d0119ed", "verdict": "ok", "en": ["Thanks, it is good.", "Thanks, that is fine.", "Thank you, it is fine."]}
+{"id": "lb:8a8102d26-8a959ca07", "verdict": "ok", "en": ["Thank you very much!", "Thanks a lot!", "Thank you so much!"]}
+{"id": "lb:2a09f3f8-2a7eb436", "verdict": "ok", "en": ["What luck!", "How lucky!"]}
+{"id": "8s:a48042e", "verdict": "ok", "en": ["Have a nice weekend.", "Nice weekend."]}
+{"id": "8s:bea387b", "verdict": "ok", "en": ["The team meets China on Saturday.", "The team is meeting China on Saturday.", "The team plays China on Saturday."]}
+{"id": "lb:2a91650d-2a067309", "verdict": "ok", "en": ["Yes, please.", "Yes, thank you.", "Yes, thanks."]}
+{"id": "lb:10ce012c-10665823", "verdict": "ok", "en": ["As long as I can see a little, it is okay.", "If only I can see a little, it is okay."]}
+{"id": "ct:f07d7ae6-f0c784be", "verdict": "ok", "en": ["How much shall we take?", "How much should we take?", "How much are we going to take?"]}
+{"id": "8s:0a35b7c", "verdict": "reject", "reason": "needs context: news sentence about an unnamed law"}
+{"id": "8s:463bd24", "verdict": "reject", "reason": "needs context: news sentence about an unnamed law"}
+{"id": "r1:61f215d9f-61f84f1fc", "verdict": "ok", "en": ["Should one stand outside and watch?", "Should you stand outside and watch?", "Is one supposed to stand outside and watch?"]}
+{"id": "8s:164bdbe", "verdict": "reject", "reason": "needs context: unclear \"där\" and team in a news event"}

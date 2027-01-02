@@ -7,8 +7,8 @@
 {"id": "lb:327b5f540-326382c0a", "unit": 31, "sv": "De betalar ofta skatt.", "en": ["They often pay tax.", "They often pay taxes."], "source": "LäSBarT", "targets": ["skatt/nn"]}
 {"id": "lb:324a80648-32b561c43", "unit": 31, "sv": "Det var en väldigt dyr affär.", "en": ["It was a very expensive shop.", "It was a very expensive store.", "That was a very expensive shop."], "source": "LäSBarT", "targets": ["dyr/av"]}
 {"id": "lb:8a573d051-8a1c18d2d", "unit": 31, "sv": "På internet är det alltid öppet.", "en": ["On the internet it is always open.", "It is always open on the internet."], "source": "LäSBarT", "targets": ["internet/nn"]}
-{"id": "ct:fa125f5d-fa57cf44", "unit": 31, "sv": "De skriver och räknar.", "en": ["They write and count.", "They are writing and counting.", "They write and calculate."], "source": "COCTAILL", "targets": ["räkna/vb"]}
 {"id": "8s:035f648", "unit": 31, "sv": "Nu är svaren klara.", "en": ["Now the answers are ready.", "The answers are ready now."], "source": "8 Sidor", "targets": ["defplur", "svar/nn"]}
+{"id": "ct:fa125f5d-fa57cf44", "unit": 31, "sv": "De skriver och räknar.", "en": ["They write and count.", "They are writing and counting.", "They write and calculate."], "source": "COCTAILL", "targets": ["räkna/vb"]}
 {"id": "8s:c40eca8", "unit": 31, "sv": "Socialdemokraterna lovar fler jobb.", "en": ["The Social Democrats promise more jobs.", "The Social Democrats are promising more jobs."], "source": "8 Sidor", "targets": ["defplur", "socialdemokrat/nn"]}
 {"id": "r1:70758118b-707d51102", "unit": 31, "sv": "Var är soldaten nu?", "en": ["Where is the soldier now?"], "source": "Bonnier novels", "targets": ["soldat/nn"]}
 {"id": "lb:2a58a820-2ae202d8", "unit": 31, "sv": "Hela klassen vill svara.", "en": ["The whole class wants to answer.", "The entire class wants to answer."], "source": "LäSBarT", "targets": ["klass/nn"]}
@@ -31,8 +31,8 @@
 {"id": "ct:d0ce074-d048671", "unit": 31, "sv": "Är det dyrt att studera på universitet?", "en": ["Is it expensive to study at university?", "Is it expensive to study at a university?"], "source": "COCTAILL", "targets": ["dyr/av"]}
 {"id": "8s:064d143", "unit": 31, "sv": "Experterna har gjort undersökningar.", "en": ["The experts have done studies.", "The experts have carried out studies.", "The experts have done investigations."], "source": "8 Sidor", "targets": ["defplur", "expert/nn"]}
 {"id": "lb:8aba4a250-8acd02bf6", "unit": 31, "sv": "Det kan du få på internet.", "en": ["You can get that on the internet.", "You can get it on the internet."], "source": "LäSBarT", "targets": ["internet/nn"]}
-{"id": "ct:4c868cfc-4c7c7de5", "unit": 31, "sv": "Jag räknar dagarna.", "en": ["I am counting the days.", "I count the days."], "source": "COCTAILL", "targets": ["defplur", "räkna/vb"]}
 {"id": "r1:01df83e58-01dcc64d7", "unit": 31, "sv": "Det var hennes svar.", "en": ["That was her answer.", "It was her answer.", "That was her reply."], "source": "Bonnier novels", "targets": ["svar/nn"]}
+{"id": "ct:4c868cfc-4c7c7de5", "unit": 31, "sv": "Jag räknar dagarna.", "en": ["I am counting the days.", "I count the days."], "source": "COCTAILL", "targets": ["defplur", "räkna/vb"]}
 {"id": "lb:325386d4f-32a09c126", "unit": 31, "sv": "Socialdemokraterna vill också ha en ny lag om arbete.", "en": ["The Social Democrats also want a new law about work.", "The Social Democrats also want to have a new law about work."], "source": "LäSBarT", "targets": ["defplur", "socialdemokrat/nn"]}
 {"id": "r1:0f9ce2cf0-0f92c6062", "unit": 31, "sv": "Är du soldat?", "en": ["Are you a soldier?"], "source": "Bonnier novels", "targets": ["soldat/nn"]}
 {"id": "r1:375cc0448-375c06c9c", "unit": 31, "sv": "Hela klassen började titta.", "en": ["The whole class started to look.", "The whole class began to look.", "The whole class started to watch."], "source": "Bonnier novels", "targets": ["klass/nn"]}
@@ -51,8 +51,8 @@
 {"id": "ct:fa8a5944-fa69f04f", "unit": 31, "sv": "Varför skickade Hanna inget brev?", "en": ["Why did Hanna not send a letter?", "Why did Hanna send no letter?", "Why didn't Hanna send any letter?"], "source": "COCTAILL", "targets": ["skicka/vb"]}
 {"id": "ct:4c10c865-4c5beb9a", "unit": 31, "sv": "De var ganska dyra.", "en": ["They were quite expensive.", "They were rather expensive.", "They were pretty expensive."], "source": "COCTAILL", "targets": ["dyr/av"]}
 {"id": "8s:7b1d194", "unit": 31, "sv": "Den finns på internet.", "en": ["It is on the internet.", "It exists on the internet."], "source": "8 Sidor", "targets": ["internet/nn"]}
-{"id": "ct:fa99775e-fab3d724", "unit": 31, "sv": "Jag ska räkna.", "en": ["I am going to count.", "I will count.", "I am going to calculate."], "source": "COCTAILL", "targets": ["räkna/vb"]}
 {"id": "r1:035b2af9d-03518a882", "unit": 31, "sv": "Jag fick inget svar.", "en": ["I got no answer.", "I did not get an answer.", "I received no answer.", "I got no reply."], "source": "Bonnier novels", "targets": ["svar/nn"]}
+{"id": "ct:fa99775e-fab3d724", "unit": 31, "sv": "Jag ska räkna.", "en": ["I am going to count.", "I will count.", "I am going to calculate."], "source": "COCTAILL", "targets": ["räkna/vb"]}
 {"id": "lb:1077bc78-10470b97", "unit": 31, "sv": "Det blev tyst i klassen.", "en": ["It became quiet in the class.", "It went quiet in the class.", "It got quiet in the class."], "source": "LäSBarT", "targets": ["klass/nn"]}
 {"id": "8s:0ad4f37", "unit": 31, "sv": "Tolv artister är med.", "en": ["Twelve artists are taking part.", "Twelve artists are participating."], "source": "8 Sidor", "targets": ["artist/nn"]}
 {"id": "ct:fa44d89b-fadee633", "unit": 31, "sv": "De står och diskuterar.", "en": ["They are standing and discussing.", "They stand and discuss."], "source": "COCTAILL", "targets": ["diskutera/vb"]}

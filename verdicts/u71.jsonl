@@ -465,3 +465,6 @@
 {"id": "lb:b12c154c9-b1f518faa", "verdict": "reject", "reason": "needs context: unclear 'den'"}
 {"id": "lb:323577265-32e89fafe", "verdict": "reject", "reason": "needs context: unclear 'det' and 'hon'"}
 {"id": "lb:327318197-32ee267f1", "verdict": "reject", "reason": "needs context: unclear 'mannen', part of a news-like story"}
+{"id": "8s:ccd4fa5", "verdict": "ok", "en": ["Now there has been a new trial in the court of appeal.", "Now there has been a new trial in the appeals court."]}
+{"id": "8s:dbf39be", "verdict": "reject", "reason": "needs context: unclear which event 'händelsen' is"}
+{"id": "8s:f3d455f", "verdict": "ok", "en": ["There was a new trial in the court of appeal.", "There was a new trial in the appeals court."]}

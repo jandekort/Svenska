@@ -61,7 +61,7 @@ ONE_LETTER_WORDS = {"i", "ö"}
 def noun_genders():
     """Noun key -> "en", "ett" or "en/ett". From Sen*Lex, which gives each noun its gender;
     for nouns it does not list, from the Kelly list. A noun that occurs only in the plural
-    has none."""
+    has none. A noun neither list covers takes the gender the corpora tag it with."""
     votes = collections.defaultdict(collections.Counter)
     with open(common.SENLEX, encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -76,6 +76,9 @@ def noun_genders():
     for entry in re.findall(r"<LexicalEntry>(.*?)</LexicalEntry>", common.KELLY.read_text(encoding="utf-8"), re.S):
         if feat(entry, "partOfSpeech") == "nn" and feat(entry, "gram") in ("en", "ett", "en/ett"):
             out.setdefault(common.key(f"{feat(entry, 'writtenForm')}..nn.1"), feat(entry, "gram"))
+    for k, p in json.load(open(common.PARTS, encoding="utf-8")).items():
+        if p["gender"]:
+            out.setdefault(k, p["gender"])
     return out
 
 

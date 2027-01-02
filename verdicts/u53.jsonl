@@ -482,3 +482,7 @@
 {"id": "lb:32c20fb89-32ea5f7f9", "verdict": "ok", "en": ["This year it was a French horse that won the race."]}
 {"id": "8s:7e2ff20", "verdict": "ok", "en": ["They are going to understand the language and how Sweden works.", "They will understand the language and how Sweden works.", "They should understand the language and how Sweden works."]}
 {"id": "lb:b136f05c2-b1900cce5", "verdict": "ok", "en": ["It could just as well have been my boy.", "It could just as easily have been my boy.", "It could just as well have been my lad."]}
+{"id": "r1:4e0fb0569-4e058f53a", "verdict": "reject", "reason": "colloquial spelling: karln"}
+{"id": "r1:ebca0b364-ebcd04d1d", "verdict": "reject", "reason": "needs context: unclear what he was doing (höll åt höger)"}
+{"id": "8s:88ef644", "verdict": "reject", "reason": "specific news event and person a learner cannot place"}
+{"id": "8s:be7330d", "verdict": "reject", "reason": "specific news event, violent content (military attack)"}

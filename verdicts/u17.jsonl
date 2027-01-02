@@ -364,3 +364,5 @@
 {"id": "8s:72ed8f2", "verdict": "reject", "reason": "needs context: news event, unnamed capital"}
 {"id": "8s:7b2d77e", "verdict": "ok", "en": ["Erik Ralsgård works in the church.", "Erik Ralsgård works at the church."]}
 {"id": "r1:289d0a13a-289f726f5", "verdict": "ok", "en": ["She is staying at one hotel and he at another.", "She lives at one hotel and he at another.", "She is staying at a hotel and he at another."]}
+{"id": "ct:4c3f333b-4c09b1a4", "verdict": "ok", "en": ["It is Maria who answers.", "It is Maria who is answering."]}
+{"id": "lb:b13e1a73c-b11579aa5", "verdict": "ok", "en": ["Not this time."]}

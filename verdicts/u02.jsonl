@@ -284,3 +284,6 @@
 {"id": "r1:7e4c9b2bf-7e4e5e93d", "verdict": "reject", "reason": "colloquial spelling: dom"}
 {"id": "ct:f08cca58-f0475e59", "verdict": "reject", "reason": "exercise material: incomplete sentence with a gap"}
 {"id": "r1:8d9e88c7a-8d94fcb8a", "verdict": "reject", "reason": "Swedish error or dialect spelling: Höss"}
+{"id": "lb:b15eca86b-b1efa112a", "verdict": "reject", "reason": "needs context: unclear det, reply to an unseen statement"}
+{"id": "8s:dbcf125", "verdict": "ok", "en": ["What does she do then?", "What is she doing then?"]}
+{"id": "r1:ebcffcf12-ebc1c0376", "verdict": "ok", "en": ["A boat!"]}

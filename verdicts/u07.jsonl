@@ -369,3 +369,15 @@
 {"id": "r1:ddc5c7559-ddc96686f", "verdict": "reject", "reason": "needs context: narrative fragment with obscure place name (Chicagoland)"}
 {"id": "ct:f08310a4-f067a5cf", "verdict": "ok", "en": ["They love each other.", "They love one another."]}
 {"id": "8s:0ae64f5", "verdict": "ok", "en": ["What are you doing this summer?", "What will you do this summer?", "What are you going to do this summer?"]}
+{"id": "lb:10705ceb-104e8c5c", "verdict": "ok", "en": ["Next week."]}
+{"id": "lb:b1eac2f7b-b1f234cdf", "verdict": "ok", "en": ["Not me either.", "Me neither.", "Neither do I."]}
+{"id": "lb:104c3922-100b5bea", "verdict": "ok", "en": ["Good morning."]}
+{"id": "ct:51aab93d-51796f41", "verdict": "ok", "en": ["How often?"]}
+{"id": "ct:d0539ab-d03506a", "verdict": "ok", "en": ["Good day.", "Good afternoon.", "Hello."]}
+{"id": "lb:b196ee877-b15965d9f", "verdict": "ok", "en": ["How long?", "For how long?"]}
+{"id": "8s:062dfce", "verdict": "ok", "en": ["Next year."]}
+{"id": "8s:06b5f31", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:0f91e8262-0f9eb7ada", "verdict": "ok", "en": ["Do you see her?", "Can you see her?"]}
+{"id": "r1:14972c11c-14960fbe0", "verdict": "ok", "en": ["I understand him."]}
+{"id": "r1:a598968d6-a5936fb1a", "verdict": "ok", "en": ["A week.", "One week."]}
+{"id": "r1:0f9e67e0d-0f9236e94", "verdict": "ok", "en": ["It is a bad year this year."]}

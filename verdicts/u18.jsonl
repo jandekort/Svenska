@@ -376,3 +376,13 @@
 {"id": "8s:7e943b4", "verdict": "ok", "en": ["The museum is new in several ways.", "The museum is new in many ways."]}
 {"id": "r1:fbc4e0b32-fbce0378e", "verdict": "reject", "reason": "needs context: unclear 'de' and 'hon'"}
 {"id": "8s:8591b5b", "verdict": "reject", "reason": "needs context: unclear which place 'platsen' is"}
+{"id": "lb:10c06d83-10410afe", "verdict": "ok", "en": ["No, unfortunately.", "No, unfortunately not."]}
+{"id": "lb:b13202daa-b1fa9e110", "verdict": "ok", "en": ["No, of course not.", "No, naturally not."]}
+{"id": "lb:b1bbf0422-b190402cf", "verdict": "ok", "en": ["For eleven whole days I am free!", "I am free for eleven whole days!"]}
+{"id": "lb:b14e59b10-b18e5eb41", "verdict": "ok", "en": ["We will take it in order.", "We are going to take it in order.", "We will take it one thing at a time."]}
+{"id": "r1:c4d8c4b74-c4d573a23", "verdict": "reject", "reason": "needs context: fragment echoing an unseen statement"}
+{"id": "8s:db725e7", "verdict": "ok", "en": ["Several names are on the stone.", "There are several names on the stone."]}
+{"id": "ct:f0911072-f0112a6f", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:dbf408a", "verdict": "ok", "en": ["The museum will be in Stockholm.", "The museum is going to be in Stockholm."]}
+{"id": "8s:f0e2e9d", "verdict": "reject", "reason": "needs context: unclear 'de tre andra'"}
+{"id": "ct:f0ed61a1-f01a9b84", "verdict": "ok", "en": ["Every Wednesday I go to a course.", "Every Wednesday I attend a course.", "I go to a course every Wednesday."]}

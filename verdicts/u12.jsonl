@@ -363,3 +363,15 @@
 {"id": "r1:a591fb8ef-a5953c5a1", "verdict": "ok", "en": ["I already understand that girl."]}
 {"id": "r1:ce25107f8-ce23e0602", "verdict": "ok", "en": ["It is a teacher.", "That is a teacher."]}
 {"id": "r1:4fee76415-4fec90709", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "8s:132f34d", "verdict": "ok", "en": ["Over a thousand pupils go to the school.", "More than a thousand pupils go to the school.", "Over a thousand students go to the school."]}
+{"id": "lb:10d34ce2-1004a856", "verdict": "ok", "en": ["Ten years."]}
+{"id": "lb:b1e47b821-b1e38c215", "verdict": "ok", "en": ["Was that all?", "Was that everything?"]}
+{"id": "r1:0f939429a-0f9b480c9", "verdict": "ok", "en": ["A girl?"]}
+{"id": "lb:b19dea627-b1d03785b", "verdict": "reject", "reason": "needs context: answer to an unseen statement"}
+{"id": "ct:f00359c5-f0072b63", "verdict": "ok", "en": ["At seven o'clock.", "Seven o'clock."]}
+{"id": "r1:7065f3ea7-7064263e5", "verdict": "ok", "en": ["A family?"]}
+{"id": "r1:13912ba03-1399d9eda", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "ct:9de35f4a-9d76bc08", "verdict": "ok", "en": ["In what way?", "In which way?"]}
+{"id": "r1:4e0f5e2ed-4e030e371", "verdict": "ok", "en": ["A boy."]}
+{"id": "r1:d02a663c-d02c48bf", "verdict": "ok", "en": ["Mum looks at the boss.", "Mum is looking at the boss.", "Mom looks at the boss."]}
+{"id": "ct:f018c627-f0b38e32", "verdict": "ok", "en": ["Lasse goes in to the boss.", "Lasse is going in to the boss."]}

@@ -412,3 +412,15 @@
 {"id": "r1:61fb3c196-61fb72757", "verdict": "ok", "en": ["One could rely on Theo.", "You could rely on Theo.", "You could trust Theo."]}
 {"id": "r1:5194630c-519763d5", "verdict": "reject", "reason": "colloquial spelling: dom; missing punctuation"}
 {"id": "8s:0395432", "verdict": "ok", "en": ["England won the women's European Championship in football.", "England won the women's European Championship in soccer."]}
+{"id": "8s:03406d1", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "r1:ed6fdfb2e-ed64e4159", "verdict": "ok", "en": ["Penelope had completely lost control of the car.", "Penelope had totally lost control of the car."]}
+{"id": "ct:2c9da037-2ce4118a", "verdict": "reject", "reason": "needs context: larger than what is not stated"}
+{"id": "lb:324358803-327791cf3", "verdict": "ok", "en": ["Last year the police officers had extra checks at the schools.", "Last year the police had extra checks at the schools.", "Last year the police officers had extra controls at the schools."]}
+{"id": "8s:0a91d2f", "verdict": "ok", "en": ["There are Russian soldiers around the city.", "There are Russian soldiers around the town."]}
+{"id": "8s:4c1ffe5", "verdict": "ok", "en": ["The checks at Sweden's border will continue.", "The controls at Sweden's border will continue.", "The checks at Sweden's border are going to continue."]}
+{"id": "8s:0a9bfc0", "verdict": "reject", "reason": "unsuitable: violent war content"}
+{"id": "8s:72290d2", "verdict": "ok", "en": ["The government does not have control over the country.", "The government does not have control of the country."]}
+{"id": "r1:37558ba3d-375c891fb", "verdict": "reject", "reason": "needs context; 'bakom stora bron' without article is not something to imitate"}
+{"id": "8s:7ec5720", "verdict": "reject", "reason": "specific news event, unclear which city"}
+{"id": "8s:7e801ef", "verdict": "reject", "reason": "specific news event, unclear 'de'"}
+{"id": "8s:3ea95ee", "verdict": "reject", "reason": "needs context: unclear 'dem'"}

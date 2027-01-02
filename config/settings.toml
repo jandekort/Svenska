@@ -4,6 +4,10 @@
 min_words = 2
 max_words = 10
 max_names = 2              # sentences with more name tokens are dropped
+# A sentence without a finite verb is kept only as a fixed phrase: its words must occur as a
+# whole sentence at least this often, in at least this many of the corpora (Hej då. God morgon.).
+phrase_min_count = 5
+phrase_min_corpora = 2
 # A sentence starting with one of these depends on what came before it.
 continuation_starts = ["Men", "Och", "Därför", "Dessutom", "Sedan", "Istället", "Annars", "Också", "Samtidigt", "Dock", "Ändå", "Då", "Så", "Eller", "För", "Utan"]
 reporting_verbs = ["säger", "sa", "sade", "berättar", "berättade", "frågar", "frågade", "svarar", "svarade", "skriver", "skrev", "tycker", "tyckte", "undrar", "undrade", "viskar", "viskade", "ropar", "ropade", "skriker", "skrek", "menar", "menade", "uppger", "rapporterar", "meddelar", "förklarar", "förklarade"]

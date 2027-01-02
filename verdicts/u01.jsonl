@@ -253,3 +253,10 @@
 {"id": "r1:0f90bdf3e-0f91325c1", "verdict": "ok", "en": ["I do not know it.", "I do not know that."]}
 {"id": "8s:cc537ef", "verdict": "ok", "en": ["They are in Göteborg.", "They are in Gothenburg."]}
 {"id": "r1:5d9360d6d-5d942a0f0", "verdict": "ok", "en": ["They exist.", "They do exist."]}
+{"id": "lb:15d69f79-15e56f64", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:b10048c11-b1451d928", "verdict": "ok", "en": ["A car."]}
+{"id": "lb:10fcaa76-10a3d5a5", "verdict": "ok", "en": ["Not me!", "Not I!"]}
+{"id": "lb:1559eba2-15621aab", "verdict": "ok", "en": ["Why is that?", "Why that?"]}
+{"id": "lb:2a55539d-2ade3524", "verdict": "ok", "en": ["Why not?"]}
+{"id": "lb:b1497bdd1-b12576859", "verdict": "reject", "reason": "needs context: unclear 'det', reply to unseen statement"}
+{"id": "r1:61f4ba4c1-61f14cfc5", "verdict": "ok", "en": ["He is in Sinai.", "He is in the Sinai."]}

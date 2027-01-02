@@ -537,3 +537,5 @@
 {"id": "lb:8ae6efd5f-8ab45231d", "verdict": "ok", "en": ["Sometimes companies run something for a municipality or a county council.", "Sometimes companies manage something for a municipality or a county council."]}
 {"id": "8s:c4fe4a2", "verdict": "reject", "reason": "needs context: 'en del' of what"}
 {"id": "r1:ae825c84e-ae83b1077", "verdict": "ok", "en": ["I could keep her company.", "I was able to keep her company."]}
+{"id": "lb:8a2a14628-8a0f74a60", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:8397e7863-839978bc8", "verdict": "reject", "reason": "fragment: subject omitted, not something to imitate"}

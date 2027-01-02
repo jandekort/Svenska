@@ -388,3 +388,6 @@
 {"id": "8s:db29dae", "verdict": "ok", "en": ["He gets to live in a house in the middle of the forest.", "He is allowed to live in a house in the middle of the forest.", "He gets to live in a house in the middle of the woods."]}
 {"id": "r1:b9ddfa9e4-b9d7fbbc4", "verdict": "ok", "en": ["It will be ready soon.", "It is ready soon.", "It will be finished soon."]}
 {"id": "r1:cb40982fe-cb4865e15", "verdict": "reject", "reason": "needs context: unclear 'de' and ambiguous 'stiga'"}
+{"id": "r1:0e956158f-0e9cf49de", "verdict": "reject", "reason": "colloquial spelling: dej"}
+{"id": "r1:acb1ad37f-acb7c8708", "verdict": "ok", "en": ["Why do you ask that?", "Why are you asking that?"]}
+{"id": "r1:acb81de5d-acb177ba9", "verdict": "ok", "en": ["Why do you ask, Elena?", "Why are you asking, Elena?"]}

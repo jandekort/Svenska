@@ -17,6 +17,7 @@ SENLEX = RAW / "sen-lex.csv"
 KELLY = RAW / "kelly.xml"
 POOL = BUILD / "cache" / "pool.jsonl.gz"
 FORMS = BUILD / "cache" / "forms.json"
+PARTS = BUILD / "cache" / "parts.json"
 PLAN = BUILD / "plan.json"
 REPORTS = BUILD / "reports"
 SITE = ROOT / "docs"          # the course interface; finalize writes course.js next to index.html

@@ -337,3 +337,7 @@
 {"id": "r1:61fddfccc-61f4cedde", "verdict": "reject", "reason": "needs context: unclear what is redone"}
 {"id": "ct:f0221821-f0447fd5", "verdict": "ok", "en": ["When do you finish?", "When do you stop?"]}
 {"id": "ct:f022c7f6-f00ff655", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "lb:2a1c1271-2a168132", "verdict": "reject", "reason": "needs context: follow-up question to an unseen statement"}
+{"id": "lb:2aac1ae8-2aac5823", "verdict": "ok", "en": ["Hard to say.", "Difficult to say."]}
+{"id": "lb:b10cdfb04-b1e4fc11c", "verdict": "ok", "en": ["And you yourself?", "What about you yourself?", "And yourself?"]}
+{"id": "lb:104ddb1c-108cd58c", "verdict": "ok", "en": ["Not really.", "Not quite."]}

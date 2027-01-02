@@ -428,3 +428,7 @@
 {"id": "8s:a4d5341", "verdict": "reject", "reason": "needs context: unclear 'det'"}
 {"id": "r1:acb12714a-acb35f7a8", "verdict": "reject", "reason": "needs context: unclear 'det'"}
 {"id": "ct:2933b6e-29e69d4", "verdict": "ok", "en": ["They sounded very dangerous."]}
+{"id": "r1:7e655a729-7e64c90cd", "verdict": "ok", "en": ["He said that the food tasted lovely and she said thanks.", "He said that the food tasted wonderful and she said thank you.", "He said the food tasted lovely and she said thank you."]}
+{"id": "r1:353f486c1-35395d7ac", "verdict": "reject", "reason": "needs context: unknown person Shinza and unclear 'det'"}
+{"id": "r1:7e64654c3-7e60a4f23", "verdict": "ok", "en": ["I could not walk properly.", "I was not able to walk properly."]}
+{"id": "r1:01d91f34f-01df19237", "verdict": "reject", "reason": "needs context: unclear 'det', emphatic fronted negation"}

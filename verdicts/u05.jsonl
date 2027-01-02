@@ -363,3 +363,7 @@
 {"id": "lb:b106b0104-b16aa9fb5", "verdict": "ok", "en": ["I do not really know what I should believe myself.", "I do not really know what to believe myself.", "I myself do not really know what to believe."]}
 {"id": "ct:f039210b-f009730d", "verdict": "reject", "reason": "needs context: ambiguous fragment-like question"}
 {"id": "r1:7c3a5fe8-7c344290", "verdict": "reject", "reason": "needs context: answer to an unseen question"}
+{"id": "r1:00e2a482-00e53918", "verdict": "ok", "en": ["Yes, isn't that right?", "Yes, isn't that so?", "Yes, isn't it true?"]}
+{"id": "ct:1aa9cba9-1a19fb44", "verdict": "ok", "en": ["Yes, why not?"]}
+{"id": "r1:353c4ab9b-353be0caa", "verdict": "ok", "en": ["Yes, that is true.", "Yes, it is true."]}
+{"id": "lb:2af78a95-2a81c754", "verdict": "ok", "en": ["Yes, maybe so.", "Yes, perhaps so.", "Yes, maybe."]}

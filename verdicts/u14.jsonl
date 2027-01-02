@@ -407,3 +407,6 @@
 {"id": "ct:a2a76e1-a2dd352", "verdict": "ok", "en": ["Is she eating?", "Does she eat?"]}
 {"id": "r1:acbfd4b1b-acbef30e0", "verdict": "ok", "en": ["Is she inside?", "Is she in?"]}
 {"id": "8s:72d0304", "verdict": "ok", "en": ["Electrolux has factories and offices in several countries."]}
+{"id": "lb:15c5bdca-15bedd19", "verdict": "reject", "reason": "needs context: unknown name Hugo Two"}
+{"id": "r1:077a1ed48-0773a48de", "verdict": "reject", "reason": "fragment without subject"}
+{"id": "r1:d27a2a19b-d2760550a", "verdict": "ok", "en": ["He is hungry."]}

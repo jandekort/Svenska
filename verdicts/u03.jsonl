@@ -348,3 +348,9 @@
 {"id": "8s:85a5b54", "verdict": "ok", "en": ["They are on holiday in Stockholm.", "They are on vacation in Stockholm."]}
 {"id": "8s:0a80360", "verdict": "reject", "reason": "needs context: unclear \"den\""}
 {"id": "ct:fa57c26d-fac676cf", "verdict": "ok", "en": ["Greece is a country in Europe."]}
+{"id": "lb:10320d4b-108bded4", "verdict": "reject", "reason": "needs context: answer to an unseen remark, unclear det"}
+{"id": "lb:2ac9467e-2ae27cca", "verdict": "ok", "en": ["What now?", "What now then?"]}
+{"id": "ct:fa7608ae-faf2c8a6", "verdict": "ok", "en": ["Emil is waiting for someone.", "Emil waits for someone.", "Emil is waiting for somebody."]}
+{"id": "ct:1ab8c6ef-1a298608", "verdict": "ok", "en": ["Are you in Stockholm now?"]}
+{"id": "ct:9d590874-9d9cdfe9", "verdict": "ok", "en": ["What does she mean by that?", "What does she mean by it?"]}
+{"id": "ct:9ddb6836-9de264e3", "verdict": "reject", "reason": "needs context: unclear det"}

@@ -52,6 +52,23 @@ def is_compound(lex, splits):
             and all(len(x) == 2 and len(x[0]) >= 4 and x[1][:2] in ("nn", "vb", "av") for x in parts))
 
 
+def slot(pos, msd, key):
+    """Which principal part of its word a token is, or None. The order of the names is the
+    order in which a word list shows them: stanna - stannar, stannade, stannat; bil - bilen,
+    bilar; hård - hårt, hårda. A verb that only exists with -s (finnas) shows its s-forms."""
+    m, (lemma, _, cls) = msd.split("."), key.rpartition("/")
+    if pos == "VB" and cls == "vb" and len(m) == 3 and m[2] == ("SFO" if lemma.endswith("s") else "AKT"):
+        return {"PRS": "1 present", "PRT": "2 past", "SUP": "3 supine"}.get(m[1])
+    if pos == "NN" and cls == "nn" and len(m) == 5 and m[4] == "NOM":
+        return {("SIN", "DEF"): "1 definite", ("PLU", "IND"): "2 plural"}.get((m[2], m[3]))
+    if pos == "JJ" and cls == "av" and len(m) == 6 and m[1] == "POS" and m[2] != "MAS":
+        if m[2:5] == ["NEU", "SIN", "IND"]:
+            return "1 neuter"
+        if "PLU" in m[3] or (m[3], m[4]) == ("SIN", "DEF"):
+            return "2 plural"
+    return None
+
+
 def finite(tok):
     return tok[1] == "VB" and any(x in tok[2] for x in ("PRS", "PRT"))
 
@@ -121,7 +138,11 @@ def features(tokens, vclass, extra=None):
     return sorted(f)
 
 
-def reject_reason(text, tokens, cfg, reporting):
+def has_finite_verb(tokens):
+    return any(t[1] == "VB" and any(x in t[2] for x in ("PRS", "PRT", "IMP")) for t in tokens)
+
+
+def reject_reason(text, tokens, cfg, reporting, need_verb=True):
     """Why a sentence cannot stand alone as an exercise, or None if it can."""
     words = [t for t in tokens if t[1] not in PUNCT]
     if not cfg["min_words"] <= len(words) <= cfg["max_words"]:
@@ -134,7 +155,7 @@ def reject_reason(text, tokens, cfg, reporting):
         return "quotation, aside or list"
     if any(c.isdigit() for c in text):
         return "contains digits"
-    if not any(t[1] == "VB" and any(x in t[2] for x in ("PRS", "PRT", "IMP")) for t in tokens):
+    if need_verb and not has_finite_verb(tokens):
         return "no finite verb"
     if words[0][0] in cfg["continuation_starts"]:
         return "continues a previous sentence"
@@ -185,59 +206,95 @@ def run():
     examples = collections.defaultdict(list)
     seen = set()
     forms = collections.defaultdict(collections.Counter)      # surface forms seen per vocabulary key
+    parts = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))   # key -> principal part -> forms
+    gender = collections.defaultdict(collections.Counter)     # noun key -> UTR / NEU, from singular forms
+
+    # A sentence without a finite verb is normally a fragment. It is kept when the same words
+    # occur as a whole sentence often enough, in enough corpora: then it is a fixed phrase
+    # (Hej då. Tack så mycket! God morgon.). Such sentences are held until all corpora are read.
+    said = collections.defaultdict(collections.Counter)      # words of a verbless sentence -> corpus -> times
+    held = []
+
+    def record(src, sid, toks, text, why):
+        """The pool entry of a sentence, or None if it is dropped (and the statistics say why)."""
+        st = stats[src]
+        first = next((t for t in toks if t[1] not in PUNCT), None)
+        if not why and src == "ct" and first and first[1] == "VB" and "IMP" in first[2].split("."):
+            why = "instruction in a coursebook"       # Skriv ..., Läs ..., Lyssna ...: the book talking to the student
+        keys, tokens, pattern, used, extra = set(), [], [], [], []
+        if not why:
+            for word, pos, msd, lex, _, compound in toks:
+                if pos in PUNCT:
+                    continue
+                if pos == "PM":
+                    tokens.append((word, pos, msd, "")); extra.append((False, [])); pattern.append("N"); continue
+                lemgrams = [x for x in lex.strip("|").split("|") if x]
+                if not lemgrams and pos in NO_ENTRY_OK and word.isalpha():
+                    lemgrams = [word.lower() + "..xx.1"]
+                if not lemgrams:
+                    why = "word without a SALDO entry"; break
+                extra.append((compound, list(lemgrams)))
+                if pos == "VB" and "SFO" in msd:       # finns is finnas, not a passive of finna
+                    lemgrams.sort(key=lambda x: not x.split("..")[0].endswith("s"))
+                k = common.key(lemgrams[0])
+                keys.add(k); pattern.append(word.lower()); used.append((k, word.lower(), pos, msd))
+                tokens.append((word, pos, msd, k.rsplit("/", 1)[0]))
+        if not why and text.lower() in seen:
+            why = "duplicate"
+        if why:
+            st["dropped: " + why] += 1
+            if len(examples[why]) < 4 and why != "length":
+                examples[why].append(text)
+            return None
+        seen.add(text.lower()); st["kept"] += 1
+        for k, form, pos, msd in used:
+            forms[k][form] += 1
+            if slot(pos, msd, k):
+                parts[k][slot(pos, msd, k)][form] += 1
+            if pos == "NN" and k.endswith("/nn") and ".SIN." in msd and msd.split(".")[1] in ("UTR", "NEU"):
+                gender[k][msd.split(".")[1]] += 1
+        return dict(id=f"{src}:{sid}", src=src, sv=text, nw=len(tokens), keys=sorted(keys),
+                    feats=sorted(features(tokens, vclass, extra) + (["question"] if text.endswith("?") else [])),
+                    pat=" ".join(pattern))
 
     def rows():
         for src, path in common.CORPORA.items():
-            st = stats[src]
             for sid, toks in sentences(path):
-                st["sentences in corpus"] += 1
+                stats[src]["sentences in corpus"] += 1
                 text = rebuild_text(toks)
                 plain = [(t[0], t[1], t[2], "") for t in toks]
                 why = reject_reason(text, plain, cfg, reporting)
-                first = next((t for t in toks if t[1] not in PUNCT), None)
-                if not why and src == "ct" and first and first[1] == "VB" and "IMP" in first[2].split("."):
-                    why = "instruction in a coursebook"       # Skriv ..., Läs ..., Lyssna ...: the book talking to the student
-                keys, tokens, pattern, used, extra = set(), [], [], [], []
-                if not why:
-                    for word, pos, msd, lex, _, compound in toks:
-                        if pos in PUNCT:
-                            continue
-                        if pos == "PM":
-                            tokens.append((word, pos, msd, "")); extra.append((False, [])); pattern.append("N"); continue
-                        lemgrams = [x for x in lex.strip("|").split("|") if x]
-                        if not lemgrams and pos in NO_ENTRY_OK and word.isalpha():
-                            lemgrams = [word.lower() + "..xx.1"]
-                        if not lemgrams:
-                            why = "word without a SALDO entry"; break
-                        extra.append((compound, list(lemgrams)))
-                        if pos == "VB" and "SFO" in msd:       # finns is finnas, not a passive of finna
-                            lemgrams.sort(key=lambda x: not x.split("..")[0].endswith("s"))
-                        k = common.key(lemgrams[0])
-                        keys.add(k); pattern.append(word.lower()); used.append((k, word.lower()))
-                        tokens.append((word, pos, msd, k.rsplit("/", 1)[0]))
-                if not why and text.lower() in seen:
-                    why = "duplicate"
-                if why:
-                    st["dropped: " + why] += 1
-                    if len(examples[why]) < 4 and why != "length":
-                        examples[why].append(text)
-                    continue
-                seen.add(text.lower()); st["kept"] += 1
-                for k, form in used:
-                    forms[k][form] += 1
-                yield dict(id=f"{src}:{sid}", src=src, sv=text, nw=len(tokens), keys=sorted(keys),
-                           feats=sorted(features(tokens, vclass, extra) + (["question"] if text.endswith("?") else [])),
-                           pat=" ".join(pattern))
+                if not has_finite_verb(plain):
+                    phrase = " ".join(t[0].lower() for t in plain if t[1] not in PUNCT)
+                    said[phrase][src] += 1
+                    if why == "no finite verb" and not reject_reason(text, plain, cfg, reporting, need_verb=False):
+                        held.append((src, sid, toks, text, phrase)); continue
+                row = record(src, sid, toks, text, why)
+                if row:
+                    yield row
+        done = set()                                 # a phrase enters once: "God natt." and "God natt!" are one
+        for src, sid, toks, text, phrase in held:
+            often = sum(said[phrase].values()) >= cfg["phrase_min_count"] and len(said[phrase]) >= cfg["phrase_min_corpora"]
+            row = record(src, sid, toks, text, "no finite verb" if not often else "duplicate" if phrase in done else None)
+            if row:
+                done.add(phrase)
+                stats[src]["of these: fixed phrase without a verb"] += 1
+                yield row
 
     n = common.write_jsonl(common.POOL, rows())
     json.dump({k: [f for f, _ in sorted(c.items(), key=lambda x: (-x[1], x[0]))[:4]] for k, c in sorted(forms.items())},
               open(common.FORMS, "w", encoding="utf-8"), ensure_ascii=False)
+    best = lambda c: sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0]
+    json.dump({k: dict(parts=[best(parts[k][s]) for s in sorted(parts[k])],
+                       gender={"UTR": "en", "NEU": "ett"}[best(gender[k])] if gender[k] else "")
+               for k in sorted(set(parts) | set(gender))},
+              open(common.PARTS, "w", encoding="utf-8"), ensure_ascii=False)
     common.REPORTS.mkdir(parents=True, exist_ok=True)
     with open(common.REPORTS / "extract.md", "w", encoding="utf-8") as f:
         f.write("# Sentence pool\n\nGenerated by `python3 -m svenska extract`. Do not edit.\n")
         for src, st in stats.items():
             f.write(f"\n## {common.CORPORA[src].name}\n\n| | sentences |\n|---|---|\n")
-            for k in ["sentences in corpus", "kept"] + sorted(x for x in st if x.startswith("dropped")):
+            for k in ["sentences in corpus", "kept"] + sorted(x for x in st if x.startswith("of these")) + sorted(x for x in st if x.startswith("dropped")):
                 f.write(f"| {k} | {st[k]} |\n")
         f.write("\n## Examples of dropped sentences\n\n")
         for why, ex in sorted(examples.items()):

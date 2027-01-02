@@ -16,6 +16,7 @@
 {"id": "lb:107be70e-10fe1393", "unit": 22, "sv": "Jag såg ut genom fönstret.", "en": ["I looked out through the window.", "I looked out of the window."], "source": "LäSBarT", "targets": ["fönster/nn", "genom/x", "v1"]}
 {"id": "ct:fa2fd309-fa9767ac", "unit": 22, "sv": "Jag förstår inte någonting.", "en": ["I do not understand anything.", "I understand nothing."], "source": "COCTAILL", "targets": ["någonting/x"]}
 {"id": "ct:f0c7ac88-f0b7c8a3", "unit": 22, "sv": "Programmet går i tvåan.", "en": ["The programme is on channel two.", "The program is on channel two.", "The show is on channel two."], "source": "COCTAILL", "targets": ["tvåa/nn"]}
+{"id": "8s:9633cb2", "unit": 22, "sv": "Regeringen har svarat på brevet.", "en": ["The government has answered the letter.", "The government has replied to the letter."], "source": "8 Sidor", "targets": ["regering/nn", "v1"]}
 {"id": "ct:9d466e36-9db8576a", "unit": 22, "sv": "Strindbergs ord är hårda.", "en": ["Strindberg's words are harsh.", "Strindberg's words are hard."], "source": "COCTAILL", "targets": ["hård/av"]}
 {"id": "8s:85312b0", "unit": 22, "sv": "Staden är full av vatten och gamla hus.", "en": ["The city is full of water and old houses.", "The town is full of water and old houses."], "source": "8 Sidor", "targets": ["full/av"]}
 {"id": "ct:a2966d9-a2e68d2", "unit": 22, "sv": "När tittar hon på tv?", "en": ["When does she watch TV?", "When does she watch television?"], "source": "COCTAILL", "targets": ["tv/nn"]}
@@ -33,9 +34,9 @@
 {"id": "lb:106a598b-10a6e6b0", "unit": 22, "sv": "Jag stannar och suckar.", "en": ["I stop and sigh."], "source": "LäSBarT", "targets": ["sucka/vb"]}
 {"id": "ct:f0031414-f0d3d5aa", "unit": 22, "sv": "Bodil tvekar inte.", "en": ["Bodil does not hesitate.", "Bodil is not hesitating."], "source": "COCTAILL", "targets": ["tveka/vb"]}
 {"id": "ct:f0602540-f0af1541", "unit": 22, "sv": "Han tittar ut genom fönstret.", "en": ["He looks out through the window.", "He is looking out through the window.", "He looks out of the window."], "source": "COCTAILL", "targets": ["fönster/nn", "genom/x"]}
-{"id": "8s:0a6c07c", "unit": 22, "sv": "Här ska människor samlas.", "en": ["People will gather here.", "People are going to gather here.", "Here people will gather."], "source": "8 Sidor", "targets": ["samlas/vb"]}
 {"id": "ct:a2cee80-a26df02", "unit": 22, "sv": "Han vill inte göra någonting.", "en": ["He does not want to do anything."], "source": "COCTAILL", "targets": ["någonting/x"]}
 {"id": "lb:3207b4b04-323e5cfdd", "unit": 22, "sv": "Han slutade som tvåa.", "en": ["He finished second.", "He finished in second place."], "source": "LäSBarT", "targets": ["tvåa/nn", "v1"]}
+{"id": "8s:03bb61f", "unit": 22, "sv": "Det är den svenska regeringens hus.", "en": ["It is the Swedish government's house.", "It is the Swedish government's building."], "source": "8 Sidor", "targets": ["regering/nn"]}
 {"id": "ct:2c9ffd0f-2c2525c9", "unit": 22, "sv": "Det är fredag och alla har jobbat hårt hela veckan.", "en": ["It is Friday and everyone has worked hard all week.", "It is Friday and everyone has worked hard the whole week."], "source": "COCTAILL", "targets": ["hård/av", "v1"]}
 {"id": "ct:a2c886a-a224499", "unit": 22, "sv": "Hon tittar inte på tv.", "en": ["She does not watch TV.", "She is not watching TV.", "She does not watch television."], "source": "COCTAILL", "targets": ["tv/nn"]}
 {"id": "ct:f0356d67-f099c17d", "unit": 22, "sv": "Bordet står framför fönstret.", "en": ["The table stands in front of the window.", "The table is in front of the window.", "The table is standing in front of the window."], "source": "COCTAILL", "targets": ["bord/nn", "fönster/nn"]}
@@ -54,10 +55,9 @@
 {"id": "r1:d277f0d84-d27ef4b85", "unit": 22, "sv": "Susan suckar och går ut i köket.", "en": ["Susan sighs and goes out into the kitchen.", "Susan sighs and walks out into the kitchen.", "Susan sighs and goes out to the kitchen."], "source": "Bonnier novels", "targets": ["sucka/vb"]}
 {"id": "r1:839cc3a34-83974b98c", "unit": 22, "sv": "Hon såg inte ens mot bilen.", "en": ["She did not even look towards the car.", "She did not even look toward the car."], "source": "Bonnier novels", "targets": ["ens/x", "v1"]}
 {"id": "ct:f0728bb2-f023964d", "unit": 22, "sv": "Vad har du för planer?", "en": ["What plans do you have?", "What are your plans?"], "source": "COCTAILL", "targets": ["plan/nn"]}
-{"id": "lb:b126ca60b-b1f396ed4", "unit": 22, "sv": "Någon måste stoppa henne.", "en": ["Someone must stop her.", "Someone has to stop her.", "Somebody must stop her."], "source": "LäSBarT", "targets": ["stoppa/vb"]}
+{"id": "lb:8a5db0fc3-8a522c048", "unit": 22, "sv": "Det vill regeringen stoppa.", "en": ["The government wants to stop that.", "The government wants to stop it."], "source": "LäSBarT", "targets": ["regering/nn", "stoppa/vb"]}
 {"id": "r1:ae82be606-ae8004b91", "unit": 22, "sv": "Hon tvekade utanför dörren till Malies rum.", "en": ["She hesitated outside the door to Malie's room.", "She hesitated outside the door of Malie's room."], "source": "Bonnier novels", "targets": ["tveka/vb", "v1"]}
 {"id": "ct:f0e40b6a-f0f8b652", "unit": 22, "sv": "Hon tittar ut genom fönstret.", "en": ["She looks out through the window.", "She is looking out through the window.", "She looks out of the window."], "source": "COCTAILL", "targets": ["fönster/nn", "genom/x"]}
-{"id": "r1:4e05796ef-4e07f575f", "unit": 22, "sv": "Folk har börjat samlas.", "en": ["People have started to gather.", "People have begun to gather.", "People have started gathering."], "source": "Bonnier novels", "targets": ["samlas/vb", "v1"]}
 {"id": "ct:a2d1d64-a2adc99", "unit": 22, "sv": "Han vill inte ha någonting.", "en": ["He does not want anything.", "He does not want to have anything."], "source": "COCTAILL", "targets": ["någonting/x"]}
 {"id": "lb:101984b1-10331187", "unit": 22, "sv": "Jakes lag Sharks spelade hårt.", "en": ["Jake's team Sharks played hard.", "Jake's team, the Sharks, played hard."], "source": "LäSBarT", "targets": ["hård/av", "v1"]}
 {"id": "r1:d2741612d-d27e9e81b", "unit": 22, "sv": "Det är fullt med hennes saker i huset.", "en": ["The house is full of her things.", "It is full of her things in the house."], "source": "Bonnier novels", "targets": ["full/av"]}
@@ -65,15 +65,13 @@
 {"id": "ct:29b72dc-2999563", "unit": 22, "sv": "Finns det mycket vatten i trädgården?", "en": ["Is there a lot of water in the garden?", "Is there much water in the garden?"], "source": "COCTAILL", "targets": ["trädgård/nn"]}
 {"id": "8s:db1c563", "unit": 22, "sv": "En del köper presenter.", "en": ["Some people buy presents.", "Some buy presents.", "Some people buy gifts."], "source": "8 Sidor", "targets": ["present/nn"]}
 {"id": "8s:7b1291c", "unit": 22, "sv": "Där gör de papper.", "en": ["They make paper there.", "There they make paper."], "source": "8 Sidor", "targets": ["papper/nn"]}
-{"id": "8s:0663a7b", "unit": 22, "sv": "Många barn lyssnar också på böcker, visar undersökningen.", "en": ["Many children also listen to books, the survey shows.", "Many children also listen to books, the study shows."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
 {"id": "lb:10cd5f35-10bef8a9", "unit": 22, "sv": "Det var alldeles tyst i huset.", "en": ["It was completely quiet in the house.", "It was completely silent in the house."], "source": "LäSBarT", "targets": ["tyst/av", "v1"]}
 {"id": "ct:1a0cb9a1-1a8c6791", "unit": 22, "sv": "Ja, jag jobbade i går.", "en": ["Yes, I worked yesterday.", "Yes, I was working yesterday."], "source": "COCTAILL", "targets": ["i_går/x", "v1"]}
 {"id": "lb:10de3de5-10b411c9", "unit": 22, "sv": "Han verkar vilja något.", "en": ["He seems to want something."], "source": "LäSBarT", "targets": ["verka/vb"]}
 {"id": "ct:a2d887c-a2d060d", "unit": 22, "sv": "Han hade alltid stora, fina planer.", "en": ["He always had big, fine plans.", "He always had big, great plans."], "source": "COCTAILL", "targets": ["plan/nn", "v1"]}
-{"id": "8s:46fd05f", "unit": 22, "sv": "Det finns en sak som kan stoppa den nya lagen.", "en": ["There is one thing that can stop the new law.", "There is a thing that can stop the new law."], "source": "8 Sidor", "targets": ["stoppa/vb"]}
+{"id": "lb:b126ca60b-b1f396ed4", "unit": 22, "sv": "Någon måste stoppa henne.", "en": ["Someone must stop her.", "Someone has to stop her.", "Somebody must stop her."], "source": "LäSBarT", "targets": ["stoppa/vb"]}
 {"id": "lb:156650b0-15bd2e65", "unit": 22, "sv": "Hugo tvekade inte.", "en": ["Hugo did not hesitate."], "source": "LäSBarT", "targets": ["tveka/vb", "v1"]}
 {"id": "lb:2a20588d-2ab251e1", "unit": 22, "sv": "Alla tittar ut genom fönstret.", "en": ["Everyone looks out through the window.", "Everyone is looking out through the window.", "Everybody looks out through the window."], "source": "LäSBarT", "targets": ["fönster/nn", "genom/x"]}
-{"id": "8s:85cf7f0", "unit": 22, "sv": "Många människor hade samlats.", "en": ["Many people had gathered.", "A lot of people had gathered."], "source": "8 Sidor", "targets": ["samlas/vb", "v1"]}
 {"id": "ct:fa3eb8ae-fa6696bd", "unit": 22, "sv": "Såg du någonting?", "en": ["Did you see anything?", "Did you see something?"], "source": "COCTAILL", "targets": ["någonting/x", "v1"]}
 {"id": "lb:32dcfc1d8-32a0cea8f", "unit": 22, "sv": "Stefan var bara tvåa.", "en": ["Stefan was only second.", "Stefan only came second."], "source": "LäSBarT", "targets": ["tvåa/nn", "v1"]}
 {"id": "lb:101559e7-10552943", "unit": 22, "sv": "Där är fullt med barn.", "en": ["It is full of children there.", "There are lots of children there."], "source": "LäSBarT", "targets": ["full/av"]}
@@ -84,13 +82,14 @@
 {"id": "8s:7ecf341", "unit": 22, "sv": "Sverige vill vinna guld.", "en": ["Sweden wants to win gold."], "source": "8 Sidor", "targets": ["guld/nn"]}
 {"id": "ct:d0bf090-d01b97d", "unit": 22, "sv": "Det var en bra present.", "en": ["It was a good present.", "It was a good gift."], "source": "COCTAILL", "targets": ["present/nn", "v1"]}
 {"id": "lb:2a3b6393-2ab63eb0", "unit": 22, "sv": "Pappa hämtade papper.", "en": ["Dad fetched paper.", "Dad got paper."], "source": "LäSBarT", "targets": ["papper/nn", "v1"]}
-{"id": "8s:0ab0247", "unit": 22, "sv": "Han tycker att undersökningen visar två viktiga saker.", "en": ["He thinks that the survey shows two important things.", "He thinks the study shows two important things."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
+{"id": "8s:0663a7b", "unit": 22, "sv": "Många barn lyssnar också på böcker, visar undersökningen.", "en": ["Many children also listen to books, the survey shows.", "Many children also listen to books, the study shows."], "source": "8 Sidor", "targets": ["undersökning/nn"]}
 {"id": "lb:10e11728-10ac6ca6", "unit": 22, "sv": "Det är alldeles tyst i rummet.", "en": ["It is completely quiet in the room.", "It is completely silent in the room."], "source": "LäSBarT", "targets": ["tyst/av"]}
 {"id": "lb:2aa81865-2a4c8450", "unit": 22, "sv": "Inez vet nu precis hur hon vill ha sitt rum.", "en": ["Inez now knows exactly how she wants her room.", "Inez knows now exactly how she wants her room."], "source": "LäSBarT", "targets": ["precis/x"]}
 {"id": "r1:cb4aa66a9-cb44c112d", "unit": 22, "sv": "Nora suckade trött och började gå mot dörren.", "en": ["Nora sighed tiredly and started to walk towards the door.", "Nora sighed tiredly and began to walk toward the door.", "Nora sighed tiredly and started walking towards the door."], "source": "Bonnier novels", "targets": ["sucka/vb", "v1"]}
 {"id": "ct:a2adafc-a221164", "unit": 22, "sv": "Han tittade inte ens på henne.", "en": ["He did not even look at her."], "source": "COCTAILL", "targets": ["ens/x", "v1"]}
 {"id": "ct:9d252f18-9d228636", "unit": 22, "sv": "När polisen stoppar honom måste han visa sitt körkort.", "en": ["When the police stop him, he must show his driving licence.", "When the police stop him, he has to show his driving licence.", "When the police stop him, he must show his driver's license."], "source": "COCTAILL", "targets": ["stoppa/vb"]}
 {"id": "lb:b1ac2842c-b13815f40", "unit": 22, "sv": "Jag tittade ut genom fönstret.", "en": ["I looked out through the window.", "I looked out of the window."], "source": "LäSBarT", "targets": ["fönster/nn", "genom/x", "v1"]}
+{"id": "lb:8a94e67bf-8a8aeda5a", "unit": 22, "sv": "Regeringen vill också att fler ska läsa böcker.", "en": ["The government also wants more people to read books."], "source": "LäSBarT", "targets": ["regering/nn"]}
 {"id": "lb:100aae01-101c9db4", "unit": 22, "sv": "Klockan var bara åtta.", "en": ["It was only eight o'clock.", "It was only eight."], "source": "LäSBarT", "targets": ["v1"]}
 {"id": "8s:0347c7b", "unit": 22, "sv": "De har fått brevet.", "en": ["They have received the letter.", "They have got the letter."], "source": "8 Sidor", "targets": ["v1"]}
 {"id": "lb:1065eefd-101b00bf", "unit": 22, "sv": "Jag såg mot dörren.", "en": ["I looked toward the door.", "I looked towards the door."], "source": "LäSBarT", "targets": ["v1"]}
@@ -98,3 +97,4 @@
 {"id": "r1:0775945c5-0771e1a1d", "unit": 22, "sv": "Grannens barn kom över.", "en": ["The neighbour's children came over.", "The neighbour's child came over."], "source": "Bonnier novels", "targets": ["v1"]}
 {"id": "lb:109107fc-10b1a352", "unit": 22, "sv": "Pappa såg på klockan.", "en": ["Dad looked at the clock.", "Dad looked at his watch."], "source": "LäSBarT", "targets": ["v1"]}
 {"id": "r1:0e9316506-0e9f47b62", "unit": 22, "sv": "Har du sett rummet?", "en": ["Have you seen the room?"], "source": "Bonnier novels", "targets": ["v1"]}
+{"id": "lb:10c53078-10ffce4b", "unit": 22, "sv": "Han sa två saker.", "en": ["He said two things."], "source": "LäSBarT", "targets": ["v1"]}

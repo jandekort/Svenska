@@ -448,3 +448,9 @@
 {"id": "ct:f0e41c7e-f01e902e", "verdict": "ok", "en": ["He arrives at seven o'clock.", "He arrives at seven.", "He gets there at seven o'clock."]}
 {"id": "r1:8e8abd421-8e899e779", "verdict": "reject", "reason": "needs context: unclear 'det'"}
 {"id": "ct:4cf4a635-4cce72eb", "verdict": "reject", "reason": "needs context: 'förresten ... andra saker' refers to an unseen preceding statement"}
+{"id": "lb:b19cdf79d-b175cadd1", "verdict": "ok", "en": ["All sorts of things.", "All kinds of things."]}
+{"id": "r1:8392952d3-839fbc311", "verdict": "reject", "reason": "needs context: unclear situation and 'er', threatening tone"}
+{"id": "r1:acbea770a-acb484578", "verdict": "ok", "en": ["Marya is not in.", "Marya is not inside."]}
+{"id": "r1:29ed3256c-29e6c0d4d", "verdict": "reject", "reason": "needs context: unclear 'det', colloquial exclamation"}
+{"id": "ct:fa0a054f-fa135d72", "verdict": "ok", "en": ["What is new?"]}
+{"id": "ct:fab227f7-fab94c4f", "verdict": "ok", "en": ["Is it new?"]}

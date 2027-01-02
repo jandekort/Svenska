@@ -385,3 +385,4 @@
 {"id": "ct:a280df6-a2641fe", "verdict": "ok", "en": ["What time was it four hours ago?"]}
 {"id": "ct:f023ad7f-f054b5cd", "verdict": "reject", "reason": "needs context: unclear 'they', question about an unseen text"}
 {"id": "ct:f0576c81-f05e57a4", "verdict": "reject", "reason": "needs context: unclear 'she', question about an unseen text"}
+{"id": "r1:035f41292-035e5cfb9", "verdict": "ok", "en": ["Right now I am thinking seriously about the matter.", "Right now I am seriously thinking about the matter.", "Right now I am seriously considering the matter."]}

@@ -449,3 +449,10 @@
 {"id": "r1:5e3578c5b-5e3cfae1e", "verdict": "reject", "reason": "needs context: 'plockade' without object"}
 {"id": "lb:b18007b03-b1b4bd14c", "verdict": "ok", "en": ["It was his medicine.", "That was his medicine."]}
 {"id": "r1:6940a381d-69410fe49", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:b9d5b7488-b9d10a311", "verdict": "ok", "en": ["People must have homes.", "People have to have homes.", "People must have housing."]}
+{"id": "r1:694ec7ebe-694082831", "verdict": "ok", "en": ["Everyone hurried to the window.", "Everybody hurried to the window.", "Everyone rushed to the window."]}
+{"id": "r1:ae8c8b7df-ae863defe", "verdict": "ok", "en": ["Dad only came on short visits.", "Dad only came for short visits.", "Dad came only on short visits."]}
+{"id": "r1:ae8ef9166-ae8e91cf3", "verdict": "ok", "en": ["We must hurry up.", "We have to hurry up.", "We have to hurry."]}
+{"id": "r1:b9d9ad41e-b9d39dc8c", "verdict": "ok", "en": ["They rent their home.", "They are renting their home."]}
+{"id": "r1:c4d7717f3-c4dc304d2", "verdict": "reject", "reason": "needs context: unclear what pieces are meant"}
+{"id": "r1:d27bb75ec-d27ec3d7a", "verdict": "ok", "en": ["Does he have to guess one more time?", "Must he guess one more time?", "Does he have to guess once more?"]}

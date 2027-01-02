@@ -426,3 +426,12 @@
 {"id": "8s:720b719", "verdict": "ok", "en": ["Next week the Ice Hockey World Championship begins in Switzerland.", "Next week the Ice Hockey World Championship starts in Switzerland."]}
 {"id": "r1:5d93f9c2f-5d9da4fd6", "verdict": "ok", "en": ["Now I remember."]}
 {"id": "r1:67289fe67-6729ad3a2", "verdict": "ok", "en": ["I remember her."]}
+{"id": "lb:2a95c522-2a274088", "verdict": "ok", "en": ["One hour.", "An hour."]}
+{"id": "lb:10c5c4dd-108f2def", "verdict": "ok", "en": ["Goodbye.", "Bye.", "Bye-bye."]}
+{"id": "ct:1aad659b-1a5ca73a", "verdict": "ok", "en": ["Hello, hello!", "Hi, hi!", "Hi there!"]}
+{"id": "lb:2aed15b5-2a1e712a", "verdict": "ok", "en": ["How many?"]}
+{"id": "r1:49ccff3b7-49cfd767a", "verdict": "reject", "reason": "needs context: unclear what 'ingen' refers to"}
+{"id": "8s:7e3567d", "verdict": "ok", "en": ["Today they live in Israel.", "They live in Israel today.", "Today they are living in Israel."]}
+{"id": "8s:7ee8fe6", "verdict": "ok", "en": ["They play in a difficult group.", "They are playing in a difficult group.", "They play in a hard group."]}
+{"id": "8s:88e2b68", "verdict": "ok", "en": ["Sweden plays against Iceland tonight.", "Sweden is playing against Iceland tonight.", "Sweden plays against Iceland this evening."]}
+{"id": "ct:f0890e56-f0e21cf1", "verdict": "ok", "en": ["Where does she live?", "Where is she living?"]}

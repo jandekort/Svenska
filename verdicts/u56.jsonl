@@ -444,3 +444,12 @@
 {"id": "r1:cb46be02e-cb47d2c9f", "verdict": "ok", "en": ["A single candle burned beside her.", "A single candle was burning beside her.", "A single candle burned next to her."]}
 {"id": "8s:7bacc6a", "verdict": "ok", "en": ["He gave a speech as thanks.", "He made a speech as thanks.", "He gave a speech as a thank-you."]}
 {"id": "8s:884aa6d", "verdict": "reject", "reason": "specific person/event a learner cannot place"}
+{"id": "r1:6cc44440-6cc299a4", "verdict": "ok", "en": ["The rain beat against the windowpanes and the tears rose in Karin's eyes.", "The rain beat against the windows and the tears rose in Karin's eyes.", "The rain beat against the windowpanes and tears rose in Karin's eyes."]}
+{"id": "lb:15418c02-155e6f4f", "verdict": "ok", "en": ["He sat on a chair in the workshop.", "He was sitting on a chair in the workshop."]}
+{"id": "r1:cb4589be1-cb408a4c8", "verdict": "ok", "en": ["He touched Nora's forehead."]}
+{"id": "r1:cb4a2cb7e-cb449c2d6", "verdict": "ok", "en": ["He touched her forehead."]}
+{"id": "r1:7e4bec302-7e445a1d2", "verdict": "ok", "en": ["Mom leans forward over the table.", "Mom is leaning forward over the table.", "Mum leans forward over the table.", "Mother leans forward over the table."]}
+{"id": "r1:cb4af441f-cb41bfbd3", "verdict": "reject", "reason": "needs context: unclear what 'efteråt' refers to, possibly suggestive"}
+{"id": "r1:d27463edd-d273e7b40", "verdict": "ok", "en": ["Pete leans forward over the table.", "Pete is leaning forward over the table."]}
+{"id": "r1:4b2692bc1-4b275075f", "verdict": "ok", "en": ["They stood next to each other, leaning against a window.", "They were standing next to each other, leaning against a window.", "They stood beside each other, leaning against a window."]}
+{"id": "r1:acba96774-acbaa4c77", "verdict": "ok", "en": ["There were so many surprises in life!"]}

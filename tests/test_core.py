@@ -69,6 +69,11 @@ class StandAlone(unittest.TestCase):
     def test_good_sentence_passes(self):
         self.assertIsNone(self.why("Hon är här.", toks(("Hon", "PN", "", ""), self.VERB, ("här", "AB", "", ""))))
 
+    def test_verb_not_needed_for_a_fixed_phrase(self):
+        phrase = toks(("God", "JJ", "", ""), ("morgon", "NN", "", ""))
+        self.assertEqual(self.why("God morgon.", phrase), "no finite verb")
+        self.assertIsNone(extract.reject_reason("God morgon.", phrase, CFG, REP, need_verb=False))
+
     def test_fragment_without_verb(self):
         self.assertEqual(self.why("Till exempel en park.", toks(("Till", "PP", "", ""), ("exempel", "NN", "", ""), ("park", "NN", "", ""))),
                          "no finite verb")
@@ -169,6 +174,19 @@ class Extracting(unittest.TestCase):
         self.assertIn("rel", f); self.assertIn("subadv", f); self.assertNotIn("advpos", f)
         main = [("Han", "PN", "PN.UTR.SIN.DEF.SUB", "han"), ("kommer", "VB", "VB.PRS.AKT", "komma"), ("inte", "AB", "AB", "inte")]
         self.assertIn("advpos", extract.features(main, {}))
+
+
+class PrincipalParts(unittest.TestCase):
+    def test_slot(self):
+        self.assertEqual(extract.slot("VB", "VB.PRS.AKT", "stanna/vb"), "1 present")
+        self.assertEqual(extract.slot("VB", "VB.SUP.AKT", "stanna/vb"), "3 supine")
+        self.assertIsNone(extract.slot("VB", "VB.PRS.SFO", "stanna/vb"))            # stannas: a passive
+        self.assertEqual(extract.slot("VB", "VB.PRS.SFO", "finnas/vb"), "1 present")  # finns: the verb itself
+        self.assertEqual(extract.slot("NN", "NN.UTR.SIN.DEF.NOM", "bil/nn"), "1 definite")
+        self.assertEqual(extract.slot("NN", "NN.UTR.PLU.IND.NOM", "bil/nn"), "2 plural")
+        self.assertIsNone(extract.slot("NN", "NN.UTR.SIN.DEF.GEN", "bil/nn"))
+        self.assertEqual(extract.slot("JJ", "JJ.POS.NEU.SIN.IND.NOM", "hård/av"), "1 neuter")
+        self.assertIsNone(extract.slot("JJ", "JJ.KOM.UTR+NEU.SIN+PLU.IND+DEF.NOM", "hård/av"))
 
 
 class Outline(unittest.TestCase):

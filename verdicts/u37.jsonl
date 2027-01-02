@@ -441,3 +441,9 @@
 {"id": "8s:db8f461", "verdict": "reject", "reason": "needs context: unclear 'all three', about deaths"}
 {"id": "r1:4e07b14f9-4e0c9624f", "verdict": "reject", "reason": "colloquial spelling 'dom'; needs context"}
 {"id": "lb:10428cd1-1023b9c3", "verdict": "ok", "en": ["She looks at me in the mirror without smiling.", "She is looking at me in the mirror without smiling."]}
+{"id": "lb:2a9f109e-2a165ff6", "verdict": "ok", "en": ["She is grey in the face.", "She is gray in the face.", "Her face is grey."]}
+{"id": "lb:1052e0c7-10caa1c9", "verdict": "ok", "en": ["Oh no!"]}
+{"id": "lb:32f0f9807-32f0bd5d3", "verdict": "reject", "reason": "needs context: unclear 'det', refers to a specific sports event"}
+{"id": "r1:dd0024038-dd0368afe", "verdict": "reject", "reason": "needs context: unclear what 'del' is to be lit"}
+{"id": "r1:acbdf11e5-acbdcec85", "verdict": "reject", "reason": "needs context: makes no sense on its own, morbid content"}
+{"id": "8s:be6bd35", "verdict": "reject", "reason": "needs context: unclear 'det', about deaths in an unseen news event"}

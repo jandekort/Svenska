@@ -1,7 +1,7 @@
 {"id": "lb:10884060-10f12a24", "unit": 21, "sv": "Pappa lägger ner tidningen.", "en": ["Dad puts down the newspaper.", "Dad puts the newspaper down.", "Dad is putting down the newspaper."], "source": "LäSBarT", "targets": ["tidning/nn"]}
 {"id": "lb:107c2af3-10922efe", "unit": 21, "sv": "Ni måste flytta igen.", "en": ["You have to move again.", "You must move again."], "source": "LäSBarT", "targets": ["flytta/vb"]}
-{"id": "lb:2a871556-2a22c261", "unit": 21, "sv": "Vilket rum är mitt?", "en": ["Which room is mine?"], "source": "LäSBarT", "targets": ["poss", "rum/nn"]}
 {"id": "ct:a266364-a25f495", "unit": 21, "sv": "När skriver du brev?", "en": ["When do you write letters?"], "source": "COCTAILL", "targets": ["brev/nn"]}
+{"id": "lb:2a871556-2a22c261", "unit": 21, "sv": "Vilket rum är mitt?", "en": ["Which room is mine?"], "source": "LäSBarT", "targets": ["poss", "rum/nn"]}
 {"id": "lb:10121a1d-101682f8", "unit": 21, "sv": "Jag öppnar den i bilen.", "en": ["I open it in the car.", "I am opening it in the car.", "I will open it in the car."], "source": "LäSBarT", "targets": ["öppna/vb"]}
 {"id": "8s:13d9c59", "unit": 21, "sv": "Med rätt saker går det lätt.", "en": ["With the right things it is easy.", "With the right things it goes easily."], "source": "8 Sidor", "targets": ["lätt/av"]}
 {"id": "r1:4e0820871-4e0be98a2", "unit": 21, "sv": "Hon ligger på sängen.", "en": ["She is lying on the bed.", "She lies on the bed."], "source": "Bonnier novels", "targets": ["säng/nn"]}
@@ -17,15 +17,15 @@
 {"id": "8s:f993951", "unit": 21, "sv": "Saker går väldigt fort.", "en": ["Things go very fast.", "Things are going very fast.", "Things go very quickly."], "source": "8 Sidor", "targets": ["väldig/av"]}
 {"id": "lb:102c14ab-102981cd", "unit": 21, "sv": "Jenny ska också rida!", "en": ["Jenny is going to ride too!", "Jenny will ride too!", "Jenny is also going to ride!"], "source": "LäSBarT", "targets": ["rida/vb"]}
 {"id": "8s:03dc895", "unit": 21, "sv": "Riksdagens hus är gamla.", "en": ["The parliament's buildings are old.", "The Riksdag's buildings are old.", "The parliament's houses are old."], "source": "8 Sidor", "targets": ["gen", "riksdag/nn"]}
-{"id": "8s:0a55fd8", "unit": 21, "sv": "Det beror på två saker.", "en": ["It depends on two things.", "That depends on two things."], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:10dc6e4c-107e0cd6", "unit": 21, "sv": "Han spelar verkligen bra!", "en": ["He really plays well!", "He plays really well!"], "source": "LäSBarT", "targets": ["verkligen/x"]}
-{"id": "lb:32230e5d6-329b30f7a", "unit": 21, "sv": "Den som får chansen att köpa sin lägenhet gör det.", "en": ["The one who gets the chance to buy their apartment does it.", "Anyone who gets the chance to buy their apartment does so.", "Anyone who gets the chance to buy their flat does so."], "source": "LäSBarT", "targets": ["chans/nn", "lägenhet/nn", "poss"]}
 {"id": "8s:1346d99", "unit": 21, "sv": "En del människor har inget hem alls.", "en": ["Some people have no home at all.", "Some people do not have a home at all."], "source": "8 Sidor", "targets": ["alls/x"]}
+{"id": "8s:0a55fd8", "unit": 21, "sv": "Det beror på två saker.", "en": ["It depends on two things.", "That depends on two things."], "source": "8 Sidor", "targets": ["bero/vb"]}
+{"id": "lb:32230e5d6-329b30f7a", "unit": 21, "sv": "Den som får chansen att köpa sin lägenhet gör det.", "en": ["The one who gets the chance to buy their apartment does it.", "Anyone who gets the chance to buy their apartment does so.", "Anyone who gets the chance to buy their flat does so."], "source": "LäSBarT", "targets": ["chans/nn", "lägenhet/nn", "poss"]}
 {"id": "lb:8acd5f0c9-8a20eb56a", "unit": 21, "sv": "Vi gör kartor över kommunen.", "en": ["We make maps of the municipality.", "We are making maps of the municipality."], "source": "LäSBarT", "targets": ["kommun/nn"]}
 {"id": "lb:2a2e4f7a-2afa2960", "unit": 21, "sv": "Fast jag är i telefon.", "en": ["But I am on the phone.", "Though I am on the phone."], "source": "LäSBarT", "targets": ["fast/x", "telefon/nn"]}
 {"id": "ct:1a3e1748-1a2c3469", "unit": 21, "sv": "De tittar i tidningen.", "en": ["They are looking in the newspaper.", "They look in the newspaper."], "source": "COCTAILL", "targets": ["tidning/nn"]}
-{"id": "r1:5d95da5ec-5d9c6f8d7", "unit": 21, "sv": "Sådana rum har farmor.", "en": ["Grandmother has such rooms.", "Grandma has rooms like that.", "Grandmother has rooms like that."], "source": "Bonnier novels", "targets": ["rum/nn"]}
 {"id": "ct:a29aa29-a26eae7", "unit": 21, "sv": "Klara skriver inte brev.", "en": ["Klara does not write letters.", "Klara is not writing letters."], "source": "COCTAILL", "targets": ["brev/nn"]}
+{"id": "r1:5d95da5ec-5d9c6f8d7", "unit": 21, "sv": "Sådana rum har farmor.", "en": ["Grandmother has such rooms.", "Grandma has rooms like that.", "Grandmother has rooms like that."], "source": "Bonnier novels", "targets": ["rum/nn"]}
 {"id": "r1:a0e28392b-a0e116b1c", "unit": 21, "sv": "Jag öppnar en dörr.", "en": ["I open a door.", "I am opening a door."], "source": "Bonnier novels", "targets": ["dörr/nn", "öppna/vb"]}
 {"id": "r1:7490b99a2-749735691", "unit": 21, "sv": "Vi går till sängs.", "en": ["We go to bed.", "We are going to bed."], "source": "Bonnier novels", "targets": ["gen", "säng/nn"]}
 {"id": "ct:1a4e559d-1a00b89d", "unit": 21, "sv": "Anna sitter vid datorn.", "en": ["Anna is sitting at the computer.", "Anna sits at the computer."], "source": "COCTAILL", "targets": ["dator/nn"]}
@@ -48,13 +48,13 @@
 {"id": "lb:32ad227ef-3257c7612", "unit": 21, "sv": "Nu väntar de på rättegång.", "en": ["Now they are waiting for trial.", "Now they wait for trial.", "Now they are waiting for a trial."], "source": "LäSBarT", "targets": ["rättegång/nn"]}
 {"id": "8s:039ecce", "unit": 21, "sv": "Riksdagens hus ligger mitt i Stockholm.", "en": ["The parliament's building is in the middle of Stockholm.", "The parliament building is in the middle of Stockholm.", "The parliament's building lies in the middle of Stockholm."], "source": "8 Sidor", "targets": ["gen", "riksdag/nn"]}
 {"id": "8s:0368f5b", "unit": 21, "sv": "Sverige tävlar mot Finland.", "en": ["Sweden competes against Finland.", "Sweden is competing against Finland."], "source": "8 Sidor", "targets": ["tävla/vb"]}
-{"id": "8s:13bc90b", "unit": 21, "sv": "Det beror på olika saker.", "en": ["It depends on different things.", "It depends on various things."], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:b10ffb840-b1b470cc3", "unit": 21, "sv": "Menar du verkligen det?", "en": ["Do you really mean that?", "Do you really mean it?"], "source": "LäSBarT", "targets": ["verkligen/x"]}
+{"id": "8s:13bc90b", "unit": 21, "sv": "Det beror på olika saker.", "en": ["It depends on different things.", "It depends on various things."], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "8s:f001e70", "unit": 21, "sv": "Det finns lediga lägenheter i många kommuner.", "en": ["There are vacant apartments in many municipalities.", "There are available apartments in many municipalities.", "There are vacant flats in many municipalities."], "source": "8 Sidor", "targets": ["kommun/nn", "lägenhet/nn"]}
 {"id": "ct:a228ecf-a271cbf", "unit": 21, "sv": "De stänger klockan tre.", "en": ["They close at three o'clock.", "They close at three."], "source": "COCTAILL", "targets": ["stänga/vb"]}
 {"id": "8s:cc07fe9", "unit": 21, "sv": "På hösten flyttar vi tillbaka klockan en timme.", "en": ["In the autumn we move the clock back one hour.", "In the fall we move the clock back one hour.", "In the autumn we move the clock back an hour."], "source": "8 Sidor", "targets": ["flytta/vb"]}
-{"id": "lb:8af635f94-8a229eba2", "unit": 21, "sv": "Stefans lägenhet har tre rum.", "en": ["Stefan's apartment has three rooms.", "Stefan's flat has three rooms."], "source": "LäSBarT", "targets": ["gen", "lägenhet/nn", "rum/nn"]}
 {"id": "ct:a2ba024-a22e4dd", "unit": 21, "sv": "Hon skriver inte brev.", "en": ["She does not write letters.", "She is not writing letters."], "source": "COCTAILL", "targets": ["brev/nn"]}
+{"id": "lb:8af635f94-8a229eba2", "unit": 21, "sv": "Stefans lägenhet har tre rum.", "en": ["Stefan's apartment has three rooms.", "Stefan's flat has three rooms."], "source": "LäSBarT", "targets": ["gen", "lägenhet/nn", "rum/nn"]}
 {"id": "lb:2a3de2fd-2a28ed8a", "unit": 21, "sv": "Hon öppnar dörren.", "en": ["She opens the door.", "She is opening the door."], "source": "LäSBarT", "targets": ["dörr/nn", "öppna/vb"]}
 {"id": "r1:7e4d0ae9f-7e4daf410", "unit": 21, "sv": "Han ligger på sängen.", "en": ["He is lying on the bed.", "He lies on the bed."], "source": "Bonnier novels", "targets": ["säng/nn"]}
 {"id": "r1:4b7b2fa1f-4b7af00d7", "unit": 21, "sv": "Han har ingen telefon.", "en": ["He has no telephone.", "He has no phone.", "He does not have a phone."], "source": "Bonnier novels", "targets": ["telefon/nn"]}
@@ -67,15 +67,15 @@
 {"id": "lb:322e0a1a8-32c3bd025", "unit": 21, "sv": "Det känns väldigt skönt.", "en": ["It feels very nice.", "It feels very good.", "That feels very nice."], "source": "LäSBarT", "targets": ["väldig/av"]}
 {"id": "lb:108ec7c3-10d24234", "unit": 21, "sv": "Kan du rida då?", "en": ["Can you ride then?", "Can you ride, then?", "So can you ride?"], "source": "LäSBarT", "targets": ["rida/vb"]}
 {"id": "8s:06716bc", "unit": 21, "sv": "Han tävlar för USA.", "en": ["He competes for the USA.", "He is competing for the USA.", "He competes for the United States."], "source": "8 Sidor", "targets": ["tävla/vb"]}
-{"id": "8s:3ebd4b3", "unit": 21, "sv": "Det beror på flera saker.", "en": ["It depends on several things.", "That depends on several things."], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:b163141ae-b148dfe2a", "unit": 21, "sv": "Det är verkligen dåligt.", "en": ["It is really bad.", "That is really bad."], "source": "LäSBarT", "targets": ["verkligen/x"]}
+{"id": "8s:3ebd4b3", "unit": 21, "sv": "Det beror på flera saker.", "en": ["It depends on several things.", "That depends on several things."], "source": "8 Sidor", "targets": ["bero/vb"]}
 {"id": "lb:b10528e13-b1c6f44f5", "unit": 21, "sv": "Du har inte en chans.", "en": ["You do not have a chance.", "You do not stand a chance."], "source": "LäSBarT", "targets": ["chans/nn"]}
 {"id": "lb:8a22c06ca-8afbec43c", "unit": 21, "sv": "Vem bestämmer i kommunen?", "en": ["Who decides in the municipality?"], "source": "LäSBarT", "targets": ["kommun/nn"]}
 {"id": "r1:bb90dc105-bb927bab2", "unit": 21, "sv": "Vi stänger klockan sju.", "en": ["We close at seven o'clock.", "We close at seven."], "source": "Bonnier novels", "targets": ["stänga/vb"]}
 {"id": "ct:a21a1f9-a27c99a", "unit": 21, "sv": "Var läser Lisa tidningen?", "en": ["Where does Lisa read the newspaper?", "Where is Lisa reading the newspaper?", "Where does Lisa read the paper?"], "source": "COCTAILL", "targets": ["tidning/nn"]}
 {"id": "8s:dba9384", "unit": 21, "sv": "De får flytta in i ett hus tillsammans.", "en": ["They get to move into a house together.", "They are allowed to move into a house together.", "They may move into a house together."], "source": "8 Sidor", "targets": ["flytta/vb"]}
-{"id": "ct:f042a244-f0b4b8c1", "unit": 21, "sv": "Anna har ett rum.", "en": ["Anna has a room."], "source": "COCTAILL", "targets": ["rum/nn"]}
 {"id": "ct:a2ce41b-a242ce8", "unit": 21, "sv": "Han läser ett brev.", "en": ["He is reading a letter.", "He reads a letter."], "source": "COCTAILL", "targets": ["brev/nn"]}
+{"id": "ct:f042a244-f0b4b8c1", "unit": 21, "sv": "Anna har ett rum.", "en": ["Anna has a room."], "source": "COCTAILL", "targets": ["rum/nn"]}
 {"id": "lb:b1d48d98d-b1630c0a2", "unit": 21, "sv": "Det är så lätt.", "en": ["It is so easy.", "That is so easy."], "source": "LäSBarT", "targets": ["lätt/av"]}
 {"id": "8s:031f56f", "unit": 21, "sv": "Frankrike har många partier.", "en": ["France has many parties.", "France has many political parties."], "source": "8 Sidor", "targets": ["parti/nn"]}
 {"id": "ct:fac0dec2-fa71313a", "unit": 21, "sv": "Det här är din chans.", "en": ["This is your chance."], "source": "COCTAILL", "targets": ["chans/nn", "poss"]}

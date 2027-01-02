@@ -390,3 +390,10 @@
 {"id": "8s:3e1c72f", "verdict": "ok", "en": ["The EU is in crisis.", "The EU is in a crisis."]}
 {"id": "8s:befa2e3", "verdict": "ok", "en": ["Tonight, Monday, Sweden meets Denmark.", "Tonight, Monday, Sweden plays Denmark.", "This evening, Monday, Sweden meets Denmark."]}
 {"id": "8s:8823622", "verdict": "ok", "en": ["Sweden plays against Italy on Tuesday.", "Sweden is playing against Italy on Tuesday.", "Sweden plays Italy on Tuesday."]}
+{"id": "r1:0e9e6159d-0e98c5521", "verdict": "reject", "reason": "fragment in all capitals, needs context; not a form to imitate"}
+{"id": "lb:1093795a-101c5dcb", "verdict": "ok", "en": ["Good night."]}
+{"id": "ct:f0d0ea4e-f0e6454e", "verdict": "ok", "en": ["Yes, gladly.", "Yes, please.", "Yes, I would love to."]}
+{"id": "8s:166918d", "verdict": "reject", "reason": "error in the Swedish: punctuation (missing space and comma in 'I kväll,måndag')"}
+{"id": "8s:47a3a83", "verdict": "ok", "en": ["Today, Monday, Sweden plays against South Korea.", "Today, Monday, Sweden is playing against South Korea.", "Today, Monday, Sweden plays South Korea."]}
+{"id": "8s:7e46fd5", "verdict": "ok", "en": ["Today, Monday, Sweden will play again.", "Today, Monday, Sweden is going to play again."]}
+{"id": "8s:7b0e643", "verdict": "ok", "en": ["Tonight, Tuesday, Sweden plays against Ukraine.", "Tonight, Tuesday, Sweden is playing against Ukraine.", "This evening, Tuesday, Sweden plays against Ukraine.", "Tonight, Tuesday, Sweden plays Ukraine."]}
