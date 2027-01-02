@@ -58,6 +58,27 @@ def word_levels(min_count, extra=None):
 ONE_LETTER_WORDS = {"i", "ö"}
 
 
+def noun_genders():
+    """Noun key -> "en", "ett" or "en/ett". From Sen*Lex, which gives each noun its gender;
+    for nouns it does not list, from the Kelly list. A noun that occurs only in the plural
+    has none."""
+    votes = collections.defaultdict(collections.Counter)
+    with open(common.SENLEX, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            if "..nn." in r["Lemgram"]:
+                g = r["Gender"]
+                g = "en/ett" if g.startswith("Common or") else "en" if g.startswith("Common") else "ett" if g.startswith("Neuter") else ""
+                if g:
+                    votes[common.key(r["Lemgram"])][g] += int(r["Receptive"] or 0) + 1
+    out = {k: ("en/ett" if c["en"] and c["ett"] and min(c["en"], c["ett"]) * 4 >= max(c["en"], c["ett"]) else c.most_common(1)[0][0])
+           for k, c in votes.items()}
+    feat = lambda entry, name: (re.search(rf'att="{name}" val="([^"]*)"', entry) or [None, ""])[1]
+    for entry in re.findall(r"<LexicalEntry>(.*?)</LexicalEntry>", common.KELLY.read_text(encoding="utf-8"), re.S):
+        if feat(entry, "partOfSpeech") == "nn" and feat(entry, "gram") in ("en", "ett", "en/ett"):
+            out.setdefault(common.key(f"{feat(entry, 'writtenForm')}..nn.1"), feat(entry, "gram"))
+    return out
+
+
 def excluded():
     lines = (common.CONFIG / "exclude.txt").read_text(encoding="utf-8").splitlines()
     return {x.strip() for x in lines if x.strip() and not x.startswith("#")}
@@ -72,6 +93,7 @@ def run():
     P, L = cfg["plan"], cfg["levels"]
     units, gates = common.outline()
     level, skip, theme_words = word_levels(L["min_count"], cfg["extra_levels"]), excluded(), common.themes()
+    gender = noun_genders()
     for u in units:
         for t in u["themes"]:
             if t not in theme_words:
@@ -153,7 +175,7 @@ def run():
                 elif missing[i] == 2:
                     for o in rest(i): two[o] += weight[i]
             themed += lemma_of(k) in here
-            words.append(dict(key=k, level=level[k], theme=lemma_of(k) in here, unlocks=gained))
+            words.append(dict(key=k, level=level[k], theme=lemma_of(k) in here, unlocks=gained, gender=gender.get(k, "")))
         plan.append(dict(u, words=words, sentences=usable[n]))
 
     common.BUILD.mkdir(exist_ok=True)

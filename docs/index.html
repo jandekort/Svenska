@@ -90,6 +90,7 @@
   .words span { white-space: nowrap; }
   .words .t { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   .words i { color: var(--muted); font-style: normal; font-size: 0.85rem; margin-left: 4px; }
+  .words small { color: var(--muted); font-size: 0.85rem; }
   .words sup { color: var(--muted); font-size: 0.65rem; margin-left: 2px; }
   .legend { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
   a.back { color: var(--accent); cursor: pointer; text-decoration: none; font-size: 0.92rem; }
@@ -157,7 +158,7 @@
       </div>
       <details id="uwordbox"><summary id="uwordsum"></summary>
         <div class="words" id="uwords"></div>
-        <p class="legend">Underlined: a word of the chapter's theme. A2 and B1 mark the word's level; unmarked words are A1.</p>
+        <p class="legend">Nouns are shown with en or ett, verbs with att. Underlined: a word of the chapter's theme. A2 and B1 mark the word's level; unmarked words are A1.</p>
       </details>
       <details id="usentbox"><summary id="usentsum"></summary><table id="usent"></table></details>
     </div>
@@ -340,8 +341,13 @@ function learntIn(u, res) {              // sentences of the unit that are learn
 }
 
 function wordSpan(x) {
-  const lemma = x.key.split("/")[0].replace(/_/g, " ");
-  const s = el("span", x.theme ? "t" : "", lemma);
+  // Nouns are shown with en or ett, verbs with att, adjectives with "adj.": bil, att tala.
+  const lemma = x.key.split("/")[0].replace(/_/g, " "), cls = x.key.split("/")[1];
+  const s = el("span", x.theme ? "t" : "");
+  const lead = cls === "nn" ? x.gender : cls === "vb" ? "att" : "";
+  if (lead) s.appendChild(el("small", "", lead + " "));
+  s.appendChild(document.createTextNode(lemma));
+  if (cls === "av") s.appendChild(el("small", "", " adj."));
   const other = x.forms.filter(f => f !== lemma);
   if (other.length) s.appendChild(el("i", "", other.slice(0, 2).join(", ")));
   if (x.level !== "A1") s.appendChild(el("sup", "", x.level));

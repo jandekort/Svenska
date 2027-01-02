@@ -232,7 +232,9 @@ served as a static site by GitHub Pages. Each view has its own address (`#unit=6
 - **Outline.** Chapters and units, with the number of sentences and how many you have
   learnt. Units with a grammar note are printed bold, the others lighter.
 - **Unit page.** Practice settings, a "Grammar" button for the unit's note, and two closed
-  lists: the new words, and all sentences with translations.
+  lists: the new words, and all sentences with translations. In the word list a noun is
+  shown with *en* or *ett* (from Sen*Lex, else the Kelly list; about 20 mass nouns have
+  none), a verb with *att*, an adjective with "adj.".
 - **Practice.** Five kinds of exercise: type the Swedish, type the missing word, build the
   Swedish from tiles, type the English, build the English (off by default). An answer that
   is right except for å, ä, ö counts as correct and is shown in yellow, unless "Strict" is

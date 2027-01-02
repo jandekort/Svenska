@@ -186,7 +186,7 @@ def run():
             auto = [e for e in auto if e["sv"] not in {x["sv"] for x in named}]
             note = dict(note=note["note"], tables=note["tables"], examples=(named + auto)[:3])
         course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"], grammar=note,
-                           words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3])
+                           words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3], gender=w.get("gender", ""))
                                   for w in u["words"]],
                            sentences=[dict(id=x["id"], sv=x["sv"], en=x["en"], source=x["source"], targets=x["targets"]) for x in final]))
         judged = [c for c in cands if c["id"] in verdicts]
