@@ -1,4 +1,3 @@
-{"id": "lb:2a95c522-2a274088", "unit": 8, "sv": "En timme.", "en": ["One hour.", "An hour."], "source": "LäSBarT", "targets": ["timme/nn"]}
 {"id": "r1:7c3b8eda-7c3e3d52", "unit": 8, "sv": "Sara kommer på minuten.", "en": ["Sara comes right on time.", "Sara arrives on the dot.", "Sara arrives right on time."], "source": "Bonnier novels", "targets": ["minut/nn"]}
 {"id": "ct:a28ae60-a25c656", "unit": 8, "sv": "Klockan är halv ett.", "en": ["It is half past twelve.", "It is twelve thirty.", "The time is half past twelve."], "source": "COCTAILL", "targets": ["halv/av", "klocka/nn"]}
 {"id": "r1:fbce34ea2-fbc777c24", "unit": 8, "sv": "Det blir en sen kväll.", "en": ["It will be a late evening.", "It is going to be a late evening."], "source": "Bonnier novels", "targets": ["sen/av"]}
@@ -98,3 +97,4 @@
 {"id": "8s:13972b4", "unit": 8, "sv": "På lördag spelar Danmark mot Schweiz.", "en": ["On Saturday Denmark plays against Switzerland.", "On Saturday Denmark is playing against Switzerland.", "On Saturday Denmark plays Switzerland."], "source": "8 Sidor", "targets": ["spela/vb"]}
 {"id": "8s:3e61700", "unit": 8, "sv": "Vi är tillbaka igen på måndag.", "en": ["We are back again on Monday.", "We will be back again on Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
 {"id": "8s:4c9e16d", "unit": 8, "sv": "Sverige möter Danmark i kväll, måndag.", "en": ["Sweden meets Denmark tonight, Monday.", "Sweden plays Denmark tonight, Monday.", "Sweden meets Denmark this evening, Monday."], "source": "8 Sidor", "targets": ["måndag/nn"]}
+{"id": "8s:4cfb658", "unit": 8, "sv": "På fredag spelar Sverige mot Egypten.", "en": ["On Friday Sweden plays against Egypt.", "On Friday Sweden is playing against Egypt.", "On Friday Sweden plays Egypt."], "source": "8 Sidor", "targets": ["spela/vb"]}

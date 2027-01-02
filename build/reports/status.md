@@ -13,25 +13,25 @@ None.
 ## Warnings
 
 - 109 sentence(s) were judged twice; the first verdict counts. 6 of the second verdicts disagree: u13.jsonl line 156 (8s:0a3fe54), u13.jsonl line 168 (8s:cc2e644), u13.jsonl line 174 (lb:327594214-324ed3380), u13.jsonl line 185 (lb:b162170d3-b17c85b6e), u13.jsonl line 219 (lb:325258bfa-32f03594e), u13.jsonl line 272 (lb:b1af4a9f0-b1c7592fb)
-- u08: its topic (telling time) shows in only 14 of 100 sentences
+- u08: its topic (telling time) shows in only 13 of 100 sentences
 - u19: its topic (finding the way: vänster, höger, rakt fram) shows in only 11 of 100 sentences
 
 ## Units
 
 | unit | chapter | words | pool | candidates | judged | rejected | final | words under minimum | on topic | on theme |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Getting Around | 28 | 454 | 200 | 200 | 70 | 100 | 2 |  | 6 |
-| 2 | Getting Around | 28 | 624 | 200 | 200 | 62 | 100 | 5 | 47 | 26 |
+| 1 | Getting Around | 28 | 454 | 200 | 200 | 71 | 100 | 3 |  | 5 |
+| 2 | Getting Around | 28 | 624 | 200 | 200 | 63 | 100 | 5 | 48 | 25 |
 | 3 | Getting Around | 28 | 803 | 200 | 200 | 51 | 100 | 8 |  | 26 |
 | 4 | Getting Around | 28 | 1437 | 200 | 200 | 46 | 100 | 4 | 42 | 41 |
 | 5 | Getting Around | 28 | 1054 | 200 | 200 | 75 | 100 | 8 | 23 | 16 |
 | 6 | People and Time | 28 | 1469 | 200 | 200 | 43 | 100 | 3 | 30 | 51 |
 | 7 | People and Time | 28 | 1683 | 200 | 200 | 59 | 100 | 2 | 28 | 46 |
-| 8 | People and Time | 28 | 890 | 200 | 200 | 54 | 100 | 6 | 14 | 59 |
+| 8 | People and Time | 28 | 890 | 200 | 200 | 55 | 100 | 6 | 13 | 59 |
 | 9 | People and Time | 28 | 804 | 200 | 200 | 41 | 100 | 2 | 31 | 60 |
 | 10 | People and Time | 28 | 776 | 200 | 200 | 52 | 100 | 3 | 25 | 48 |
-| 11 | Family and Occupation | 28 | 2104 | 200 | 200 | 41 | 100 | 2 | 51 | 76 |
-| 12 | Family and Occupation | 28 | 1504 | 200 | 200 | 60 | 100 | 3 | 21 | 62 |
+| 11 | Family and Occupation | 28 | 2104 | 200 | 200 | 42 | 100 | 3 | 50 | 77 |
+| 12 | Family and Occupation | 28 | 1504 | 200 | 200 | 63 | 100 | 3 | 21 | 62 |
 | 13 | Family and Occupation | 28 | 988 | 200 | 200 | 63 | 100 | 5 | 26 | 63 |
 | 14 | Family and Occupation | 28 | 464 | 200 | 200 | 56 | 100 | 5 | 23 | 66 |
 | 15 | Family and Occupation | 28 | 1027 | 200 | 200 | 60 | 100 | 6 | 28 | 44 |

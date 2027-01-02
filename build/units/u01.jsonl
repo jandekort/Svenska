@@ -26,7 +26,6 @@
 {"id": "ct:a21ca2a-a2a9fd6", "unit": 1, "sv": "Jag kommer tillbaka.", "en": ["I am coming back.", "I will come back.", "I come back."], "source": "COCTAILL", "targets": ["jag/x", "komma/vb", "tillbaka/x"]}
 {"id": "lb:2a6c9981-2a87f81f", "unit": 1, "sv": "Här står Inez.", "en": ["Inez is standing here.", "Here stands Inez.", "Inez stands here."], "source": "LäSBarT", "targets": ["här/x", "stå/vb"]}
 {"id": "ct:a2d258e-a26b0f5", "unit": 1, "sv": "Har Jonas bil?", "en": ["Does Jonas have a car?"], "source": "COCTAILL", "targets": ["bil/nn", "ha/vb"]}
-{"id": "lb:b10048c11-b1451d928", "unit": 1, "sv": "En bil.", "en": ["A car."], "source": "LäSBarT", "targets": ["bil/nn", "en/x"]}
 {"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "r1:0f9dc7a12-0f944383d", "unit": 1, "sv": "Där är de.", "en": ["There they are."], "source": "Bonnier novels", "targets": ["de/x", "där/x", "vara/vb"]}
 {"id": "8s:96e0e70", "unit": 1, "sv": "Den är på Öland.", "en": ["It is on Öland."], "source": "8 Sidor", "targets": ["den/x", "på/x", "vara/vb"]}
@@ -98,3 +97,4 @@
 {"id": "8s:962b881", "unit": 1, "sv": "Den ligger i Nederländerna.", "en": ["It is in the Netherlands.", "It lies in the Netherlands.", "It is located in the Netherlands."], "source": "8 Sidor", "targets": ["den/x", "i/x", "ligga/vb"]}
 {"id": "r1:de0ef7f1a-de0460e67", "unit": 1, "sv": "Här kommer den!", "en": ["Here it comes!"], "source": "Bonnier novels", "targets": ["den/x", "här/x", "komma/vb"]}
 {"id": "lb:10296db3-1071c13c", "unit": 1, "sv": "Jag vet!", "en": ["I know!"], "source": "LäSBarT", "targets": ["jag/x", "veta/vb"]}
+{"id": "lb:106073f0-10b093b2", "unit": 1, "sv": "Det har de inte.", "en": ["They do not have that.", "They do not have it."], "source": "LäSBarT", "targets": ["de/x", "den/x", "ha/vb", "inte/x"]}

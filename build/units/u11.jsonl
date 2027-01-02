@@ -27,7 +27,6 @@
 {"id": "r1:353cc66cf-353c0cf1c", "unit": 11, "sv": "Polisen är där.", "en": ["The police are there."], "source": "Bonnier novels", "targets": ["polis/nn"]}
 {"id": "ct:fa5bd92f-fa021205", "unit": 11, "sv": "Kvinnan är trött.", "en": ["The woman is tired."], "source": "COCTAILL", "targets": ["kvinna/nn", "trött/av"]}
 {"id": "8s:96dd2c3", "unit": 11, "sv": "Hon har flera barn.", "en": ["She has several children.", "She has several kids."], "source": "8 Sidor", "targets": ["barn/nn", "flera/x", "plur"]}
-{"id": "lb:b1999b444-b1249a384", "unit": 11, "sv": "Tre år.", "en": ["Three years."], "source": "LäSBarT", "targets": ["plur", "tre/nl"]}
 {"id": "lb:b12419bd8-b140f5d2c", "unit": 11, "sv": "Jag vet i alla fall.", "en": ["I know, at least.", "I know anyway.", "At least I know."], "source": "LäSBarT", "targets": ["fall/nn", "plur"]}
 {"id": "r1:3755d8d53-375f75f62", "unit": 11, "sv": "Han är som alla andra pappor, Edit.", "en": ["He is like all other dads, Edit.", "He is like all other fathers, Edit."], "source": "Bonnier novels", "targets": ["andra/av", "pappa/nn", "plur"]}
 {"id": "ct:f06e7521-f08ea5fb", "unit": 11, "sv": "Det finns fler arbeten i Stockholm än i Göteborg.", "en": ["There are more jobs in Stockholm than in Gothenburg.", "There are more jobs in Stockholm than in Göteborg."], "source": "COCTAILL", "targets": ["arbete/nn", "fler/x", "plur"]}
@@ -98,3 +97,4 @@
 {"id": "8s:dbaf74f", "unit": 11, "sv": "Barn älskar det.", "en": ["Children love it.", "Children love that.", "Kids love it."], "source": "8 Sidor", "targets": ["barn/nn", "plur"]}
 {"id": "r1:7e4abf179-7e4e72b22", "unit": 11, "sv": "Mamma har rätt.", "en": ["Mom is right.", "Mum is right."], "source": "Bonnier novels", "targets": ["mamma/nn"]}
 {"id": "lb:8ae44a710-8a1b01978", "unit": 11, "sv": "Idag saknar många arbete.", "en": ["Today many lack work.", "Today many people lack work.", "Today many people are without work."], "source": "LäSBarT", "targets": ["arbete/nn"]}
+{"id": "ct:a20f812-a21f647", "unit": 11, "sv": "Emil har en mamma.", "en": ["Emil has a mom.", "Emil has a mother.", "Emil has a mum."], "source": "COCTAILL", "targets": ["mamma/nn"]}

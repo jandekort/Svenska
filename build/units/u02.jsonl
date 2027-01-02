@@ -72,7 +72,6 @@
 {"id": "r1:b9d8a394e-b9dee9901", "unit": 2, "sv": "Jag är på väg.", "en": ["I am on my way.", "I am on the way."], "source": "Bonnier novels", "targets": ["väg/nn"]}
 {"id": "8s:0609d2b", "unit": 2, "sv": "Han är på väg tillbaka.", "en": ["He is on his way back.", "He is on the way back."], "source": "8 Sidor", "targets": ["väg/nn"]}
 {"id": "ct:a20c9cb-a22a4dd", "unit": 2, "sv": "Vi har bil.", "en": ["We have a car."], "source": "COCTAILL", "targets": ["vi/x"]}
-{"id": "r1:ebcffcf12-ebc1c0376", "unit": 2, "sv": "En båt!", "en": ["A boat!"], "source": "Bonnier novels", "targets": ["båt/nn"]}
 {"id": "8s:3ec7f17", "unit": 2, "sv": "De är på väg till Tyskland.", "en": ["They are on their way to Germany.", "They are on the way to Germany."], "source": "8 Sidor", "targets": ["väg/nn"]}
 {"id": "8s:f9366ef", "unit": 2, "sv": "Hon är på väg till USA.", "en": ["She is on her way to the USA.", "She is on the way to the USA.", "She is on her way to the US."], "source": "8 Sidor", "targets": ["väg/nn"]}
 {"id": "ct:a2b65c3-a2f483f", "unit": 2, "sv": "De har en båt.", "en": ["They have a boat."], "source": "COCTAILL", "targets": ["båt/nn"]}
@@ -97,4 +96,5 @@
 {"id": "ct:9d0f9f6f-9da5b00b", "unit": 2, "sv": "Vad gör han?", "en": ["What is he doing?", "What does he do?"], "source": "COCTAILL", "targets": ["question", "vad/x"]}
 {"id": "lb:2a03bc5b-2a8b4530", "unit": 2, "sv": "Vill du det?", "en": ["Do you want that?", "Do you want to?"], "source": "LäSBarT", "targets": ["question", "vilja/vb"]}
 {"id": "8s:0382161", "unit": 2, "sv": "Jag finns.", "en": ["I exist."], "source": "8 Sidor", "targets": ["finnas/vb"]}
+{"id": "ct:9de5baa9-9d2aa9b8", "unit": 2, "sv": "Vart går hon?", "en": ["Where is she going?", "Where does she go?"], "source": "COCTAILL", "targets": ["question", "vart/x"]}
 {"id": "8s:0a2d957", "unit": 2, "sv": "Den finns i Stockholm.", "en": ["It is in Stockholm.", "It exists in Stockholm."], "source": "8 Sidor", "targets": ["finnas/vb"]}

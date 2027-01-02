@@ -28,7 +28,6 @@
 {"id": "lb:2a12a725-2a80b2d8", "unit": 12, "sv": "Vilka är ni?", "en": ["Who are you?"], "source": "LäSBarT", "targets": ["vilka/x"]}
 {"id": "8s:dbda30a", "unit": 12, "sv": "Många är utan jobb.", "en": ["Many are without a job.", "Many are without jobs.", "Many people are without a job."], "source": "8 Sidor", "targets": ["utan/x"]}
 {"id": "8s:132f34d", "unit": 12, "sv": "Över tusen elever går i skolan.", "en": ["Over a thousand pupils go to the school.", "More than a thousand pupils go to the school.", "Over a thousand students go to the school."], "source": "8 Sidor", "targets": ["elev/nn", "tusen/nl"]}
-{"id": "lb:10d34ce2-1004a856", "unit": 12, "sv": "Tio år.", "en": ["Ten years."], "source": "LäSBarT", "targets": ["tio/nl"]}
 {"id": "lb:321fb6dfb-32900a4b3", "unit": 12, "sv": "De vill ha ett eget land.", "en": ["They want a country of their own.", "They want their own country.", "They want to have their own country."], "source": "LäSBarT", "targets": ["egen/av"]}
 {"id": "lb:2a36ac37-2a10b372", "unit": 12, "sv": "Love vet inte vilket.", "en": ["Love does not know which.", "Love does not know which one."], "source": "LäSBarT", "targets": ["vilket/x"]}
 {"id": "lb:2ab788f0-2afbd9a9", "unit": 12, "sv": "Alla andra barn är ute.", "en": ["All the other children are outside.", "All the other children are out."], "source": "LäSBarT", "targets": ["ute/x"]}
@@ -40,7 +39,6 @@
 {"id": "lb:2a334b05-2a29e553", "unit": 12, "sv": "Klockan är bara halv sju.", "en": ["It is only half past six.", "It is only six thirty."], "source": "LäSBarT", "targets": ["sju/nl"]}
 {"id": "lb:32de63022-32d4636f7", "unit": 12, "sv": "Det blir en svår match.", "en": ["It will be a difficult match.", "It is going to be a hard match.", "It will be a hard game."], "source": "LäSBarT", "targets": ["match/nn"]}
 {"id": "ct:fa765323-fac0740f", "unit": 12, "sv": "Vem är chef här?", "en": ["Who is the boss here?", "Who is boss here?"], "source": "COCTAILL", "targets": ["chef/nn"]}
-{"id": "r1:0f939429a-0f9b480c9", "unit": 12, "sv": "En flicka?", "en": ["A girl?"], "source": "Bonnier novels", "targets": ["flicka/nn"]}
 {"id": "8s:035665d", "unit": 12, "sv": "Jag är ledig från jobbet.", "en": ["I am off work.", "I have time off from work.", "I am free from work."], "source": "8 Sidor", "targets": ["ledig/av"]}
 {"id": "ct:f01bc923-f047c2a9", "unit": 12, "sv": "Läraren är trött idag.", "en": ["The teacher is tired today."], "source": "COCTAILL", "targets": ["lärare/nn"]}
 {"id": "lb:2abc501d-2a801bce", "unit": 12, "sv": "Här finns ju inga affärer!", "en": ["There are no shops here!", "There are no stores here!"], "source": "LäSBarT", "targets": ["affär/nn"]}
@@ -65,6 +63,7 @@
 {"id": "r1:0f952936c-0f9aad4df", "unit": 12, "sv": "Man kan till och med sälja dem.", "en": ["You can even sell them.", "One can even sell them."], "source": "Bonnier novels", "targets": ["sälja/vb"]}
 {"id": "8s:0a59a9b", "unit": 12, "sv": "Han är elev på skolan.", "en": ["He is a pupil at the school.", "He is a student at the school."], "source": "8 Sidor", "targets": ["elev/nn"]}
 {"id": "8s:f9b7d20", "unit": 12, "sv": "Fabriken ligger utanför Stockholm.", "en": ["The factory is outside Stockholm.", "The factory is located outside Stockholm.", "The factory lies outside Stockholm."], "source": "8 Sidor", "targets": ["fabrik/nn"]}
+{"id": "r1:4e0f916f4-4e056f9c5", "unit": 12, "sv": "Finns det ingen läkare här?", "en": ["Is there no doctor here?", "Is there not a doctor here?"], "source": "Bonnier novels", "targets": ["läkare/nn"]}
 {"id": "8s:3ee4e1a", "unit": 12, "sv": "Många unga är utan jobb.", "en": ["Many young people are without a job.", "Many young people are without jobs.", "Many young people are out of work."], "source": "8 Sidor", "targets": ["ung/av", "utan/x"]}
 {"id": "ct:fa9338b2-fa9dd723", "unit": 12, "sv": "Kommer det tio personer?", "en": ["Are ten people coming?", "Are there ten people coming?"], "source": "COCTAILL", "targets": ["tio/nl"]}
 {"id": "lb:104abb3d-10c8533f", "unit": 12, "sv": "Vilket lag vill du se?", "en": ["Which team do you want to see?", "Which team do you want to watch?"], "source": "LäSBarT", "targets": ["vilket/x"]}
@@ -73,8 +72,8 @@
 {"id": "ct:f00359c5-f0072b63", "unit": 12, "sv": "Klockan sju.", "en": ["At seven o'clock.", "Seven o'clock."], "source": "COCTAILL", "targets": ["sju/nl"]}
 {"id": "r1:1395f8775-139ae71f7", "unit": 12, "sv": "Vi ska visa dem.", "en": ["We will show them.", "We are going to show them."], "source": "Bonnier novels", "targets": ["visa/vb"]}
 {"id": "8s:4c95ffe", "unit": 12, "sv": "Magnus Larsson är chef.", "en": ["Magnus Larsson is the boss.", "Magnus Larsson is the manager.", "Magnus Larsson is a manager."], "source": "8 Sidor", "targets": ["chef/nn"]}
-{"id": "r1:7065f3ea7-7064263e5", "unit": 12, "sv": "En familj?", "en": ["A family?"], "source": "Bonnier novels", "targets": ["familj/nn"]}
 {"id": "lb:2aa1abf9-2a87e47b", "unit": 12, "sv": "Det tror inte morfar heller.", "en": ["Grandpa does not think so either.", "Grandpa does not believe that either.", "Grandfather does not think so either."], "source": "LäSBarT", "targets": ["morfar/nn"]}
+{"id": "lb:32ec1cd1e-320643e10", "unit": 12, "sv": "I tio dagar kan de vänta.", "en": ["For ten days they can wait.", "They can wait for ten days."], "source": "LäSBarT", "targets": ["tio/nl"]}
 {"id": "8s:47b8155", "unit": 12, "sv": "Flera av dem har egna barn.", "en": ["Several of them have children of their own.", "Several of them have their own children."], "source": "8 Sidor", "targets": ["egen/av"]}
 {"id": "lb:8a1d295b3-8a53206a9", "unit": 12, "sv": "Vad tycker de som går i skolan?", "en": ["What do those who go to school think?", "What do the ones who go to school think?"], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "lb:100bddc2-1070de54", "unit": 12, "sv": "Mamma är en sådan som vill veta allt.", "en": ["Mom is someone who wants to know everything.", "Mum is someone who wants to know everything.", "Mom is the kind of person who wants to know everything."], "source": "LäSBarT", "targets": ["rel"]}
@@ -98,3 +97,4 @@
 {"id": "lb:10a99e25-10edb60f", "unit": 12, "sv": "De vet något som jag inte vet.", "en": ["They know something that I do not know.", "They know something I do not know."], "source": "LäSBarT", "targets": ["rel"]}
 {"id": "ct:fa383f33-fafc8f7c", "unit": 12, "sv": "Vad är det som ska hända?", "en": ["What is it that is going to happen?", "What is going to happen?", "What will happen?"], "source": "COCTAILL", "targets": ["rel"]}
 {"id": "8s:46fdcf2", "unit": 12, "sv": "Familjen bor i Göteborg.", "en": ["The family lives in Gothenburg.", "The family lives in Göteborg."], "source": "8 Sidor", "targets": ["familj/nn"]}
+{"id": "r1:00e35934-00e2a344", "unit": 12, "sv": "Vi är av god familj.", "en": ["We are from a good family.", "We are of good family.", "We come from a good family."], "source": "Bonnier novels", "targets": ["familj/nn"]}
