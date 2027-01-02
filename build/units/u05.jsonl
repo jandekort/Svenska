@@ -5,7 +5,6 @@
 {"id": "8s:033e6c5", "unit": 5, "sv": "Det lovar han.", "en": ["He promises that.", "He promises it.", "That he promises."], "source": "8 Sidor", "targets": ["lova/vb"]}
 {"id": "ct:2c368f5b-2cfc4319", "unit": 5, "sv": "Jo, jag lovar!", "en": ["Yes, I promise!"], "source": "COCTAILL", "targets": ["jo/x", "lova/vb"]}
 {"id": "r1:a0ea64137-a0ef6c8ca", "unit": 5, "sv": "Jag står upp.", "en": ["I stand up.", "I am standing up."], "source": "Bonnier novels", "targets": ["upp/x"]}
-{"id": "8s:ccb8301", "unit": 5, "sv": "Kongo-Kinshasa är ett stort land.", "en": ["Congo-Kinshasa is a big country.", "Congo-Kinshasa is a large country."], "source": "8 Sidor", "targets": ["stor/av"]}
 {"id": "r1:0f9e3c38f-0f9f21539", "unit": 5, "sv": "Hur låter den?", "en": ["How does it sound?", "What does it sound like?"], "source": "Bonnier novels", "targets": ["låta/vb"]}
 {"id": "lb:15a5184f-15dd199e", "unit": 5, "sv": "Vi måste försöka!", "en": ["We have to try!", "We must try!"], "source": "LäSBarT", "targets": ["försöka/vb"]}
 {"id": "ct:a2d986b-a22e2c8", "unit": 5, "sv": "Han har en gammal cykel.", "en": ["He has an old bicycle.", "He has an old bike."], "source": "COCTAILL", "targets": ["cykel/nn", "gammal/av"]}
@@ -98,3 +97,4 @@
 {"id": "8s:0a9a5d8", "unit": 5, "sv": "Om det händer ska de få hjälp.", "en": ["If that happens, they will get help.", "If it happens, they will get help."], "source": "8 Sidor", "targets": ["hända/vb", "skola/vb"]}
 {"id": "r1:42ddde2f3-42d00d83c", "unit": 5, "sv": "Det vet man.", "en": ["You know that.", "One knows that."], "source": "Bonnier novels", "targets": ["man/x"]}
 {"id": "lb:2a4c69a8-2a3f5388", "unit": 5, "sv": "Det går bra.", "en": ["It is going well.", "It goes well.", "That is fine."], "source": "LäSBarT", "targets": ["bra/av"]}
+{"id": "ct:4cba60ea-4c263d26", "unit": 5, "sv": "Vad ser man?", "en": ["What do you see?", "What does one see?", "What can you see?"], "source": "COCTAILL", "targets": ["man/x"]}

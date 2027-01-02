@@ -95,6 +95,6 @@
 {"id": "lb:10296db3-1071c13c", "unit": 1, "sv": "Jag vet!", "en": ["I know!"], "source": "LäSBarT", "targets": ["jag/x", "veta/vb"]}
 {"id": "r1:dd091a4e0-dd0f56207", "unit": 1, "sv": "Kommer hon tillbaka?", "en": ["Is she coming back?", "Does she come back?", "Will she come back?"], "source": "Bonnier novels", "targets": ["hon/x", "komma/vb", "tillbaka/x"]}
 {"id": "lb:106073f0-10b093b2", "unit": 1, "sv": "Det har de inte.", "en": ["They do not have that.", "They do not have it."], "source": "LäSBarT", "targets": ["de/x", "den/x", "ha/vb", "inte/x"]}
-{"id": "8s:855d440", "unit": 1, "sv": "Det ligger i Azerbajdzjan.", "en": ["It is in Azerbaijan.", "It lies in Azerbaijan.", "It is located in Azerbaijan."], "source": "8 Sidor", "targets": ["den/x", "i/x", "ligga/vb"]}
 {"id": "r1:de0ef7f1a-de0460e67", "unit": 1, "sv": "Här kommer den!", "en": ["Here it comes!"], "source": "Bonnier novels", "targets": ["den/x", "här/x", "komma/vb"]}
 {"id": "lb:106c36dd-101d3f3b", "unit": 1, "sv": "Jag vet inte varför.", "en": ["I do not know why."], "source": "LäSBarT", "targets": ["inte/x", "jag/x", "varför/x", "veta/vb"]}
+{"id": "lb:1070fa00-10500042", "unit": 1, "sv": "Hur vet han det?", "en": ["How does he know that?", "How does he know it?"], "source": "LäSBarT", "targets": ["den/x", "han/x", "hur/x", "veta/vb"]}

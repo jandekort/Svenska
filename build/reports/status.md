@@ -20,20 +20,20 @@ None.
 
 | unit | chapter | words | pool | candidates | judged | rejected | final | words under minimum | on topic | on theme |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Getting Around | 28 | 460 | 200 | 200 | 71 | 100 | 2 |  | 0 |
+| 1 | Getting Around | 28 | 460 | 200 | 200 | 72 | 100 | 2 |  | 0 |
 | 2 | Getting Around | 28 | 519 | 200 | 200 | 64 | 100 | 5 | 36 | 30 |
 | 3 | Getting Around | 28 | 905 | 200 | 200 | 44 | 100 | 7 |  | 27 |
 | 4 | Getting Around | 28 | 1401 | 200 | 200 | 49 | 100 | 3 | 42 | 40 |
-| 5 | Getting Around | 28 | 933 | 200 | 200 | 73 | 100 | 7 | 25 | 17 |
+| 5 | Getting Around | 28 | 933 | 200 | 200 | 74 | 100 | 7 | 25 | 16 |
 | 6 | People and Time | 28 | 1560 | 200 | 200 | 43 | 100 | 1 | 30 | 47 |
 | 7 | People and Time | 28 | 1654 | 200 | 200 | 68 | 100 | 5 | 28 | 46 |
 | 8 | People and Time | 28 | 895 | 200 | 200 | 56 | 100 | 5 | 13 | 57 |
-| 9 | People and Time | 28 | 805 | 200 | 200 | 36 | 100 | 2 | 30 | 61 |
+| 9 | People and Time | 28 | 805 | 200 | 200 | 37 | 100 | 2 | 31 | 61 |
 | 10 | People and Time | 28 | 623 | 200 | 200 | 54 | 100 | 3 | 26 | 52 |
 | 11 | Family and Occupation | 28 | 2097 | 200 | 200 | 43 | 100 | 2 | 47 | 79 |
 | 12 | Family and Occupation | 28 | 1524 | 200 | 200 | 63 | 100 | 5 | 20 | 62 |
 | 13 | Family and Occupation | 28 | 1101 | 200 | 200 | 62 | 100 | 4 | 25 | 59 |
-| 14 | Family and Occupation | 28 | 457 | 200 | 200 | 53 | 100 | 5 | 24 | 65 |
+| 14 | Family and Occupation | 28 | 457 | 200 | 200 | 54 | 100 | 5 | 24 | 65 |
 | 15 | Family and Occupation | 28 | 1141 | 200 | 200 | 52 | 100 | 4 | 26 | 52 |
 | 16 | Places and the Arts | 28 | 1653 | 200 | 200 | 51 | 100 | 2 | 25 | 59 |
 | 17 | Places and the Arts | 28 | 1192 | 200 | 200 | 41 | 100 | 4 | 29 | 50 |
@@ -60,14 +60,14 @@ None.
 | 38 | Clothes and Things | 28 | 7326 | 200 | 200 | 59 | 100 | 5 | 34 | 69 |
 | 39 | Clothes and Things | 28 | 1341 | 200 | 200 | 45 | 100 | 5 | 25 | 65 |
 | 40 | Clothes and Things | 28 | 1039 | 200 | 200 | 65 | 100 | 5 | 27 | 50 |
-| 41 | Food and Drink | 28 | 9987 | 200 | 200 | 39 | 100 | 3 | 31 | 61 |
+| 41 | Food and Drink | 28 | 9987 | 200 | 200 | 40 | 100 | 3 | 31 | 62 |
 | 42 | Food and Drink | 28 | 1096 | 200 | 200 | 52 | 100 | 4 | 24 | 47 |
 | 43 | Food and Drink | 28 | 1241 | 200 | 200 | 68 | 100 | 7 | 31 | 64 |
 | 44 | Food and Drink | 28 | 10663 | 200 | 200 | 40 | 100 | 5 | 35 | 70 |
 | 45 | Food and Drink | 28 | 1527 | 200 | 200 | 52 | 100 | 4 |  | 50 |
 | 46 | Free Time and the Arts | 28 | 9439 | 200 | 200 | 59 | 100 | 9 | 30 | 52 |
 | 47 | Free Time and the Arts | 28 | 6631 | 200 | 200 | 44 | 100 | 2 | 21 | 51 |
-| 48 | Free Time and the Arts | 28 | 4861 | 200 | 200 | 68 | 100 | 6 | 23 | 50 |
+| 48 | Free Time and the Arts | 28 | 4861 | 200 | 200 | 69 | 100 | 6 | 23 | 50 |
 | 49 | Free Time and the Arts | 28 | 2552 | 200 | 200 | 59 | 100 | 5 | 25 | 29 |
 | 50 | Free Time and the Arts | 28 | 2040 | 200 | 200 | 63 | 100 | 8 | 27 | 30 |
 | 51 | Countries, Travel and People | 28 | 3044 | 200 | 200 | 65 | 100 | 3 | 25 | 80 |
@@ -88,15 +88,15 @@ None.
 | 66 | Health, Nature and Sport | 28 | 9026 | 200 | 200 | 69 | 100 | 3 | 29 | 90 |
 | 67 | Health, Nature and Sport | 28 | 8018 | 200 | 200 | 68 | 100 | 7 | 32 | 79 |
 | 68 | Health, Nature and Sport | 28 | 1711 | 200 | 200 | 51 | 100 | 5 | 24 | 70 |
-| 69 | Health, Nature and Sport | 28 | 1506 | 200 | 200 | 59 | 100 | 3 |  | 70 |
+| 69 | Health, Nature and Sport | 28 | 1506 | 200 | 200 | 60 | 100 | 3 |  | 70 |
 | 70 | Health, Nature and Sport | 28 | 1058 | 200 | 200 | 61 | 100 | 4 |  | 65 |
 | 71 | Traditions and Beliefs | 28 | 1619 | 200 | 200 | 62 | 100 | 1 | 23 | 45 |
 | 72 | Traditions and Beliefs | 28 | 994 | 200 | 200 | 53 | 100 | 3 | 30 | 39 |
 | 73 | Traditions and Beliefs | 28 | 1511 | 200 | 200 | 74 | 100 | 5 |  | 47 |
 | 74 | Traditions and Beliefs | 28 | 883 | 200 | 200 | 56 | 100 | 8 |  | 51 |
 | 75 | Traditions and Beliefs | 28 | 756 | 200 | 200 | 55 | 100 | 4 |  | 54 |
-| 76 | Glimpses of Sweden Today | 28 | 3159 | 200 | 200 | 67 | 100 | 5 | 34 | 94 |
+| 76 | Glimpses of Sweden Today | 28 | 3159 | 200 | 200 | 68 | 100 | 5 | 34 | 94 |
 | 77 | Glimpses of Sweden Today | 28 | 883 | 200 | 200 | 68 | 100 | 3 |  | 74 |
-| 78 | Glimpses of Sweden Today | 28 | 1060 | 200 | 200 | 62 | 100 | 3 |  | 73 |
+| 78 | Glimpses of Sweden Today | 28 | 1060 | 200 | 200 | 63 | 100 | 4 |  | 74 |
 | 79 | Glimpses of Sweden Today | 28 | 639 | 200 | 200 | 64 | 100 | 7 | 34 | 74 |
 | 80 | Glimpses of Sweden Today | 28 | 734 | 200 | 200 | 67 | 100 | 3 | 39 | 76 |

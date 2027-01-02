@@ -30,7 +30,6 @@
 {"id": "r1:4b7a5ce72-4b777130a", "unit": 41, "sv": "Tom gick omkring med vinet.", "en": ["Tom walked around with the wine.", "Tom went around with the wine."], "source": "Bonnier novels", "targets": ["vin/nn"]}
 {"id": "8s:06a1d5b", "unit": 41, "sv": "Vilken glass är din favorit?", "en": ["Which ice cream is your favourite?", "Which ice cream is your favorite?"], "source": "8 Sidor", "targets": ["glass/nn"]}
 {"id": "ct:fac21f15-fa633b07", "unit": 41, "sv": "Vi hade inte något vitt vin.", "en": ["We did not have any white wine.", "We had no white wine."], "source": "COCTAILL", "targets": ["vid/av", "vin/nn"]}
-{"id": "lb:320a9a668-324525fa8", "unit": 41, "sv": "Allra bäst var Zlatan Ibrahimovic.", "en": ["Best of all was Zlatan Ibrahimovic.", "The very best was Zlatan Ibrahimovic."], "source": "LäSBarT", "targets": ["allra/x", "cmp"]}
 {"id": "lb:2a6fef59-2a2c39e5", "unit": 41, "sv": "Berra och jag går sist.", "en": ["Berra and I go last.", "Berra and I walk last.", "Berra and I are walking last."], "source": "LäSBarT", "targets": ["sist/x"]}
 {"id": "8s:db4e9db", "unit": 41, "sv": "Det är ont om mat.", "en": ["There is a shortage of food.", "Food is scarce."], "source": "8 Sidor", "targets": ["ond/av"]}
 {"id": "lb:100767d8-10f7f85e", "unit": 41, "sv": "Det går snabbt och lätt.", "en": ["It goes quickly and easily.", "It is quick and easy."], "source": "LäSBarT", "targets": ["snabb/av"]}
@@ -95,6 +94,7 @@
 {"id": "8s:4666368", "unit": 41, "sv": "Maten har blivit lite billigare.", "en": ["Food has become a little cheaper.", "The food has become a little cheaper."], "source": "8 Sidor", "targets": ["cmp"]}
 {"id": "8s:7e67f7a", "unit": 41, "sv": "Mammor fixar oftast med maten.", "en": ["Mothers usually take care of the food.", "Mums usually take care of the food."], "source": "8 Sidor", "targets": ["cmp"]}
 {"id": "8s:7e6affb", "unit": 41, "sv": "Vi lagar mindre mat hemma.", "en": ["We cook less food at home.", "We are cooking less food at home."], "source": "8 Sidor", "targets": ["cmp", "laga/vb"]}
+{"id": "8s:96f122c", "unit": 41, "sv": "Annan mat har blivit dyrare.", "en": ["Other food has become more expensive."], "source": "8 Sidor", "targets": ["cmp"]}
 {"id": "lb:1091be86-10c61d6e", "unit": 41, "sv": "Jag hatar fisk.", "en": ["I hate fish."], "source": "LäSBarT", "targets": ["fisk/nn"]}
 {"id": "lb:2a84e99a-2a6aedc8", "unit": 41, "sv": "Jag gillar fiskar.", "en": ["I like fish.", "I like fishes."], "source": "LäSBarT", "targets": ["fisk/nn"]}
 {"id": "ct:fae2e1fa-fa75cfe4", "unit": 41, "sv": "Tycker hon inte om fisk?", "en": ["Does she not like fish?"], "source": "COCTAILL", "targets": ["fisk/nn"]}
