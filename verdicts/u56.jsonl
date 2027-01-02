@@ -418,3 +418,29 @@
 {"id": "r1:61f5adc5a-61f111503", "verdict": "ok", "en": ["He was welcome when he came.", "He was welcome when he arrived."]}
 {"id": "8s:723cd44", "verdict": "reject", "reason": "specific news event; needs context"}
 {"id": "r1:4b2146dcd-4b2d32891", "verdict": "ok", "en": ["Jaromil jumped out of bed and rushed into the room next door.", "Jaromil jumped out of the bed and rushed into the next room."]}
+{"id": "r1:749916cca-749b2749e", "verdict": "ok", "en": ["I have invited some neighbours.", "I have invited a few neighbours.", "I have invited some neighbors."]}
+{"id": "8s:0abd216", "verdict": "reject", "reason": "specific news event, needs context; deaths"}
+{"id": "8s:1386739", "verdict": "reject", "reason": "error in the Swedish: 'mellan' without a range"}
+{"id": "lb:3209b5080-32714a7a8", "verdict": "reject", "reason": "specific event/name a learner cannot place"}
+{"id": "lb:10f0dc4c-1083458b", "verdict": "ok", "en": ["Grandpa gave Lisa a hug.", "Grandfather gave Lisa a hug."]}
+{"id": "r1:56c43adad-56ca855e6", "verdict": "reject", "reason": "literary figurative phrasing, doubtful for learners"}
+{"id": "r1:4b70d536f-4b7a6b68c", "verdict": "ok", "en": ["Tom treated them to drinks.", "Tom bought them drinks."]}
+{"id": "r1:d395f295e-d390393ea", "verdict": "ok", "en": ["There were of course some shortcomings.", "There were naturally some shortcomings.", "There were of course some flaws."]}
+{"id": "8s:852de37", "verdict": "ok", "en": ["News is important in a democracy."]}
+{"id": "8s:f364fbf", "verdict": "ok", "en": ["Many people are off work at Easter.", "Many people are off from work at Easter.", "A lot of people are off work at Easter."]}
+{"id": "ct:291af31-2937dcc", "verdict": "reject", "reason": "coursebook instruction"}
+{"id": "r1:bb9eb47a6-bb92ad1a0", "verdict": "ok", "en": ["At eight he was still an incredibly beautiful child.", "At eight, he was still an unbelievably beautiful child."]}
+{"id": "r1:ed6ca19d2-ed6306ca5", "verdict": "ok", "en": ["With a few steps he was at the door.", "In a few steps he was at the door.", "With a few steps he had reached the door."]}
+{"id": "r1:8e8d7a063-8e8c9b83f", "verdict": "ok", "en": ["With a few quick steps he is beside her.", "In a few quick steps he is beside her.", "With a few quick steps he reaches her."]}
+{"id": "8s:0ae1fbf", "verdict": "ok", "en": ["There is a great shortage of staff at restaurants.", "There is a big shortage of staff at restaurants.", "There is a great lack of staff at restaurants."]}
+{"id": "8s:06bbb25", "verdict": "ok", "en": ["There were several other people at the hairdresser's.", "At the hairdresser's there were several other people."]}
+{"id": "lb:8aa4caa47-8adcc6d07", "verdict": "ok", "en": ["We must therefore work for democracy for a long time.", "We therefore have to work for democracy for a long time."]}
+{"id": "r1:ebc218d7f-ebcca4d5a", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "8s:13dd0cc", "verdict": "reject", "reason": "specific news event, needs context"}
+{"id": "r1:5d9f22aec-5d9554786", "verdict": "reject", "reason": "fragment, needs context"}
+{"id": "r1:9a7f88069-9a77043a3", "verdict": "reject", "reason": "needs context: 'Syster' unclear"}
+{"id": "r1:7dcea39c1-7dc8df698", "verdict": "reject", "reason": "needs context: unclear name, behind what"}
+{"id": "lb:102fdb15-103c8264", "verdict": "ok", "en": ["There were some old men standing behind me during the match.", "There were some old men who stood behind me during the match.", "There were some old men standing behind me during the game."]}
+{"id": "r1:cb46be02e-cb47d2c9f", "verdict": "ok", "en": ["A single candle burned beside her.", "A single candle was burning beside her.", "A single candle burned next to her."]}
+{"id": "8s:7bacc6a", "verdict": "ok", "en": ["He gave a speech as thanks.", "He made a speech as thanks.", "He gave a speech as a thank-you."]}
+{"id": "8s:884aa6d", "verdict": "reject", "reason": "specific person/event a learner cannot place"}

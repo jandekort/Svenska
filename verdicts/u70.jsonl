@@ -499,3 +499,28 @@
 {"id": "r1:4fe41ac26-4fe830da5", "verdict": "ok", "en": ["Do you think that graves are really needed?", "Do you think that graves are actually needed?", "Do you think that graves are really necessary?"]}
 {"id": "8s:130e928", "verdict": "ok", "en": ["The team that wins comes first in its group.", "The team that wins finishes first in its group.", "The team that wins will be first in its group."]}
 {"id": "8s:16b5a34", "verdict": "ok", "en": ["Many people who are fleeing come to the countries in the EU.", "Many people who are fleeing are coming to the countries in the EU.", "Many refugees come to the countries in the EU."]}
+{"id": "r1:6720d36b2-67278c2e1", "verdict": "ok", "en": ["Her hatred burned like fire within me.", "Her hate burned like fire inside me."]}
+{"id": "r1:3531d0bb5-3535f3da0", "verdict": "ok", "en": ["He has not mentioned Margot at all."]}
+{"id": "ct:2c7745dd-2c3b87b4", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see"}
+{"id": "r1:42d279de1-42dd54189", "verdict": "ok", "en": ["I mentioned death."]}
+{"id": "r1:4b250571f-4b2ad459d", "verdict": "ok", "en": ["Jaromil felt a burning pain in his face.", "Jaromil felt a burning pain in the face."]}
+{"id": "8s:7e7f242", "verdict": "reject", "reason": "needs context: unclear \"där\""}
+{"id": "r1:353d1991d-3530fb9b6", "verdict": "reject", "reason": "not to imitate: nonstandard \"nämnt om\""}
+{"id": "r1:8dac4efd2-8da88303b", "verdict": "reject", "reason": "colloquial spelling: nån"}
+{"id": "r1:0f9111b3d-0f90c889f", "verdict": "ok", "en": ["The sun burned him on the face and on the neck.", "The sun burned his face and his neck."]}
+{"id": "r1:706438550-706ad85ea", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "r1:ab876bc8-ab82c715", "verdict": "ok", "en": ["Marianne got burned in the sun.", "Marianne burned herself in the sun.", "Marianne got sunburned."]}
+{"id": "r1:acb17c549-acb9cec85", "verdict": "ok", "en": ["Elena pressed her hands against her face, which was burning hot.", "Elena pressed her hands to her face, which was burning hot."]}
+{"id": "lb:1038cdfb-102fa5db", "verdict": "ok", "en": ["The sun burns.", "The sun is burning."]}
+{"id": "r1:13979a02b-139d64509", "verdict": "ok", "en": ["The sun burned on his back, and he took off his shirt.", "The sun was burning on his back, and he took off his shirt."]}
+{"id": "r1:56c22d89e-56c80165e", "verdict": "reject", "reason": "not to imitate: literary comma splice without subject, unclear \"det\""}
+{"id": "r1:56c5aa0c3-56c36de44", "verdict": "ok", "en": ["A white, aching point of pain burned in Gustaf's chest.", "A white, aching point of pain was burning in Gustaf's chest."]}
+{"id": "r1:56c61f793-56cf8ff2e", "verdict": "ok", "en": ["She put her nose in the air and her cheeks burned red.", "She stuck her nose in the air and her cheeks burned red."]}
+{"id": "r1:56cf60928-56c402c64", "verdict": "ok", "en": ["The pain dug and burned."]}
+{"id": "r1:694707b39-694dd0d29", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "r1:7e68d5892-7e6db628b", "verdict": "reject", "reason": "needs context: whose eyes is unclear"}
+{"id": "r1:acbf831dc-acbd89143", "verdict": "ok", "en": ["Elena's eyes burned.", "Elena's eyes were burning."]}
+{"id": "8s:a44faf5", "verdict": "ok", "en": ["It is dangerous to get burned in the sun.", "It is dangerous to burn yourself in the sun.", "It is dangerous to get sunburned."]}
+{"id": "r1:694a21386-694295dd0", "verdict": "ok", "en": ["The sun burned.", "The sun was burning."]}
+{"id": "8s:f3ae670", "verdict": "ok", "en": ["The grades do more harm than good.", "Grades do more harm than good."]}
+{"id": "r1:28947caa0-2890aa549", "verdict": "ok", "en": ["Her gaze burned into his.", "Her look burned into his."]}

@@ -194,6 +194,9 @@ def run():
                 text = rebuild_text(toks)
                 plain = [(t[0], t[1], t[2], "") for t in toks]
                 why = reject_reason(text, plain, cfg, reporting)
+                first = next((t for t in toks if t[1] not in PUNCT), None)
+                if not why and src == "ct" and first and first[1] == "VB" and "IMP" in first[2].split("."):
+                    why = "instruction in a coursebook"       # Skriv ..., Läs ..., Lyssna ...: the book talking to the student
                 keys, tokens, pattern, used, extra = set(), [], [], [], []
                 if not why:
                     for word, pos, msd, lex, _, compound in toks:

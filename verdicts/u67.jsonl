@@ -421,3 +421,8 @@
 {"id": "8s:13a5c1d", "verdict": "ok", "en": ["He was born in a hospital in Romania.", "He was born at a hospital in Romania."]}
 {"id": "r1:a0edb333a-a0e8f0d3c", "verdict": "ok", "en": ["During the day people work in the whole country.", "In the daytime people work all over the country.", "During the day there is work going on in the whole country."]}
 {"id": "8s:16043c5", "verdict": "ok", "en": ["The boy was injured in the face and on the hands.", "The boy was injured in his face and on his hands.", "The boy was hurt in the face and on the hands."]}
+{"id": "ct:a403cad-a409b8e", "verdict": "ok", "en": ["Åsa never gets stressed and nervous.", "Åsa never becomes stressed and nervous."]}
+{"id": "ct:1aca40f5-1a8a126d", "verdict": "ok", "en": ["Why does he get stressed sometimes?", "Why does he sometimes get stressed?", "Why does he become stressed sometimes?"]}
+{"id": "ct:2cd125f9-2ce1f522", "verdict": "ok", "en": ["I feel stressed about coming back from the holiday.", "I feel stressed about coming back from the vacation.", "I feel stressed by coming back from the holiday."]}
+{"id": "lb:329b2073d-32d0fb149", "verdict": "reject", "reason": "specific news event and person a learner cannot place (trial)"}
+{"id": "ct:f06c930c-f0d0b3f7", "verdict": "reject", "reason": "doubtful content: outdated fact about when the Riksdag opens"}

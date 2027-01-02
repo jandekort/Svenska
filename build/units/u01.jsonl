@@ -6,8 +6,8 @@
 {"id": "ct:1a833193-1a43f7d8", "unit": 1, "sv": "Det ligger här.", "en": ["It is here.", "It lies here.", "It is lying here."], "source": "COCTAILL", "targets": ["den/x", "här/x", "ligga/vb"]}
 {"id": "ct:a2a7947-a222a81", "unit": 1, "sv": "Vet du varför?", "en": ["Do you know why?"], "source": "COCTAILL", "targets": ["du/x", "varför/x", "veta/vb"]}
 {"id": "ct:1aa0e786-1a4dc436", "unit": 1, "sv": "När är det?", "en": ["When is it?", "When is that?"], "source": "COCTAILL", "targets": ["den/x", "när/x", "vara/vb"]}
-{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "r1:0f9dc7a12-0f944383d", "unit": 1, "sv": "Där är de.", "en": ["There they are."], "source": "Bonnier novels", "targets": ["de/x", "där/x", "vara/vb"]}
+{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "en": ["Does he do it?", "Is he doing it?", "Does he do that?", "Is he doing that?"], "source": "COCTAILL", "targets": ["den/x", "göra/vb", "han/x"]}
 {"id": "ct:fa214f10-fab7243f", "unit": 1, "sv": "Hon kommer och går.", "en": ["She comes and goes."], "source": "COCTAILL", "targets": ["gå/vb", "hon/x", "komma/vb", "och/x"]}
 {"id": "8s:0ac98d6", "unit": 1, "sv": "De ska till Stockholm.", "en": ["They are going to Stockholm."], "source": "8 Sidor", "targets": ["de/x", "skola/vb", "till/x"]}
 {"id": "ct:1aae6e2c-1ac62a3f", "unit": 1, "sv": "Är du i Stockholm?", "en": ["Are you in Stockholm?"], "source": "COCTAILL", "targets": ["du/x", "i/x", "vara/vb"]}

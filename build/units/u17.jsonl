@@ -10,8 +10,8 @@
 {"id": "lb:b1fca0957-b1f83a37d", "unit": 17, "sv": "Jag väljer en plats mitt i bussen.", "en": ["I choose a seat in the middle of the bus.", "I am choosing a seat in the middle of the bus."], "source": "LäSBarT", "targets": ["mitt/x"]}
 {"id": "8s:963a914", "unit": 17, "sv": "Många olyckor händer i städer.", "en": ["Many accidents happen in cities.", "A lot of accidents happen in cities."], "source": "8 Sidor", "targets": ["olycka/nn"]}
 {"id": "ct:1a0ff315-1accaeee", "unit": 17, "sv": "När fyller du år?", "en": ["When is your birthday?", "When do you have your birthday?"], "source": "COCTAILL", "targets": ["fylla/vb"]}
-{"id": "r1:4e0fd177c-4e0a2dd00", "unit": 17, "sv": "Bilden försvinner.", "en": ["The picture disappears.", "The picture is disappearing.", "The image disappears."], "source": "Bonnier novels", "targets": ["försvinna/vb"]}
 {"id": "lb:32961e0f5-32ab16861", "unit": 17, "sv": "Han ska kunna spela ishockey igen.", "en": ["He will be able to play ice hockey again.", "He will be able to play hockey again."], "source": "LäSBarT", "targets": ["ishockey/nn"]}
+{"id": "r1:4e0fd177c-4e0a2dd00", "unit": 17, "sv": "Bilden försvinner.", "en": ["The picture disappears.", "The picture is disappearing.", "The image disappears."], "source": "Bonnier novels", "targets": ["försvinna/vb"]}
 {"id": "lb:105175f4-10cab0dd", "unit": 17, "sv": "Jag är inte rädd.", "en": ["I am not afraid.", "I am not scared."], "source": "LäSBarT", "targets": ["rädd/av"]}
 {"id": "r1:4fe8a9091-4fe3cf92d", "unit": 17, "sv": "Maten kanske är färdig.", "en": ["Maybe the food is ready.", "The food may be ready.", "Perhaps the food is ready."], "source": "Bonnier novels", "targets": ["färdig/av"]}
 {"id": "lb:108993c4-1099eabe", "unit": 17, "sv": "Ja, det får duga.", "en": ["Yes, it will have to do.", "Yes, that will have to do."], "source": "LäSBarT", "targets": ["duga/vb"]}
@@ -51,8 +51,8 @@
 {"id": "lb:2aa1681d-2a960685", "unit": 17, "sv": "Alva kan inte svara.", "en": ["Alva cannot answer.", "Alva cannot reply."], "source": "LäSBarT", "targets": ["svara/vb"]}
 {"id": "lb:b194259c6-b12b37bf6", "unit": 17, "sv": "Det här är ju en olycka.", "en": ["This is an accident, after all.", "This is an accident, you know."], "source": "LäSBarT", "targets": ["demo", "olycka/nn"]}
 {"id": "lb:2aecb415-2a9e44a2", "unit": 17, "sv": "Hon fyller ju år!", "en": ["It is her birthday, after all!", "She is having her birthday, after all!", "It is her birthday, you know!"], "source": "LäSBarT", "targets": ["fylla/vb"]}
-{"id": "ct:a40fd62-a4e5e7f", "unit": 17, "sv": "Kanske försvinner den helt en dag.", "en": ["Maybe it will disappear completely one day.", "Perhaps it will disappear entirely one day."], "source": "COCTAILL", "targets": ["försvinna/vb"]}
 {"id": "8s:47206a7", "unit": 17, "sv": "Jag slutar att spela ishockey.", "en": ["I am going to stop playing ice hockey.", "I am quitting ice hockey.", "I am stopping playing ice hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
+{"id": "ct:a40fd62-a4e5e7f", "unit": 17, "sv": "Kanske försvinner den helt en dag.", "en": ["Maybe it will disappear completely one day.", "Perhaps it will disappear entirely one day."], "source": "COCTAILL", "targets": ["försvinna/vb"]}
 {"id": "r1:c4dd124ad-c4d7f6af0", "unit": 17, "sv": "Nu är det färdigt.", "en": ["Now it is finished.", "Now it is done.", "It is finished now."], "source": "Bonnier novels", "targets": ["färdig/av"]}
 {"id": "ct:f089cc88-f0d40257", "unit": 17, "sv": "Ibland vinner han.", "en": ["Sometimes he wins."], "source": "COCTAILL", "targets": ["vinna/vb"]}
 {"id": "r1:35358ac8e-353bdd4ba", "unit": 17, "sv": "Det är underbart, underbart!", "en": ["It is wonderful, wonderful!"], "source": "Bonnier novels", "targets": ["underbar/av"]}
@@ -60,8 +60,8 @@
 {"id": "lb:2ae1100f-2ac5dc33", "unit": 17, "sv": "Jag är speciell.", "en": ["I am special."], "source": "LäSBarT", "targets": ["speciell/av"]}
 {"id": "ct:fa9e7ba4-fa084206", "unit": 17, "sv": "Var ligger kyrkan?", "en": ["Where is the church?", "Where is the church located?"], "source": "COCTAILL", "targets": ["kyrka/nn"]}
 {"id": "8s:96a3e09", "unit": 17, "sv": "Hon gillar huvudstaden Stockholm.", "en": ["She likes the capital Stockholm.", "She likes the capital city Stockholm."], "source": "8 Sidor", "targets": ["huvudstad/nn"]}
-{"id": "r1:2df04d9d5-2df73cb1d", "unit": 17, "sv": "Jag kan texten, men inget händer.", "en": ["I know the text, but nothing happens.", "I know the text, but nothing is happening."], "source": "Bonnier novels", "targets": ["text/nn"]}
 {"id": "8s:0a32f41", "unit": 17, "sv": "Solen går aldrig riktigt ner.", "en": ["The sun never really goes down.", "The sun never really sets."], "source": "8 Sidor", "targets": ["sol/nn"]}
+{"id": "r1:2df04d9d5-2df73cb1d", "unit": 17, "sv": "Jag kan texten, men inget händer.", "en": ["I know the text, but nothing happens.", "I know the text, but nothing is happening."], "source": "Bonnier novels", "targets": ["text/nn"]}
 {"id": "ct:f0c41088-f0a3115a", "unit": 17, "sv": "Vad svarar du henne?", "en": ["What do you answer her?", "What are you answering her?", "What do you reply to her?"], "source": "COCTAILL", "targets": ["svara/vb"]}
 {"id": "8s:859d0ff", "unit": 17, "sv": "Det är dags för ishockey.", "en": ["It is time for ice hockey.", "It is time for hockey."], "source": "8 Sidor", "targets": ["ishockey/nn"]}
 {"id": "lb:2a64549e-2ac6ef8d", "unit": 17, "sv": "Först blir Inez rädd.", "en": ["At first Inez gets scared.", "First Inez gets scared.", "At first Inez becomes afraid."], "source": "LäSBarT", "targets": ["rädd/av"]}

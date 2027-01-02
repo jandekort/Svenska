@@ -446,3 +446,12 @@
 {"id": "r1:22c5525eb-22c1d65aa", "verdict": "reject", "reason": "needs context: unclear who 'han' is"}
 {"id": "r1:22cb482d9-22cabf4f4", "verdict": "ok", "en": ["Those words had stuck fast in my brain.", "Those words had lodged themselves in my brain."]}
 {"id": "lb:32b4e039a-32b8aafa1", "verdict": "ok", "en": ["Princess Lilian and her prince often lived in the south of France.", "Princess Lilian and her prince often lived in southern France."]}
+{"id": "lb:8a0b3f6b2-8a598abd6", "verdict": "ok", "en": ["Alcohol also gives energy.", "Alcohol gives energy too.", "Even alcohol gives energy."]}
+{"id": "8s:963b22f", "verdict": "reject", "reason": "specific news event: unclear which statue"}
+{"id": "r1:56c302477-56c4e4adf", "verdict": "ok", "en": ["I have always thought that Julia is like a princess.", "I have always thought Julia is like a princess."]}
+{"id": "lb:8acd7ed0a-8a67a91f1", "verdict": "ok", "en": ["What is energy?"]}
+{"id": "r1:6940f854d-6941102ef", "verdict": "reject", "reason": "fragment: no main clause, needs context"}
+{"id": "8s:96b74cd", "verdict": "reject", "reason": "specific person a learner cannot place"}
+{"id": "r1:7dc180df6-7dc69479c", "verdict": "ok", "en": ["I stood there on the pavement and looked after his car.", "I stood there on the sidewalk and looked after his car.", "I stood there on the sidewalk and watched his car go."]}
+{"id": "r1:8da25a615-8daff39a6", "verdict": "reject", "reason": "needs context: answer to unseen statement, unclear 'det' and 'de'"}
+{"id": "lb:326949fc7-323d77015", "verdict": "reject", "reason": "needs context: unclear which statue, specific news event"}

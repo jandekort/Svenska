@@ -13,8 +13,8 @@
 {"id": "ct:d09e779-d049f96", "unit": 7, "sv": "Jag lovar att komma i tid nästa gång.", "en": ["I promise to come on time next time.", "I promise to be on time next time."], "source": "COCTAILL", "targets": ["gång/nn", "nästa/av"]}
 {"id": "lb:2a821ba2-2a75d5c2", "unit": 7, "sv": "Det tar lång tid.", "en": ["It takes a long time.", "That takes a long time."], "source": "LäSBarT", "targets": ["lång/av"]}
 {"id": "lb:2a53b607-2a0e07b5", "unit": 7, "sv": "I dag ser han riktigt snäll ut.", "en": ["Today he looks really kind.", "Today he looks really nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
-{"id": "8s:855004a", "unit": 7, "sv": "Gruppen heter Akira.", "en": ["The group is called Akira.", "The group is named Akira."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "ct:9d65b313-9d17fc74", "unit": 7, "sv": "Nu gäller det!", "en": ["Now it counts!", "This is it!"], "source": "COCTAILL", "targets": ["gälla/vb"]}
+{"id": "8s:855004a", "unit": 7, "sv": "Gruppen heter Akira.", "en": ["The group is called Akira.", "The group is named Akira."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "r1:fbce34ea2-fbc777c24", "unit": 7, "sv": "Det blir en sen kväll.", "en": ["It will be a late evening.", "It is going to be a late evening."], "source": "Bonnier novels", "targets": ["sen/av"]}
 {"id": "ct:a2c675c-a2acf3a", "unit": 7, "sv": "På kvällen träffar hon Marie-Louise.", "en": ["In the evening she meets Marie-Louise.", "She meets Marie-Louise in the evening.", "In the evening she is meeting Marie-Louise."], "source": "COCTAILL", "targets": ["träffa/vb"]}
 {"id": "ct:f0e2fead-f00214ab", "unit": 7, "sv": "Vad gör du ofta?", "en": ["What do you often do?", "What do you do often?"], "source": "COCTAILL", "targets": ["ofta/x"]}
@@ -53,8 +53,8 @@
 {"id": "r1:ac50c9fe-ac547ae0", "unit": 7, "sv": "Hur långt är det till sommaren?", "en": ["How long is it until summer?", "How far is it to summer?", "How long is it until the summer?"], "source": "Bonnier novels", "targets": ["lång/av", "sommar/nn"]}
 {"id": "r1:4b28028af-4b2af06d5", "unit": 7, "sv": "Vad finns egentligen kvar från en tid så långt borta?", "en": ["What is actually left from a time so far away?", "What actually remains from a time so far away?"], "source": "Bonnier novels", "targets": ["borta/x", "lång/av"]}
 {"id": "lb:b19c1696c-b1dd62e56", "unit": 7, "sv": "Han är snäll.", "en": ["He is kind.", "He is nice."], "source": "LäSBarT", "targets": ["snäll/av"]}
-{"id": "8s:039a720", "unit": 7, "sv": "Nu är gruppen klar.", "en": ["Now the group is ready.", "Now the group is finished.", "The group is ready now."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "ct:d02fce7-d07d200", "unit": 7, "sv": "Vad gäller det?", "en": ["What is it about?", "What does it concern?"], "source": "COCTAILL", "targets": ["gälla/vb"]}
+{"id": "8s:039a720", "unit": 7, "sv": "Nu är gruppen klar.", "en": ["Now the group is ready.", "Now the group is finished.", "The group is ready now."], "source": "8 Sidor", "targets": ["grupp/nn"]}
 {"id": "ct:a2317b1-a2a7ef0", "unit": 7, "sv": "De kommer för sent.", "en": ["They come too late.", "They are coming too late.", "They arrive too late."], "source": "COCTAILL", "targets": ["sen/av"]}
 {"id": "r1:dd0a3626e-dd0bfd3ef", "unit": 7, "sv": "Jag ska träffa Peter klockan ett.", "en": ["I am going to meet Peter at one o'clock.", "I will meet Peter at one o'clock.", "I am meeting Peter at one o'clock."], "source": "Bonnier novels", "targets": ["klocka/nn", "träffa/vb"]}
 {"id": "lb:2a06d8bf-2a0c8767", "unit": 7, "sv": "Det får alltid Uffe.", "en": ["Uffe always gets that.", "Uffe always gets it."], "source": "LäSBarT", "targets": ["alltid/x"]}

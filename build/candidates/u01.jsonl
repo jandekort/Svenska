@@ -13,8 +13,8 @@
 {"id": "8s:034ba16", "unit": 1, "sv": "Hon har IF.", "source": "8 Sidor", "nw": 3, "targets": ["ha/vb", "hon/x"], "keys": ["ha/vb", "hon/x"], "grammar": [], "theme": false}
 {"id": "r1:1396fdcf9-1394a3942", "unit": 1, "sv": "Här går en.", "source": "Bonnier novels", "nw": 3, "targets": ["en/x", "gå/vb", "här/x"], "keys": ["en/x", "gå/vb", "här/x"], "grammar": [], "theme": false}
 {"id": "8s:06425bd", "unit": 1, "sv": "Det går på SVT.", "source": "8 Sidor", "nw": 4, "targets": ["den/x", "gå/vb", "på/x"], "keys": ["den/x", "gå/vb", "på/x"], "grammar": ["pron3"], "theme": false}
-{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "source": "COCTAILL", "nw": 3, "targets": ["den/x", "göra/vb", "han/x"], "keys": ["den/x", "göra/vb", "han/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "r1:0f9dc7a12-0f944383d", "unit": 1, "sv": "Där är de.", "source": "Bonnier novels", "nw": 3, "targets": ["de/x", "där/x", "vara/vb"], "keys": ["de/x", "där/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
+{"id": "ct:a2d979d-a2e80d7", "unit": 1, "sv": "Gör han det?", "source": "COCTAILL", "nw": 3, "targets": ["den/x", "göra/vb", "han/x"], "keys": ["den/x", "göra/vb", "han/x"], "grammar": ["pron3", "question"], "theme": false}
 {"id": "ct:fa214f10-fab7243f", "unit": 1, "sv": "Hon kommer och går.", "source": "COCTAILL", "nw": 4, "targets": ["gå/vb", "hon/x", "komma/vb", "och/x"], "keys": ["gå/vb", "hon/x", "komma/vb", "och/x"], "grammar": [], "theme": false}
 {"id": "r1:6e5fa2dd7-6e5137afc", "unit": 1, "sv": "Det ska jag!", "source": "Bonnier novels", "nw": 3, "targets": ["den/x", "jag/x", "skola/vb"], "keys": ["den/x", "jag/x", "skola/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:0ac98d6", "unit": 1, "sv": "De ska till Stockholm.", "source": "8 Sidor", "nw": 4, "targets": ["de/x", "skola/vb", "till/x"], "keys": ["de/x", "skola/vb", "till/x"], "grammar": ["pron3"], "theme": false}
@@ -64,8 +64,8 @@
 {"id": "lb:2aa99c71-2ad5565e", "unit": 1, "sv": "Där står hon.", "source": "LäSBarT", "nw": 3, "targets": ["där/x", "hon/x", "stå/vb"], "keys": ["där/x", "hon/x", "stå/vb"], "grammar": [], "theme": false}
 {"id": "8s:1344423", "unit": 1, "sv": "Det har inte jag.", "source": "8 Sidor", "nw": 4, "targets": ["den/x", "ha/vb", "inte/x", "jag/x"], "keys": ["den/x", "ha/vb", "inte/x", "jag/x"], "grammar": ["advpos", "pron3"], "theme": false}
 {"id": "8s:96e0e70", "unit": 1, "sv": "Den är på Öland.", "source": "8 Sidor", "nw": 4, "targets": ["den/x", "på/x", "vara/vb"], "keys": ["den/x", "på/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
-{"id": "r1:4b7686228-4b7236f02", "unit": 1, "sv": "Det gör det.", "source": "Bonnier novels", "nw": 3, "targets": ["den/x", "göra/vb"], "keys": ["den/x", "göra/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "8s:7e2505d", "unit": 1, "sv": "De ligger i Donetsk.", "source": "8 Sidor", "nw": 4, "targets": ["de/x", "i/x", "ligga/vb"], "keys": ["de/x", "i/x", "ligga/vb"], "grammar": ["pron3"], "theme": false}
+{"id": "r1:4b7686228-4b7236f02", "unit": 1, "sv": "Det gör det.", "source": "Bonnier novels", "nw": 3, "targets": ["den/x", "göra/vb"], "keys": ["den/x", "göra/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "lb:10711edc-1023057b", "unit": 1, "sv": "Det är Lisa, Maja och jag.", "source": "LäSBarT", "nw": 6, "targets": ["den/x", "jag/x", "och/x", "vara/vb"], "keys": ["den/x", "jag/x", "och/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "r1:00e3bc90-00ebcced", "unit": 1, "sv": "Det är där.", "source": "Bonnier novels", "nw": 3, "targets": ["den/x", "där/x", "vara/vb"], "keys": ["den/x", "där/x", "vara/vb"], "grammar": ["pron3"], "theme": false}
 {"id": "ct:2c5c271a-2c452bbc", "unit": 1, "sv": "Här är det.", "source": "COCTAILL", "nw": 3, "targets": ["den/x", "här/x", "vara/vb"], "keys": ["den/x", "här/x", "vara/vb"], "grammar": ["pron3"], "theme": false}

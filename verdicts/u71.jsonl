@@ -461,3 +461,7 @@
 {"id": "lb:b10777e13-b19e22b9f", "verdict": "reject", "reason": "needs context"}
 {"id": "lb:327408d23-32df25f27", "verdict": "ok", "en": ["They are worth more than a million kronor in total.", "They are worth more than a million kronor altogether.", "They are worth more than one million kronor in total."]}
 {"id": "8s:470bebe", "verdict": "reject", "reason": "specific news event and persons a learner cannot place (sports standings); name misspelled"}
+{"id": "8s:f9374b7", "verdict": "ok", "en": ["Christmas is approaching.", "Christmas is getting closer.", "Christmas is drawing near."]}
+{"id": "lb:b12c154c9-b1f518faa", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "lb:323577265-32e89fafe", "verdict": "reject", "reason": "needs context: unclear 'det' and 'hon'"}
+{"id": "lb:327318197-32ee267f1", "verdict": "reject", "reason": "needs context: unclear 'mannen', part of a news-like story"}

@@ -75,7 +75,8 @@ of speech, inflection, dictionary form. This step reads those annotations; no ta
 here. It keeps sentences of 2 to 10 words that can stand alone (a finite verb, a capital
 letter and final punctuation, no quotation, no reporting clause such as "..., säger Anna",
 not a continuation starting with "Men" or "Därför", few names, no digits) and whose nouns,
-verbs and participles are all in the SALDO dictionary. It also notes which grammar each
+verbs and participles are all in the SALDO dictionary. Coursebook sentences that begin
+with an imperative are left out: they are the book talking to the student (*Skriv ...*). It also notes which grammar each
 sentence shows.
 
 **2. Plan.** Decides which words each unit teaches. A word is a candidate if it has a
@@ -151,7 +152,7 @@ Many units, in parallel:
 
 **A unit's title is a promise, and the outline keeps it.** A title that names a topic comes
 with `opens` or `practise` for grammar, or a `practise` list of words for a vocabulary
-topic. A unit without either is titled "vocabulary", "consolidation" or "reading". The
+topic. A unit without either is titled "vocabulary". The
 check is in `status.md`: the column *on topic* counts the final sentences that show what
 the unit opens or practises, and a fully judged unit with fewer than 15 gets a warning.
 The chapter titles name what the chapter's theme lists make its sentences about.
@@ -164,8 +165,10 @@ theme (`theme_first` and `min_theme` in the settings; `false` and `0` switch thi
 weight, corpus weights, candidates per unit.
 
 **`grammar.toml`**: a short note per unit with a grammar topic: one or two sentences and
-one or more tables of forms. Examples are not written in the file: `finalize` adds up to
-three short sentences of the unit that show the topic.
+one or more tables of forms. `finalize` adds up to three short sentences of the unit that
+show the topic. A note may name its own with `examples = ["<sentence id>", ...]`: accepted
+candidates of that unit (`build/candidates/uNN.jsonl` has the ids). A named example that
+is no longer one gives a warning and is replaced by an automatic one.
 
 **`exclude.txt`**: words never taught: classroom terms (*verb*, *vokal*) and words unwanted
 for their subject.
@@ -190,10 +193,10 @@ only if some unit in the outline opens it.
 | `ord` | ordinal number | 34 |
 | `v2`, `v3` | past and supine, second and third conjugation | 38, 39 |
 | `cmp` | comparative and superlative | 41 |
+| `v4` | past and supine, strong and irregular verbs | 44 |
 | `refl` | reflexive *sig* | 46 |
 | `cond` | *skulle*, *vore* | 47 |
 | `imp` | imperative | 48 |
-| `v4` | past and supine, strong and irregular verbs | 61 |
 | `pcprf`, `pass`, `pcprs` | past participle, passive, present participle | 66, 67, 68 |
 
 Features that are only practised and never restrict placement: `question` (the sentence is
@@ -215,7 +218,7 @@ ihåg*), `idiom` (other fixed expression).
 - A verb's conjugation comes from Sen*Lex; `[verb_class_override]` in the settings
   corrects it. Eleven very common irregular verbs (*vara, ha, komma, gå, få, göra, säga, se,
   bli, ta, skola*) are treated as first conjugation, so *var*, *hade* and *skulle* arrive
-  at unit 22 and not at unit 61. About 60 regular verbs for which Sen*Lex gives no
+  at unit 22 and not at unit 44. About 60 regular verbs for which Sen*Lex gives no
   conjugation or a wrong one (*börja, köpa, tala*) are listed there too. A verb without any
   class waits for the unit that opens `v4`: when a new verb enters the plan, check it.
 - Verbs that only exist with -s (*finnas, hoppas, trivas*) are ordinary verbs, not passives.
@@ -236,6 +239,13 @@ served as a static site by GitHub Pages. Each view has its own address (`#unit=6
   on. An empty answer shows the solution and counts as a miss. A missed sentence comes back
   at the end, up to twice. A sentence answered correctly at the first attempt counts as
   learnt, and the default order asks the others first. Results stay in the browser.
+- **Sound.** The browser reads Swedish aloud with the device's own Swedish voice (speech
+  synthesis; nothing is downloaded). With "Sound on", the button beside "Grammar" during
+  practice, the Swedish is read after each answer and every Swedish sentence has a "Listen" button.
+  "Sound off" silences both. The device decides how it sounds: if the Swedish is read with
+  an English voice, set the system's speech language to Swedish (macOS: System Settings,
+  Accessibility, Read & Speak, System speech language). The link "Sound not working?" on
+  the outline page says the same. Without a Swedish voice the Sound button does not appear.
 - **Flags.** "Flag sentence" marks a sentence you want out; "Download flags" gives lines to
   append to `verdicts/human.jsonl`.
 
@@ -274,7 +284,9 @@ English translations are made in step 4 with an AI model and are not part of the
 - A chapter's theme shows in a good half of its sentences, not in all: every unit must also
   practise its 28 new words, and many of those are not theme words.
 - Words above B1 are never taught, so about half of the pool is unused.
-- A theme word waits for its chapter. *Bröd* and *mjölk* therefore come at unit 41,
-  although they are beginner words. Lower `later_theme_weight` towards 1.0 to loosen this.
+- A theme word waits for its chapter. *Kött* and *fisk* therefore come at unit 41 and
+  *hund* at 39, although they are beginner words. Lower `later_theme_weight` towards 1.0 to loosen this.
+- The course trains reading and writing. Speech is a synthetic voice, there are no
+  dialogues, and greetings and other everyday phrases are rare in the sources.
 - Only the judge checks naturalness and translation. Before relying on the course, have a
   Swedish speaker read a sample.

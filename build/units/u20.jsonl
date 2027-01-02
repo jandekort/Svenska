@@ -11,10 +11,10 @@
 {"id": "r1:d2784db6d-d27345834", "unit": 20, "sv": "Där finns inga foton.", "en": ["There are no photos there."], "source": "Bonnier novels", "targets": ["finnas/vb", "foto/nn"]}
 {"id": "8s:85abd57", "unit": 20, "sv": "Allt fler människor i världen blir feta.", "en": ["More and more people in the world are becoming fat.", "More and more people in the world become fat.", "More and more people in the world are getting fat."], "source": "8 Sidor", "targets": ["fet/av"]}
 {"id": "8s:13a546a", "unit": 20, "sv": "Det är roliga filmer.", "en": ["They are funny films.", "They are fun films.", "They are funny movies.", "Those are funny films."], "source": "8 Sidor", "targets": ["rolig/av"]}
-{"id": "ct:2c21e1b6-2c6d0320", "unit": 20, "sv": "Jag kan tyvärr inte i dag.", "en": ["Unfortunately I cannot today.", "I cannot today, unfortunately."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "lb:1006932f-10e2d76f", "unit": 20, "sv": "Det känns inte bra.", "en": ["It does not feel good."], "source": "LäSBarT", "targets": ["kännas/vb"]}
 {"id": "ct:2c3c8624-2c90226d", "unit": 20, "sv": "Det är normalt för oss.", "en": ["It is normal for us.", "That is normal for us."], "source": "COCTAILL", "targets": ["normal/av"]}
 {"id": "lb:2a1663f0-2a7f6b24", "unit": 20, "sv": "Du är lik henne.", "en": ["You are like her.", "You look like her.", "You resemble her."], "source": "LäSBarT", "targets": ["lik/av"]}
+{"id": "ct:1a19ae56-1a94895a", "unit": 20, "sv": "Här är resultatet.", "en": ["Here is the result."], "source": "COCTAILL", "targets": ["resultat/nn"]}
 {"id": "ct:a23eb2c-a25ecbd", "unit": 20, "sv": "Han är sjutton och han går i skolan.", "en": ["He is seventeen and he goes to school."], "source": "COCTAILL", "targets": ["sjutton/nl"]}
 {"id": "lb:10356c74-104a98a2", "unit": 20, "sv": "Det är en hemlighet!", "en": ["It is a secret!", "That is a secret!"], "source": "LäSBarT", "targets": ["hemlighet/nn"]}
 {"id": "ct:a2546b6-a2bed14", "unit": 20, "sv": "Solen skiner i Sverige.", "en": ["The sun shines in Sweden.", "The sun is shining in Sweden."], "source": "COCTAILL", "targets": ["skina/vb"]}
@@ -28,12 +28,12 @@
 {"id": "r1:29ee3edfa-29eebe451", "unit": 20, "sv": "Jag lyssnar på gamla band.", "en": ["I listen to old tapes.", "I am listening to old tapes.", "I listen to old bands."], "source": "Bonnier novels", "targets": ["band/nn", "lyssna/vb"]}
 {"id": "r1:839797114-8391b3733", "unit": 20, "sv": "Jag älskar foton av mig själv.", "en": ["I love photos of myself."], "source": "Bonnier novels", "targets": ["foto/nn"]}
 {"id": "ct:f0288039-f07eac6c", "unit": 20, "sv": "Några läser ryska eller kinesiska.", "en": ["Some study Russian or Chinese.", "Some people study Russian or Chinese."], "source": "COCTAILL", "targets": ["rysk/av"]}
-{"id": "ct:1a736bac-1a69eba2", "unit": 20, "sv": "Fet mat gillar jag inte.", "en": ["I do not like fatty food.", "Fatty food I do not like."], "source": "COCTAILL", "targets": ["fet/av"]}
+{"id": "r1:139d65970-139e6e2db", "unit": 20, "sv": "Det finns många ord.", "en": ["There are many words."], "source": "Bonnier novels", "targets": ["finnas/vb", "ord/nn"]}
+{"id": "lb:b19c28677-b1d7f1a33", "unit": 20, "sv": "Ulf är inte fet.", "en": ["Ulf is not fat."], "source": "LäSBarT", "targets": ["fet/av"]}
 {"id": "lb:2a007abf-2a805fce", "unit": 20, "sv": "I skolan är det inte roligt.", "en": ["It is not fun at school.", "At school it is not fun.", "It is not fun in school."], "source": "LäSBarT", "targets": ["rolig/av"]}
 {"id": "lb:107a344f-107e34b5", "unit": 20, "sv": "Det känns så svårt.", "en": ["It feels so hard.", "It feels so difficult."], "source": "LäSBarT", "targets": ["kännas/vb"]}
 {"id": "lb:8a093e701-8a8d43923", "unit": 20, "sv": "Nu tycker vi att det är normalt.", "en": ["Now we think that it is normal.", "Now we think it is normal."], "source": "LäSBarT", "targets": ["normal/av"]}
 {"id": "lb:b1fffd76d-b144e51b7", "unit": 20, "sv": "Den är lik Malte.", "en": ["It is like Malte.", "It looks like Malte."], "source": "LäSBarT", "targets": ["lik/av"]}
-{"id": "ct:1a19ae56-1a94895a", "unit": 20, "sv": "Här är resultatet.", "en": ["Here is the result."], "source": "COCTAILL", "targets": ["resultat/nn"]}
 {"id": "r1:4b2e4b5a8-4b250fbfd", "unit": 20, "sv": "Jag är sjutton år.", "en": ["I am seventeen years old.", "I am seventeen."], "source": "Bonnier novels", "targets": ["sjutton/nl"]}
 {"id": "8s:c428e01", "unit": 20, "sv": "Sverige är ett av de länder som hjälper till.", "en": ["Sweden is one of the countries that help.", "Sweden is one of the countries that are helping.", "Sweden is one of the countries that help out."], "source": "8 Sidor", "targets": ["ett/x"]}
 {"id": "lb:2a2d97bd-2a271eb6", "unit": 20, "sv": "Det ska vara en hemlighet.", "en": ["It is supposed to be a secret.", "It should be a secret.", "It is going to be a secret."], "source": "LäSBarT", "targets": ["hemlighet/nn"]}
@@ -49,9 +49,8 @@
 {"id": "ct:d01c814-d0c8f72", "unit": 20, "sv": "Oscar och Margrete går på en kurs i italienska.", "en": ["Oscar and Margrete are taking a course in Italian.", "Oscar and Margrete take a course in Italian.", "Oscar and Margrete attend a course in Italian."], "source": "COCTAILL", "targets": ["italiensk/av"]}
 {"id": "8s:162fc27", "unit": 20, "sv": "Bandet heter Kentz.", "en": ["The band is called Kentz.", "The band's name is Kentz."], "source": "8 Sidor", "targets": ["band/nn"]}
 {"id": "ct:2c7a4278-2c37874a", "unit": 20, "sv": "Vet du vem mannen på fotot är?", "en": ["Do you know who the man in the photo is?"], "source": "COCTAILL", "targets": ["foto/nn"]}
-{"id": "lb:b19c28677-b1d7f1a33", "unit": 20, "sv": "Ulf är inte fet.", "en": ["Ulf is not fat."], "source": "LäSBarT", "targets": ["fet/av"]}
+{"id": "ct:1a736bac-1a69eba2", "unit": 20, "sv": "Fet mat gillar jag inte.", "en": ["I do not like fatty food.", "Fatty food I do not like."], "source": "COCTAILL", "targets": ["fet/av"]}
 {"id": "lb:2a8e6386-2ad87411", "unit": 20, "sv": "Det är inget roligt i skolan.", "en": ["It is no fun at school.", "It is no fun in school."], "source": "LäSBarT", "targets": ["rolig/av"]}
-{"id": "ct:fa5bc655-fa0d86b1", "unit": 20, "sv": "Vi kan tyvärr inte hjälpa er.", "en": ["Unfortunately, we cannot help you.", "We unfortunately cannot help you."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "lb:b1dabeae3-b170aab35", "unit": 20, "sv": "Hon är rätt lik dig.", "en": ["She is quite like you.", "She looks quite like you.", "She is rather like you."], "source": "LäSBarT", "targets": ["lik/av"]}
 {"id": "ct:f034a165-f0398116", "unit": 20, "sv": "Nej, det är en hemlighet.", "en": ["No, it is a secret.", "No, that is a secret."], "source": "COCTAILL", "targets": ["hemlighet/nn"]}
 {"id": "8s:7b69a82", "unit": 20, "sv": "Många lyssnar på musiken.", "en": ["Many people listen to the music.", "Many people are listening to the music.", "Many listen to the music."], "source": "8 Sidor", "targets": ["lyssna/vb"]}
@@ -59,12 +58,11 @@
 {"id": "ct:d068410-d0bec62", "unit": 20, "sv": "Solen skiner på dagen.", "en": ["The sun shines during the day.", "The sun shines in the daytime."], "source": "COCTAILL", "targets": ["skina/vb"]}
 {"id": "ct:f02fa339-f05a5b77", "unit": 20, "sv": "Hoppas de väljer rätt.", "en": ["I hope they choose right.", "Hope they choose right.", "I hope they choose correctly."], "source": "COCTAILL", "targets": ["hoppas/vb"]}
 {"id": "8s:723515a", "unit": 20, "sv": "Det är kameror som kan prata.", "en": ["They are cameras that can talk.", "It is cameras that can talk.", "They are cameras that can speak."], "source": "8 Sidor", "targets": ["kamera/nn"]}
-{"id": "8s:13dc4d3", "unit": 20, "sv": "Heittää är ett finskt ord.", "en": ["Heittää is a Finnish word."], "source": "8 Sidor", "targets": ["finsk/av"]}
+{"id": "8s:13dc4d3", "unit": 20, "sv": "Heittää är ett finskt ord.", "en": ["Heittää is a Finnish word."], "source": "8 Sidor", "targets": ["finsk/av", "ord/nn"]}
 {"id": "8s:cc603ea", "unit": 20, "sv": "Bandet kommer till Sverige också.", "en": ["The band is coming to Sweden too.", "The band is coming to Sweden as well.", "The band comes to Sweden too."], "source": "8 Sidor", "targets": ["band/nn"]}
-{"id": "ct:2c01dded-2cc3ffc8", "unit": 20, "sv": "Tyvärr är det ingenting vi kan göra.", "en": ["Unfortunately, there is nothing we can do."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "r1:0e9f74394-0e93e8cfa", "unit": 20, "sv": "Jag tror jag dör.", "en": ["I think I am dying.", "I think I am going to die."], "source": "Bonnier novels", "targets": ["dö/vb"]}
 {"id": "lb:325681829-32d1c51d2", "unit": 20, "sv": "Det känns helt fantastiskt.", "en": ["It feels absolutely fantastic.", "It feels completely fantastic."], "source": "LäSBarT", "targets": ["kännas/vb"]}
-{"id": "r1:a0e47ad02-a0e0e28bf", "unit": 20, "sv": "Vad kommer att bli resultatet?", "en": ["What will the result be?", "What is the result going to be?"], "source": "Bonnier novels", "targets": ["resultat/nn"]}
+{"id": "8s:062f236", "unit": 20, "sv": "På fredag kommer resultatet.", "en": ["The result comes on Friday.", "On Friday the result comes.", "The result is coming on Friday."], "source": "8 Sidor", "targets": ["resultat/nn"]}
 {"id": "r1:4e0da3135-4e0704c09", "unit": 20, "sv": "Han är sjutton år gammal.", "en": ["He is seventeen years old."], "source": "Bonnier novels", "targets": ["sjutton/nl"]}
 {"id": "lb:b1ea122eb-b18b2ee62", "unit": 20, "sv": "På långt håll ser jag Malte.", "en": ["From a long way off I see Malte.", "I see Malte from a long way off.", "From far away I see Malte."], "source": "LäSBarT", "targets": ["håll/nn"]}
 {"id": "ct:a296cbd-a21111b", "unit": 20, "sv": "Emil lyssnar på musik.", "en": ["Emil listens to music.", "Emil is listening to music."], "source": "COCTAILL", "targets": ["lyssna/vb"]}
@@ -75,26 +73,28 @@
 {"id": "8s:dbe4d32", "unit": 20, "sv": "Han spelar i det italienska laget Juventus.", "en": ["He plays for the Italian team Juventus.", "He plays in the Italian team Juventus.", "He plays on the Italian team Juventus."], "source": "8 Sidor", "targets": ["italiensk/av"]}
 {"id": "ct:2c1ddd65-2cdcbd77", "unit": 20, "sv": "Mannen dör inte, men han måste åka till sjukhus.", "en": ["The man does not die, but he has to go to hospital.", "The man does not die, but he must go to the hospital."], "source": "COCTAILL", "targets": ["dö/vb"]}
 {"id": "lb:320858c97-32c7f7160", "unit": 20, "sv": "I normala fall ska det inte vara några problem.", "en": ["Normally there should not be any problems.", "In normal cases there should not be any problems."], "source": "LäSBarT", "targets": ["normal/av"]}
-{"id": "8s:062f236", "unit": 20, "sv": "På fredag kommer resultatet.", "en": ["The result comes on Friday.", "On Friday the result comes.", "The result is coming on Friday."], "source": "8 Sidor", "targets": ["resultat/nn"]}
+{"id": "r1:a0e47ad02-a0e0e28bf", "unit": 20, "sv": "Vad kommer att bli resultatet?", "en": ["What will the result be?", "What is the result going to be?"], "source": "Bonnier novels", "targets": ["resultat/nn"]}
 {"id": "lb:2aa8f8a9-2a5f668f", "unit": 20, "sv": "Inez ser och lyssnar åt alla håll.", "en": ["Inez looks and listens in all directions.", "Inez is looking and listening in all directions."], "source": "LäSBarT", "targets": ["håll/nn", "lyssna/vb"]}
 {"id": "8s:f962142", "unit": 20, "sv": "Det finns redan många kameror på sådana platser.", "en": ["There are already many cameras in such places.", "There are already a lot of cameras in such places."], "source": "8 Sidor", "targets": ["finnas/vb", "kamera/nn"]}
-{"id": "8s:4c2622c", "unit": 20, "sv": "Där finns många hemligheter.", "en": ["There are many secrets there.", "There are a lot of secrets there."], "source": "8 Sidor", "targets": ["finnas/vb", "hemlighet/nn"]}
+{"id": "ct:4c9983b2-4c277800", "unit": 20, "sv": "Det finns inga ord för det.", "en": ["There are no words for it.", "There are no words for that."], "source": "COCTAILL", "targets": ["finnas/vb", "ord/nn"]}
+{"id": "ct:a4924af-a4d12ec", "unit": 20, "sv": "Det finns några ord som farmor inte förstår.", "en": ["There are some words that Grandma does not understand.", "There are some words that grandmother does not understand.", "There are a few words that Grandma does not understand."], "source": "COCTAILL", "targets": ["finnas/vb", "ord/nn"]}
 {"id": "8s:0a6f9a5", "unit": 20, "sv": "De tycker det är roligt att träffas och sjunga.", "en": ["They think it is fun to meet and sing.", "They think that it is fun to meet and sing.", "They think it is fun to get together and sing."], "source": "8 Sidor", "targets": ["rolig/av", "träffas/vb"]}
 {"id": "lb:b1012180b-b1a2d7532", "unit": 20, "sv": "När ska vi träffas?", "en": ["When shall we meet?", "When are we going to meet?", "When will we meet?"], "source": "LäSBarT", "targets": ["träffas/vb"]}
 {"id": "r1:b9db10e0a-b9ddf23d8", "unit": 20, "sv": "När kan vi träffas?", "en": ["When can we meet?"], "source": "Bonnier novels", "targets": ["träffas/vb"]}
 {"id": "8s:88f4f2e", "unit": 20, "sv": "Nästa månad ska flera länder träffas i Paris.", "en": ["Next month several countries will meet in Paris.", "Next month several countries are going to meet in Paris."], "source": "8 Sidor", "targets": ["träffas/vb"]}
 {"id": "r1:dd0b9ae75-dd045292a", "unit": 20, "sv": "Varför ska vi träffas?", "en": ["Why are we going to meet?", "Why should we meet?"], "source": "Bonnier novels", "targets": ["träffas/vb"]}
+{"id": "ct:a476a1b-a43c5d6", "unit": 20, "sv": "Minns du ordet?", "en": ["Do you remember the word?"], "source": "COCTAILL", "targets": ["minnas/vb", "ord/nn"]}
 {"id": "lb:2af504f6-2af4df38", "unit": 20, "sv": "Inez lyssnar och försöker minnas.", "en": ["Inez listens and tries to remember.", "Inez is listening and trying to remember."], "source": "LäSBarT", "targets": ["lyssna/vb", "minnas/vb"]}
 {"id": "ct:2c2fcd76-2ccf78a5", "unit": 20, "sv": "Jag minns inte riktigt.", "en": ["I do not really remember.", "I do not quite remember."], "source": "COCTAILL", "targets": ["minnas/vb"]}
 {"id": "r1:29e1d6df9-29e2015a7", "unit": 20, "sv": "Det minns du väl?", "en": ["You remember that, don't you?", "Surely you remember that?"], "source": "Bonnier novels", "targets": ["minnas/vb"]}
 {"id": "r1:29eca2209-29e074c71", "unit": 20, "sv": "Det minns du inte?", "en": ["You do not remember that?", "Do you not remember that?"], "source": "Bonnier novels", "targets": ["minnas/vb"]}
-{"id": "lb:2aebbffb-2a4bada8", "unit": 20, "sv": "Minns du inte det?", "en": ["Do you not remember that?", "Do you not remember it?"], "source": "LäSBarT", "targets": ["minnas/vb"]}
+{"id": "8s:134f294", "unit": 20, "sv": "Saknas något ord?", "en": ["Is any word missing?", "Is a word missing?", "Is some word missing?"], "source": "8 Sidor", "targets": ["ord/nn", "saknas/vb"]}
 {"id": "8s:7ec4367", "unit": 20, "sv": "Det saknas platser.", "en": ["Places are lacking.", "There are not enough places."], "source": "8 Sidor", "targets": ["saknas/vb"]}
 {"id": "8s:47af3ab", "unit": 20, "sv": "Bland dem som saknas är också tre svenskar.", "en": ["Among those who are missing are also three Swedes.", "Among the missing are also three Swedes."], "source": "8 Sidor", "targets": ["saknas/vb"]}
 {"id": "8s:0ad1d90", "unit": 20, "sv": "Flera personer saknas fortfarande.", "en": ["Several people are still missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
-{"id": "8s:136675d", "unit": 20, "sv": "Tio personer saknas också.", "en": ["Ten people are also missing."], "source": "8 Sidor", "targets": ["saknas/vb"]}
 {"id": "lb:8a1f6a473-8a030f9b2", "unit": 20, "sv": "Om det behövs ska man åka till sjukhus.", "en": ["If it is needed, one should go to hospital.", "If it is needed, you should go to the hospital.", "If necessary, you should go to hospital."], "source": "LäSBarT", "targets": ["behövas/vb"]}
 {"id": "lb:322019bd6-32f135041", "unit": 20, "sv": "Han kommer att behövas.", "en": ["He will be needed.", "He is going to be needed."], "source": "LäSBarT", "targets": ["behövas/vb"]}
 {"id": "lb:2a453ded-2adf8cca", "unit": 20, "sv": "Det behövs inte.", "en": ["It is not needed.", "That is not necessary.", "It is not necessary."], "source": "LäSBarT", "targets": ["behövas/vb"]}
 {"id": "ct:2c73c3ed-2c0e8cd6", "unit": 20, "sv": "Han tycker inte att det behövs.", "en": ["He does not think that it is needed.", "He does not think it is necessary."], "source": "COCTAILL", "targets": ["behövas/vb"]}
 {"id": "lb:b14edade4-b11cddd1a", "unit": 20, "sv": "Du vet att det behövs.", "en": ["You know that it is needed.", "You know it is needed.", "You know that it is necessary."], "source": "LäSBarT", "targets": ["behövas/vb"]}
+{"id": "lb:156c0676-152834c4", "unit": 20, "sv": "Jag vill inte dö!", "en": ["I do not want to die!"], "source": "LäSBarT", "targets": ["dö/vb"]}

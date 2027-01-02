@@ -453,3 +453,32 @@
 {"id": "8s:c440d9d", "verdict": "ok", "en": ["The problems are greatest for the trains that come from the south.", "The problems are biggest for the trains that come from the south.", "The problems are greatest for the trains coming from the south."]}
 {"id": "lb:3255ec030-325ee97e1", "verdict": "reject", "reason": "needs context: \"other ages\" refers to unseen text"}
 {"id": "8s:4627124", "verdict": "reject", "reason": "specific news event, violent content"}
+{"id": "lb:324741bfa-3208af1d4", "verdict": "ok", "en": ["For many years the Americans always won.", "For many years, the Americans always won."]}
+{"id": "r1:f78ca0b5-f7815c64", "verdict": "reject", "reason": "needs context: which girls, unclear meaning"}
+{"id": "lb:3245de1c7-3293b4c6b", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "lb:32fa03b77-32263ae9a", "verdict": "reject", "reason": "needs context, violent content"}
+{"id": "ct:fac06b00-fa1b0309", "verdict": "ok", "en": ["There is a cat lying on the sofa.", "A cat is lying on the sofa.", "There is a cat on the sofa."]}
+{"id": "ct:2cfac724-2c36bc97", "verdict": "reject", "reason": "violent content"}
+{"id": "8s:3eed8cc", "verdict": "ok", "en": ["The country has no government that works.", "The country has no government that functions.", "The country does not have a government that works."]}
+{"id": "r1:6cc39528-6cc3d7bd", "verdict": "ok", "en": ["Young girls walk around in boots like these, after all.", "Young girls do walk around in boots like these.", "Young girls walk around in boots like these, you know."]}
+{"id": "lb:b15db31a1-b12675a4d", "verdict": "ok", "en": ["The alternative is of course that we move into town.", "The alternative, of course, is that we move into town.", "The alternative is of course that we move into the city."]}
+{"id": "8s:13025b9", "verdict": "ok", "en": ["On Sunday he won his first singles match.", "On Sunday he won his first match in singles."]}
+{"id": "8s:3ecfea1", "verdict": "reject", "reason": "needs context: news event, which rules"}
+{"id": "lb:3283c7644-32b844968", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:a5942d95a-a59a6f6d8", "verdict": "ok", "en": ["Laurie was in the kitchen, to the right.", "Laurie was in the kitchen, on the right."]}
+{"id": "8s:f9136fd", "verdict": "ok", "en": ["Now she has won her first big singles competition.", "Now she has won her first big competition in singles.", "Now she has won her first major singles competition."]}
+{"id": "8s:4ccd548", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "8s:46895f6", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:0e9afe6e6-0e9e2d228", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "lb:32d924d92-320f2f70a", "verdict": "ok", "en": ["The man was mentally ill and could be dangerous."]}
+{"id": "lb:322aff568-32efdf506", "verdict": "reject", "reason": "specific news event, violent content"}
+{"id": "ct:2c680450-2cd0d7bf", "verdict": "ok", "en": ["We often went to the gym to get stronger.", "We often went to the gym to become stronger.", "We often went to the gym in order to get stronger."]}
+{"id": "8s:a4c2ba3", "verdict": "reject", "reason": "specific news event, unclear 'han'"}
+{"id": "ct:9de710a9-9df015a3", "verdict": "ok", "en": ["The younger ones knew almost only English.", "The younger ones could speak almost only English.", "The younger ones spoke almost only English."]}
+{"id": "8s:88d9cbe", "verdict": "ok", "en": ["She is going to play for the club Wolfsburg in the German league.", "She will play for the club Wolfsburg in the German league."]}
+{"id": "8s:7e97e4e", "verdict": "reject", "reason": "needs context: news/history event, which area"}
+{"id": "8s:3ea9a4f", "verdict": "reject", "reason": "specific news event, unclear 'han'"}
+{"id": "lb:b178454b7-b1d909cc9", "verdict": "reject", "reason": "needs context: doubtful phrase 'den franska dörren'"}
+{"id": "lb:32c20fb89-32ea5f7f9", "verdict": "ok", "en": ["This year it was a French horse that won the race."]}
+{"id": "8s:7e2ff20", "verdict": "ok", "en": ["They are going to understand the language and how Sweden works.", "They will understand the language and how Sweden works.", "They should understand the language and how Sweden works."]}
+{"id": "lb:b136f05c2-b1900cce5", "verdict": "ok", "en": ["It could just as well have been my boy.", "It could just as easily have been my boy.", "It could just as well have been my lad."]}

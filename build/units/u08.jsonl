@@ -29,8 +29,8 @@
 {"id": "lb:327b64bb6-32d2ab3b5", "unit": 8, "sv": "Det vill han ändra på.", "en": ["He wants to change that.", "He wants to change it."], "source": "LäSBarT", "targets": ["ändra/vb"]}
 {"id": "r1:dd0cd3278-dd0c51623", "unit": 8, "sv": "En vecka bor jag hos Jouko och Irmeli.", "en": ["For a week I live with Jouko and Irmeli.", "For one week I live with Jouko and Irmeli.", "For a week I stay with Jouko and Irmeli."], "source": "Bonnier novels", "targets": ["bo/vb", "hos/x", "vecka/nn"]}
 {"id": "r1:749cd94be-749fda80d", "unit": 8, "sv": "Vi bor ihop.", "en": ["We live together.", "We are living together."], "source": "Bonnier novels", "targets": ["bo/vb", "ihop/x"]}
-{"id": "ct:1a565b43-1a3dec66", "unit": 8, "sv": "Två blir över.", "en": ["Two are left over.", "Two are left."], "source": "COCTAILL", "targets": ["två/nl"]}
 {"id": "r1:e1cdba73e-e1cd0720f", "unit": 8, "sv": "Det är dags att vi ger oss av.", "en": ["It is time for us to leave.", "It is time that we leave.", "It is time for us to set off."], "source": "Bonnier novels", "targets": ["ge/vb"]}
+{"id": "ct:1a565b43-1a3dec66", "unit": 8, "sv": "Två blir över.", "en": ["Two are left over.", "Two are left."], "source": "COCTAILL", "targets": ["två/nl"]}
 {"id": "lb:10c677aa-104f1f99", "unit": 8, "sv": "Jenny ska vara kvar en timme till.", "en": ["Jenny is going to stay one more hour.", "Jenny will stay one more hour.", "Jenny is going to stay another hour."], "source": "LäSBarT", "targets": ["timme/nn"]}
 {"id": "r1:ed6e8ffa5-ed6f286a5", "unit": 8, "sv": "Jag är tillbaka om en kvart.", "en": ["I will be back in a quarter of an hour.", "I am back in a quarter of an hour.", "I will be back in fifteen minutes."], "source": "Bonnier novels", "targets": ["kvart/nn"]}
 {"id": "lb:b1a0a6e5b-b1949d1d8", "unit": 8, "sv": "Saknar han mig?", "en": ["Does he miss me?"], "source": "LäSBarT", "targets": ["sakna/vb"]}

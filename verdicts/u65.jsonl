@@ -533,3 +533,32 @@
 {"id": "8s:96802ce", "verdict": "reject", "reason": "spelling: Mocambique is not the standard Swedish spelling (Moçambique)"}
 {"id": "r1:01dca04ea-01dab9dbf", "verdict": "reject", "reason": "needs context: unclear 'den'"}
 {"id": "r1:4e0ceb763-4e07944d7", "verdict": "ok", "en": ["I fought back as hard as I could.", "I resisted as hard as I could.", "I fought against it as hard as I could."]}
+{"id": "r1:077e2781f-0777a4b58", "verdict": "reject", "reason": "fragment without a subject; needs context"}
+{"id": "r1:a0e1da57f-a0e4df9ed", "verdict": "ok", "en": ["When spring came, he had to hand back his uniform.", "When spring came, he had to give back his uniform.", "When spring came, he had to return his uniform."]}
+{"id": "r1:22c74dbc9-22cc54259", "verdict": "reject", "reason": "awkward wording, not something to imitate"}
+{"id": "r1:ed6bb17b9-ed6b33cba", "verdict": "ok", "en": ["He saw Kimberly get into the car.", "He saw Kimberly step into the car.", "He saw Kimberly climb into the car."]}
+{"id": "r1:acbea7351-acb8e1659", "verdict": "reject", "reason": "needs context; unclear which corner, unusual phrasing"}
+{"id": "8s:c41a23d", "verdict": "ok", "en": ["Last summer he was very close to becoming world champion.", "Last summer he was very close to becoming the world champion."]}
+{"id": "8s:f9c81c4", "verdict": "ok", "en": ["Right now many people are looking for solutions for the climate.", "Right now many are looking for solutions for the climate."]}
+{"id": "lb:b154677b3-b1d0a383b", "verdict": "ok", "en": ["He gets into the car again and leaves.", "He gets into the car again and drives off.", "He steps into the car again and goes."]}
+{"id": "r1:457b1dca-457cbc44", "verdict": "ok", "en": ["He smiled and waved after the bus when it drove away.", "He smiled and waved after the bus as it drove off."]}
+{"id": "lb:32b4230a3-3236ef477", "verdict": "ok", "en": ["The winner of the group goes to the European Championship.", "The winner in the group goes to the European Championships.", "The winner of the group goes to the Euros."]}
+{"id": "r1:ed653712b-ed67f9926", "verdict": "ok", "en": ["He got into the car.", "He stepped into the car.", "He climbed into the car."]}
+{"id": "r1:4fe01a850-4fea29a1f", "verdict": "ok", "en": ["The old men sat inside the shop and one waved to her.", "The old men were sitting inside the shop and one waved to her.", "The old men sat inside the store and one waved at her."]}
+{"id": "8s:47e4ff4", "verdict": "ok", "en": ["Along the streets lots of people stood and waved.", "Lots of people stood along the streets and waved.", "Along the streets lots of people were standing and waving."]}
+{"id": "r1:4fe3da88e-4feab12f3", "verdict": "ok", "en": ["The clock in the car showed exactly eight when he got in.", "The clock in the car showed exactly eight when he stepped in."]}
+{"id": "8s:7be5bd1", "verdict": "ok", "en": ["Meat causes a lot of emissions that warm up the climate.", "Meat gives a lot of emissions that warm up the climate.", "Meat produces a lot of emissions that heat up the climate."]}
+{"id": "8s:7e141e4", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:ed6cac7d4-ed64674f6", "verdict": "ok", "en": ["Douglas smiled, waved her off and went back to the hotel.", "Douglas smiled, waved goodbye to her and walked back to the hotel."]}
+{"id": "8s:85771ac", "verdict": "ok", "en": ["There will be more emissions that warm up the climate.", "There will be more emissions that heat up the climate."]}
+{"id": "8s:859deff", "verdict": "ok", "en": ["There will be no emissions that warm up the climate.", "There will not be any emissions that warm up the climate.", "There will be no emissions that heat up the climate."]}
+{"id": "8s:96ba598", "verdict": "ok", "en": ["The countries are going to reduce the emissions that warm up the earth.", "The countries will reduce the emissions that heat up the earth.", "The countries are to reduce the emissions that warm up the earth."]}
+{"id": "8s:96ba632", "verdict": "ok", "en": ["Sweden's emissions that warm up the climate are increasing a lot.", "Sweden's emissions that warm up the climate increase a lot.", "Sweden's emissions that heat up the climate are increasing a lot."]}
+{"id": "8s:96c5373", "verdict": "ok", "en": ["The coffee causes a lot of emissions that warm up the climate.", "The coffee gives a lot of emissions that warm up the climate.", "The coffee produces a lot of emissions that heat up the climate."]}
+{"id": "8s:c43a6c5", "verdict": "ok", "en": ["The USA is going to reduce the emissions that warm up the earth.", "The USA will reduce the emissions that heat up the earth.", "The US is going to reduce the emissions that warm up the earth."]}
+{"id": "8s:f908761", "verdict": "ok", "en": ["They want to reduce the emissions that warm up the earth.", "They want to reduce the emissions that heat up the earth."]}
+{"id": "8s:f9efa9e", "verdict": "ok", "en": ["The cars emit gases that warm up the earth.", "The cars release gases that heat up the earth.", "The cars let out gases that warm up the earth."]}
+{"id": "8s:f9f27b7", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "8s:130d198", "verdict": "ok", "en": ["Sweden's emissions that warm up the climate continue to increase.", "Sweden's emissions that heat up the climate continue to increase.", "Sweden's emissions that warm up the climate keep increasing."]}
+{"id": "8s:13584de", "verdict": "ok", "en": ["Gases from cars, factories and other things warm up the climate.", "Gases from cars, factories and other things heat up the climate."]}
+{"id": "lb:1023c1ac-10e01735", "verdict": "reject", "reason": "idiom that needs context and has no plain translation"}

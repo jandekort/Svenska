@@ -479,3 +479,56 @@
 {"id": "8s:96bd000", "verdict": "ok", "en": ["They are fast songs that mix different types of music.", "These are fast songs that blend different kinds of music."]}
 {"id": "8s:be008c2", "verdict": "ok", "en": ["A while later several newspapers received a letter by email.", "A moment later several newspapers got a letter by email."]}
 {"id": "8s:be21ae5", "verdict": "reject", "reason": "specific news event or person"}
+{"id": "r1:749f43b85-7491f8fbb", "verdict": "reject", "reason": "needs context: literary fragment with unclear reference"}
+{"id": "ct:a4dbebd-a4fde56", "verdict": "ok", "en": ["People also left for political and religious reasons.", "People also set off for political and religious reasons."]}
+{"id": "r1:ce22beea3-ce267b15e", "verdict": "ok", "en": ["Strange, really, that nobody suggested a song.", "Strange, actually, that no one suggested a song."]}
+{"id": "r1:74901997e-749f66f06", "verdict": "ok", "en": ["We ate hamburgers and drank beer."]}
+{"id": "8s:96c3ff3", "verdict": "ok", "en": ["A total of nine people died in the accident.", "In total nine people died in the accident."]}
+{"id": "ct:2c62093b-2c148065", "verdict": "reject", "reason": "exercise material: question about an unseen text"}
+{"id": "lb:321cbb1db-32284e1ed", "verdict": "ok", "en": ["The heaviest rain fell in Valdemarsvik and in Göteborg.", "The heaviest rain fell in Valdemarsvik and in Gothenburg."]}
+{"id": "r1:42dd2ef1b-42dff77b7", "verdict": "ok", "en": ["He sank down into an armchair without a word."]}
+{"id": "r1:150a0d52a-150f177da", "verdict": "ok", "en": ["Did he know for certain where the Indus flowed?", "Did he know with certainty where the Indus flowed?"]}
+{"id": "lb:329e9423b-32ca5a402", "verdict": "ok", "en": ["In the past there were medicines that killed the bacteria.", "Formerly there were medicines that killed the bacteria."]}
+{"id": "8s:1671631", "verdict": "ok", "en": ["There is also a shortage of people who work in healthcare.", "People who work in healthcare are also lacking."]}
+{"id": "lb:15eaa351-15c3f734", "verdict": "ok", "en": ["The church was a couple of hundred metres from the school.", "The church was a couple of hundred meters from the school.", "The church lay a couple of hundred metres from the school."]}
+{"id": "r1:0e9f840d6-0e94f10b6", "verdict": "ok", "en": ["We walked with our arms around each other."]}
+{"id": "lb:15020dfe-154a56f6", "verdict": "ok", "en": ["At the last second they managed to stop the plane.", "At the last second they got the plane to stop."]}
+{"id": "lb:32f970686-3274e90a7", "verdict": "ok", "en": ["It has rained heavily in several countries in Southeast Asia."]}
+{"id": "r1:4b7094655-4b7102a0b", "verdict": "ok", "en": ["He slept in order to rest.", "He slept to rest."]}
+{"id": "8s:030b52c", "verdict": "ok", "en": ["A total of eight people were involved in the accident.", "In total eight people were involved in the accident."]}
+{"id": "r1:0f9e23c8e-0f967dd39", "verdict": "ok", "en": ["She stretched out her arms towards him.", "She reached out her arms towards him."]}
+{"id": "r1:8d9bb0d32-8d906c558", "verdict": "ok", "en": ["Did he not sound a little jealous?", "Did he not sound a bit envious?"]}
+{"id": "r1:5d96f9431-5d9333cd3", "verdict": "reject", "reason": "needs context: fragment with unclear speaker"}
+{"id": "r1:4fe60af59-4fe8cc789", "verdict": "ok", "en": ["Hear for yourself, the traffic is flowing normally.", "Listen yourself, the traffic flows normally."]}
+{"id": "8s:88b8a39", "verdict": "ok", "en": ["A total of four people have died in the floods.", "In total four people have died in the floods."]}
+{"id": "lb:32438441c-320636931", "verdict": "ok", "en": ["There are plenty of dangerous bacteria in the hospitals in Stockholm.", "There are a lot of dangerous bacteria at the hospitals in Stockholm."]}
+{"id": "r1:a0e3f252a-a0ebd828e", "verdict": "reject", "reason": "needs context: unclear reference"}
+{"id": "8s:3e27263", "verdict": "ok", "en": ["There is a shortage of people at many hospitals in the country.", "People are lacking at many hospitals in the country."]}
+{"id": "8s:cc5ab62", "verdict": "reject", "reason": "needs context: unplaceable news event"}
+{"id": "lb:32469642a-32a44fa2a", "verdict": "ok", "en": ["In the second period Linköping scored two goals."]}
+{"id": "r1:dd0cd3e47-dd0ad9967", "verdict": "ok", "en": ["The arms are brown and strong.", "The arms are brown and powerful."]}
+{"id": "r1:8322c5fbd-8326b8089", "verdict": "ok", "en": ["I know that many people react that way.", "I know that many react like that."]}
+{"id": "r1:a0eba5ad9-a0e420f85", "verdict": "ok", "en": ["We walked away from there arm in arm.", "We left there arm in arm."]}
+{"id": "lb:2ab3bd72-2a51e8db", "verdict": "ok", "en": ["They walk arm in arm and talk.", "They are walking arm in arm and talking."]}
+{"id": "r1:01df589df-01d2e6b60", "verdict": "reject", "reason": "not to imitate: literary word order"}
+{"id": "lb:32c20b4b1-324b0afa2", "verdict": "reject", "reason": "unsuitable: specific news event about a military attack"}
+{"id": "lb:2aa31bf9-2a4f5ddf", "verdict": "ok", "en": ["Inez peeks into the classroom under the teacher's arm.", "Inez is peeking into the classroom under the teacher's arm."]}
+{"id": "r1:4feecdb07-4fee0d711", "verdict": "ok", "en": ["Why would he flee from this?", "Why should he flee from this?"]}
+{"id": "lb:3297e4cde-32732017c", "verdict": "ok", "en": ["Last Friday the ground began to shake in the country of Iran.", "Last Friday the ground started to shake in the country of Iran."]}
+{"id": "lb:329d9c4ed-32c8270a2", "verdict": "ok", "en": ["Sjölund shot the ball into the goal from thirty metres.", "Sjölund shot the ball into the goal from thirty meters."]}
+{"id": "lb:b1ced7c76-b15eb5c6e", "verdict": "ok", "en": ["He wanted to put his arm around her again.", "He wanted to put his arm around her once more."]}
+{"id": "lb:3249dbd6c-325f6cc83", "verdict": "ok", "en": ["The ground began to shake in California in the USA last Monday.", "The ground started to shake in California in the USA last Monday."]}
+{"id": "r1:07792ae1f-0770a4453", "verdict": "reject", "reason": "needs context: incomplete fragment"}
+{"id": "r1:0f964a024-0f9de25e1", "verdict": "ok", "en": ["With open arms he hurries to meet him.", "With open arms he hurries towards him."]}
+{"id": "r1:375717e28-375ad05c8", "verdict": "ok", "en": ["After a few moments she started again.", "After a few moments she got going again."]}
+{"id": "r1:4fea3c7e8-4fea6fd78", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:502435d6b-502eab33d", "verdict": "reject", "reason": "doubtful: elliptical idiom with no plain translation"}
+{"id": "r1:56ccaea14-56c2978a6", "verdict": "ok", "en": ["Only the curtains are missing.", "All that is missing is the curtains."]}
+{"id": "8s:0a7e3a2", "verdict": "ok", "en": ["People are fleeing from the war in Ukraine.", "People flee from the war in Ukraine."]}
+{"id": "8s:13ce929", "verdict": "ok", "en": ["People in Gaza have to flee again.", "People in Gaza must flee again."]}
+{"id": "8s:9624323", "verdict": "ok", "en": ["Two people managed to flee from the house.", "Two people managed to escape from the house."]}
+{"id": "8s:9661fe6", "verdict": "ok", "en": ["People have to flee from their homes.", "People must flee from their homes."]}
+{"id": "8s:a4eb71d", "verdict": "ok", "en": ["Thousands of people are fleeing from their homes.", "Thousands of people flee from their homes."]}
+{"id": "8s:be92278", "verdict": "ok", "en": ["People had to flee from their homes."]}
+{"id": "8s:c4cb1ac", "verdict": "ok", "en": ["People are fleeing from the Middle East and Africa.", "People flee from the Middle East and Africa."]}
+{"id": "8s:c4e623a", "verdict": "reject", "reason": "needs context: unplaceable news event"}

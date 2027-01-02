@@ -502,3 +502,10 @@
 {"id": "8s:f96ed9f", "verdict": "ok", "en": ["The king praised everyone who works in healthcare.", "The king paid tribute to all who work in healthcare."]}
 {"id": "r1:d2709ef7e-d2714a064", "verdict": "ok", "en": ["Pete puts his hand in his pocket and takes out his wallet.", "Pete sticks his hand in his pocket and pulls out his wallet."]}
 {"id": "8s:06f00bf", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:bead0d9", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:16e44ab", "verdict": "ok", "en": ["Pupils in lower secondary school fought with each other.", "Students in lower secondary school fought with each other.", "Pupils in lower secondary school fought with one another."]}
+{"id": "8s:06442e3", "verdict": "ok", "en": ["Urban Brändström is an expert on space."]}
+{"id": "r1:0f94939cb-0f9edc166", "verdict": "ok", "en": ["The people passed him with lowered heads.", "The people passed him with bowed heads."]}
+{"id": "8s:135f805", "verdict": "ok", "en": ["The prosecutor wants them to be witnesses in the court.", "The prosecutor wants them to be witnesses in court."]}
+{"id": "lb:8a11cc700-8ac635473", "verdict": "reject", "reason": "needs context: unclear what 'resten' refers to"}
+{"id": "8s:47ed0ff", "verdict": "ok", "en": ["Last Monday they signed the last contracts.", "Last Monday they signed the final contracts.", "On Monday they signed the last contracts."]}

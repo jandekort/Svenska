@@ -441,3 +441,8 @@
 {"id": "ct:2c565985-2ca5ad58", "verdict": "reject", "reason": "coursebook instruction"}
 {"id": "8s:f08c731", "verdict": "reject", "reason": "needs context: 'under tiden'; specific news event"}
 {"id": "lb:327573662-32f82cb36", "verdict": "reject", "reason": "specific news event (Forsmark)"}
+{"id": "lb:32886585b-32e604fdf", "verdict": "ok", "en": ["He came in ninth place.", "He finished in ninth place.", "He came ninth."]}
+{"id": "r1:4fe0e3f7e-4fe2f4cf6", "verdict": "ok", "en": ["She looked strange anyway.", "She looked odd anyway.", "She looked strange in any case."]}
+{"id": "8s:1350bf1", "verdict": "ok", "en": ["The first prize to be awarded is the peace prize.", "The first prize to be handed out is the peace prize."]}
+{"id": "8s:136f9ae", "verdict": "reject", "reason": "needs context: unclear what 'så' refers to"}
+{"id": "r1:d3956e84c-d39be022e", "verdict": "ok", "en": ["She quickly turned around from the window.", "She turned around quickly from the window.", "She hastily turned around from the window."]}

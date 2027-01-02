@@ -430,3 +430,27 @@
 {"id": "8s:a4a2531", "verdict": "ok", "en": ["The audience did not believe their eyes.", "The audience could not believe their eyes."]}
 {"id": "8s:be9d053", "verdict": "ok", "en": ["The audience must also behave.", "The audience also has to behave.", "The audience must behave too."]}
 {"id": "8s:c45507d", "verdict": "ok", "en": ["He talked directly to the audience.", "He spoke directly to the audience."]}
+{"id": "r1:839a6f5a3-839877121", "verdict": "ok", "en": ["She smiled a pale, unhappy smile."]}
+{"id": "lb:3282a831f-32aa77524", "verdict": "reject", "reason": "needs context: 'fler' than what; news report of deaths"}
+{"id": "r1:5d9204591-5d98f9b9b", "verdict": "ok", "en": ["He did not want to play chess."]}
+{"id": "lb:1577d2d0-15baad1d", "verdict": "ok", "en": ["He did not want anyone to touch his bicycle.", "He did not want anyone to touch his bike.", "He did not want anybody to touch his bicycle."]}
+{"id": "8s:467377d", "verdict": "reject", "reason": "specific news event, violent (bombs)"}
+{"id": "8s:1382cd8", "verdict": "ok", "en": ["He was very good at tennis."]}
+{"id": "r1:ec87712c9-ec84be6bf", "verdict": "reject", "reason": "fragment: subordinate clause without main clause"}
+{"id": "lb:32c86fdfb-32ba05467", "verdict": "reject", "reason": "needs context: unnamed accident; deaths"}
+{"id": "lb:325ba5a41-32c444166", "verdict": "reject", "reason": "unsuitable: violent (bomb)"}
+{"id": "ct:29b4bcc-29ce6ac", "verdict": "reject", "reason": "error: speaker label merged into the sentence"}
+{"id": "r1:2891a7eb7-28976acd5", "verdict": "ok", "en": ["The feeling disappeared and Katherine stood up.", "The feeling disappeared and Katherine got up.", "The feeling vanished and Katherine stood up."]}
+{"id": "ct:f0c0a828-f0cd82a9", "verdict": "ok", "en": ["Karl refused."]}
+{"id": "lb:32c09b0b0-32dbf04c0", "verdict": "ok", "en": ["The strike went on for three days.", "The strike lasted for three days.", "The strike lasted three days."]}
+{"id": "lb:32d878a80-328af5f9e", "verdict": "ok", "en": ["We would have won the match.", "We would have won the game."]}
+{"id": "lb:1014bbd0-108694b4", "verdict": "reject", "reason": "needs context: 'skulle ju' refers to an earlier promise; no unambiguous translation"}
+{"id": "ct:1a0597af-1ac2757c", "verdict": "ok", "en": ["I would like to stay at a hotel.", "I would like to stay in a hotel.", "I would like to live in a hotel."]}
+{"id": "ct:1a7e3d59-1ac1de8a", "verdict": "ok", "en": ["Would you like to go to ice hockey?", "Would you like to go to an ice hockey game?", "Would you like to go to an ice hockey match?"]}
+{"id": "ct:299c70a-2994c53", "verdict": "ok", "en": ["What would you choose?"]}
+{"id": "ct:29a6198-29aac6f", "verdict": "ok", "en": ["You should try that.", "You ought to try that.", "You should try it."]}
+{"id": "lb:10c55f8e-1013be4a", "verdict": "ok", "en": ["Most of the audience stood silent.", "Most people in the audience stood silent.", "Most of the audience stood quiet."]}
+{"id": "lb:105ff31d-108578a4", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:4573df32-457a2c1d", "verdict": "reject", "reason": "fragment: needs context"}
+{"id": "r1:49ce8fff0-49c430bf5", "verdict": "ok", "en": ["She gave a bitter laugh.", "She let out a bitter laugh."]}
+{"id": "8s:f06ce66", "verdict": "reject", "reason": "needs context: 'lika stor' as what"}

@@ -385,3 +385,6 @@
 {"id": "r1:56cb76df3-56c813a1c", "verdict": "reject", "reason": "needs context: unclear reference"}
 {"id": "r1:7e4da704e-7e4b80e5f", "verdict": "ok", "en": ["It is not the house.", "That is not the house."]}
 {"id": "r1:8d9803f0b-8d9b7cde8", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "8s:db29dae", "verdict": "ok", "en": ["He gets to live in a house in the middle of the forest.", "He is allowed to live in a house in the middle of the forest.", "He gets to live in a house in the middle of the woods."]}
+{"id": "r1:b9ddfa9e4-b9d7fbbc4", "verdict": "ok", "en": ["It will be ready soon.", "It is ready soon.", "It will be finished soon."]}
+{"id": "r1:cb40982fe-cb4865e15", "verdict": "reject", "reason": "needs context: unclear 'de' and ambiguous 'stiga'"}

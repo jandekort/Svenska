@@ -412,3 +412,41 @@
 {"id": "8s:c479afe", "verdict": "ok", "en": ["Rich Russians can no longer travel abroad.", "Rich Russians can no longer go abroad."]}
 {"id": "ct:9df7f1cd-9d252ee6", "verdict": "reject", "reason": "exercise instruction to the learner"}
 {"id": "8s:cca1488", "verdict": "ok", "en": ["More assistants are going to start working in the schools.", "More assistants will start working in the schools.", "More assistants are going to begin working in the schools."]}
+{"id": "lb:8a718573e-8a3a7c826", "verdict": "ok", "en": ["People in Sweden should feel safe.", "People in Sweden shall feel safe.", "People in Sweden should feel secure."]}
+{"id": "8s:06f8b66", "verdict": "ok", "en": ["They have department stores all over the world.", "They have department stores in the whole world."]}
+{"id": "lb:1042db85-10fa7481", "verdict": "ok", "en": ["It could hardly get worse.", "It could hardly become worse."]}
+{"id": "8s:164b02a", "verdict": "ok", "en": ["Secure pupils succeed better at school.", "Secure students do better at school.", "Pupils who feel safe do better in school."]}
+{"id": "r1:6e51f25a4-6e593b166", "verdict": "ok", "en": ["Were there no honest people in the world?", "Weren't there any honest people in the world?"]}
+{"id": "8s:16cb7e2", "verdict": "reject", "reason": "specific news event and organisation (Iksu)"}
+{"id": "r1:7490eca0a-74934e9b4", "verdict": "ok", "en": ["The sea demanded nothing, the sea gave!", "The sea required nothing, the sea gave!"]}
+{"id": "8s:7b5bc62", "verdict": "ok", "en": ["The company has department stores all over the world.", "The company has department stores in the whole world."]}
+{"id": "ct:f0185cd2-f014667c", "verdict": "ok", "en": ["The ferry left, and there we stood.", "The ferry went, and there we stood."]}
+{"id": "ct:9dfd1d6d-9d95c284", "verdict": "ok", "en": ["There were almost no pictures, only questions and fantasies.", "There were almost no pictures, just questions and fantasies."]}
+{"id": "r1:22cb2a84d-22cc9c642", "verdict": "ok", "en": ["Her voice sounded soft, almost sleepy.", "Her voice sounded soft, almost drowsy."]}
+{"id": "r1:c4db4e64a-c4d686705", "verdict": "ok", "en": ["The park was very dark because it faced north.", "The park was very dark, for it faced north."]}
+{"id": "8s:3e5722a", "verdict": "ok", "en": ["The Russians could have scored more goals.", "The Russians could have made more goals."]}
+{"id": "lb:32bd20f9e-32c77e558", "verdict": "reject", "reason": "error in the Swedish: 'i skola' for 'i skolan'"}
+{"id": "lb:32b7680ea-328359c7d", "verdict": "ok", "en": ["The ferry sank on the night before Friday.", "The ferry sank during the night before Friday."]}
+{"id": "r1:4fe18ce7c-4fe7e46e5", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:bb93d19e1-bb924089b", "verdict": "reject", "reason": "needs context: war narrative"}
+{"id": "lb:8a2a1a616-8a34cfbe9", "verdict": "ok", "en": ["People must feel safe when they deal with money.", "People have to feel safe when they deal with money.", "People must feel secure when they deal with money."]}
+{"id": "8s:f033f96", "verdict": "reject", "reason": "spelling: 'Två hundra' for 'tvåhundra'"}
+{"id": "8s:3e66610", "verdict": "reject", "reason": "unsuitable: political statement"}
+{"id": "r1:5e30f72f2-5e378462f", "verdict": "reject", "reason": "needs context: unknown name, dropped auxiliary"}
+{"id": "r1:acbf0d7f2-acb3d3dc6", "verdict": "ok", "en": ["He smiled tentatively at her.", "He gave her a tentative smile."]}
+{"id": "lb:8ac1bc2c8-8a6344ab4", "verdict": "ok", "en": ["We want people to feel safe in Sweden.", "We want people to feel secure in Sweden."]}
+{"id": "r1:bb9fc937b-bb9bbf145", "verdict": "ok", "en": ["For the moment he felt safe up here in the mountains.", "He felt safe for the moment up here in the mountains."]}
+{"id": "lb:3215ea732-32e65e88c", "verdict": "reject", "reason": "specific news event; 'fler' needs context"}
+{"id": "8s:f943cb0", "verdict": "reject", "reason": "needs context: which bank and which country"}
+{"id": "ct:f0b654b5-f061967e", "verdict": "ok", "en": ["The pilot turned pale.", "The pilot went pale.", "The pilot became pale."]}
+{"id": "8s:0649b10", "verdict": "ok", "en": ["People of all ages may buy them.", "People of all ages are allowed to buy them.", "Persons of all ages may buy them."]}
+{"id": "r1:5d9b27cc2-5d9eb5222", "verdict": "ok", "en": ["It is the child's age that counts."]}
+{"id": "r1:5e399c41f-5e3ac96cc", "verdict": "reject", "reason": "needs context: unclear 'drog till'"}
+{"id": "lb:15134059-152c31bc", "verdict": "ok", "en": ["The two pilots lit up.", "Both pilots brightened.", "The two pilots brightened up."]}
+{"id": "8s:16c7fc4", "verdict": "reject", "reason": "error in the Swedish: 'när' for 'nära'"}
+{"id": "r1:7dcf6ad11-7dc474f11", "verdict": "ok", "en": ["He went up to the pilot again.", "He walked up to the pilot again."]}
+{"id": "r1:839d64b42-8393947e5", "verdict": "ok", "en": ["She swore on her mother's head.", "She swore by her mother's head."]}
+{"id": "8s:3eb683d", "verdict": "ok", "en": ["Many thousands of people live in Sweden illegally.", "Many thousand people live in Sweden illegally."]}
+{"id": "8s:3ec5d3f", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "r1:ae87c3506-ae8b09831", "verdict": "ok", "en": ["Of course they could feel safe.", "Naturally they could feel safe.", "Of course they could feel secure."]}
+{"id": "8s:47560b6", "verdict": "ok", "en": ["Last Thursday people in Greece went on strike again.", "On Thursday people in Greece went on strike again.", "Last Thursday people in Greece were on strike again."]}

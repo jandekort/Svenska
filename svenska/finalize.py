@@ -70,7 +70,7 @@ def grammar_notes(units, errors):
             if not t.get("head") or any(len(r) != len(t["head"]) for r in t.get("rows", [])):
                 errors.append(f"grammar.toml: [unit.{name}] has a table row that is not as long as its head")
         out[int(name)] = dict(note=g.get("note", ""), tables=[dict(head=t.get("head", []), rows=t.get("rows", [])) for t in tables],
-                              words=g.get("words", []))
+                              words=g.get("words", []), examples=g.get("examples", []))
     return out
 
 
@@ -175,8 +175,16 @@ def run():
         themed = sum(1 for x in final if by_id[x["id"]].get("theme"))
         note = notes.get(n)
         if note:
-            note = dict(note=note["note"], tables=note["tables"],
-                        examples=examples(u["opens"] + u.get("practise", []) + note["words"], final, by_id))
+            # Examples named in grammar.toml come first; they must be accepted candidates of
+            # this unit. Any that are missing are replaced by automatic ones.
+            ok = {c["id"]: c for c in accepted}
+            named = [dict(sv=ok[i]["sv"], en=verdicts[i]["en"][0]) for i in note["examples"] if i in ok]
+            gone = [i for i in note["examples"] if i not in ok]
+            if gone:
+                warnings.append(f"grammar.toml: [unit.{n}] names {len(gone)} example(s) that are not accepted sentences of the unit: " + ", ".join(gone))
+            auto = examples(u["opens"] + u.get("practise", []) + note["words"], final, by_id)
+            auto = [e for e in auto if e["sv"] not in {x["sv"] for x in named}]
+            note = dict(note=note["note"], tables=note["tables"], examples=(named + auto)[:3])
         course.append(dict(unit=n, chapter=u["chapter"], title=u["title"], focus=u["focus"], opens=u["opens"], grammar=note,
                            words=[dict(key=w["key"], level=w["level"], theme=w["theme"], forms=forms.get(w["key"], [])[:3])
                                   for w in u["words"]],

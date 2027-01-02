@@ -421,3 +421,16 @@
 {"id": "r1:6945d3fb3-694018843", "verdict": "reject", "reason": "needs context: unclear what 'everything else' refers to"}
 {"id": "lb:2aa9a6ae-2a0c9ce7", "verdict": "reject", "reason": "confusing name: 'Hoppsan' reads as the interjection"}
 {"id": "8s:c4759e2", "verdict": "ok", "en": ["The damage in the forests has become great.", "The damage in the forests has become extensive.", "The damage in the forests has become large."]}
+{"id": "lb:32164e5c3-329741f7e", "verdict": "ok", "en": ["The countries in the European Union, the EU, cooperate on many things.", "The countries of the European Union, the EU, work together on many things."]}
+{"id": "8s:4772ca4", "verdict": "reject", "reason": "needs context: specific news event (robbery), unclear 'another car'"}
+{"id": "lb:3272e887d-327d4c11d", "verdict": "ok", "en": ["At the end of the week the result of the tests comes.", "The result of the tests comes at the end of the week.", "The result of the tests is coming at the end of the week."]}
+{"id": "8s:850e7ed", "verdict": "reject", "reason": "needs context: unclear which insects"}
+{"id": "r1:61f8213eb-61f39bc0e", "verdict": "ok", "en": ["In December every year they then went to the pub together.", "Every year in December they then went to the pub together."]}
+{"id": "r1:dd0789891-dd06b855f", "verdict": "reject", "reason": "needs context: unclear 'there'"}
+{"id": "8s:0ab809d", "verdict": "reject", "reason": "specific news event (vaccination round)"}
+{"id": "8s:3e92150", "verdict": "reject", "reason": "needs context: specific news event, unclear cars and tests; omitted auxiliary"}
+{"id": "8s:3ec0b11", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "8s:7b1d10a", "verdict": "reject", "reason": "needs context: unclear 'he', specific news person"}
+{"id": "r1:00eaff94-00eb529a", "verdict": "ok", "en": ["Those young people are the way they are.", "Those young people are as they are."]}
+{"id": "r1:c4d371648-c4d2f9fed", "verdict": "reject", "reason": "needs context: unclear 'it'"}
+{"id": "r1:d0267ecf-d021024a", "verdict": "reject", "reason": "colloquial spelling (dej), fragment, violent"}

@@ -8,8 +8,8 @@
 {"id": "ct:a45c2fb-a4e9c6e", "unit": 6, "sv": "Gör någon glad i dag!", "source": "COCTAILL", "nw": 5, "targets": ["dag/nn", "glad/av"], "keys": ["dag/nn", "glad/av", "göra/vb", "i/x", "någon/x"], "grammar": ["idiom"], "theme": true}
 {"id": "ct:1a4db434-1a401361", "unit": 6, "sv": "Vad talar de för språk?", "source": "COCTAILL", "nw": 5, "targets": ["tala/vb"], "keys": ["de/x", "för/x", "språk/nn", "tala/vb", "vad/x"], "grammar": ["idiom", "pron3", "question"], "theme": true}
 {"id": "lb:b17c47508-b12206097", "unit": 6, "sv": "Du är ju aldrig hemma nu för tiden.", "source": "LäSBarT", "nw": 8, "targets": ["aldrig/x", "def", "tid/nn"], "keys": ["aldrig/x", "du/x", "för/x", "hemma/x", "ju/x", "nu/x", "tid/nn", "vara/vb"], "grammar": ["def", "idiom"], "theme": true}
-{"id": "lb:102e46b4-106504c9", "unit": 6, "sv": "Ingen jag känner.", "source": "LäSBarT", "nw": 3, "targets": ["känna/vb"], "keys": ["ingen/x", "jag/x", "känna/vb"], "grammar": [], "theme": false}
 {"id": "lb:10e4828b-10c44bbb", "unit": 6, "sv": "Det är morgon.", "source": "LäSBarT", "nw": 3, "targets": ["morgon/nn"], "keys": ["den/x", "morgon/nn", "vara/vb"], "grammar": ["pron3"], "theme": true}
+{"id": "lb:102e46b4-106504c9", "unit": 6, "sv": "Ingen jag känner.", "source": "LäSBarT", "nw": 3, "targets": ["känna/vb"], "keys": ["ingen/x", "jag/x", "känna/vb"], "grammar": [], "theme": false}
 {"id": "lb:1038ddd4-1000cdf1", "unit": 6, "sv": "Vi följer efter.", "source": "LäSBarT", "nw": 3, "targets": ["efter/x"], "keys": ["efter/x", "följa/vb", "vi/x"], "grammar": [], "theme": false}
 {"id": "lb:10b12213-10ba579a", "unit": 6, "sv": "Maria låter ledsen.", "source": "LäSBarT", "nw": 3, "targets": ["ledsen/av"], "keys": ["ledsen/av", "låta/vb"], "grammar": [], "theme": false}
 {"id": "lb:15fc3bab-15370d22", "unit": 6, "sv": "Jag är ensam.", "source": "LäSBarT", "nw": 3, "targets": ["ensam/av"], "keys": ["ensam/av", "jag/x", "vara/vb"], "grammar": [], "theme": false}

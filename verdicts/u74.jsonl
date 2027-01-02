@@ -437,3 +437,8 @@
 {"id": "8s:03bbfa2", "verdict": "ok", "en": ["She is a guest on the second programme.", "She is a guest on the other programme.", "She is a guest on the second program."]}
 {"id": "ct:fab2dd73-fa84a493", "verdict": "ok", "en": ["Fabian plays in the sand.", "Fabian is playing in the sand."]}
 {"id": "r1:acb686ea0-acb8e91d3", "verdict": "ok", "en": ["Now his head was pounding!", "Now his head was throbbing!", "Now his head pounded!"]}
+{"id": "ct:2c8c2755-2c24e61b", "verdict": "reject", "reason": "exercise material: question about a text the learner cannot see"}
+{"id": "ct:1aa503d0-1a136415", "verdict": "reject", "reason": "exercise material: needs its context"}
+{"id": "ct:f0157663-f0be8db9", "verdict": "reject", "reason": "exercise material: instruction to the learner"}
+{"id": "8s:a4edbab", "verdict": "ok", "en": ["The problems in the country after the storm are enormous.", "The problems in the country after the storm are huge."]}
+{"id": "ct:f0896718-f05cc9d5", "verdict": "reject", "reason": "exercise material: instruction to the learner"}

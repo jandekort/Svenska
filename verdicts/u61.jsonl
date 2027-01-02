@@ -425,3 +425,28 @@
 {"id": "lb:8adb395fa-8a0122ad6", "verdict": "ok", "en": ["The animals drank the water in the same river."]}
 {"id": "8s:06bbe91", "verdict": "reject", "reason": "needs context: unclear 'it'"}
 {"id": "8s:7e652ed", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "8s:03259c6", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:1087e6ca-10bd0427", "verdict": "ok", "en": ["The sun is shining and it is windy.", "The sun is shining and the wind is blowing.", "The sun shines and it is windy."]}
+{"id": "lb:b157dcf4b-b1ecda4f1", "verdict": "reject", "reason": "needs context: fragment answering an unseen question"}
+{"id": "lb:10ef53c1-10fd5c52", "verdict": "reject", "reason": "needs context: infinitive fragment"}
+{"id": "lb:2adcd943-2a009d92", "verdict": "reject", "reason": "needs context: unclear \"den\""}
+{"id": "lb:b1e27374d-b1896e748", "verdict": "reject", "reason": "not to imitate: colloquial exclamation"}
+{"id": "lb:b1efcace0-b10b02882", "verdict": "reject", "reason": "not to imitate: colloquial spelling dom"}
+{"id": "r1:706a0a1c2-706dde837", "verdict": "reject", "reason": "not to imitate: dated \"litet\""}
+{"id": "lb:103ab9f5-10165b3d", "verdict": "ok", "en": ["We have ended up in the middle of a storm.", "We have landed in the middle of a storm."]}
+{"id": "lb:107e878f-10516e27", "verdict": "ok", "en": ["The sun was shining and the wind was a little cool.", "The sun shone and the wind was a little cool.", "The sun was shining and the wind was a bit cool."]}
+{"id": "r1:7e4078a9a-7e4b84184", "verdict": "ok", "en": ["Now warmth is not enough.", "Now heat is not enough.", "Warmth is not enough now."]}
+{"id": "r1:8da3de13d-8da62a401", "verdict": "reject", "reason": "needs context: unclear \"det\""}
+{"id": "r1:8e8f228b9-8e84b7a48", "verdict": "ok", "en": ["Do not work too hard in the heat."]}
+{"id": "lb:10d8b257-10e1163c", "verdict": "ok", "en": ["Pablo flew up into the air.", "Pablo flew up in the air."]}
+{"id": "r1:a594a7936-a59b47193", "verdict": "reject", "reason": "needs context: unclear meaning"}
+{"id": "lb:151055df-15ad4564", "verdict": "reject", "reason": "needs context: unclear what starts"}
+{"id": "8s:13a74be", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:15b59154-150ca8c3", "verdict": "reject", "reason": "needs context: unclear situation"}
+{"id": "r1:bb949d344-bb92da860", "verdict": "ok", "en": ["Malie stared out into the air again.", "Malie stared into space again."]}
+{"id": "lb:2a185055-2a7603af", "verdict": "ok", "en": ["Here in the park there are trees everywhere."]}
+{"id": "r1:cb49c0387-cb4f4bc90", "verdict": "reject", "reason": "needs context: unclear \"de\""}
+{"id": "r1:d0223c89-d0200c31", "verdict": "ok", "en": ["Slowly Mom walks up to the tree.", "Mom slowly walks up to the tree.", "Slowly Mom goes up to the tree.", "Slowly Mum walks up to the tree."]}
+{"id": "lb:2a620043-2a3f589b", "verdict": "ok", "en": ["In the park we can hear the birds sing.", "In the park we can hear the birds singing."]}
+{"id": "ct:4ccd4f77-4ce0aa73", "verdict": "ok", "en": ["Karin slowly blows out smoke.", "Karin is slowly blowing out smoke."]}
+{"id": "r1:d27cbacca-d27516250", "verdict": "ok", "en": ["We are not going up to the attic.", "We do not go up to the attic."]}

@@ -1,7 +1,8 @@
 {"id": "r1:3757b216d-3750a9895", "unit": 29, "sv": "Hans hår var alldeles gult.", "en": ["His hair was completely yellow.", "His hair was quite yellow."], "source": "Bonnier novels", "targets": ["gul/av"]}
 {"id": "ct:d026e19-d0fef38", "unit": 29, "sv": "Jag ska jobba hela augusti.", "en": ["I am going to work all of August.", "I will work all of August.", "I am going to work the whole of August."], "source": "COCTAILL", "targets": ["augusti/nn"]}
+{"id": "ct:f04993f5-f0f4883d", "unit": 29, "sv": "Imorgon är vi lediga.", "en": ["Tomorrow we are free.", "We are free tomorrow.", "Tomorrow we are off."], "source": "COCTAILL", "targets": ["imorgon/x"]}
 {"id": "ct:a236889-a293d32", "unit": 29, "sv": "Han är så stolt.", "en": ["He is so proud."], "source": "COCTAILL", "targets": ["stolt/av"]}
-{"id": "lb:2aefbc02-2a83d559", "unit": 29, "sv": "Äntligen är filmen slut.", "en": ["Finally the film is over.", "The film is finally over.", "Finally the movie is over."], "source": "LäSBarT", "targets": ["slut/x"]}
+{"id": "ct:fa406f81-fad77210", "unit": 29, "sv": "Filmen är slut.", "en": ["The film is over.", "The movie is over.", "The film has ended."], "source": "COCTAILL", "targets": ["slut/x"]}
 {"id": "r1:139009815-139408129", "unit": 29, "sv": "Han började samla ihop sina papper.", "en": ["He began to gather up his papers.", "He started to gather up his papers.", "He began to collect his papers."], "source": "Bonnier novels", "targets": ["samla/vb"]}
 {"id": "ct:2c7a1333-2c383ad0", "unit": 29, "sv": "Vi sitter ute tills solen går ner.", "en": ["We sit outside until the sun goes down.", "We are sitting outside until the sun goes down.", "We sit outside until the sun sets."], "source": "COCTAILL", "targets": ["tills/x"]}
 {"id": "lb:1522044f-158d5c96", "unit": 29, "sv": "Det är snart sommarlov.", "en": ["It is soon the summer holidays.", "The summer holidays are soon.", "It will soon be the summer holidays."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
@@ -17,12 +18,11 @@
 {"id": "lb:b1710d691-b108ed3df", "unit": 29, "sv": "Hur är läget?", "en": ["How are things?", "How is it going?", "How are you?"], "source": "LäSBarT", "targets": ["läge/nn"]}
 {"id": "ct:299c91e-2938115", "unit": 29, "sv": "Det är en katastrof.", "en": ["It is a disaster.", "It is a catastrophe.", "That is a disaster."], "source": "COCTAILL", "targets": ["katastrof/nn"]}
 {"id": "8s:13d77b0", "unit": 29, "sv": "Förra året blev Sverige femma.", "en": ["Last year Sweden came fifth.", "Last year Sweden finished fifth.", "Sweden came fifth last year."], "source": "8 Sidor", "targets": ["femma/nn"]}
-{"id": "ct:a482af3-a4e4c96", "unit": 29, "sv": "Boken var mycket, mycket intressant.", "en": ["The book was very, very interesting."], "source": "COCTAILL", "targets": ["intressant/av"]}
+{"id": "lb:2ae80d7f-2aa02aca", "unit": 29, "sv": "Han läser i en bok och märker inte Inez.", "en": ["He is reading a book and does not notice Inez.", "He reads a book and does not notice Inez."], "source": "LäSBarT", "targets": ["märka/vb"]}
 {"id": "ct:a2ecdc9-a246dfb", "unit": 29, "sv": "Det kan vara gult.", "en": ["It can be yellow.", "It may be yellow."], "source": "COCTAILL", "targets": ["gul/av"]}
 {"id": "r1:ab89bb12-ab83c0ea", "unit": 29, "sv": "Det var i augusti.", "en": ["It was in August."], "source": "Bonnier novels", "targets": ["augusti/nn"]}
-{"id": "ct:f04993f5-f0f4883d", "unit": 29, "sv": "Imorgon är vi lediga.", "en": ["Tomorrow we are free.", "We are free tomorrow.", "Tomorrow we are off."], "source": "COCTAILL", "targets": ["imorgon/x"]}
 {"id": "r1:35323f69f-3533bd888", "unit": 29, "sv": "De var bara stolta.", "en": ["They were just proud.", "They were only proud."], "source": "Bonnier novels", "targets": ["stolt/av"]}
-{"id": "ct:fa406f81-fad77210", "unit": 29, "sv": "Filmen är slut.", "en": ["The film is over.", "The movie is over.", "The film has ended."], "source": "COCTAILL", "targets": ["slut/x"]}
+{"id": "lb:2aefbc02-2a83d559", "unit": 29, "sv": "Äntligen är filmen slut.", "en": ["Finally the film is over.", "The film is finally over.", "Finally the movie is over."], "source": "LäSBarT", "targets": ["slut/x"]}
 {"id": "8s:062e733", "unit": 29, "sv": "Han har gjort sånger.", "en": ["He has made songs.", "He has written songs."], "source": "8 Sidor", "targets": ["sång/nn"]}
 {"id": "lb:15f8351f-1587ab50", "unit": 29, "sv": "Nu var sommarlovet här!", "en": ["Now the summer holidays were here!", "Now the summer holiday was here!", "Now the summer break was here!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "ct:f007e40f-f0a3979b", "unit": 29, "sv": "Ska vi gå på bio ikväll?", "en": ["Shall we go to the cinema tonight?", "Should we go to the movies tonight?", "Are we going to the cinema tonight?"], "source": "COCTAILL", "targets": ["ikväll/x"]}
@@ -38,12 +38,13 @@
 {"id": "8s:0a13b8b", "unit": 29, "sv": "Årets regn är en katastrof.", "en": ["This year's rain is a disaster.", "This year's rain is a catastrophe."], "source": "8 Sidor", "targets": ["katastrof/nn"]}
 {"id": "lb:32890c0fc-32dea506a", "unit": 29, "sv": "Han är Israels premiärminister.", "en": ["He is Israel's prime minister.", "He is the prime minister of Israel."], "source": "LäSBarT", "targets": ["premiärminister/nn"]}
 {"id": "ct:f015722a-f0f3739a", "unit": 29, "sv": "Han lyssnar på Beethovens femma.", "en": ["He is listening to Beethoven's Fifth.", "He listens to Beethoven's Fifth."], "source": "COCTAILL", "targets": ["femma/nn"]}
-{"id": "ct:f03bee0f-f0379ef0", "unit": 29, "sv": "Gjorde ni något intressant?", "en": ["Did you do anything interesting?", "Did you do something interesting?"], "source": "COCTAILL", "targets": ["intressant/av"]}
+{"id": "r1:749646df5-749f6f923", "unit": 29, "sv": "Hon märker honom inte.", "en": ["She does not notice him."], "source": "Bonnier novels", "targets": ["märka/vb"]}
 {"id": "8s:130f74a", "unit": 29, "sv": "Den är gul som solen.", "en": ["It is yellow like the sun.", "It is as yellow as the sun."], "source": "8 Sidor", "targets": ["gul/av"]}
 {"id": "8s:0616c02", "unit": 29, "sv": "Rättegången börjar i augusti.", "en": ["The trial starts in August.", "The trial begins in August."], "source": "8 Sidor", "targets": ["augusti/nn"]}
 {"id": "ct:f0b93a74-f0c037bc", "unit": 29, "sv": "Vad gör du imorgon?", "en": ["What are you doing tomorrow?", "What will you do tomorrow?"], "source": "COCTAILL", "targets": ["imorgon/x"]}
-{"id": "lb:10a2e387-108b7670", "unit": 29, "sv": "Lisa är så stolt.", "en": ["Lisa is so proud."], "source": "LäSBarT", "targets": ["stolt/av"]}
+{"id": "ct:f0c3df3b-f08e9e7d", "unit": 29, "sv": "Jag är både lycklig och stolt!", "en": ["I am both happy and proud!"], "source": "COCTAILL", "targets": ["stolt/av"]}
 {"id": "lb:10ff0a75-10ed7353", "unit": 29, "sv": "Matchen var slut.", "en": ["The match was over.", "The game was over."], "source": "LäSBarT", "targets": ["slut/x"]}
+{"id": "r1:077fcb894-0776c2374", "unit": 29, "sv": "Jag var i Tyskland ganska nyligen.", "en": ["I was in Germany quite recently.", "I was in Germany fairly recently."], "source": "Bonnier novels", "targets": ["nyligen/x"]}
 {"id": "r1:d2740a9d0-d2734d763", "unit": 29, "sv": "Sången är slut.", "en": ["The song is over.", "The song has ended."], "source": "Bonnier novels", "targets": ["slut/x", "sång/nn"]}
 {"id": "lb:1036a052-10efb793", "unit": 29, "sv": "Det är bara en timme kvar tills festen börjar!", "en": ["There is only one hour left until the party starts!", "There is only an hour left until the party begins!"], "source": "LäSBarT", "targets": ["tills/x"]}
 {"id": "8s:03544ed", "unit": 29, "sv": "Nu är sommarlovet slut.", "en": ["Now the summer holidays are over.", "Now the summer holiday is over.", "Now the summer break is over."], "source": "8 Sidor", "targets": ["sommarlov/nn"]}
@@ -60,8 +61,7 @@
 {"id": "ct:2c956629-2cfe17c7", "unit": 29, "sv": "Det blir en stor katastrof.", "en": ["It will be a great disaster.", "It will be a big disaster.", "It will be a great catastrophe."], "source": "COCTAILL", "targets": ["katastrof/nn"]}
 {"id": "8s:06639e7", "unit": 29, "sv": "På onsdagen förlorade de.", "en": ["On Wednesday they lost.", "They lost on Wednesday."], "source": "8 Sidor", "targets": ["förlora/vb"]}
 {"id": "8s:4ca9a05", "unit": 29, "sv": "I förra veckan slutade Italiens premiärminister.", "en": ["Last week Italy's prime minister resigned.", "Last week Italy's prime minister quit.", "Italy's prime minister resigned last week."], "source": "8 Sidor", "targets": ["premiärminister/nn"]}
-{"id": "ct:1a811cd4-1aca0b8d", "unit": 29, "sv": "Hans jobb är mycket intressant.", "en": ["His job is very interesting."], "source": "COCTAILL", "targets": ["intressant/av"]}
-{"id": "r1:077fcb894-0776c2374", "unit": 29, "sv": "Jag var i Tyskland ganska nyligen.", "en": ["I was in Germany quite recently.", "I was in Germany fairly recently."], "source": "Bonnier novels", "targets": ["nyligen/x"]}
+{"id": "lb:2a4b0ff5-2a3348a0", "unit": 29, "sv": "Danne märker det förstås.", "en": ["Danne notices it, of course.", "Of course Danne notices it."], "source": "LäSBarT", "targets": ["märka/vb"]}
 {"id": "r1:dd0cf8732-dd0f4e04b", "unit": 29, "sv": "Jag samlar mig.", "en": ["I compose myself.", "I collect myself.", "I am composing myself."], "source": "Bonnier novels", "targets": ["samla/vb"]}
 {"id": "r1:6e5ace9f7-6e56145f4", "unit": 29, "sv": "Denna sång fick henne alltid att gråta.", "en": ["This song always made her cry."], "source": "Bonnier novels", "targets": ["sång/nn"]}
 {"id": "lb:10262668-10002592", "unit": 29, "sv": "Det är sommarlov.", "en": ["It is the summer holidays.", "It is the summer holiday.", "It is summer break."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
@@ -89,8 +89,8 @@
 {"id": "8s:f92ed1a", "unit": 29, "sv": "Läget är mycket allvarligt.", "en": ["The situation is very serious."], "source": "8 Sidor", "targets": ["läge/nn"]}
 {"id": "r1:6729e855d-6728a3442", "unit": 29, "sv": "Vi har ingen tid att förlora.", "en": ["We have no time to lose."], "source": "Bonnier novels", "targets": ["förlora/vb"]}
 {"id": "8s:888904a", "unit": 29, "sv": "Hon var premiärminister i elva år.", "en": ["She was prime minister for eleven years."], "source": "8 Sidor", "targets": ["premiärminister/nn"]}
-{"id": "lb:2a39cd94-2acf4ab0", "unit": 29, "sv": "Nu börjar sommarlovet!", "en": ["Now the summer holidays begin!", "Now the summer holidays start!", "Now the summer holiday begins!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "ct:2ce16674-2c69e291", "unit": 29, "sv": "Agneta cyklar varje dag, även om det regnar.", "en": ["Agneta cycles every day, even if it rains.", "Agneta cycles every day, even if it is raining.", "Agneta bikes every day, even if it rains."], "source": "COCTAILL", "targets": ["regna/vb"]}
+{"id": "lb:2a39cd94-2acf4ab0", "unit": 29, "sv": "Nu börjar sommarlovet!", "en": ["Now the summer holidays begin!", "Now the summer holidays start!", "Now the summer holiday begins!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "lb:2a76e8e9-2a99c713", "unit": 29, "sv": "Nu är det äntligen sommarlov!", "en": ["Now it is finally the summer holidays!", "Now it is finally the summer holiday!", "Now it is finally summer break!"], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "lb:15defbc1-15824d4d", "unit": 29, "sv": "Vi har hela sommarlovet på oss.", "en": ["We have the whole summer holiday.", "We have the whole summer vacation.", "We have the entire summer holiday to do it."], "source": "LäSBarT", "targets": ["sommarlov/nn"]}
 {"id": "8s:7b620ab", "unit": 29, "sv": "Nu är det sommarlov.", "en": ["Now it is the summer holidays.", "Now it is the summer holiday.", "Now it is summer break."], "source": "8 Sidor", "targets": ["sommarlov/nn"]}

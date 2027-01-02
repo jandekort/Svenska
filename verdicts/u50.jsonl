@@ -487,3 +487,72 @@
 {"id": "8s:1326104", "verdict": "ok", "en": ["Before they started training, they had not skied.", "Before they began to train, they had not skied.", "Before they started to train, they had not gone skiing."]}
 {"id": "8s:7bd8787", "verdict": "ok", "en": ["Do you like to paint or create other art?", "Do you like painting or creating other art?"]}
 {"id": "8s:dbe0149", "verdict": "ok", "en": ["Morricone came from Italy and created music for films.", "Morricone came from Italy and created music for movies."]}
+{"id": "r1:4b7e036a2-4b7f79f27", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "lb:32e395911-329d6967d", "verdict": "ok", "en": ["The Swedish women were superior in the match against Iceland.", "The Swedish women were superior in the game against Iceland."]}
+{"id": "r1:8d9b180a1-8d9476926", "verdict": "reject", "reason": "colloquial spelling: sommarn"}
+{"id": "8s:47ac255", "verdict": "ok", "en": ["It is the toughest match so far.", "It is the toughest game so far."]}
+{"id": "r1:fbc400758-fbc674923", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "r1:acbdb0066-acb1f0383", "verdict": "ok", "en": ["Where was he when you took the picture?", "Where was he when you took the photo?"]}
+{"id": "r1:4b70174e1-4b70976b4", "verdict": "ok", "en": ["The night would be wet, the morning grey.", "The night would become wet, the morning grey.", "The night would be wet, the morning gray."]}
+{"id": "8s:964c26d", "verdict": "reject", "reason": "specific person and news context"}
+{"id": "lb:32546ddd1-3233809b1", "verdict": "ok", "en": ["Now he has escaped from the prison.", "Now he has escaped from prison."]}
+{"id": "lb:32c718974-329278593", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "ct:a2d1c2d-a22a7e4", "verdict": "ok", "en": ["Emil wants a big motorcycle.", "Emil wants to have a big motorcycle.", "Emil wants a large motorcycle."]}
+{"id": "r1:672494acd-672abe371", "verdict": "ok", "en": ["He should have let the alarm go off.", "He would have let the alarm go off."]}
+{"id": "8s:47d906d", "verdict": "ok", "en": ["The Swedes won the first match, against Norway, convincingly.", "The Swedes won the first game, against Norway, convincingly.", "The Swedes won the first match, against Norway, easily."]}
+{"id": "8s:9641484", "verdict": "ok", "en": ["The photo will also become a poster.", "The photo is also going to become a poster.", "The photo will also be a poster."]}
+{"id": "8s:7b9531f", "verdict": "reject", "reason": "not to imitate: kommer without att"}
+{"id": "r1:7077dec2b-707071063", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:0ae7f6e", "verdict": "ok", "en": ["The staff did not notice that he escaped.", "The staff did not notice that he ran away."]}
+{"id": "lb:329efd983-327951b77", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:0f91c7b3a-0f98db2c6", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:85a83a0", "verdict": "ok", "en": ["The team has won all matches so far.", "The team has won all the matches so far.", "The team has won all games so far."]}
+{"id": "8s:0ac3fc8", "verdict": "ok", "en": ["Jessica Hallbäck has made a book with posters.", "Jessica Hallbäck has made a book of posters."]}
+{"id": "8s:dbb0cb3", "verdict": "ok", "en": ["WWF has put up a camera in the mountains in Jämtland.", "WWF has set up a camera in the mountains in Jämtland."]}
+{"id": "8s:477c04b", "verdict": "ok", "en": ["The ban has existed for several years.", "The ban has been in place for several years."]}
+{"id": "r1:0778184f1-077a2b45a", "verdict": "reject", "reason": "odd punctuation: statement with question mark, needs context"}
+{"id": "r1:01dadf301-01d1b67e4", "verdict": "ok", "en": ["There was no possibility of forgetting.", "There was no possibility to forget.", "There was no way to forget."]}
+{"id": "r1:cb4b43ea5-cb4d07e9d", "verdict": "ok", "en": ["This time there was nothing superior in his smile."]}
+{"id": "r1:6940f3b5a-694d691b1", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:96efd71", "verdict": "ok", "en": ["Sweden has played five matches so far.", "Sweden has played five games so far."]}
+{"id": "8s:c4b3e76", "verdict": "ok", "en": ["They want to make similar posters with their own history.", "They want to make the same kind of posters with their own history.", "They want to make similar posters with their own story."]}
+{"id": "r1:353a32657-35371c01c", "verdict": "ok", "en": ["Down there the people of Europe slept on.", "Down there the people of Europe kept sleeping."]}
+{"id": "r1:672782448-672907f7f", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "lb:329f49373-323066602", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "r1:ed690bda2-ed6c0531c", "verdict": "ok", "en": ["When he left there, he carried his camera with him.", "When he went away from there, he carried his camera with him."]}
+{"id": "ct:a25b8a2-a2985b4", "verdict": "ok", "en": ["Does Emil have a motorcycle?"]}
+{"id": "8s:8842324", "verdict": "ok", "en": ["They were completely superior in all matches.", "They were completely superior in all the matches.", "They were completely superior in all games."]}
+{"id": "8s:f91d96a", "verdict": "ok", "en": ["Sweden has played one match so far.", "Sweden has played one game so far."]}
+{"id": "r1:acbbfc7ed-acb34dabc", "verdict": "ok", "en": ["She forgot where she was."]}
+{"id": "8s:0687d2f", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:ccef413", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:c4d8936a0-c4d8369f9", "verdict": "reject", "reason": "needs context: unclear den"}
+{"id": "lb:10fef031-1013260e", "verdict": "ok", "en": ["Luckily, Nick got there first.", "Fortunately, Nick got there first."]}
+{"id": "r1:51937503-519503ba", "verdict": "ok", "en": ["He had died the night before.", "He had died during the night before."]}
+{"id": "lb:10ec9d9e-10cce24b", "verdict": "ok", "en": ["Erik did not have to answer, because Jalle got there first.", "Erik did not have to answer, because Jalle got in first."]}
+{"id": "r1:ac585734-ac5f6b44", "verdict": "ok", "en": ["Before Tanja had time to answer, he left.", "Before Tanja had time to answer, he went away from there.", "Before Tanja could answer, he left."]}
+{"id": "r1:4b2a53793-4b2b8dd21", "verdict": "reject", "reason": "needs context"}
+{"id": "r1:67276ea00-67203de6a", "verdict": "reject", "reason": "unsuitable: violent"}
+{"id": "8s:3ee9587", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "8s:c4afcb9", "verdict": "reject", "reason": "unsuitable: violent news event"}
+{"id": "r1:ed63f673e-ed662163a", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:13c1fc1", "verdict": "ok", "en": ["The government did not want to tell about the trip beforehand.", "The government did not want to talk about the trip beforehand.", "The government did not want to tell about the trip in advance."]}
+{"id": "8s:f987ae3", "verdict": "ok", "en": ["Malmö has played two matches so far.", "Malmö has played two games so far."]}
+{"id": "8s:1607587", "verdict": "ok", "en": ["Malmö has only won one match so far.", "Malmö has only won one game so far."]}
+{"id": "r1:4b296c514-4b26d1028", "verdict": "ok", "en": ["So far he had never let her read his poems.", "Until now he had never let her read his poems."]}
+{"id": "8s:46703a1", "verdict": "ok", "en": ["Leksand has lost almost all matches so far.", "Leksand has lost almost all the matches so far.", "Leksand has lost almost all games so far."]}
+{"id": "r1:289a51c2e-289ef8be3", "verdict": "ok", "en": ["What happiness had she had so far in her life?", "What kind of happiness had she had so far in her life?"]}
+{"id": "8s:4cc4c70", "verdict": "ok", "en": ["The team has only won two matches so far.", "The team has only won two games so far."]}
+{"id": "8s:85eb99f", "verdict": "ok", "en": ["France has only lost one match so far.", "France has only lost one game so far."]}
+{"id": "8s:db48409", "verdict": "ok", "en": ["They have won all three matches so far.", "They have won all three games so far."]}
+{"id": "8s:f06056b", "verdict": "ok", "en": ["The match was the best so far in the World Cup.", "The match was the best so far in the World Championship.", "The game was the best so far in the World Cup."]}
+{"id": "8s:72e0ea2", "verdict": "ok", "en": ["In February he played his best match so far.", "In February he had his best match so far.", "In February he played his best game so far."]}
+{"id": "8s:7e99f92", "verdict": "ok", "en": ["They have won almost all their matches so far.", "They have won almost all of their matches so far.", "They have won almost all their games so far."]}
+{"id": "8s:85e2ae4", "verdict": "ok", "en": ["The Swedish team has won all matches so far.", "The Swedish team has won all the matches so far.", "The Swedish team has won all games so far."]}
+{"id": "8s:0622616", "verdict": "reject", "reason": "needs context: news statistics"}
+{"id": "8s:0ae923d", "verdict": "ok", "en": ["Färjestad and Luleå have won three matches each so far.", "Färjestad and Luleå have each won three matches so far.", "Färjestad and Luleå have won three games each so far."]}
+{"id": "8s:8849092", "verdict": "ok", "en": ["It will be clearly the most difficult match so far for the Swedish women.", "It will be clearly the hardest match so far for the Swedish women.", "It will be by far the most difficult match so far for the Swedish women."]}
+{"id": "8s:be7b2d3", "verdict": "ok", "en": ["It was clearly the best match in the European Championship so far.", "It was clearly the best match in the Euros so far.", "It was by far the best match in the European Championship so far."]}
+{"id": "8s:f9c3d0a", "verdict": "ok", "en": ["Sweden's team has won all matches so far in the World Cup.", "Sweden's team has won all the matches so far in the World Cup.", "Sweden's team has won all matches so far in the World Championship."]}
+{"id": "8s:16526b1", "verdict": "ok", "en": ["This was the team's best match in the Europa League so far.", "This was the team's best game in the Europa League so far."]}
+{"id": "8s:16f26f7", "verdict": "ok", "en": ["The team has won all its matches so far and leads the league.", "The team has won all their matches so far and leads the league.", "The team has won all its matches so far and is leading the league."]}

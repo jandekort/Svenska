@@ -389,3 +389,18 @@
 {"id": "r1:0f93efc04-0f97cc59c", "verdict": "reject", "reason": "colloquial spelling (dar) and needs context"}
 {"id": "r1:d023d9b4-d023bcf2", "verdict": "ok", "en": ["She is disappointed that the story is already over."]}
 {"id": "ct:2cf7d923-2c9019a0", "verdict": "ok", "en": ["No one can decide.", "Nobody can decide.", "No one can make up their mind."]}
+{"id": "lb:b1a58afa5-b1fbf7198", "verdict": "ok", "en": ["I smiled my best-looking smile.", "I smiled my most handsome smile."]}
+{"id": "r1:8e865a716-8e86c7fd1", "verdict": "ok", "en": ["The worry did not go away.", "The anxiety did not go away.", "The worry did not subside."]}
+{"id": "8s:0a363c0", "verdict": "ok", "en": ["She sang the song My way."]}
+{"id": "ct:f0616f51-f03d7ed3", "verdict": "ok", "en": ["Karl understood that the game was over.", "Karl realized that the game was over."]}
+{"id": "lb:322341b55-3233e8fea", "verdict": "reject", "reason": "specific news event, political"}
+{"id": "r1:9a7d46e53-9a795e1e3", "verdict": "ok", "en": ["Birgitta smiled her kindest smile.", "Birgitta smiled her nicest smile."]}
+{"id": "8s:03c71af", "verdict": "ok", "en": ["They have given up hope.", "They have given up the hope."]}
+{"id": "r1:cb412b057-cb46f5e57", "verdict": "ok", "en": ["She smiled a bright smile."]}
+{"id": "lb:32ed8ae39-32270ceaa", "verdict": "reject", "reason": "specific news event (sports result)"}
+{"id": "lb:328df78dd-32b729266", "verdict": "reject", "reason": "needs context: unclear 'där', whose chance"}
+{"id": "lb:15fb008d-1553d6a0", "verdict": "ok", "en": ["He always carried all the books with him.", "He always carried all books with him."]}
+{"id": "ct:f09353df-f0df2ede", "verdict": "ok", "en": ["He understood that the game was over.", "He realized that the game was over."]}
+{"id": "8s:0ac1286", "verdict": "reject", "reason": "specific news event (unnamed contest and winner)"}
+{"id": "r1:a09723f1d-a09fd6ced", "verdict": "ok", "en": ["Marcie laughed so that the tears ran.", "Marcie laughed so hard that the tears ran.", "Marcie laughed so the tears ran."]}
+{"id": "lb:8ad1ba78a-8a832a01f", "verdict": "ok", "en": ["The newspapers wrote about the exhibition.", "The papers wrote about the exhibition."]}

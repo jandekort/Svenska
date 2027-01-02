@@ -449,3 +449,8 @@
 {"id": "8s:033e14a", "verdict": "reject", "reason": "needs context (unclear 'det')"}
 {"id": "8s:0342e4a", "verdict": "ok", "en": ["Sausage with bread exists in many countries.", "Sausage with bread is found in many countries.", "There is sausage with bread in many countries."]}
 {"id": "ct:29ba54c-2901199", "verdict": "ok", "en": ["What is for dinner tonight?", "What are we having for dinner tonight?", "What is for dinner this evening?"]}
+{"id": "r1:8e860b010-8e84086c7", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:7dc808321-7dcdbf275", "verdict": "reject", "reason": "needs context: 'Reser' is an unplaceable name that reads as a verb"}
+{"id": "r1:7e498216e-7e4c2b551", "verdict": "ok", "en": ["Getrud sits down on the chair next to the desk.", "Getrud is sitting down on the chair next to the desk.", "Getrud sits down on the chair beside the desk."]}
+{"id": "lb:32a2f1051-328f670b9", "verdict": "ok", "en": ["The team played its very best match in the tournament.", "The team played their very best match in the tournament.", "The team played its very best game in the tournament."]}
+{"id": "lb:32542971f-321a52d40", "verdict": "ok", "en": ["She already has three gold medals in this year's World Championships.", "She already has three gold medals in this year's World Championship.", "She already has three gold medals at this year's World Championships."]}

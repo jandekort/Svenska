@@ -106,6 +106,8 @@
   :root { --near: #7a5600; --near-bg: #fff1c2; }
   @media (prefers-color-scheme: dark) { :root { --near: #f1cf73; --near-bg: #3b3216; } }
   .fb.near { background: var(--near-bg); color: var(--near); }
+  .say { font-size: 0.78rem; padding: 2px 9px; margin-left: 8px; border-radius: 999px; color: var(--muted); vertical-align: middle; }
+  body:not(.speech) .say, body:not(.voice) .sound, body:not(.cantalk) #soundnote { display: none; }
   .fb mark { background: none; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
   footer a, .credits a { color: var(--accent); }
@@ -123,6 +125,7 @@
       <span class="muted" id="totals"></span>
     </div>
     <p class="muted" id="hint">Swedish for English speakers, in 16 chapters and 80 units. Open a unit to see its words and sentences and to practise.</p>
+    <p class="muted" id="soundnote"><a href="#" id="soundhelp">Sound not working?</a></p>
     <div id="chapters"></div>
   </section>
 
@@ -147,6 +150,7 @@
         </div>
         <div class="row" style="margin-top:10px">
           <label title="When off, a Swedish answer that is right except for å, ä, ö counts as correct and the right spelling is shown."><input type="checkbox" id="strict"> Strict about å, ä, ö</label>
+          <input type="checkbox" id="speak" checked hidden>
         </div>
         <div class="row" style="margin-top:16px"><button class="primary" id="startbtn">Start practice</button>
           <button type="button" id="ugrammar" title="Show the grammar note of this unit" hidden>Grammar</button></div>
@@ -179,7 +183,8 @@
       <div id="fb" class="fb" role="status" hidden></div>
       <div class="foot">
         <span class="row"><button id="flag" title="Mark this sentence as a problem">Flag sentence</button>
-          <button type="button" id="pgrammar" title="Show the grammar note of this unit" hidden>Grammar</button></span>
+          <button type="button" id="pgrammar" title="Show the grammar note of this unit" hidden>Grammar</button>
+          <button type="button" class="sound" id="psound" title="Read the Swedish aloud: after each answer, and with the Listen buttons"></button></span>
         <button class="primary" id="go">Check</button>
       </div>
       <div id="flagbox" hidden>
@@ -238,6 +243,12 @@
     </div>
   </section>
 
+  <dialog id="soundbox" aria-labelledby="soundtitle">
+  <button type="button" class="close" id="soundclose">Close</button>
+  <h2 id="soundtitle">Sound</h2>
+  <p>The Swedish is read aloud by your device's own voice. If it sounds English or stays silent, set the speech language to Swedish (macOS: System Settings &rsaquo; Accessibility &rsaquo; Read &amp; Speak; iPhone: Settings &rsaquo; Accessibility).</p>
+  </dialog>
+
   <dialog id="gram" aria-labelledby="gramtitle">
   <button type="button" class="close" id="gramclose">Close</button>
   <h2 id="gramtitle"></h2>
@@ -282,6 +293,35 @@ let unitNo = 0, asked = 0, slips = 0, shownAt = 0, known = new Set(), firstRight
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function unit(no) { return window.COURSE && window.COURSE.units.find(u => u.unit === no); }
+
+// Sound: the browser reads Swedish aloud with the device's own Swedish voice. Nothing is
+// downloaded or sent. body.cantalk: the browser can speak at all; body.voice: it reports a
+// Swedish voice (then the Sound button shows during practice); body.speech: that, and Sound is on (then the
+// Listen buttons show and the Swedish is read after each answer).
+const synth = window.speechSynthesis;
+function swedishVoice() {
+  const all = synth ? synth.getVoices().filter(v => /^sv\b/i.test(v.lang.replace("_", "-"))) : [];
+  return all.find(v => v.localService) || all[0] || null;
+}
+function soundState() {
+  const voice = !!swedishVoice(), on = $("speak").checked;
+  document.body.classList.toggle("cantalk", !!synth);
+  document.body.classList.toggle("voice", voice);
+  document.body.classList.toggle("speech", voice && on);
+  $("psound").textContent = on ? "Sound on" : "Sound off"; $("psound").setAttribute("aria-pressed", String(on));
+}
+function say(text) {
+  const v = swedishVoice();
+  if (!v || !$("speak").checked) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = 0.9;
+  synth.cancel(); synth.speak(u);
+}
+function sayButton(text) {           // a small "Listen" button for one Swedish sentence
+  const b = el("button", "say", "Listen"); b.type = "button"; b.title = "Listen to the Swedish";
+  b.addEventListener("click", e => { e.stopPropagation(); say(text); });
+  return b;
+}
 
 // Results are remembered in this browser only.
 function results() { try { return JSON.parse(localStorage.getItem("svenska.results") || "{}"); } catch (e) { return {}; } }
@@ -352,7 +392,7 @@ function showGrammar() {
     wrap.appendChild(table); box.appendChild(wrap);
   }
   const ex = $("gramex"); ex.innerHTML = "";
-  for (const e of g.examples) { const p = el("p", "ex", e.sv); p.lang = "sv"; p.appendChild(el("span", "", e.en)); ex.appendChild(p); }
+  for (const e of g.examples) { const p = el("p", "ex", e.sv); p.lang = "sv"; p.appendChild(sayButton(e.sv)); p.appendChild(el("span", "", e.en)); ex.appendChild(p); }
   $("gramexhead").hidden = !g.examples.length;
   $("gram").showModal(); $("gram").scrollTop = 0;
 }
@@ -379,7 +419,10 @@ function showUnit(no) {
   $("usentbox").hidden = !n; $("usentbox").open = false;
   $("usentsum").textContent = `All ${n} sentences`;
   const t = $("usent"); t.innerHTML = "";
-  for (const s of u.sentences) { const tr = el("tr"); tr.appendChild(el("td", "", s.sv)); tr.appendChild(el("td", "", s.en[0])); tr.appendChild(el("td", "src", s.source || "")); t.appendChild(tr); }
+  for (const s of u.sentences) {
+    const tr = el("tr"), sv = el("td", "", s.sv); sv.lang = "sv"; sv.appendChild(sayButton(s.sv));
+    tr.appendChild(sv); tr.appendChild(el("td", "", s.en[0])); tr.appendChild(el("td", "src", s.source || "")); t.appendChild(tr);
+  }
 }
 
 const KINDS = { k5: "Type the Swedish sentence", k4: "Type the missing word", k2: "Build the Swedish sentence",
@@ -410,6 +453,7 @@ function route() {
   const m = /^#(unit|practice)=(\d+)$/.exec(location.hash), u = m && unit(Number(m[2]));
   const view = location.hash === "#credits" ? "credits" : !u ? "outline" : m[1] === "practice" && u.sentences.length ? "practice" : "unitview";
   for (const v of ["outline", "unitview", "practice", "credits"]) $(v).hidden = v !== view;
+  if (synth) synth.cancel();
   if (view === "credits") { window.scrollTo(0, 0); return; }
   if (view === "outline") { showOutline(); const c = $("u" + unitNo); if (c) c.scrollIntoView({ block: "center" }); else window.scrollTo(0, 0); }
   else { window.scrollTo(0, 0); if (view === "unitview") showUnit(u.unit); else startPractice(u.unit); }
@@ -502,6 +546,7 @@ function show() {
   const swedishPrompt = kind === "k1" || kind === "k3" || kind === "k4";
   $("prompt").textContent = kind === "k4" ? current.gap.shown : swedishPrompt ? r.sv : r.en[0];
   $("prompt").lang = swedishPrompt ? "sv" : "en";
+  if (kind === "k1" || kind === "k3") $("prompt").appendChild(sayButton(r.sv));
   $("hintline").hidden = kind !== "k4"; $("hintline").textContent = r.en[0];
   $("tiles").hidden = typed; $("typing").hidden = !typed; $("chars").hidden = kind === "k3";
   $("answer").lang = kind === "k3" ? "en" : "sv";
@@ -557,6 +602,8 @@ function check() {
     line.textContent = r.en.join("  /  ") + "   (" + r.sv + ")";
   }
   fb.appendChild(line);
+  fb.appendChild(sayButton(r.sv));
+  say(r.sv);
   if (state !== "good" && given) fb.appendChild(el("span", "yours", "You wrote: " + given));
   if (state === "near") slips++;
   if (ok && !current.tries) { right++; firstRight.push(r.id); }
@@ -633,7 +680,7 @@ document.querySelector("#unitview a.back").addEventListener("click", e => { e.pr
 $("backcredits").addEventListener("click", e => { e.preventDefault(); go(""); });
 $("tocredits").addEventListener("click", e => { e.preventDefault(); go("#credits"); });
 // The practice settings are remembered in this browser.
-const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "strict", "count", "order"];
+const SETTINGS = ["k1", "k2", "k3", "k4", "k5", "strict", "speak", "count", "order"];
 try {
   const saved = JSON.parse(localStorage.getItem("svenska.settings") || "{}");
   for (const id of SETTINGS) if (id in saved) { if ($(id).type === "checkbox") $(id).checked = saved[id]; else $(id).value = saved[id]; }
@@ -642,6 +689,18 @@ try {
 for (const id of SETTINGS) $(id).addEventListener("change", () => {
   try { localStorage.setItem("svenska.settings", JSON.stringify(Object.assign({ v: 2 }, Object.fromEntries(SETTINGS.map(x => [x, $(x).type === "checkbox" ? $(x).checked : $(x).value]))))); } catch (e) { /* not remembered */ }
 });
+$("soundhelp").addEventListener("click", e => { e.preventDefault(); $("soundbox").showModal(); });
+$("soundclose").addEventListener("click", () => $("soundbox").close());
+$("soundbox").addEventListener("click", e => { if (e.target === $("soundbox")) $("soundbox").close(); });
+// The Sound button, shown during practice.
+$("psound").addEventListener("click", () => {
+  $("speak").checked = !$("speak").checked; $("speak").dispatchEvent(new Event("change"));
+  if (synth) synth.cancel();
+  soundState();
+  if (!$("practice").hidden && !$("typing").hidden && !$("answer").readOnly) $("answer").focus();
+});
+soundState();
+if (synth && synth.addEventListener) synth.addEventListener("voiceschanged", soundState);
 window.addEventListener("popstate", route);
 window.addEventListener("hashchange", route);
 route();

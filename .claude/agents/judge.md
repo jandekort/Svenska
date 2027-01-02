@@ -40,7 +40,11 @@ Reject when
   deliberately scrambled or wrong because the exercise is to correct it;
 - it plainly uses grammar the unit has not reached. `grammar` lists what the pipeline
   detected; if you see a past tense, a passive or an imperative that is not listed there
-  and the unit is early, reject with the reason "grammar: <what>".
+  and the unit is early, reject with the reason "grammar: <what>". Two things are not
+  grounds for this: the past and supine of vara, ha, komma, gå, få, göra, säga, se, bli, ta
+  (var, hade, kom, gick, fick ...) are taught from unit 22 on, with the first conjugation;
+  and a verb that only exists with -s (finns, hoppas, behövs, tycks, minns, trivs) is an
+  ordinary verb, not a passive.
 When in doubt, reject. There are spare candidates, and nothing is ever repaired.
 
 Translate

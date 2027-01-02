@@ -61,7 +61,7 @@ title = "A Place to Live"
 themes = ["home", "objects"]
 units = [
   { focus = "possessives and the genitive: min, din, Annas", opens = ["poss", "gen"] },
-  { focus = "first conjugation, past and supine: talade, talat", opens = ["v1"] },
+  { focus = "past and supine: talade, talat; var, hade, kom", opens = ["v1"] },
   { focus = "word order after adverbs and in subordinate clauses", opens = [], practise = ["subadv"] },
   { focus = "vocabulary", opens = [] },
   { focus = "vocabulary", opens = [] },
@@ -71,11 +71,11 @@ units = [
 title = "Everyday Life"
 themes = ["time", "colors", "feelings", "hobbies"]
 units = [
-  { focus = "consolidation", opens = [] },
-  { focus = "consolidation", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
   { focus = "mycket and många, lite and få", opens = [], practise = ["mycket/x", "många/x", "lite/x", "få/av"] },
-  { focus = "consolidation", opens = [] },
-  { focus = "consolidation", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
 ]
 
 [[chapter]]
@@ -107,7 +107,7 @@ units = [
   { focus = "comparison of adjectives: större, störst", opens = ["cmp"] },
   { focus = "comparison of adverbs", opens = [], practise = ["advcmp"] },
   { focus = "adjectives before nouns", opens = [], practise = ["attr"] },
-  { focus = "vocabulary", opens = [] },
+  { focus = "fourth conjugation and irregular verbs, past and supine: skrev, skrivit", opens = ["v4"] },
   { focus = "vocabulary", opens = [] },
 ]
 
@@ -148,7 +148,7 @@ units = [
 title = "Nature, Animals and Travel"
 themes = ["nature", "animals", "travel"]
 units = [
-  { focus = "fourth conjugation and irregular verbs, past and supine: skrev, skrivit", opens = ["v4"] },
+  { focus = "vocabulary", opens = [] },
   { focus = "tycka, tänka, tro", opens = [], practise = ["tycka/vb", "tänka/vb", "tro/vb"] },
   { focus = "där and dit as relative adverbs", opens = [], practise = ["reladv"] },
   { focus = "vocabulary", opens = [] },
@@ -182,8 +182,8 @@ title = "Glimpses of Sweden Today"
 themes = ["politics", "science", "business", "education"]
 units = [
   { focus = "reading: crime and justice", opens = [], practise = ["mörda/vb", "oskyldig/av", "pistol/nn", "stjäla/vb", "brottsling/nn", "skyldig/av", "bevis/nn", "mördare/nn", "döma/vb", "hot/nn", "attackera/vb", "slåss/vb", "strid/nn"] },
-  { focus = "reading", opens = [] },
-  { focus = "reading", opens = [] },
+  { focus = "vocabulary", opens = [] },
+  { focus = "vocabulary", opens = [] },
   { focus = "reading: work and business", opens = [], practise = ["reparera/vb", "produkt/nn", "värde/nn", "kontrakt/nn", "plånbok/nn", "verksamhet/nn", "anställd/av", "försäkringsbolag/nn", "hundralapp/nn"] },
   { focus = "reading: science and study", opens = [], practise = ["längd/nn", "föreläsning/nn", "teori/nn", "matte/nn", "anteckning/nn", "höjd/nn", "plugga/vb", "verktyg/nn", "uppfinna/vb", "apparat/nn", "gymnasieskola/nn"] },
 ]

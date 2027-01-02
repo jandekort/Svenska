@@ -505,3 +505,35 @@
 {"id": "r1:56c6d660b-56c307bff", "verdict": "ok", "en": ["Now he should surely feel his responsibility.", "Now he ought to feel his responsibility, surely.", "Surely he should feel his responsibility now."]}
 {"id": "8s:be08346", "verdict": "ok", "en": ["Safety is often bad in the mines.", "Safety is often poor in the mines.", "The safety is often bad in the mines."]}
 {"id": "r1:56c612a6a-56c88a2a1", "verdict": "ok", "en": ["The children have always been such good friends."]}
+{"id": "8s:4779b31", "verdict": "ok", "en": ["The snow created problems on the roads too.", "The snow also created problems on the roads.", "The snow caused problems on the roads too."]}
+{"id": "lb:b1a285b62-b136e737b", "verdict": "ok", "en": ["Pia stayed on the beach and peered after us.", "Pia remained standing on the beach and peered after us.", "Pia stayed on the beach and looked after us."]}
+{"id": "r1:0f96f7c28-0f98655de", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "r1:8dad0771b-8da3007ff", "verdict": "ok", "en": ["He sat working in his flat in town.", "He sat working in his apartment in town.", "He was working in his flat in town."]}
+{"id": "r1:4fe8def3e-4fea9d064", "verdict": "ok", "en": ["How far is it from here then?", "How far is it from here, then?"]}
+{"id": "lb:32e0a6460-322c6ff2e", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:85746b6", "verdict": "reject", "reason": "needs context: news event, unclear whose relatives"}
+{"id": "lb:32e420d31-32a0d2b7d", "verdict": "ok", "en": ["That time the Germans won easily."]}
+{"id": "r1:1394f79cc-139809524", "verdict": "ok", "en": ["She smiled shyly at him."]}
+{"id": "lb:321108ba1-32750f1e5", "verdict": "reject", "reason": "needs context: 'samma byggnad', news event"}
+{"id": "lb:8a6cf4ca1-8a73ffc0c", "verdict": "reject", "reason": "needs context: incomplete without what is decided"}
+{"id": "8s:7bd0662", "verdict": "reject", "reason": "needs context: unclear 'pengarna'"}
+{"id": "lb:8abb16041-8a23f038f", "verdict": "ok", "en": ["In Sweden the state, the county councils and the municipalities help people with disabilities."]}
+{"id": "r1:69432af76-694156c7d", "verdict": "ok", "en": ["I had finished sixth grade.", "I had finished the sixth grade.", "I had completed sixth grade."]}
+{"id": "r1:4b78555dc-4b7827f61", "verdict": "ok", "en": ["In February Kerstin would turn eighteen.", "In February Kerstin was going to turn eighteen."]}
+{"id": "r1:a590ea343-a590a73f6", "verdict": "ok", "en": ["I was something she had created.", "I was something that she had created."]}
+{"id": "r1:a09dcf250-a0936ad1a", "verdict": "ok", "en": ["Now I knew that what I needed was someone's company.", "Now I knew that what I needed was somebody's company."]}
+{"id": "lb:8a711dd95-8a8bb5d0e", "verdict": "ok", "en": ["The county councils will soon disappear, I hope.", "The county councils are going to disappear soon, I hope."]}
+{"id": "lb:1576377f-1552729d", "verdict": "ok", "en": ["Soon Ricke disappeared from the school.", "Soon Ricke disappeared from school."]}
+{"id": "lb:10842094-1007e230", "verdict": "ok", "en": ["As usual, more guys soon turned up on the beach.", "As usual, more boys soon showed up on the beach.", "As usual, more guys soon showed up on the beach."]}
+{"id": "lb:8aba69ce9-8ad86360a", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:7289157", "verdict": "reject", "reason": "organisation a learner cannot place (SKL)"}
+{"id": "8s:06f78e7", "verdict": "reject", "reason": "needs context: unclear which safety"}
+{"id": "r1:b9d6ed9f1-b9df87289", "verdict": "ok", "en": ["There was always time in the countryside.", "There was always time in the country."]}
+{"id": "ct:2c728be3-2ca9f644", "verdict": "ok", "en": ["The other queue always moves faster.", "The other line always moves faster.", "The other queue always goes faster."]}
+{"id": "lb:b1a7d9f3c-b108608a3", "verdict": "ok", "en": ["Never has it taken longer to cycle to the stable.", "It has never taken longer to cycle to the stable.", "It has never taken longer to bike to the stable."]}
+{"id": "r1:c4db54a9f-c4d9a59de", "verdict": "reject", "reason": "needs context: 'ta plats' ambiguous"}
+{"id": "lb:b1ea7c33d-b1b210b9e", "verdict": "ok", "en": ["Now I will never make it to the stable in time.", "Now I will never get to the stable in time.", "Now I am never going to make it to the stable in time."]}
+{"id": "r1:d27004977-d27c31c9b", "verdict": "reject", "reason": "needs context: continuation starting with 'Fast'"}
+{"id": "lb:8ae6efd5f-8ab45231d", "verdict": "ok", "en": ["Sometimes companies run something for a municipality or a county council.", "Sometimes companies manage something for a municipality or a county council."]}
+{"id": "8s:c4fe4a2", "verdict": "reject", "reason": "needs context: 'en del' of what"}
+{"id": "r1:ae825c84e-ae83b1077", "verdict": "ok", "en": ["I could keep her company.", "I was able to keep her company."]}

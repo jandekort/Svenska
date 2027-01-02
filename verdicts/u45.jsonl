@@ -404,3 +404,27 @@
 {"id": "r1:61fbb2e1a-61f263b22", "verdict": "ok", "en": ["It was wonderful to live!", "It was wonderful to be alive!", "It was lovely to be alive!"]}
 {"id": "r1:74997cfa3-749dc0851", "verdict": "ok", "en": ["In the end she looks away.", "Finally she looks away.", "At last she looks away."]}
 {"id": "lb:8abb2f8de-8aade56c8", "verdict": "ok", "en": ["The water is everywhere in our lives.", "Water is everywhere in our lives."]}
+{"id": "ct:a4b1ba2-a463352", "verdict": "ok", "en": ["Everything was still there except the money.", "Everything remained except the money.", "Everything was left except the money."]}
+{"id": "8s:7e47839", "verdict": "ok", "en": ["Lots of water ran out.", "Lots of water flowed out.", "A lot of water ran out."]}
+{"id": "8s:0356f95", "verdict": "ok", "en": ["The waiter still did not understand.", "The waiter did not understand anyway."]}
+{"id": "r1:0e9f9aa48-0e98307aa", "verdict": "ok", "en": ["I wanted to say hello properly.", "I wanted to say hi properly."]}
+{"id": "8s:db03df4", "verdict": "ok", "en": ["The price of food and other goods has risen quickly.", "The price of food and other goods has risen fast.", "The price of food and other goods has gone up quickly."]}
+{"id": "r1:83958774d-8397c407a", "verdict": "reject", "reason": "needs context: unclear 'där'"}
+{"id": "lb:32181edc1-329927908", "verdict": "reject", "reason": "needs context: refers to an unseen event"}
+{"id": "r1:3756c0ceb-3754a3c92", "verdict": "reject", "reason": "odd literary wording, not something to imitate"}
+{"id": "lb:2a733df6-2acc9a06", "verdict": "reject", "reason": "needs context: question about an unseen situation"}
+{"id": "8s:c484064", "verdict": "ok", "en": ["Water ran into many houses.", "Water flowed into many houses."]}
+{"id": "lb:155ca6a6-154b99d2", "verdict": "ok", "en": ["Stefan smiled broadly.", "Stefan gave a broad smile."]}
+{"id": "r1:4fecae407-4fee35075", "verdict": "ok", "en": ["Strömberg's cottage had no name.", "Strömberg's cottage did not have a name.", "Strömberg's cabin had no name."]}
+{"id": "lb:b10d4a41a-b1157065b", "verdict": "ok", "en": ["He is a little more alert, at least.", "At least he is a little more alert.", "He is a bit livelier, at least."]}
+{"id": "lb:32729b18b-32844c13c", "verdict": "ok", "en": ["Unemployment is falling.", "Unemployment falls.", "Unemployment is going down."]}
+{"id": "r1:7e445c421-7e481ea09", "verdict": "reject", "reason": "needs context; unusual particle verb 'rinna till'"}
+{"id": "r1:4feea0f9f-4fef4c9d9", "verdict": "ok", "en": ["He had bought a cottage!", "He had bought a cabin!"]}
+{"id": "r1:0f9db178e-0f9568764", "verdict": "ok", "en": ["That is wise, I think.", "It is wise, I think.", "That is wise, in my opinion."]}
+{"id": "r1:a595533f2-a59666b8c", "verdict": "ok", "en": ["I did not want a drink.", "I did not want any drink."]}
+{"id": "8s:7e7072d", "verdict": "reject", "reason": "needs context: unclear 'där', news event"}
+{"id": "r1:7c373475-7c38cfdd", "verdict": "reject", "reason": "needs context; omitted 'att' with unusual word order"}
+{"id": "r1:acb088e74-acb250f84", "verdict": "ok", "en": ["The waiter stares nervously.", "The waiter is staring nervously."]}
+{"id": "8s:a4d5341", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "r1:acb12714a-acb35f7a8", "verdict": "reject", "reason": "needs context: unclear 'det'"}
+{"id": "ct:2933b6e-29e69d4", "verdict": "ok", "en": ["They sounded very dangerous."]}

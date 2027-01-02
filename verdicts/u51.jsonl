@@ -398,3 +398,17 @@
 {"id": "ct:f0e0f511-f076a18e", "verdict": "ok", "en": ["Which is the highest mountain in your country?", "What is the highest mountain in your country?", "Which is the tallest mountain in your country?"]}
 {"id": "8s:03b6f55", "verdict": "reject", "reason": "specific news topic: PFAS is an abbreviation a learner cannot place"}
 {"id": "8s:0a7db9d", "verdict": "ok", "en": ["She is the government's minister for the climate.", "She is the government's climate minister."]}
+{"id": "lb:1062b55b-10f8a11f", "verdict": "ok", "en": ["The boys remained standing in the corner.", "The boys stayed in the corner.", "The guys stayed in the corner."]}
+{"id": "8s:161b39d", "verdict": "reject", "reason": "specific organisation a learner cannot place (Udominate)"}
+{"id": "r1:694d49d03-694b50fc9", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:7bba03f", "verdict": "ok", "en": ["Serbia won the European Championship in basketball for women.", "Serbia won the women's European Championship in basketball.", "Serbia won the European Championship in women's basketball."]}
+{"id": "r1:56c05fc81-56c00d765", "verdict": "ok", "en": ["One should keep that in mind.", "You should keep that in mind.", "One must keep that in mind."]}
+{"id": "r1:56c3097f9-56cd1581f", "verdict": "ok", "en": ["One had to keep such things in mind.", "You had to keep such things in mind."]}
+{"id": "r1:56cbaa183-56caa4a69", "verdict": "ok", "en": ["One must keep it in mind.", "You must keep it in mind.", "You have to keep it in mind."]}
+{"id": "r1:56cc127bf-56c8736fc", "verdict": "reject", "reason": "needs context: unclear 'det' and sense of 'skulle'"}
+{"id": "lb:2a07ead4-2a0a4149", "verdict": "reject", "reason": "colloquial spelling: dom"}
+{"id": "r1:ed63f679e-ed61ac8f2", "verdict": "ok", "en": ["Yes, one could rely on Polly!", "Yes, you could rely on Polly!", "Yes, you could trust Polly!"]}
+{"id": "r1:51936791-51918df3", "verdict": "ok", "en": ["One could rely on him.", "You could rely on him.", "You could trust him."]}
+{"id": "r1:61fb3c196-61fb72757", "verdict": "ok", "en": ["One could rely on Theo.", "You could rely on Theo.", "You could trust Theo."]}
+{"id": "r1:5194630c-519763d5", "verdict": "reject", "reason": "colloquial spelling: dom; missing punctuation"}
+{"id": "8s:0395432", "verdict": "ok", "en": ["England won the women's European Championship in football.", "England won the women's European Championship in soccer."]}

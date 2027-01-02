@@ -545,3 +545,71 @@
 {"id": "8s:0ad4f9a", "verdict": "ok", "en": ["How will there be peace in the world then?", "How is there going to be peace in the world then?"]}
 {"id": "8s:859733e", "verdict": "ok", "en": ["It is only then that there can be peace.", "Only then can there be peace."]}
 {"id": "8s:db053a2", "verdict": "reject", "reason": "specific person and news event; needs context"}
+{"id": "r1:0e9619e3a-0e91da669", "verdict": "ok", "en": ["Andro had the guitar on his lap.", "Andro had the guitar in his lap."]}
+{"id": "r1:b9d4e3648-b9dae243b", "verdict": "ok", "en": ["His tears dried on her cheek."]}
+{"id": "lb:3205a24f4-32378b592", "verdict": "reject", "reason": "news event that needs context"}
+{"id": "lb:32c82c341-32bfc36fe", "verdict": "ok", "en": ["Anna Carin missed her first shot."]}
+{"id": "lb:326fa4c79-327d49a70", "verdict": "reject", "reason": "news event, political; unclear 'de'"}
+{"id": "ct:29a99cb-29af3f9", "verdict": "ok", "en": ["We all got so scared and ran and hid.", "We all became so afraid and ran and hid."]}
+{"id": "ct:f08f1a27-f062d29c", "verdict": "ok", "en": ["I hope that you get well soon.", "I hope that you will be well soon.", "I hope you get healthy soon."]}
+{"id": "r1:672cda102-6721807f1", "verdict": "reject", "reason": "odd out of context; idiomatic 'köra in'"}
+{"id": "8s:7ed56a2", "verdict": "ok", "en": ["His story spread across the world.", "His story spread over the world."]}
+{"id": "8s:3e9aa9b", "verdict": "ok", "en": ["Sweden had hardly any shots on goal in the whole match.", "Sweden had barely any shots on goal in the whole game."]}
+{"id": "r1:2dfa98a5b-2dfacd09a", "verdict": "ok", "en": ["He suddenly slapped his knees.", "Suddenly he slapped his knees."]}
+{"id": "ct:2c2d8ea8-2c46baa1", "verdict": "reject", "reason": "specific persons a learner cannot place"}
+{"id": "r1:42d74c954-42deeac20", "verdict": "ok", "en": ["The tears ran down her cheeks when she read.", "The tears ran down her cheeks as she read."]}
+{"id": "lb:324a65484-32fe65b29", "verdict": "reject", "reason": "needs context; specific news event"}
+{"id": "8s:f0f26bc", "verdict": "reject", "reason": "needs context: 'de matcherna'"}
+{"id": "lb:2a9f32b4-2a8db5be", "verdict": "ok", "en": ["Grandma Hedvig lights a fire in the open fireplace.", "Grandma Hedvig is lighting a fire in the open fireplace."]}
+{"id": "8s:3eb439a", "verdict": "ok", "en": ["The worry is spreading in the country.", "The worry spreads in the country.", "The anxiety is spreading in the country."]}
+{"id": "ct:f09ae03c-f027fb18", "verdict": "ok", "en": ["Were there children left at the daycare when she finished yesterday?", "Were there any children left at the daycare when she finished yesterday?"]}
+{"id": "lb:10eb3558-10ae336d", "verdict": "ok", "en": ["The guy fired a hard shot.", "The guy shot a hard shot."]}
+{"id": "lb:32c98f23b-321e412eb", "verdict": "reject", "reason": "specific news event"}
+{"id": "8s:a4803f6", "verdict": "ok", "en": ["The group won the competition with the song The worrying kind.", "The group won the contest with the song The worrying kind."]}
+{"id": "r1:a090a6ff6-a09dbe5d2", "verdict": "ok", "en": ["A fire was burning in an open fireplace.", "There was a fire burning in an open fireplace."]}
+{"id": "ct:faa1c162-fa60e5f0", "verdict": "ok", "en": ["The photographer sat on her sofa.", "The photographer was sitting on her sofa.", "The photographer sat on her couch."]}
+{"id": "lb:108f86d5-10acbf87", "verdict": "ok", "en": ["Erik and Dad sat on the wall and ate ice cream.", "Erik and Dad were sitting on the wall eating ice cream."]}
+{"id": "r1:51953aa1-519a8e2b", "verdict": "ok", "en": ["We sat for a while and chatted.", "We sat and talked for a while."]}
+{"id": "ct:4c3a069f-4c59f7fe", "verdict": "ok", "en": ["He wants to dry her hair."]}
+{"id": "8s:7208486", "verdict": "reject", "reason": "ambiguous sports idiom 'sätta skottet'"}
+{"id": "r1:6941dbc0a-6941d78d6", "verdict": "ok", "en": ["He fell to his knees by the bed.", "He fell on his knees by the bed."]}
+{"id": "8s:1639d7f", "verdict": "ok", "en": ["A group of Nazis stood and listened.", "A group of Nazis stood listening."]}
+{"id": "lb:100d1a08-10ce6fe7", "verdict": "ok", "en": ["Early the next morning they rowed out with the boat.", "Early next morning they rowed out in the boat."]}
+{"id": "r1:0e969f251-0e980939e", "verdict": "ok", "en": ["I have always been so healthy."]}
+{"id": "r1:9a775fa34-9a78e2bc8", "verdict": "reject", "reason": "colloquial spelling: mej"}
+{"id": "lb:3262b0ef0-32dca0a1a", "verdict": "reject", "reason": "needs context: 'talet', 'han'"}
+{"id": "lb:8a0db7355-8a706d247", "verdict": "ok", "en": ["A lot of emissions also come from the boats in the sea.", "Many emissions also come from the boats in the sea."]}
+{"id": "8s:85c23b9", "verdict": "ok", "en": ["Videos show how the fire spread quickly.", "Films show how the fire spread quickly."]}
+{"id": "r1:61f1f439c-61fcfe9ec", "verdict": "reject", "reason": "needs context: answer with unclear 'det'"}
+{"id": "lb:322da3e8c-32dc4ce28", "verdict": "ok", "en": ["The fights then spread to other places.", "The trouble then spread to other places."]}
+{"id": "r1:22cc12be9-22c0721aa", "verdict": "ok", "en": ["Just then a shot was fired.", "Just then a shot rang out."]}
+{"id": "lb:b1dc1c118-b122e25ff", "verdict": "reject", "reason": "colloquial, not Swedish to imitate"}
+{"id": "8s:ccd316c", "verdict": "ok", "en": ["The police then fired five shots at the car.", "The police then shot five shots at the car."]}
+{"id": "8s:4c604f0", "verdict": "reject", "reason": "needs context ('även då'); violent"}
+{"id": "8s:c4526e7", "verdict": "ok", "en": ["A police officer then fired a shot that did not hit the man.", "A policeman then fired a shot that did not hit the man."]}
+{"id": "r1:149f2cb8d-149426a09", "verdict": "ok", "en": ["There was no cinema then.", "There was no movie theater then."]}
+{"id": "8s:03e07bf", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "lb:32b1c251c-32d2a74f8", "verdict": "reject", "reason": "violent"}
+{"id": "lb:321e9e0a1-325558683", "verdict": "reject", "reason": "needs context: unclear 'dem'"}
+{"id": "lb:3261dc2be-32e0875ca", "verdict": "ok", "en": ["The Taliban had power in Afghanistan five years ago.", "The Taliban were in power in Afghanistan five years ago."]}
+{"id": "r1:22c210daa-22c565e78", "verdict": "ok", "en": ["I heard a shot, and then another one.", "I heard a shot, and then one more."]}
+{"id": "r1:d3966825a-d392cb99b", "verdict": "ok", "en": ["He bent his head down and then turned away.", "He bowed his head and then turned away."]}
+{"id": "8s:8532a8a", "verdict": "ok", "en": ["The fire then spread to the whole house.", "The fire then spread to the entire house."]}
+{"id": "8s:cc991b4", "verdict": "reject", "reason": "needs context: unclear 'den'"}
+{"id": "8s:160e6a5", "verdict": "reject", "reason": "needs context: unclear 'de'"}
+{"id": "8s:13c4380", "verdict": "ok", "en": ["The problems in politics began after the election three months ago.", "The problems in politics started after the election three months ago."]}
+{"id": "8s:7284ec2", "verdict": "reject", "reason": "specific news event and place"}
+{"id": "8s:a4f3997", "verdict": "ok", "en": ["It is seven years since the Taliban's government disappeared in Afghanistan.", "It has been seven years since the Taliban government disappeared in Afghanistan."]}
+{"id": "8s:db5aac6", "verdict": "ok", "en": ["The fire then spread to another building at the school.", "The fire then spread to another house at the school."]}
+{"id": "r1:37578e42d-375390892", "verdict": "ok", "en": ["She pulled up the dress and wiped away the tears.", "She pulled up her dress and wiped away her tears."]}
+{"id": "8s:db92a70", "verdict": "ok", "en": ["The stories spread on the internet."]}
+{"id": "r1:6e514cb79-6e56f1680", "verdict": "ok", "en": ["A broad smile spread across her face.", "A wide smile spread over her face."]}
+{"id": "8s:db9cbc0", "verdict": "ok", "en": ["Recently a video spread on the internet.", "Recently a film spread on the internet."]}
+{"id": "8s:0635d79", "verdict": "reject", "reason": "needs context: 'boken'; specific person"}
+{"id": "8s:7b9c1e4", "verdict": "ok", "en": ["Årets bild is Sweden's biggest competition for photographers.", "Picture of the Year is Sweden's biggest competition for photographers.", "Årets bild is Sweden's largest competition for photographers."]}
+{"id": "8s:7e5fb44", "verdict": "ok", "en": ["The protests started after a video had spread.", "The protests started after a film had spread."]}
+{"id": "8s:db0e94f", "verdict": "reject", "reason": "needs context: which protests"}
+{"id": "8s:0a41195", "verdict": "reject", "reason": "specific news event and person"}
+{"id": "8s:0a50e53", "verdict": "ok", "en": ["The competition is for photographers who take pictures for news.", "The competition is for photographers who take pictures for the news."]}
+{"id": "8s:0ad58fd", "verdict": "ok", "en": ["The photographer Eva Tedesjö won the most important prize, Årets bild.", "The photographer Eva Tedesjö won the most important prize, Picture of the Year."]}
+{"id": "8s:ccbfe85", "verdict": "ok", "en": ["Petra Kvitova is healthy and can play tennis again.", "Petra Kvitova is well and can play tennis again."]}

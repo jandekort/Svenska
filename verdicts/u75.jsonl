@@ -532,3 +532,19 @@
 {"id": "lb:32ff3ae37-32842095c", "verdict": "ok", "en": ["He was on holiday in the town of Nessebar.", "He was on vacation in the city of Nessebar."]}
 {"id": "lb:32ff82d07-32cb6e74e", "verdict": "reject", "reason": "specific person a learner cannot place"}
 {"id": "8s:0678791", "verdict": "reject", "reason": "needs context"}
+{"id": "8s:f9d8a02", "verdict": "ok", "en": ["After Christmas it is often crowded in the shops.", "After Christmas it is often crowded in the stores.", "After Christmas the shops are often crowded."]}
+{"id": "8s:722f21c", "verdict": "ok", "en": ["Victoria rode in a tank and drank coffee with the soldiers.", "Victoria rode a tank and drank coffee with the soldiers."]}
+{"id": "r1:d27240fc7-d27f35e88", "verdict": "ok", "en": ["He walks down the aisle and looks for cookies.", "He is walking down the aisle and looking for cookies.", "He goes down the aisle and looks for biscuits."]}
+{"id": "r1:a0964de12-a09d0a27a", "verdict": "reject", "reason": "literary phrasing with no plain translation"}
+{"id": "8s:72b8d5b", "verdict": "ok", "en": ["It is crowded and there is a shortage of food and water.", "It is crowded and food and water are scarce."]}
+{"id": "r1:bb904bcf6-bb985f7bb", "verdict": "reject", "reason": "unsuitable content and needs context"}
+{"id": "r1:0f9da7158-0f9f59482", "verdict": "ok", "en": ["The smell down there was as unexpected as it was frightening.", "The smell down there was as unexpected as it was scary."]}
+{"id": "r1:8d979f94c-8d91f0ec2", "verdict": "ok", "en": ["Water only runs downhill.", "Water only flows downhill.", "Water only runs downwards."]}
+{"id": "8s:886b02e", "verdict": "reject", "reason": "needs context (nämligen refers to an unseen preceding sentence)"}
+{"id": "8s:72f318b", "verdict": "reject", "reason": "specific news event"}
+{"id": "r1:0e9ca98a0-0e978d397", "verdict": "ok", "en": ["He started the car and turned around in the street.", "He started up and turned around in the street."]}
+{"id": "8s:7ecdce1", "verdict": "ok", "en": ["Your eyes can run and sting.", "Your eyes may water and sting.", "The eyes can run and sting."]}
+{"id": "8s:165dab4", "verdict": "reject", "reason": "needs context (unclear 'de', specific news event)"}
+{"id": "r1:4e0f50e5a-4e01d26fe", "verdict": "ok", "en": ["His throat felt tight, his mouth dry.", "His throat felt tight, his mouth felt dry."]}
+{"id": "lb:326b68cb0-32a43b3a2", "verdict": "reject", "reason": "specific news event"}
+{"id": "lb:8a11fc472-8af4b92b7", "verdict": "ok", "en": ["We in Sweden are never without water."]}

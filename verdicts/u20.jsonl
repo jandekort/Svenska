@@ -432,3 +432,6 @@
 {"id": "8s:0a6f9a5", "verdict": "ok", "en": ["They think it is fun to meet and sing.", "They think that it is fun to meet and sing.", "They think it is fun to get together and sing."]}
 {"id": "8s:f9947d6", "verdict": "reject", "reason": "specific news event: unnamed country, mass deaths"}
 {"id": "8s:0aa89b9", "verdict": "reject", "reason": "specific news event: a particular summer's theatre show"}
+{"id": "ct:4c9983b2-4c277800", "verdict": "ok", "en": ["There are no words for it.", "There are no words for that."]}
+{"id": "ct:a4924af-a4d12ec", "verdict": "ok", "en": ["There are some words that Grandma does not understand.", "There are some words that grandmother does not understand.", "There are a few words that Grandma does not understand."]}
+{"id": "ct:a476a1b-a43c5d6", "verdict": "ok", "en": ["Do you remember the word?"]}

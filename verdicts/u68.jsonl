@@ -392,3 +392,6 @@
 {"id": "r1:5e3126cc2-5e33150c2", "verdict": "reject", "reason": "needs context: unclear meaning"}
 {"id": "8s:4630050", "verdict": "ok", "en": ["She came in seventh place in the competition.", "She came seventh in the competition.", "She finished in seventh place in the competition."]}
 {"id": "lb:32e840d01-32e9fd6bf", "verdict": "reject", "reason": "needs context: unclear 'det' and 'i så fall'"}
+{"id": "r1:4fe4866bd-4fec74fdc", "verdict": "ok", "en": ["Caesar looks up and meets his friend's black eyes.", "Caesar looks up and meets the friend's black eyes.", "Caesar looks up and meets his comrade's black eyes."]}
+{"id": "lb:b150cc153-b108b046b", "verdict": "ok", "en": ["I am still a little annoyed with her after the phone call yesterday.", "I am still a bit annoyed with her after yesterday's phone call.", "I am still a little cross with her after the phone call yesterday."]}
+{"id": "r1:4b2155df8-4b2a724ab", "verdict": "reject", "reason": "needs context: comparison with something unseen (better prepared than what?)"}

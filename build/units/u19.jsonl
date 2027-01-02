@@ -16,8 +16,9 @@
 {"id": "lb:159fac95-15406d8e", "unit": 19, "sv": "Filmen börjar strax!", "en": ["The film starts soon!", "The movie starts soon!", "The film is about to start!"], "source": "LäSBarT", "targets": ["strax/x"]}
 {"id": "lb:1524e640-15a42fa3", "unit": 19, "sv": "Det här fixar jag.", "en": ["I will fix this.", "I will sort this out.", "I will take care of this."], "source": "LäSBarT", "targets": ["fixa/vb"]}
 {"id": "ct:a26265d-a25f94c", "unit": 19, "sv": "Hur ofta duschar du?", "en": ["How often do you shower?", "How often do you take a shower?"], "source": "COCTAILL", "targets": ["duscha/vb"]}
+{"id": "ct:2c21e1b6-2c6d0320", "unit": 19, "sv": "Jag kan tyvärr inte i dag.", "en": ["Unfortunately I cannot today.", "I cannot today, unfortunately."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "8s:dbd4b67", "unit": 19, "sv": "Alla ska gå på vänster sida.", "en": ["Everyone must walk on the left side.", "Everyone should walk on the left side."], "source": "8 Sidor", "targets": ["vänster/av"]}
-{"id": "lb:2a52318c-2ac5f3e5", "unit": 19, "sv": "Love går rakt fram till Alva.", "en": ["Love walks straight up to Alva.", "Love goes straight up to Alva.", "Love is walking straight up to Alva."], "source": "LäSBarT", "targets": ["rak/av"]}
+{"id": "ct:a2ffa38-a20e1a7", "unit": 19, "sv": "Man måste köra rakt fram.", "en": ["You have to drive straight ahead.", "One must drive straight ahead."], "source": "COCTAILL", "targets": ["rak/av"]}
 {"id": "8s:f9641e1", "unit": 19, "sv": "Alla biljetter är slut.", "en": ["All the tickets are sold out.", "All tickets are sold out.", "All the tickets are gone."], "source": "8 Sidor", "targets": ["biljett/nn"]}
 {"id": "lb:2a7b7b40-2a249698", "unit": 19, "sv": "Vi går ut i parken.", "en": ["We go out into the park.", "We are going out into the park.", "We walk out into the park."], "source": "LäSBarT", "targets": ["park/nn"]}
 {"id": "lb:8a3a8ebfd-8a69937fb", "unit": 19, "sv": "De spelar teater, dansar eller målar.", "en": ["They do theatre, dance or paint.", "They act, dance or paint."], "source": "LäSBarT", "targets": ["måla/vb"]}
@@ -29,14 +30,12 @@
 {"id": "ct:f0089ab2-f08c4d8e", "unit": 19, "sv": "Jag spelar piano.", "en": ["I play the piano.", "I play piano.", "I am playing the piano."], "source": "COCTAILL", "targets": ["piano/nn"]}
 {"id": "lb:1050cddb-10cab5f0", "unit": 19, "sv": "Jag tittar mot huset.", "en": ["I look toward the house.", "I am looking toward the house.", "I look towards the house."], "source": "LäSBarT", "targets": ["hus/nn"]}
 {"id": "lb:1078a98f-108c0934", "unit": 19, "sv": "De är nära vattnet.", "en": ["They are near the water.", "They are close to the water."], "source": "LäSBarT", "targets": ["vatten/nn"]}
-{"id": "ct:f006bedf-f01611e4", "unit": 19, "sv": "När stiger hon upp?", "en": ["When does she get up?"], "source": "COCTAILL", "targets": ["stiga/vb"]}
-{"id": "ct:d02eaa4-d0a1e99", "unit": 19, "sv": "Var kommer de ifrån?", "en": ["Where do they come from?", "Where are they from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
-{"id": "lb:2a517019-2ab862f9", "unit": 19, "sv": "Vad är det för fel?", "en": ["What is wrong?", "What is the matter?", "What is the problem?"], "source": "LäSBarT", "targets": ["fel/nn"]}
+{"id": "r1:4e05ea613-4e0b2b48d", "unit": 19, "sv": "Får jag stiga på?", "en": ["May I come in?", "Can I come in?"], "source": "Bonnier novels", "targets": ["stiga/vb"]}
+{"id": "r1:61feab8b8-61faef6ee", "unit": 19, "sv": "Där har vi felet.", "en": ["There we have the error.", "There we have the fault.", "There is the fault."], "source": "Bonnier novels", "targets": ["fel/nn"]}
 {"id": "lb:b1afe78c3-b1e62000b", "unit": 19, "sv": "Jag kanske stör.", "en": ["Maybe I am disturbing.", "Perhaps I am disturbing.", "Maybe I am disturbing you."], "source": "LäSBarT", "targets": ["störa/vb"]}
 {"id": "lb:b1c1912c3-b1d7330f1", "unit": 19, "sv": "Det kan vi fixa.", "en": ["We can fix that.", "We can sort that out."], "source": "LäSBarT", "targets": ["fixa/vb"]}
 {"id": "ct:2c42f9e8-2c7499b0", "unit": 19, "sv": "Nu kan jag inte duscha.", "en": ["Now I cannot shower.", "Now I cannot take a shower."], "source": "COCTAILL", "targets": ["duscha/vb"]}
-{"id": "r1:139d65970-139e6e2db", "unit": 19, "sv": "Det finns många ord.", "en": ["There are many words."], "source": "Bonnier novels", "targets": ["ord/nn"]}
-{"id": "ct:a2ffa38-a20e1a7", "unit": 19, "sv": "Man måste köra rakt fram.", "en": ["You have to drive straight ahead.", "One must drive straight ahead."], "source": "COCTAILL", "targets": ["rak/av"]}
+{"id": "lb:2a52318c-2ac5f3e5", "unit": 19, "sv": "Love går rakt fram till Alva.", "en": ["Love walks straight up to Alva.", "Love goes straight up to Alva.", "Love is walking straight up to Alva."], "source": "LäSBarT", "targets": ["rak/av"]}
 {"id": "ct:fa54fdd4-fa349d81", "unit": 19, "sv": "Kyrkan ligger i parken.", "en": ["The church is in the park.", "The church lies in the park.", "The church is located in the park."], "source": "COCTAILL", "targets": ["park/nn"]}
 {"id": "ct:d043bea-d08bd98", "unit": 19, "sv": "Alla ska sova i tältet.", "en": ["Everyone is going to sleep in the tent.", "Everyone will sleep in the tent.", "Everybody is going to sleep in the tent."], "source": "COCTAILL", "targets": ["tält/nn"]}
 {"id": "ct:f08c1669-f0ee7789", "unit": 19, "sv": "Tycker du om tavlan?", "en": ["Do you like the painting?", "Do you like the picture?"], "source": "COCTAILL", "targets": ["tavla/nn"]}
@@ -48,14 +47,14 @@
 {"id": "ct:f023d033-f0605c29", "unit": 19, "sv": "Vem spelar piano?", "en": ["Who plays the piano?", "Who is playing the piano?", "Who plays piano?"], "source": "COCTAILL", "targets": ["piano/nn"]}
 {"id": "r1:00e0c448-00eff735", "unit": 19, "sv": "Allt sover i huset.", "en": ["Everything sleeps in the house.", "Everything is sleeping in the house.", "Everything in the house sleeps."], "source": "Bonnier novels", "targets": ["hus/nn"]}
 {"id": "r1:7c39a2be-7c336934", "unit": 19, "sv": "Det som är kvar av bron står under vatten.", "en": ["What is left of the bridge is under water.", "What remains of the bridge is under water."], "source": "Bonnier novels", "targets": ["bro/nn", "vatten/nn"]}
-{"id": "r1:4e05ea613-4e0b2b48d", "unit": 19, "sv": "Får jag stiga på?", "en": ["May I come in?", "Can I come in?"], "source": "Bonnier novels", "targets": ["stiga/vb"]}
-{"id": "ct:d035c93-d055dee", "unit": 19, "sv": "Var är du ifrån?", "en": ["Where are you from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
+{"id": "ct:f006bedf-f01611e4", "unit": 19, "sv": "När stiger hon upp?", "en": ["When does she get up?"], "source": "COCTAILL", "targets": ["stiga/vb"]}
+{"id": "ct:d02eaa4-d0a1e99", "unit": 19, "sv": "Var kommer de ifrån?", "en": ["Where do they come from?", "Where are they from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
 {"id": "ct:f0539520-f097ce26", "unit": 19, "sv": "Strax efter åtta går de på en restaurang och äter.", "en": ["Just after eight they go to a restaurant and eat.", "Shortly after eight they go to a restaurant and eat."], "source": "COCTAILL", "targets": ["strax/x"]}
-{"id": "r1:61feab8b8-61faef6ee", "unit": 19, "sv": "Där har vi felet.", "en": ["There we have the error.", "There we have the fault.", "There is the fault."], "source": "Bonnier novels", "targets": ["fel/nn"]}
+{"id": "lb:2a517019-2ab862f9", "unit": 19, "sv": "Vad är det för fel?", "en": ["What is wrong?", "What is the matter?", "What is the problem?"], "source": "LäSBarT", "targets": ["fel/nn"]}
 {"id": "r1:56ccbf51e-56c5eb574", "unit": 19, "sv": "Naturligtvis har mamma rätt.", "en": ["Of course Mom is right.", "Naturally, Mum is right."], "source": "Bonnier novels", "targets": ["naturligtvis/x"]}
-{"id": "lb:b1c2d83df-b1b3e6edd", "unit": 19, "sv": "Han stör mig.", "en": ["He disturbs me.", "He is disturbing me.", "He bothers me."], "source": "LäSBarT", "targets": ["störa/vb"]}
+{"id": "r1:8da255518-8dadba4a3", "unit": 19, "sv": "Jag stör er ju!", "en": ["I am disturbing you, after all!", "I am disturbing you, you know!"], "source": "Bonnier novels", "targets": ["störa/vb"]}
 {"id": "ct:d07ec9c-d05fbe4", "unit": 19, "sv": "Brukar du duscha på morgonen?", "en": ["Do you usually shower in the morning?", "Do you usually take a shower in the morning?"], "source": "COCTAILL", "targets": ["duscha/vb"]}
-{"id": "lb:1022e197-10bec782", "unit": 19, "sv": "Maja säger inte ett ord.", "en": ["Maja does not say a word.", "Maja is not saying a word."], "source": "LäSBarT", "targets": ["ord/nn"]}
+{"id": "ct:fa5bc655-fa0d86b1", "unit": 19, "sv": "Vi kan tyvärr inte hjälpa er.", "en": ["Unfortunately, we cannot help you.", "We unfortunately cannot help you."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "8s:cc88586", "unit": 19, "sv": "Cyklar och bilar ska alltid åka på höger sida.", "en": ["Bicycles and cars must always drive on the right side.", "Bicycles and cars should always drive on the right side.", "Bikes and cars must always go on the right side."], "source": "8 Sidor", "targets": ["höger/av"]}
 {"id": "ct:d0ee0f4-d0e3ec3", "unit": 19, "sv": "Vad gör du en dag i parken?", "en": ["What do you do on a day in the park?", "What do you do during a day in the park?"], "source": "COCTAILL", "targets": ["park/nn"]}
 {"id": "ct:d0bd8af-d089eb5", "unit": 19, "sv": "Vi har tält men ingen bil.", "en": ["We have a tent but no car.", "We have tents but no car."], "source": "COCTAILL", "targets": ["tält/nn"]}
@@ -66,10 +65,11 @@
 {"id": "8s:7e871f2", "unit": 19, "sv": "Han gör klassisk musik.", "en": ["He makes classical music.", "He is making classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "8s:be4726a", "unit": 19, "sv": "Turkiet är granne med Irak.", "en": ["Turkey is a neighbour of Iraq.", "Turkey is a neighbor of Iraq.", "Turkey is next to Iraq."], "source": "8 Sidor", "targets": ["granne/nn"]}
 {"id": "ct:f0e66f0e-f0da3fa5", "unit": 19, "sv": "Spelar du piano?", "en": ["Do you play the piano?", "Do you play piano?", "Are you playing the piano?"], "source": "COCTAILL", "targets": ["piano/nn"]}
+{"id": "ct:d035c93-d055dee", "unit": 19, "sv": "Var är du ifrån?", "en": ["Where are you from?"], "source": "COCTAILL", "targets": ["ifrån/x"]}
 {"id": "lb:1035b6a1-10b915fa", "unit": 19, "sv": "Strax efter henne kommer Tim.", "en": ["Right after her comes Tim.", "Tim comes right after her.", "Just after her comes Tim."], "source": "LäSBarT", "targets": ["strax/x"]}
 {"id": "r1:ce2e3e244-ce2bbaf42", "unit": 19, "sv": "Är det något fel?", "en": ["Is something wrong?", "Is anything wrong?", "Is there something wrong?"], "source": "Bonnier novels", "targets": ["fel/nn"]}
 {"id": "r1:7c3256ca-7c3672dd", "unit": 19, "sv": "Han förstår naturligtvis ingenting.", "en": ["He understands nothing, of course.", "Of course he understands nothing.", "Naturally, he does not understand anything."], "source": "Bonnier novels", "targets": ["naturligtvis/x"]}
-{"id": "r1:8da255518-8dadba4a3", "unit": 19, "sv": "Jag stör er ju!", "en": ["I am disturbing you, after all!", "I am disturbing you, you know!"], "source": "Bonnier novels", "targets": ["störa/vb"]}
+{"id": "lb:b1c2d83df-b1b3e6edd", "unit": 19, "sv": "Han stör mig.", "en": ["He disturbs me.", "He is disturbing me.", "He bothers me."], "source": "LäSBarT", "targets": ["störa/vb"]}
 {"id": "ct:1afd598f-1adf3c9d", "unit": 19, "sv": "Jag fixar maten!", "en": ["I will take care of the food!", "I will fix the food!"], "source": "COCTAILL", "targets": ["fixa/vb"]}
 {"id": "r1:0f9473183-0f9d81516", "unit": 19, "sv": "Raka vägen, du kan inte ta fel.", "en": ["Straight ahead, you cannot go wrong.", "Straight on, you cannot miss it."], "source": "Bonnier novels", "targets": ["fel/nn", "rak/av"]}
 {"id": "8s:853cbc7", "unit": 19, "sv": "Det går att köpa biljetter där.", "en": ["It is possible to buy tickets there.", "You can buy tickets there."], "source": "8 Sidor", "targets": ["biljett/nn"]}
@@ -79,7 +79,8 @@
 {"id": "r1:7c37459b-7c323454", "unit": 19, "sv": "Bron håller.", "en": ["The bridge holds.", "The bridge is holding."], "source": "Bonnier novels", "targets": ["bro/nn"]}
 {"id": "8s:13e0245", "unit": 19, "sv": "Hon jobbar med klassisk musik.", "en": ["She works with classical music.", "She is working with classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "8s:85fe6a5", "unit": 19, "sv": "Han spelar piano och sjunger.", "en": ["He plays piano and sings.", "He plays the piano and sings.", "He is playing the piano and singing."], "source": "8 Sidor", "targets": ["piano/nn"]}
-{"id": "8s:4c9085a", "unit": 19, "sv": "Vägar och gator är under vatten.", "en": ["Roads and streets are under water."], "source": "8 Sidor", "targets": ["vatten/nn"]}
+{"id": "ct:fa349d5c-fa5664be", "unit": 19, "sv": "De är naturligtvis inte hemma.", "en": ["They are of course not at home.", "They are naturally not at home.", "Of course they are not at home."], "source": "COCTAILL", "targets": ["naturligtvis/x"]}
+{"id": "ct:2c01dded-2cc3ffc8", "unit": 19, "sv": "Tyvärr är det ingenting vi kan göra.", "en": ["Unfortunately, there is nothing we can do."], "source": "COCTAILL", "targets": ["tyvärr/x"]}
 {"id": "8s:cc5f32b", "unit": 19, "sv": "Det finns hundra stationer på tunnelbanan.", "en": ["There are a hundred stations on the subway.", "There are one hundred stations on the subway.", "There are a hundred stations on the underground."], "source": "8 Sidor", "targets": ["station/nn"]}
 {"id": "8s:85b39fc", "unit": 19, "sv": "Han ska vara på stationen och jobba i flera veckor.", "en": ["He will be at the station and work for several weeks.", "He is going to be at the station and work for several weeks."], "source": "8 Sidor", "targets": ["station/nn"]}
 {"id": "8s:7be5190", "unit": 19, "sv": "Det finns redan några broar.", "en": ["There are already some bridges.", "There are already a few bridges."], "source": "8 Sidor", "targets": ["bro/nn"]}
@@ -87,6 +88,7 @@
 {"id": "8s:cc14476", "unit": 19, "sv": "Ann-Sophie Mutter spelar klassisk musik.", "en": ["Ann-Sophie Mutter plays classical music."], "source": "8 Sidor", "targets": ["klassisk/av"]}
 {"id": "r1:7c39e1f4-7c32ca1e", "unit": 19, "sv": "Jag menar att jag tycker om att se på tavlor.", "en": ["I mean that I like to look at paintings.", "I mean that I like looking at paintings."], "source": "Bonnier novels", "targets": ["tavla/nn"]}
 {"id": "8s:f964662", "unit": 19, "sv": "Beth älskar att spela piano.", "en": ["Beth loves to play piano.", "Beth loves to play the piano.", "Beth loves playing the piano."], "source": "8 Sidor", "targets": ["piano/nn"]}
+{"id": "8s:4c9085a", "unit": 19, "sv": "Vägar och gator är under vatten.", "en": ["Roads and streets are under water."], "source": "8 Sidor", "targets": ["vatten/nn"]}
 {"id": "8s:7e343a0", "unit": 19, "sv": "I huset är det flera kontor.", "en": ["In the house there are several offices.", "There are several offices in the house."], "source": "8 Sidor", "targets": ["hus/nn"]}
 {"id": "8s:7e597d5", "unit": 19, "sv": "Tavlan är över hundra år gammal.", "en": ["The painting is over a hundred years old.", "The painting is more than a hundred years old.", "The painting is over one hundred years old."], "source": "8 Sidor", "targets": ["tavla/nn"]}
 {"id": "8s:7ea2406", "unit": 19, "sv": "Andra platser har för lite vatten.", "en": ["Other places have too little water."], "source": "8 Sidor", "targets": ["vatten/nn"]}
@@ -95,6 +97,4 @@
 {"id": "8s:f9eb11b", "unit": 19, "sv": "Det är en karta över Sverige.", "en": ["It is a map of Sweden.", "That is a map of Sweden."], "source": "8 Sidor", "targets": ["karta/nn"]}
 {"id": "8s:967b33e", "unit": 19, "sv": "Det finns flera tusen hus nära stranden.", "en": ["There are several thousand houses near the beach.", "There are several thousand houses close to the beach."], "source": "8 Sidor", "targets": ["hus/nn"]}
 {"id": "8s:0a7cfe9", "unit": 19, "sv": "Nu finns det inget vatten kvar i sjön.", "en": ["Now there is no water left in the lake."], "source": "8 Sidor", "targets": ["vatten/nn"]}
-{"id": "8s:465b1db", "unit": 19, "sv": "De bor i tält eller ute i naturen.", "en": ["They live in tents or out in nature.", "They are living in tents or out in nature."], "source": "8 Sidor", "targets": ["tält/nn"]}
 {"id": "8s:16bd5ec", "unit": 19, "sv": "I kväll, fredag, händer det något speciellt på himlen.", "en": ["Tonight, Friday, something special is happening in the sky.", "This evening, Friday, something special is happening in the sky."], "source": "8 Sidor", "targets": ["himmel/nn"]}
-{"id": "ct:f01433da-f081006f", "unit": 19, "sv": "Jag förstår inte ordet!", "en": ["I do not understand the word!"], "source": "COCTAILL", "targets": ["ord/nn"]}

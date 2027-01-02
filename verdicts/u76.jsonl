@@ -369,3 +369,6 @@
 {"id": "lb:321974d99-32fcdff53", "verdict": "ok", "en": ["He is no longer suspected of any crime.", "He is no longer suspected of any crimes."]}
 {"id": "lb:322569b01-3237bc51f", "verdict": "reject", "reason": "needs context: unclear which new technology"}
 {"id": "8s:0a6f0fd", "verdict": "ok", "en": ["The number of bacteria in the water increases during the summer.", "The number of bacteria in the water increases in the summer.", "The number of bacteria in the water is increasing during the summer."]}
+{"id": "lb:32ea0dcd9-328cd1dd4", "verdict": "ok", "en": ["At Botvidsgymnasiet they test all students in Swedish.", "At Botvidsgymnasiet all students are tested in Swedish.", "At Botvidsgymnasiet they test all pupils in Swedish."]}
+{"id": "r1:56c1859fd-56c1f673d", "verdict": "ok", "en": ["Life owes me something, she thought."]}
+{"id": "lb:32444f69f-32155b75d", "verdict": "ok", "en": ["Now she is suspected of a crime.", "Now she is suspected of crime.", "Now she is suspected of crimes."]}
